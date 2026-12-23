@@ -54,7 +54,11 @@ Yeni üretim veritabanını yayımdan önce hazırlayın. Aşağıdaki komutlar 
     npx wrangler d1 migrations apply DB --remote
     npx wrangler d1 execute DB --remote --file=dist/seed.sql
 
-Git bağlantısı yerine doğrudan yükleme tercih edilirse npm run deploy mevcut questatlas Pages projesine yayın yapar. GitHub deposunun gizli olması Pages sitesini gizli tutmaz. Örnek senaryolar özel demo koşulları içerir. İnternete açmadan önce kullanım izinlerini doğrulayın.
+Git bağlantısında üretim dalını main seçin. Cloudflare, main dalındaki yeni commit’leri otomatik derleyip yayımlar. GitHub deposu gizli kalabilir ve Pages sitesi herkese açık olabilir.
+
+Doğrudan yükleme için npm run deploy komutu, Cloudflare hesabına giriş yapıldığında mevcut questatlas Pages projesine kaynak dizininden yayın yapar. Panelden ZIP yüklemek için npm run package:pages komutunu çalıştırın ve dist/pages klasörünün **içeriğini** ZIP'leyin. Pakette derlenmiş _worker.js ve _routes.json dosyaları bulunur. Bu paketi Direct Upload olarak oluşturulmuş bir Pages projesine yükleyin. Git entegrasyonu kullanıyorsanız derleme çıktısı olarak out seçili kalsın.
+
+Katalogdaki demo senaryolar prototip geliştirme ve AI ile inceleme içindir. Senaryoyu içeren bir oyunun yayını ve ticari kullanım için izin gerekir.
 
 ## Hesaplar ve kullanıcı yönetimi
 
