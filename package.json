@@ -4,11 +4,18 @@
   "type": "module",
   "scripts": {
     "start": "node server.js",
+    "dev": "node server.js",
     "test": "node --test",
-    "mcp": "node mcp.js"
+    "mcp": "node mcp.js",
+    "cloudflare": "wrangler pages dev public",
+    "check": "npm test && wrangler pages functions build --outdir=dist",
+    "deploy": "npm run check && wrangler pages deploy public --project-name questatlas"
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.32.3",
     "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "wrangler": "^4.177.0"
   }
 }

@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="tr">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><title>QuestAtlas • Senaryo kütüphanesi</title>
+  <link rel="stylesheet" href="/site.css" />
+  <header>
+    <b><span>✥</span> QuestAtlas</b
+    ><button id="open-guide">&lt;/&gt; AI bağlantısı</button>
+  </header>
+  <h1>Oyun senaryoları</h1>
+  <p>Hikâyeyi keşfet, finalleri karşılaştır ve prototipin için indir.</p>
+  <nav>
+    <input
+      type="search"
+      id="query"
+      placeholder="Başlık, konu veya karakter ara…"
+      aria-label="Senaryo ara"
+    /><select aria-label="Tür" id="genre">
+      <option value="">Tüm türler</option></select
+    ><small id="count" aria-live="polite"></small>
+  </nav>
+  <main></main>
+  <dialog id="guide">
+    <button id="close-guide">Kapat</button>
+    <h2>AI bağlantısı</h2>
+    <p>HTTP istemcinle senaryo ara ve ardından kimliğiyle tüm hikâyeyi al.</p>
+    <code id="examples"></code>
+    <p>
+      MCP destekli bir araçta komut olarak node, argüman olarak mcp.js
+      dosyasının tam yolunu kullan. Önce proje klasöründe npm ci çalıştır.
+    </p>
+    <code>search_scenarios → get_scenario</code>
+  </dialog>
+  <template
+    ><article>
+      <div></div>
+      <section>
+        <small></small>
+        <h2></h2>
+        <p></p>
+        <details>
+          <summary>Senaryoyu oku</summary>
+          <pre></pre>
+        </details>
+        <footer><a>↓ Markdown</a><a>↓ JSON</a></footer>
+      </section>
+    </article></template
+  >
+  <script type="module" src="/app.js"></script>
+</html>

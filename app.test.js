@@ -2,7 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { Client } from "@modelcontextprotocol/sdk/client/index.js";
 import { StdioClientTransport } from "@modelcontextprotocol/sdk/client/stdio.js";
-import { server } from "./server.js";
+import { server } from "./http.js";
 import { stories } from "./catalog.js";
 test("HTTP search and downloads", async (t) => {
   await new Promise((resolve) => server.listen(0, "127.0.0.1", resolve));
@@ -35,4 +35,49 @@ test("MCP search and get", async (t) => {
     );
   const [hit] = await call("search_scenarios", { q: "korku" });
   assert.deepEqual(await call("get_scenario", { id: hit.id }), stories[1]);
+});
+
+test("CLI prints a working address", { timeout: 10000 }, async (t) => {
+  const { spawn } = await import("node:child_process");
+  const child = spawn(process.execPath, ["server.js"], {
+    env: { ...process.env, PORT: "0" },
+  });
+  t.after(() => child.kill());
+  let output = "";
+  for await (const chunk of child.stdout) {
+    output += chunk;
+    const url = output.match(/http:\/\/127\.0\.0\.1:\d+(?=\s)/);
+    if (url) {
+      assert.equal((await fetch(url[0])).status, 200);
+      return;
+    }
+  }
+  assert.fail(output);
+});
+
+test("catalog contract", () => {
+  assert.ok(stories.length);
+  assert.equal(new Set(stories.map((s) => s.id)).size, stories.length);
+  const required = (value) =>
+    assert.ok(typeof value === "string" && value.trim());
+  for (const s of stories) {
+    assert.match(s.id, /^[a-z0-9-]+$/);
+    for (const key of [
+      "title",
+      "summary",
+      "genre",
+      "license",
+      "mechanic",
+      "cast",
+      "dialogue",
+    ])
+      required(s[key]);
+    assert.ok(Number.isInteger(s.minutes) && s.minutes > 0);
+    assert.ok(s.tasks.length && s.choices.length >= 2);
+    s.tasks.forEach(required);
+    for (const c of s.choices) {
+      required(c.action);
+      required(c.ending);
+    }
+  }
 });
