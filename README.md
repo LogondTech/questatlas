@@ -40,14 +40,18 @@ search_scenarios aracına q gönderin. Dönen id ile get_scenario çağırın.
 
 ## Cloudflare Pages
 
-Üretim hedefi `https://questatlas.pages.dev`. GitHub Actions, `main` dalına gelen değişikliklerde `.github/workflows/cloudflare-pages.yml` dosyasını çalıştırır. İş akışı Node 24 ile test ve derleme yapar, Pages projesini kontrol eder, gerekirse oluşturur ve Wrangler ile yayımlar. Ardından canlı sürümün commit kimliğini, API'yi ve indirmeleri doğrular.
+Üretim hedefi `https://questatlas.pages.dev`. Otomatik yayını Cloudflare Pages’in GitHub bağlantısı yürütür. **Cloudflare Workers & Pages** uygulamasına yalnızca `LogondTech/questatlas` için izin verin. Pages panelindeki **Import an existing Git repository** seçeneğiyle bu depoyu bağlayın.
 
-İlk kurulumda GitHub deposunda **Settings → Secrets and variables → Actions → New repository secret** ile iki gizli değer tanımlayın.
+| Ayar | Değer |
+| --- | --- |
+| Project name | questatlas |
+| Production branch | main |
+| Framework preset | None |
+| Build command | npm run check |
+| Build output directory | out |
+| NODE_VERSION | 24 |
 
-- `CLOUDFLARE_API_TOKEN` için yalnızca hedef hesaba ait **Account → Cloudflare Pages → Edit** izinli bir API tokenı kullanın.
-- `CLOUDFLARE_ACCOUNT_ID` için aynı Cloudflare hesabının Account ID değerini kullanın.
-
-İlk çalıştırma için **Actions → QuestAtlas Cloudflare Pages → Run workflow → main** seçin. Sonraki yayınlar main'e gönderimle başlar. D1 ve OAuth yapılandırması aşağıda açıklanmıştır.
+Alternatif olarak bağlantı yetkisi verildikten sonra ilk kurulumu `node scripts/ensure-pages.mjs` ile yapabilirsiniz. Çalıştırma ortamına `CLOUDFLARE_ACCOUNT_ID` ve **Account → Cloudflare Pages → Edit** izinli `CLOUDFLARE_API_TOKEN` değerlerini güvenli biçimde tanımlayın. Komut GitHub kaynaklı bir Pages projesi oluşturur veya mevcut projenin yapılandırmasını doğrular. Her yayın Cloudflare tarafında `main` dalından derlenir. `QUESTATLAS_BASE_URL=https://questatlas.pages.dev npm run smoke` komutu canlı sayfaları ve API'yi kontrol eder.
 
 D1 olmadan da çalışır. D1 kullanmak için Cloudflare hesabında veritabanı oluşturduktan sonra wrangler.jsonc içine gerçek kimlikle şu alanı ekleyin. Önizleme ve üretim verilerini ayrı tutun.
 
@@ -61,7 +65,7 @@ Yeni üretim veritabanını yayımdan önce hazırlayın. Aşağıdaki komutlar 
     npx wrangler d1 migrations apply DB --remote
     npx wrangler d1 execute DB --remote --file=dist/seed.sql
 
-GitHub deposu gizli kalabilir ve Pages sitesi herkese açık olabilir. Çift yayın oluşmaması için GitHub Actions kullanırken Cloudflare panelinde ayrıca otomatik Git derlemesi açmayın.
+GitHub deposu gizli kalabilir ve Pages sitesi herkese açık olabilir.
 
 Doğrudan yükleme için npm run deploy komutu, Cloudflare hesabına giriş yapıldığında mevcut questatlas Pages projesine kaynak dizininden yayın yapar. Panelden ZIP yüklemek için npm run package:pages komutunu çalıştırın ve dist/pages klasörünün **içeriğini** ZIP'leyin. Pakette derlenmiş _worker.js ve _routes.json dosyaları bulunur. Bu paketi Direct Upload olarak oluşturulmuş bir Pages projesine yükleyin. Git entegrasyonu kullanıyorsanız derleme çıktısı olarak out seçili kalsın.
 
