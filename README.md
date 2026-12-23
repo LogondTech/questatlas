@@ -20,7 +20,7 @@ Yerel Pages sunucusu derleme tamamlandığında http://127.0.0.1:3000 adresinde 
 
 1. public/catalog.json yayımlanacak senaryoların ana kaynağıdır. Yeni kayıt için mevcut yapıyı izleyin. Benzersiz küçük harf, rakam ve tirelerden oluşan bir id, pozitif dakika, en az bir görev, iki seçim ve lisans bilgisi ekleyin. Özel taslak veya sır koymayın.
 2. app/ katalog sayfasını derlemede üretir. Arama tarayıcıda yapılır. Senaryo detayları ve Markdown/JSON dosyaları derlemede üretilir. public/_routes.json sadece /api/* yollarında Functions çalıştırır.
-3. src/format.ts Türkçe arama kurallarını ve Markdown biçimini paylaşır. src/repository.ts DB bağlantısı varsa yayımlanmış satırları D1'den okur. Bağlantı yoksa paket içindeki kataloğu kullanır. D1 hatasında 503 döner.
+3. src/format.ts çok dilli arama kurallarını ve Markdown biçimini paylaşır. src/repository.ts DB bağlantısı varsa yayımlanmış satırları D1'den okur. Bağlantı yoksa paket içindeki kataloğu kullanır. D1 hatasında 503 döner.
 4. D1 bağımsız bir editör değildir. Katalog değiştiğinde yeniden derleyin ve D1 kullanıyorsanız seed dosyasını yenileyip uygulayın. Seed aynı id'yi günceller, silinenleri otomatik kaldırmaz. Kaldırılan satırlar için published=0 güncellemesini ayrıca bir SQL göçüyle uygulayın. Yerel MCP dosyadan okur.
 5. Functions anonim, parametresiz başarılı GET yanıtlarını Cache API ile veri merkezi başına 300 saniye tutar. Anahtarda URL, veri kaynağı ve varsa Pages commit kimliği vardır. X-QuestAtlas-Cache başlığı HIT, MISS veya BYPASS döner. Aramalar, çerezli veya yetkili istekler ve hatalar saklanmaz. Önbellek D1 okumalarını azaltır. Functions çağrıları kotaya dahildir. D1 araması küçük katalog için tüm yayımlanmış kayıtları okur. Büyümeden önce sayfalama ve indeksli arama ekleyin.
 
@@ -73,13 +73,20 @@ Doğrudan yükleme için npm run deploy komutu, Cloudflare hesabına giriş yap�
 
 ## Açık içerik ve çeviriler
 
+Uygulama kodu [MIT](LICENSE) lisanslıdır. Arşiv fotoğrafları ve simgeler için [görsel kaynaklarına](public/credits.txt) bakın.
+
 Senaryo metinleri, çevirileri ve bunların JSON ile Markdown sürümleri [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) kapsamındadır. QuestAtlas adını ve ilgili hikâyenin adresini belirtin, lisansa bağlantı verin ve değişiklikleri işaretleyin. Ticari kullanım ve uyarlama serbesttir. Bu lisans uygulama koduna, üçüncü taraf kaynaklara veya eski kapak görsellerine uygulanmaz.
 
-Türkçe için `public/catalog.json`, diğer diller için `public/i18n/{en,de,fr,it,es,ar}.json` dosyalarını düzenleyin. Tüm dillerde aynı kimlikleri ve sırayı koruyun. Arayüz metinleri `src/ui.json` ile `app/hesap/labels.json` içindedir. REST ve MCP Türkçe kataloğu kullanır. Her dilin tam JSON kataloğu ve tekil indirmeleri giriş gerektirmeden sunulur.
+Türkçe için `public/catalog.json`, diğer diller için `public/i18n/{en,de,fr,it,es,ar}.json` dosyalarını düzenleyin. Tüm dillerde aynı kimlikleri ve sırayı koruyun. Arayüz metinleri `src/ui.json` ile `app/hesap/labels.json` içindedir. REST ve MCP varsayılan olarak Türkçe sunulur. REST için `/api/scenarios?lang=en`, MCP için `lang` parametresi kullanılır. Desteklenen kodlar tr, en, de, fr, it, es ve ar. Her dilin tam JSON kataloğu ve tekil indirmeleri giriş gerektirmeden sunulur.
 
 Her senaryo üç anlatı sahnesi, görevler ve iki sonuç içerir. Tarihsel anlatıda `source` alanına birincil kaynak bağlantısı koyun. İki anlatıcı aynı doğrulanmış sonucu farklı açılardan ele alır. Oyun için üretilen soruları gerçek kişilerin sözleri gibi sunmayın. `npm run check` çeviri eşleşmelerini, dil yönünü, canonical ve hreflang bağlantılarını, site haritasını ve indirilen dosyaları sınar. Yayından önce her metinde özne, hitap, ipuçları ve olay sırasını ayrıca okuyun.
 
 ### Editoryal kaynaklar
+
+Uzay, hayatta kalma, arkeoloji, tarih ve spor için eklenen 50 anlatının kaynakları her kaydın `source` alanındadır. Bu sürümde bu bağlantılar İngilizce Vikipedi maddelerine gider. Bunlar ikincil derlemelerdir. Birincil belgelerle çapraz kontrol ve altı çeviri taslağının ana dil editörlerince incelenmesi sürüm sonrası yapılacak işlerdir. Yeni metinlerin çeviri taslakları için Google Translate kullanıldı. Dakikalar tartışmalı oyun oturumları için tahmindir.
+
+Gizlilik ve çerez sayfaları geliştirme aşamasındaki uygulamayı açıklar. İşletmeci, özel başvuru kanalı ve hedef ülkelerin bildirim gereklilikleri ayrıca doğrulanmalıdır.
+
 
 - [NASA görev kaydı](https://www.nasa.gov/mission/apollo-13/) ve [görev ayrıntıları](https://www.nasa.gov/missions/apollo/apollo-13-mission-details/) Apollo 13 anlatısının tarihleri ve filtre uyarlaması için kullanıldı.
 - Bilim kurgu için [The Time Machine](https://www.gutenberg.org/ebooks/35) içindeki küçük fiziksel belirtiler ve [Outer Wilds](https://www.mobiusdigitalgames.com/outer-wilds.html) tanıtımındaki zaman döngüsü incelendi. Yankı İstasyonu'nda saatin camına vurmak kimliğe dair bir ipucu verir.

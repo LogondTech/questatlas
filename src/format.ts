@@ -1,3 +1,4 @@
+import { words, path, origin, type Lang } from "./languages.ts";
 import type { Story } from "./story.ts";
 const fold = (s: string) =>
   s
@@ -28,23 +29,28 @@ export function search(stories: Story[], q = "") {
     return words.every((word) => text.includes(word));
   });
 }
-export function markdown(s: Story) {
-  return [
-    "# " + s.title,
-    s.genre + " · " + s.minutes + " dk",
-    s.summary,
-    ...(s.scenes ?? []),
-    "## Karakterler",
-    s.cast,
-    "## Oynanış",
-    s.mechanic,
-    "## Görevler",
-    ...s.tasks.map((t, i) => i + 1 + ". " + t),
-    s.source ? "## Tartışma" : "## Diyalog",
-    s.dialogue,
-    s.source ? "## İki bakış açısı" : "## Seçimler ve finaller",
-    ...s.choices.map((c) => "### " + c.action + "\n\n" + c.ending),
-    ...(s.source ? [s.source] : []),
-    s.license,
-  ].join("\n\n");
+export function markdown(s: Story, lang: Lang = "tr") {
+  const t = words[lang];
+  return (
+    [
+      "# " + s.title,
+      s.genre + " · " + s.minutes + " " + t.minutes,
+      s.summary,
+      ...(s.scenes ?? []),
+      "## " + t.cast,
+      s.cast,
+      "## " + t.rules,
+      s.mechanic,
+      "## " + t.tasks,
+      ...s.tasks.map((task, i) => i + 1 + ". " + task),
+      s.dialogue,
+      "## " + (s.source ? t.history : t.choose),
+      ...s.choices.map((c) => "### " + c.action + "\n\n" + c.ending),
+      s.source,
+      s.license,
+      origin + path(lang, s.id),
+    ]
+      .filter(Boolean)
+      .join("\n\n") + "\n"
+  );
 }

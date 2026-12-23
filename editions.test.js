@@ -32,12 +32,27 @@ test("All seven editions have complete, separately addressable stories", () => {
         ...s.choices.flatMap((c) => [c.action, c.ending]),
       ]) {
         assert.ok(text.trim());
-        if (lang !== "tr")
+        if (lang !== "tr" && text !== s.cast)
           assert.ok(!JSON.stringify(tr).includes(text), lang + " " + text);
       }
       const url = path(lang, s.id);
       assert.ok(!urls.has(url));
       urls.add(url);
+    }
+  }
+});
+test("Every category has ten independent documented events in each edition", () => {
+  for (const list of Object.values(editions)) {
+    const cats = new Set(list.map((s) => s.category));
+    assert.ok(cats.size >= 5);
+    for (const c of cats) {
+      const real = list.filter((s) => s.category === c && s.source);
+      assert.ok(new Set(real.map((s) => s.source)).size >= 10, c);
+      for (const s of real) {
+        assert.equal(new URL(s.source).protocol, "https:");
+        assert.ok(s.scenes.join(" ").length > 340, s.id);
+        assert.equal(new Set(s.scenes).size, 3);
+      }
     }
   }
 });

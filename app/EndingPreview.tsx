@@ -1,4 +1,4 @@
-import type { Story } from "../../../src/story";
+import type { Story } from "../src/story";
 export default function EndingPreview({
   choices,
   heading,

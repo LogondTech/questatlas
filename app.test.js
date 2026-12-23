@@ -5,6 +5,20 @@ import { StdioClientTransport } from "@modelcontextprotocol/sdk/client/stdio.js"
 import { api } from "./src/api.ts";
 import { serve } from "./functions/api/[[path]].ts";
 import { stories } from "./src/catalog.ts";
+import { editions } from "./src/editions.ts";
+test("Localized API catalogs and English routes", async () => {
+  for (const [lang, list] of Object.entries(editions)) {
+    const get = async (path) =>
+      api(
+        "GET",
+        new URL("https://example.org/api/scenarios" + path + "?lang=" + lang),
+      );
+    const response = await get("");
+    assert.equal(response.headers.get("content-language"), lang);
+    assert.deepEqual(await response.json(), list);
+    assert.deepEqual(await (await get("/echo-station")).json(), list[0]);
+  }
+});
 test("HTTP search and downloads", async () => {
   const request = (path) =>
     api("GET", new URL("https://example.org/api/scenarios" + path));
@@ -30,6 +44,11 @@ test("MCP search and get", async (t) => {
   const call = async (name, args) =>
     JSON.parse(
       (await client.callTool({ name, arguments: args })).content[0].text,
+    );
+  for (const [lang, list] of Object.entries(editions))
+    assert.deepEqual(
+      await call("get_scenario", { id: "echo-station", lang }),
+      list[0],
     );
   const [hit] = await call("search_scenarios", { q: "korku" });
   assert.deepEqual(await call("get_scenario", { id: hit.id }), stories[1]);

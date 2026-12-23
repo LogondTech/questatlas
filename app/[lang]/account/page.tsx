@@ -13,7 +13,7 @@ export default async function Page({ params }: Props) {
   const { lang } = await params;
   return (
     <>
-      <Header lang={lang} account />
+      <Header lang={lang} route="account" />
       <main id="icerik" className="container page-content">
         <h1>{words[lang].account}</h1>
         <p className="page-intro">{labels[lang].intro}</p>

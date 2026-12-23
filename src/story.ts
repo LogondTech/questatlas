@@ -1,5 +1,7 @@
 export interface Story {
   id: string;
+  category: string;
+  year?: number;
   title: string;
   genre: string;
   minutes: number;

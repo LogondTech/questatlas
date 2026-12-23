@@ -76,7 +76,7 @@ test("GitHub sign-in, profile, role changes and account suspension", async (t) =
     challenge = url.searchParams.get("code_challenge");
     assert.equal(url.searchParams.get("code_challenge_method"), "S256");
     const invalid = await call("callback?code=demo&state=wrong", { cookie });
-    assert.equal(invalid.headers.get("location"), "/hesap/?giris=hata");
+    assert.equal(invalid.headers.get("location"), "/tr/account/?login=error");
     const exchange = await call(
       "callback?code=demo&state=" + url.searchParams.get("state"),
       { cookie },
@@ -84,7 +84,7 @@ test("GitHub sign-in, profile, role changes and account suspension", async (t) =
     const session = exchange.headers
       .getSetCookie()
       .find((value) => value.startsWith("__Host-qa_session="));
-    assert.equal(exchange.headers.get("location"), "/hesap/");
+    assert.equal(exchange.headers.get("location"), "/tr/account/");
     assert.match(session, /HttpOnly; SameSite=Lax; Secure/);
     return session.split(";")[0];
   }

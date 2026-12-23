@@ -28,7 +28,8 @@
       "Un souffle sur la première piste. Un déclic métallique sur la deuxième. Ton prénom sur la troisième. À l’écoute simultanée, les intervalles entre les déclics donnent des coordonnées. NAR allume un point sur la carte. Ton siège.",
       "Tu déchires la doublure. Un mot de ta main est épinglé à l’émetteur. « Cette fois, emmène NAR. » L’ombre effleure le hublot. Une seule prise dans la capsule. Pour l’émetteur ou pour NAR."
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "category": "space"
   },
   {
     "id": "fener",
@@ -59,7 +60,8 @@
       "Sur la liste du 47, une femme a tracé un trait à côté du nom de Cem, chaque année à la même date. Trente-neuf traits. Dans la pliure, le crayon taillé pour le quarantième.",
       "Tu arrêtes le faisceau. Des pieds nus claquent sur les marches. La corde de l’ancienne cloche du ponton monte dans la cage d’escalier. À l’autre bout, ta main. Tu ne te souviens pas d’avoir saisi la corde."
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "category": "survival"
   },
   {
     "id": "bahce",
@@ -90,7 +92,8 @@
       "Tu offres à la rose le printemps de la menthe. La menthe jaunit. Sur le mur de pierre, l’ombre de la rose complète le tracé. En grattant le sable de tes ongles, tu découvres une rigole qui se divise en deux.",
       "Un bras mène au grenadier, l’autre aux graines que la caravane emportera demain. Trop peu d’eau pour les deux. Pour la première fois, c’est à toi de tracer la suite de la carte."
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "category": "archaeology"
   },
   {
     "id": "apollo-13",
@@ -122,6 +125,1707 @@
       "À Houston, on conçoit un adaptateur avec les moyens du bord. Les astronautes raccordent les filtres à l’aide de ruban adhésif, de carton et de plastique. Après avoir contourné la Lune, ils rallument Odyssey pour la rentrée. C’est le seul module doté d’un bouclier thermique."
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
-    "source": "https://www.nasa.gov/missions/apollo/apollo-13-mission-details/"
+    "source": "https://www.nasa.gov/missions/apollo/apollo-13-mission-details/",
+    "category": "history"
+  },
+  {
+    "id": "sputnik-1",
+    "title": "Spoutnik 1 · Le deuxième signal",
+    "category": "space",
+    "genre": "Espace",
+    "year": 1957,
+    "minutes": 20,
+    "summary": "En octobre 1957, les radioamateurs pouvaient suivre un satellite avec leurs oreilles. Une sphère de métal poli traversait le ciel plus rapidement que n’importe qui sur Terre.",
+    "cast": "Sergey Korolyov",
+    "mechanic": "Après chaque scène, notez ce que vous savez et discutez de la suite avant de lire le dénouement.",
+    "scenes": [
+      "L'équipe soviétique avait prévu un laboratoire beaucoup plus lourd. Ses instruments prenaient trop de temps à préparer. Sergueï Korolev a proposé un satellite plus simple, capable de voler plus tôt. À l'intérieur de deux hémisphères métalliques, les ingénieurs ont installé des batteries, un ventilateur et des émetteurs radio. Quatre antennes repliées contre la fusée.",
+      "Le 4 octobre, une fusée a décollé de Tyuratam. Après la séparation, les antennes se sont ouvertes. Les premiers signaux prouvaient que la radio fonctionnait, mais les ingénieurs devaient encore savoir si la sphère avait atteint son orbite. Ils attendaient que cela revienne.",
+      "Environ 96 minutes après le lancement, le signal est revenu. Des auditeurs bien au-delà de l’Union soviétique pouvaient se connecter. Les batteries duraient trois semaines. La sphère silencieuse a continué à tourner jusqu'à ce qu'elle brûle dans l'atmosphère le 4 janvier 1958."
+    ],
+    "tasks": [
+      "Classez les événements dans l’ordre.",
+      "Comparez les indices à l’appui de chaque point de vue.",
+      "Confrontez votre hypothèse à la source historique."
+    ],
+    "dialogue": "Pourquoi le deuxième passage en a-t-il appris plus aux ingénieurs que le premier signal ?",
+    "choices": [
+      {
+        "action": "Au premier plan",
+        "ending": "Au sol, un signal répété séparait une orbite réussie d'un bref vol qui aurait pu se terminer au-dessus de l'horizon."
+      },
+      {
+        "action": "Avec du recul",
+        "ending": "Pour un auditeur équipé d’un récepteur à ondes courtes, un événement annoncé par un gouvernement était devenu quelque chose qui pouvait être vérifié chez lui."
+      }
+    ],
+    "source": "https://en.wikipedia.org/wiki/Sputnik_1",
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "yuri-gagarin",
+    "title": "Les deux parachutes de Gagarine",
+    "category": "space",
+    "genre": "Espace",
+    "year": 1961,
+    "minutes": 25,
+    "summary": "Youri Gagarine est devenu le premier humain à orbiter autour de la Terre. La dernière partie de son voyage s'est déroulée à l'extérieur de la capsule.",
+    "cast": "Yuri Gagarin",
+    "mechanic": "Après chaque scène, notez ce que vous savez et discutez de la suite avant de lire le dénouement.",
+    "scenes": [
+      "À Baïkonour, le 12 avril 1961, les techniciens avaient déjà attaché Gagarine dans Vostok 1 lorsqu'un capteur n'a pas réussi à confirmer que l'écoutille était scellée. Ils ont retiré les boulons et remonté la trappe. La fusée a décollé à 06h07, temps universel.",
+      "Des commandes automatiques guidaient l'engin au-dessus du Pacifique. Lors du retour, le module d'équipement ne s'est pas séparé proprement. Des fils reliaient toujours les deux sections et la capsule tournait lorsqu'elle rencontrait de l'air plus épais. Les connexions ont finalement rompu et le bouclier thermique s'est transformé en flux d'air.",
+      "À une altitude d'environ sept kilomètres, Gagarine s'est éjecté. La capsule et son passager sont descendus sous parachutes séparés près de la Volga. Le vol a duré 108 minutes. Une femme et une jeune fille ont été parmi les premières personnes à apercevoir l’homme au costume orange."
+    ],
+    "tasks": [
+      "Classez les événements dans l’ordre.",
+      "Comparez les indices à l’appui de chaque point de vue.",
+      "Confrontez votre hypothèse à la source historique."
+    ],
+    "dialogue": "Pourquoi une équipe de recherche devrait-elle rechercher deux sites d'atterrissage ?",
+    "choices": [
+      {
+        "action": "Au premier plan",
+        "ending": "Le siège vide dans la capsule faisait partie du plan d’atterrissage. Vostok n'a pas pu amortir suffisamment l'impact pour une personne à l'intérieur."
+      },
+      {
+        "action": "Avec du recul",
+        "ending": "Depuis les champs près du village de Smelovka, le vol historique s'est terminé avec un visiteur inconnu qui avait besoin d'un téléphone pour signaler son arrivée."
+      }
+    ],
+    "source": "https://en.wikipedia.org/wiki/Vostok_1",
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "vostok-6",
+    "title": "Les 48 orbites de Terechkova",
+    "category": "space",
+    "genre": "Espace",
+    "year": 1963,
+    "minutes": 30,
+    "summary": "Une ouvrière du textile passionnée de parachutisme a passé près de trois jours en orbite. Ses photos ont offert aux chercheurs un regard inédit sur l’atmosphère.",
+    "cast": "Valentina Tereshkova",
+    "mechanic": "Après chaque scène, notez ce que vous savez et discutez de la suite avant de lire le dénouement.",
+    "scenes": [
+      "Valentina Tereshkova a commencé le parachutisme alors qu'elle travaillait dans une usine textile. Cette expérience a été importante lorsque le programme spatial soviétique a sélectionné des femmes pour suivre une formation au pilotage. Un pilote revenant dans une capsule Vostok devrait sauter et atterrir de manière autonome.",
+      "Le 16 juin 1963, le Vostok 6 quitte Baïkonour. Valery Bykovsky était déjà en orbite à bord de Vostok 5. Les deux engins se sont croisés à quelques kilomètres l'un de l'autre. Leurs pilotes pouvaient parler par radio mais ne pouvaient pas diriger les véhicules ensemble.",
+      "Tereshkova a tenu un journal de vol et photographié l'horizon. Le 19 juin, elle est parachutée au sol dans la région de l'Altaï après 48 orbites. La première femme à voler dans l’espace y avait passé plus de temps lors de ce vol que tous les astronautes américains qui avaient volé avant elle réunis."
+    ],
+    "tasks": [
+      "Classez les événements dans l’ordre.",
+      "Comparez les indices à l’appui de chaque point de vue.",
+      "Confrontez votre hypothèse à la source historique."
+    ],
+    "dialogue": "Quelle compétence de l’aéroclub a le plus compté le dernier jour ?",
+    "choices": [
+      {
+        "action": "Au premier plan",
+        "ending": "Pour le parachutiste, la descente finale représentait une tâche familière après des jours d’apesanteur. Elle devait évaluer le terrain et gérer elle-même son atterrissage."
+      },
+      {
+        "action": "Avec du recul",
+        "ending": "Pour les scientifiques étudiant l’atmosphère, les travaux se sont poursuivis après l’atterrissage. Les photographies ont permis d’identifier des couches d’aérosols au-dessus de la Terre."
+      }
+    ],
+    "source": "https://en.wikipedia.org/wiki/Vostok_6",
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "apollo-11",
+    "title": "Apollo 11 · Au-delà des rochers",
+    "category": "space",
+    "genre": "Espace",
+    "year": 1969,
+    "minutes": 35,
+    "summary": "Un champ de rochers s’étendait devant le module lunaire Eagle. L’équipage a eu quelques secondes pour trouver un meilleur endroit pour atterrir sur la Lune.",
+    "cast": "Neil Armstrong, Buzz Aldrin, Michael Collins",
+    "mechanic": "Après chaque scène, notez ce que vous savez et discutez de la suite avant de lire le dénouement.",
+    "scenes": [
+      "Apollo 11 quitte la Floride le 16 juillet 1969. Quatre jours plus tard, Michael Collins reste en orbite lunaire à bord de Columbia tandis que Neil Armstrong et Buzz Aldrin entament leur descente. Sur Terre, les contrôleurs de vol surveillaient un flux inégal d’informations provenant de l’ordinateur de guidage.",
+      "Les alarmes numérotées 1201 et 1202 interrompent l'approche. L'ordinateur supprimait des tâches moins urgentes mais gérait toujours les conseils. Houston a autorisé l'équipage à continuer. Armstrong a vu un cratère entouré de rochers et l'a survolé pendant qu'Aldrin lisait leur hauteur et leur vitesse.",
+      "Eagle a atterri dans la mer de la tranquillité le 20 juillet. Les astronautes ont collecté des échantillons et déployé des instruments avant de décoller pour rejoindre Collins. Le 24 juillet, tous les trois sont revenus sur Terre en Colombie et ont amerri dans le Pacifique."
+    ],
+    "tasks": [
+      "Classez les événements dans l’ordre.",
+      "Comparez les indices à l’appui de chaque point de vue.",
+      "Confrontez votre hypothèse à la source historique."
+    ],
+    "dialogue": "Quelles informations devaient parvenir à Armstrong même lorsque l'ordinateur était surchargé ?",
+    "choices": [
+      {
+        "action": "Au premier plan",
+        "ending": "Pour l’équipage descendant vers les rochers, le carburant restant a permis de gagner du temps pour se déplacer latéralement. Chaque seconde supplémentaire de vol réduisait cette marge."
+      },
+      {
+        "action": "Avec du recul",
+        "ending": "Pour Collins, un atterrissage réussi signifiait le début d’une nouvelle attente. L'étape d'ascension devait encore trouver son vaisseau spatial en mouvement avant que quiconque puisse rentrer chez lui."
+      }
+    ],
+    "source": "https://en.wikipedia.org/wiki/Apollo_11",
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "voyager-2",
+    "title": "Voyager 2 · Le virage de Neptune",
+    "category": "space",
+    "genre": "Espace",
+    "year": 1989,
+    "minutes": 40,
+    "summary": "Un vaisseau spatial lancé en 1977 a eu une chance d’observer Neptune de près. Le chemin parcouru par la planète a également déterminé ce qu'elle pouvait voir de la lune Triton.",
+    "cast": "Voyager 2 · JPL",
+    "mechanic": "Après chaque scène, notez ce que vous savez et discutez de la suite avant de lire le dénouement.",
+    "scenes": [
+      "Voyager 2 a utilisé la gravité de Jupiter et de Saturne pour atteindre Uranus. À chaque rencontre, un petit changement de direction décalait la prochaine destination de plusieurs millions de kilomètres. Après Uranus, l'équipe se prépara pour une dernière rencontre planétaire en août 1989.",
+      "Près de Neptune, la lumière du soleil était faible. De longues expositions de caméra pourraient brouiller la surface lorsque le vaisseau spatial passerait à toute vitesse. Les ingénieurs ont soigneusement programmé l'engin pour suivre ses cibles. Les commandes radio mettaient environ quatre heures pour arriver depuis la Terre, bien trop longtemps pour corriger une photo telle qu'elle était prise.",
+      "Le 25 août, la sonde a survolé le pôle nord de Neptune. La gravité s'est dirigée vers Triton, où la caméra a enregistré des traînées sombres et des panaches s'élevant au-dessus de la surface gelée. Voyager 2 a continué au sud du plan des planètes et a atteint l'espace interstellaire en 2018."
+    ],
+    "tasks": [
+      "Classez les événements dans l’ordre.",
+      "Comparez les indices à l’appui de chaque point de vue.",
+      "Confrontez votre hypothèse à la source historique."
+    ],
+    "dialogue": "Que seraient devenues les photographies si l’équipe avait attendu les instructions en direct ?",
+    "choices": [
+      {
+        "action": "Au premier plan",
+        "ending": "Pour l'équipe de navigation, l'approche la plus proche de Neptune était également un virage vers Triton. Les deux observations dépendaient d'une seule trajectoire."
+      },
+      {
+        "action": "Avec du recul",
+        "ending": "Pour l’équipe d’imagerie, un point lumineux lointain était devenu un paysage. Les panaches suggèrent des processus actifs sur une lune qui reçoit très peu de lumière solaire."
+      }
+    ],
+    "source": "https://en.wikipedia.org/wiki/Voyager_2",
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "hubble-repair",
+    "title": "Des lunettes pour Hubble",
+    "category": "space",
+    "genre": "Espace",
+    "year": 1993,
+    "minutes": 20,
+    "summary": "Les premières images du télescope spatial Hubble ont révélé un flou. Une équipe de réparation devrait corriger la lumière sans remplacer l'immense miroir.",
+    "cast": "STS-61 · Endeavour",
+    "mechanic": "Après chaque scène, notez ce que vous savez et discutez de la suite avant de lire le dénouement.",
+    "scenes": [
+      "Après que le télescope soit entré en orbite en 1990, des étoiles sont apparues avec de faibles halos. Les tests ont montré que le miroir principal avait été poli pour lui donner une forme légèrement incorrecte. L’erreur était extrêmement faible, mais elle était suffisamment cohérente pour que les ingénieurs puissent concevoir des optiques avec l’erreur opposée.",
+      "En décembre 1993, la navette Endeavour rattrapa Hubble. Un bras robotique a amené le télescope dans la soute. Au cours de cinq sorties dans l'espace, les astronautes ont remplacé les panneaux solaires, installé une nouvelle caméra et échangé un instrument scientifique contre un appareil appelé COSTAR.",
+      "Après la libération, les contrôleurs ont ouvert le télescope et testé l'alignement. En janvier 1994, le public a vu des étoiles nettement résolues là où les photographies originales montraient des taches de lumière s'étalant. Le miroir original était toujours en orbite, avec exactement le même défaut."
+    ],
+    "tasks": [
+      "Classez les événements dans l’ordre.",
+      "Comparez les indices à l’appui de chaque point de vue.",
+      "Confrontez votre hypothèse à la source historique."
+    ],
+    "dialogue": "Comment une seconde erreur optique pourrait-elle rendre une image plus nette ?",
+    "choices": [
+      {
+        "action": "Au premier plan",
+        "ending": "La nouvelle caméra contenait sa propre optique correctrice. Il pourrait concentrer la lumière entrante sans recourir à un dispositif de réparation séparé."
+      },
+      {
+        "action": "Avec du recul",
+        "ending": "D'autres instruments ont reçu une lumière corrigée via COSTAR. Pour disposer de cet espace, il fallait retirer le photomètre à grande vitesse, un sacrifice scientifique que l'équipage ne pouvait éviter."
+      }
+    ],
+    "source": "https://en.wikipedia.org/wiki/STS-61",
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "mars-pathfinder",
+    "title": "Premières traces de roues sur Mars",
+    "category": "space",
+    "genre": "Espace",
+    "year": 1997,
+    "minutes": 25,
+    "summary": "Un petit robot a dû quitter une plateforme d'atterrissage sur Mars. Un airbag partiellement dégonflé bloque l'une des sorties.",
+    "cast": "Pathfinder, Sojourner",
+    "mechanic": "Après chaque scène, notez ce que vous savez et discutez de la suite avant de lire le dénouement.",
+    "scenes": [
+      "Le 4 juillet 1997, Mars Pathfinder descendit vers une plaine rocheuse appelée Ares Vallis. Un parachute et des fusées ont ralenti l'atterrisseur avant qu'il ne tombe dans un groupe de sacs gonflés. Il rebondit sur le sol et finit par s'arrêter.",
+      "Au fur et à mesure que la plateforme se dépliait, le tissu d'un airbag s'est accroché à un panneau. Les contrôleurs étudiaient les images, soulevaient un panneau et introduisaient davantage de matière. Ils ont dû choisir une rampe pour Sojourner, un rover à six roues de la taille d'un four à micro-ondes.",
+      "Sojourner a descendu la rampe arrière et a commencé à examiner les roches. Il a placé un capteur contre leurs surfaces pour mesurer la composition chimique. Conçu pour une semaine de travail, le rover a fonctionné pendant près de trois mois. La dernière communication réussie avec l'atterrisseur a eu lieu le 27 septembre."
+    ],
+    "tasks": [
+      "Classez les événements dans l’ordre.",
+      "Comparez les indices à l’appui de chaque point de vue.",
+      "Confrontez votre hypothèse à la source historique."
+    ],
+    "dialogue": "Pourquoi l’équipe avait-elle besoin d’une photo du sol avant de déplacer le rover ?",
+    "choices": [
+      {
+        "action": "Au premier plan",
+        "ending": "Depuis la plateforme, un pli de tissu pourrait être aussi important qu’un rocher. L’un ou l’autre pourrait prendre une roue avant le début des travaux scientifiques."
+      },
+      {
+        "action": "Avec du recul",
+        "ending": "Pour les géologues, des photos prises depuis deux hauteurs montraient la forme et la répartition des pierres arrondies. Ces caractéristiques confortaient l’idée que des inondations avaient autrefois traversé la plaine."
+      }
+    ],
+    "source": "https://en.wikipedia.org/wiki/Mars_Pathfinder",
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "cassini-finale",
+    "title": "Le dernier plongeon de Cassini",
+    "category": "space",
+    "genre": "Espace",
+    "year": 2017,
+    "minutes": 30,
+    "summary": "Après treize années passées sur Saturne, l'équipe Cassini a délibérément envoyé un vaisseau spatial fonctionnel sur la planète. La raison en était les lunes qu’il avait explorées.",
+    "cast": "Cassini, Huygens",
+    "mechanic": "Après chaque scène, notez ce que vous savez et discutez de la suite avant de lire le dénouement.",
+    "scenes": [
+      "Cassini est entrée en orbite autour de Saturne en 2004. Elle a lancé la sonde européenne Huygens vers Titan et a dépassé à plusieurs reprises la petite lune Encelade. Les instruments ont détecté de la matière sortant de sous la surface glacée d'Encelade, preuve d'un océan caché en dessous.",
+      "Alors que le carburant manquait, l’équipe a été confrontée à un problème. Un vaisseau spatial incontrôlé pourrait éventuellement heurter une lune où les conditions pourraient favoriser la vie. Une passe rapprochée de Titan a redirigé Cassini vers une séquence de 22 plongées entre Saturne et ses anneaux.",
+      "Le 15 septembre 2017, l'antenne est restée pointée vers la Terre alors que Cassini entrait dans l'atmosphère. Les propulseurs combattirent la résistance croissante jusqu'à ce qu'ils ne puissent plus maintenir l'engin stable. Le signal a disparu. Le vaisseau spatial s'est brisé au-dessus des nuages."
+    ],
+    "tasks": [
+      "Classez les événements dans l’ordre.",
+      "Comparez les indices à l’appui de chaque point de vue.",
+      "Confrontez votre hypothèse à la source historique."
+    ],
+    "dialogue": "Pourquoi la découverte d'un océan a-t-elle changé le plan de fin de mission ?",
+    "choices": [
+      {
+        "action": "Au premier plan",
+        "ending": "Pour les scientifiques qui étudient les lunes, la destruction du vaisseau spatial réduit le risque que des organismes transportés depuis la Terre contaminent une future enquête."
+      },
+      {
+        "action": "Avec du recul",
+        "ending": "Pour les chercheurs étudiant Saturne, la dernière orbite offrait une opportunité rare. Les instruments échantillonnaient les gaz directement et transmettaient leurs mesures avant la perte du vaisseau spatial."
+      }
+    ],
+    "source": "https://en.wikipedia.org/wiki/Cassini%E2%80%93Huygens",
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "philae-landing",
+    "title": "Philae à l’ombre de la comète",
+    "category": "space",
+    "genre": "Espace",
+    "year": 2014,
+    "minutes": 35,
+    "summary": "La première sonde à se poser sur une comète s'est posée plus d'une fois. L’endroit où il se trouvait finalement déterminait le temps qu’il restait à la science.",
+    "cast": "Rosetta, Philae",
+    "mechanic": "Après chaque scène, notez ce que vous savez et discutez de la suite avant de lire le dénouement.",
+    "scenes": [
+      "Pendant dix ans, la sonde Rosetta a transporté le petit atterrisseur Philae vers la comète 67P. Le 12 novembre 2014, les deux hommes se sont séparés. Philae est tombé lentement pendant environ sept heures vers une surface dont la gravité était trop faible pour la maintenir fermement en contact.",
+      "Les harpons d'ancrage n'ont pas tiré. L'atterrisseur a rebondi au-dessus de la surface et a dérivé pendant près de deux heures avant de s'installer au bord d'une falaise. Les instruments fonctionnaient toujours, mais les panneaux solaires ne recevaient qu’une fraction de la lumière solaire attendue.",
+      "Les contrôleurs ont effectué des expériences sur la batterie initiale et ont reçu les résultats avant que Philae ne passe en hibernation. De brefs signaux sont revenus en 2015. En septembre 2016, une caméra sur Rosetta a finalement trouvé l'atterrisseur coincé dans une crevasse sombre, une jambe visible contre le rocher."
+    ],
+    "tasks": [
+      "Classez les événements dans l’ordre.",
+      "Comparez les indices à l’appui de chaque point de vue.",
+      "Confrontez votre hypothèse à la source historique."
+    ],
+    "dialogue": "Quelles expériences donneriez-vous en priorité si le prochain lever du soleil ne chargeait pas la batterie ?",
+    "choices": [
+      {
+        "action": "Au premier plan",
+        "ending": "Les ingénieurs avaient reçu des signaux radio d'un engin dont ils ne pouvaient pas voir la position exacte. L'image finale expliquait pourquoi la communication avait été si difficile."
+      },
+      {
+        "action": "Avec du recul",
+        "ending": "Pour les scientifiques, connaître l’angle et l’emplacement de l’atterrisseur a donné un contexte aux mesures du sol en dessous. La photographie complétait une partie de l’expérience."
+      }
+    ],
+    "source": "https://en.wikipedia.org/wiki/Philae_(spacecraft)",
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "dart-impact",
+    "title": "DART · Chronométrer un astéroïde",
+    "category": "space",
+    "genre": "Espace",
+    "year": 2022,
+    "minutes": 40,
+    "summary": "Un vaisseau spatial a heurté un petit astéroïde alors que des télescopes observaient depuis la Terre. La mesure importante était la rapidité avec laquelle l’ombre suivante apparaissait.",
+    "cast": "NASA · DART",
+    "mechanic": "Après chaque scène, notez ce que vous savez et discutez de la suite avant de lire le dénouement.",
+    "scenes": [
+      "Dimorphos entoure un astéroïde plus gros appelé Didymos. Avant l’expérience, les astronomes chronométraient les changements de luminosité lorsqu’un corps passait devant l’autre. Chaque circuit a duré environ 11 heures et 55 minutes. Aucun des deux objets ne représentait un danger pour la Terre.",
+      "Le 26 septembre 2022, le vaisseau spatial DART s’est approché du couple. Sa caméra ne pouvait distinguer la plus petite cible que tard dans l'approche. Le système de navigation embarqué a sélectionné Dimorphos et s'est dirigé vers lui. L'image finale s'est arrêtée à mi-chemin de la transmission.",
+      "Un panache de débris s'est propagé dans l'espace. Au cours des jours suivants, les observateurs ont mesuré les baisses de luminosité qui revenaient. Le premier résultat annoncé en octobre était une réduction d'environ 32 minutes de la période orbitale. Le plus petit astéroïde terminait son circuit plus tôt."
+    ],
+    "tasks": [
+      "Classez les événements dans l’ordre.",
+      "Comparez les indices à l’appui de chaque point de vue.",
+      "Confrontez votre hypothèse à la source historique."
+    ],
+    "dialogue": "Quelle observation pourrait distinguer une collision spectaculaire d’un changement d’orbite mesurable ?",
+    "choices": [
+      {
+        "action": "Au premier plan",
+        "ending": "Sur les dernières photographies, des roches individuelles remplissaient le cadre. Ces images ont établi l'endroit où le vaisseau spatial avait frappé mais n'ont pas pu établir la nouvelle orbite."
+      },
+      {
+        "action": "Avec du recul",
+        "ending": "Les télescopes ont enregistré un changement de timing. Les matériaux projetés par l'impact ont donné une poussée supplémentaire à l'astéroïde, augmentant ainsi l'effet de la collision."
+      }
+    ],
+    "source": "https://en.wikipedia.org/wiki/Double_Asteroid_Redirection_Test",
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "titanic-rescue",
+    "title": "Titanic · Le Carpathia change de cap",
+    "category": "survival",
+    "genre": "Survie",
+    "year": 1912,
+    "minutes": 20,
+    "summary": "Deux navires traversèrent l'Atlantique Nord la même nuit d'avril 1912. L'un d'eux était en train de couler. L'autre devait trouver une poignée de petits bateaux dans le noir.",
+    "cast": "Harold Cottam, Arthur Rostron",
+    "mechanic": "Après chaque scène, notez ce que vous savez et discutez de la suite avant de lire le dénouement.",
+    "scenes": [
+      "Dans la soirée du 14 avril, les opérateurs sans fil du Titanic traitaient les messages des passagers ainsi que les avertissements concernant les glaces. Vers 23h40, les vigies ont repéré un iceberg. Le navire a fait demi-tour, mais la glace a endommagé la coque sous la ligne de flottaison. L'eau a atteint plus de compartiments que ce que les concepteurs avaient prévu.",
+      "Le pont semblait encore sûr lorsque les premiers canots de sauvetage furent abaissés. Certains sont repartis avec des sièges vides. Dans la salle radio, les opérateurs ont envoyé des coordonnées et des appels de détresse. Sur Carpathia, l'opérateur Harold Cottam a reçu le message et l'a apporté au pont. Le capitaine Arthur Rostron a ordonné un changement de cap.",
+      "Le Titanic a disparu vers 2 h 20 du matin le 15 avril. Carpathia atteignit les bateaux vers l'aube. Son équipage a utilisé des cordes, des échelles et des élingues pour embarquer plus de 700 survivants. Plus de 1 500 personnes sont mortes. Le navire de sauvetage a emmené les survivants à New York."
+    ],
+    "tasks": [
+      "Classez les événements dans l’ordre.",
+      "Comparez les indices à l’appui de chaque point de vue.",
+      "Confrontez votre hypothèse à la source historique."
+    ],
+    "dialogue": "Pourquoi la sécurité apparente du pont était-elle importante au moment du départ des premiers bateaux ?",
+    "choices": [
+      {
+        "action": "Au premier plan",
+        "ending": "Depuis le pont, monter dans un petit bateau suspendu au-dessus de l'eau froide peut sembler plus dangereux que de rester sur un navire bien éclairé."
+      },
+      {
+        "action": "Avec du recul",
+        "ending": "Sur Carpathia, l'équipage a préparé des boissons chaudes et des postes médicaux avant de voir un seul survivant. Le message radio leur a donné le temps de transformer un navire à passagers en navire de sauvetage."
+      }
+    ],
+    "source": "https://en.wikipedia.org/wiki/Sinking_of_the_Titanic",
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "endurance-expedition",
+    "title": "Endurance · Pris dans les glaces",
+    "category": "survival",
+    "genre": "Survie",
+    "year": 1916,
+    "minutes": 25,
+    "summary": "Lorsque les glaces de l'Antarctique ont écrasé le navire d'Ernest Shackleton, les secours les plus proches se trouvaient de l'autre côté d'un océan tumultueux et du mauvais côté d'une chaîne de montagnes.",
+    "cast": "Ernest Shackleton, Frank Wild, Frank Worsley",
+    "mechanic": "Après chaque scène, notez ce que vous savez et discutez de la suite avant de lire le dénouement.",
+    "scenes": [
+      "En janvier 1915, le navire Endurance se retrouva coincé dans la mer de Weddell. L'expédition avait prévu de traverser l'Antarctique à pied. Au lieu de cela, l’équipage a regardé la glace les éloigner de leur destination. En octobre, la pression avait fendu la coque. Les hommes ont déplacé des fournitures et trois bateaux sur la glace.",
+      "Quelques mois plus tard, la glace s'est brisée sous le camp. Les 28 hommes atteignirent l'Île Éléphant en avril 1916. Aucune route maritime régulière n'y passait. Shackleton et cinq compagnons partirent à bord du petit bateau James Caird pour la Géorgie du Sud, laissant 22 hommes sous les ordres de Frank Wild.",
+      "Le navigateur Frank Worsley a découvert l'île après plus de deux semaines de mer. Ils débarquèrent loin des stations baleinières. Trois hommes traversèrent à pied l'intérieur montagneux. Ice a déjoué plusieurs tentatives de sauvetage avant que le navire chilien Yelcho n'atteigne l'île Éléphant le 30 août. Les 22 hommes étaient tous vivants."
+    ],
+    "tasks": [
+      "Classez les événements dans l’ordre.",
+      "Comparez les indices à l’appui de chaque point de vue.",
+      "Confrontez votre hypothèse à la source historique."
+    ],
+    "dialogue": "Pourquoi l’atteinte de la terre ferme met-elle toujours l’expédition en danger ?",
+    "choices": [
+      {
+        "action": "Au premier plan",
+        "ending": "Sur le bateau, Worsley avait besoin de brefs aperçus du soleil pour établir sa position. Une erreur de navigation aurait pu entraîner l'équipage au-delà de la Géorgie du Sud vers le large."
+      },
+      {
+        "action": "Avec du recul",
+        "ending": "Sur l’Île Éléphant, deux bateaux renversés formaient un abri. Les hommes restants ont dû surveiller un navire de sauvetage sans savoir si leurs compagnons avaient atteint la terre."
+      }
+    ],
+    "source": "https://en.wikipedia.org/wiki/Imperial_Trans-Antarctic_Expedition",
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "andes-flight-571",
+    "title": "Vol 571 · À travers les Andes",
+    "category": "survival",
+    "genre": "Survie",
+    "year": 1972,
+    "minutes": 30,
+    "summary": "Dans les Andes, en 1972, les survivants d'un accident d'avion entendirent sur une petite radio que les recherches étaient terminées. La sortie devrait commencer à l’intérieur des décombres.",
+    "cast": "Fernando Parrado, Roberto Canessa, Sergio Catalán",
+    "mechanic": "Après chaque scène, notez ce que vous savez et discutez de la suite avant de lire le dénouement.",
+    "scenes": [
+      "Le 13 octobre, un vol charter transportant une équipe de rugby, des parents et amis a heurté une montagne alors qu'il se dirigeait vers le Chili. Le fuselage cassé a glissé sur une pente enneigée. Les survivants ont fermé l'extrémité ouverte avec des bagages et ont utilisé des morceaux de métal pour faire fondre la neige. Vu du ciel, l’épave blanche était presque invisible.",
+      "Une avalanche a enseveli l'abri et tué huit autres personnes. Sans nourriture ordinaire, les survivants ont pris la douloureuse décision de manger la chair de ceux qui étaient morts. Ils ont cousu l'isolation de l'avion dans un sac de couchage qui pourrait permettre à un petit groupe de rester en vie dehors la nuit.",
+      "En décembre, Fernando Parrado et Roberto Canessa ont traversé les montagnes à pied. Une rivière les séparait d'un muletier chilien, Sergio Catalán. Un message enroulé autour d'une pierre traversait l'eau. Les hélicoptères sont revenus chercher les autres les 22 et 23 décembre. Seize personnes ont survécu."
+    ],
+    "tasks": [
+      "Classez les événements dans l’ordre.",
+      "Comparez les indices à l’appui de chaque point de vue.",
+      "Confrontez votre hypothèse à la source historique."
+    ],
+    "dialogue": "Quel objet de l’avion a rendu possible un long voyage à pied ?",
+    "choices": [
+      {
+        "action": "Au premier plan",
+        "ending": "Pour les randonneurs, une haute crête révélait davantage de sommets au lieu des vallées qu'ils espéraient voir. Leur équipement devait durer au-delà de la première ascension."
+      },
+      {
+        "action": "Avec du recul",
+        "ending": "Pour les personnes présentes sur l'épave, entendre un hélicoptère n'était que le début. La météo et l'altitude ont empêché tout le monde de partir le premier jour."
+      }
+    ],
+    "source": "https://en.wikipedia.org/wiki/Uruguayan_Air_Force_Flight_571",
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "chile-mine-rescue",
+    "title": "Chili · 69 jours sous terre",
+    "category": "survival",
+    "genre": "Survie",
+    "year": 2010,
+    "minutes": 35,
+    "summary": "Pendant dix-sept jours, les familles de la mine de San José n'ont eu aucune preuve qu'il y ait quelqu'un en vie en dessous. Puis une perceuse est revenue avec une note jointe.",
+    "cast": "Luis Urzúa, Florencio Ávalos",
+    "mechanic": "Après chaque scène, notez ce que vous savez et discutez de la suite avant de lire le dénouement.",
+    "scenes": [
+      "Le 5 août 2010, une roche s'est effondrée dans une mine du désert d'Atacama, au Chili. Trente-trois hommes se sont rassemblés près d'un refuge souterrain. La sortie normale était bloquée. De petites portions de nourriture provenant de l'approvisionnement d'urgence ont dû durer pendant que les équipes au-dessus foraient des trous étroits en direction des chantiers.",
+      "Le 22 août, un exercice atteint les hommes. Un message manuscrit a confirmé que les 33 personnes étaient en vie. Des tubes étroits ont commencé à transporter de la nourriture, des médicaments et des lettres. L'ouverture qui avait mis fin à leur isolement était bien trop petite pour laisser passer une personne.",
+      "Plusieurs équipes de forage ont travaillé sur des tracés plus larges. En octobre, un puits était prêt à accueillir une fine capsule de sauvetage appelée Fénix. Le 13 octobre, peu après minuit, Florencio Ávalos est apparu le premier. Luis Urzúa, le chef d'équipe, est arrivé dernier parmi les mineurs. Tous les 33 sont revenus après 69 jours sous terre."
+    ],
+    "tasks": [
+      "Classez les événements dans l’ordre.",
+      "Comparez les indices à l’appui de chaque point de vue.",
+      "Confrontez votre hypothèse à la source historique."
+    ],
+    "dialogue": "Qu’est-ce qui a changé lorsque le premier exercice a atteint le refuge, et qu’est-ce qui est resté impossible ?",
+    "choices": [
+      {
+        "action": "Au premier plan",
+        "ending": "Sous terre, les hommes pouvaient enfin dire à leurs familles qu’ils étaient en vie. Ils ont également aidé à dégager les roches tombant dans la mine à mesure que le puits plus large avançait."
+      },
+      {
+        "action": "Avec du recul",
+        "ending": "En surface, le sauvetage est devenu un problème de transport. La capsule a dû parcourir à plusieurs reprises le même itinéraire étroit sans rester coincée entre la surface et le refuge."
+      }
+    ],
+    "source": "https://en.wikipedia.org/wiki/2010_Copiapo_mining_accident",
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "hudson-landing",
+    "title": "Amerrissage sur l’Hudson",
+    "category": "survival",
+    "genre": "Survie",
+    "year": 2009,
+    "minutes": 40,
+    "summary": "Un avion de ligne a perdu la poussée des deux moteurs au-dessus de New York. Les aéroports les plus proches semblaient proches sur une carte, mais l'avion perdait déjà de l'altitude.",
+    "cast": "Chesley Sullenberger, Jeffrey Skiles",
+    "mechanic": "Après chaque scène, notez ce que vous savez et discutez de la suite avant de lire le dénouement.",
+    "scenes": [
+      "Le 15 janvier 2009, le vol 1549 d'US Airways a décollé de l'aéroport de LaGuardia avec 155 personnes à bord. Peu après le décollage, l'Airbus a heurté un troupeau de bernaches du Canada. Le bruit dans la cabine a changé à mesure que les deux moteurs perdaient la majeure partie de leur puissance.",
+      "Le capitaine Chesley Sullenberger a pris le contrôle tandis que le premier officier Jeffrey Skiles effectuait les procédures d'urgence. Le contrôle du trafic aérien proposait des pistes à LaGuardia et Teterboro. Se tourner vers l'un ou l'autre aéroport prendrait de la hauteur que l'équipage ne pourrait pas récupérer. Devant se trouvait le fleuve Hudson.",
+      "L'avion a atterri sur la rivière près de Midtown Manhattan. L'eau est entrée par l'arrière de la cabine. Les passagers se sont dirigés vers les ailes et les sorties avant. Les ferries les atteignirent en quelques minutes. Les 155 personnes ont survécu, même si plusieurs personnes ont été grièvement blessées."
+    ],
+    "tasks": [
+      "Classez les événements dans l’ordre.",
+      "Comparez les indices à l’appui de chaque point de vue.",
+      "Confrontez votre hypothèse à la source historique."
+    ],
+    "dialogue": "Qu’est-ce qu’une carte des aéroports ne dirait pas à l’équipage ?",
+    "choices": [
+      {
+        "action": "Au premier plan",
+        "ending": "Depuis le cockpit, chaque seconde passée à évaluer les dégâts réduisait la distance que l'avion pouvait parcourir. Les simulations ultérieures ont dû tenir compte de ce retard."
+      },
+      {
+        "action": "Avec du recul",
+        "ending": "Pour les équipages du ferry, la route familière des passagers est devenue une scène de sauvetage. Leurs navires étaient déjà suffisamment proches pour atteindre les personnes debout sur les ailes dans les températures hivernales."
+      }
+    ],
+    "source": "https://en.wikipedia.org/wiki/US_Airways_Flight_1549",
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "thailand-cave-rescue",
+    "title": "Piégés dans la grotte de Tham Luang",
+    "category": "survival",
+    "genre": "Survie",
+    "year": 2018,
+    "minutes": 20,
+    "summary": "Douze jeunes footballeurs et leur entraîneur sont entrés dans une grotte du nord de la Thaïlande. La montée des eaux a transformé le chemin du retour en une série de passages submergés.",
+    "cast": "Tham Luang · Saman Kunan",
+    "mechanic": "Après chaque scène, notez ce que vous savez et discutez de la suite avant de lire le dénouement.",
+    "scenes": [
+      "Le 23 juin 2018, le groupe a laissé ses vélos près de l’entrée de Tham Luang. La pluie inondait les passages derrière eux. Ils s'enfoncèrent plus profondément jusqu'à trouver un terrain plus élevé. À l’extérieur, les proches et les sauveteurs avaient les vélos comme preuve du point de départ des recherches.",
+      "Le 2 juillet, deux plongeurs britanniques refont surface à côté d'un rebord et les retrouvent tous les treize vivants. Trouver le groupe n’a pas résolu le problème de les faire sortir. Le parcours comprenait des virages étroits sous des eaux boueuses. On s'attendait à davantage de pluie. Un ancien plongeur de la marine thaïlandaise, Saman Kunan, est décédé pendant les préparatifs.",
+      "Les équipes ont pompé de l'eau, placé des fournitures le long du parcours et répété le sauvetage. Des plongeurs spécialisés ont emmené les enfants dans les sections immergées sous surveillance médicale. Quatre sont sortis le 8 juillet, quatre autres le lendemain. Le 10 juillet, les garçons restants et leur entraîneur se sont mis en sécurité."
+    ],
+    "tasks": [
+      "Classez les événements dans l’ordre.",
+      "Comparez les indices à l’appui de chaque point de vue.",
+      "Confrontez votre hypothèse à la source historique."
+    ],
+    "dialogue": "Pourquoi la découverte du groupe a-t-elle modifié le plan de sauvetage sans mettre fin au danger ?",
+    "choices": [
+      {
+        "action": "Au premier plan",
+        "ending": "Sur le rebord, la première conversation a permis d'établir combien de personnes avaient besoin d'aide. Les plongeurs devaient encore revenir par les passages inondés pour rapporter cette information à l'extérieur."
+      },
+      {
+        "action": "Avec du recul",
+        "ending": "A l'entrée, l'opération dépendait de personnes qui n'atteignaient jamais le rebord. Les pompes, les équipes médicales et les équipes de transport devaient être prêtes à chaque arrivée."
+      }
+    ],
+    "source": "https://en.wikipedia.org/wiki/Tham_Luang_cave_rescue",
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "great-fire-of-london",
+    "title": "Le grand incendie de Londres",
+    "category": "survival",
+    "genre": "Survie",
+    "year": 1666,
+    "minutes": 25,
+    "summary": "Un incendie dans une boulangerie s'est propagé à Londres en septembre 1666. Pour sauver ce qui restait, les autorités ont dû décider quels bâtiments démolir.",
+    "cast": "Thomas Farriner, Samuel Pepys",
+    "mechanic": "Après chaque scène, notez ce que vous savez et discutez de la suite avant de lire le dénouement.",
+    "scenes": [
+      "Aux premières heures du 2 septembre, des flammes se sont élevées dans une boulangerie de Pudding Lane. Un été sec avait rendu les constructions en bois vulnérables. Un vent fort faisait jaillir des étincelles dans les rues étroites. Près du fleuve, des entrepôts contenaient du pétrole et d’autres marchandises qui brûlaient violemment.",
+      "La démolition de maisons pourrait créer des brèches dans la trajectoire du feu. Les premières décisions ont été lentes et les flammes ont traversé les rues plus rapidement que les ouvriers ne pouvaient les nettoyer. Les familles transportaient leurs affaires vers la Tamise. Certains ont laissé des livres dans la cathédrale de pierre de Saint-Paul, pensant qu'elle resterait en sécurité.",
+      "Le 4 septembre, la cathédrale brûle. Lorsque le vent s'est calmé et que les coupe-feu ont pris effet, l'incendie principal a été maîtrisé le 5 septembre. Des milliers de maisons avaient été perdues. Les nouvelles règles de construction exigeaient davantage de briques et de pierres, même si de nombreuses rues suivaient leurs anciens tracés."
+    ],
+    "tasks": [
+      "Classez les événements dans l’ordre.",
+      "Comparez les indices à l’appui de chaque point de vue.",
+      "Confrontez votre hypothèse à la source historique."
+    ],
+    "dialogue": "Quelles pertes un coupe-feu pourrait-il éviter, et qui en supporterait le coût immédiat ?",
+    "choices": [
+      {
+        "action": "Au premier plan",
+        "ending": "Une famille sommée d’abandonner une maison intacte s’est trouvée confrontée à une certaine perte pour éviter un danger qui pouvait paraître encore lointain."
+      },
+      {
+        "action": "Avec du recul",
+        "ending": "Pour ceux qui reconstruisaient Londres, les anciennes limites de propriété ont survécu aux flammes. Ces affirmations ont aidé à déterminer pourquoi une grande partie du plan des rues est revenue."
+      }
+    ],
+    "source": "https://en.wikipedia.org/wiki/Great_Fire_of_London",
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "lisbon-earthquake",
+    "title": "Lisbonne après le séisme",
+    "category": "survival",
+    "genre": "Survie",
+    "year": 1755,
+    "minutes": 30,
+    "summary": "Un matin de vacances en 1755, des personnes fuyant des immeubles en ruine à Lisbonne se sont dirigées vers le front de mer. Un autre danger approchait de l'Atlantique.",
+    "cast": "Lisboa · Sebastião José de Carvalho e Melo",
+    "mechanic": "Après chaque scène, notez ce que vous savez et discutez de la suite avant de lire le dénouement.",
+    "scenes": [
+      "Le 1er novembre, les églises étaient bondées pour la Toussaint. Un puissant tremblement de terre a secoué Lisbonne et endommagé des bâtiments dans une région beaucoup plus vaste. Des maçonneries sont tombées dans les rues. Les survivants recherchaient des espaces ouverts, notamment les quais au bord du Tage.",
+      "L'eau se retirait puis revenait par vagues destructrices. Les navires se sont détachés et le front de mer a été inondé. Les incendies se sont propagés dans les quartiers endommagés et ont duré plusieurs jours. Les personnes qui ont échappé au premier choc avaient besoin de nourriture, d’un abri et d’un lieu sûr où se rassembler.",
+      "Le gouvernement royal a organisé des secours et envoyé des questions aux paroisses sur les secousses, les changements de niveaux d'eau et les dégâts. Les réponses ont conservé des observations de nombreux endroits. Dans la ville basse, un nouveau réseau de larges rues a remplacé une grande partie du quartier en ruine. Les constructeurs ont incorporé des charpentes en bois dans les bâtiments en maçonnerie."
+    ],
+    "tasks": [
+      "Classez les événements dans l’ordre.",
+      "Comparez les indices à l’appui de chaque point de vue.",
+      "Confrontez votre hypothèse à la source historique."
+    ],
+    "dialogue": "Quelles informations seraient perdues si les enquêteurs enregistraient uniquement le nombre de maisons en ruine ?",
+    "choices": [
+      {
+        "action": "Au premier plan",
+        "ending": "Un témoin au bord de la rivière pourrait décrire l'intervalle entre le tremblement de terre et les vagues. Un témoin à l’intérieur des terres n’aurait peut-être vu aucune inondation."
+      },
+      {
+        "action": "Avec du recul",
+        "ending": "Mettre les deux comptes sur une carte a permis de distinguer les effets du mouvement du sol de ceux de l'eau. Le plan de reconstruction a également pris en compte le risque d'incendie."
+      }
+    ],
+    "source": "https://en.wikipedia.org/wiki/1755_Lisbon_earthquake",
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "boston-molasses-flood",
+    "title": "La grande inondation de mélasse à Boston",
+    "category": "survival",
+    "genre": "Survie",
+    "year": 1919,
+    "minutes": 35,
+    "summary": "En janvier 1919, un char éclata dans le quartier nord de Boston. Un ingrédient familier a inondé les rues avec suffisamment de force pour endommager une voie ferrée surélevée.",
+    "cast": "Boston · North End",
+    "mechanic": "Après chaque scène, notez ce que vous savez et discutez de la suite avant de lire le dénouement.",
+    "scenes": [
+      "Un énorme réservoir en acier se trouvait au bord du front de mer, stockant la mélasse amenée par bateau. Les habitants avaient remarqué des fuites avant la catastrophe. Une livraison récente avait laissé le réservoir presque plein. Le 15 janvier, à l'heure du déjeuner, des personnes à proximité ont entendu une succession de bruits aigus.",
+      "La coque en acier s'est ouverte et plus de deux millions de gallons américains de mélasse se sont précipités. La vague a fait tomber les bâtiments de leurs fondations et a plié les supports ferroviaires. Les marins d'un navire-école voisin se sont joints aux pompiers et aux voisins pour rechercher les personnes coincées sous les débris.",
+      "À mesure que le liquide refroidissait, il devenait plus difficile de s'y déplacer. Vingt et une personnes sont mortes. Une longue enquête judiciaire a examiné la construction du char et les allégations de sabotage de l’entreprise. Le commissaire aux comptes a tenu l'entreprise pour responsable. Boston a renforcé la surveillance des projets de construction."
+    ],
+    "tasks": [
+      "Classez les événements dans l’ordre.",
+      "Comparez les indices à l’appui de chaque point de vue.",
+      "Confrontez votre hypothèse à la source historique."
+    ],
+    "dialogue": "Pourquoi les rapports antérieurs faisant état de petites fuites après l’effondrement du réservoir étaient-ils importants ?",
+    "choices": [
+      {
+        "action": "Au premier plan",
+        "ending": "Pour les résidents, le sirop qui dégoulinait était devenu un spectacle familier. Leurs souvenirs établissent que la structure avait montré des signes de problèmes bien avant la livraison finale."
+      },
+      {
+        "action": "Avec du recul",
+        "ending": "Pour les enquêteurs, les morceaux d’acier et les témoignages de la rue ont fourni différents types de preuves. Ensemble, ils ont contribué à reconstruire un échec que personne n'avait filmé."
+      }
+    ],
+    "source": "https://en.wikipedia.org/wiki/Great_Molasses_Flood",
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "halifax-explosion",
+    "title": "Halifax · Le dernier télégramme",
+    "category": "survival",
+    "genre": "Survie",
+    "year": 1917,
+    "minutes": 40,
+    "summary": "Un navire en feu a dérivé vers un quai très fréquenté à Halifax en 1917. Les gens se sont rassemblés aux fenêtres, ignorant ce que le navire transportait.",
+    "cast": "Vince Coleman",
+    "mechanic": "Après chaque scène, notez ce que vous savez et discutez de la suite avant de lire le dénouement.",
+    "scenes": [
+      "Le 6 décembre, le navire français Mont-Blanc entra dans une partie étroite du port d'Halifax avec des explosifs. Le navire norvégien Imo était en route. Après une série de manœuvres, les deux hommes entrent en collision. Du carburant s'est répandu sur le pont et a pris feu. L'équipage du Mont-Blanc abandonne le navire.",
+      "À terre, le répartiteur ferroviaire Vince Coleman a appris que le navire pourrait exploser. Un train de voyageurs approchait. Il a envoyé un avertissement par télégraphe. Peu après 9 heures du matin, la cargaison a explosé. L'explosion a détruit une grande partie du district de Richmond et tué Coleman.",
+      "Près de deux mille personnes sont mortes et des milliers ont été blessées. Une tempête de neige complique les secours le lendemain. Les équipes médicales et les fournitures sont arrivées par chemin de fer, y compris l'aide du Massachusetts. Halifax a ensuite envoyé un arbre de Noël à Boston en guise de remerciement, un geste qui est devenu une tradition annuelle."
+    ],
+    "tasks": [
+      "Classez les événements dans l’ordre.",
+      "Comparez les indices à l’appui de chaque point de vue.",
+      "Confrontez votre hypothèse à la source historique."
+    ],
+    "dialogue": "Pourquoi un message ferroviaire pourrait-il voyager plus loin qu’un avertissement crié depuis le front de mer ?",
+    "choices": [
+      {
+        "action": "Au premier plan",
+        "ending": "Le réseau ferroviaire reliait le port aux gares situées au-delà de la zone de l'explosion. L'avertissement a permis d'alerter les cheminots en dehors de la ville de l'urgence."
+      },
+      {
+        "action": "Avec du recul",
+        "ending": "Au niveau de la rue, des éclats de verre ont blessé de nombreuses personnes qui avaient observé l'incendie à travers les fenêtres. Les hôpitaux ont dû traiter un nombre exceptionnel de blessures aux yeux."
+      }
+    ],
+    "source": "https://en.wikipedia.org/wiki/Halifax_Explosion",
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "rosetta-stone",
+    "title": "La pierre de Rosette · Trois écritures",
+    "category": "archaeology",
+    "genre": "Archéologie",
+    "year": 1799,
+    "minutes": 20,
+    "summary": "En 1799, des soldats français travaillant sur un fort près de la ville égyptienne de Rashid trouvèrent une dalle sombre dans la maçonnerie. Le même décret y figurait en trois écritures.",
+    "cast": "Pierre-François Bouchard, Thomas Young, Jean-François Champollion",
+    "mechanic": "Après chaque scène, notez ce que vous savez et discutez de la suite avant de lire le dénouement.",
+    "scenes": [
+      "Un officier nommé Pierre-François Bouchard reconnaît l'importance de la pierre. Le texte du haut était très cassé, celui du milieu utilisait l'écriture égyptienne maintenant appelée démotique, et le texte du bas était en grec. Les lecteurs de grec pourraient identifier un décret publié en 196 avant JC en l'honneur de Ptolémée V.",
+      "Après la capitulation française en Égypte, la pierre partit en Grande-Bretagne. Les copies ont voyagé beaucoup plus loin. Thomas Young a étudié des groupes de signes enfermés dans des cadres ovales. Un nom royal connu dans le texte grec lui permettait de comparer les sons et les signes.",
+      "Jean-François Champollion a comparé plusieurs inscriptions et fait appel à ses connaissances du copte. En 1822, il démontra que les hiéroglyphes pouvaient représenter des sons aussi bien que des idées. Les travaux se poursuivirent pendant des années, mais les textes sur les monuments égyptiens commençaient à donner des noms et des phrases."
+    ],
+    "tasks": [
+      "Classez les événements dans l’ordre.",
+      "Comparez les indices à l’appui de chaque point de vue.",
+      "Confrontez votre hypothèse à la source historique."
+    ],
+    "dialogue": "Pourquoi un nom royal était-il plus utile qu’une image isolée d’un oiseau ?",
+    "choices": [
+      {
+        "action": "Au premier plan",
+        "ending": "Un nom répété dans deux scripts a donné aux chercheurs une séquence à comparer. Une seule image peut représenter un objet, une idée ou un son."
+      },
+      {
+        "action": "Avec du recul",
+        "ending": "Un lecteur des lignes grecques pourrait également apprendre pourquoi le décret existait. Les prêtres avaient enregistré les privilèges et les obligations qui liaient leurs temples au roi."
+      }
+    ],
+    "source": "https://en.wikipedia.org/wiki/Rosetta_Stone",
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "tutankhamun",
+    "title": "La première marche du tombeau de Toutânkhamon",
+    "category": "archaeology",
+    "genre": "Archéologie",
+    "year": 1922,
+    "minutes": 25,
+    "summary": "Une marche taillée dans la roche est apparue sous d’anciennes cabanes d’ouvriers en novembre 1922. Un escalier descendait jusqu’à une porte portant le nom de Toutankhamon.",
+    "cast": "Howard Carter, Harry Burton",
+    "mechanic": "Après chaque scène, notez ce que vous savez et discutez de la suite avant de lire le dénouement.",
+    "scenes": [
+      "Howard Carter et l'équipe de fouille égyptienne avaient passé plusieurs saisons à fouiller la Vallée des Rois. Le 4 novembre, les ouvriers ont découvert la première marche. Ils dégageèrent l’escalier, protégèrent à nouveau l’entrée et attendirent l’arrivée du parrain de l’expédition, Lord Carnarvon.",
+      "Au-delà de la porte se trouvait un passage rempli de décombres. Le 26 novembre, Carter fit une petite ouverture dans une deuxième porte. À la lueur des bougies, il pouvait voir des canapés en forme d'animaux, des statues et des objets recouverts d'or. Les sceaux brisés montraient que des personnes étaient entrées dans le tombeau dans l'Antiquité.",
+      "L'équipe a photographié, numéroté et stabilisé les objets avant de les déplacer. En février 1923, la chambre funéraire fut inaugurée. Des sanctuaires imbriqués entouraient le sarcophage. Le nettoyage de la tombe a duré environ une décennie et les archives ont préservé les relations entre des milliers d'objets que les musées exposeraient plus tard séparément."
+    ],
+    "tasks": [
+      "Classez les événements dans l’ordre.",
+      "Comparez les indices à l’appui de chaque point de vue.",
+      "Confrontez votre hypothèse à la source historique."
+    ],
+    "dialogue": "Que pourrait-on perdre en emportant d’abord les objets en or ?",
+    "choices": [
+      {
+        "action": "Au premier plan",
+        "ending": "Le photographe Harry Burton a enregistré des objets sur place. Une photographie pouvait conserver la position d'une partie du char à côté des meubles, même après que les deux aient été démontés."
+      },
+      {
+        "action": "Avec du recul",
+        "ending": "Pour un restaurateur, le fil ordinaire qui maintient une décoration ensemble pourrait être plus urgent que l’or. Déplacer trop tôt un objet fragile pourrait détruire son histoire de construction."
+      }
+    ],
+    "source": "https://en.wikipedia.org/wiki/Discovery_of_the_tomb_of_Tutankhamun",
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "lascaux-cave",
+    "title": "Lascaux · Des troupeaux dans le noir",
+    "category": "archaeology",
+    "genre": "Archéologie",
+    "year": 1940,
+    "minutes": 30,
+    "summary": "Une ouverture étroite dans une colline du sud-ouest de la France a conduit quatre adolescents vers des galeries d'animaux peints. En une génération, leur découverte a dû être fermée aux visiteurs.",
+    "cast": "Marcel Ravidat",
+    "mechanic": "Après chaque scène, notez ce que vous savez et discutez de la suite avant de lire le dénouement.",
+    "scenes": [
+      "En septembre 1940, Marcel Ravidat et ses compagnons pénètrent dans une grotte près de Montignac. Dans la lumière qu'ils transportaient, des chevaux, des cerfs et d'énormes bovins sauvages émergeaient de l'obscurité. Certains animaux suivaient les courbes du rocher. D’autres ont dépassé les contours antérieurs.",
+      "Les chercheurs ont documenté les peintures et la grotte ouverte aux visiteurs en 1948. Des milliers de personnes sont entrées dans les espaces clos. Leur souffle, leur chaleur corporelle et l’éclairage installé ont modifié des conditions restées relativement stables pendant des millénaires. Des pousses vertes sont apparues sur les murs.",
+      "En 1963, les autorités françaises fermèrent la grotte au public. Les spécialistes ont travaillé pour contrôler les dégâts. En 1983, une réplique de deux sections célèbres a ouvert ses portes à proximité. Les visiteurs pouvaient à nouveau suivre les troupeaux peints tandis que les galeries d'origine restaient sous observation."
+    ],
+    "tasks": [
+      "Classez les événements dans l’ordre.",
+      "Comparez les indices à l’appui de chaque point de vue.",
+      "Confrontez votre hypothèse à la source historique."
+    ],
+    "dialogue": "Comment partager la découverte sans exposer les peintures à un autre public ?",
+    "choices": [
+      {
+        "action": "Au premier plan",
+        "ending": "Un peintre copiant les animaux devait reproduire le relief du mur ainsi que les contours. Sur une surface plane, le mouvement d'un cheval peut changer."
+      },
+      {
+        "action": "Avec du recul",
+        "ending": "Pour un scientifique surveillant la grotte d’origine, une pièce vide nécessitait encore de l’attention. La température, l’humidité et les micro-organismes ont continué à changer après la fermeture des portes."
+      }
+    ],
+    "source": "https://en.wikipedia.org/wiki/Lascaux",
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "sutton-hoo",
+    "title": "Sutton Hoo · Le navire dans le sable",
+    "category": "archaeology",
+    "genre": "Archéologie",
+    "year": 1939,
+    "minutes": 35,
+    "summary": "Une rangée de rivets rouillés a émergé d'un monticule dans le Suffolk. Le bois qui les entourait avait disparu, mais la silhouette d'un navire entier était toujours visible dans le sol.",
+    "cast": "Edith Pretty, Basil Brown",
+    "mechanic": "Après chaque scène, notez ce que vous savez et discutez de la suite avant de lire le dénouement.",
+    "scenes": [
+      "Edith Pretty a demandé à l'excavateur local Basil Brown d'enquêter sur les monticules sur ses terres à Sutton Hoo. En 1939, Brown ouvrit une tranchée dans un grand monticule. En suivant les attaches en fer, il a tracé les côtés incurvés d'un navire d'environ 27 mètres de long.",
+      "Près du centre se trouvait une chambre contenant des armes, des récipients en argent, des garnitures en or et des fragments de casque. Les archéologues ont rejoint Brown à l'approche de la guerre. Le sol acide avait consommé une grande partie de la matière organique. La position de chaque pièce survivante comptait.",
+      "Les pièces de monnaie ont permis de dater l'enterrement du début du VIIe siècle. Pretty a fait don des trouvailles au British Museum. Pendant la guerre, les objets étaient abrités sous terre à Londres. Les restaurateurs ont ensuite assemblé le casque à partir de centaines de fragments. L'identité de la personne qui y est enterrée reste incertaine."
+    ],
+    "tasks": [
+      "Classez les événements dans l’ordre.",
+      "Comparez les indices à l’appui de chaque point de vue.",
+      "Confrontez votre hypothèse à la source historique."
+    ],
+    "dialogue": "Comment enregistrer un navire qui disparaîtrait si vous le souleviez ?",
+    "choices": [
+      {
+        "action": "Au premier plan",
+        "ending": "Pour la pelleteuse, la couleur et la texture du sable marquaient les bois manquants. Enlever la terre sans dessiner chaque couche effacerait la coque."
+      },
+      {
+        "action": "Avec du recul",
+        "ending": "Pour l’historien, les objets provenant d’ateliers éloignés montraient des liens à travers l’Europe et au-delà. Ils pouvaient révéler l'étendue d'un foyer sans nommer son propriétaire."
+      }
+    ],
+    "source": "https://en.wikipedia.org/wiki/Sutton_Hoo",
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "pompeii-casts",
+    "title": "Pompéi · Empreintes dans la cendre",
+    "category": "archaeology",
+    "genre": "Archéologie",
+    "year": 1748,
+    "minutes": 40,
+    "summary": "Les fouilleurs de Pompéi ont découvert des espaces vides dans des matériaux volcaniques solides. En 1863, une équipe a utilisé du plâtre liquide pour récupérer les formes qui avaient quitté ces espaces.",
+    "cast": "Giuseppe Fiorelli",
+    "mechanic": "Après chaque scène, notez ce que vous savez et discutez de la suite avant de lire le dénouement.",
+    "scenes": [
+      "En 79 après JC, le Vésuve a enseveli des parties de la baie de Naples sous des pierres ponces et des matériaux volcaniques chauds. À Pompéi, les toits se sont effondrés sous le poids accumulé. De fines cendres se sont déposées autour des objets et des personnes et ont durci. Au fil du temps, la matière organique s’est décomposée à l’intérieur.",
+      "Les fouilles commencées en 1748 ont mis au jour des rues, des maisons et des peintures. Les ouvriers pénétraient parfois par effraction dans des cavités contenant des os. Giuseppe Fiorelli s'est rendu compte que les parois d'une cavité pouvaient conserver l'impression de vêtements et la position d'un corps même lorsque le matériau le plus doux avait disparu.",
+      "En 1863, son équipe versa du plâtre dans des cavités et attendit qu'il durcisse avant de retirer le dépôt environnant. Les moulages conservaient des plis de tissu et des détails de posture. Des chercheurs ultérieurs ont utilisé l’imagerie pour examiner ce qui restait à l’intérieur sans briser les moulages."
+    ],
+    "tasks": [
+      "Classez les événements dans l’ordre.",
+      "Comparez les indices à l’appui de chaque point de vue.",
+      "Confrontez votre hypothèse à la source historique."
+    ],
+    "dialogue": "Que peut montrer le contour d’un corps, et que ne peut-il jamais nous dire sur une personne ?",
+    "choices": [
+      {
+        "action": "Au premier plan",
+        "ending": "Un plâtre peut enregistrer la position dans laquelle le matériau s'est durci autour d'une personne. Il ne peut établir leur nom ni leurs dernières pensées."
+      },
+      {
+        "action": "Avec du recul",
+        "ending": "Un plan des rues situe chaque trouvaille par rapport aux portes, aux routes et aux abris. Ce contexte peut aider les chercheurs à étudier les déplacements dans la ville sans inventer d’histoires individuelles."
+      }
+    ],
+    "source": "https://en.wikipedia.org/wiki/Pompeii",
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "antikythera-mechanism",
+    "title": "Anticythère · Les engrenages de l’épave",
+    "category": "archaeology",
+    "genre": "Archéologie",
+    "year": 1901,
+    "minutes": 20,
+    "summary": "Parmi les statues récupérées lors d’un naufrage grec se trouvait un morceau de bronze corrodé. Une petite roue dentée a changé la question que tout le monde se posait à ce sujet.",
+    "cast": "Valerios Stais",
+    "mechanic": "Après chaque scène, notez ce que vous savez et discutez de la suite avant de lire le dénouement.",
+    "scenes": [
+      "Vers 1900, des plongeurs d'éponges ont découvert une épave au large de l'île d'Anticythère. La récupération a apporté des sculptures en marbre et en bronze à Athènes. En 1902, l'archéologue Valerios Stais remarqua un engrenage dans l'un des fragments les moins spectaculaires. Une grande partie du mécanisme est restée cachée dans des couches de corrosion.",
+      "Les chercheurs ont pu voir des inscriptions et des parties de cadrans, mais n’ont pas pu séparer les fragments en toute sécurité. Des décennies plus tard, des radiographies ont révélé des roues qui se chevauchaient. En 2005, une équipe de recherche a utilisé des scanners à rayons X haute résolution pour séparer virtuellement les couches et lire les lettres enfouies sous la surface.",
+      "Les engrenages reliaient les cycles de la Lune et du Soleil aux affichages du calendrier et aux prédictions des éclipses. Une personne faisant fonctionner le mécanisme pourrait explorer des dates bien au-delà d’une seule vie. Les pièces manquantes laissent encore place à des reconstructions concurrentes de l'écran avant."
+    ],
+    "tasks": [
+      "Classez les événements dans l’ordre.",
+      "Comparez les indices à l’appui de chaque point de vue.",
+      "Confrontez votre hypothèse à la source historique."
+    ],
+    "dialogue": "Comment testeriez-vous un arrangement d’engrenages proposé sans perturber le bronze d’origine ?",
+    "choices": [
+      {
+        "action": "Au premier plan",
+        "ending": "Compter les dents survivantes donne une contrainte sur la vitesse à laquelle deux roues connectées pourraient tourner. Une belle reconstruction peut encore échouer à ce test."
+      },
+      {
+        "action": "Avec du recul",
+        "ending": "Les inscriptions fonctionnent comme des fragments d’instructions. Une étiquette décrivant une éclipse peut relier un rapport mécanique à un événement visible dans le ciel."
+      }
+    ],
+    "source": "https://en.wikipedia.org/wiki/Antikythera_mechanism",
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "terracotta-army",
+    "title": "L’armée de terre cuite sous les champs",
+    "category": "archaeology",
+    "genre": "Archéologie",
+    "year": 1974,
+    "minutes": 25,
+    "summary": "En 1974, des agriculteurs creusant un puits près de la ville chinoise de Xi'an ont trouvé des morceaux d'argile cuite. Sous les champs se tenaient des rangs de soldats grandeur nature.",
+    "cast": "Qin Shi Huang",
+    "mechanic": "Après chaque scène, notez ce que vous savez et discutez de la suite avant de lire le dénouement.",
+    "scenes": [
+      "Les fragments provenaient de terres proches du tumulus de Qin Shi Huang, le premier empereur d’une Chine unifiée. Des morceaux de têtes et de corps côtoyaient des objets en bronze. Les autorités locales ont alerté les spécialistes et les fouilles ont mis au jour de longs couloirs séparés par des murs de terre battue.",
+      "Les toits en bois s'étaient effondrés. De nombreuses figures gisaient brisées sous le sol. Les archéologues ont trouvé de l'infanterie, des chevaux et des chars disposés en formations. Des traces de couleurs vives ont survécu sur l'argile, mais l'exposition à l'air sec pourrait faire courber et tomber la surface peinte.",
+      "Un musée a ouvert ses portes sur la première fosse en 1979. Des fouilles ultérieures ont révélé davantage de formations et de nouvelles preuves de la manière dont les ateliers fabriquaient les figurines. Les équipes passent désormais de longues périodes à stabiliser les couleurs et à faire correspondre les fragments. La chambre funéraire centrale de l’empereur reste fermée."
+    ],
+    "tasks": [
+      "Classez les événements dans l’ordre.",
+      "Comparez les indices à l’appui de chaque point de vue.",
+      "Confrontez votre hypothèse à la source historique."
+    ],
+    "dialogue": "Pourquoi une équipe de fouilles pourrait-elle décider de laisser une figure peinte partiellement enterrée ?",
+    "choices": [
+      {
+        "action": "Au premier plan",
+        "ending": "Pour le restaurateur, quelques centimètres de terre humide peuvent protéger une couche de pigment en attendant qu'un traitement soit prêt."
+      },
+      {
+        "action": "Avec du recul",
+        "ending": "Pour l'archéologue, l'espacement entre les figures révèle l'organisation d'une unité. Un seul guerrier restauré ne peut pas montrer la disposition d’une formation entière."
+      }
+    ],
+    "source": "https://en.wikipedia.org/wiki/Terracotta_Army",
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "ice-man",
+    "title": "Ötzi · Le voyageur des glaces",
+    "category": "archaeology",
+    "genre": "Archéologie",
+    "year": 1991,
+    "minutes": 30,
+    "summary": "Deux randonneurs ont trouvé un corps émergeant de la glace dans les Alpes en 1991. Une hache près du corps suggérait que le voyageur était mort des milliers d'années plus tôt.",
+    "cast": "Ötzi, Erika Simon, Helmut Simon",
+    "mechanic": "Après chaque scène, notez ce que vous savez et discutez de la suite avant de lire le dénouement.",
+    "scenes": [
+      "Le 19 septembre, Erika et Helmut Simon marchaient près de la frontière entre l'Autriche et l'Italie. Ils ont vu une partie d’un corps humain dans la glace fondante. Les sauveteurs ont d'abord traité la découverte comme un accident récent. Récupérer les restes du sol gelé s'est avéré difficile.",
+      "Une hache en cuivre, des vêtements fabriqués à partir de peaux d'animaux et d'autres équipements ont attiré l'attention des archéologues. La datation au radiocarbone situe l’homme il y a plus de cinq mille ans. Une enquête a montré que le site se trouvait juste à l'intérieur de l'Italie. Les restes ont ensuite été transportés à Bolzano.",
+      "En 2001, un examen a révélé une pointe de flèche dans l'épaule gauche. D'autres analyses ont montré des dommages à un vaisseau sanguin majeur. Cette découverte a modifié les explications sur la mort de l’homme, même si aucune preuve survivante n’identifie la personne qui lui a tiré dessus. Le musée conserve le corps dans une chambre réfrigérée."
+    ],
+    "tasks": [
+      "Classez les événements dans l’ordre.",
+      "Comparez les indices à l’appui de chaque point de vue.",
+      "Confrontez votre hypothèse à la source historique."
+    ],
+    "dialogue": "Quelle conclusion a changé lorsque la pointe de flèche est apparue sur le scan ?",
+    "choices": [
+      {
+        "action": "Au premier plan",
+        "ending": "L'équipement raconte une histoire de voyage en terrain difficile. Des chaussures, un arc et des outils montrent la préparation, mais n'expliquent pas comment le voyage s'est terminé."
+      },
+      {
+        "action": "Avec du recul",
+        "ending": "Les preuves médicales soutiennent une blessure violente. Il ne peut pas établir de mobile et laisse les événements précédant immédiatement la fusillade ouverts à l'interprétation."
+      }
+    ],
+    "source": "https://en.wikipedia.org/wiki/%C3%96tzi",
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "richard-iii",
+    "title": "Richard III · Le roi sous le parking",
+    "category": "archaeology",
+    "genre": "Archéologie",
+    "year": 2012,
+    "minutes": 35,
+    "summary": "La recherche d'une église perdue a commencé dans un parking de Leicester. La première tranchée a révélé des restes humains à proximité de l'endroit où un roi aurait pu être enterré.",
+    "cast": "Richard III, Philippa Langley",
+    "mechanic": "Après chaque scène, notez ce que vous savez et discutez de la suite avant de lire le dénouement.",
+    "scenes": [
+      "Richard III mourut à la bataille de Bosworth en 1485. Son corps fut enterré dans l'église des Frères Gris, un bâtiment démantelé plus tard. Au fil des siècles, le plan des rues a changé. Les chercheurs ont comparé d'anciennes cartes et les limites de propriété pour localiser le couvent sous le Leicester moderne.",
+      "En août 2012, une équipe de l'Université de Leicester a commencé à creuser. Un squelette gisait dans une tombe dans la zone identifiée comme étant le chœur. La colonne vertébrale est courbée d'un côté. Les blessures au crâne étaient compatibles avec une mort violente, mais ces détails ne pouvaient à eux seuls établir un nom.",
+      "Les chercheurs ont comparé l'archéologie, la date des ossements, les récits historiques et les preuves génétiques provenant de parents vivants. En février 2013, l'université a annoncé l'identification de Richard III. En mars 2015, ses restes ont été inhumés dans la cathédrale de Leicester."
+    ],
+    "tasks": [
+      "Classez les événements dans l’ordre.",
+      "Comparez les indices à l’appui de chaque point de vue.",
+      "Confrontez votre hypothèse à la source historique."
+    ],
+    "dialogue": "Quelle preuve aurait encore de l’importance si le squelette avait été retrouvé à l’extérieur de l’église ?",
+    "choices": [
+      {
+        "action": "Au premier plan",
+        "ending": "La position de la tombe correspondait à un récit d’inhumation dans le chœur. L'établissement du plan du bâtiment était donc aussi important que l'étude de la charpente."
+      },
+      {
+        "action": "Avec du recul",
+        "ending": "Pour les historiens retraçant les lignées familiales, une séquence documentée de parents reliait l'enterrement médiéval aux personnes vivantes. Ces preuves ont été renforcées par les découvertes archéologiques indépendantes."
+      }
+    ],
+    "source": "https://en.wikipedia.org/wiki/Exhumation_and_reburial_of_Richard_III_of_England",
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "mary-rose",
+    "title": "Mary Rose · Quatre siècles sous l’eau",
+    "category": "archaeology",
+    "genre": "Archéologie",
+    "year": 1982,
+    "minutes": 40,
+    "summary": "Le navire de guerre anglais Mary Rose a coulé en vue de la côte en 1545. Lorsque la coque sort enfin de l'eau en 1982, son voyage le plus délicat vient de commencer.",
+    "cast": "Mary Rose · Portsmouth",
+    "mechanic": "Après chaque scène, notez ce que vous savez et discutez de la suite avant de lire le dénouement.",
+    "scenes": [
+      "Lors d'un affrontement avec une flotte française dans le Solent, le Mary Rose s'est incliné et l'eau est entrée par les sabords ouverts. La plupart des membres de l'équipage sont morts. Un côté du navire s'est enlisé dans la boue qui protégeait le bois et les objets du quotidien des organismes marins destructeurs.",
+      "Les chercheurs ont retrouvé l'épave au XXe siècle. Les plongeurs ont cartographié des milliers d'objets, des arcs aux peignes personnels. Le levage de la coque survivante nécessitait un cadre et un berceau façonnés pour supporter le bois mouillé qui ne pouvait plus supporter son propre poids.",
+      "Le 11 octobre 1982, une grue flottante souleva la coque. À terre, le bois était maintenu humide puis traité pendant des années avec une substance stabilisante avant un séchage contrôlé. Un musée de Portsmouth a réuni le côté survivant du navire avec des objets récupérés sur ses ponts."
+    ],
+    "tasks": [
+      "Classez les événements dans l’ordre.",
+      "Comparez les indices à l’appui de chaque point de vue.",
+      "Confrontez votre hypothèse à la source historique."
+    ],
+    "dialogue": "Pourquoi l’air frais constituait-il un nouveau danger pour un navire qui avait survécu des siècles sous l’eau ?",
+    "choices": [
+      {
+        "action": "Au premier plan",
+        "ending": "Pour l’équipe de levage, le moment où la coque quittait la mer était critique. L'eau avait supporté une partie de son poids jusqu'à ce que le berceau prenne le relais."
+      },
+      {
+        "action": "Avec du recul",
+        "ending": "Pour les visiteurs du musée, un peigne ou une chaussure en cuir peuvent mettre en valeur un marin individuel. L'enregistrement du pont où il se trouvait donnait à cet objet ordinaire une place dans le navire."
+      }
+    ],
+    "source": "https://en.wikipedia.org/wiki/Mary_Rose",
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "berlin-wall",
+    "title": "La nuit de la chute du mur de Berlin",
+    "category": "history",
+    "genre": "Histoire",
+    "year": 1989,
+    "minutes": 20,
+    "summary": "Lors d'une conférence de presse le 9 novembre 1989, une question de timing a changé le cours d'une soirée. À minuit, les Berlinois traversaient à pied une frontière qui divisait leur ville depuis 28 ans.",
+    "cast": "Günter Schabowski, Harald Jäger",
+    "mechanic": "Après chaque scène, notez ce que vous savez et discutez de la suite avant de lire le dénouement.",
+    "scenes": [
+      "Depuis des semaines, les Allemands de l'Est partaient par les pays voisins. Les manifestants remplissaient les rues de Leipzig et d’autres villes. Les responsables ont préparé de nouvelles règles qui autoriseraient les demandes de voyages privés. Les gardes-frontières avaient besoin d'instructions avant qu'une nouvelle procédure puisse fonctionner.",
+      "A Berlin-Est, un porte-parole nommé Günter Schabowski a lu ses journaux à la télévision. Lorsqu'on lui a demandé quand les règles s'appliquaient, il a indiqué qu'elles prenaient effet immédiatement. Les émissions diffusent la nouvelle. Au poste de contrôle de la Bornholmer Strasse, les gens arrivaient dans l'espoir de traverser tandis que les gardes attendaient des ordres clairs.",
+      "La foule ne cessait de croître. Tard dans la soirée, les gardes ont ouvert le passage sans les contrôles habituels. D'autres points de contrôle ont suivi. Les gens ont rencontré des proches, ont marché dans des rues inconnues et sont rentrés chez eux avant le matin. La réunification officielle de l'Allemagne a eu lieu près de onze mois plus tard, le 3 octobre 1990."
+    ],
+    "tasks": [
+      "Classez les événements dans l’ordre.",
+      "Comparez les indices à l’appui de chaque point de vue.",
+      "Confrontez votre hypothèse à la source historique."
+    ],
+    "dialogue": "Comment une même annonce pourrait-elle engendrer deux attentes différentes au point de contrôle ?",
+    "choices": [
+      {
+        "action": "Au premier plan",
+        "ending": "Pour un téléspectateur à la maison, le timing donné à la télévision était une raison pour enfiler un manteau et marcher jusqu'à la frontière ce soir-là."
+      },
+      {
+        "action": "Avec du recul",
+        "ending": "Un gardien à la barrière avait encore les anciennes instructions. La distance entre l'annonce télévisée et les ordres arrivant au point de contrôle est devenue visible dans la file d'attente qui s'allongeait."
+      }
+    ],
+    "source": "https://en.wikipedia.org/wiki/Fall_of_the_Berlin_Wall",
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "salt-march",
+    "title": "La marche du sel vers Dandi",
+    "category": "history",
+    "genre": "Histoire",
+    "year": 1930,
+    "minutes": 25,
+    "summary": "En mars 1930, un groupe quitta un ashram dans l’ouest de l’Inde pour récupérer une substance laissée par la mer sur le rivage. Le droit britannique faisait de cet acte ordinaire un défi à la domination coloniale.",
+    "cast": "Mohandas Gandhi",
+    "mechanic": "Après chaque scène, notez ce que vous savez et discutez de la suite avant de lire le dénouement.",
+    "scenes": [
+      "Le gouvernement colonial contrôlait la production et la vente du sel. Tout le monde en avait besoin, y compris les familles qui n’avaient presque pas d’argent. Mohandas Gandhi a choisi les lois sur le sel comme point central d'une campagne de désobéissance civile. Le 12 mars, il part de Sabarmati avec 78 compagnons.",
+      "Les marcheurs ont traversé les villages du Gujarat. Les réunions organisées tout au long du parcours ont donné aux gens le temps de discuter de la taxe et de décider s'ils souhaitaient ou non se joindre à la campagne. Les journalistes ont suivi le cortège. Après plus de trois semaines de route, les marcheurs ont atteint le village côtier de Dandi.",
+      "Le 6 avril, Gandhi ramassa du sel sur le rivage, au mépris de la loi. Ailleurs, des gens ont commencé à fabriquer ou à collecter du sel. Des arrestations massives ont suivi, notamment celle de Gandhi en mai. La taxe a survécu à la marche, mais un mouvement qui avait commencé sur une route pouvait désormais se répéter le long d’un littoral."
+    ],
+    "tasks": [
+      "Classez les événements dans l’ordre.",
+      "Comparez les indices à l’appui de chaque point de vue.",
+      "Confrontez votre hypothèse à la source historique."
+    ],
+    "dialogue": "Pourquoi le choix du sel a-t-il permis à des personnes éloignées de Dandi d'y participer ?",
+    "choices": [
+      {
+        "action": "Au premier plan",
+        "ending": "Pour un ménage achetant du sel, la loi apparaissait dans le prix d'un produit de première nécessité. La marche liait une dépense intérieure à l'autorité du gouvernement colonial."
+      },
+      {
+        "action": "Avec du recul",
+        "ending": "Pour un journaliste, la longue marche offrait de nombreuses occasions d’expliquer ce qui allait se passer. La poignée de sel à la fin nécessitait très peu d’explications."
+      }
+    ],
+    "source": "https://en.wikipedia.org/wiki/Salt_March",
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "montgomery-boycott",
+    "title": "Montgomery · 381 jours sans bus",
+    "category": "history",
+    "genre": "Histoire",
+    "year": 1955,
+    "minutes": 30,
+    "summary": "En décembre 1955, des milliers de personnes à Montgomery, en Alabama, durent répondre à une question pratique. Comment pourraient-ils se rendre au travail lundi sans prendre le bus ?",
+    "cast": "Rosa Parks, Jo Ann Robinson, Claudette Colvin",
+    "mechanic": "Après chaque scène, notez ce que vous savez et discutez de la suite avant de lire le dénouement.",
+    "scenes": [
+      "Le 1er décembre, la police a arrêté Rosa Parks après qu'elle ait refusé de céder son siège d'autobus à un passager blanc. Des organisateurs locaux, dont Jo Ann Robinson et le Conseil politique des femmes, ont imprimé et distribué des avis appelant à un boycott d'une journée à la date de son procès.",
+      "Le 5 décembre, les bus circulaient avec de nombreux sièges vides. Lors d'une réunion de masse, la communauté a choisi de poursuivre la protestation. Les chauffeurs organisaient des covoiturages. Les églises sont devenues des points de rencontre. Certaines personnes parcouraient de longues distances. Parallèlement à cet effort quotidien, un autre procès fédéral a contesté la ségrégation dans les bus.",
+      "En 1956, un tribunal fédéral s'est prononcé contre la ségrégation dans l'affaire Browder contre Gayle. La Cour suprême a confirmé la décision. Après que l'ordre soit parvenu à Montgomery en décembre, les organisateurs ont mis fin au boycott. Le 21 décembre, des passagers noirs sont montés à bord des bus intégrés après 381 jours de protestation."
+    ],
+    "tasks": [
+      "Classez les événements dans l’ordre.",
+      "Comparez les indices à l’appui de chaque point de vue.",
+      "Confrontez votre hypothèse à la source historique."
+    ],
+    "dialogue": "Que serait devenu le boycott si les covoiturages avaient cessé après la première semaine ?",
+    "choices": [
+      {
+        "action": "Au premier plan",
+        "ending": "Pour les travailleurs, un point de retrait fiable pourrait décider s’ils ont conservé leur emploi. Organiser les transports rendait chaque matin possible une décision politique."
+      },
+      {
+        "action": "Avec du recul",
+        "ending": "Le procès s'est appuyé sur les expériences de plusieurs femmes, dont Claudette Colvin. Leur témoignage a contesté la loi tandis que le boycott a maintenu l'attention du public sur les bus."
+      }
+    ],
+    "source": "https://en.wikipedia.org/wiki/Montgomery_bus_boycott",
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "new-zealand-vote",
+    "title": "Nouvelle-Zélande · Une pétition pour le droit de vote",
+    "category": "history",
+    "genre": "Histoire",
+    "year": 1893,
+    "minutes": 35,
+    "summary": "En 1893, une pétition de plusieurs centaines de mètres de long arriva au Parlement néo-zélandais. Ses pages avaient voyagé bien plus loin que ne le suggérait le dernier rouleau de papier.",
+    "cast": "Kate Sheppard",
+    "mechanic": "Après chaque scène, notez ce que vous savez et discutez de la suite avant de lire le dénouement.",
+    "scenes": [
+      "Les femmes faisant campagne pour le vote avaient déjà envoyé de grandes pétitions au Parlement en 1891 et 1892. Les projets de loi étaient sur le point d'être adoptés. Kate Sheppard et d'autres organisateurs ont demandé à des volontaires de recueillir à nouveau des signatures, se déplaçant entre les foyers et les réunions publiques à travers le pays.",
+      "Draps revenus de nombreuses villes. Les organisateurs les ont collés ensemble. La plus grande pétition portait près de 26 000 signatures et a été présentée à la Chambre des représentants en juillet. Le projet de loi électorale devait encore survivre à un vote serré au Conseil législatif.",
+      "En septembre, le conseil a adopté le projet de loi par 20 voix contre 18. Le 19 septembre, le gouverneur l'a signé. Les femmes se sont précipitées pour s'inscrire avant les élections de novembre. Pour la première fois dans un pays autonome, les femmes pouvaient voter aux élections parlementaires nationales. Le droit de se présenter au Parlement est acquis en 1919."
+    ],
+    "tasks": [
+      "Classez les événements dans l’ordre.",
+      "Comparez les indices à l’appui de chaque point de vue.",
+      "Confrontez votre hypothèse à la source historique."
+    ],
+    "dialogue": "Pourquoi l’enregistrement est-il devenu urgent dès que la loi a changé ?",
+    "choices": [
+      {
+        "action": "Au premier plan",
+        "ending": "Un organisateur local qui savait quelles rues avaient fourni des signatures pourrait utiliser le même réseau pour indiquer aux nouveaux électeurs où s'inscrire."
+      },
+      {
+        "action": "Avec du recul",
+        "ending": "Le vote parlementaire s'est retourné contre une poignée de législateurs. La pétition a rendu visible son soutien, mais ses milliers de noms ne pouvaient pas eux-mêmes être comptés comme des votes à la Chambre."
+      }
+    ],
+    "source": "https://en.wikipedia.org/wiki/Women's_suffrage_in_New_Zealand",
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "haitian-revolution",
+    "title": "Haïti en marche vers l’indépendance",
+    "category": "history",
+    "genre": "Histoire",
+    "year": 1804,
+    "minutes": 40,
+    "summary": "En août 1791, les travailleurs esclaves se soulevèrent contre le système de plantation dans la colonie française de Saint-Domingue. Treize ans plus tard, le territoire a déclaré son indépendance sous le nom d'Haïti.",
+    "cast": "Toussaint Louverture, Jean-Jacques Dessalines",
+    "mechanic": "Après chaque scène, notez ce que vous savez et discutez de la suite avant de lire le dénouement.",
+    "scenes": [
+      "Les plantations de sucre et de café avaient rendu la colonie extrêmement rentable pour les commerçants et les propriétaires fonciers. Le travail provenait d'esclaves soumis à des conditions brutales. La nouvelle de la révolution en France a atteint une société déjà divisée sur la liberté et les droits politiques. Le soulèvement s'est étendu à toute la plaine du nord.",
+      "La France a aboli l'esclavage dans ses colonies en 1794. Toussaint Louverture est devenu l'un des principaux commandants et gouverneurs. En 1802, Napoléon envoya une grande expédition pour restaurer le contrôle français. Les forces françaises capturèrent Louverture et le déportèrent. La restauration de l’esclavage ailleurs dans les Caraïbes a mis en évidence le danger d’un nouvel esclavage.",
+      "Jean-Jacques Dessalines et d'autres commandants ont poursuivi le combat. La maladie affaiblit l'expédition française. En novembre 1803, les forces haïtiennes remportèrent la bataille de Vertières. Le 1er janvier 1804, l'indépendance est proclamée aux Gonaïves. Louverture était mort dans une prison française des mois auparavant."
+    ],
+    "tasks": [
+      "Classez les événements dans l’ordre.",
+      "Comparez les indices à l’appui de chaque point de vue.",
+      "Confrontez votre hypothèse à la source historique."
+    ],
+    "dialogue": "Pourquoi un décret antérieur abolissant l’esclavage n’a-t-il pas réussi à régler la question de l’indépendance ?",
+    "choices": [
+      {
+        "action": "Au premier plan",
+        "ending": "Pour ceux qui avaient travaillé dans les plantations, la liberté dépendait de la capacité d'un gouvernement lointain à revenir sur son propre décret et à faire appliquer ce renversement."
+      },
+      {
+        "action": "Avec du recul",
+        "ending": "Pour le nouvel État, la victoire militaire laissait entrevoir une autre lutte. D’autres gouvernements ont mis du temps à reconnaître une république créée par des gens qui avaient renversé l’esclavage."
+      }
+    ],
+    "source": "https://en.wikipedia.org/wiki/Haitian_Revolution",
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "first-assembly",
+    "title": "La première Assemblée à Ankara",
+    "category": "history",
+    "genre": "Histoire",
+    "year": 1920,
+    "minutes": 20,
+    "summary": "Au printemps 1920, un bâtiment inachevé à Ankara devint le lieu de réunion d'une nouvelle assemblée. Les délégués arrivaient de provinces séparées par la guerre et l'occupation.",
+    "cast": "Mustafa Kemal, Şerif Bey",
+    "mechanic": "Après chaque scène, notez ce que vous savez et discutez de la suite avant de lire le dénouement.",
+    "scenes": [
+      "Le dernier parlement ottoman s'est réuni à Istanbul au début de 1920. Les forces alliées ont occupé des points clés de la ville le 16 mars et arrêté des députés. Le Parlement ne pouvait plus y poursuivre ses travaux. Mustafa Kemal a appelé à l'élection d'une assemblée dotée de pouvoirs extraordinaires à Ankara.",
+      "Les représentants nouvellement élus et les membres de l'ancien parlement se sont rendus à l'intérieur du pays. Un bâtiment initialement destiné à une organisation politique a été préparé pour les sessions. Le vendredi 23 avril, après la prière à la mosquée Hacı Bayram, les délégués se sont réunis pour l'ouverture. Şerif Bey présidait en tant que membre le plus âgé.",
+      "Le lendemain, l'assemblée a élu Mustafa Kemal comme président. Il organisa un conseil exécutif et dirigea la lutte nationale. En janvier 1921, une nouvelle constitution confère la souveraineté à la nation. La date de la première réunion est devenue un jour férié en Turquie."
+    ],
+    "tasks": [
+      "Classez les événements dans l’ordre.",
+      "Comparez les indices à l’appui de chaque point de vue.",
+      "Confrontez votre hypothèse à la source historique."
+    ],
+    "dialogue": "Pourquoi l’arrivée de députés d’Istanbul a-t-elle eu une incidence sur les nouvelles élections ?",
+    "choices": [
+      {
+        "action": "Au premier plan",
+        "ending": "Pour un député quittant Istanbul, cette décision préservait un lieu de délibération lorsque l'ancienne chambre ne pouvait plus se réunir librement."
+      },
+      {
+        "action": "Avec du recul",
+        "ending": "Pour les électeurs des provinces, les nouvelles élections ont fourni une autre base de représentation. Les deux groupes siégeaient dans la même petite chambre lorsque les décisions concernant le gouvernement ont commencé."
+      }
+    ],
+    "source": "https://en.wikipedia.org/wiki/Grand_National_Assembly_of_Turkey",
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "south-africa-election",
+    "title": "L’Afrique du Sud vote en 1994",
+    "category": "history",
+    "genre": "Histoire",
+    "year": 1994,
+    "minutes": 25,
+    "summary": "En avril 1994, des files d'attente se sont formées devant les écoles et les salles communautaires dans toute l'Afrique du Sud. Des millions de citoyens étaient sur le point de voter pour la première fois lors d’élections nationales.",
+    "cast": "Nelson Mandela",
+    "mechanic": "Après chaque scène, notez ce que vous savez et discutez de la suite avant de lire le dénouement.",
+    "scenes": [
+      "Pendant des décennies, les lois de l’apartheid ont exclu la majorité noire du pouvoir politique national. Des négociations ont suivi la libération de Nelson Mandela en 1990. Une constitution provisoire a créé un cadre pour des élections auxquelles les adultes de tous les groupes raciaux pouvaient participer.",
+      "La violence a menacé la transition. Le Parti de la liberté Inkatha a accepté de participer peu avant le début du vote. Les bulletins de vote ayant déjà été imprimés, les responsables ont apposé le nom du parti avec des autocollants. Certains bureaux de vote ont été confrontés à des pénuries et à de longs retards alors que les électeurs arrivaient en nombre, ce qui mettait à l'épreuve les nouvelles dispositions.",
+      "Le Congrès national africain a remporté 252 des 400 sièges de l'Assemblée nationale. Le 9 mai, l'assemblée a élu Mandela président. Le lendemain, il prend ses fonctions à Pretoria à la tête d'un gouvernement d'union nationale. Le scrutin ordinaire faisait désormais partie d’un transfert constitutionnel du pouvoir."
+    ],
+    "tasks": [
+      "Classez les événements dans l’ordre.",
+      "Comparez les indices à l’appui de chaque point de vue.",
+      "Confrontez votre hypothèse à la source historique."
+    ],
+    "dialogue": "Pourquoi un petit autocollant sur un bulletin de vote appartient-il à l’histoire de cette élection ?",
+    "choices": [
+      {
+        "action": "Au premier plan",
+        "ending": "Pour un responsable du scrutin, l’accord tardif devait devenir une option visible à chaque scrutin. Un compromis politique dépendait de l'impression et de la distribution."
+      },
+      {
+        "action": "Avec du recul",
+        "ending": "Les électeurs ont choisi les partis pour une législature. Les membres de cette législature ont ensuite élu le président. La file d'attente devant le bureau de vote a déclenché un processus qui s'est terminé au Parlement."
+      }
+    ],
+    "source": "https://en.wikipedia.org/wiki/1994_South_African_general_election",
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "panama-canal",
+    "title": "Canal de Panama · Élever un navire",
+    "category": "history",
+    "genre": "Histoire",
+    "year": 1914,
+    "minutes": 30,
+    "summary": "Un navire traversant le Panama en 1914 est monté au-dessus du niveau de la mer avant d'atteindre l'autre océan. Le tracé dépendait d'une rivière qui avait inondé à plusieurs reprises les chantiers de construction.",
+    "cast": "Gatun · Ancon",
+    "mechanic": "Après chaque scène, notez ce que vous savez et discutez de la suite avant de lire le dénouement.",
+    "scenes": [
+      "Un effort français visant à creuser un canal à travers l'isthme a commencé au XIXe siècle. Les maladies, les glissements de terrain et l’effondrement financier ont mis à mal le projet. Les États-Unis ont repris la construction en 1904. Les travailleurs venaient de nombreux endroits, notamment des Caraïbes, et étaient confrontés à des salaires et à des logements inégaux.",
+      "La nouvelle conception utilisait des écluses et un barrage sur la rivière Chagres. Le lac Gatun qui en résulterait transporterait des navires sur une grande partie de la route. À la frontière continentale, des pelles à vapeur remplissaient les wagons. Les glissements de terrain rejetaient parfois d'énormes quantités de terre dans la tranchée.",
+      "Le 15 août 1914, le bateau à vapeur Ancon effectua le transit officiel d'ouverture. Les écluses élevaient les navires d'environ 26 mètres jusqu'au lac et les abaissaient de l'autre côté. L'itinéraire raccourcissait les voyages entre l'Atlantique et le Pacifique. Le Panama a pris le contrôle total du canal fin 1999."
+    ],
+    "tasks": [
+      "Classez les événements dans l’ordre.",
+      "Comparez les indices à l’appui de chaque point de vue.",
+      "Confrontez votre hypothèse à la source historique."
+    ],
+    "dialogue": "Pourquoi les concepteurs ont-ils délibérément inondé une grande partie du parcours ?",
+    "choices": [
+      {
+        "action": "Au premier plan",
+        "ending": "Un navire traversant le lac a voyagé au-dessus du sol, ce qui aurait autrement nécessité des excavations plus profondes. L'eau est devenue une partie de la route entre les océans."
+      },
+      {
+        "action": "Avec du recul",
+        "ending": "Pour les communautés de la vallée, la même montée des eaux a recouvert les colonies et les terres agricoles. Une carte du canal terminé cache les endroits où les gens devaient quitter."
+      }
+    ],
+    "source": "https://en.wikipedia.org/wiki/Panama_Canal",
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "transcontinental-railroad",
+    "title": "Utah · La jonction des deux voies",
+    "category": "history",
+    "genre": "Histoire",
+    "year": 1869,
+    "minutes": 35,
+    "summary": "En mai 1869, deux équipes de construction ferroviaire se réunirent dans l'Utah. Une pointe de cérémonie est devenue célèbre, mais le train suivant nécessitait du fer ordinaire et des années de travail.",
+    "cast": "Central Pacific, Union Pacific",
+    "mechanic": "Après chaque scène, notez ce que vous savez et discutez de la suite avant de lire le dénouement.",
+    "scenes": [
+      "Pendant la guerre civile américaine, le Congrès a autorisé un chemin de fer pour relier la côte du Pacifique au réseau existant à l'est. Le Pacifique central s'est construit vers l'est à partir de Sacramento. L'Union Pacific a poussé vers l'ouest à partir du fleuve Missouri. Le gouvernement a offert des prêts et des terrains le long de la route.",
+      "Des ouvriers chinois ont creusé des tunnels dans la Sierra Nevada dans des conditions hivernales rigoureuses. Dans les plaines, les équipes ont tracé des traces à travers les terres autochtones, perturbant ainsi les communautés et les terrains de chasse. À mesure que les deux sociétés se rapprochaient, elles échelonnaient parfois des itinéraires parallèles tout en rivalisant pour le kilométrage.",
+      "Le 10 mai, les lignes se sont rencontrées au Promontory Summit. Les opérateurs télégraphiques ont diffusé la nouvelle de la cérémonie à travers le pays. Les précieux crampons de cérémonie ont été retirés et du matériel ordinaire a sécurisé la piste. Des voyages qui prenaient autrefois des mois pouvaient prendre des jours, même si les passagers devaient toujours effectuer des correspondances."
+    ],
+    "tasks": [
+      "Classez les événements dans l’ordre.",
+      "Comparez les indices à l’appui de chaque point de vue.",
+      "Confrontez votre hypothèse à la source historique."
+    ],
+    "dialogue": "Que laisserait hors du cadre une photographie de la cérémonie ?",
+    "choices": [
+      {
+        "action": "Au premier plan",
+        "ending": "Un voyageur achetant un billet a vu le nouvel horaire. Derrière le trajet le plus court se trouvaient des tunnels, des ponts et des lignes d'approvisionnement construits par des ouvriers rarement cités lors des célébrations."
+      },
+      {
+        "action": "Avec du recul",
+        "ending": "Pour les nations autochtones, le chemin de fer a amené les colons et les forces militaires plus profondément dans leurs territoires. La même ligne qui reliait des villes lointaines divisait les paysages existants."
+      }
+    ],
+    "source": "https://en.wikipedia.org/wiki/First_transcontinental_railroad",
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "wright-flight",
+    "title": "Les frères Wright · 12 secondes en vol",
+    "category": "history",
+    "genre": "Histoire",
+    "year": 1903,
+    "minutes": 40,
+    "summary": "Par un matin venteux de décembre 1903, une caméra se tenait à côté d'un rail de lancement en bois en Caroline du Nord. Le premier vol enregistré a duré douze secondes.",
+    "cast": "Orville Wright, Wilbur Wright, John Daniels",
+    "mechanic": "Après chaque scène, notez ce que vous savez et discutez de la suite avant de lire le dénouement.",
+    "scenes": [
+      "Wilbur et Orville Wright avaient passé des années à tester des planeurs. Lorsque les chiffres publiés ne parvenaient pas à prédire la portance que produiraient leurs ailes, ils ont construit une soufflerie dans leur atelier de vélos à Dayton. Ils ont utilisé les mesures pour affiner les ailes et les hélices.",
+      "Près de Kitty Hawk, les frères ont assemblé un avion propulsé. Une première tentative, le 14 décembre, s'est terminée presque immédiatement et a endommagé la machine. Après réparation, Orville gisait sur l'aile inférieure le 17 décembre. John Daniels, membre de l'équipe de sauvetage locale, se tenait prêt devant la caméra.",
+      "L'appareil a quitté le rail et a parcouru 120 pieds lors du premier vol. Les frères se relayèrent. Lors du quatrième vol, Wilbur est resté en l'air pendant 59 secondes. Une rafale a ensuite renversé l'avion et l'a endommagé au point de ne plus pouvoir être utilisé cette saison-là. La photographie a survécu."
+    ],
+    "tasks": [
+      "Classez les événements dans l’ordre.",
+      "Comparez les indices à l’appui de chaque point de vue.",
+      "Confrontez votre hypothèse à la source historique."
+    ],
+    "dialogue": "Pourquoi les frères ont-ils effectué trois vols supplémentaires après la prise de la première photo ?",
+    "choices": [
+      {
+        "action": "Au premier plan",
+        "ending": "La photographie montre l'avion dégagé du rail et Wilbur à côté. Une seule image ne peut pas révéler combien de temps le pilote l’a maintenu en l’air."
+      },
+      {
+        "action": "Avec du recul",
+        "ending": "Les traces écrites des vols successifs montrent que la distance augmente. À la quatrième tentative, les frères avaient des preuves beaucoup plus solides de leur contrôle durable."
+      }
+    ],
+    "source": "https://en.wikipedia.org/wiki/Wright_Flyer",
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "four-minute-mile",
+    "title": "Le mile en moins de quatre minutes",
+    "category": "sports",
+    "genre": "Sport",
+    "year": 1954,
+    "minutes": 20,
+    "summary": "Le 6 mai 1954, le vent soufflant sur une piste de course d'Oxford faillit retarder une tentative sur le mile de quatre minutes. Deux coureurs donneraient le rythme à un troisième.",
+    "cast": "Roger Bannister, Chris Brasher, Chris Chataway",
+    "mechanic": "Après chaque scène, notez ce que vous savez et discutez de la suite avant de lire le dénouement.",
+    "scenes": [
+      "Roger Bannister a combiné une formation médicale avec des séances courtes et intenses sur piste. Un mile en moins de quatre minutes nécessitait quatre tours d'une moyenne d'un peu moins d'une minute chacun sur l'ancienne piste d'un quart de mile. Courir le premier tour trop vite pourrait ruiner le dernier.",
+      "Lors du meeting d'Iffley Road, Chris Brasher a mené les deux premiers tours. Chris Chataway est alors allé de l'avant. Bannister le suivit jusqu'à l'approche du dernier virage, dépassa son ami et se dirigea vers la ligne. Il s'effondra dans les bras après avoir fini.",
+      "L'annonceur commença à lire l'heure. Dès que la foule entendit le mot trois, le reste se perdit dans le bruit. Le résultat officiel était de 3 minutes et 59,4 secondes. À peine 46 jours plus tard, John Landy courait plus vite en Finlande. Le record avait duré moins de sept semaines."
+    ],
+    "tasks": [
+      "Classez les événements dans l’ordre.",
+      "Comparez les indices à l’appui de chaque point de vue.",
+      "Confrontez votre hypothèse à la source historique."
+    ],
+    "dialogue": "Pourquoi deux athlètes accepteraient-ils de mener une course qu’ils ne s’attendaient pas à gagner ?",
+    "choices": [
+      {
+        "action": "Au premier plan",
+        "ending": "Les meneurs ont donné à Bannister une référence émouvante. Il pouvait suivre un coureur plutôt que d'estimer constamment les secondes qui s'écoulaient sur chaque tronçon."
+      },
+      {
+        "action": "Avec du recul",
+        "ending": "Pour les officiels, la réaction de la foule n’a pas pu décider du résultat. Les fractions de seconde enregistrées ont fait la différence entre une performance historique et un autre quasi-accident."
+      }
+    ],
+    "source": "https://en.wikipedia.org/wiki/Four-minute_mile",
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "jesse-owens",
+    "title": "Jesse Owens · Quatre médailles d’or à Berlin",
+    "category": "sports",
+    "genre": "Sport",
+    "year": 1936,
+    "minutes": 25,
+    "summary": "À Berlin, en 1936, Jesse Owens arriva au saut en longueur avec un titre olympique déjà remporté. Il quitterait les Jeux avec quatre.",
+    "cast": "Jesse Owens, Luz Long",
+    "mechanic": "Après chaque scène, notez ce que vous savez et discutez de la suite avant de lire le dénouement.",
+    "scenes": [
+      "Le gouvernement allemand voulait que les Jeux olympiques mettent en valeur les affirmations nazies de supériorité raciale. Owens, un athlète noir des États-Unis, a remporté le 100 mètres le 3 août. Le lendemain, il dut partager son attention entre le sprint et le saut en longueur.",
+      "Le sauteur allemand Luz Long a égalé l'une de ses distances en finale. Owens a répondu avec des sauts plus longs et a terminé à 8,06 mètres. Longtemps a pris l'argent et l'a félicité. Leur échange public est devenu l’une des images durables de la compétition.",
+      "Owens a remporté le 200 mètres le 5 août. Quatre jours plus tard, il courait la première étape du relais sprint américain. L'équipe a établi un record du monde. De retour aux États-Unis, il était toujours confronté à la ségrégation raciale, alors même que les foules célébraient ses victoires."
+    ],
+    "tasks": [
+      "Classez les événements dans l’ordre.",
+      "Comparez les indices à l’appui de chaque point de vue.",
+      "Confrontez votre hypothèse à la source historique."
+    ],
+    "dialogue": "Que peut nous dire la feuille de résultats sur Berlin et que laisse-t-elle de côté ?",
+    "choices": [
+      {
+        "action": "Au premier plan",
+        "ending": "Dans le stade, les distances et les temps rendaient les victoires visibles à tous. Le saut en longueur a également rapproché deux concurrents dans un moment de reconnaissance mutuelle."
+      },
+      {
+        "action": "Avec du recul",
+        "ending": "À domicile, quatre médailles ne garantissaient pas l’égalité de traitement. L'accueil offert à un champion pourrait coexister avec des restrictions sur l'endroit où il pourrait manger ou séjourner."
+      }
+    ],
+    "source": "https://en.wikipedia.org/wiki/Jesse_Owens",
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "rome-marathon",
+    "title": "Bikila · Pieds nus à Rome",
+    "category": "sports",
+    "genre": "Sport",
+    "year": 1960,
+    "minutes": 30,
+    "summary": "Le marathon olympique de Rome s'est terminé à la tombée de la nuit en 1960. Un coureur éthiopien a franchi la ligne pieds nus sous l'Arc de Constantin.",
+    "cast": "Abebe Bikila, Rhadi Ben Abdesselam",
+    "mechanic": "Après chaque scène, notez ce que vous savez et discutez de la suite avant de lire le dénouement.",
+    "scenes": [
+      "Abebe Bikila s'était entraîné dans les hauts plateaux d'Éthiopie. À Rome, il ne parvenait pas à trouver une paire de chaussures de course qui lui convienne. Il s'était déjà entraîné pieds nus et a décidé de courir de cette façon. Le parcours le mènerait sur des tronçons d’anciennes routes alors que la lumière déclinait.",
+      "L’Éthiopien Bikila et le Marocain Rhadi Ben Abdesselam ont distancé le peloton. Des torches éclairaient une partie du parcours. Longtemps au coude à coude, les deux hommes se sont départagés à l’approche de l’arrivée. Bikila a accéléré et creusé un écart décisif.",
+      "Bikila a terminé en 2 heures, 15 minutes et 16,2 secondes. Il est devenu le premier champion olympique éthiopien. Quatre ans plus tard, il remportait à nouveau le marathon de Tokyo, cette fois avec des chaussures, quelques semaines seulement après une opération pour une appendicite."
+    ],
+    "tasks": [
+      "Classez les événements dans l’ordre.",
+      "Comparez les indices à l’appui de chaque point de vue.",
+      "Confrontez votre hypothèse à la source historique."
+    ],
+    "dialogue": "Quelle conclusion concernant les chaussures la deuxième victoire rendrait-elle plus difficile à défendre ?",
+    "choices": [
+      {
+        "action": "Au premier plan",
+        "ending": "La vue des pieds nus a rendu la fin de Rome mémorable. Cela risquait également de cacher l'entraînement et la patience tactique qui ont maintenu Bikila aux côtés de son rival jusqu'aux phases finales."
+      },
+      {
+        "action": "Avec du recul",
+        "ending": "Comparer Rome à Tokyo révèle un coureur capable de s'adapter. L'équipement a changé et le parcours a changé, mais il a pourtant remporté les deux courses."
+      }
+    ],
+    "source": "https://en.wikipedia.org/wiki/Abebe_Bikila",
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "perfect-ten",
+    "title": "Le dix parfait de Nadia",
+    "category": "sports",
+    "genre": "Sport",
+    "year": 1976,
+    "minutes": 35,
+    "summary": "À Montréal en 1976, le tableau d'affichage affichait 1,00 après une performance remarquable. Le public devait comprendre ce que les juges voulaient réellement dire.",
+    "cast": "Nadia Comăneci",
+    "mechanic": "Après chaque scène, notez ce que vous savez et discutez de la suite avant de lire le dénouement.",
+    "scenes": [
+      "Nadia Comăneci avait quatorze ans lorsqu'elle a représenté la Roumanie aux Jeux Olympiques. Dans la compétition par équipe obligatoire, elle s'est approchée des barres asymétriques. Les gymnastes exécutaient une séquence prescrite, afin que les juges puissent comparer de petites différences d'exécution sur le terrain.",
+      "Sa routine a obtenu la note maximale de dix. L'affichage électronique pouvait contenir un seul chiffre avant la virgule décimale. Ses concepteurs ne s’attendaient pas à ce qu’un score olympique en gymnastique en exige deux. Le panneau indiquait 1,00 à la place.",
+      "Une fois que le sens est devenu clair, la foule a célébré le premier dix parfait en gymnastique olympique. Comăneci a reçu six autres notes parfaites à Montréal. Elle a remporté l’or au concours général individuel, aux barres asymétriques et à la poutre."
+    ],
+    "tasks": [
+      "Classez les événements dans l’ordre.",
+      "Comparez les indices à l’appui de chaque point de vue.",
+      "Confrontez votre hypothèse à la source historique."
+    ],
+    "dialogue": "Comment expliqueriez-vous le score à un spectateur qui aurait manqué le programme ?",
+    "choices": [
+      {
+        "action": "Au premier plan",
+        "ending": "Les juges avaient une échelle qui en comprenait dix. Leur décision était possible dans les règles même si l'équipement ne pouvait pas l'afficher normalement."
+      },
+      {
+        "action": "Avec du recul",
+        "ending": "Le tableau d'affichage a révélé une hypothèse formulée avant la compétition. Une limitation dans la conception d’une machine a brièvement modifié la façon dont des milliers de personnes comprenaient une performance."
+      }
+    ],
+    "source": "https://en.wikipedia.org/wiki/Nadia_Com%C4%83neci",
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "wilma-rudolph",
+    "title": "Wilma Rudolph · Le dernier relais",
+    "category": "sports",
+    "genre": "Sport",
+    "year": 1960,
+    "minutes": 40,
+    "summary": "A Rome, en 1960, Wilma Rudolph avait déjà remporté deux titres individuels en sprint. Sa troisième chance dépendait d'un passage de relais propre entre ses coéquipières.",
+    "cast": "Wilma Rudolph",
+    "mechanic": "Après chaque scène, notez ce que vous savez et discutez de la suite avant de lire le dénouement.",
+    "scenes": [
+      "Enfant dans le Tennessee, Rudolph a contracté la polio et portait une attelle à la jambe. Sa famille l'a aidé avec le traitement et les exercices. Elle a ensuite joué au basket-ball et a rejoint le programme d'athlétisme de l'État du Tennessee. À seize ans, elle remporte une médaille de bronze au relais olympique à Melbourne.",
+      "Quatre ans plus tard, Rudolph remporte le 100 m et le 200 m à Rome. Dernière relayeuse américaine en finale du 4 × 100 m, elle doit rattraper le retard pris lors d’un passage de témoin difficile.",
+      "Rudolph a rattrapé le coureur allemand et a franchi la ligne en premier. Elle est devenue la première Américaine à remporter trois médailles d’or en athlétisme lors d’un seul Jeux olympiques. À Clarksville, elle a insisté pour que la célébration de son retour soit ouverte aux résidents noirs et blancs."
+    ],
+    "tasks": [
+      "Classez les événements dans l’ordre.",
+      "Comparez les indices à l’appui de chaque point de vue.",
+      "Confrontez votre hypothèse à la source historique."
+    ],
+    "dialogue": "Pourquoi la dernière course exigeait-elle quelque chose qu’aucun sprint individuel ne pouvait tester ?",
+    "choices": [
+      {
+        "action": "Au premier plan",
+        "ending": "Un coureur de relais doit commencer à bouger avant de recevoir le relais. Une petite différence de timing peut transformer une piste en poursuite en quelques étapes."
+      },
+      {
+        "action": "Avec du recul",
+        "ending": "Dans sa ville natale, Rudolph a utilisé l'attention portée à ses médailles pour influencer les personnes pouvant assister à la célébration. La réception publique est devenue une partie de l’histoire de son retour."
+      }
+    ],
+    "source": "https://en.wikipedia.org/wiki/Wilma_Rudolph",
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "boston-261",
+    "title": "Marathon de Boston · Dossard 261",
+    "category": "sports",
+    "genre": "Sport",
+    "year": 1967,
+    "minutes": 20,
+    "summary": "Un dossard a failli disparaître du marathon de Boston en 1967. Les photographies d'un officiel tentant de l'enlever ont voyagé bien plus loin que les coureurs.",
+    "cast": "Kathrine Switzer, Arnie Briggs, Bobbi Gibb",
+    "mechanic": "Après chaque scène, notez ce que vous savez et discutez de la suite avant de lire le dénouement.",
+    "scenes": [
+      "Kathrine Switzer s'est entraînée avec l'entraîneur Arnie Briggs à l'Université de Syracuse. Elle est entrée à Boston en utilisant ses initiales, K. V. Switzer, et a reçu le numéro 261. Les femmes n'avaient pas de division officielle dans la course. L'année précédente, Bobbi Gibb avait suivi le cours sans inscription officielle.",
+      "Le 19 avril, Switzer a démarré par temps froid avec des compagnons de son groupe d'entraînement. Quelques kilomètres après le début de la course, l'officiel Jock Semple a couru vers elle et a saisi son numéro. Ses compagnes sont intervenues. Les photographes présents à bord d'un véhicule de presse à proximité ont immortalisé la rencontre.",
+      "Switzer a continué vers Boston et a terminé en quatre heures et vingt minutes environ. Elle a ensuite fait campagne pour que les femmes aient davantage de possibilités de se présenter. Boston a officiellement admis les femmes en 1972. En 2017, elle est revenue au cours en portant le 261, cinquante ans après l'incident."
+    ],
+    "tasks": [
+      "Classez les événements dans l’ordre.",
+      "Comparez les indices à l’appui de chaque point de vue.",
+      "Confrontez votre hypothèse à la source historique."
+    ],
+    "dialogue": "Pourquoi la différence entre suivre un cours et recevoir un numéro officiel est-elle importante ?",
+    "choices": [
+      {
+        "action": "Au premier plan",
+        "ending": "Gibb avait déjà montré qu'une femme pouvait parcourir la distance. Le numéro sur les vêtements de Switzer a soulevé une autre question quant à savoir qui figurerait dans l’organisation officielle de la course."
+      },
+      {
+        "action": "Avec du recul",
+        "ending": "Pour les spectateurs éloignés de Boston, les photographies rendaient visible une barrière administrative comme une lutte physique pour un morceau de papier."
+      }
+    ],
+    "source": "https://en.wikipedia.org/wiki/Kathrine_Switzer",
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "kinshasa-fight",
+    "title": "Kinshasa · Le huitième round",
+    "category": "sports",
+    "genre": "Sport",
+    "year": 1974,
+    "minutes": 25,
+    "summary": "Un combat pour le titre mondial des poids lourds a commencé avant l'aube à Kinshasa en 1974. George Foreman espérait vaincre Muhammad Ali. Les cordes autour du ring font désormais partie du concours.",
+    "cast": "Muhammad Ali, George Foreman",
+    "mechanic": "Après chaque scène, notez ce que vous savez et discutez de la suite avant de lire le dénouement.",
+    "scenes": [
+      "Foreman est arrivé champion invaincu après des victoires décisives sur Joe Frazier et Ken Norton. Ali essayait de regagner un titre qu'il avait perdu en dehors du ring des années plus tôt. Une coupure subie par Foreman à l'entraînement a retardé le concours de plusieurs semaines.",
+      "Le 30 octobre, Ali a ouvert le score avec des coups rapides. Au lieu de se déplacer constamment autour du ring, il a passé de longues périodes contre les cordes, défendant sa tête et son corps. Foreman a lancé des coups de poing violents et répétés. Ali répondit par rafales plus courtes alors que le champion commençait à se fatiguer.",
+      "Vers la fin du huitième tour, Ali s'est éloigné des cordes et a décroché une combinaison rapide. Foreman est tombé et n'a pas réussi à battre le décompte. Ali était à nouveau champion des poids lourds. Cette tactique est devenue largement connue sous le nom de « corde à drogue »."
+    ],
+    "tasks": [
+      "Classez les événements dans l’ordre.",
+      "Comparez les indices à l’appui de chaque point de vue.",
+      "Confrontez votre hypothèse à la source historique."
+    ],
+    "dialogue": "Comment un spectateur pourrait-il faire la différence entre un boxeur coincé dans les cordes et un autre choisissant d’y rester ?",
+    "choices": [
+      {
+        "action": "Au premier plan",
+        "ending": "Regarder uniquement le nombre de coups de poing lancés pourrait faire paraître Foreman dominant. Regarder où ces coups de poing ont atterri a donné une image différente de l’effort impliqué."
+      },
+      {
+        "action": "Avec du recul",
+        "ending": "Il fallait encore qu'Ali quitte les cordes au bon moment. L'échange final dépendait de la vitesse qu'il avait réussi à conserver lors des tours précédents."
+      }
+    ],
+    "source": "https://en.wikipedia.org/wiki/The_Rumble_in_the_Jungle",
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "lake-placid",
+    "title": "Lake Placid · Le retour sur la glace",
+    "category": "sports",
+    "genre": "Sport",
+    "year": 1980,
+    "minutes": 30,
+    "summary": "Alors qu'il ne reste qu'une période aux Jeux olympiques d'hiver de 1980, les États-Unis sont à la traîne de l'Union soviétique au hockey sur glace. Même une victoire ce soir-là ne garantirait pas une médaille d’or.",
+    "cast": "Mike Eruzione, Jim Craig, Mark Johnson",
+    "mechanic": "Après chaque scène, notez ce que vous savez et discutez de la suite avant de lire le dénouement.",
+    "scenes": [
+      "L'équipe soviétique avait remporté les quatre tournois olympiques précédents. Peu avant les Jeux, elle avait battu la jeune équipe américaine par dix buts à trois lors d'un match d'exhibition. Le 22 février, ils se sont retrouvés à Lake Placid pour la ronde des médailles.",
+      "Mark Johnson a égalisé le score juste avant la fin de la première période. L'équipe d'entraîneurs soviétique a remplacé le gardien Vladislav Tretiak. L'équipe soviétique a repris l'avantage en deuxième période. Dans le troisième, Johnson a marqué à nouveau et le capitaine Mike Eruzione a donné l'avantage aux États-Unis.",
+      "Le gardien Jim Craig et ses coéquipiers ont protégé une avance de 4–3 jusqu'au dernier coup de klaxon. Deux jours plus tard, les Américains devaient encore affronter la Finlande. Ils sont revenus par derrière pour gagner 4-2 et décrocher la médaille d'or. L'Union soviétique a remporté l'argent."
+    ],
+    "tasks": [
+      "Classez les événements dans l’ordre.",
+      "Comparez les indices à l’appui de chaque point de vue.",
+      "Confrontez votre hypothèse à la source historique."
+    ],
+    "dialogue": "Pourquoi qualifier le premier match de finale olympique donnerait-il une fausse impression ?",
+    "choices": [
+      {
+        "action": "Au premier plan",
+        "ending": "Pour le public, le compte à rebours contre l’Union soviétique sonnait comme la fin du tournoi. Le classement dépendait toujours des matchs restants."
+      },
+      {
+        "action": "Avec du recul",
+        "ending": "Pour le staff technique, la célébration a laissé peu de temps pour se préparer pour la Finlande. L'équipe avait besoin d'un autre retour avant que la médaille ne soit assurée."
+      }
+    ],
+    "source": "https://en.wikipedia.org/wiki/Miracle_on_Ice",
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "istanbul-final",
+    "title": "Istanbul · Trois buts en six minutes",
+    "category": "sports",
+    "genre": "Sport",
+    "year": 2005,
+    "minutes": 35,
+    "summary": "À la mi-temps à Istanbul en 2005, Liverpool avait besoin de trois buts pour revenir à égalité avec Milan. Six minutes en seconde période ont changé la finale.",
+    "cast": "Steven Gerrard, Xabi Alonso, Jerzy Dudek",
+    "mechanic": "Après chaque scène, notez ce que vous savez et discutez de la suite avant de lire le dénouement.",
+    "scenes": [
+      "Paolo Maldini a marqué dès la première minute de la finale de la Ligue des champions le 25 mai. Hernán Crespo a ajouté deux buts avant la pause. L'entraîneur de Liverpool, Rafael Benítez, a introduit Dietmar Hamann à la mi-temps et a modifié la forme du milieu de terrain.",
+      "À la 54e minute, Steven Gerrard a repris un centre de la tête pour réduire le score. Deux minutes plus tard, Vladimír Šmicer a marqué de loin. Dida, le gardien milanais, a repoussé le penalty de Xabi Alonso, mais l’Espagnol a suivi et marqué en deux temps. À la 60e minute, les équipes étaient à égalité, 3-3.",
+      "Dans le temps additionnel, Jerzy Dudek a refusé à deux reprises Andriy Shevchenko à bout portant. Lors des tirs au but, Dudek a sauvé la dernière tentative de Milan, encore une fois de Shevchenko. Liverpool a remporté la fusillade 3-2 et a remporté la Coupe d'Europe pour la cinquième fois."
+    ],
+    "tasks": [
+      "Classez les événements dans l’ordre.",
+      "Comparez les indices à l’appui de chaque point de vue.",
+      "Confrontez votre hypothèse à la source historique."
+    ],
+    "dialogue": "Pourquoi Alonso a-t-il eu une seconde chance pendant le match alors que Shevchenko n'en a pas eu après le dernier arrêt ?",
+    "choices": [
+      {
+        "action": "Au premier plan",
+        "ending": "Pendant le jeu normal, le ballon est resté en jeu après que Dida ait bloqué le penalty. Alonso a suivi son tir et l'a atteint avant qu'un défenseur ne puisse dégager."
+      },
+      {
+        "action": "Avec du recul",
+        "ending": "Lors de la fusillade, chaque coup de pied était une tentative distincte. Lorsque Dudek a arrêté le dernier coup de pied, le preneur n'a eu aucune possibilité de jouer le rebond."
+      }
+    ],
+    "source": "https://en.wikipedia.org/wiki/2005_UEFA_Champions_League_final",
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "seoul-weightlifting",
+    "title": "Naim Süleymanoğlu · Un record à Séoul",
+    "category": "sports",
+    "genre": "Sport",
+    "year": 1988,
+    "minutes": 40,
+    "summary": "Avant que Naim Süleymanoğlu puisse soulever une barre pour la Turquie aux Jeux olympiques de Séoul, deux pays ont dû décider s'il pouvait concourir.",
+    "cast": "Naim Süleymanoğlu",
+    "mechanic": "Après chaque scène, notez ce que vous savez et discutez de la suite avant de lire le dénouement.",
+    "scenes": [
+      "Né dans une famille turque en Bulgarie, Süleymanoğlu a établi des records internationaux d'haltérophilie alors qu'il était adolescent. Au cours d'une campagne d'assimilation forcée, les autorités ont changé son nom. En 1986, il quitte l'équipe bulgare lors d'une compétition en Australie et se rend en Turquie.",
+      "Les Jeux olympiques de 1988 approchaient. Selon les règles d'éligibilité, il avait besoin de l'accord de son ancien pays pour représenter la Turquie si rapidement. Un règlement financier a assuré sa libération. À Séoul, il entre dans la division des haltérophiles pesant jusqu'à 60 kilogrammes.",
+      "Süleymanoğlu a soulevé 152,5 kilogrammes à l'arraché et 190 kilogrammes à l'épaulé-jeté. Son total de 342,5 kilogrammes lui a valu l'or olympique et un record du monde. Il a de nouveau gagné à Barcelone et à Atlanta, remportant trois titres olympiques consécutifs."
+    ],
+    "tasks": [
+      "Classez les événements dans l’ordre.",
+      "Comparez les indices à l’appui de chaque point de vue.",
+      "Confrontez votre hypothèse à la source historique."
+    ],
+    "dialogue": "Pourquoi les chiffres sur une feuille de résultats ne racontent-ils qu’une partie de l’histoire de cette médaille ?",
+    "choices": [
+      {
+        "action": "Au premier plan",
+        "ending": "Les deux types d'ascenseur testaient des mouvements différents. Le total officiel combinait la meilleure tentative réussie dans chaque épreuve, plutôt que tous les poids soulevés ce jour-là."
+      },
+      {
+        "action": "Avec du recul",
+        "ending": "Le pays à côté de son nom a enregistré le résultat d'une négociation qui avait eu lieu avant qu'il ne touche la barre à Séoul. Sans cet accord, il n’aurait pas pu concourir pour la Turquie."
+      }
+    ],
+    "source": "https://en.wikipedia.org/wiki/Naim_S%C3%BCleymano%C4%9Flu",
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
   }
 ]

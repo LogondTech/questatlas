@@ -19,3 +19,10 @@ Kullanıcı gizli `LogondTech/questatlas` deposundaki `main` dalının Cloudflar
 - `app/` Next.js App Router arayüzü, katalog, detaylar ve hesap yönetimi. `public/catalog.json` Türkçe kataloğun ana kaynağı. Her değişikliği public/i18n içindeki altı çeviriye de uygula. Senaryo metinleri CC BY 4.0 lisanslıdır. Statik detaylar ve indirmeler derleme sırasında oluşur.
 - `src/api.ts`, `src/repository.ts` ve `functions/api/` REST ve D1 katmanları. D1 yokken katalog dosyadan okunur. D1 bağlıysa katalog değişikliklerini seed ile eşitle. Hesap istekleri önbellek dışındadır.
 - `src/mcp.ts` ve `mcp.js` yerel stdio araçları. `npm run dev` yalnızca arayüzü, `npm start` Pages sunucusunu çalıştırır. D1 testi için `npm run build` ardından `npm run preview:d1` ve ikinci terminalde `npm run smoke` kullan.
+
+## Yayın kontrol listesi
+
+- İç bağlantılarda `src/languages.ts` yardımcılarını kullan. Sayfa geçişlerinde İngilizce yolları ve dil kodunu koru. Eski adresleri 301 ile yönlendir.
+- Mobilde ve masaüstünde dil menüsünde yalnızca güncel dil işaretlenmeli. Arapça hizasını, Escape ile kapanmayı, sayfa korunmasını ve REST/MCP dilini denetle.
+- Her kategoride en az on kaynaklı olay, yedi dilde aynı kaynak ve tarih, ayrı kurgu etiketi, görsel lisansları ve özgün anlatım koşullarını koru. Kaynak metni ile çevirileri editoryal açıdan karşılaştır.
+- Gizlilik metinlerini veri akışı ve çerez süreleriyle eşleştir. Depo görünürlüğünü kullanıcı yönetiyor.

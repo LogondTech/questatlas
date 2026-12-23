@@ -1,7 +1,10 @@
 import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
 import { StdioServerTransport } from "@modelcontextprotocol/sdk/server/stdio.js";
 import { z } from "zod";
-import { search, get } from "./catalog.ts";
+import { search } from "./format.ts";
+import { editions } from "./editions.ts";
+import { langs, slug, type Lang } from "./languages.ts";
+const language = z.enum(langs as [Lang, ...Lang[]]).optional();
 const server = new McpServer({ name: "questatlas", version: "1.0.0" });
 const result = (data: unknown) => ({
   content: [{ type: "text" as const, text: JSON.stringify(data) }],
@@ -9,29 +12,33 @@ const result = (data: unknown) => ({
 server.registerTool(
   "search_scenarios",
   {
-    description: "Search Turkish game scenarios by title, genre or theme",
-    inputSchema: { q: z.string().optional() },
+    description: "Search multilingual game scenarios by title, genre or theme",
+    inputSchema: { q: z.string().optional(), lang: language },
   },
-  ({ q }) =>
+  ({ q, lang = "tr" }) =>
     result(
-      search(q).map(({ id, title, genre, summary, license }) => ({
-        id,
-        title,
-        genre,
-        summary,
-        license,
-      })),
+      search(editions[lang], q).map(
+        ({ id, title, genre, summary, license }) => ({
+          id,
+          title,
+          genre,
+          summary,
+          license,
+        }),
+      ),
     ),
 );
 server.registerTool(
   "get_scenario",
   {
     description: "Read a full scenario including endings and terms",
-    inputSchema: { id: z.string() },
+    inputSchema: { id: z.string(), lang: language },
   },
-  ({ id }) =>
-    get(id)
-      ? result(get(id))
-      : { ...result("Unknown scenario"), isError: true },
+  ({ id, lang = "tr" }) => {
+    const story = editions[lang].find((s) => s.id === id || slug(s.id) === id);
+    return story
+      ? result(story)
+      : { ...result("Unknown scenario"), isError: true };
+  },
 );
 await server.connect(new StdioServerTransport());

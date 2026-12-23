@@ -18,9 +18,9 @@ export default function Account({ lang }: { lang: Lang }) {
   const [failed, setFailed] = useState(false);
 
   useEffect(() => {
-    const callback = new URLSearchParams(location.search).get("giris");
+    const callback = new URLSearchParams(location.search).get("login");
     if (callback) {
-      setNotice(callback === "askida" ? t.suspended : t.loginError);
+      setNotice(callback === "suspended" ? t.suspended : t.loginError);
       history.replaceState(history.state, "", location.pathname);
     }
     accountRequest<Session>("session")
@@ -76,7 +76,10 @@ export default function Account({ lang }: { lang: Lang }) {
           <>
             <h2>{t.login}</h2>
             <p>{t.newUser}</p>
-            <a href="/api/account/login" className="button button-primary">
+            <a
+              href={"/api/account/login?lang=" + lang}
+              className="button button-primary"
+            >
               <LogIn size={18} /> {t.github}
             </a>
           </>

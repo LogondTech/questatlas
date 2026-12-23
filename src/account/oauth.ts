@@ -1,3 +1,4 @@
+import { langs, type Lang } from "../languages.ts";
 import {
   cookieName,
   digest,
@@ -37,7 +38,17 @@ export async function beginOAuth(url: URL, config: OAuthConfig) {
     code_challenge_method: "S256",
   }).toString();
   const response = redirect(destination.href);
-  setCookie(response, url, "oauth", state + "." + verifier, 600);
+  setCookie(
+    response,
+    url,
+    "oauth",
+    state +
+      "." +
+      verifier +
+      "." +
+      (url.searchParams.get("lang") ?? "tr").slice(0, 2).replace(/[^a-z]/g, ""),
+    600,
+  );
   return response;
 }
 
@@ -47,8 +58,10 @@ export async function finishOAuth(
   db: AccountDatabase,
   config: OAuthConfig,
 ) {
-  const [state, verifier] =
+  const [state, verifier, language] =
     readCookie(request, cookieName(url, "oauth"))?.split(".") ?? [];
+  const account =
+    "/" + (langs.includes(language as Lang) ? language : "tr") + "/account/";
   const code = url.searchParams.get("code");
   function complete(location: string) {
     const response = redirect(location);
@@ -62,7 +75,7 @@ export async function finishOAuth(
     state !== url.searchParams.get("state") ||
     !verifier
   ) {
-    return complete("/hesap/?giris=hata");
+    return complete(account + "?login=error");
   }
 
   const tokenResponse = await fetch(
@@ -80,11 +93,12 @@ export async function finishOAuth(
       redirect: "error",
     },
   );
-  if (!tokenResponse.ok) return complete("/hesap/?giris=hata");
+  if (!tokenResponse.ok) return complete(account + "?login=error");
   const { access_token } = (await tokenResponse.json()) as {
     access_token?: unknown;
   };
-  if (typeof access_token !== "string") return complete("/hesap/?giris=hata");
+  if (typeof access_token !== "string")
+    return complete(account + "?login=error");
   const github = await fetch("https://api.github.com/user", {
     headers: {
       Authorization: "Bearer " + access_token,
@@ -93,7 +107,7 @@ export async function finishOAuth(
     },
     redirect: "error",
   });
-  if (!github.ok) return complete("/hesap/?giris=hata");
+  if (!github.ok) return complete(account + "?login=error");
   const identity = (await github.json()) as {
     id: number;
     login?: unknown;
@@ -104,7 +118,7 @@ export async function finishOAuth(
     identity.id <= 0 ||
     typeof identity.login !== "string"
   ) {
-    return complete("/hesap/?giris=hata");
+    return complete(account + "?login=error");
   }
 
   const name = (
@@ -119,7 +133,7 @@ export async function finishOAuth(
     )
     .bind(identity.id, identity.login, name)
     .first<{ id: number }>();
-  if (!user) return complete("/hesap/?giris=hata");
+  if (!user) return complete(account + "?login=error");
 
   await db
     .prepare("DELETE FROM sessions WHERE user_id = ? AND expires_at <= ?")
@@ -134,7 +148,7 @@ export async function finishOAuth(
     )
     .bind(await digest(session), now() + sessionSeconds, user.id)
     .run();
-  if (!result.meta.changes) return complete("/hesap/?giris=askida");
+  if (!result.meta.changes) return complete(account + "?login=suspended");
 
   const old = readCookie(request, cookieName(url, "session"));
   if (old)
@@ -142,7 +156,7 @@ export async function finishOAuth(
       .prepare("DELETE FROM sessions WHERE token_hash=?")
       .bind(await digest(old))
       .run();
-  const response = complete("/hesap/");
+  const response = complete(account);
   setCookie(response, url, "session", session, sessionSeconds);
   return response;
 }

@@ -1,7 +1,7 @@
 import { Frame } from "../SiteHeader";
 import { langs, type Lang } from "../../src/languages";
 export function generateStaticParams() {
-  return langs.filter((l) => l !== "tr").map((lang) => ({ lang }));
+  return langs.map((lang) => ({ lang }));
 }
 export default async function Layout({
   children,
