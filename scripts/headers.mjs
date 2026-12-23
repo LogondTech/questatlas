@@ -1,24 +1,28 @@
-import { readFileSync, writeFileSync } from "node:fs";
+import { mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
+import { join } from "node:path";
 import { createHash } from "node:crypto";
-// Hash Next's inline hydration scripts after every static build.
-const hashes = new Set();
-for (const file of ["index.html", "404.html"]) {
-  const html = readFileSync("out/" + file, "utf8");
-  for (const [, body] of html.matchAll(
-    /<script\b[^>]*>([\s\S]*?)<\/script>/g,
-  )) {
-    if (body)
-      hashes.add(
-        "'sha256-" + createHash("sha256").update(body).digest("base64") + "'",
+
+// Preserve Next's script order and keep the CSP independent of catalog size.
+const scriptDir = "out/atlas-scripts";
+mkdirSync(scriptDir, { recursive: true });
+function exportScripts(directory) {
+  for (const entry of readdirSync(directory, { withFileTypes: true })) {
+    const path = join(directory, entry.name);
+    if (entry.isDirectory()) {
+      exportScripts(path);
+    } else if (entry.name.endsWith(".html")) {
+      const html = readFileSync(path, "utf8").replace(
+        /<script\b([^>]*)>([\s\S]*?)<\/script>/g,
+        (tag, attributes, body) => {
+          if (!body || /\bsrc\s*=/.test(attributes)) return tag;
+          const name = createHash("sha256").update(body).digest("hex") + ".js";
+          writeFileSync(join(scriptDir, name), body);
+          return `<script${attributes} src="/atlas-scripts/${name}"></script>`;
+        },
       );
+      writeFileSync(path, html);
+    }
   }
 }
-const headers = readFileSync("scripts/headers.template", "utf8").replace(
-  "object-src",
-  "script-src 'self' " +
-    [...hashes].join(" ") +
-    "; style-src 'self' 'unsafe-inline'; object-src",
-);
-if (headers.split("\n").some((line) => line.length > 2000))
-  throw Error("Split CSP by route before publishing");
-writeFileSync("out/_headers", headers);
+exportScripts("out");
+writeFileSync("out/_headers", readFileSync("scripts/headers.template", "utf8"));

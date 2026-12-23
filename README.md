@@ -19,7 +19,7 @@ Yerel Pages sunucusu derleme tamamlandığında http://127.0.0.1:3000 adresinde 
 ## Veri akışı
 
 1. public/catalog.json yayımlanacak senaryoların ana kaynağıdır. Yeni kayıt için mevcut yapıyı izleyin. Benzersiz küçük harf, rakam ve tirelerden oluşan bir id, pozitif dakika, en az bir görev, iki seçim ve lisans bilgisi ekleyin. Özel taslak veya sır koymayın.
-2. app/ katalog sayfasını derlemede üretir. Arama ve Markdown/JSON indirme tarayıcıda çalışır. public/_routes.json sadece /api/* yollarında Functions çalıştırır.
+2. app/ katalog sayfasını derlemede üretir. Arama tarayıcıda yapılır. Senaryo detayları ve Markdown/JSON dosyaları derlemede üretilir. public/_routes.json sadece /api/* yollarında Functions çalıştırır.
 3. src/format.ts Türkçe arama kurallarını ve Markdown biçimini paylaşır. src/repository.ts DB bağlantısı varsa yayımlanmış satırları D1'den okur. Bağlantı yoksa paket içindeki kataloğu kullanır. D1 hatasında 503 döner.
 4. D1 bağımsız bir editör değildir. Katalog değiştiğinde yeniden derleyin ve D1 kullanıyorsanız seed dosyasını yenileyip uygulayın. Seed aynı id'yi günceller, silinenleri otomatik kaldırmaz. Kaldırılan satırlar için published=0 güncellemesini ayrıca bir SQL göçüyle uygulayın. Yerel MCP dosyadan okur.
 5. Functions anonim, parametresiz başarılı GET yanıtlarını Cache API ile veri merkezi başına 300 saniye tutar. Anahtarda URL, veri kaynağı ve varsa Pages commit kimliği vardır. X-QuestAtlas-Cache başlığı HIT, MISS veya BYPASS döner. Aramalar, çerezli veya yetkili istekler ve hatalar saklanmaz. Önbellek D1 okumalarını azaltır. Functions çağrıları kotaya dahildir. D1 araması küçük katalog için tüm yayımlanmış kayıtları okur. Büyümeden önce sayfalama ve indeksli arama ekleyin.
@@ -40,7 +40,7 @@ search_scenarios aracına q gönderin. Dönen id ile get_scenario çağırın.
 
 ## Cloudflare Pages
 
-Git entegrasyonunda dal main, proje kökü depo kökü, NODE_VERSION 24, derleme komutu npm run check ve çıktı dizini out olmalıdır. Özel derleme ayarlarını seçin. Next.js sunucu adaptörü gerekmez. scripts/headers.mjs statik HTML içindeki betikler için CSP özetlerini derlemeden sonra üretir. Yalnızca out yayımlanmalıdır.
+Git entegrasyonunda dal main, proje kökü depo kökü, NODE_VERSION 24, derleme komutu npm run check ve çıktı dizini out olmalıdır. Özel derleme ayarlarını seçin. Next.js sunucu adaptörü gerekmez. scripts/headers.mjs statik HTML içindeki betikleri derlemeden sonra aynı alan adında sunulan ayrı dosyalara taşır. Yalnızca out yayımlanmalıdır.
 
 D1 olmadan da çalışır. D1 kullanmak için Cloudflare hesabında veritabanı oluşturduktan sonra wrangler.jsonc içine gerçek kimlikle şu alanı ekleyin. Önizleme ve üretim verilerini ayrı tutun.
 
@@ -55,3 +55,19 @@ Yeni üretim veritabanını yayımdan önce hazırlayın. Aşağıdaki komutlar 
     npx wrangler d1 execute DB --remote --file=dist/seed.sql
 
 Git bağlantısı yerine doğrudan yükleme tercih edilirse npm run deploy mevcut questatlas Pages projesine yayın yapar. GitHub deposunun gizli olması Pages sitesini gizli tutmaz. Örnek senaryolar özel demo koşulları içerir. İnternete açmadan önce kullanım izinlerini doğrulayın.
+
+## Hesaplar ve kullanıcı yönetimi
+
+Katalog, statik senaryo detayları ve tarayıcı indirmeleri hesap gerektirmez.
+Hesaplar için aynı Pages projesine D1 ve GitHub OAuth bağlayın.
+
+1. GitHub'da bir OAuth App oluşturun. Ana sayfa URL'sini sitenin adresi, callback URL'sini `https://<proje>.pages.dev/api/account/callback` olarak girin. Yerel giriş denemeleri için ayrı bir OAuth App ve `http://127.0.0.1:8789/api/account/callback` kullanın.
+2. Cloudflare Pages ortamına `GITHUB_CLIENT_ID` değişkenini ve `GITHUB_CLIENT_SECRET` sırrını ekleyin. Yerelde bu iki değeri Git'in yok saydığı `.dev.vars` dosyasına yazın ve `npm run preview:d1` çalıştırın.
+3. `DB` bağlantısını kurun ve `0002_accounts.sql` dahil D1 göçlerini uygulayın. Üretim ortamı için yukarıdaki uzak göç komutunu kullanın.
+4. İlk yöneticinin GitHub ile giriş yapmasını sağlayın ve D1 konsolunda hesabın sayısal GitHub kimliğini doğrulayın. İlk rolü şu sorguyla verin. `123456` yerine doğrulanan kimliği yazın.
+
+   ```sql
+   UPDATE users SET role = 'admin' WHERE github_id = 123456 AND active = 1;
+   ```
+
+İlk giriş üye profili oluşturur. Yönetici kullanıcıları etkinleştirebilir, askıya alabilir veya rollerini değiştirebilir. Askıya alma mevcut oturumları geçersiz kılar. GitHub hesabının kimliği ve kullanıcı adı saklanır. Parolalar, e-posta adresleri ve OAuth erişim belirteçleri QuestAtlas veritabanına yazılmaz. Hesap API'si önbelleğe alınmaz.
