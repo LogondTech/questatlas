@@ -1,4 +1,4 @@
-import data from "../public/catalog.json" with { type: "json" };
+import data from "./catalog-data.cjs";
 import type { Story } from "./story.ts";
 import { search as filter } from "./format.ts";
 export const stories: Story[] = data;

@@ -6,6 +6,8 @@ Kullanıcı gizli `LogondTech/questatlas` deposundaki `main` dalının Cloudflar
 
 ## Son doğrulama ve yayın takibi
 
+- main gönderimi Cloudflare Pages derlemesini otomatik tetikledi (4167ae5). Pages Functions derleyicisi Wrangler 3.114.17 JSON import özniteliklerini okuyamadığı için src/catalog-data.cjs kullanılır. Uyumluluk testi için `npx wrangler@3.114.17 pages functions build --outdir=dist/pages-v3` çalıştır.
+
 - Kullanıcı Cloudflare Pages için GitHub kaynağını LogondTech/questatlas, üretim dalını main, ön ayarı None, derleme komutunu `npm run check`, çıktıyı `out` ve Node sürümünü 24 olarak bildirdi. GitHub Actions kullanma. Mevcut bağlantıyı kontrol etmeden ikinci bir proje oluşturma.
 - Node 24 ile yedi test, statik dışa aktarım, tip kontrolü, Functions derlemesi ve yerel D1 smoke testi geçti. İlk canlı kontrolde (main b99d52f) ana sayfa ve /api/scenarios HTTP 522 döndürdü. Yeni gönderimden sonra yeniden kontrol et.
 - Pages → Deployments altında üretim dağıtımının durumunu ve commit kimliğini `git rev-parse origin/main` ile karşılaştır. Dağıtım yoksa otomatik üretim yayınını ve Cloudflare GitHub uygulamasının bu depoya erişimini denetle. Başarısız derlemede ilk hatayı incele.
