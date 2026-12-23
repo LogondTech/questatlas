@@ -2,15 +2,13 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { Client } from "@modelcontextprotocol/sdk/client/index.js";
 import { StdioClientTransport } from "@modelcontextprotocol/sdk/client/stdio.js";
-import { server } from "./http.js";
-import { stories } from "./catalog.js";
-test("HTTP search and downloads", async (t) => {
-  await new Promise((resolve) => server.listen(0, "127.0.0.1", resolve));
-  t.after(() => server.close());
+import { api } from "./src/api.ts";
+import { serve } from "./functions/api/[[path]].ts";
+import { stories } from "./src/catalog.ts";
+test("HTTP search and downloads", async () => {
   const request = (path) =>
-    fetch(
-      "http://127.0.0.1:" + server.address().port + "/api/scenarios" + path,
-    );
+    api("GET", new URL("https://example.org/api/scenarios" + path));
+  assert.equal((await request("?q=" + "a".repeat(161))).status, 400);
   assert.equal(
     (await (await request("?q=bilim%20kurgu")).json())[0].id,
     "yanki",
@@ -37,22 +35,51 @@ test("MCP search and get", async (t) => {
   assert.deepEqual(await call("get_scenario", { id: hit.id }), stories[1]);
 });
 
-test("CLI prints a working address", { timeout: 10000 }, async (t) => {
-  const { spawn } = await import("node:child_process");
-  const child = spawn(process.execPath, ["server.js"], {
-    env: { ...process.env, PORT: "0" },
-  });
-  t.after(() => child.kill());
-  let output = "";
-  for await (const chunk of child.stdout) {
-    output += chunk;
-    const url = output.match(/http:\/\/127\.0\.0\.1:\d+(?=\s)/);
-    if (url) {
-      assert.equal((await fetch(url[0])).status, 200);
-      return;
-    }
+test("edge cache excludes searches, errors and authenticated requests", async () => {
+  const entries = new Map();
+  const cache = {
+    match: async (key) => entries.get(key)?.clone(),
+    put: async (key, res) => entries.set(key, res),
+  };
+  const call = (path, headers = {}, env = {}) =>
+    serve(
+      new Request("https://example.org/api/scenarios" + path, { headers }),
+      env,
+      cache,
+      () => {},
+    );
+  for (const [path, expected] of [
+    ["", "MISS"],
+    ["", "HIT"],
+    ["?q=ay", "BYPASS"],
+    ["/unknown", "BYPASS"],
+  ]) {
+    assert.equal(
+      (await call(path)).headers.get("X-QuestAtlas-Cache"),
+      expected,
+    );
   }
-  assert.fail(output);
+  assert.equal(
+    (await call("", { Cookie: "x=y" })).headers.get("X-QuestAtlas-Cache"),
+    "BYPASS",
+  );
+  assert.equal(
+    (
+      await call(
+        "",
+        {},
+        {
+          DB: {
+            prepare() {
+              throw Error();
+            },
+          },
+        },
+      )
+    ).status,
+    503,
+  );
+  assert.equal(entries.size, 1);
 });
 
 test("catalog contract", () => {

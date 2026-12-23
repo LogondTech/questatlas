@@ -1,55 +1,57 @@
 # QuestAtlas
 
-Türkçe oyun senaryoları için yerel, salt okunur katalog. Web arayüzü ve REST API için yalnızca Node.js gerekir (18+, güncel LTS önerilir).
+Türkçe oyun senaryoları için Next.js App Router, TypeScript, Cloudflare Pages Functions ve isteğe bağlı D1. Statik dışa aktarım kullanılır. Üretimde Node sunucusu, ücretli bir servis veya KV gerekmez.
 
-## Hızlı başlangıç
+## Başlangıç
 
-Windows'ta ZIP dosyasını tamamen çıkarın ve Baslat.cmd dosyasına çift tıklayın. Terminal açık kalmalıdır. Tarayıcı açılmazsa terminaldeki adresi açın.
-
-Tüm platformlarda proje klasöründe `node server.js`, `npm start` veya `npm run dev` çalıştırabilirsiniz. PowerShell komut dosyalarını engellerse `npm.cmd start` kullanın. Terminalde `>>` görünüyorsa Ctrl+C ile yarım komutu iptal edin.
-
-Varsayılan port doluysa terminalde gösterilen yeni adresi kullanın. PORT ile açıkça seçilen port doluysa sunucu hata verir. Ctrl+C ile durdurun.
-
-## MCP ve testler
-
-Proje dizininde aşağıdaki komutları çalıştırın. package-lock.json eksikse npm ci yerine npm install kullanın.
+Node.js 24 LTS kullanın. Depo kökünde aşağıdaki komutları çalıştırın.
 
     npm ci
-    npm test
+    npm start
 
-http://127.0.0.1:3000 adresinde tür seçin, metin arayın ve karttan Markdown veya JSON indirin. PORT değişkeniyle portu değiştirebilirsiniz. Sunucu sadece yerel bağlantı kabul eder. Kimlik doğrulama yoktur. Özel içerikleri internete açmayın.
+Yerel Pages sunucusu derleme tamamlandığında http://127.0.0.1:3000 adresinde açılır. Windows'ta Baslat.cmd aynı işlemi yapar. PowerShell betikleri engelliyorsa npm.cmd kullanın. Durdurmak için Ctrl+C tuşlarına basın.
 
-## REST
+- npm run dev yalnızca Next.js arayüzünü hızlı yenileme ile açar. API için npm start kullanın.
+- npm run check testleri, statik derlemeyi, tip kontrolünü ve Functions derlemesini çalıştırır.
+- npm run build ardından npm run preview:d1 yerel SQLite veritabanına şemayı ve örnekleri yükler, Pages'i 8789 portunda açar. Ayrı bir terminalden npm run smoke ile katalog, arama, indirme ve önbelleği sınayın. Yerel D1 kimliği yalnızca simülatör içindir.
+- npm test ağ veya Cloudflare hesabı gerektirmez.
 
-- GET /api/scenarios tüm kayıtları döndürür.
-- GET /api/scenarios?q=bilim%20kurgu arama yapar.
-- GET /api/scenarios/yanki tek kaydı döndürür. Kimliğe .md veya .json eklemek indirme başlatır.
-- Olmayan kayıt 404 döndürür.
+## Veri akışı
 
-## MCP
+1. public/catalog.json yayımlanacak senaryoların ana kaynağıdır. Yeni kayıt için mevcut yapıyı izleyin. Benzersiz küçük harf, rakam ve tirelerden oluşan bir id, pozitif dakika, en az bir görev, iki seçim ve lisans bilgisi ekleyin. Özel taslak veya sır koymayın.
+2. app/ katalog sayfasını derlemede üretir. Arama ve Markdown/JSON indirme tarayıcıda çalışır. public/_routes.json sadece /api/* yollarında Functions çalıştırır.
+3. src/format.ts Türkçe arama kurallarını ve Markdown biçimini paylaşır. src/repository.ts DB bağlantısı varsa yayımlanmış satırları D1'den okur. Bağlantı yoksa paket içindeki kataloğu kullanır. D1 hatasında 503 döner.
+4. D1 bağımsız bir editör değildir. Katalog değiştiğinde yeniden derleyin ve D1 kullanıyorsanız seed dosyasını yenileyip uygulayın. Seed aynı id'yi günceller, silinenleri otomatik kaldırmaz. Kaldırılan satırlar için published=0 güncellemesini ayrıca bir SQL göçüyle uygulayın. Yerel MCP dosyadan okur.
+5. Functions anonim, parametresiz başarılı GET yanıtlarını Cache API ile veri merkezi başına 300 saniye tutar. Anahtarda URL, veri kaynağı ve varsa Pages commit kimliği vardır. X-QuestAtlas-Cache başlığı HIT, MISS veya BYPASS döner. Aramalar, çerezli veya yetkili istekler ve hatalar saklanmaz. Önbellek D1 okumalarını azaltır. Functions çağrıları kotaya dahildir. D1 araması küçük katalog için tüm yayımlanmış kayıtları okur. Büyümeden önce sayfalama ve indeksli arama ekleyin.
 
-İstemcinin MCP ayarlarında yolu kendi kurulumunuza göre değiştirin. HTTP sunucusunun çalışması gerekmez.
+## REST ve MCP
+
+- GET /api/scenarios tüm yayımlanmış kayıtları verir.
+- GET /api/scenarios?q=bilim%20kurgu en fazla 160 karakterlik bir arama alır.
+- GET /api/scenarios/yanki tek kaydı verir. .md veya .json eki dosya indirir.
+
+Yerel stdio istemci ayarı için dosya yolunu değiştirin. MCP ayrı bir bulut servisi olarak yayımlanmaz.
 
 ```json
-{"mcpServers":{"questatlas":{"command":"node","args":["/workspace/questatlas/mcp.js"]}}}
+{"mcpServers":{"questatlas":{"command":"node","args":["/tam/yol/questatlas/mcp.js"]}}}
 ```
 
-Örnek istek — search_scenarios ile korku türünü ara (q = korku). İlk kaydın id değerini get_scenario aracına ver. İki sonu karşılaştır ve kullanım koşullarını özetle.
-
-## İçerik
-
-public/catalog.json içinde bir kaydı kopyalayın. Benzersiz bir id (küçük ASCII harfler, sayı ve tire) seçin. minutes dakika cinsinden tahmini süredir. choices içindeki her action bir ending ile eşleşir. Kullanım koşullarını license alanına yazın. Testleri çalıştırıp sunucuyu ve MCP istemcisini yeniden başlatın.
-
-Örnekler özel prototip içindir. Yayın ve ticari lisans henüz belirlenmedi. Üyelik, dışarıdan yükleme ve satış bu sürümde yoktur.
+search_scenarios aracına q gönderin. Dönen id ile get_scenario çağırın.
 
 ## Cloudflare Pages
 
-Node 24 LTS ile npm ci ve npm run check çalıştırın. npm run cloudflare yerel Pages ortamını açar. Windows başlatıcısı yalnızca Node sunucusunu çalıştırır.
+Git entegrasyonunda dal main, proje kökü depo kökü, NODE_VERSION 24, derleme komutu npm run check ve çıktı dizini out olmalıdır. Özel derleme ayarlarını seçin. Next.js sunucu adaptörü gerekmez. scripts/headers.mjs statik HTML içindeki betikler için CSP özetlerini derlemeden sonra üretir. Yalnızca out yayımlanmalıdır.
 
-- public/ statik siteyi ve herkese açık katalog verisini içerir. Arama ve indirme tarayıcıda yapılır.
-- public/_routes.json yalnız /api/* için Pages Functions çağırır. Bu çağrılar Workers kotasına dahildir. functions/api/[[path]].js ve yerel http.js aynı src/api.js kodunu kullanır.
-- MCP yerel stdio sürecidir. Cloudflare üzerinde uzaktan MCP sunucusu kurulmaz.
-- Gizli depodan yayınlanan Pages sitesi varsayılan olarak herkese açıktır. Demo lisanslarını gözden geçirin. Gizli içerikleri public içine koymayın.
-- Git entegrasyonu için ana dal main, çerçeve None, çıktı public ve derleme komutu npm test. Node sürümünü 24 olarak ayarlayın. Alternatif olarak mevcut questatlas Pages projesine Wrangler ile npm run deploy yayın yapar.
+D1 olmadan da çalışır. D1 kullanmak için Cloudflare hesabında veritabanı oluşturduktan sonra wrangler.jsonc içine gerçek kimlikle şu alanı ekleyin. Önizleme ve üretim verilerini ayrı tutun.
 
-İleride Next.js statik dışa aktarımı seçilirse arayüzü app dizinine taşıyın, mevcut public/index.html dosyasını kaldırın, output ayarını export yapın ve Pages çıktı dizinini out olarak güncelleyin. API katmanı Pages Functions olarak kalabilir. Next.js'in satır içi başlangıç betikleri için CSP ayarını yeniden değerlendirin.
+```json
+{"d1_databases":[{"binding":"DB","database_name":"questatlas","database_id":"GERCEK_KIMLIK"}]}
+```
+
+Yeni üretim veritabanını yayımdan önce hazırlayın. Aşağıdaki komutlar uzak veriyi değiştirir. Mevcut veritabanında önce seed SQL dosyasını inceleyin.
+
+    node scripts/seed.ts
+    npx wrangler d1 migrations apply DB --remote
+    npx wrangler d1 execute DB --remote --file=dist/seed.sql
+
+Git bağlantısı yerine doğrudan yükleme tercih edilirse npm run deploy mevcut questatlas Pages projesine yayın yapar. GitHub deposunun gizli olması Pages sitesini gizli tutmaz. Örnek senaryolar özel demo koşulları içerir. İnternete açmadan önce kullanım izinlerini doğrulayın.

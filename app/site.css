@@ -132,3 +132,12 @@ small {
 dialog button {
   float: right;
 }
+article img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+article {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}

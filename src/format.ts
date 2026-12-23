@@ -1,10 +1,11 @@
-const fold = (s) =>
+import type { Story } from "./story.ts";
+const fold = (s: string) =>
   s
     .toLocaleLowerCase("tr")
     .normalize("NFD")
     .replace(/\p{M}/gu, "")
     .replaceAll("ı", "i");
-export function search(stories, q = "") {
+export function search(stories: Story[], q = "") {
   const words = fold(q).trim().split(/\s+/).filter(Boolean);
   if (!words.length) return stories;
   return stories.filter((s) => {
@@ -24,7 +25,7 @@ export function search(stories, q = "") {
     return words.every((word) => text.includes(word));
   });
 }
-export function markdown(s) {
+export function markdown(s: Story) {
   return [
     "# " + s.title,
     s.genre + " · " + s.minutes + " dk",
