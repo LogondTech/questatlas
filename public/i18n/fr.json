@@ -1,0 +1,127 @@
+[
+  {
+    "id": "yanki",
+    "title": "Station Écho",
+    "genre": "Science-fiction",
+    "minutes": 35,
+    "summary": "Un appel de détresse daté de demain vient de la face cachée de la Lune. C’est ta voix. Entre deux souffles, trois coups sur une vitre.",
+    "cast": "Ada, pilote, et NAR, son ordinateur de bord",
+    "mechanic": "Chaque piste dure trois minutes. Dans douze minutes, la station passera dans l’ombre. Garde les trois dernières pour décider.",
+    "tasks": [
+      "Synchronise les horloges.",
+      "Superpose les trois pistes.",
+      "Repère l’émetteur."
+    ],
+    "dialogue": "Ada — Combien de fois m’as-tu sauvée ? NAR — J’ai compté jusqu’à la nuit où tu as cessé de le faire.",
+    "choices": [
+      {
+        "action": "Relancer l’appel",
+        "ending": "L’Ada d’hier entend les trois coups et change de cap. Elle te fait une place dans la capsule. Derrière la vitre, la station s’éloigne. Le voyant de NAR reprend le compte à zéro. Un éclat."
+      },
+      {
+        "action": "Retirer l’émetteur",
+        "ending": "Enfin, le silence dans la cabine. Tu branches NAR sous le siège. « Je te réveillerai demain matin. » C’est la première fois qu’il emploie le futur."
+      }
+    ],
+    "scenes": [
+      "À l’amarrage, la montre de ton père s’arrête. D’habitude, il suffit de tapoter trois fois le verre. Au troisième coup, la voix se tait dans ton casque.",
+      "Un souffle sur la première piste. Un déclic métallique sur la deuxième. Ton prénom sur la troisième. À l’écoute simultanée, les intervalles entre les déclics donnent des coordonnées. NAR allume un point sur la carte. Ton siège.",
+      "Tu déchires la doublure. Un mot de ta main est épinglé à l’émetteur. « Cette fois, emmène NAR. » L’ombre effleure le hublot. Une seule prise dans la capsule. Pour l’émetteur ou pour NAR."
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "fener",
+    "title": "Veille dans la brume",
+    "genre": "Horreur",
+    "minutes": 25,
+    "summary": "À chaque tour du phare, un bateau se rapproche des récifs. D’après le registre du port, il a sombré il y a quarante ans.",
+    "cast": "Ekin, de garde au phare, et Cem, un enfant à la radio",
+    "mechanic": "Le bateau avance dans la lumière. Dans le noir, des pas montent l’escalier. Tu ne peux bloquer la lentille qu’une fois.",
+    "tasks": [
+      "Lis le numéro à la proue.",
+      "Retrouve la liste des passagers.",
+      "Suis la corde de la cloche."
+    ],
+    "dialogue": "Cem — Maman m’attend toujours sur le ponton ? Ekin — On l’a démonté, Cem. On a gardé la cloche.",
+    "choices": [
+      {
+        "action": "Éclairer la cloche",
+        "ending": "Quarante coups. Deux pistes de pas mouillés repartent côte à côte vers la mer. Au matin, ton nom figure à la première page du registre de garde. Ton service a commencé le jour du naufrage."
+      },
+      {
+        "action": "Viser le large",
+        "ending": "Le bateau suit la lumière et évite les récifs. La voix de Cem s’amenuise en un sifflement. À l’aube, des chaussures d’enfant bien sèches attendent à la porte. Dedans, le sable est encore chaud."
+      }
+    ],
+    "scenes": [
+      "Première nuit de garde. Tu remues le sucre dans ton thé. À la radio, un enfant entend tinter la cuillère. « Un morceau pour moi aussi. » Tu essuies la vitre du coude. Un 47 blanc se dessine à la proue.",
+      "Sur la liste du 47, une femme a tracé un trait à côté du nom de Cem, chaque année à la même date. Trente-neuf traits. Dans la pliure, le crayon taillé pour le quarantième.",
+      "Tu arrêtes le faisceau. Des pieds nus claquent sur les marches. La corde de l’ancienne cloche du ponton monte dans la cage d’escalier. À l’autre bout, ta main. Tu ne te souviens pas d’avoir saisi la corde."
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "bahce",
+    "title": "Le Jardin du sablier",
+    "genre": "Énigmes",
+    "minutes": 40,
+    "summary": "Tu portes la dernière cruche d’eau de l’oasis. Ici, chaque fleur qui s’ouvre coûte une saison à une autre plante.",
+    "cast": "Lale, apprentie jardinière, et un vieux grenadier",
+    "mechanic": "Transfère le printemps d’une plante à l’autre. Au quatrième tour, l’hiver arrive. Tu peux revenir en arrière tant que tu n’as pas versé l’eau.",
+    "tasks": [
+      "Fais éclore la rose.",
+      "Dégage la rigole que dessine son ombre.",
+      "Guide la dernière goutte."
+    ],
+    "dialogue": "Lale — Si tu te dessèches, qui se souviendra du chemin ? Le grenadier — À ton avis, que contient une graine ?",
+    "choices": [
+      {
+        "action": "Arroser le grenadier",
+        "ending": "Les racines éventrent l’ancien lit de la rivière. L’eau jaillit de la fontaine du village. Il ne reste qu’un arbre au jardin. À l’automne, tu offres un grain de grenade à chaque enfant."
+      },
+      {
+        "action": "Arroser les graines",
+        "ending": "Au matin, les branches se taisent. Tu confies les pousses à la caravane dans de petites boîtes. Un an après, la première fillette qui revient te dit qu’elle a trouvé son chemin sans les étoiles."
+      }
+    ],
+    "scenes": [
+      "Chaque matin, ton maître traçait une carte au creux de ta main. La ligne restée en suspens le jour de sa mort s’arrête au seuil desséché de l’oasis. Tu poses la cruche. Une racine s’enroule autour de ta cheville.",
+      "Tu offres à la rose le printemps de la menthe. La menthe jaunit. Sur le mur de pierre, l’ombre de la rose complète le tracé. En grattant le sable de tes ongles, tu découvres une rigole qui se divise en deux.",
+      "Un bras mène au grenadier, l’autre aux graines que la caravane emportera demain. Trop peu d’eau pour les deux. Pour la première fois, c’est à toi de tracer la suite de la carte."
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "apollo-13",
+    "title": "Apollo 13 · Le retour",
+    "genre": "Histoire",
+    "minutes": 20,
+    "summary": "Avril 1970. On renonce à se poser sur la Lune. Pour ramener trois astronautes, il faudra un engin prévu pour deux et un filtre carré.",
+    "cast": "Jim Lovell, Jack Swigert, Fred Haise et le centre de Houston",
+    "mechanic": "D’après les archives de la NASA. Deux équipes racontent la même issue sous deux angles. La question a été conçue pour le jeu.",
+    "tasks": [
+      "Écartez le plan d’alunissage.",
+      "Comparez les filtres des deux modules.",
+      "Reconstituez les étapes du retour."
+    ],
+    "dialogue": "À débattre — Quelle pièce garderiez-vous pour les dernières minutes du vol ?",
+    "choices": [
+      {
+        "action": "Dans la capsule",
+        "ending": "Le 17 avril, trois parachutes se sont ouverts. Odyssey a amerri dans le Pacifique. Les trois hommes partis vers la Lune six jours plus tôt étaient en vie."
+      },
+      {
+        "action": "À Houston",
+        "ending": "À la rentrée atmosphérique, silence radio. Après une longue attente, Odyssey a répondu. Les trois hommes ont été récupérés le 17 avril. La carte du site d’alunissage est restée pliée."
+      }
+    ],
+    "scenes": [
+      "Le 11 avril, Apollo 13 décolle pour la région lunaire de Fra Mauro. Deux jours plus tard, un réservoir d’oxygène explose. Pour économiser l’électricité, l’équipage coupe la plupart des systèmes du module de commande Odyssey.",
+      "Le module lunaire Aquarius devait déposer deux hommes sur la Lune. Il en maintient trois en vie. Le taux de dioxyde de carbone monte. Les cartouches de rechange d’Odyssey sont carrées, les ouvertures d’Aquarius rondes.",
+      "À Houston, on conçoit un adaptateur avec les moyens du bord. Les astronautes raccordent les filtres à l’aide de ruban adhésif, de carton et de plastique. Après avoir contourné la Lune, ils rallument Odyssey pour la rentrée. C’est le seul module doté d’un bouclier thermique."
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://www.nasa.gov/missions/apollo/apollo-13-mission-details/"
+  }
+]

@@ -1,38 +1,48 @@
-import Link from "next/link";
+import { words, path, type Lang } from "../src/languages";
 import Image from "next/image";
 import { ArrowUpRight, Clock3, GitFork } from "lucide-react";
 import type { Story } from "../src/story";
 
 export const storyCover = (id: string) =>
-  "/art/" + (["bahce", "fener", "yanki"].includes(id) ? id : "hero") + ".webp";
+  id === "apollo-13"
+    ? "/art/apollo.svg"
+    : "/art/" +
+      (["bahce", "fener", "yanki"].includes(id) ? id : "hero") +
+      ".webp";
 
-export default function StoryCard({ story }: { story: Story }) {
+export default function StoryCard({
+  story,
+  lang,
+}: {
+  story: Story;
+  lang: Lang;
+}) {
   return (
     <article className="story-card">
-      <Link
+      <a
         className="cover-link"
-        href={"/senaryo/" + story.id + "/"}
+        href={path(lang, story.id)}
         aria-label={story.title}
       >
         <Image src={storyCover(story.id)} alt="" width={680} height={400} />
         <span className="genre">{story.genre}</span>
-      </Link>
+      </a>
       <div className="story-card-body">
         <h3>
-          <Link href={"/senaryo/" + story.id + "/"}>
+          <a href={path(lang, story.id)}>
             {story.title}
             <ArrowUpRight size={18} />
-          </Link>
+          </a>
         </h3>
         <p>{story.summary}</p>
         <div className="story-meta">
           <span>
             <Clock3 size={15} />
-            {story.minutes} dk
+            {story.minutes.toLocaleString(lang)} {words[lang].minutes}
           </span>
           <span>
             <GitFork size={15} />
-            {story.choices.length} final
+            {story.source ? words[lang].views : words[lang].paths}
           </span>
         </div>
       </div>

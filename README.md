@@ -1,6 +1,6 @@
 # QuestAtlas
 
-Türkçe oyun senaryoları için Next.js App Router, TypeScript, Cloudflare Pages Functions ve isteğe bağlı D1. Statik dışa aktarım kullanılır. Üretimde Node sunucusu, ücretli bir servis veya KV gerekmez.
+Yedi dilde açık lisanslı oyun senaryoları için Next.js App Router, TypeScript, Cloudflare Pages Functions ve isteğe bağlı D1. Statik dışa aktarım kullanılır. Üretimde Node sunucusu, ücretli bir servis veya KV gerekmez.
 
 ## Başlangıç
 
@@ -71,7 +71,20 @@ GitHub deposu gizli kalabilir ve Pages sitesi herkese açık olabilir.
 
 Doğrudan yükleme için npm run deploy komutu, Cloudflare hesabına giriş yapıldığında mevcut questatlas Pages projesine kaynak dizininden yayın yapar. Panelden ZIP yüklemek için npm run package:pages komutunu çalıştırın ve dist/pages klasörünün **içeriğini** ZIP'leyin. Pakette derlenmiş _worker.js ve _routes.json dosyaları bulunur. Bu paketi Direct Upload olarak oluşturulmuş bir Pages projesine yükleyin. Git entegrasyonu kullanıyorsanız derleme çıktısı olarak out seçili kalsın.
 
-Katalogdaki demo senaryolar prototip geliştirme ve AI ile inceleme içindir. Senaryoyu içeren bir oyunun yayını ve ticari kullanım için izin gerekir.
+## Açık içerik ve çeviriler
+
+Senaryo metinleri, çevirileri ve bunların JSON ile Markdown sürümleri [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) kapsamındadır. QuestAtlas adını ve ilgili hikâyenin adresini belirtin, lisansa bağlantı verin ve değişiklikleri işaretleyin. Ticari kullanım ve uyarlama serbesttir. Bu lisans uygulama koduna, üçüncü taraf kaynaklara veya eski kapak görsellerine uygulanmaz.
+
+Türkçe için `public/catalog.json`, diğer diller için `public/i18n/{en,de,fr,it,es,ar}.json` dosyalarını düzenleyin. Tüm dillerde aynı kimlikleri ve sırayı koruyun. Arayüz metinleri `src/ui.json` ile `app/hesap/labels.json` içindedir. REST ve MCP Türkçe kataloğu kullanır. Her dilin tam JSON kataloğu ve tekil indirmeleri giriş gerektirmeden sunulur.
+
+Her senaryo üç anlatı sahnesi, görevler ve iki sonuç içerir. Tarihsel anlatıda `source` alanına birincil kaynak bağlantısı koyun. İki anlatıcı aynı doğrulanmış sonucu farklı açılardan ele alır. Oyun için üretilen soruları gerçek kişilerin sözleri gibi sunmayın. `npm run check` çeviri eşleşmelerini, dil yönünü, canonical ve hreflang bağlantılarını, site haritasını ve indirilen dosyaları sınar. Yayından önce her metinde özne, hitap, ipuçları ve olay sırasını ayrıca okuyun.
+
+### Editoryal kaynaklar
+
+- [NASA görev kaydı](https://www.nasa.gov/mission/apollo-13/) ve [görev ayrıntıları](https://www.nasa.gov/missions/apollo/apollo-13-mission-details/) Apollo 13 anlatısının tarihleri ve filtre uyarlaması için kullanıldı.
+- Bilim kurgu için [The Time Machine](https://www.gutenberg.org/ebooks/35) içindeki küçük fiziksel belirtiler ve [Outer Wilds](https://www.mobiusdigitalgames.com/outer-wilds.html) tanıtımındaki zaman döngüsü incelendi. Yankı İstasyonu'nda saatin camına vurmak kimliğe dair bir ipucu verir.
+- Korku için [The Tell-Tale Heart](https://www.gutenberg.org/ebooks/2148) içindeki ses tekrarları ve [DREDGE](https://www.dredge.game/) tanıtımındaki denizcilik işleri incelendi. Sis Nöbeti’nde çay kaşığının sesi gerçeküstü bir konuşmayı başlatır.
+- Bulmaca için [The Secret Garden](https://www.gutenberg.org/ebooks/17396) içindeki gömülü anahtar ve [Monument Valley](https://www.monumentvalleygame.com/) tanıtımındaki değişen yollar incelendi. Kum Saati Bahçesi’nde bir gülün gölgesi yarım kalmış haritayı tamamlar.
 
 ## Hesaplar ve kullanıcı yönetimi
 

@@ -6,6 +6,8 @@ export interface Story {
   summary: string;
   cast: string;
   mechanic: string;
+  scenes: string[];
+  source?: string;
   tasks: string[];
   dialogue: string;
   choices: { action: string; ending: string }[];

@@ -1,0 +1,127 @@
+[
+  {
+    "id": "yanki",
+    "title": "Echo Station",
+    "genre": "Science fiction",
+    "minutes": 35,
+    "summary": "A distress call comes from behind the Moon, dated tomorrow. The voice is yours. Between breaths, someone taps three times on glass.",
+    "cast": "Ada, a pilot, and NAR, her flight computer",
+    "mechanic": "Each recording lasts three minutes. You have twelve until the station enters shadow. Save the last three for your decision.",
+    "tasks": [
+      "Synchronise the clocks.",
+      "Layer the three recordings.",
+      "Locate the transmitter."
+    ],
+    "dialogue": "Ada — How many times have you saved me? NAR — I counted until the night you stopped counting.",
+    "choices": [
+      {
+        "action": "Send the call",
+        "ending": "Yesterday’s Ada hears the taps and changes course. She makes room for you in the rescue pod. As the station shrinks behind the glass, NAR’s light starts counting again. One blink."
+      },
+      {
+        "action": "Pull the transmitter",
+        "ending": "For once the cockpit is quiet. You slide NAR into the socket beneath the seat. “I’ll wake you in the morning,” it says. It has never used the future tense before."
+      }
+    ],
+    "scenes": [
+      "Your watch stops as you dock. It was your father’s. Three taps on the crystal usually do the trick. On the third, the voice in your headset falls silent.",
+      "A breath on the first track. A metallic click on the second. Your name on the third. Play them together and the gaps between clicks spell out coordinates. NAR lights a single point on the map. Your seat.",
+      "You tear through the lining. Pinned to the transmitter is a note in your handwriting. “Take NAR with you this time.” Shadow touches the rim of the window. The pod has one power socket. It can feed the transmitter or NAR."
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "fener",
+    "title": "The Fog Watch",
+    "genre": "Horror",
+    "minutes": 25,
+    "summary": "With every sweep of the lighthouse beam, a ship draws closer to the rocks. The harbour log says she sank forty years ago.",
+    "cast": "Ekin, the keeper, and Cem, a child on the radio",
+    "mechanic": "In light the ship advances. In darkness footsteps climb the stairs. You can lock the lens just once.",
+    "tasks": [
+      "Read the number on the bow.",
+      "Find the passenger list.",
+      "Follow the bell rope."
+    ],
+    "dialogue": "Cem — Is Mum still on the pier? Ekin — They took the pier down, Cem. We kept the bell.",
+    "choices": [
+      {
+        "action": "Light the bell",
+        "ending": "Forty strokes. Two sets of wet footprints lead back to sea, side by side. At dawn your name is on the first page of the duty book. Your first shift began the day the ship sank."
+      },
+      {
+        "action": "Aim out to sea",
+        "ending": "The ship follows the light away from the rocks. Cem’s voice thins to a whistle. At dawn a dry pair of children’s shoes sits by the door. The sand inside is still warm."
+      }
+    ],
+    "scenes": [
+      "Your first night on watch. You’ve just stirred sugar into your tea when a child on the radio hears the spoon. “One for me too.” You wipe the glass with your sleeve. A white 47 rises on the bow.",
+      "Beside Cem’s name on the manifest of the 47, a woman has made one mark on the same day each year. Thirty-nine strokes. The pencil sharpened for the fortieth lies in the fold.",
+      "You stop the beam. Bare feet slap the steps below. The rope from the old pier bell runs up the stairwell. At the other end is your hand. You don’t remember taking hold."
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "bahce",
+    "title": "The Hourglass Garden",
+    "genre": "Puzzle",
+    "minutes": 40,
+    "summary": "You carry the last jug of water in the oasis. Here, every flower that opens costs another plant a season.",
+    "cast": "Lale, an apprentice gardener, and an old pomegranate tree",
+    "mechanic": "Move spring from one plant to another. The fourth transfer brings winter. Undo any move until you pour.",
+    "tasks": [
+      "Bring the rose into bloom.",
+      "Clear the channel traced by its shadow.",
+      "Choose a course for the last drop."
+    ],
+    "dialogue": "Lale — If you dry up, who will remember the way? Tree — What do you think is inside a seed?",
+    "choices": [
+      {
+        "action": "Water the tree",
+        "ending": "Roots split the old riverbed. Water leaps from the village fountain. Only one tree remains in the garden. That autumn you give each child a single pomegranate seed."
+      },
+      {
+        "action": "Water the seeds",
+        "ending": "At dawn the branches are silent. You pack the seedlings in tins for the caravan. A year later the first child to return tells you she found her way without the stars."
+      }
+    ],
+    "scenes": [
+      "Every morning your teacher drew a map on your palm. The line left unfinished the day he died ends at the dry gate of the oasis. When you set the jug down, a root curls round your ankle.",
+      "You give the mint’s spring to the rose. The mint yellows. On the stone wall the rose casts the missing line of your map. Digging with your nails, you uncover a fork in a channel.",
+      "One arm runs to the tree, the other to the seeds the caravan will carry tomorrow. There isn’t enough water to wet both paths. For the first time, the next line on your teacher’s map is yours to draw."
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "apollo-13",
+    "title": "Apollo 13 · Homeward",
+    "genre": "History",
+    "minutes": 20,
+    "summary": "April 1970. The Moon landing is off. Getting three astronauts home will take a craft built for two and a square filter.",
+    "cast": "Jim Lovell, Jack Swigert, Fred Haise and Mission Control",
+    "mechanic": "Based on NASA records. Two teams tell the same outcome from different perspectives. The discussion prompt was written for play.",
+    "tasks": [
+      "Set aside the landing plan.",
+      "Compare the two sets of filters.",
+      "Reconstruct the return sequence."
+    ],
+    "dialogue": "Discussion prompt — Which part would you save for the final minutes of the journey?",
+    "choices": [
+      {
+        "action": "From the capsule",
+        "ending": "On April 17, three parachutes opened. Odyssey splashed down in the Pacific. All three men who had set out for the Moon six days earlier were alive."
+      },
+      {
+        "action": "From Houston",
+        "ending": "Radio contact broke off during reentry. After a long wait, Odyssey answered again. All three crew members were recovered on April 17. The landing map could stay folded."
+      }
+    ],
+    "scenes": [
+      "On April 11, Apollo 13 lifted off for the Fra Mauro region of the Moon. Two days later an oxygen tank exploded. To conserve power in the command module Odyssey, the crew shut down most of its systems.",
+      "The lunar module Aquarius was meant to take two people to the surface. Now it was keeping three alive. Carbon dioxide was building up. Spare filter canisters on Odyssey were square. The sockets on Aquarius were round.",
+      "Engineers in Houston designed an adapter using supplies available on board. With tape, cardboard and plastic, the crew fitted the filters. After looping round the Moon, they powered Odyssey back up for reentry. Only Odyssey had a heat shield."
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://www.nasa.gov/missions/apollo/apollo-13-mission-details/"
+  }
+]

@@ -1,11 +1,20 @@
 "use client";
+import labels from "./labels.json";
+import type { Lang } from "../../src/languages";
 import { useEffect, useState } from "react";
 import type { User } from "../../src/account/model";
 import { accountRequest } from "./request";
 
 type Page = { users: User[]; next: number | null };
 
-export default function UsersPanel({ self }: { self: number }) {
+export default function UsersPanel({
+  self,
+  lang,
+}: {
+  self: number;
+  lang: Lang;
+}) {
+  const t = labels[lang];
   const [page, setPage] = useState<Page>();
   const [cursors, setCursors] = useState([0]);
   const [busy, setBusy] = useState(false);
@@ -19,7 +28,7 @@ export default function UsersPanel({ self }: { self: number }) {
         if (active) setPage(value);
       })
       .catch((error: Error) => {
-        if (active) setNotice(error.message);
+        if (active) setNotice(lang === "tr" ? error.message : t.error);
       });
     return () => {
       active = false;
@@ -32,9 +41,9 @@ export default function UsersPanel({ self }: { self: number }) {
     try {
       await accountRequest("users", { id, change: action });
       setPage(await accountRequest<Page>("users?after=" + after));
-      setNotice("Kullanıcı güncellendi.");
+      setNotice(t.updated);
     } catch (error) {
-      setNotice((error as Error).message);
+      setNotice(lang === "tr" ? (error as Error).message : t.error);
     } finally {
       setBusy(false);
     }
@@ -42,7 +51,7 @@ export default function UsersPanel({ self }: { self: number }) {
 
   return (
     <section className="account-panel">
-      <h2>Kullanıcı yönetimi</h2>
+      <h2>{t.manage}</h2>
       <p role="status" className="notice">
         {notice}
       </p>
@@ -54,12 +63,12 @@ export default function UsersPanel({ self }: { self: number }) {
                 <div className="member-info">
                   <strong>{user.name}</strong>
                   <small>
-                    @{user.login} · {user.role === "admin" ? "Yönetici" : "Üye"}{" "}
-                    · {user.active ? "Etkin" : "Askıda"}
+                    @{user.login} · {user.role === "admin" ? t.admin : t.member}{" "}
+                    · {user.active ? t.active : t.paused}
                   </small>
                 </div>
                 {user.id === self ? (
-                  <small>Sen</small>
+                  <small>{t.you}</small>
                 ) : (
                   <>
                     <button
@@ -72,7 +81,7 @@ export default function UsersPanel({ self }: { self: number }) {
                         )
                       }
                     >
-                      {user.role === "admin" ? "Üye yap" : "Yönetici yap"}
+                      {user.role === "admin" ? t.demote : t.promote}
                     </button>
                     <button
                       className="button button-outline"
@@ -81,7 +90,7 @@ export default function UsersPanel({ self }: { self: number }) {
                         void change(user.id, user.active ? "disable" : "enable")
                       }
                     >
-                      {user.active ? "Askıya al" : "Etkinleştir"}
+                      {user.active ? t.disable : t.enable}
                     </button>
                   </>
                 )}
@@ -97,7 +106,7 @@ export default function UsersPanel({ self }: { self: number }) {
                 setCursors(cursors.slice(0, -1));
               }}
             >
-              Önceki
+              {t.prev}
             </button>
             <button
               className="button button-outline"
@@ -109,7 +118,7 @@ export default function UsersPanel({ self }: { self: number }) {
                 }
               }}
             >
-              Sonraki
+              {t.next}
             </button>
           </div>
         </>

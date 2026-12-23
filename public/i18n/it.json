@@ -1,0 +1,127 @@
+[
+  {
+    "id": "yanki",
+    "title": "Stazione Eco",
+    "genre": "Fantascienza",
+    "minutes": 35,
+    "summary": "Da dietro la Luna arriva una richiesta di soccorso datata domani. La voce è la tua. Tra un respiro e l’altro, tre colpi sul vetro.",
+    "cast": "Ada, pilota, e NAR, il computer di bordo",
+    "mechanic": "Ogni traccia dura tre minuti. Tra dodici la stazione entrerà in ombra. Tieni gli ultimi tre per decidere.",
+    "tasks": [
+      "Sincronizza gli orologi.",
+      "Sovrapponi le tre tracce.",
+      "Localizza il trasmettitore."
+    ],
+    "dialogue": "Ada — Quante volte mi hai salvata? NAR — Ho tenuto il conto fino alla notte in cui hai smesso tu.",
+    "choices": [
+      {
+        "action": "Ripeti la chiamata",
+        "ending": "L’Ada di ieri sente i colpi e cambia rotta. Ti fa posto nella capsula di salvataggio. Oltre il vetro la stazione si fa piccola. La spia di NAR ricomincia a contare. Un lampo."
+      },
+      {
+        "action": "Scollega il trasmettitore",
+        "ending": "Finalmente in cabina cala il silenzio. Colleghi NAR alla presa sotto il sedile. «Domattina ti sveglierò io.» È la prima volta che usa il futuro."
+      }
+    ],
+    "scenes": [
+      "All’attracco si ferma l’orologio di tuo padre. Di solito bastano tre colpetti sul vetro. Al terzo la voce in cuffia tace.",
+      "Un respiro sulla prima traccia. Uno scatto metallico sulla seconda. Il tuo nome sulla terza. Ascoltandole insieme, ricavi dagli intervalli fra gli scatti una serie di coordinate. NAR illumina un punto sulla mappa. Il tuo sedile.",
+      "Strappi la fodera. Sul trasmettitore c’è un biglietto scritto di tuo pugno. «Stavolta porta con te anche NAR.» L’ombra sfiora l’oblò. Nella capsula c’è una sola presa. O il trasmettitore o NAR."
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "fener",
+    "title": "Turno di nebbia",
+    "genre": "Orrore",
+    "minutes": 25,
+    "summary": "A ogni giro del faro una nave si avvicina agli scogli. Secondo il registro del porto è affondata quarant’anni fa.",
+    "cast": "Ekin, di guardia al faro, e Cem, un bambino alla radio",
+    "mechanic": "Alla luce avanza la nave. Al buio salgono i passi. Puoi bloccare la lente una volta sola.",
+    "tasks": [
+      "Leggi il numero a prua.",
+      "Cerca la lista dei passeggeri.",
+      "Segui la corda della campana."
+    ],
+    "dialogue": "Cem — La mamma mi aspetta ancora sul pontile? Ekin — L’hanno smontato, Cem. Ci resta la campana.",
+    "choices": [
+      {
+        "action": "Illumina la campana",
+        "ending": "Quaranta rintocchi. Due file di impronte bagnate tornano al mare fianco a fianco. Al mattino il tuo nome è sulla prima pagina del registro di guardia. Hai preso servizio il giorno del naufragio."
+      },
+      {
+        "action": "Punta al largo",
+        "ending": "La nave segue la luce lontano dagli scogli. La voce di Cem si riduce a un fischio. All’alba trovi un paio di scarpe da bambino, asciutte, sulla soglia. Dentro, la sabbia è ancora calda."
+      }
+    ],
+    "scenes": [
+      "Prima notte di guardia. Mescoli lo zucchero nel tè e un bambino alla radio sente tintinnare il cucchiaino. «Una zolletta anche per me.» Passi la manica sul vetro. A prua appare un 47 bianco.",
+      "Sulla lista della 47 una donna ha tracciato una tacca accanto al nome di Cem ogni anno nello stesso giorno. Trentanove tacche. Tra le pagine la matita è già temperata per la quarantesima.",
+      "Fermi il fascio di luce. Piedi nudi battono sui gradini. La corda della vecchia campana del pontile sale nella tromba delle scale. All’altro capo c’è la tua mano. Non ricordi di averla afferrata."
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "bahce",
+    "title": "Il giardino della clessidra",
+    "genre": "Rompicapo",
+    "minutes": 40,
+    "summary": "Porti l’ultima brocca d’acqua dell’oasi. Qui, per ogni fiore che sboccia, un’altra pianta invecchia di una stagione.",
+    "cast": "Lale, apprendista giardiniera, e un vecchio melograno",
+    "mechanic": "Sposta la primavera da una pianta all’altra. Alla quarta mossa arriva l’inverno. Puoi annullare le mosse finché non versi l’acqua.",
+    "tasks": [
+      "Fai sbocciare la rosa.",
+      "Libera il solco disegnato dall’ombra.",
+      "Scegli il percorso dell’ultima goccia."
+    ],
+    "dialogue": "Lale — Se secchi, chi ricorderà la strada? Melograno — Cosa credi che ci sia dentro un seme?",
+    "choices": [
+      {
+        "action": "Innaffia il melograno",
+        "ending": "Le radici spaccano il vecchio letto del fiume. L’acqua zampilla dalla fontana del paese. Nel giardino resta un albero solo. In autunno regali un chicco di melagrana a ogni bambino."
+      },
+      {
+        "action": "Innaffia i semi",
+        "ending": "Al mattino i rami tacciono. Affidi le piantine alla carovana in barattoli di latta. Un anno dopo la prima bambina che torna ti racconta di aver trovato la strada senza le stelle."
+      }
+    ],
+    "scenes": [
+      "Ogni mattina il maestro ti disegnava una mappa sul palmo. Il tratto rimasto a metà il giorno della sua morte si ferma alla porta riarsa dell’oasi. Posi la brocca e una radice ti avvolge la caviglia.",
+      "Doni alla rosa la primavera della menta. La menta ingiallisce. Sul muro di pietra l’ombra della rosa completa la mappa. Scavi con le unghie e scopri un solco che si biforca.",
+      "Un ramo porta al melograno, l’altro ai semi che partiranno domani con la carovana. L’acqua non basta per entrambi. Per la prima volta tocca a te tracciare una linea sulla mappa del maestro."
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "apollo-13",
+    "title": "Apollo 13 · Ritorno a casa",
+    "genre": "Storia",
+    "minutes": 20,
+    "summary": "Aprile 1970. Niente allunaggio. Per riportare a casa tre astronauti serviranno un veicolo per due e un filtro quadrato.",
+    "cast": "Jim Lovell, Jack Swigert, Fred Haise e la squadra di Houston",
+    "mechanic": "Dagli archivi della NASA. Due squadre raccontano lo stesso esito da prospettive diverse. La domanda è stata scritta per il gioco.",
+    "tasks": [
+      "Accantonate il piano di allunaggio.",
+      "Confrontate i filtri dei due moduli.",
+      "Ricostruite le fasi del rientro."
+    ],
+    "dialogue": "Da discutere — Quale componente conservereste per gli ultimi minuti di volo?",
+    "choices": [
+      {
+        "action": "Dalla capsula",
+        "ending": "Il 17 aprile si aprirono tre paracadute. Odyssey ammarò nel Pacifico. Erano vivi tutti e tre gli uomini partiti per la Luna sei giorni prima."
+      },
+      {
+        "action": "Da Houston",
+        "ending": "Al rientro in atmosfera si interruppero i contatti radio. Dopo una lunga attesa Odyssey rispose. Il 17 aprile furono recuperati tutti e tre gli astronauti. La carta dell’allunaggio poteva restare piegata."
+      }
+    ],
+    "scenes": [
+      "L’11 aprile Apollo 13 decollò verso la regione lunare di Fra Mauro. Due giorni dopo esplose un serbatoio di ossigeno. Per risparmiare energia l’equipaggio spense gran parte dei sistemi del modulo di comando Odyssey.",
+      "Il modulo lunare Aquarius doveva portare due uomini sulla superficie. Ora ne teneva in vita tre. Aumentava l’anidride carbonica. Le cartucce di riserva di Odyssey erano quadrate, le aperture di Aquarius tonde.",
+      "A Houston progettarono un adattatore con i materiali disponibili a bordo. Gli astronauti raccordarono i filtri con nastro adesivo, cartone e plastica. Dopo aver doppiato la Luna riaccesero Odyssey per il rientro. Solo Odyssey aveva lo scudo termico."
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://www.nasa.gov/missions/apollo/apollo-13-mission-details/"
+  }
+]

@@ -1,0 +1,127 @@
+[
+  {
+    "id": "yanki",
+    "title": "Estación Eco",
+    "genre": "Ciencia ficción",
+    "minutes": 35,
+    "summary": "Llega una llamada de socorro desde la cara oculta de la Luna. Lleva fecha de mañana. Es tu voz. Entre dos respiraciones, tres golpes en el cristal.",
+    "cast": "Ada, piloto, y NAR, el ordenador de a bordo",
+    "mechanic": "Cada pista dura tres minutos. En doce la estación entrará en sombra. Reserva los tres últimos para decidir.",
+    "tasks": [
+      "Sincroniza los relojes.",
+      "Superpón las tres pistas.",
+      "Localiza el transmisor."
+    ],
+    "dialogue": "Ada — ¿Cuántas veces me has salvado? NAR — Llevé la cuenta hasta la noche en que tú dejaste de hacerlo.",
+    "choices": [
+      {
+        "action": "Repetir la llamada",
+        "ending": "La Ada de ayer oye los golpes y cambia de rumbo. Te hace sitio en la cápsula de rescate. Tras el cristal, la estación se encoge. La luz de NAR vuelve a contar desde cero. Un destello."
+      },
+      {
+        "action": "Retirar el transmisor",
+        "ending": "Por fin hay silencio en la cabina. Conectas a NAR a la toma bajo el asiento. «Mañana te despertaré yo». Nunca había hablado en futuro."
+      }
+    ],
+    "scenes": [
+      "Al acoplarte se para el reloj de tu padre. Suelen bastar tres golpecitos en el cristal. Al tercero, la voz de los auriculares enmudece.",
+      "Una respiración en la primera pista. Un chasquido metálico en la segunda. Tu nombre en la tercera. Al oírlas juntas, los intervalos entre los chasquidos revelan unas coordenadas. NAR ilumina un punto en el mapa. Tu asiento.",
+      "Rasgas el forro. En el transmisor hay una nota de tu puño y letra. «Esta vez llévate a NAR». La sombra roza la ventanilla. En la cápsula solo hay una toma de corriente. El transmisor o NAR."
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "fener",
+    "title": "Guardia en la niebla",
+    "genre": "Terror",
+    "minutes": 25,
+    "summary": "Con cada giro del faro, un barco se acerca a las rocas. Según el registro del puerto, se hundió hace cuarenta años.",
+    "cast": "Ekin, de guardia en el faro, y Cem, un niño al otro lado de la radio",
+    "mechanic": "Con luz avanza el barco. A oscuras suben unos pasos por la escalera. Solo puedes fijar la lente una vez.",
+    "tasks": [
+      "Lee el número de la proa.",
+      "Busca la lista de pasajeros.",
+      "Sigue la cuerda de la campana."
+    ],
+    "dialogue": "Cem — ¿Mamá sigue esperándome en el muelle? Ekin — Lo desmontaron, Cem. Nos quedamos con la campana.",
+    "choices": [
+      {
+        "action": "Iluminar la campana",
+        "ending": "Cuarenta campanadas. Dos rastros de pisadas mojadas vuelven juntos al mar. Al amanecer tu nombre figura en la primera página del libro de guardia. Tu primer turno empezó el día del naufragio."
+      },
+      {
+        "action": "Apuntar a mar abierto",
+        "ending": "El barco sigue la luz y se aleja de las rocas. La voz de Cem se afina hasta quedar en un silbido. Al alba encuentras unos zapatos de niño secos en la puerta. La arena de dentro aún está caliente."
+      }
+    ],
+    "scenes": [
+      "Primera noche de guardia. Remueves el azúcar en el té y un niño oye por radio el tintineo de la cucharilla. «Un terrón para mí también». Limpias el cristal con la manga. En la proa aparece un 47 blanco.",
+      "En la lista del 47, una mujer ha trazado una raya junto al nombre de Cem el mismo día de cada año. Treinta y nueve rayas. Entre las páginas está el lápiz, ya afilado para la siguiente.",
+      "Detienes el haz de luz. Unos pies descalzos golpean los peldaños. La cuerda de la vieja campana del muelle sube por el hueco de la escalera. En el otro extremo está tu mano. No recuerdas haberla agarrado."
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "bahce",
+    "title": "El jardín del reloj de arena",
+    "genre": "Puzles",
+    "minutes": 40,
+    "summary": "Llevas el último cántaro de agua del oasis. Aquí, por cada flor que se abre, otra planta envejece una estación.",
+    "cast": "Lale, aprendiz de jardinera, y un viejo granado",
+    "mechanic": "Pasa la primavera de una planta a otra. Al cuarto movimiento llega el invierno. Puedes deshacer cada paso hasta verter el agua.",
+    "tasks": [
+      "Haz que florezca la rosa.",
+      "Despeja el surco que dibuja su sombra.",
+      "Elige el rumbo de la última gota."
+    ],
+    "dialogue": "Lale — Si te secas, ¿quién recordará el camino? Granado — ¿Qué crees que hay dentro de una semilla?",
+    "choices": [
+      {
+        "action": "Regar el granado",
+        "ending": "Las raíces abren el viejo cauce. Brota agua de la fuente del pueblo. Solo queda un árbol en el jardín. Ese otoño regalas a cada niño un grano de granada."
+      },
+      {
+        "action": "Regar las semillas",
+        "ending": "Por la mañana las ramas callan. Entregas los brotes a la caravana en pequeñas latas. Un año después, la primera niña que regresa te cuenta que encontró el camino sin mirar las estrellas."
+      }
+    ],
+    "scenes": [
+      "Cada mañana tu maestro te dibujaba un mapa en la palma. El trazo que dejó a medias el día de su muerte acaba en la puerta reseca del oasis. Al posar el cántaro, una raíz te rodea el tobillo.",
+      "Le das a la rosa la primavera de la menta. La menta amarillea. Sobre el muro de piedra, la sombra de la rosa completa el mapa. Escarbas con las uñas y descubres un canal que se bifurca.",
+      "Un ramal conduce al granado, el otro a las semillas que mañana se llevará la caravana. No hay agua para los dos. Por primera vez te toca a ti trazar una línea en el mapa de tu maestro."
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "apollo-13",
+    "title": "Apolo 13 · De vuelta a casa",
+    "genre": "Historia",
+    "minutes": 20,
+    "summary": "Abril de 1970. Se cancela el alunizaje. Para traer de vuelta a tres astronautas harán falta una nave para dos y un filtro cuadrado.",
+    "cast": "Jim Lovell, Jack Swigert, Fred Haise y el equipo de Houston",
+    "mechanic": "Basado en archivos de la NASA. Dos equipos cuentan el mismo desenlace desde perspectivas distintas. La pregunta se escribió para el juego.",
+    "tasks": [
+      "Apartad el plan de alunizaje.",
+      "Comparad los filtros de ambos módulos.",
+      "Reconstruid la secuencia de regreso."
+    ],
+    "dialogue": "Para debatir — ¿Qué pieza guardaríais para los últimos minutos de vuelo?",
+    "choices": [
+      {
+        "action": "Desde la cápsula",
+        "ending": "El 17 de abril se abrieron tres paracaídas. Odyssey amerizó en el Pacífico. Los tres hombres que habían partido hacia la Luna seis días antes estaban vivos."
+      },
+      {
+        "action": "Desde Houston",
+        "ending": "Al entrar en la atmósfera se cortó la comunicación por radio. Tras una larga espera, Odyssey respondió. El 17 de abril rescataron a los tres tripulantes. El mapa del alunizaje podía seguir doblado."
+      }
+    ],
+    "scenes": [
+      "El 11 de abril el Apolo 13 despegó rumbo a la región lunar de Fra Mauro. Dos días después explotó un tanque de oxígeno. Para ahorrar energía, la tripulación apagó casi todos los sistemas del módulo de mando Odyssey.",
+      "El módulo lunar Aquarius debía llevar a dos personas a la superficie. Ahora mantenía a tres con vida. Se acumulaba dióxido de carbono. Los cartuchos de repuesto de Odyssey eran cuadrados y las aberturas de Aquarius, redondas.",
+      "En Houston diseñaron un adaptador con materiales disponibles a bordo. La tripulación conectó los filtros con cinta adhesiva, cartón y plástico. Tras rodear la Luna, reactivaron Odyssey para el regreso. Solo ese módulo tenía escudo térmico."
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://www.nasa.gov/missions/apollo/apollo-13-mission-details/"
+  }
+]

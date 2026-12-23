@@ -1,0 +1,127 @@
+[
+  {
+    "id": "yanki",
+    "title": "Station Echo",
+    "genre": "Science-Fiction",
+    "minutes": 35,
+    "summary": "Hinter dem Mond funkt jemand einen Notruf. Das Datum ist von morgen, die Stimme deine. Zwischen zwei Atemzügen klopft es dreimal an Glas.",
+    "cast": "Pilotin Ada und ihr Bordcomputer NAR",
+    "mechanic": "Jede Aufnahme dauert drei Minuten. In zwölf Minuten gerät die Station in den Schatten. Halte die letzten drei für deine Entscheidung frei.",
+    "tasks": [
+      "Gleiche die Uhren ab.",
+      "Lege die drei Tonspuren übereinander.",
+      "Orte den Sender."
+    ],
+    "dialogue": "Ada — Wie oft hast du mich gerettet? NAR — Ich habe mitgezählt, bis du eines Nachts damit aufgehört hast.",
+    "choices": [
+      {
+        "action": "Den Notruf senden",
+        "ending": "Dein gestriges Ich hört das Klopfen und ändert den Kurs. Ada rückt in der Rettungskapsel zur Seite. Hinter der Scheibe schrumpft die Station. NARs Leuchte zählt wieder von vorn. Ein Blinken."
+      },
+      {
+        "action": "Den Sender ausbauen",
+        "ending": "Endlich ist Ruhe im Cockpit. Du steckst NAR in die Buchse unter dem Sitz. „Ich werde dich morgen wecken.“ Zum ersten Mal spricht NAR im Futur."
+      }
+    ],
+    "scenes": [
+      "Beim Andocken bleibt die Uhr deines Vaters stehen. Meistens helfen drei Klopfer aufs Glas. Beim dritten verstummt die Stimme im Kopfhörer.",
+      "Ein Atemzug auf der ersten Spur. Ein metallisches Klicken auf der zweiten. Dein Name auf der dritten. Zusammen ergeben die Abstände zwischen den Klicks Koordinaten. NAR markiert einen einzigen Punkt auf der Karte. Deinen Sitz.",
+      "Du reißt das Futter auf. Am Sender steckt ein Zettel in deiner Handschrift. „Nimm NAR diesmal mit.“ Der Schatten streift den Fensterrand. Die Kapsel hat nur einen Stromanschluss. Für den Sender oder für NAR."
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "fener",
+    "title": "Nebelwache",
+    "genre": "Horror",
+    "minutes": 25,
+    "summary": "Mit jeder Drehung des Leuchtfeuers kommt ein Schiff den Klippen näher. Laut Hafenbuch ist es vor vierzig Jahren gesunken.",
+    "cast": "Ekin vom Leuchtturm und der Junge Cem am Funkgerät",
+    "mechanic": "Im Licht rückt das Schiff vor, im Dunkeln kommen Schritte die Treppe herauf. Die Linse lässt sich nur einmal arretieren.",
+    "tasks": [
+      "Lies die Nummer am Bug.",
+      "Suche die Passagierliste.",
+      "Folge dem Glockenseil."
+    ],
+    "dialogue": "Cem — Wartet Mama noch am Steg? Ekin — Den Steg gibt es nicht mehr, Cem. Die Glocke haben wir noch.",
+    "choices": [
+      {
+        "action": "Die Glocke anstrahlen",
+        "ending": "Vierzig Schläge. Zwei Spuren nasser Füße führen nebeneinander zurück ins Meer. Morgens steht dein Name auf der ersten Seite des Wachbuchs. Dein Dienst begann am Tag des Untergangs."
+      },
+      {
+        "action": "Aufs Meer leuchten",
+        "ending": "Das Schiff folgt dem Licht von den Klippen fort. Cems Stimme wird zu einem dünnen Pfeifen. Am Morgen stehen trockene Kinderschuhe vor der Tür. Der Sand darin ist noch warm."
+      }
+    ],
+    "scenes": [
+      "Deine erste Nachtwache. Kaum rührst du den Zucker in den Tee, hört ein Kind über Funk den Löffel klirren. „Für mich auch ein Stück.“ Du wischst mit dem Ärmel über die Scheibe. Am Bug erscheint eine weiße 47.",
+      "Auf der Liste der 47 hat eine Frau jedes Jahr am selben Tag einen Strich neben Cems Namen gesetzt. Neununddreißig Striche. Im Falz liegt der Bleistift, frisch gespitzt für den vierzigsten.",
+      "Du hältst das Licht an. Nackte Füße klatschen auf die Stufen. Das Seil der alten Stegglocke läuft durchs Treppenauge nach oben. Am Ende ist deine Hand. Du weißt nicht mehr, wann du zugegriffen hast."
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "bahce",
+    "title": "Der Sanduhrgarten",
+    "genre": "Rätsel",
+    "minutes": 40,
+    "summary": "Du trägst den letzten Krug Wasser der Oase. Für jede Blüte, die sich öffnet, altert eine andere Pflanze um eine Jahreszeit.",
+    "cast": "Gärtnerlehrling Lale und ein alter Granatapfelbaum",
+    "mechanic": "Übertrage den Frühling von einer Pflanze auf die andere. Beim vierten Zug wird es Winter. Bis zum Gießen kannst du jeden Zug zurücknehmen.",
+    "tasks": [
+      "Lass die Rose blühen.",
+      "Lege die Rinne im Schatten frei.",
+      "Lenke den letzten Tropfen."
+    ],
+    "dialogue": "Lale — Wer kennt noch den Weg, wenn du verdorrst? Baum — Was meinst du, was in einem Samen steckt?",
+    "choices": [
+      {
+        "action": "Den Baum gießen",
+        "ending": "Wurzeln brechen das alte Flussbett auf. Wasser sprudelt aus dem Dorfbrunnen. Im Garten steht nur noch ein Baum. Im Herbst schenkst du jedem Kind einen Granatapfelkern."
+      },
+      {
+        "action": "Die Saat gießen",
+        "ending": "Morgens schweigen die Zweige. Du gibst der Karawane die Setzlinge in kleinen Dosen mit. Ein Jahr später erzählt das erste heimkehrende Kind, es habe den Weg ohne die Sterne gefunden."
+      }
+    ],
+    "scenes": [
+      "Jeden Morgen zeichnete dein Meister eine Karte auf deine Handfläche. Die Linie, die an seinem Todestag unvollendet blieb, endet am trockenen Tor der Oase. Als du den Krug absetzt, schlingt sich eine Wurzel um deinen Knöchel.",
+      "Du schenkst der Rose den Frühling der Minze. Die Minze vergilbt. Auf der Steinmauer ergänzt der Schatten der Rose die fehlende Linie. Mit den Fingernägeln legst du eine verzweigte Rinne frei.",
+      "Ein Arm führt zum Baum, der andere zur Saat, die morgen mit der Karawane weiterzieht. Das Wasser reicht nur für einen. Zum ersten Mal zeichnest du selbst auf der Karte deines Meisters weiter."
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "apollo-13",
+    "title": "Apollo 13 · Heimkehr",
+    "genre": "Geschichte",
+    "minutes": 20,
+    "summary": "April 1970. Die Mondlandung fällt aus. Drei Astronauten müssen mit einer Fähre für zwei und einem eckigen Filter nach Hause kommen.",
+    "cast": "Jim Lovell, Jack Swigert, Fred Haise und die Bodencrew in Houston",
+    "mechanic": "Nach NASA-Berichten. Zwei Gruppen schildern denselben Ausgang aus ihrer Sicht. Die Diskussionsfrage gehört zum Spiel.",
+    "tasks": [
+      "Legt den Landeplan beiseite.",
+      "Vergleicht die Filter beider Fahrzeuge.",
+      "Ordnet die Schritte der Rückkehr."
+    ],
+    "dialogue": "Diskussionsfrage — Welches Bauteil würdet ihr bis zu den letzten Flugminuten aufsparen?",
+    "choices": [
+      {
+        "action": "In der Kapsel",
+        "ending": "Am 17. April öffneten sich drei Fallschirme. Odyssey wasserte im Pazifik. Alle drei Männer, die sechs Tage zuvor zum Mond aufgebrochen waren, lebten."
+      },
+      {
+        "action": "In Houston",
+        "ending": "Beim Wiedereintritt brach der Funkkontakt ab. Nach langem Warten meldete sich Odyssey wieder. Am 17. April wurden alle drei geborgen. Die Landekarte konnte zusammengefaltet bleiben."
+      }
+    ],
+    "scenes": [
+      "Am 11. April startete Apollo 13 zur Region Fra Mauro auf dem Mond. Zwei Tage später explodierte ein Sauerstofftank. Um Strom zu sparen, schaltete die Besatzung die meisten Systeme der Kommandokapsel Odyssey ab.",
+      "Die Mondfähre Aquarius sollte zwei Menschen zur Oberfläche bringen. Nun hielt sie drei am Leben. Der Kohlendioxidgehalt stieg. Die Ersatzfilter aus Odyssey waren eckig, die Öffnungen in Aquarius rund.",
+      "In Houston entwarf man mit den an Bord verfügbaren Materialien einen Adapter. Die Crew verband die Filter mit Klebeband, Pappe und Kunststoff. Nach der Mondumrundung fuhr sie Odyssey für den Wiedereintritt wieder hoch. Nur Odyssey hatte einen Hitzeschild."
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://www.nasa.gov/missions/apollo/apollo-13-mission-details/"
+  }
+]

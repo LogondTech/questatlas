@@ -4,77 +4,124 @@
     "title": "Yankı İstasyonu",
     "genre": "Bilim kurgu",
     "minutes": 35,
-    "summary": "Ay yörüngesinde terk edilmiş bir istasyondan yardım çağrısı geliyor. Kayıttaki ses sana ait ve tarih yarını gösteriyor.",
-    "cast": "Pilot Ada ve yalnızca geçmiş zamanla konuşan uçuş bilgisayarı NAR.",
-    "mechanic": "Her kayıt dinlendiğinde saat üç dakika ilerler. On ikinci dakikada istasyon gölgeye girer ve son seçeneğin kilitlenir.",
+    "summary": "Ay’ın arkasından yarın tarihli bir imdat çağrısı geliyor. Ses senin. Nefeslerin arasında biri üç kere cama vuruyor.",
+    "cast": "Pilot Ada ve uçuş bilgisayarı NAR",
+    "mechanic": "Her kayıt üç dakika sürer. İstasyonda gölgeye kadar on iki dakikan var. Son üç dakikayı kararına ayır.",
     "tasks": [
-      "Kenetlen ve hava kilidinin saatini Dünya saatiyle eşleştir.",
-      "Üç kanaldaki parazitleri üst üste getirerek çağrının koordinatlarını bul.",
-      "Koordinatların kendi kokpitini gösterdiğini NAR ile doğrula. Gölgeye girmeden karar ver."
+      "Saatleri eşleştir.",
+      "Üç kaydı üst üste bindir.",
+      "Vericinin yerini bul."
     ],
-    "dialogue": "NAR — Seni kurtarmıştım. Ada — Sonra ne oldu? NAR — Beni buraya bıraktın.",
+    "dialogue": "Ada — Beni kaç kez kurtardın? NAR — Saymayı bıraktığın geceye kadar saydım.",
     "choices": [
       {
-        "action": "Çağrıyı tekrarla",
-        "ending": "Dünkü Ada rotasını değiştirir. Sen kurtulursun ama NAR yeniden beklemeye başlar."
+        "action": "Çağrıyı gönder",
+        "ending": "Dünkü Ada üç vuruşu duyup rotasını değiştiriyor. Kurtarma kapsülünde sana yer açıyor. Camın ardından istasyon küçülürken NAR’ın ışığı yine birden yanıp sönmeye başlıyor."
       },
       {
-        "action": "Gölgeyi bekle",
-        "ending": "Verici susar. NAR yedek güçle ilk kez gelecek zamanda konuşur. İkiniz de bir sonraki gemiye kadar uyuyacaksınız."
+        "action": "Vericiyi sök",
+        "ending": "Kabloyu çekince kokpit ilk kez sessiz. NAR’ı koltuğun altındaki yuvaya takıyorsun. «Sabah seni ben uyandıracağım» diyor. İlk kez gelecek zaman kullanıyor."
       }
     ],
-    "license": "Demo · İndirme, prototip geliştirme ve AI ile inceleme için. Senaryoyu içeren bir oyunu yayımlamak veya senaryoyu ticari amaçla kullanmak için izin gerekir."
+    "scenes": [
+      "İstasyona kenetlendiğinde cebindeki kurmalı saat duruyor. Babandan kalan saati çalıştırmak için cama üç kez vuruyorsun. Kulaklığındaki ses de aynı anda susuyor.",
+      "İlk kayıtta bir nefes, ikincisinde bir metal tıkırtısı, üçüncüsünde senin adın. Üst üste çalınca tıkırtıların arasından bir koordinat dizisi çıkıyor. NAR haritada tek bir nokta yakıyor. Pilot koltuğun.",
+      "Koltuğun astarını yırtıyorsun. Vericiye kendi el yazınla bir not iliştirmişsin. «Bu sefer onu da götür.» Gölge camın kenarına değiyor. Kapsülün tek güç yuvası var. Ya verici ya NAR."
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
   },
   {
     "id": "fener",
     "title": "Sis Nöbeti",
     "genre": "Korku",
     "minutes": 25,
-    "summary": "Her ışık dönüşünde kayalıklara bir adım daha yaklaşan bir gemi var. Liman defterine göre tam kırk yıl önce batmış.",
-    "cast": "Fener bekçisi Ekin ve telsizdeki çocuk Cem.",
-    "mechanic": "Kolu çevirerek ışığı yönlendir. Karanlıkta ayak sesleri yaklaşır, ışıkta gemi hareket eder.",
+    "summary": "Fener her döndüğünde bir gemi kayalıklara yaklaşıyor. Liman defterine göre kırk yıl önce batmış.",
+    "cast": "Bekçi Ekin ve telsizdeki çocuk Cem",
+    "mechanic": "Işıkta gemi ilerler. Karanlıkta merdivendeki ayak sesleri yaklaşır. Merceği yalnız bir kez kilitleyebilirsin.",
     "tasks": [
-      "Merceği temizle ve güvertedeki numarayı oku.",
-      "Seyir defterinde numarayı bul. Mürettebat listesinde Cem’in adını işaretle.",
-      "Merceği kıyıdaki çana ya da açık denize sabitle."
+      "Pruvadaki numarayı oku.",
+      "Yolcu listesini aç.",
+      "Çanın ipini izle."
     ],
-    "dialogue": "Cem — Annem beni iskelede bekliyor mu? Ekin — İskele yıllar önce söküldü.",
+    "dialogue": "Cem — Annem hâlâ iskelede mi? Ekin — İskele söküldü, Cem. Çanı burada.",
     "choices": [
       {
         "action": "Çanı aydınlat",
-        "ending": "Çan kırk kez çalar. Islak ayak izleri bekçi evinde biter. Sabah defterde senin adın vardır."
+        "ending": "Çan kırk kez çalıyor. Aşağıda iki çift ıslak ayak izi yan yana denize dönüyor. Sabah nöbet defterinin ilk sayfasında adın var. Göreve başladığın tarih geminin battığı gün."
       },
       {
-        "action": "Denize çevir",
-        "ending": "Gemi sisin içinde çözülür. Kıyıda sabaha kadar tek bir çocuk şarkısı duyulur."
+        "action": "Işığı açığa çevir",
+        "ending": "Gemi ışığın peşinden kayalıklardan uzaklaşıyor. Cem’in sesi giderek inceliyor. Gün ağarınca kapının dibinde kuru bir çift çocuk ayakkabısı buluyorsun. İçlerinde hâlâ sıcak kum var."
       }
     ],
-    "license": "Demo · İndirme, prototip geliştirme ve AI ile inceleme için. Senaryoyu içeren bir oyunu yayımlamak veya senaryoyu ticari amaçla kullanmak için izin gerekir."
+    "scenes": [
+      "İlk gece nöbetinde çayına şekeri yeni atmışsın. Telsizden bir çocuk kaşığın sesini duyup «Bir tane de bana» diyor. Camı kolunla silince pruvada 47’yi görüyorsun.",
+      "47’nin yolcu listesinde Cem’in adının yanına bir kadın her yıl aynı gün bir çizgi çekmiş. Otuz dokuz çizgi var. Kırkıncı için açılmış kalem hâlâ defterin arasında.",
+      "Işığı durdurunca aşağıdan çıplak ayak sesleri geliyor. Eski iskele çanının ipi merdiven boşluğundan yukarı uzanıyor. Ucunda senin elin var. İpi ne zaman tuttuğunu hatırlamıyorsun."
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
   },
   {
     "id": "bahce",
     "title": "Kum Saati Bahçesi",
     "genre": "Bulmaca",
     "minutes": 40,
-    "summary": "Çölde son vahaya su taşıyorsun. Burada her çiçek açtığında başka bir bitki bir mevsim yaşlanıyor.",
-    "cast": "Çırak Lale ve kökleriyle konuşan yaşlı nar ağacı.",
-    "mechanic": "İki saksı arasında mevsim aktar. Kıştan sonra bitki kurur. Her hamleyi geri alabilirsin.",
+    "summary": "Vahanın son testisini taşıyorsun. Burada bir çiçek açtığında başka bir bitki bir mevsim yaşlanıyor.",
+    "cast": "Bahçıvan çırağı Lale ve yaşlı nar ağacı",
+    "mechanic": "Bir bitkinin baharını ötekine aktar. Dördüncü aktarımda kış gelir. Suyu dökene kadar hamleleri geri alabilirsin.",
     "tasks": [
-      "Yazdaki naneden ilkbahardaki güle bir mevsim vererek ilk kapıyı aç.",
-      "Gülün gölgesindeki kanalı temizle ve suyu köklere taşı.",
-      "Son damlayı nar ağacı ile tohum yatağı arasında paylaştırmadan birini seç."
+      "Gülü açtır.",
+      "Gölgenin çizdiği kanalı temizle.",
+      "Son damlanın yolunu seç."
     ],
-    "dialogue": "Nar — Ben senin yaşındayken bu kumların altında bir nehir vardı.",
+    "dialogue": "Lale — Sen kurursan yolu kim hatırlayacak? Nar — Sence tohumun içinde ne var?",
     "choices": [
       {
         "action": "Narı sula",
-        "ending": "Kökler eski yatağı yarar. Köy suya kavuşur ama bahçe tek ağaçla kalır."
+        "ending": "Kökler eski yatağı yarıyor. Su köyün taş çeşmesinden fışkırıyor. Bahçede tek bir ağaç kalıyor. O sonbahar her çocuğa bir nar tanesi dağıtıyorsun."
       },
       {
         "action": "Tohumları sula",
-        "ending": "Kervan fideleri komşu köylere götürür. Bir yıl sonra çölde yeşil bir yol belirir."
+        "ending": "Sabah narın dalları sessiz. Fideleri küçük tenekelere koyup kervana veriyorsun. Bir yıl sonra köye dönen ilk çocuk, yolu artık yıldızlara bakmadan bulduğunu söylüyor."
       }
     ],
-    "license": "Demo · İndirme, prototip geliştirme ve AI ile inceleme için. Senaryoyu içeren bir oyunu yayımlamak veya senaryoyu ticari amaçla kullanmak için izin gerekir."
+    "scenes": [
+      "Ustan her sabah avucuna bir harita çizerdi. Öldüğü gün yarım kalan çizgi, vahanın kurumuş kapısında bitiyor. Testiyi bırakınca kumun altından bir kök bileğine dolanıyor.",
+      "Nanenin baharını güle veriyorsun. Nane sararıyor. Gülün taş duvara düşen gölgesi haritandaki eksik çizgiyi tamamlıyor. Tırnaklarınla kumu kazınca iki kola ayrılan bir oluk buluyorsun.",
+      "Bir kol narın köklerine, öteki kervanın yarın götüreceği tohumlara uzanıyor. İki oluğu da ıslatacak kadar su yok. Ustanın haritasında ilk kez bir yeri sen çizeceksin."
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "apollo-13",
+    "title": "Apollo 13 · Eve dönüş",
+    "genre": "Tarih",
+    "minutes": 20,
+    "summary": "Nisan 1970. Ay’a inişten vazgeçildi. Üç astronotu Dünya’ya döndürmek için iki kişilik bir araca ve kare bir filtreye ihtiyaç var.",
+    "cast": "Jim Lovell, Jack Swigert, Fred Haise ve Houston ekibi",
+    "mechanic": "NASA kayıtlarından uyarlama. İki ekip aynı olayı farklı açılardan anlatır. Aşağıdaki soru oyun için yazıldı.",
+    "tasks": [
+      "İniş planını kaldır.",
+      "İki aracın filtrelerini karşılaştır.",
+      "Dönüş sırasını kur."
+    ],
+    "dialogue": "Tartışma sorusu — Hangi parçayı dönüşün son dakikalarına kadar saklardınız?",
+    "choices": [
+      {
+        "action": "Kapsülden bak",
+        "ending": "17 Nisan’da üç paraşüt açıldı. Odyssey Pasifik’e indi. Altı gün önce Ay’a doğru yola çıkan üç kişi de sağdı."
+      },
+      {
+        "action": "Houston’dan bak",
+        "ending": "Atmosfere girişte telsiz sustu. Bekleyişin ardından Odyssey yeniden ses verdi. 17 Nisan’da üç mürettebat üyesi de kurtarıldı. İniş haritası artık gereksizdi."
+      }
+    ],
+    "scenes": [
+      "11 Nisan’da Apollo 13, Ay’daki Fra Mauro bölgesine doğru havalandı. İki gün sonra bir oksijen tankı patladı. Komuta modülü Odyssey’nin elektriğini korumak için ekip sistemlerin çoğunu kapattı.",
+      "Ay modülü Aquarius iki kişiyi Ay yüzeyine götürecekti. Şimdi üç kişiyi hayatta tutuyordu. Karbondioksit birikiyordu. Odyssey’nin yedek filtre kutuları kareydi. Aquarius’un yuvaları yuvarlaktı.",
+      "Houston’daki ekip, araçta bulunan malzemelerle bir bağlantı parçası tasarladı. Astronotlar bant, karton ve plastikle filtreleri bağladı. Ay’ın çevresinden dolaşıp Dünya’ya yaklaşınca Odyssey’yi yeniden çalıştırdılar. Isı kalkanı yalnızca Odyssey’de vardı."
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://www.nasa.gov/missions/apollo/apollo-13-mission-details/"
   }
 ]

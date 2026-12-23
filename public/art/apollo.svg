@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400">
+<defs>
+<radialGradient id="sky" cx=".2" cy=".8" r=".9"><stop stop-color="#225571"/><stop offset="1" stop-color="#090f23"/></radialGradient>
+<radialGradient id="earth" cx=".78" cy=".2" r=".7"><stop stop-color="#e4fcff"/><stop offset=".22" stop-color="#60c8f7"/><stop offset=".6" stop-color="#2658a0"/><stop offset="1" stop-color="#0c183a"/></radialGradient>
+<linearGradient id="moon"><stop stop-color="#fff2d1"/><stop offset=".55" stop-color="#997e74"/><stop offset="1" stop-color="#221e31"/></linearGradient>
+<pattern id="stars" width="133" height="117" patternUnits="userSpaceOnUse"><path stroke="#fff" stroke-linecap="round" d="M4 7h1m51 66h.2m54-38h.5m-82 68h.3"/><circle fill="white" cx="76" cy="18" r=".6"/></pattern>
+</defs>
+<path fill="url(#sky)" d="M0 0H760V400H0z"/><path fill="url(#stars)" opacity=".65" d="M0 0H760V400H0z"/>
+<g fill="none" stroke="#73a9b6" opacity=".32"><circle cx="85" cy="339" r="219"/><circle cx="85" cy="339" r="244"/><circle cx="607" cy="136" r="92"/><path d="M0 136H760M607 0V400" stroke-dasharray="5 6"/></g>
+<circle cx="85" cy="339" r="177" fill="url(#earth)" stroke="#8ee6fb" stroke-width="3"/>
+<circle cx="607" cy="136" r="61" fill="url(#moon)"/>
+<g fill="#442e43" opacity=".24"><circle cx="582" cy="109" r="15"/><circle cx="562" cy="139" r="8"/><circle cx="599" cy="160" r="19"/></g>
+<path fill="none" stroke="#ffc478" stroke-width="3" d="M-5 230C118 -32 484 355 667 209C810 95 618 -67 486 97S223 382 174 308"/>
+<g transform="translate(399 191) rotate(135)" fill="#fff5cf"><path d="M28 0L4 -15V15Z"/><path d="M1 -15H-21V15H1Z" fill="#b3c7d5"/><path d="M-24 -6L-35 -10V10L-24 6Z" fill="#fb9648"/></g>
+<text x="688" y="354" text-anchor="end" fill="#fbdaad" font-family="monospace" font-size="21" letter-spacing="5">APOLLO 13</text>
+</svg>

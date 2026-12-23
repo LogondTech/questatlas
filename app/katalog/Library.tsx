@@ -1,11 +1,19 @@
 "use client";
+import { words, type Lang } from "../../src/languages";
 import { useState } from "react";
 import { Search } from "lucide-react";
 import type { Story } from "../../src/story";
 import { search } from "../../src/format";
 import StoryCard from "../StoryCard";
 
-export default function Library({ stories }: { stories: Story[] }) {
+export default function Library({
+  stories,
+  lang,
+}: {
+  stories: Story[];
+  lang: Lang;
+}) {
+  const t = words[lang];
   const [query, setQuery] = useState("");
   const [genre, setGenre] = useState("");
   const [duration, setDuration] = useState("");
@@ -18,9 +26,12 @@ export default function Library({ stories }: { stories: Story[] }) {
   );
   if (sort === "duration") results.sort((a, b) => a.minutes - b.minutes);
   if (sort === "title")
-    results.sort((a, b) => a.title.localeCompare(b.title, "tr"));
+    results.sort((a, b) => a.title.localeCompare(b.title, lang));
   if (sort === "endings")
-    results.sort((a, b) => b.choices.length - a.choices.length);
+    results.sort(
+      (a, b) =>
+        (b.source ? 1 : b.choices.length) - (a.source ? 1 : a.choices.length),
+    );
   function reset() {
     setQuery("");
     setGenre("");
@@ -30,82 +41,71 @@ export default function Library({ stories }: { stories: Story[] }) {
 
   return (
     <>
-      <div
-        className="filter-panel"
-        role="search"
-        aria-label="Senaryo filtreleri"
-      >
-        <label>
-          Arama
-          <span className="search-field">
-            <Search size={19} />
-            <input
-              type="search"
-              placeholder="Başlık, karakter veya konu"
-              value={query}
-              onChange={(e) => setQuery(e.target.value)}
-              maxLength={160}
-            />
-          </span>
-        </label>
-        <label>
-          Tür
-          <select
-            aria-label="Tür"
-            value={genre}
-            onChange={(e) => setGenre(e.target.value)}
+      <div className="genres" role="group" aria-label={t.category}>
+        {["", ...new Set(stories.map((s) => s.genre))].map((g) => (
+          <button
+            key={g}
+            className="button button-outline"
+            aria-pressed={genre === g}
+            onClick={() => setGenre(g)}
           >
-            <option value="">Tüm türler</option>
-            {[...new Set(stories.map((s) => s.genre))].map((g) => (
-              <option key={g}>{g}</option>
-            ))}
-          </select>
+            {g || t.all}
+          </button>
+        ))}
+      </div>
+      <div className="filter-panel" role="search" aria-label={t.library}>
+        <label className="search-field">
+          <Search size={18} />
+          <input
+            type="search"
+            aria-label={t.search}
+            placeholder={t.search}
+            value={query}
+            onChange={(e) => setQuery(e.target.value)}
+            maxLength={160}
+          />
         </label>
-        <label>
-          Süre
-          <select
-            aria-label="Süre"
-            value={duration}
-            onChange={(e) => setDuration(e.target.value)}
-          >
-            <option value="">Tüm süreler</option>
-            <option value="short">30 dk ve altı</option>
-            <option value="long">30 dk üzeri</option>
-          </select>
-        </label>
-        <label>
-          Sırala
-          <select
-            aria-label="Sırala"
-            value={sort}
-            onChange={(e) => setSort(e.target.value)}
-          >
-            <option value="">Katalog sırası</option>
-            <option value="duration">En kısa</option>
-            <option value="title">Başlığa göre</option>
-            <option value="endings">En çok final</option>
-          </select>
-        </label>
+        <select
+          aria-label={t.duration}
+          value={duration}
+          onChange={(e) => setDuration(e.target.value)}
+        >
+          <option value="">{t.duration}</option>
+          <option value="short">{t.short}</option>
+          <option value="long">{t.long}</option>
+        </select>
+        <select
+          aria-label={t.sort}
+          value={sort}
+          onChange={(e) => setSort(e.target.value)}
+        >
+          <option value="">{t.sort}</option>
+          <option value="duration">{t.duration}</option>
+          <option value="title">{t.title}</option>
+          <option value="endings">{t.endings}</option>
+        </select>
       </div>
       <div className="results-heading">
-        <span aria-live="polite">{results.length} senaryo</span>
+        <span aria-live="polite">
+          {t.library} · {results.length.toLocaleString(lang)} /{" "}
+          {stories.length.toLocaleString(lang)}
+        </span>
         {(query || genre || duration || sort) && (
           <button className="button button-outline" onClick={reset}>
-            Filtreleri temizle
+            {t.reset}
           </button>
         )}
       </div>
-      {results.length > 0 ? (
+      {results.length ? (
         <div className="story-grid">
           {results.map((story) => (
-            <StoryCard key={story.id} story={story} />
+            <StoryCard key={story.id} story={story} lang={lang} />
           ))}
         </div>
       ) : (
         <div className="empty-state">
-          <Search size={24} />
-          <h2>Senaryo bulunamadı</h2>
-          <p>Aramanı veya filtrelerini değiştir.</p>
+          <Search />
+          <h2>{t.empty}</h2>
         </div>
       )}
     </>

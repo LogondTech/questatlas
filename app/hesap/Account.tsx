@@ -1,4 +1,6 @@
 "use client";
+import labels from "./labels.json";
+import type { Lang } from "../../src/languages";
 import { useEffect, useState } from "react";
 import { LogIn, LogOut } from "lucide-react";
 import type { User } from "../../src/account/model";
@@ -7,7 +9,8 @@ import { accountRequest } from "./request";
 
 type Session = { configured: boolean; user: User | null };
 
-export default function Account() {
+export default function Account({ lang }: { lang: Lang }) {
+  const t = labels[lang];
   const [session, setSession] = useState<Session>();
   const [name, setName] = useState("");
   const [notice, setNotice] = useState("");
@@ -17,11 +20,7 @@ export default function Account() {
   useEffect(() => {
     const callback = new URLSearchParams(location.search).get("giris");
     if (callback) {
-      setNotice(
-        callback === "askida"
-          ? "Bu hesap askıya alındı."
-          : "GitHub girişi tamamlanamadı. Tekrar deneyebilirsin.",
-      );
+      setNotice(callback === "askida" ? t.suspended : t.loginError);
       history.replaceState(history.state, "", location.pathname);
     }
     accountRequest<Session>("session")
@@ -30,7 +29,7 @@ export default function Account() {
         setName(value.user?.name ?? "");
       })
       .catch((error: Error) => {
-        setNotice(error.message);
+        setNotice(lang === "tr" ? error.message : t.error);
         setFailed(true);
       });
   }, []);
@@ -43,9 +42,9 @@ export default function Account() {
       const value = await accountRequest<{ user: User }>("profile", { name });
       setSession({ configured: true, user: value.user });
       setName(value.user.name);
-      setNotice("Profil kaydedildi.");
+      setNotice(t.saved);
     } catch (error) {
-      setNotice((error as Error).message);
+      setNotice(lang === "tr" ? (error as Error).message : t.error);
     } finally {
       setBusy(false);
     }
@@ -59,7 +58,7 @@ export default function Account() {
       setSession({ configured: true, user: null });
       setName("");
     } catch (error) {
-      setNotice((error as Error).message);
+      setNotice(lang === "tr" ? (error as Error).message : t.error);
     } finally {
       setBusy(false);
     }
@@ -67,30 +66,26 @@ export default function Account() {
 
   return (
     <>
-      <section className="account-panel" aria-label="Profil">
+      <section className="account-panel" aria-label={t.profile}>
         <p role="status" className="notice">
           {notice}
         </p>
-        {!session && !failed && <p>Oturum kontrol ediliyor…</p>}
-        {session && !session.configured && (
-          <p>Bu ortamda GitHub girişi henüz yapılandırılmadı.</p>
-        )}
+        {!session && !failed && <p>{t.checking}</p>}
+        {session && !session.configured && <p>{t.off}</p>}
         {session?.configured && !user && (
           <>
-            <h2>Oturum aç</h2>
-            <p>
-              İlk girişinde GitHub hesabınla bir QuestAtlas profili oluşturulur.
-            </p>
+            <h2>{t.login}</h2>
+            <p>{t.newUser}</p>
             <a href="/api/account/login" className="button button-primary">
-              <LogIn size={18} /> GitHub ile giriş
+              <LogIn size={18} /> {t.github}
             </a>
           </>
         )}
         {user && (
           <>
-            <h2>Profil</h2>
+            <h2>{t.profile}</h2>
             <p>
-              @{user.login} · {user.role === "admin" ? "Yönetici" : "Üye"}
+              @{user.login} · {user.role === "admin" ? t.admin : t.member}
             </p>
             <form
               onSubmit={(event) => {
@@ -99,7 +94,7 @@ export default function Account() {
               }}
             >
               <label>
-                Görünen ad
+                {t.display}
                 <input
                   value={name}
                   onChange={(e) => setName(e.target.value)}
@@ -114,7 +109,7 @@ export default function Account() {
                   className="button button-primary"
                   disabled={busy}
                 >
-                  Profili kaydet
+                  {t.save}
                 </button>
                 <button
                   type="button"
@@ -122,14 +117,14 @@ export default function Account() {
                   disabled={busy}
                   onClick={() => void logout()}
                 >
-                  <LogOut size={16} /> Çıkış yap
+                  <LogOut size={16} /> {t.logout}
                 </button>
               </div>
             </form>
           </>
         )}
       </section>
-      {user?.role === "admin" && <UsersPanel self={user.id} />}
+      {user?.role === "admin" && <UsersPanel lang={lang} self={user.id} />}
     </>
   );
 }
