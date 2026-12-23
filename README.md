@@ -40,7 +40,14 @@ search_scenarios aracına q gönderin. Dönen id ile get_scenario çağırın.
 
 ## Cloudflare Pages
 
-Git entegrasyonunda dal main, proje kökü depo kökü, NODE_VERSION 24, derleme komutu npm run check ve çıktı dizini out olmalıdır. Özel derleme ayarlarını seçin. Next.js sunucu adaptörü gerekmez. scripts/headers.mjs statik HTML içindeki betikleri derlemeden sonra aynı alan adında sunulan ayrı dosyalara taşır. Yalnızca out yayımlanmalıdır.
+Üretim hedefi `https://questatlas.pages.dev`. GitHub Actions, `main` dalına gelen değişikliklerde `.github/workflows/cloudflare-pages.yml` dosyasını çalıştırır. İş akışı Node 24 ile test ve derleme yapar, Pages projesini kontrol eder, gerekirse oluşturur ve Wrangler ile yayımlar. Ardından canlı sürümün commit kimliğini, API'yi ve indirmeleri doğrular.
+
+İlk kurulumda GitHub deposunda **Settings → Secrets and variables → Actions → New repository secret** ile iki gizli değer tanımlayın.
+
+- `CLOUDFLARE_API_TOKEN` için yalnızca hedef hesaba ait **Account → Cloudflare Pages → Edit** izinli bir API tokenı kullanın.
+- `CLOUDFLARE_ACCOUNT_ID` için aynı Cloudflare hesabının Account ID değerini kullanın.
+
+İlk çalıştırma için **Actions → QuestAtlas Cloudflare Pages → Run workflow → main** seçin. Sonraki yayınlar main'e gönderimle başlar. D1 ve OAuth yapılandırması aşağıda açıklanmıştır.
 
 D1 olmadan da çalışır. D1 kullanmak için Cloudflare hesabında veritabanı oluşturduktan sonra wrangler.jsonc içine gerçek kimlikle şu alanı ekleyin. Önizleme ve üretim verilerini ayrı tutun.
 
@@ -54,7 +61,7 @@ Yeni üretim veritabanını yayımdan önce hazırlayın. Aşağıdaki komutlar 
     npx wrangler d1 migrations apply DB --remote
     npx wrangler d1 execute DB --remote --file=dist/seed.sql
 
-Git bağlantısında üretim dalını main seçin. Cloudflare, main dalındaki yeni commit’leri otomatik derleyip yayımlar. GitHub deposu gizli kalabilir ve Pages sitesi herkese açık olabilir.
+GitHub deposu gizli kalabilir ve Pages sitesi herkese açık olabilir. Çift yayın oluşmaması için GitHub Actions kullanırken Cloudflare panelinde ayrıca otomatik Git derlemesi açmayın.
 
 Doğrudan yükleme için npm run deploy komutu, Cloudflare hesabına giriş yapıldığında mevcut questatlas Pages projesine kaynak dizininden yayın yapar. Panelden ZIP yüklemek için npm run package:pages komutunu çalıştırın ve dist/pages klasörünün **içeriğini** ZIP'leyin. Pakette derlenmiş _worker.js ve _routes.json dosyaları bulunur. Bu paketi Direct Upload olarak oluşturulmuş bir Pages projesine yükleyin. Git entegrasyonu kullanıyorsanız derleme çıktısı olarak out seçili kalsın.
 
