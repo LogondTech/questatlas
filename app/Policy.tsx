@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { words, url, type Lang } from "../src/languages";
 const authorities = [
   ["Türkiye · KVKK", "https://www.kvkk.gov.tr/"],
@@ -30,7 +31,9 @@ export default function Policy({
           <p>
             <code>__Host-qa_session</code> · {t.session}
           </p>
-          <a href={url(lang, "privacy")}>{t.privacy}</a>
+          <Link prefetch={false} href={url(lang, "privacy")}>
+            {t.privacy}
+          </Link>
         </>
       ) : (
         <>
@@ -44,7 +47,9 @@ export default function Policy({
               </a>
             ))}
           </div>
-          <a href={url(lang, "cookies")}>{t.cookies}</a>
+          <Link prefetch={false} href={url(lang, "cookies")}>
+            {t.cookies}
+          </Link>
         </>
       )}
       <div className="map-nav">

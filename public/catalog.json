@@ -31,7 +31,16 @@
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "category": "science-fiction",
     "addedAt": "2026-12-23T21:55:51+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Vuruşları kimin yaptığını bul",
+      "action": "Nefesi kayıttan çıkar",
+      "discovery": "Üçüncü vuruştan sonra NAR’ın açılış sesi geliyor.",
+      "consequences": [
+        "Kapsüldeki Ada cebinden ikinci bir saat çıkarıyor. İkisi de aynı saniyede durmuş.",
+        "NAR sabah seni üç vuruşla uyandırıyor. Saati ilk kez kurman gerekmiyor."
+      ]
+    }
   },
   {
     "id": "fener",
@@ -139,7 +148,16 @@
     "source": "https://www.nasa.gov/missions/apollo/apollo-13-mission-details/",
     "category": "history",
     "addedAt": "2026-12-23T23:56:57+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Isı kalkanının izini sür",
+      "action": "İki aracın dönüşteki işlevlerini karşılaştır",
+      "discovery": "Aquarius mürettebatı yaşattı. Atmosfere giriş için gereken kalkan Odyssey’deydi.",
+      "consequences": [
+        "Kapsülün elektriğini korumak dönüş seçeneğini açık tuttu.",
+        "Yerdeki plan filtrelerin yanı sıra Odyssey’nin yeniden çalıştırılmasını da kapsamalıydı."
+      ]
+    }
   },
   {
     "id": "sputnik-1",
@@ -157,9 +175,7 @@
       "Fırlatmadan yaklaşık 96 dakika sonra sinyal geri döndü. Sovyetler Birliği’nin çok ötesindeki dinleyiciler de dinleyebiliyordu. Piller üç hafta dayandı. Sessiz küre, 4 Ocak 1958’de atmosferde yanana kadar dönmeye devam etti."
     ],
     "tasks": [
-      "Olayları zaman sırasına dizin.",
-      "İki bakış açısının dayandığı kanıtları karşılaştırın.",
-      "Kaynağa dönüp tahmininizle gerçek sonucu karşılaştırın."
+      "Neden ikinci geçiş mühendislere ilk sinyalden daha fazlasını anlattı?"
     ],
     "dialogue": "Neden ikinci geçiş mühendislere ilk sinyalden daha fazlasını anlattı?",
     "choices": [
@@ -175,7 +191,16 @@
     "source": "https://en.wikipedia.org/wiki/Sputnik_1",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Yayın süresiyle uçuş süresini ayır",
+      "action": "Pillerin ömrünü son tarihle karşılaştır",
+      "discovery": "Üç haftalık yayın, ocak ayına dek süren yörünge uçuşunun yalnızca bir bölümüydü.",
+      "consequences": [
+        "Sinyalin kesilmesi uydunun düştüğünü kanıtlamaz.",
+        "Radyo dinleyicisinin kaydı uydunun ömründen önce biter."
+      ]
+    }
   },
   {
     "id": "yuri-gagarin",
@@ -193,9 +218,7 @@
       "Gagarin yaklaşık yedi kilometre yükseklikte fırlatıldı. Kapsül ve yolcusu ayrı paraşütlerle Volga yakınlarına indi. Uçuş 108 dakika sürdü. Turuncu takım elbiseli adamı ilk görenler arasında bir kadın ve bir genç kız da vardı."
     ],
     "tasks": [
-      "Olayları zaman sırasına dizin.",
-      "İki bakış açısının dayandığı kanıtları karşılaştırın.",
-      "Kaynağa dönüp tahmininizle gerçek sonucu karşılaştırın."
+      "Bir arama ekibinin neden iki iniş alanı araması gerekiyor?"
     ],
     "dialogue": "Bir arama ekibinin neden iki iniş alanı araması gerekiyor?",
     "choices": [
@@ -229,9 +252,7 @@
       "Tereşkova bir uçuş günlüğü tuttu ve ufku fotoğrafladı. 19 Haziran’da 48 yörünge turundan sonra Altay bölgesinde yere paraşütle atladı. Uzaya uçan ilk kadın, bu uçuşta kendisinden önce uçan tüm Amerikalı astronotların toplamından daha uzun süre orada kalmıştı."
     ],
     "tasks": [
-      "Olayları zaman sırasına dizin.",
-      "İki bakış açısının dayandığı kanıtları karşılaştırın.",
-      "Kaynağa dönüp tahmininizle gerçek sonucu karşılaştırın."
+      "Son gününüzde uçuş kulübünün hangi becerisi en önemliydi?"
     ],
     "dialogue": "Son gününüzde uçuş kulübünün hangi becerisi en önemliydi?",
     "choices": [
@@ -265,9 +286,7 @@
       "Kartal, 20 Temmuz’da Sükunet Denizine indi. Astronotlar Collins’e yeniden katılmak için havalanmadan önce örnekler topladılar ve aletleri yerleştirdiler. 24 Temmuz’da üçü de Pasifik’e sıçrayarak Columbia’daki Dünya’ya döndü."
     ],
     "tasks": [
-      "Olayları zaman sırasına dizin.",
-      "İki bakış açısının dayandığı kanıtları karşılaştırın.",
-      "Kaynağa dönüp tahmininizle gerçek sonucu karşılaştırın."
+      "Bilgisayar aşırı yüklüyken bile Armstrong’a hangi bilgilerin ulaşması gerekiyordu?"
     ],
     "dialogue": "Bilgisayar aşırı yüklüyken bile Armstrong’a hangi bilgilerin ulaşması gerekiyordu?",
     "choices": [
@@ -301,9 +320,7 @@
       "25 Ağustos’ta sonda Neptün’ün kuzey kutbunun üzerinden geçti. Yerçekimi yolunu Triton’a doğru eğdi; burada kamera, donmuş yüzeyin üzerinde yükselen koyu çizgiler ve duman bulutlarını kaydetti. Voyager 2, gezegen düzleminin güneyinde yoluna devam ederek 2018 yılında yıldızlararası uzaya ulaştı."
     ],
     "tasks": [
-      "Olayları zaman sırasına dizin.",
-      "İki bakış açısının dayandığı kanıtları karşılaştırın.",
-      "Kaynağa dönüp tahmininizle gerçek sonucu karşılaştırın."
+      "Ekip canlı talimatları bekleseydi fotoğraflara ne olurdu?"
     ],
     "dialogue": "Ekip canlı talimatları bekleseydi fotoğraflara ne olurdu?",
     "choices": [
@@ -337,9 +354,7 @@
       "Serbest bırakıldıktan sonra kontrolörler teleskopu açtılar ve hizalamayı test ettiler. Ocak 1994’te halk, orijinal fotoğrafların yayılan ışık parçalarını gösterdiği yerde keskin biçimde çözülmüş yıldızlar gördü. Orijinal ayna tamamen aynı kusurla hâlâ yörüngedeydi."
     ],
     "tasks": [
-      "Olayları zaman sırasına dizin.",
-      "İki bakış açısının dayandığı kanıtları karşılaştırın.",
-      "Kaynağa dönüp tahmininizle gerçek sonucu karşılaştırın."
+      "İkinci bir optik hata görüntüyü nasıl daha keskin hale getirebilir?"
     ],
     "dialogue": "İkinci bir optik hata görüntüyü nasıl daha keskin hale getirebilir?",
     "choices": [
@@ -373,9 +388,7 @@
       "Sojourner arka rampadan aşağı yuvarlandı ve kayaları incelemeye başladı. Kimyasal bileşimi ölçmek için yüzeylerine bir sensör yerleştirdi. Bir haftalık çalışma için tasarlanan gezici neredeyse üç ay boyunca çalıştı. İniş aracıyla son başarılı iletişim 27 Eylül’de gerçekleşti."
     ],
     "tasks": [
-      "Olayları zaman sırasına dizin.",
-      "İki bakış açısının dayandığı kanıtları karşılaştırın.",
-      "Kaynağa dönüp tahmininizle gerçek sonucu karşılaştırın."
+      "Ekip neden geziciyi hareket ettirmeden önce yerin resmine ihtiyaç duydu?"
     ],
     "dialogue": "Ekip neden geziciyi hareket ettirmeden önce yerin resmine ihtiyaç duydu?",
     "choices": [
@@ -409,9 +422,7 @@
       "15 Eylül 2017’de Cassini atmosfere girerken anten Dünya’ya dönük kaldı. İticiler, aracı artık sabit tutamaz hale gelinceye kadar artan direnişle mücadele etti. Sinyal kayboldu. Uzay aracı bulutların çok üzerinde parçalandı."
     ],
     "tasks": [
-      "Olayları zaman sırasına dizin.",
-      "İki bakış açısının dayandığı kanıtları karşılaştırın.",
-      "Kaynağa dönüp tahmininizle gerçek sonucu karşılaştırın."
+      "Bir okyanusun keşfedilmesi neden görevin sonu planını değiştirdi?"
     ],
     "dialogue": "Bir okyanusun keşfedilmesi neden görevin sonu planını değiştirdi?",
     "choices": [
@@ -445,9 +456,7 @@
       "Kontrolörler ilk pil üzerinde deneyler yaptı ve sonuçları Philae kış uykusuna yatmadan önce aldı. 2015’te kısa sinyaller geri geldi. Eylül 2016’da Rosetta’daki bir kamera, iniş aracının karanlık bir yarıkta sıkışıp kaldığını ve bir bacağı kayanın üzerinde göründüğünü buldu."
     ],
     "tasks": [
-      "Olayları zaman sırasına dizin.",
-      "İki bakış açısının dayandığı kanıtları karşılaştırın.",
-      "Kaynağa dönüp tahmininizle gerçek sonucu karşılaştırın."
+      "Bir sonraki gün doğumu pili şarj etmeseydi hangi deneylere öncelik verirdiniz?"
     ],
     "dialogue": "Bir sonraki gün doğumu pili şarj etmeseydi hangi deneylere öncelik verirdiniz?",
     "choices": [
@@ -481,9 +490,7 @@
       "Bir enkaz bulutu uzaya yayıldı. Sonraki günlerde gözlemciler parlaklıkta geri dönen düşüşleri ölçtüler. Ekim ayında açıklanan ilk sonuç, yörünge periyodunda yaklaşık 32 dakikalık bir azalmaydı. Daha küçük asteroit devresini daha erken tamamlıyordu."
     ],
     "tasks": [
-      "Olayları zaman sırasına dizin.",
-      "İki bakış açısının dayandığı kanıtları karşılaştırın.",
-      "Kaynağa dönüp tahmininizle gerçek sonucu karşılaştırın."
+      "Hangi gözlem muhteşem bir çarpışmayı ölçülebilir bir yörünge değişikliğinden ayırt edebilir?"
     ],
     "dialogue": "Hangi gözlem muhteşem bir çarpışmayı ölçülebilir bir yörünge değişikliğinden ayırt edebilir?",
     "choices": [
@@ -517,9 +524,7 @@
       "Titanik, 15 Nisan sabahı saat 02.20 sıralarında ortadan kayboldu. Carpathia şafak vakti teknelere ulaştı. Mürettebat, hayatta kalan 700’den fazla kişiyi gemiye getirmek için halatlar, merdivenler ve askılar kullandı. 1.500’den fazla insan öldü. Kurtarma gemisi hayatta kalanları New York’a götürdü."
     ],
     "tasks": [
-      "Olayları zaman sırasına dizin.",
-      "İki bakış açısının dayandığı kanıtları karşılaştırın.",
-      "Kaynağa dönüp tahmininizle gerçek sonucu karşılaştırın."
+      "İlk tekneler yola çıktığında güvertenin görünen güvenliği neden önemliydi?"
     ],
     "dialogue": "İlk tekneler yola çıktığında güvertenin görünen güvenliği neden önemliydi?",
     "choices": [
@@ -553,9 +558,7 @@
       "Navigatör Frank Worsley, adayı denizde iki haftadan fazla kaldıktan sonra buldu. Balina avlama istasyonlarından çok uzağa indiler. Üç adam dağlık iç bölgeleri yürüyerek geçti. Ice, Şili gemisi Yelcho’nun 30 Ağustos’ta Fil Adası’na ulaşmasından önce birçok kurtarma girişimini boşa çıkardı. 22 kişinin tamamı hayattaydı."
     ],
     "tasks": [
-      "Olayları zaman sırasına dizin.",
-      "İki bakış açısının dayandığı kanıtları karşılaştırın.",
-      "Kaynağa dönüp tahmininizle gerçek sonucu karşılaştırın."
+      "Neden kuru araziye ulaşmak keşif gezisini hala tehlikeye atıyordu?"
     ],
     "dialogue": "Neden kuru araziye ulaşmak keşif gezisini hala tehlikeye atıyordu?",
     "choices": [
@@ -589,9 +592,7 @@
       "Aralık ayında Fernando Parrado ve Roberto Canessa dağları yürüyerek geçtiler. Onları Şilili katır sürücüsü Sergio Catalán’dan bir nehir ayırıyordu. Bir taşın etrafına sarılmış bir mesaj suyun üzerinden geçti. Helikopterler 22 ve 23 Aralık’ta diğerleri için geri döndü. On altı kişi hayatta kaldı."
     ],
     "tasks": [
-      "Olayları zaman sırasına dizin.",
-      "İki bakış açısının dayandığı kanıtları karşılaştırın.",
-      "Kaynağa dönüp tahmininizle gerçek sonucu karşılaştırın."
+      "Uçaktaki hangi nesne uzun bir yaya yolculuğu mümkün kıldı?"
     ],
     "dialogue": "Uçaktaki hangi nesne uzun bir yaya yolculuğu mümkün kıldı?",
     "choices": [
@@ -625,9 +626,7 @@
       "Birkaç sondaj ekibi daha geniş rotalarda çalıştı. Ekim ayında bir şaft, Fénix adı verilen ince bir kurtarma kapsülü için hazırdı. 13 Ekim gece yarısından kısa bir süre sonra ilk olarak Florencio Ávalos ortaya çıktı. Vardiya amiri Luis Urzúa, madenciler arasında son sırada yer aldı. 33 kişinin tamamı yeraltında geçen 69 günün ardından geri döndü."
     ],
     "tasks": [
-      "Olayları zaman sırasına dizin.",
-      "İki bakış açısının dayandığı kanıtları karşılaştırın.",
-      "Kaynağa dönüp tahmininizle gerçek sonucu karşılaştırın."
+      "İlk tatbikat sığınağa ulaştığında ne değişti ve ne imkansız kaldı?"
     ],
     "dialogue": "İlk tatbikat sığınağa ulaştığında ne değişti ve ne imkansız kaldı?",
     "choices": [
@@ -656,14 +655,12 @@
     "cast": "Chesley Sullenberger, Jeffrey Skiles",
     "mechanic": "Her sahneden sonra durun. O anda bildiklerinizi yazın ve sonucu okumadan önce bir sonraki adımı tartışın.",
     "scenes": [
-      "15 Ocak 2009’da US Airways’in 1549 sefer sayılı uçuşu, 155 kişiyle LaGuardia Havaalanından ayrıldı. Kalkıştan kısa bir süre sonra Airbus bir Kanada kaz sürüsüne çarptı. Her iki motor da gücünün çoğunu kaybettiği için kabindeki gürültü değişti.",
-      "Kaptan Chesley Sullenberger kontrolü ele alırken, birinci subay Jeffrey Skiles acil durum prosedürleri üzerinde çalışıyordu. Hava trafik kontrolü LaGuardia ve Teterboro’da pistler sundu. Her iki havaalanına da dönmek, mürettebatın toparlayamayacağı yüksekliği tüketecektir. İleride Hudson Nehri uzanıyordu.",
-      "Uçak Midtown Manhattan yakınlarındaki nehre indi. Su kabinin arka kısmına girdi. Yolcular kanatlara ve ön çıkışlara doğru ilerledi. Feribotlar birkaç dakika içinde onlara ulaştı. Birkaç kişi ciddi şekilde yaralanmasına rağmen 155 kişinin tamamı hayatta kaldı."
+      "15 Ocak 2009’da US Airways’in 1549 sefer sayılı uçağı, içinde 155 kişiyle LaGuardia’dan havalandı. Airbus kalkıştan az sonra bir Kanada kazı sürüsüne çarptı. İki motor da itiş gücünün büyük kısmını kaybetti. Kabindekiler önce motor sesinin değiştiğini fark etti.",
+      "Kaptan Chesley Sullenberger kumandayı aldı. Yardımcı pilot Jeffrey Skiles acil durum kontrol listesine geçti. Kule iki pist önerdi. LaGuardia’ya dönebilir ya da Teterboro’ya yönelebilirlerdi. İki manevra da irtifa kaybettirecekti. Tam karşılarında Hudson Nehri uzanıyordu.",
+      "Uçak Manhattan açıklarında nehre indi. Kabinin arka tarafına su dolarken yolcular ön çıkışlara ve kanatlara yöneldi. Birkaç dakika içinde ilk vapurlar yanlarına yanaştı. Ağır yaralananlar oldu. Uçaktaki 155 kişinin tamamı kurtuldu."
     ],
     "tasks": [
-      "Olayları zaman sırasına dizin.",
-      "İki bakış açısının dayandığı kanıtları karşılaştırın.",
-      "Kaynağa dönüp tahmininizle gerçek sonucu karşılaştırın."
+      "Havaalanlarının haritası mürettebata neyi anlatamaz?"
     ],
     "dialogue": "Havaalanlarının haritası mürettebata neyi anlatamaz?",
     "choices": [
@@ -679,7 +676,16 @@
     "source": "https://en.wikipedia.org/wiki/US_Airways_Flight_1549",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Tahliye güzergâhını çiz",
+      "action": "Suyun girdiği yeri bul",
+      "discovery": "Su arkadan girerken yolcular öne ve kanatlara yöneldi.",
+      "consequences": [
+        "Karaya ulaşmadan önce kanatlar bekleme alanı oldu.",
+        "Vapurların gelişiyle tahliye nehir üzerinde devam etti."
+      ]
+    }
   },
   {
     "id": "thailand-cave-rescue",
@@ -697,9 +703,7 @@
       "Ekipler yol boyunca su pompaladı, malzeme yerleştirdi ve kurtarma provası yaptı. Uzman dalgıçlar, çocukları tıbbi gözetim altında su altındaki bölümlerden geçirdi. Dördü 8 Temmuz’da çıktı, dördü de ertesi gün çıktı. 10 Temmuz’da geri kalan çocuklar ve koçları güvenliğe ulaştı."
     ],
     "tasks": [
-      "Olayları zaman sırasına dizin.",
-      "İki bakış açısının dayandığı kanıtları karşılaştırın.",
-      "Kaynağa dönüp tahmininizle gerçek sonucu karşılaştırın."
+      "Grubun ortaya çıkması neden tehlikeyi sona erdirmeden kurtarma planını değiştirdi?"
     ],
     "dialogue": "Grubun ortaya çıkması neden tehlikeyi sona erdirmeden kurtarma planını değiştirdi?",
     "choices": [
@@ -728,24 +732,22 @@
     "cast": "Thomas Farriner, Samuel Pepys",
     "mechanic": "Her sahneden sonra durun. O anda bildiklerinizi yazın ve sonucu okumadan önce bir sonraki adımı tartışın.",
     "scenes": [
-      "2 Eylül sabahının erken saatlerinde Pudding Lane’deki bir fırından alevler yükseldi. Kurak bir yaz, ahşap binaları savunmasız bırakmıştı. Şiddetli rüzgar dar sokaklarda kıvılcımların oluşmasına neden oldu. Nehrin yakınındaki depolarda petrol ve şiddetli yanan diğer mallar bulunuyordu.",
-      "Evlerin yıkılması yangın yolunda boşluklar yaratabilir. İlk kararlar yavaştı ve alevler sokakları işçilerin temizleyebileceğinden daha hızlı geçti. Aileler eşyalarını Thames Nehri’ne taşıdı. Bazıları, güvende kalacağına inanarak St Paul’un taş katedraline kitap bıraktı.",
-      "4 Eylül’de katedral yandı. Rüzgarın hafiflemesi ve yangın söndürme önlemlerinin alınmasıyla ana yangın 5 Eylül’de kontrol altına alındı. Binlerce ev kaybedilmişti. Yeni inşaat kuralları daha fazla tuğla ve taş gerektiriyordu, ancak birçok cadde eski rotalarını takip ediyordu."
+      "2 Eylül sabaha karşı Pudding Lane’deki bir fırından alevler yükseldi. Kurak geçen yazın ardından ahşap evler çıra gibi tutuşuyordu. Rüzgâr kıvılcımları dar sokakların karşısına taşıdı. Nehir kıyısındaki ambarlar yağ ve başka yanıcı maddelerle doluydu.",
+      "Araya boşluk açmak için yangının önündeki evleri yıkmak gerekiyordu. Karar gecikince alevler işçileri geçti. Aileler eşyalarını Thames kıyısına taşıdı. Bazı kitapçılar taş duvarlarına güvenip kitaplarını St Paul Katedrali’ne götürdü.",
+      "4 Eylül’de katedral de yandı. Rüzgâr hafifledi, yıkılan evlerin açtığı boşluklar alevleri durdurmaya başladı. 5 Eylül’de yangın büyük ölçüde denetim altındaydı. Binlerce ev kül olmuştu. Yeni kurallar tuğla ve taş kullanımını artırdı. Sokakların çoğuysa yine eski yerinden geçti."
     ],
     "tasks": [
-      "Olayları zaman sırasına dizin.",
-      "İki bakış açısının dayandığı kanıtları karşılaştırın.",
-      "Kaynağa dönüp tahmininizle gerçek sonucu karşılaştırın."
+      "Alevlerin önünü kesmek için hangi evleri yıkardın? O evlerde oturan ailelerin zararını kim karşılayacak?"
     ],
-    "dialogue": "Bir yangın söndürme hangi kayıpları önleyebilir ve bunun acil maliyetini kim üstlenir?",
+    "dialogue": "Alevlerin önünü kesmek için hangi evleri yıkardın? O evlerde oturan ailelerin zararını kim karşılayacak?",
     "choices": [
       {
         "action": "Yakından",
-        "ending": "Sağlam bir evi terk etmeleri emredilen bir aile, hâlâ uzak görünebilecek bir tehlikeyi önlemek için belli bir kayıpla karşı karşıya kaldı."
+        "ending": "Kapısında yıkım emrini duyan bir aile için yangın hâlâ birkaç sokak ötedeydi. Komşularının evlerini kurtaracak boşluk, kendi evlerinin yerinde açılacaktı."
       },
       {
         "action": "Geniş açıdan",
-        "ending": "Londra’yı yeniden inşa eden insanlar için eski mülk sınırları alevlerden kurtuldu. Bu iddialar sokak planının çoğunun neden geri döndüğünü belirlemeye yardımcı oldu."
+        "ending": "Alevler tapu sınırlarını silmedi. Ev sahipleri kendi arsalarında yeniden inşaata başlayınca sokakların çoğu eski biçimini korudu."
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Great_Fire_of_London",
@@ -769,9 +771,7 @@
       "Kraliyet hükümeti yardım düzenledi ve mahallelere sarsıntı, su seviyesindeki değişiklikler ve hasar hakkında sorular gönderdi. Cevaplar birçok yerden yapılan gözlemleri korudu. Aşağı şehirde, harap olmuş bölgenin büyük bir kısmının yerini yeni bir geniş caddeler ağı oluşturdu. İnşaatçılar ahşap çerçeveleri yığma binalara dahil ettiler."
     ],
     "tasks": [
-      "Olayları zaman sırasına dizin.",
-      "İki bakış açısının dayandığı kanıtları karşılaştırın.",
-      "Kaynağa dönüp tahmininizle gerçek sonucu karşılaştırın."
+      "Eğer araştırmacılar sadece yıkık evlerin sayısını kaydetseydi hangi bilgiler kaybolurdu?"
     ],
     "dialogue": "Eğer araştırmacılar sadece yıkık evlerin sayısını kaydetseydi hangi bilgiler kaybolurdu?",
     "choices": [
@@ -805,9 +805,7 @@
       "Sıvı soğudukça içinden geçmek zorlaştı. Yirmi bir kişi öldü. Uzun bir hukuki soruşturma, tankın yapımını ve şirketin sabotaj iddiasını inceledi. Denetçi şirketi sorumlu tuttu. Boston inşaat projelerinin denetimini sıkılaştırdı."
     ],
     "tasks": [
-      "Olayları zaman sırasına dizin.",
-      "İki bakış açısının dayandığı kanıtları karşılaştırın.",
-      "Kaynağa dönüp tahmininizle gerçek sonucu karşılaştırın."
+      "Tank çöktükten sonra küçük sızıntılara ilişkin daha önceki raporlar neden önemliydi?"
     ],
     "dialogue": "Tank çöktükten sonra küçük sızıntılara ilişkin daha önceki raporlar neden önemliydi?",
     "choices": [
@@ -841,9 +839,7 @@
       "İki bine yakın insan öldü, binlercesi de yaralandı. Ertesi gün kar fırtınası rahatlamayı zorlaştırdı. Massachusetts’ten gelen yardımlar da dahil olmak üzere tıbbi ekipler ve malzemeler demiryoluyla geldi. Halifax daha sonra her yıl geleneksel hale gelen bir jest olarak Boston’a bir Noel ağacı gönderdi."
     ],
     "tasks": [
-      "Olayları zaman sırasına dizin.",
-      "İki bakış açısının dayandığı kanıtları karşılaştırın.",
-      "Kaynağa dönüp tahmininizle gerçek sonucu karşılaştırın."
+      "Neden bir demiryolu mesajı sahilden bağırılan bir uyarıdan daha uzağa gidebilir?"
     ],
     "dialogue": "Neden bir demiryolu mesajı sahilden bağırılan bir uyarıdan daha uzağa gidebilir?",
     "choices": [
@@ -877,9 +873,7 @@
       "Jean-François Champollion çeşitli yazıtları karşılaştırdı ve Kıpti bilgisinden yararlandı. 1822’de hiyerogliflerin fikirlerin yanı sıra sesleri de temsil edebileceğine dair kanıtlar sundu. Çalışmalar yıllarca devam etti ancak Mısır’daki anıtlarla ilgili metinlerde isimler ve cümleler ortaya çıkmaya başlamıştı."
     ],
     "tasks": [
-      "Olayları zaman sırasına dizin.",
-      "İki bakış açısının dayandığı kanıtları karşılaştırın.",
-      "Kaynağa dönüp tahmininizle gerçek sonucu karşılaştırın."
+      "Kraliyet adı neden izole edilmiş bir kuş resminden daha kullanışlıydı?"
     ],
     "dialogue": "Kraliyet adı neden izole edilmiş bir kuş resminden daha kullanışlıydı?",
     "choices": [
@@ -895,7 +889,16 @@
     "source": "https://en.wikipedia.org/wiki/Rosetta_Stone",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Kopyaların izini sür",
+      "action": "Taşın yolculuğuyla metnin yolculuğunu karşılaştır",
+      "discovery": "Taş İngiltere’ye gitti. Kopyaları başka ülkelerde de incelenebildi.",
+      "consequences": [
+        "Bir adı karşılaştırmak için taşın yanında olmak gerekmiyordu.",
+        "Farklı yazıtları yan yana okumak tek bir taşın ötesine geçmeyi sağladı."
+      ]
+    }
   },
   {
     "id": "tutankhamun",
@@ -913,9 +916,7 @@
       "Ekip, nesneleri taşımadan önce fotoğraflarını çekti, numaralandırdı ve sabitledi. Şubat 1923’te mezar odası açıldı. Lahitin etrafını iç içe türbeler çevreliyordu. Mezarın temizlenmesi yaklaşık on yıl sürdü ve kayıtlar, müzelerin daha sonra ayrı ayrı sergileyeceği binlerce nesne arasındaki ilişkileri korudu."
     ],
     "tasks": [
-      "Olayları zaman sırasına dizin.",
-      "İki bakış açısının dayandığı kanıtları karşılaştırın.",
-      "Kaynağa dönüp tahmininizle gerçek sonucu karşılaştırın."
+      "Önce altın nesneleri dışarı çıkararak ne kaybedilebilir?"
     ],
     "dialogue": "Önce altın nesneleri dışarı çıkararak ne kaybedilebilir?",
     "choices": [
@@ -949,9 +950,7 @@
       "1963 yılında Fransız yetkililer mağarayı halka kapattı. Uzmanlar hasarı kontrol altına almak için çalıştı. 1983 yılında yakınlarda iki ünlü bölümün kopyası açıldı. Orijinal galeriler gözlem altında kalırken ziyaretçiler bir kez daha boyalı sürüleri takip edebildi."
     ],
     "tasks": [
-      "Olayları zaman sırasına dizin.",
-      "İki bakış açısının dayandığı kanıtları karşılaştırın.",
-      "Kaynağa dönüp tahmininizle gerçek sonucu karşılaştırın."
+      "Resimleri başka bir kalabalığa göstermeden keşif nasıl paylaşılabilirdi?"
     ],
     "dialogue": "Resimleri başka bir kalabalığa göstermeden keşif nasıl paylaşılabilirdi?",
     "choices": [
@@ -985,9 +984,7 @@
       "Sikkeler, cenaze töreninin yedinci yüzyılın başlarına tarihlenmesine yardımcı oldu. Pretty, buluntuları British Museum’a bağışladı. Savaş sırasında nesneler Londra’da yeraltında korunuyordu. Restoratörler daha sonra kaskı yüzlerce parçadan bir araya getirdi. Oraya gömülen kişinin kimliği ise belirsizliğini koruyor."
     ],
     "tasks": [
-      "Olayları zaman sırasına dizin.",
-      "İki bakış açısının dayandığı kanıtları karşılaştırın.",
-      "Kaynağa dönüp tahmininizle gerçek sonucu karşılaştırın."
+      "Kaldırdığınızda kaybolacak bir gemiyi nasıl kaydedersiniz?"
     ],
     "dialogue": "Kaldırdığınızda kaybolacak bir gemiyi nasıl kaydedersiniz?",
     "choices": [
@@ -1021,9 +1018,7 @@
       "1863’te ekibi, boşluklara sıva döktü ve çevredeki kalıntıları kaldırmadan önce priz almasını bekledi. Alçılarda kumaş kıvrımları ve duruş detayları korunmuştu. Daha sonra araştırmacılar, kalıpları parçalamadan içeride kalanları incelemek için görüntülemeyi kullandılar."
     ],
     "tasks": [
-      "Olayları zaman sırasına dizin.",
-      "İki bakış açısının dayandığı kanıtları karşılaştırın.",
-      "Kaynağa dönüp tahmininizle gerçek sonucu karşılaştırın."
+      "Bir bedenin ana hatları neyi gösterebilir ve bize bir kişi hakkında asla neyi anlatamaz?"
     ],
     "dialogue": "Bir bedenin ana hatları neyi gösterebilir ve bize bir kişi hakkında asla neyi anlatamaz?",
     "choices": [
@@ -1054,12 +1049,10 @@
     "scenes": [
       "1900 civarında sünger avcısı Antikythera adası açıklarında bir batık buldu. İyileşme Atina’ya mermer ve bronz heykeller getirdi. 1902 yılında arkeolog Valerios Stais, daha az dikkat çeken parçalardan birinde bir dişli olduğunu fark etti. Mekanizmanın büyük bir kısmı korozyon katmanlarının içinde gizli kaldı.",
       "Araştırmacılar yazıları ve kadran parçalarını görebiliyordu ancak parçaları güvenli bir şekilde ayıramadılar. Onlarca yıl sonra çekilen radyografilerde örtüşen tekerlekler ortaya çıktı. 2005 yılında bir araştırma ekibi, katmanları sanal olarak ayırmak ve yüzeyin altına gömülü harfleri okumak için yüksek çözünürlüklü X-ışını taramalarını kullandı.",
-      "Dişliler Ay ve Güneş’in döngülerini takvim gösterimlerine ve tutulma tahminlerine bağlıyordu. Mekanizmayı çeviren bir kişi, tek bir ömrün çok ötesindeki tarihleri ​​keşfedebilir. Eksik parçalar, ön ekranın yeniden yapılandırılması için hâlâ yer bırakıyor."
+      "Dişliler Ay ve Güneş’in döngülerini takvim gösterimlerine ve tutulma tahminlerine bağlıyordu. Mekanizmayı çeviren bir kişi, tek bir ömrün çok ötesindeki tarihleri keşfedebilir. Eksik parçalar, ön ekranın yeniden yapılandırılması için hâlâ yer bırakıyor."
     ],
     "tasks": [
-      "Olayları zaman sırasına dizin.",
-      "İki bakış açısının dayandığı kanıtları karşılaştırın.",
-      "Kaynağa dönüp tahmininizle gerçek sonucu karşılaştırın."
+      "Önerilen dişli düzenini orijinal bronzu bozmadan nasıl test edersiniz?"
     ],
     "dialogue": "Önerilen dişli düzenini orijinal bronzu bozmadan nasıl test edersiniz?",
     "choices": [
@@ -1093,9 +1086,7 @@
       "1979 yılında ilk çukurun üzerinde bir müze açıldı. Daha sonra yapılan kazılarda daha fazla formasyon ortaya çıkarıldı ve figürlerin atölyelerde nasıl yapıldığına dair yeni kanıtlar ortaya çıktı. Takımlar artık rengi sabitlemek ve parçaları eşleştirmek için uzun süreler harcıyor. İmparatorun merkezi mezar odası açılmadan kaldı."
     ],
     "tasks": [
-      "Olayları zaman sırasına dizin.",
-      "İki bakış açısının dayandığı kanıtları karşılaştırın.",
-      "Kaynağa dönüp tahmininizle gerçek sonucu karşılaştırın."
+      "Bir kazı ekibi boyalı bir figürü neden kısmen gömülü bırakmaya karar verebilir?"
     ],
     "dialogue": "Bir kazı ekibi boyalı bir figürü neden kısmen gömülü bırakmaya karar verebilir?",
     "choices": [
@@ -1129,9 +1120,7 @@
       "2001 yılında yapılan bir muayenede sol omuzda bir ok ucu ortaya çıktı. Daha sonraki taramalar büyük bir kan damarında hasar olduğunu gösterdi. Bu keşif, adamın ölümüyle ilgili açıklamaları değiştirdi, ancak hayatta kalan hiçbir kanıt onu vuran kişinin kimliğini tespit edemedi. Müze cesedi soğutmalı bir odada tutuyor."
     ],
     "tasks": [
-      "Olayları zaman sırasına dizin.",
-      "İki bakış açısının dayandığı kanıtları karşılaştırın.",
-      "Kaynağa dönüp tahmininizle gerçek sonucu karşılaştırın."
+      "Taramada ok ucu göründüğünde hangi sonuç değişti?"
     ],
     "dialogue": "Taramada ok ucu göründüğünde hangi sonuç değişti?",
     "choices": [
@@ -1165,9 +1154,7 @@
       "Araştırmacılar arkeolojiyi, kemiklerin tarihini, tarihsel kayıtları ve yaşayan akrabalardan alınan genetik kanıtları karşılaştırdılar. Şubat 2013’te üniversite Richard III’ün kimliğini duyurdu. Mart 2015’te kalıntıları Leicester Katedrali’nde yeniden gömüldü."
     ],
     "tasks": [
-      "Olayları zaman sırasına dizin.",
-      "İki bakış açısının dayandığı kanıtları karşılaştırın.",
-      "Kaynağa dönüp tahmininizle gerçek sonucu karşılaştırın."
+      "Eğer iskelet kilisenin dışında bulunmuş olsaydı, hangi kanıtların hâlâ önemi olurdu?"
     ],
     "dialogue": "Eğer iskelet kilisenin dışında bulunmuş olsaydı, hangi kanıtların hâlâ önemi olurdu?",
     "choices": [
@@ -1201,9 +1188,7 @@
       "11 Ekim 1982’de yüzen bir vinç gövdeyi kaldırdı. Kıyıda kereste ıslak tutuldu ve daha sonra kontrollü kurutmadan önce yıllarca stabilize edici bir maddeyle işlendi. Portsmouth’taki bir müze, geminin hayatta kalan kısmını güvertesinden çıkarılan nesnelerle bir araya getirdi."
     ],
     "tasks": [
-      "Olayları zaman sırasına dizin.",
-      "İki bakış açısının dayandığı kanıtları karşılaştırın.",
-      "Kaynağa dönüp tahmininizle gerçek sonucu karşılaştırın."
+      "Yüzyıllardır su altında hayatta kalmayı başarmış bir gemi için temiz hava neden yeni bir tehlikeydi?"
     ],
     "dialogue": "Yüzyıllardır su altında hayatta kalmayı başarmış bir gemi için temiz hava neden yeni bir tehlikeydi?",
     "choices": [
@@ -1237,9 +1222,7 @@
       "Kalabalık büyümeye devam etti. O akşam geç saatlerde gardiyanlar, her zamanki kontroller olmadan geçidi açtı. Bunu diğer kontrol noktaları takip etti. İnsanlar akrabalarıyla tanıştı, bilmediği sokaklarda yürüdü ve sabah olmadan evlerine döndü. Almanya’nın resmi olarak yeniden birleşmesi neredeyse on bir ay sonra, 3 Ekim 1990’da gerçekleşti."
     ],
     "tasks": [
-      "Olayları zaman sırasına dizin.",
-      "İki bakış açısının dayandığı kanıtları karşılaştırın.",
-      "Kaynağa dönüp tahmininizle gerçek sonucu karşılaştırın."
+      "Aynı duyuru kontrol noktasında nasıl iki farklı beklenti doğurabilir?"
     ],
     "dialogue": "Aynı duyuru kontrol noktasında nasıl iki farklı beklenti doğurabilir?",
     "choices": [
@@ -1273,9 +1256,7 @@
       "6 Nisan’da Gandi yasayı hiçe sayarak kıyıdan tuz topladı. Başka yerlerdeki insanlar tuz yapmaya veya toplamaya başladı. Bunu Gandhi’nin Mayıs ayında tutuklanması da dahil olmak üzere kitlesel tutuklamalar izledi. Vergi yürüyüşten sağ çıktı ama bir yolda başlayan hareket artık kıyı şeridinde tekrarlanabiliyordu."
     ],
     "tasks": [
-      "Olayları zaman sırasına dizin.",
-      "İki bakış açısının dayandığı kanıtları karşılaştırın.",
-      "Kaynağa dönüp tahmininizle gerçek sonucu karşılaştırın."
+      "Tuz seçimi neden Dandi’den uzak insanların katılmasına izin verdi?"
     ],
     "dialogue": "Tuz seçimi neden Dandi’den uzak insanların katılmasına izin verdi?",
     "choices": [
@@ -1309,9 +1290,7 @@
       "1956’da bir federal mahkeme Browder - Gayle davasında ayrımcılığa karşı karar verdi. Yargıtay kararı onadı. Siparişin Aralık ayında Montgomery’ye ulaşmasının ardından organizatörler boykota son verdi. 21 Aralık’ta Siyah yolcular, 381 gün süren protestonun ardından entegre otobüslere bindiler."
     ],
     "tasks": [
-      "Olayları zaman sırasına dizin.",
-      "İki bakış açısının dayandığı kanıtları karşılaştırın.",
-      "Kaynağa dönüp tahmininizle gerçek sonucu karşılaştırın."
+      "Araç paylaşımları ilk haftadan sonra dursaydı boykota ne olurdu?"
     ],
     "dialogue": "Araç paylaşımları ilk haftadan sonra dursaydı boykota ne olurdu?",
     "choices": [
@@ -1345,9 +1324,7 @@
       "Eylül ayında konsey tasarıyı 18’e karşı 20 oyla kabul etti. 19 Eylül’de vali tasarıyı imzalayarak yasalaştırdı. Kadınlar Kasım seçimleri öncesinde kayıt yaptırmak için akın etti. Kendi kendini yöneten bir ülkede ilk kez kadınlar ulusal parlamento seçimlerinde oy kullanabildi. Parlamentoya aday olma hakkı 1919’da geldi."
     ],
     "tasks": [
-      "Olayları zaman sırasına dizin.",
-      "İki bakış açısının dayandığı kanıtları karşılaştırın.",
-      "Kaynağa dönüp tahmininizle gerçek sonucu karşılaştırın."
+      "Kanun değişir değişmez neden kayıt acil hale geldi?"
     ],
     "dialogue": "Kanun değişir değişmez neden kayıt acil hale geldi?",
     "choices": [
@@ -1381,9 +1358,7 @@
       "Jean-Jacques Dessalines ve diğer komutanlar mücadeleye devam etti. Hastalık Fransız seferini zayıflattı. Kasım 1803’te Haiti kuvvetleri Vertières Muharebesini kazandı. 1 Ocak 1804’te Gonaïves’te bağımsızlık ilan edildi. Louverture aylar önce bir Fransız hapishanesinde ölmüştü."
     ],
     "tasks": [
-      "Olayları zaman sırasına dizin.",
-      "İki bakış açısının dayandığı kanıtları karşılaştırın.",
-      "Kaynağa dönüp tahmininizle gerçek sonucu karşılaştırın."
+      "Köleliği ortadan kaldıran daha önceki bir kararname neden bağımsızlık sorununu çözmede başarısız oldu?"
     ],
     "dialogue": "Köleliği ortadan kaldıran daha önceki bir kararname neden bağımsızlık sorununu çözmede başarısız oldu?",
     "choices": [
@@ -1417,9 +1392,7 @@
       "Ertesi gün meclis Mustafa Kemal’i başkan seçti. Yürütme Konseyini örgütledi ve milli mücadeleyi yönlendirdi. Ocak 1921’de yeni bir anayasa ulusun egemenliğini sağladı. İlk toplantının yapıldığı tarih Türkiye’de ulusal bayram haline geldi."
     ],
     "tasks": [
-      "Olayları zaman sırasına dizin.",
-      "İki bakış açısının dayandığı kanıtları karşılaştırın.",
-      "Kaynağa dönüp tahmininizle gerçek sonucu karşılaştırın."
+      "Yeni seçimlerin yanında İstanbul’dan milletvekillerinin gelişi neden önemli oldu?"
     ],
     "dialogue": "Yeni seçimlerin yanında İstanbul’dan milletvekillerinin gelişi neden önemli oldu?",
     "choices": [
@@ -1453,9 +1426,7 @@
       "Afrika Ulusal Kongresi, Ulusal Meclis’teki 400 sandalyenin 252’sini kazandı. 9 Mayıs’ta meclis Mandela’yı başkan seçti. Ertesi gün Pretoria’da ulusal birlik hükümetinin başında göreve başladı. Sıradan bir oylama, anayasal güç aktarımının bir parçası haline gelmişti."
     ],
     "tasks": [
-      "Olayları zaman sırasına dizin.",
-      "İki bakış açısının dayandığı kanıtları karşılaştırın.",
-      "Kaynağa dönüp tahmininizle gerçek sonucu karşılaştırın."
+      "Oy pusulasındaki küçük bir çıkartma neden bu seçimin tarihine ait?"
     ],
     "dialogue": "Oy pusulasındaki küçük bir çıkartma neden bu seçimin tarihine ait?",
     "choices": [
@@ -1489,9 +1460,7 @@
       "15 Ağustos 1914’te Ancon buharlısı resmî açılış geçişini yaptı. Havuzlar gemileri göl seviyesine, yaklaşık 26 metreye çıkarıp diğer tarafta tekrar denize indiriyordu. Atlas ve Pasifik okyanusları arasındaki yol kısaldı. 1999’un sonunda kanalın denetimi bütünüyle Panama’ya geçti."
     ],
     "tasks": [
-      "Olayları zaman sırasına dizin.",
-      "İki bakış açısının dayandığı kanıtları karşılaştırın.",
-      "Kaynağa dönüp tahmininizle gerçek sonucu karşılaştırın."
+      "Tasarımcılar neden rotanın büyük bir bölümünü kasıtlı olarak sular altında bıraktı?"
     ],
     "dialogue": "Tasarımcılar neden rotanın büyük bir bölümünü kasıtlı olarak sular altında bıraktı?",
     "choices": [
@@ -1525,9 +1494,7 @@
       "10 Mayıs’ta hatlar Promontory Zirvesi’nde buluştu. Telgraf operatörleri törenin haberini ülke geneline yaydı. Değerli tören çivileri çıkarıldı ve sıradan donanım pistin güvenliğini sağladı. Eskiden aylar süren yolculuklar günler alabiliyordu, ancak yolcuların hâlâ bağlantı kurması gerekiyordu."
     ],
     "tasks": [
-      "Olayları zaman sırasına dizin.",
-      "İki bakış açısının dayandığı kanıtları karşılaştırın.",
-      "Kaynağa dönüp tahmininizle gerçek sonucu karşılaştırın."
+      "Törenin bir fotoğrafı çerçevenin dışında ne bırakırdı?"
     ],
     "dialogue": "Törenin bir fotoğrafı çerçevenin dışında ne bırakırdı?",
     "choices": [
@@ -1561,9 +1528,7 @@
       "Makine raydan çıktı ve ilk uçuşta 120 feet yol kat etti. Kardeşler sırayla gitti. Dördüncü uçuşta Wilbur 59 saniye boyunca havada kaldı. Daha sonra bir fırtına uçağı devirdi ve o sezon kullanılamayacak kadar hasar gördü. Fotoğraf hayatta kaldı."
     ],
     "tasks": [
-      "Olayları zaman sırasına dizin.",
-      "İki bakış açısının dayandığı kanıtları karşılaştırın.",
-      "Kaynağa dönüp tahmininizle gerçek sonucu karşılaştırın."
+      "İlk fotoğraf çekildikten sonra kardeşler neden üç uçuş daha yaptı?"
     ],
     "dialogue": "İlk fotoğraf çekildikten sonra kardeşler neden üç uçuş daha yaptı?",
     "choices": [
@@ -1597,9 +1562,7 @@
       "Spiker dereceyi okumaya başladı. Seyirciler “üç” sözünü duyar duymaz öyle bir bağırdı ki gerisi duyulmadı. Resmî derece 3 dakika 59,4 saniyeydi. Sadece 46 gün sonra John Landy Finlandiya’da daha hızlı koştu. Rekor yedi hafta bile dayanmadı."
     ],
     "tasks": [
-      "Olayları zaman sırasına dizin.",
-      "İki bakış açısının dayandığı kanıtları karşılaştırın.",
-      "Kaynağa dönüp tahmininizle gerçek sonucu karşılaştırın."
+      "Neden iki sporcu kazanmayı beklemedikleri bir yarışa liderlik etmeyi kabul etsin?"
     ],
     "dialogue": "Neden iki sporcu kazanmayı beklemedikleri bir yarışa liderlik etmeyi kabul etsin?",
     "choices": [
@@ -1633,9 +1596,7 @@
       "Owens 5 Ağustos’ta 200 metreyi kazandı. Dört gün sonra Amerika sprint bayrak yarışının açılış ayağını koştu. Ekip dünya rekoru kırdı. Amerika Birleşik Devletleri’ne döndüğünde, kalabalıklar zaferlerini kutlarken bile hâlâ ırk ayrımcılığıyla karşı karşıyaydı."
     ],
     "tasks": [
-      "Olayları zaman sırasına dizin.",
-      "İki bakış açısının dayandığı kanıtları karşılaştırın.",
-      "Kaynağa dönüp tahmininizle gerçek sonucu karşılaştırın."
+      "Sonuç sayfası bize Berlin hakkında ne söyleyebilir ve neyi dışarıda bırakıyor?"
     ],
     "dialogue": "Sonuç sayfası bize Berlin hakkında ne söyleyebilir ve neyi dışarıda bırakıyor?",
     "choices": [
@@ -1669,9 +1630,7 @@
       "Bikila yarışı 2 saat 15 dakika 16,2 saniyede tamamladı. İlk Etiyopya Olimpiyat şampiyonu oldu. Dört yıl sonra, apandisit ameliyatından sadece birkaç hafta sonra Tokyo’da bu kez ayakkabılarla maratonu tekrar kazandı."
     ],
     "tasks": [
-      "Olayları zaman sırasına dizin.",
-      "İki bakış açısının dayandığı kanıtları karşılaştırın.",
-      "Kaynağa dönüp tahmininizle gerçek sonucu karşılaştırın."
+      "İkinci zafer, ayakkabılarla ilgili hangi sonucun savunulmasını zorlaştırır?"
     ],
     "dialogue": "İkinci zafer, ayakkabılarla ilgili hangi sonucun savunulmasını zorlaştırır?",
     "choices": [
@@ -1705,9 +1664,7 @@
       "Anlam netleştikten sonra kalabalık, Olimpiyat jimnastiğinde ilk mükemmel 10’u kutladı. Comăneci, Montreal’de altı mükemmel not daha aldı. Bireysel genel yarışmada, düz olmayan barlarda ve denge aletinde altın madalya kazandı."
     ],
     "tasks": [
-      "Olayları zaman sırasına dizin.",
-      "İki bakış açısının dayandığı kanıtları karşılaştırın.",
-      "Kaynağa dönüp tahmininizle gerçek sonucu karşılaştırın."
+      "Rutini kaçıran bir seyirciye skoru nasıl açıklarsınız?"
     ],
     "dialogue": "Rutini kaçıran bir seyirciye skoru nasıl açıklarsınız?",
     "choices": [
@@ -1741,9 +1698,7 @@
       "Rudolph Alman koşucuyu yakaladı ve çizgiyi ilk önce geçti. Tek bir Olimpiyatta atletizmde üç altın madalya kazanan ilk Amerikalı kadın oldu. Clarksville’de dönüş kutlamalarının Siyah ve beyaz sakinlere birlikte açık olması konusunda ısrar etti."
     ],
     "tasks": [
-      "Olayları zaman sırasına dizin.",
-      "İki bakış açısının dayandığı kanıtları karşılaştırın.",
-      "Kaynağa dönüp tahmininizle gerçek sonucu karşılaştırın."
+      "Son yarış neden bireysel sprintlerin test edemeyeceği bir şeyi talep etti?"
     ],
     "dialogue": "Son yarış neden bireysel sprintlerin test edemeyeceği bir şeyi talep etti?",
     "choices": [
@@ -1777,9 +1732,7 @@
       "Switzer Boston’a doğru devam etti ve yolculuğunu yaklaşık dört saat yirmi dakikada tamamladı. Daha sonra kadınların koşması için daha fazla fırsat için kampanya yürüttü. Boston, 1972’de resmi olarak kadınları kabul etti. Olaydan elli yıl sonra, 2017’de tekrar 261 giyerek sahaya geri döndü."
     ],
     "tasks": [
-      "Olayları zaman sırasına dizin.",
-      "İki bakış açısının dayandığı kanıtları karşılaştırın.",
-      "Kaynağa dönüp tahmininizle gerçek sonucu karşılaştırın."
+      "Bir kursa katılmakla resmi bir numara almak arasındaki fark neden önemlidir?"
     ],
     "dialogue": "Bir kursa katılmakla resmi bir numara almak arasındaki fark neden önemlidir?",
     "choices": [
@@ -1813,9 +1766,7 @@
       "Sekizinci raundun sonuna doğru Ali iplerden ayrıldı ve peş peşe isabetli yumruklar indirdi. Foreman yere düştü ve hakem saymayı bitirmeden ayağa kalkamadı. Ali yeniden ağır sıklet şampiyonuydu. İplere yaslanarak rakibi yorma taktiği “rope-a-dope” adıyla anıldı."
     ],
     "tasks": [
-      "Olayları zaman sırasına dizin.",
-      "İki bakış açısının dayandığı kanıtları karşılaştırın.",
-      "Kaynağa dönüp tahmininizle gerçek sonucu karşılaştırın."
+      "Bir seyirci, iplerde sıkışıp kalan bir boksör ile orada kalmayı seçen bir boksör arasındaki farkı nasıl anlayabilir?"
     ],
     "dialogue": "Bir seyirci, iplerde sıkışıp kalan bir boksör ile orada kalmayı seçen bir boksör arasındaki farkı nasıl anlayabilir?",
     "choices": [
@@ -1849,9 +1800,7 @@
       "Kaleci Jim Craig ve takım arkadaşları son kornaya kadar 4-3 üstünlüğü korudu. İki gün sonra Amerikalılar hâlâ Finlandiya’yla oynamak zorundaydı. Tekrar geriden gelip 4-2 kazanıp altın madalyayı garantilediler. Sovyetler Birliği gümüş aldı."
     ],
     "tasks": [
-      "Olayları zaman sırasına dizin.",
-      "İki bakış açısının dayandığı kanıtları karşılaştırın.",
-      "Kaynağa dönüp tahmininizle gerçek sonucu karşılaştırın."
+      "İlk maçın Olimpiyat finali olarak adlandırılması neden yanlış izlenim uyandırsın ki?"
     ],
     "dialogue": "İlk maçın Olimpiyat finali olarak adlandırılması neden yanlış izlenim uyandırsın ki?",
     "choices": [
@@ -1885,9 +1834,7 @@
       "Uzatmalarda Jerzy Dudek, Andriy Şevçenko’nun iki yakın mesafe vuruşunu art arda çıkardı. Seri penaltılarda Milan’ın son vuruşunda yine aynı ikili karşılaştı. Dudek topu kurtardı. Penaltılarda 3-2 üstünlük kuran Liverpool, Avrupa’nın en büyük kupasını beşinci kez kaldırdı."
     ],
     "tasks": [
-      "Olayları zaman sırasına dizin.",
-      "İki bakış açısının dayandığı kanıtları karşılaştırın.",
-      "Kaynağa dönüp tahmininizle gerçek sonucu karşılaştırın."
+      "Maç sırasında Alonso neden ikinci bir şans yakaladı da Shevchenko son kurtarıştan sonra şansı yakalayamadı?"
     ],
     "dialogue": "Maç sırasında Alonso neden ikinci bir şans yakaladı da Shevchenko son kurtarıştan sonra şansı yakalayamadı?",
     "choices": [
@@ -1903,7 +1850,16 @@
     "source": "https://en.wikipedia.org/wiki/2005_UEFA_Champions_League_final",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "İki penaltıyı ayırt et",
+      "action": "Alonso ile Şevçenko’nun vuruşlarını karşılaştır",
+      "discovery": "Alonso maç sürerken dönen topa vurabildi. Seri penaltılarda ikinci vuruş yoktu.",
+      "consequences": [
+        "Dida’nın ilk kurtarışından sonra oyun devam etti.",
+        "Dudek’in son kurtarışıyla seri bitti."
+      ]
+    }
   },
   {
     "id": "seoul-weightlifting",
@@ -1921,9 +1877,7 @@
       "Koparmada 152,5, silkmede 190 kilo kaldırdı. Toplamda 342,5 kiloyla dünya rekorunu kırıp altın madalya kazandı. Barselona ve Atlanta’da da zirveye çıkarak üst üste üç olimpiyat şampiyonluğu elde etti."
     ],
     "tasks": [
-      "Olayları zaman sırasına dizin.",
-      "İki bakış açısının dayandığı kanıtları karşılaştırın.",
-      "Kaynağa dönüp tahmininizle gerçek sonucu karşılaştırın."
+      "Sonuç sayfasındaki sayılar neden bu madalyanın öyküsünün sadece bir kısmını anlatıyor?"
     ],
     "dialogue": "Sonuç sayfasındaki sayılar neden bu madalyanın öyküsünün sadece bir kısmını anlatıyor?",
     "choices": [
@@ -2291,29 +2245,38 @@
     "genre": "Korku",
     "addedAt": "2026-12-24T01:27:00+03:00",
     "minutes": 15,
-    "summary": "Babaannenin evini satmadan önce mutfağı boyamaya geldin. Duvardan söktüğün her kâğıdın altında aynı boy çizelgesi var.",
-    "cast": "Ev sahibi",
+    "summary": "Alıcılar sabah gelecek. Babaannenin mutfağında bir tek kapının arkası kaldı. Ruloyu sürdüğünde duvar kâğıdı bileğine kadar sıyrılıyor.",
+    "cast": "Evin varisi",
     "scenes": [
-      "İlk katmanda kardeşinin adını buldun. Tarih, onu dereye götürdüğün gündü. O akşam eve bir tek sen dönmüştün. Çizginin yanına iliştirilmiş süt dişini avucuna aldın.",
-      "İkinci katmanda tarih bir yıl ileriydi. Çizgi de üç santim yukarıdaydı. Kâğıtları soymaya devam ettin. Son çizgiyi okumak için merdivene çıkman gerekti. Dün atılmıştı.",
-      "Arkadaki sıva kabardı. İçeriden bir dirsek duvarı yokladı. Başının üstünde, tavana yakın bir yerden kardeşin seslendi. Senden yine boyunu ölçmeni istiyordu."
+      "İlk çizginin yanında kardeşinin adı var. O yaz cetveli başına sen dayamıştın. Boyu uzun çıksın diye topuklarını kaldırınca ikiniz de gülmüştünüz. Tarihi ezbere biliyorsun. Öğleden sonra dereye gittiniz. Akşam eve tek başına döndün. Çizginin ucunda sararmış bir bant, altında da küçücük bir süt dişi var.",
+      "Süngeri sıcak suya batırıp kâğıdı gevşetiyorsun. Alttaki çizgi üç santim daha yukarıda. Aynı gün, bir yıl sonra. Babaannen her yaz mutfağı yeniden kaplatırdı. Annene sorsan rutubetten. Şimdi ayaklarının dibinde on yedi yaz birikti. Son tarihi okumak için merdivene çıkıyorsun. Dün. Oysa dün burada, kapı kilitliyken, sabahtan akşama kadar sen çalıştın.",
+      "Merdivenin son basamağında yanağını duvara yaslıyorsun. İçeride biri de aynısını yapıyor. Sıvanın altında bir dirsek kıpırdıyor. «Topuklarım yerde», diyor kardeşin. «İstersen bak.» Aşağıya bakıyorsun. Süpürgeliğin altından su sızıyor. İki ıslak ayak izi senin ayakkabılarının üstünde bitiyor. Cebindeki kalemi çıkarıyorsun."
     ],
-    "mechanic": "Her ölçüm için duvarda bir işaret bırak.",
+    "mechanic": "İlk tarihle son tarihi karşılaştır. Duvarın hangi yüzünde durduğuna dikkat et.",
     "tasks": [
-      "Çizgilerin hangi yönde ilerlediğini takip et."
+      "Kardeşinin boyunu son kez ölç. Hangi yaştaki hâlini eve alacaksın?"
     ],
     "dialogue": "Kalemi nereye dayayacaksın?",
     "choices": [
       {
-        "action": "Tavana bir çizgi çek",
-        "ending": "Tavan, kâğıt gibi ikiye ayrıldı. Kardeşin doğrulurken bütün katlar yükseldi. Sokaktan bakınca apartman artık öbürlerinden bir pencere daha uzundu. O pencerenin önünde küçücük kaldın."
+        "action": "Tavana çiz",
+        "ending": "Tavan ortasından yırtılıyor. Kardeşin doğruldukça üst katlar yükseliyor. Karşı kaldırıma kaçıp pencereleri sayıyorsun. Fazladan bir tane var. Ardında kısa boylu bir çocuk merdivene çıkmış, elinde senin kalemin."
       },
       {
         "action": "İlk çizginin üstünden geç",
-        "ending": "Sıva dizlerinin hizasına kadar çöktü. Önlüğü ıslak bir çocuk mutfağa çıktı. Elinden tuttuğun anda duvarda annenin yazısı belirdi. Bu defa senin boyunu ölçmeye başlamıştı."
+        "ending": "Sıva dizlerinin hizasında dökülüyor. Islak önlüklü bir çocuk mutfağa adım atıyor. Elini tuttuğunda duvarda annenin yazısı beliriyor. Senin adın, bugünün tarihi. Çocuk cetveli başına dayayıp topuklarını indirmeni istiyor."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Süt dişinin kime ait olduğunu öğren",
+      "action": "Bandı buharla gevşet",
+      "discovery": "Bandın arkasında annenin yazısıyla senin adın var. Dilinle azı dişinin yerindeki boşluğu yokluyorsun. Bu sabah orada bir diş vardı.",
+      "consequences": [
+        "Yukarıdaki çocuk gülümsüyor. Ağzında senin eksik dişin parlıyor.",
+        "Çocuk avucunu açıyor. «Bunu dere kenarında düşürmüştün», diyor. Elinde senin çocukluk fotoğrafın var. Arkasına kayıp ilanı basılmış."
+      ]
+    }
   },
   {
     "id": "kite-pass",
@@ -2326,26 +2289,35 @@
     "summary": "Toprak kayması nedeniyle bir karavan bir dağ köyünün üzerinde mahsur kalır. Boşluğu aşan tek şey kağıttan bir uçurtmadır.",
     "cast": "Uçurtma yapımcısı",
     "scenes": [
-      "Tepeden yeğeninizin uçurtmasının yamalı kırmızı kuyruğunu tanıyorsunuz. Çocuk ipe bir kalem bağladı. Mesajında ​​köy köprüsünün yerinde olmadığı ve aşağıda bir doktorun beklediği belirtiliyor.",
-      "Uçurtma için çok ağır bir tırmanma ipi bobininiz var. Bir tüccar inişteki son yer karşılığında üç uzunlukta ipek kordon teklif ediyor. Katırlardan sorumlu kadın sessizce tezgâhın ambalajını açıyor.",
-      "Öğleden sonra rüzgarı bir saatten kısa sürede yön değiştiriyor. Doktor uzak taraftan iki bayrakla işaret veriyor. Biri şelalenin arkasındaki dar bir çıkıntıyı işaret ediyor."
+      "Geçidin üstünde kırmızı, yamalı bir kuyruk gördün. Yeğeninin uçurtması. İpine bir not bağlamış. Köprüyü sel götürmüş, doktor aşağıda bekliyormuş.",
+      "Sırtındaki halatı uçurtma taşıyamaz. Tüccar üç top ipek ip çıkardı. Karşılığında aşağıya inecek son kişinin kendisi olmasını istiyor. Katırcı kadınsa yükleri çözüp dokuma tezgâhını sökmeye başladı.",
+      "Rüzgâr bir saate kalmadan dönecek. Karşı kıyıda doktor iki bayrak sallıyor. Birini şelalenin arkasındaki dar kaya çıkıntısına doğru uzattı."
     ],
-    "mechanic": "Çizgileri ağırlıklarına göre sıralayın.",
+    "mechanic": "İpek ipin, halatın ve uçurtmanın hangi yükleri taşıyabileceğini karşılaştır.",
     "tasks": [
-      "Daha ağır bir şeyi taşımak için en hafif ipi kullanın."
+      "Rüzgâr dönmeden geçidi aş ve doktora ulaş."
     ],
-    "dialogue": "Karavanı nasıl indireceksin?",
+    "dialogue": "Kafileyi karşıya nasıl geçireceksin?",
     "choices": [
       {
-        "action": "Bir halat geçişi inşa edin",
-        "ending": "Uçurtma boşluğun üzerinden ipek çekiyor. İpek ipi çeker. Akşam karanlığında her yolcu aşağıda güvendedir. Tüccar söz verdiği yere sahip çıkıyor ve sökülmüş tezgâhı kucaklayarak en son aşağıya iniyor."
+        "action": "İpek iple halatı çek",
+        "ending": "Uçurtma ipek ipi karşıya taşıdı. Doktor ipe bağlı halatı çekip kayaya sabitledi. Hava karardığında herkes aşağıdaydı. Söz verdiğin gibi son sırayı tüccara bıraktın. Kucağında sökülmüş tezgâhla indi."
       },
       {
-        "action": "Çıkıntıyı takip et",
-        "ending": "Katır sürücüsü suyun arkasında eski dayanak yerleri bulur. Rüzgar değişmeden doktora ulaşırsınız. Uçurtma bir ay boyunca geçidin üzerinde kalarak gezginler için gizli yolu işaret ediyor."
+        "action": "Şelalenin arkasından dolaş",
+        "ending": "Katırcı kadın suyun ardındaki eski basamakları buldu. Rüzgâr dönmeden doktora yetiştiniz. Uçurtma bir ay boyunca geçidin üstünde kaldı. Yolu bilmeyenler kırmızı kuyruğun altından yürüdü."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Uçurtmayı geri getir",
+      "action": "Kuyruğundaki düğümü aç",
+      "discovery": "Yamanın içinde ikinci bir makara var.",
+      "consequences": [
+        "Yeğenin makarayı sarınca uçurtma halat boyunca geri kayıyor.",
+        "Bir ay sonra yeğeninle ipi topluyorsunuz. Yama şelalenin kokusunu taşıyor."
+      ]
+    }
   },
   {
     "id": "water-tax",
@@ -2362,7 +2334,7 @@
       "Takas sırasında katip ona ikinci bir makbuz gösterir. Madenciler gece vardiyasını soğutmak için bulutun oluşturduğu gölgeyi satın aldılar. Her iki sözleşme de geçerlidir. Onlar tartışırken kuru bir rüzgar kenarlardaki suyu sıyırıyor.",
       "Mina balonları denetlerdi. En eski sözleşme önceliğini veren acil durum maddesini hatırlıyor. Arşivde her iki yerleşimden önce yazılmış üçüncü bir iddia buluyor."
     ],
-    "mechanic": "Her üç sözleşmedeki tarihleri ​​karşılaştırın.",
+    "mechanic": "Her üç sözleşmedeki tarihleri karşılaştırın.",
     "tasks": [
       "Bir nehrin yağmura sahip olup olamayacağına karar verin."
     ],
@@ -2409,7 +2381,16 @@
         "ending": "Lonca dükkân sözünden döndü. Köylüler ceza olarak toplanan unla ortak bir fırın açtılar. Bir yıl sonra aynı tahtın önüne bu kez fırının sözcüsü olarak çıktın."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Taşın geldiği yeri bul",
+      "action": "Kırık yüzünü una bastır",
+      "discovery": "Unda sarayın değirmen damgası çıkıyor.",
+      "consequences": [
+        "Avucunda kalan son taşı sarayın kapısına bıraktın. Sabah değirmenci dükkânına geldi.",
+        "Denetim sarayın ambarına kadar uzandı. Ortak fırının ilk çuvalını değirmenci sırtında getirdi."
+      ]
+    }
   },
   {
     "id": "paired-lamps",
@@ -2446,6 +2427,15 @@
       "question": "İki fener kaç saniye sonra yeniden birlikte yanar?",
       "answer": 24,
       "solution": "6 × 4 = 8 × 3"
+    },
+    "sideQuest": {
+      "goal": "Kürekçiye sessiz bir işaret öğret",
+      "action": "Küreğin sapına iki kez dokun",
+      "discovery": "İki vuruşta küreği sudan çıkarıyor.",
+      "consequences": [
+        "Dönüşte kürek kayaya bir karış kala havalanıyor.",
+        "Sabah kayadaki adam da iki kez vuruyor. Küreği ona uzatıyorsun."
+      ]
     }
   },
   {
@@ -2510,7 +2500,16 @@
         "ending": "Kadın bakım ekibinin kayıp üyesi olduğunu söyledi. Telsiz konuşmasını bütün istasyonlara aktardın. Kabin zamanında durdu. Kırmızı çantadan arızalı kapının üç hafta önce yazılmış raporu çıktı."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Kırmızı çantanın sahibini doğrula",
+      "action": "Bagaj etiketini büyüt",
+      "discovery": "Etikette yolcu adı yerine bir sicil numarası var.",
+      "consequences": [
+        "Müfettiş o numarayı silinmiş vardiya satırında buluyor.",
+        "Kadın sicil numarasını telsizden okuyor. Kayıtla raporu aynı dosyaya koyuyorsun."
+      ]
+    }
   },
   {
     "id": "choir-stalls",
@@ -3340,29 +3339,38 @@
     "genre": "Gizem",
     "addedAt": "2026-12-24T01:27:00+03:00",
     "minutes": 15,
-    "summary": "Bir satranç kulübünden istifa eden üç özdeş mektup, üç farklı kişinin el yazısıyla gelir.",
+    "summary": "Satranç kulübüne üç istifa mektubu geliyor. Metinler kelimesi kelimesine aynı, el yazıları farklı.",
     "cast": "Kulüp sekreteri",
     "scenes": [
-      "Üyeler bunları yazmayı reddediyor. Zarfların üçü de menekşe kokuyor. Her imza görünmez bir dairenin etrafında kıvrılıyor, sanki yazar kağıdın üzerine bir fincan koymaktan kaçınmak zorundaymış gibi.",
-      "Kulüpte bir yığın eski turnuva kağıdı bulacaksınız. Bir zamanlar bir vazonun alt köşesinden menekşe suyu sızıyordu. Geriye kalan sayfalardaki imzalar harflerle aynı eğriyi takip ediyor.",
-      "Yarınki oylama binanın otele dönüştürülüp dönüştürülmeyeceğine karar verecek. Üç üyenin yokluğunda geliştirici çoğunluğa sahiptir. Kulübün yazıcısı akşam için çoktan yola çıktı."
+      "Üç üye de mektupları yazmadığını söylüyor. Zarflar menekşe kokuyor. İmzalar sanki kâğıdın üstünde bir fincan varmış gibi aynı görünmez çemberin çevresinden dolanıyor.",
+      "Kulübün dolabında eski turnuva çizelgelerini buluyorsun. Bir zamanlar masadaki vazodan sızan su, sayfaların alt köşesinde halka bırakmış. Üyeler ıslak yere değmemek için imzalarını kıvırmış. Mektuplardakiyle aynı kavis.",
+      "Yarın kulüp binasının otele dönüştürülmesi oylanacak. Üç üye oy kullanamazsa müteahhit çoğunluğu alacak. Matbaacı dükkânı kapatıp gitmiş. Cama vuran son ışıkta iki kâğıdı üst üste tutuyorsun."
     ],
-    "mechanic": "İmzaları bir pencereye göre hizalayın.",
+    "mechanic": "Mektuplardaki imzaları turnuva çizelgelerindekilerle karşılaştır.",
     "tasks": [
-      "Eski turnuva kağıtlarını kimin topladığını kontrol edin."
+      "Oylama başlamadan üç üyenin oy hakkını geri al."
     ],
-    "dialogue": "Eksik oyları nasıl geri yükleyebilirsiniz?",
+    "dialogue": "Yönetim kurulunu nasıl ikna edeceksin?",
     "choices": [
       {
-        "action": "Orijinal sayfaları getirin",
-        "ending": "Mürekkep eğrileri mükemmel bir şekilde eşleşiyor. Matbaacı, mektupları davetiye olarak tanımlayan bir yönetmenin imzalarının kopyalandığını kabul ediyor. Üç üye de oy kullanıyor. Kulüp tek oyla açık kalır."
+        "action": "Çizelgeleri toplantıya götür",
+        "ending": "İmzaların kıvrımları noktasına kadar örtüşüyor. Matbaacı bir yöneticinin isteğiyle imzaları kopyaladığını anlatıyor. Davetiyeye basacağını sanmış. Üç üye de oy veriyor. Kulüp tek oy farkla kurtuluyor."
       },
       {
-        "action": "Üyeleri tekrar imzalamaya davet edin",
-        "ending": "Her üye yönetim kurulu önünde yeni bir başvuru imzalar. Geliştirici, birinin iki kez katılamayacağına itiraz ediyor. Başkan onun kabulünü kaydeder ve üç oyu da sayar. Eski vazo oy sandığına dönüşüyor."
+        "action": "Üç üyeye yeniden başvuru imzalat",
+        "ending": "Müteahhit yerinden fırlıyor. «Zaten üyeler, iki kez kayıt yaptıramazlar!» Başkan bu sözleri tutanağa geçirtiyor. Üçüne de oy pusulası veriliyor. Eski vazo o gün sandık oluyor."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Vazonun sahibini bul",
+      "action": "Tabanındaki keçeyi kaldır",
+      "discovery": "Altında kulübün ilk kadın şampiyonunun adı var.",
+      "consequences": [
+        "Şampiyonun kızı ilk çizelgeyi kulübe bağışlıyor.",
+        "Oylar sayılınca başkan kupayı ilk sahibinin adına yeniden yarışmaya açıyor."
+      ]
+    }
   },
   {
     "id": "yellow-bus",
@@ -4214,7 +4222,16 @@
         "ending": "Meyveleri toplamaya bir çocuk geldi. Seni her sınıfın bir yüzen bahçeye baktığı okuluna götürdü. Çizdiğin kroki, rüzgârla yer değiştiren bir köyün ilk haritası oldu."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Elmanın eski adını bul",
+      "action": "Kapı numarasının altındaki yosunu sıyır",
+      "discovery": "Pirinç levhaya bir bıçakla «Gül yanağı» kazınmış. Büyükannenin G harfini tanıyorsun.",
+      "consequences": [
+        "Bahçıvan ilk fidanın etiketini sana yazdırdı. O kıvrımlı G için üç kez denedin.",
+        "Çocuk haritanda adı olan tek ağacı kırmızıyla işaretledi. Ertesi gün öteki ağaçların adlarını sormaya çıktınız."
+      ]
+    }
   },
   {
     "id": "bread-route",
@@ -4224,29 +4241,38 @@
     "genre": "Strateji",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Bir fırın kooperatifinin bir minibüsü, üç fırını ve kaybetmeyi göze alamayacağı bir sözleşmesi var.",
-    "cast": "Sevkiyat sorumlusu",
+    "summary": "Üç yüz ekmek, iki fırın, bir minibüs. Hamur kazanı bozulduğunda ilk otobüsün kalkmasına bir saat elli dakika kalıyor.",
+    "cast": "Fırıncı",
     "scenes": [
-      "Okulun sekizden önce üç yüz küçük ekmeğe ihtiyacı var. Tepedeki fırın hepsini pişirebilir ama minibüsün okula ulaşması elli dakika sürer. Okulun karşısındaki daha küçük bir fırın saat yediye kadar boş duruyor.",
-      "Bozulan bir karıştırıcı ilk partiyi yedi buçuğa kadar erteliyor. Şoför artık çiğ hamur taşımayı teklif ediyor. Okulun karşısındaki dükkan, kalan sürede siparişin yalnızca yarısını pişirebiliyor.",
-      "Okul müdürü çağırıyor. Çocukların yarısı sekizde geziye çıkıyor. Diğerleri dokuzda yemek yerler. Her iki taraf da revize edilmiş bir program imzalamadıkça, geç teslimat bir haftalık yakıt masrafına neden olur."
+      "Saat altıyı on geçiyor. Okulun sipariş fişi tezgâhında. Üç yüz küçük ekmek, sabah sekizde teslim. Tepedeki fırının üç yüzünü birden alıyor ama okul buradan minibüsle elli dakika. Okulun karşısındaki küçük fırınsa yediye kadar boş. Sahibi dün gece arayıp «İhtiyacın olursa anahtar süt kutusunda» demişti.",
+      "Hamur kazanı bir kere silkelenip duruyor. Kayışı değiştirsen bile ilk ekmekler yedi buçukta çıkacak. Şoför kapıdan sesleniyor. «Pişmesini niye bekliyoruz? Hamuru şimdi götüreyim.» Küçük fırına telefon ediyorsun. Sekize kadar yüz elli ekmek çıkarabileceklerini söylüyorlar. Fazlasına yer yok.",
+      "Müdür aradığında arka planda çocukların sesini duyuyorsun. Yüz ellisi sekizde müzeye gidecek. Kalanlar dokuzda kahvaltı edebilir. Sözleşmeye göre yeni saatin altında iki imza gerek. Yoksa gecikme cezası bir haftalık yakıt paranı götürecek. Müdür kalemini almış. Şoförse yola çıkmak için elini kornaya koymuş."
     ],
-    "mechanic": "Ayrı son tarihlere sahip iki teslimat programı çizin.",
+    "mechanic": "Fırından çıkış saatine elli dakikalık yolu ekle. Gezi otobüsünün de tepeden geçtiğini unutma.",
     "tasks": [
-      "Boş tepsiler için bir dönüş yolculuğu rezervasyonu yapın."
+      "Geziye çıkan çocukları sekizde, kalanları dokuzda doyur. Yeni teslim planını müdüre onaylat."
     ],
-    "dialogue": "Hangi sözü yeniden müzakere edeceksiniz?",
+    "dialogue": "Müdüre hangi planı imzalatacaksın?",
     "choices": [
       {
         "action": "Siparişi ikiye böl",
-        "ending": "Yakındaki fırın, seyahat eden öğrencileri besliyor. Minibüs ikinci parti için tepeye dönüyor ve saat dokuzda okula varıyor. İki fırın sözleşmeyi ve mütevazı kârını paylaşmayı kabul ediyor."
+        "ending": "Müdür iki teslim saatinin yanına imza atıyor. Şoför hamurun yarısını aşağıya indiriyor. Gezi grubu sıcak ekmeklerini alırken minibüs ikinci parti için tepeye dönüyor. Dokuzda son sepet de okulda. İki fırın, o günün kazancını ve gelecek ayın siparişini paylaşıyor."
       },
       {
         "action": "Kahvaltıyı tepeye taşı",
-        "ending": "Gezi otobüsü tepedeki fırının önünde durmaktadır. Çocuklar ilk ekmeklerin fırından çıkışını izliyorlar. Minibüs okula zamanında hizmet veriyor, ancak sürücü öğleden sonrayı müzeden tepsileri toplayarak geçiriyor."
+        "ending": "Müdür teslim adresini değiştiriyor. Gezi otobüsü fırının önüne yanaştığında çocuklar ilk tepsiyi alkışlarla karşılıyor. Minibüs ikinci partiyi okula yetiştiriyor. Öğleden sonra şoförün bir işi daha var. Otobüste kalan tepsileri almak için müzeye gidiyor."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Kayıp tepsilerin izini sür",
+      "action": "Geçen haftanın teslim fişini çevir",
+      "discovery": "Arkasında müzenin damgası var. Bekçi her öğlen boş kasaları okula götürüyor.",
+      "consequences": [
+        "Bekçi tepsileri dönüşte topluyor. İki fırın ilk ortak kazancıyla tepsilere numara vurduruyor.",
+        "Öğleden sonra şoför müzeye vardığında tepsiler çoktan yola çıkmış. İlk kez sergiyi gezmeye vakti kalıyor."
+      ]
+    }
   },
   {
     "id": "hemline",
@@ -4256,29 +4282,38 @@
     "genre": "Kurgu",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Bir terzi kırk yıldır her okul üniformasında fazladan bir inç kumaş bırakıyor.",
-    "cast": "Terzinin kızı",
+    "summary": "Babanın diktiği okul ceketlerinin manşetlerinde öğrencilerin kimseye anlatmadığı anılar saklı.",
+    "cast": "Terzi",
     "scenes": [
-      "Sabah bir adamın küçük lacivert bir ceket getirdiği dükkânı devralırsınız. Torunu için kolların uzatılmasını istiyor. Manşetin içinde babanın dikkatli el yazısıyla yazılmış bir satır buluyorsun.",
-      "Bu sözler, ilk ceketinin parasını yerleri süpürerek ödeyen bir çocuğu anlatıyor. Adam süpürgeyi hatırlıyor. Okuma alıştırması yapmak için kapıyı kapattıktan sonra babanın onun kalmasına ne kadar sık izin verdiğini unutmuştu.",
-      "Akşama kadar altı manşet daha söküyorsun. Her birinin içinde birinin yaptığı küçük bir iyilik yazılı. Dükkân sahibi anahtarları almaya geliyor. Oysa sen çoktan başka bir şehirde iş buldun."
+      "Babandan kalan terzi dükkânını kapatacağın sabah, bir adam kolunun altında küçücük lacivert bir ceketle geldi. «Torunuma olacak da kolları kısa», dedi. Askıları kolilere yerleştirmiştin bile. Yine de söküğü açtın. Manşetin içinden babanın ince yazısıyla işlenmiş bir satır çıktı.",
+      "«İlk ceketinin parasını dükkânı süpürerek ödedi.» Adam yazıyı okumak için gözlüğünü taktı. Süpürgeyi hatırladı. Sonra birden kapının üstündeki zile baktı. Baban akşamları zili pamukla sararmış. Dışarıdan müşteri geldi sanıp okumayı bırakmasın diye. Adam her akşam gazetenin bir sütununu bitirene kadar o masada otururmuş.",
+      "Akşama kadar altı manşet daha söktün. Birinde parasız dikilen bir cep, birinde yağmurda eve bırakılan bir çocuk. Dükkân sahibi camı tıklattı. Anahtarları almaya gelmişti. Sabah başka bir şehirde işe başlayacaksın. Masada bir makas, yedi şerit ve kolları hâlâ kısa bir ceket var."
     ],
-    "mechanic": "Bir notu sahibine yüksek sesle okuyun.",
+    "mechanic": "Ceketin içindeki yazıyla adamın hatırladıklarını karşılaştır.",
     "tasks": [
-      "Hangi anıların mağazaya, hangilerinin çocuklara ait olduğuna karar verin."
+      "Anahtarları teslim etmeden önce babanın manşetlere işlediği anıları sahiplerine ulaştır."
     ],
-    "dialogue": "Kumaşın son santimini ne yapacaksın?",
+    "dialogue": "Dükkânın son akşamını nasıl geçireceksin?",
     "choices": [
       {
         "action": "Torunun ceketini bitir",
-        "ending": "Manşetin içine boş bir pamuklu şerit dikiyorsunuz. Büyükbaba ilk satırı kendisi yazıyor. Yıllar sonra yeni adresinize, kılıfının üç kuşaktan oluşan el yazısıyla kaplı olduğu bir paket gelir."
+        "ending": "Manşete boş bir pamuk şerit diktin. İlk satırı dedesi yazdı. Yıllar sonra yeni adresine bir paket geldi. İçinde tek bir ceket kolu vardı. Astarında üç kuşağın el yazısı birbirine karışmıştı."
       },
       {
         "action": "Eski öğrencileri çağır",
-        "ending": "Üniformaları alışveriş poşetleri ve bisküvi kutularında getiriyorlar. Gece yarısına gelindiğinde boş dükkan birbirine kitap okuyan insanlarla doluyor. En son çıkan kişi süpürgeyi alıp yerleri süpürür."
+        "ending": "Kimi alışveriş poşetinde kimi bisküvi kutusunda, eski önlüklerini getirdiler. Gece yarısı dükkân hâlâ doluydu. Birbirlerine manşetlerini okuyorlardı. En son çıkan adam süpürgeyi alıp yerleri süpürdü."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Terzinin ilk öğrencisini bul",
+      "action": "Süpürgenin sapındaki bezi çöz",
+      "discovery": "Sapta eğri büğrü harflerle müşterinin adı yazılı. Son harfi baban tamamlamış.",
+      "consequences": [
+        "Dede bu kez adının son harfini torununa bıraktı.",
+        "Adam süpürgeyi eline alınca herkes sustu. İlk okuma dersini orada, ayakta verdi."
+      ]
+    }
   },
   {
     "id": "singing-chalk",
@@ -4416,18 +4451,18 @@
     "genre": "Strateji",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "İki rakip gazete matbaacısının seçim gecesi son mavi mürekkebinize ihtiyacı var.",
+    "summary": "Seçim gecesi iki rakip gazetenin de gözü matbaanda kalan son kutu mavi mürekkepte.",
     "cast": "Matbaa sahibi",
     "scenes": [
       "Bir gazete peşin ödeme yaptı. Diğeri ise ilçe haritasını basabilecek kadar geniş tek baskı makinesinin sahibi. Çıraklarınız her oy verme yerine ücretsiz bir sonuç sayfası sözü verdi.",
       "İlk sonuçlar en büyük bölgede bir eşitlik olduğunu gösteriyor. Yeniden sayım, haritanın son halini iki saat geciktirecektir. Son tren o saatten önce kalkıyor. Bir kurye ilk baskının hazır olup olmadığını soruyor.",
       "Kırmızı ve siyah mürekkep bol. Haritacı bölgeleri renk yerine farklı tarama desenleriyle ayırabilir. Ama yeni kalıpları hazırlamak için bütün ekibin ücretli baskıyı bırakması gerekiyor."
     ],
-    "mechanic": "Her plakaya eklenen yükümlülükleri listeleyin.",
+    "mechanic": "Her baskı kalıbı için kime ne söz verdiğini not et.",
     "tasks": [
-      "Yeniden sayımdan önce hangi bilgilerin güvenli bir şekilde seyahat edebileceğini seçin."
+      "Yeniden sayım bitmeden hangi sonuçları yayımlayabileceğine karar ver."
     ],
-    "dialogue": "Trende ne bırakılmalı?",
+    "dialogue": "Son trenle hangi baskıyı göndereceksin?",
     "choices": [
       {
         "action": "Geçici sonuçları gönder",

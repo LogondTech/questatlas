@@ -13,6 +13,12 @@ export interface Story {
   mechanic: string;
   scenes: string[];
   source?: string;
+  sideQuest?: {
+    goal: string;
+    action: string;
+    discovery: string;
+    consequences: string[];
+  };
   tasks: string[];
   dialogue: string;
   choices: { action: string; ending: string }[];

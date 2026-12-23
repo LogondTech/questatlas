@@ -1,3 +1,4 @@
+import Link from "next/link";
 import Puzzle from "./Puzzle";
 import {
   ArrowLeft,
@@ -39,7 +40,6 @@ import {
   type Lang,
   type Category,
 } from "../src/languages";
-import { Header } from "./SiteHeader";
 import { photo, storyCover } from "./images";
 
 import Library from "./Library";
@@ -131,20 +131,22 @@ function Topics({ lang, current }: { lang: Lang; current?: string }) {
   const t = words[lang];
   return (
     <nav className="rail" aria-label={t.topics}>
-      <a
+      <Link
+        prefetch={false}
         href={url(lang, "catalog")}
         aria-current={!current ? "page" : undefined}
       >
         <LayoutGrid size={17} />
         {t.all}
         <small>{editions[lang].length}</small>
-      </a>
+      </Link>
       {categories.map((c) => (
         <div key={c}>
           {(c === "horror" || c === "space") && (
             <strong>{c === "space" ? t.subjects : t.modes}</strong>
           )}
-          <a
+          <Link
+            prefetch={false}
             href={url(lang, "categories/" + c)}
             aria-current={current === c ? "page" : undefined}
           >
@@ -155,7 +157,7 @@ function Topics({ lang, current }: { lang: Lang; current?: string }) {
                 .filter((s) => belongs(s, c))
                 .length.toLocaleString(lang)}
             </small>
-          </a>
+          </Link>
         </div>
       ))}
     </nav>
@@ -178,7 +180,6 @@ export function Directory({ lang, route }: { lang: Lang; route: string }) {
     const page = Number(route.split("/")[2] || 1);
     return (
       <>
-        <Header lang={lang} route={route} />
         <main id="main" className="container browse">
           <Topics lang={lang} current={cat} />
           <section className="shelf">
@@ -205,20 +206,23 @@ export function Directory({ lang, route }: { lang: Lang; route: string }) {
   if (route === "categories")
     return (
       <>
-        <Header lang={lang} route={route} />
         <main id="main" className="container directory">
           <header className="directory-head">
             <h1>{t.topics}</h1>
-            <a href={url(lang, "catalog")}>
+            <Link prefetch={false} href={url(lang, "catalog")}>
               {t.catalog} <ArrowUpRight size={17} />
-            </a>
+            </Link>
           </header>
           {[categories.slice(0, 10), categories.slice(10)].map((group, i) => (
             <section key={i}>
               <h2>{i ? t.subjects : t.modes}</h2>
               <div className="tiles">
                 {group.map((c) => (
-                  <a key={c} href={url(lang, "categories/" + c)}>
+                  <Link
+                    prefetch={false}
+                    key={c}
+                    href={url(lang, "categories/" + c)}
+                  >
                     <img
                       src={"/genres/" + c + ".svg"}
                       width="480"
@@ -234,7 +238,7 @@ export function Directory({ lang, route }: { lang: Lang; route: string }) {
                         {t.total}
                       </small>
                     </div>
-                  </a>
+                  </Link>
                 ))}
               </div>
             </section>
@@ -244,7 +248,6 @@ export function Directory({ lang, route }: { lang: Lang; route: string }) {
     );
   return (
     <>
-      <Header lang={lang} route={route} />
       <main id="main" className="container page-content">
         <h1>{heading(lang, route)}</h1>
         {route === "privacy" || route === "cookies" ? (
@@ -296,26 +299,44 @@ export function Directory({ lang, route }: { lang: Lang; route: string }) {
               <>
                 {route === "sitemap" && (
                   <nav className="map-nav">
-                    <a href={path(lang)}>QuestAtlas</a>
-                    <a href={url(lang, "catalog")}>{t.catalog}</a>
-                    <a href={url(lang, "categories")}>{t.topics}</a>
-                    <a href={url(lang, "developers")}>{t.tools}</a>
-                    <a href={url(lang, "account")}>{t.account}</a>
+                    <Link prefetch={false} href={path(lang)}>
+                      QuestAtlas
+                    </Link>
+                    <Link prefetch={false} href={url(lang, "catalog")}>
+                      {t.catalog}
+                    </Link>
+                    <Link prefetch={false} href={url(lang, "categories")}>
+                      {t.topics}
+                    </Link>
+                    <Link prefetch={false} href={url(lang, "developers")}>
+                      {t.tools}
+                    </Link>
+                    <Link prefetch={false} href={url(lang, "account")}>
+                      {t.account}
+                    </Link>
                     <a href="/sitemap.xml">XML</a>
-                    <a href={url(lang, "privacy")}>{t.privacy}</a>
-                    <a href={url(lang, "cookies")}>{t.cookies}</a>
+                    <Link prefetch={false} href={url(lang, "privacy")}>
+                      {t.privacy}
+                    </Link>
+                    <Link prefetch={false} href={url(lang, "cookies")}>
+                      {t.cookies}
+                    </Link>
                   </nav>
                 )}
                 <div className="index-grid">
                   {categories.map((c) => (
                     <section key={c}>
-                      <a href={url(lang, "categories/" + c)}>
+                      <Link
+                        prefetch={false}
+                        href={url(lang, "categories/" + c)}
+                      >
                         <h2>{t.categories[c]} ↗</h2>
-                      </a>
+                      </Link>
                       {stories
                         .filter((s) => belongs(s, c))
                         .map((s) => (
-                          <a
+                          <Link
+                            prefetch={false}
                             className="index-link"
                             key={s.id}
                             href={path(lang, s.id)}
@@ -324,7 +345,7 @@ export function Directory({ lang, route }: { lang: Lang; route: string }) {
                               {s.year ?? (s.source ? 1970 : t.fiction)}
                             </small>
                             {s.title}
-                          </a>
+                          </Link>
                         ))}
                     </section>
                   ))}
@@ -348,15 +369,15 @@ export function Reader({ lang, id }: { lang: Lang; id: string }) {
   const next = group[(group.indexOf(s) + 1) % group.length];
   return (
     <>
-      <Header lang={lang} route={"stories/" + id} />
       <main id="main" className="container page-content reader">
-        <a
+        <Link
+          prefetch={false}
           className="text-link back-link"
           href={url(lang, "categories/" + category)}
         >
           <ArrowLeft size={17} />
           {t.categories[category]}
-        </a>
+        </Link>
         <article itemScope itemType="https://schema.org/Article">
           <meta itemProp="inLanguage" content={lang} />
           <meta itemProp="author" content="QuestAtlas" />
@@ -393,7 +414,21 @@ export function Reader({ lang, id }: { lang: Lang; id: string }) {
               <div className="story-meta">
                 <span>
                   <Clock3 size={17} />
-                  {s.minutes.toLocaleString(lang)} {t.minutes}
+                  {t.playTime} · {s.minutes.toLocaleString(lang)} {t.minutes}
+                </span>
+                <span>
+                  {t.readingTime} ·{" "}
+                  {Math.ceil(
+                    [
+                      s.summary,
+                      ...s.scenes,
+                      s.dialogue,
+                      ...s.choices.map((c) => c.ending),
+                    ]
+                      .join(" ")
+                      .split(/\s+/).length / 180,
+                  ).toLocaleString(lang)}{" "}
+                  {t.minutes}
                 </span>
                 {s.source ? t.views : t.paths}
                 <time dateTime={s.addedAt}>
@@ -428,11 +463,19 @@ export function Reader({ lang, id }: { lang: Lang; id: string }) {
           </aside>
           <div className="detail-grid">
             <div className="detail-copy">
+              <section className="quest main-goal">
+                <h2>{t.mainQuest}</h2>
+                {s.tasks.map((task) => (
+                  <p key={task}>{task}</p>
+                ))}
+              </section>
               <section className="prose" itemProp="articleBody">
                 {s.scenes.map((scene, i) => (
                   <p key={i}>{scene}</p>
                 ))}
-                <blockquote>{s.dialogue}</blockquote>
+                {!s.tasks.includes(s.dialogue) && (
+                  <blockquote>{s.dialogue}</blockquote>
+                )}
                 {s.source && (
                   <a className="text-link" itemProp="citation" href={s.source}>
                     {t.source} ·{" "}
@@ -442,6 +485,10 @@ export function Reader({ lang, id }: { lang: Lang; id: string }) {
               </section>
               {s.puzzle && <Puzzle lang={lang} puzzle={s.puzzle} />}
               <EndingPreview
+                lang={lang}
+                id={s.id}
+                scenes={s.scenes}
+                sideQuest={s.sideQuest}
                 choices={s.choices}
                 heading={s.source ? t.history : t.choose}
               />
@@ -452,16 +499,15 @@ export function Reader({ lang, id }: { lang: Lang; id: string }) {
                   <bdi>{s.cast}</bdi>
                 </p>
                 <p>{s.mechanic}</p>
-                <ol>
-                  {s.tasks.map((task) => (
-                    <li key={task}>{task}</li>
-                  ))}
-                </ol>
               </details>
-              <a className="next-story" href={path(lang, next.id)}>
+              <Link
+                prefetch={false}
+                className="next-story"
+                href={path(lang, next.id)}
+              >
                 <small>{t.next}</small>
                 <h2>{next.title} →</h2>
-              </a>
+              </Link>
             </div>
           </div>
         </article>

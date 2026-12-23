@@ -1,11 +1,21 @@
 "use client";
 import { ordered, pageSize } from "../src/browse";
 import { categories, url, words, type Lang } from "../src/languages";
-import { useEffect, useRef, useState } from "react";
+import { useSearchParams } from "next/navigation";
+import { Suspense, useCallback, useEffect, useRef, useState } from "react";
 import { Search } from "lucide-react";
 import type { Story } from "../src/story";
 import { search } from "../src/format";
 import StoryCard from "./StoryCard";
+
+function QueryListener({ update }: { update: (q: string) => void }) {
+  const params = useSearchParams();
+  const query = params.get("q") || "";
+  useEffect(() => {
+    update(query);
+  }, [query, update]);
+  return null;
+}
 
 export default function Library({
   stories,
@@ -28,6 +38,13 @@ export default function Library({
   const [duration, setDuration] = useState("");
   const [sort, setSort] = useState("");
   const [page, setPage] = useState(initialPage);
+  const applyQuery = useCallback((q: string) => {
+    setQuery(q);
+    const params = new URLSearchParams(location.search);
+    setDuration(params.get("duration") || "");
+    setSort(params.get("sort") || "");
+    setCategory(params.get("category") || "");
+  }, []);
   const [ready, setReady] = useState(false);
   useEffect(() => {
     setReady(true);
@@ -88,7 +105,10 @@ export default function Library({
           entry.getBoundingClientRect().top - root.getBoundingClientRect().top;
     } else root.scrollTop = restore.current ?? 0;
     restore.current = null;
-    if (location.pathname + location.search !== activeURL)
+    if (
+      location.pathname === url(lang, route) &&
+      location.pathname + location.search !== activeURL
+    )
       history.replaceState(
         { ...history.state, atlasFeed: null },
         "",
@@ -117,7 +137,12 @@ export default function Library({
         "",
       );
     window.addEventListener("pagehide", remember);
-    return () => window.removeEventListener("pagehide", remember);
+    const regionNode = region.current;
+    regionNode?.addEventListener("click", remember, true);
+    return () => {
+      window.removeEventListener("pagehide", remember);
+      regionNode?.removeEventListener("click", remember, true);
+    };
   }, [page, activeURL]);
   function reset() {
     setPage(1);
@@ -130,6 +155,11 @@ export default function Library({
 
   return (
     <>
+      {searching && (
+        <Suspense fallback={null}>
+          <QueryListener update={applyQuery} />
+        </Suspense>
+      )}
       <div className="shelf-title">
         <h1>{heading}</h1>
         <span aria-live="polite">

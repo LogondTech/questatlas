@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { path, words, type Lang } from "../src/languages";
 import type { Story } from "../src/story";
 import { storyCover } from "./images";
@@ -14,7 +15,7 @@ export default function StoryCard({
   const t = words[lang];
   return (
     <article className="entry">
-      <a href={path(lang, s.id)} title={s.summary}>
+      <Link prefetch={false} href={path(lang, s.id)} title={s.summary}>
         <div className="poster">
           <img
             loading="lazy"
@@ -26,11 +27,12 @@ export default function StoryCard({
           <span>{s.year ?? (s.source ? 1970 : t.fiction)}</span>
         </div>
         <div className="byline">
-          {s.genre} <i /> {s.minutes.toLocaleString(lang)} {t.minutes}
+          {s.genre} <i /> {t.mainQuest}
+          {s.sideQuest && <> + {t.sideQuest}</>}
         </div>
         <h3>{s.title}</h3>
         {excerpt && <p>{s.summary}</p>}
-      </a>
+      </Link>
     </article>
   );
 }

@@ -31,7 +31,16 @@
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "category": "science-fiction",
     "addedAt": "2026-12-23T21:55:51+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Identify the knocks",
+      "action": "Mute the breathing",
+      "discovery": "After the third knock you hear NAR boot up.",
+      "consequences": [
+        "Ada pulls out a second watch. Both stopped at the same second.",
+        "NAR wakes you with three taps. For once the watch needs no winding."
+      ]
+    }
   },
   {
     "id": "fener",
@@ -139,7 +148,16 @@
     "source": "https://www.nasa.gov/missions/apollo/apollo-13-mission-details/",
     "category": "history",
     "addedAt": "2026-12-23T23:56:57+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Locate the heat shield",
+      "action": "Compare the two modules on the return leg",
+      "discovery": "Aquarius sustained the crew. Odyssey had the shield needed for reentry.",
+      "consequences": [
+        "Saving capsule power kept the route home open.",
+        "Houston needed a restart plan for Odyssey as well as a filter adapter."
+      ]
+    }
   },
   {
     "id": "sputnik-1",
@@ -157,9 +175,7 @@
       "About 96 minutes after launch the signal returned. Listeners far beyond the Soviet Union could tune in. The batteries lasted three weeks. The silent sphere kept circling until it burned up in the atmosphere on 4 January 1958."
     ],
     "tasks": [
-      "Put the events in chronological order.",
-      "Compare the evidence behind both perspectives.",
-      "Check your prediction against the historical record."
+      "Why did the second pass tell the engineers more than the first signal?"
     ],
     "dialogue": "Why did the second pass tell the engineers more than the first signal?",
     "choices": [
@@ -175,7 +191,16 @@
     "source": "https://en.wikipedia.org/wiki/Sputnik_1",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Separate airtime from flight time",
+      "action": "Compare battery life with reentry",
+      "discovery": "Three weeks of broadcasts covered only part of the flight into January.",
+      "consequences": [
+        "Silence alone cannot establish reentry.",
+        "A listener’s log ends before the satellite’s journey."
+      ]
+    }
   },
   {
     "id": "yuri-gagarin",
@@ -193,9 +218,7 @@
       "At an altitude of about seven kilometres Gagarin ejected. The capsule and its passenger came down under separate parachutes near the Volga. The flight lasted 108 minutes. A woman and a young girl were among the first people to see the man in the orange suit."
     ],
     "tasks": [
-      "Put the events in chronological order.",
-      "Compare the evidence behind both perspectives.",
-      "Check your prediction against the historical record."
+      "Why would a search party need to look for two landing sites?"
     ],
     "dialogue": "Why would a search party need to look for two landing sites?",
     "choices": [
@@ -229,9 +252,7 @@
       "Tereshkova kept a flight log and photographed the horizon. On 19 June she parachuted to the ground in the Altai region after 48 orbits. The first woman to fly in space had spent longer there on this flight than all the American astronauts who had flown before her combined."
     ],
     "tasks": [
-      "Put the events in chronological order.",
-      "Compare the evidence behind both perspectives.",
-      "Check your prediction against the historical record."
+      "Which skill from the flying club mattered most on the last day?"
     ],
     "dialogue": "Which skill from the flying club mattered most on the last day?",
     "choices": [
@@ -265,9 +286,7 @@
       "Eagle touched down in the Sea of Tranquility on 20 July. The astronauts collected samples and deployed instruments before lifting off to rejoin Collins. On 24 July all three returned to Earth in Columbia, splashing down in the Pacific."
     ],
     "tasks": [
-      "Put the events in chronological order.",
-      "Compare the evidence behind both perspectives.",
-      "Check your prediction against the historical record."
+      "Which information had to reach Armstrong even while the computer was overloaded?"
     ],
     "dialogue": "Which information had to reach Armstrong even while the computer was overloaded?",
     "choices": [
@@ -301,9 +320,7 @@
       "On 25 August the probe swept over Neptune’s north pole. Gravity bent its path toward Triton, where the camera recorded dark streaks and plumes rising above the frozen surface. Voyager 2 continued south of the plane of the planets and reached interstellar space in 2018."
     ],
     "tasks": [
-      "Put the events in chronological order.",
-      "Compare the evidence behind both perspectives.",
-      "Check your prediction against the historical record."
+      "What would have happened to the photographs if the team had waited for live instructions?"
     ],
     "dialogue": "What would have happened to the photographs if the team had waited for live instructions?",
     "choices": [
@@ -337,9 +354,7 @@
       "After release, controllers opened the telescope and tested the alignment. In January 1994 the public saw sharply resolved stars where the original photographs had shown spreading patches of light. The original mirror was still in orbit, with exactly the same flaw."
     ],
     "tasks": [
-      "Put the events in chronological order.",
-      "Compare the evidence behind both perspectives.",
-      "Check your prediction against the historical record."
+      "How could a second optical error make an image sharper?"
     ],
     "dialogue": "How could a second optical error make an image sharper?",
     "choices": [
@@ -373,9 +388,7 @@
       "Sojourner rolled down the rear ramp and began examining rocks. It placed a sensor against their surfaces to measure chemical composition. Designed for a week of work, the rover operated for nearly three months. The last successful communication with the lander came on 27 September."
     ],
     "tasks": [
-      "Put the events in chronological order.",
-      "Compare the evidence behind both perspectives.",
-      "Check your prediction against the historical record."
+      "Why did the team need a picture of the ground before moving the rover?"
     ],
     "dialogue": "Why did the team need a picture of the ground before moving the rover?",
     "choices": [
@@ -409,9 +422,7 @@
       "On 15 September 2017 the antenna stayed pointed at Earth as Cassini entered the atmosphere. Thrusters fought the growing resistance until they could no longer keep the craft steady. The signal vanished. The spacecraft broke apart high above the clouds."
     ],
     "tasks": [
-      "Put the events in chronological order.",
-      "Compare the evidence behind both perspectives.",
-      "Check your prediction against the historical record."
+      "Why did discovering an ocean change the plan for the end of the mission?"
     ],
     "dialogue": "Why did discovering an ocean change the plan for the end of the mission?",
     "choices": [
@@ -445,9 +456,7 @@
       "Controllers ran experiments on the initial battery and received the results before Philae went into hibernation. Brief signals returned in 2015. In September 2016 a camera on Rosetta finally found the lander wedged in a dark crevice, one leg visible against the rock."
     ],
     "tasks": [
-      "Put the events in chronological order.",
-      "Compare the evidence behind both perspectives.",
-      "Check your prediction against the historical record."
+      "Which experiments would you give priority if the next sunrise might not charge the battery?"
     ],
     "dialogue": "Which experiments would you give priority if the next sunrise might not charge the battery?",
     "choices": [
@@ -481,9 +490,7 @@
       "A plume of debris spread into space. Over the following days observers measured the returning dips in brightness. The initial result announced in October was a reduction of about 32 minutes in the orbital period. The smaller asteroid was completing its circuit sooner."
     ],
     "tasks": [
-      "Put the events in chronological order.",
-      "Compare the evidence behind both perspectives.",
-      "Check your prediction against the historical record."
+      "What observation could distinguish a spectacular collision from a measurable change of orbit?"
     ],
     "dialogue": "What observation could distinguish a spectacular collision from a measurable change of orbit?",
     "choices": [
@@ -517,9 +524,7 @@
       "Titanic disappeared at about 2:20 am on 15 April. Carpathia reached the boats around dawn. Its crew used ropes, ladders and slings to bring more than 700 survivors aboard. More than 1,500 people died. The rescue ship took the survivors to New York."
     ],
     "tasks": [
-      "Put the events in chronological order.",
-      "Compare the evidence behind both perspectives.",
-      "Check your prediction against the historical record."
+      "Why did the apparent safety of the deck matter when the first boats left?"
     ],
     "dialogue": "Why did the apparent safety of the deck matter when the first boats left?",
     "choices": [
@@ -553,9 +558,7 @@
       "Navigator Frank Worsley found the island after more than two weeks at sea. They landed far from the whaling stations. Three men crossed the mountainous interior on foot. Ice defeated several rescue attempts before the Chilean vessel Yelcho reached Elephant Island on 30 August. All 22 men were alive."
     ],
     "tasks": [
-      "Put the events in chronological order.",
-      "Compare the evidence behind both perspectives.",
-      "Check your prediction against the historical record."
+      "Why did reaching dry land still leave the expedition in danger?"
     ],
     "dialogue": "Why did reaching dry land still leave the expedition in danger?",
     "choices": [
@@ -589,9 +592,7 @@
       "In December Fernando Parrado and Roberto Canessa crossed the mountains on foot. A river separated them from a Chilean mule driver, Sergio Catalán. A message wrapped around a stone crossed the water. Helicopters returned for the others on 22 and 23 December. Sixteen people survived."
     ],
     "tasks": [
-      "Put the events in chronological order.",
-      "Compare the evidence behind both perspectives.",
-      "Check your prediction against the historical record."
+      "Which object from the aircraft made a long journey on foot possible?"
     ],
     "dialogue": "Which object from the aircraft made a long journey on foot possible?",
     "choices": [
@@ -625,9 +626,7 @@
       "Several drilling teams worked on wider routes. In October one shaft was ready for a slender rescue capsule called Fénix. Shortly after midnight on 13 October Florencio Ávalos emerged first. Luis Urzúa, the shift supervisor, came out last among the miners. All 33 returned after 69 days underground."
     ],
     "tasks": [
-      "Put the events in chronological order.",
-      "Compare the evidence behind both perspectives.",
-      "Check your prediction against the historical record."
+      "What changed when the first drill reached the refuge, and what remained impossible?"
     ],
     "dialogue": "What changed when the first drill reached the refuge, and what remained impossible?",
     "choices": [
@@ -661,9 +660,7 @@
       "The aircraft landed on the river near Midtown Manhattan. Water entered the rear of the cabin. Passengers moved toward the wings and forward exits. Ferries reached them within minutes. All 155 survived, although several people suffered serious injuries."
     ],
     "tasks": [
-      "Put the events in chronological order.",
-      "Compare the evidence behind both perspectives.",
-      "Check your prediction against the historical record."
+      "What would a map of the airports fail to tell the crew?"
     ],
     "dialogue": "What would a map of the airports fail to tell the crew?",
     "choices": [
@@ -679,7 +676,16 @@
     "source": "https://en.wikipedia.org/wiki/US_Airways_Flight_1549",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Map the evacuation",
+      "action": "Locate the incoming water",
+      "discovery": "Water entered aft. Passengers moved forward and onto the wings.",
+      "consequences": [
+        "The wings became waiting areas before passengers reached shore.",
+        "The ferries continued the evacuation on the river."
+      ]
+    }
   },
   {
     "id": "thailand-cave-rescue",
@@ -697,9 +703,7 @@
       "Teams pumped water, placed supplies along the route and rehearsed the rescue. Specialist divers brought the children through the submerged sections under medical supervision. Four came out on 8 July, four more the next day. On 10 July the remaining boys and their coach reached safety."
     ],
     "tasks": [
-      "Put the events in chronological order.",
-      "Compare the evidence behind both perspectives.",
-      "Check your prediction against the historical record."
+      "Why did discovering the group change the rescue plan without ending the danger?"
     ],
     "dialogue": "Why did discovering the group change the rescue plan without ending the danger?",
     "choices": [
@@ -733,9 +737,7 @@
       "On 4 September the cathedral burned. As the wind eased and firebreaks took effect, the main fire was contained by 5 September. Thousands of houses had been lost. New building rules required more brick and stone, although many streets followed their old routes."
     ],
     "tasks": [
-      "Put the events in chronological order.",
-      "Compare the evidence behind both perspectives.",
-      "Check your prediction against the historical record."
+      "Which losses could a firebreak prevent, and who would bear its immediate cost?"
     ],
     "dialogue": "Which losses could a firebreak prevent, and who would bear its immediate cost?",
     "choices": [
@@ -769,9 +771,7 @@
       "The royal government organised relief and sent questions to parishes about the shaking, changes in water levels and damage. The answers preserved observations from many places. In the lower city a new grid of broad streets replaced much of the ruined district. Builders incorporated timber frames into masonry buildings."
     ],
     "tasks": [
-      "Put the events in chronological order.",
-      "Compare the evidence behind both perspectives.",
-      "Check your prediction against the historical record."
+      "Which information would be lost if investigators recorded only the number of ruined houses?"
     ],
     "dialogue": "Which information would be lost if investigators recorded only the number of ruined houses?",
     "choices": [
@@ -805,9 +805,7 @@
       "As the liquid cooled it became harder to move through. Twenty-one people died. A long legal inquiry examined the construction of the tank and the company’s claim of sabotage. The auditor held the company responsible. Boston tightened oversight of construction projects."
     ],
     "tasks": [
-      "Put the events in chronological order.",
-      "Compare the evidence behind both perspectives.",
-      "Check your prediction against the historical record."
+      "Why were earlier reports of small leaks important after the tank collapsed?"
     ],
     "dialogue": "Why were earlier reports of small leaks important after the tank collapsed?",
     "choices": [
@@ -841,9 +839,7 @@
       "Nearly two thousand people died and thousands were injured. A snowstorm complicated relief the next day. Medical teams and supplies arrived by rail, including help from Massachusetts. Halifax later sent a Christmas tree to Boston in thanks, a gesture that became an annual tradition."
     ],
     "tasks": [
-      "Put the events in chronological order.",
-      "Compare the evidence behind both perspectives.",
-      "Check your prediction against the historical record."
+      "Why could a railway message travel farther than a shouted warning from the waterfront?"
     ],
     "dialogue": "Why could a railway message travel farther than a shouted warning from the waterfront?",
     "choices": [
@@ -877,9 +873,7 @@
       "Jean-François Champollion compared several inscriptions and drew on his knowledge of Coptic. In 1822 he presented evidence that hieroglyphs could represent sounds as well as ideas. Work continued for years, but texts on monuments across Egypt had begun to yield names and sentences."
     ],
     "tasks": [
-      "Put the events in chronological order.",
-      "Compare the evidence behind both perspectives.",
-      "Check your prediction against the historical record."
+      "Why was a royal name more useful than an isolated picture of a bird?"
     ],
     "dialogue": "Why was a royal name more useful than an isolated picture of a bird?",
     "choices": [
@@ -895,7 +889,16 @@
     "source": "https://en.wikipedia.org/wiki/Rosetta_Stone",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Trace the copies",
+      "action": "Compare the journeys of stone and text",
+      "discovery": "The stone went to England. Copies could be studied elsewhere.",
+      "consequences": [
+        "Comparing a name no longer required access to the stone.",
+        "Reading other inscriptions alongside it widened the evidence."
+      ]
+    }
   },
   {
     "id": "tutankhamun",
@@ -913,9 +916,7 @@
       "The team photographed, numbered and stabilised objects before moving them. In February 1923 the burial chamber was opened. Nested shrines surrounded the sarcophagus. Clearing the tomb took about a decade, and the records preserved the relationships between thousands of objects that museums would later display separately."
     ],
     "tasks": [
-      "Put the events in chronological order.",
-      "Compare the evidence behind both perspectives.",
-      "Check your prediction against the historical record."
+      "What could be lost by carrying the gold objects out first?"
     ],
     "dialogue": "What could be lost by carrying the gold objects out first?",
     "choices": [
@@ -949,9 +950,7 @@
       "In 1963 the French authorities closed the cave to the public. Specialists worked to control the damage. In 1983 a replica of two celebrated sections opened nearby. Visitors could once again follow the painted herds while the original galleries remained under observation."
     ],
     "tasks": [
-      "Put the events in chronological order.",
-      "Compare the evidence behind both perspectives.",
-      "Check your prediction against the historical record."
+      "How could the discovery be shared without exposing the paintings to another crowd?"
     ],
     "dialogue": "How could the discovery be shared without exposing the paintings to another crowd?",
     "choices": [
@@ -985,9 +984,7 @@
       "Coins helped date the burial to the early seventh century. Pretty donated the finds to the British Museum. During the war the objects were sheltered underground in London. Restorers later assembled the helmet from hundreds of fragments. The identity of the person buried there remains uncertain."
     ],
     "tasks": [
-      "Put the events in chronological order.",
-      "Compare the evidence behind both perspectives.",
-      "Check your prediction against the historical record."
+      "How do you record a ship that would disappear if you lifted it?"
     ],
     "dialogue": "How do you record a ship that would disappear if you lifted it?",
     "choices": [
@@ -1021,9 +1018,7 @@
       "In 1863 his team poured plaster into cavities and waited for it to set before removing the surrounding deposit. The casts preserved folds of cloth and details of posture. Later researchers used imaging to examine what remained inside without breaking the casts apart."
     ],
     "tasks": [
-      "Put the events in chronological order.",
-      "Compare the evidence behind both perspectives.",
-      "Check your prediction against the historical record."
+      "What can the outline of a body show, and what can it never tell us about a person?"
     ],
     "dialogue": "What can the outline of a body show, and what can it never tell us about a person?",
     "choices": [
@@ -1057,9 +1052,7 @@
       "The gears linked cycles of the Moon and Sun to calendar displays and predictions of eclipses. A person turning the mechanism could explore dates far beyond a single lifetime. Missing parts still leave room for competing reconstructions of the front display."
     ],
     "tasks": [
-      "Put the events in chronological order.",
-      "Compare the evidence behind both perspectives.",
-      "Check your prediction against the historical record."
+      "How would you test a proposed arrangement of gears without disturbing the original bronze?"
     ],
     "dialogue": "How would you test a proposed arrangement of gears without disturbing the original bronze?",
     "choices": [
@@ -1093,9 +1086,7 @@
       "A museum opened over the first pit in 1979. Later excavations revealed more formations and new evidence of how workshops made the figures. Teams now spend long periods stabilising colour and matching fragments. The emperor’s central burial chamber remains unopened."
     ],
     "tasks": [
-      "Put the events in chronological order.",
-      "Compare the evidence behind both perspectives.",
-      "Check your prediction against the historical record."
+      "Why might an excavation team decide to leave a painted figure partly buried?"
     ],
     "dialogue": "Why might an excavation team decide to leave a painted figure partly buried?",
     "choices": [
@@ -1129,9 +1120,7 @@
       "In 2001 an examination revealed an arrowhead in the left shoulder. Further scans showed damage to a major blood vessel. The discovery changed explanations of the man’s death, although no surviving evidence identifies the person who shot him. The museum keeps the body in a refrigerated chamber."
     ],
     "tasks": [
-      "Put the events in chronological order.",
-      "Compare the evidence behind both perspectives.",
-      "Check your prediction against the historical record."
+      "Which conclusion changed when the arrowhead appeared on the scan?"
     ],
     "dialogue": "Which conclusion changed when the arrowhead appeared on the scan?",
     "choices": [
@@ -1165,9 +1154,7 @@
       "Researchers compared the archaeology, the date of the bones, historical accounts and genetic evidence from living relatives. In February 2013 the university announced the identification of Richard III. In March 2015 his remains were reburied in Leicester Cathedral."
     ],
     "tasks": [
-      "Put the events in chronological order.",
-      "Compare the evidence behind both perspectives.",
-      "Check your prediction against the historical record."
+      "What evidence would still matter if the skeleton had been found outside the church?"
     ],
     "dialogue": "What evidence would still matter if the skeleton had been found outside the church?",
     "choices": [
@@ -1201,9 +1188,7 @@
       "On 11 October 1982 a floating crane raised the hull. On shore the timber was kept wet and later treated for years with a stabilising substance before controlled drying. A museum in Portsmouth brought the surviving side of the ship together with objects recovered from its decks."
     ],
     "tasks": [
-      "Put the events in chronological order.",
-      "Compare the evidence behind both perspectives.",
-      "Check your prediction against the historical record."
+      "Why was fresh air a new danger to a ship that had survived centuries underwater?"
     ],
     "dialogue": "Why was fresh air a new danger to a ship that had survived centuries underwater?",
     "choices": [
@@ -1237,9 +1222,7 @@
       "The crowd kept growing. Late that evening the guards opened the crossing without the usual controls. Other checkpoints followed. People met relatives, walked through unfamiliar streets and returned home before morning. Formal reunification of Germany came almost eleven months later, on 3 October 1990."
     ],
     "tasks": [
-      "Put the events in chronological order.",
-      "Compare the evidence behind both perspectives.",
-      "Check your prediction against the historical record."
+      "How could the same announcement produce two different expectations at the checkpoint?"
     ],
     "dialogue": "How could the same announcement produce two different expectations at the checkpoint?",
     "choices": [
@@ -1273,9 +1256,7 @@
       "On 6 April Gandhi picked up salt from the shore in defiance of the law. People elsewhere began making or collecting salt. Mass arrests followed, including Gandhi’s detention in May. The tax survived the march, but a movement that had begun on one road could now be repeated along a coastline."
     ],
     "tasks": [
-      "Put the events in chronological order.",
-      "Compare the evidence behind both perspectives.",
-      "Check your prediction against the historical record."
+      "Why did the choice of salt allow people far from Dandi to take part?"
     ],
     "dialogue": "Why did the choice of salt allow people far from Dandi to take part?",
     "choices": [
@@ -1309,9 +1290,7 @@
       "In 1956 a federal court ruled against segregation in Browder v. Gayle. The Supreme Court upheld the decision. After the order reached Montgomery in December, organisers ended the boycott. On 21 December Black passengers boarded integrated buses after 381 days of protest."
     ],
     "tasks": [
-      "Put the events in chronological order.",
-      "Compare the evidence behind both perspectives.",
-      "Check your prediction against the historical record."
+      "What would have happened to the boycott if the carpools had stopped after the first week?"
     ],
     "dialogue": "What would have happened to the boycott if the carpools had stopped after the first week?",
     "choices": [
@@ -1345,9 +1324,7 @@
       "In September the council passed the bill by 20 votes to 18. On 19 September the governor signed it into law. Women rushed to register before the November election. For the first time women across a self-governing country could vote in national parliamentary elections. The right to stand for Parliament came in 1919."
     ],
     "tasks": [
-      "Put the events in chronological order.",
-      "Compare the evidence behind both perspectives.",
-      "Check your prediction against the historical record."
+      "Why did registration become urgent as soon as the law changed?"
     ],
     "dialogue": "Why did registration become urgent as soon as the law changed?",
     "choices": [
@@ -1381,9 +1358,7 @@
       "Jean-Jacques Dessalines and other commanders continued the fight. Disease weakened the French expedition. In November 1803 Haitian forces won the Battle of Vertières. On 1 January 1804 independence was proclaimed at Gonaïves. Louverture had died in a French prison months before."
     ],
     "tasks": [
-      "Put the events in chronological order.",
-      "Compare the evidence behind both perspectives.",
-      "Check your prediction against the historical record."
+      "Why did an earlier decree abolishing slavery fail to settle the question of independence?"
     ],
     "dialogue": "Why did an earlier decree abolishing slavery fail to settle the question of independence?",
     "choices": [
@@ -1417,9 +1392,7 @@
       "The following day the assembly elected Mustafa Kemal as its president. It organised an executive council and directed the national struggle. In January 1921 a new constitution placed sovereignty in the nation. The date of the first meeting became a national holiday in Turkey."
     ],
     "tasks": [
-      "Put the events in chronological order.",
-      "Compare the evidence behind both perspectives.",
-      "Check your prediction against the historical record."
+      "Why did the arrival of deputies from Istanbul matter alongside the new elections?"
     ],
     "dialogue": "Why did the arrival of deputies from Istanbul matter alongside the new elections?",
     "choices": [
@@ -1453,9 +1426,7 @@
       "The African National Congress won 252 of the 400 seats in the National Assembly. On 9 May the assembly elected Mandela president. The next day he took office in Pretoria at the head of a government of national unity. An ordinary ballot had become part of a constitutional transfer of power."
     ],
     "tasks": [
-      "Put the events in chronological order.",
-      "Compare the evidence behind both perspectives.",
-      "Check your prediction against the historical record."
+      "Why does a small sticker on a ballot paper belong in the history of this election?"
     ],
     "dialogue": "Why does a small sticker on a ballot paper belong in the history of this election?",
     "choices": [
@@ -1489,9 +1460,7 @@
       "On 15 August 1914 the steamship Ancon made the official opening transit. Locks lifted vessels about 26 metres to the lake and lowered them on the other side. The route shortened voyages between the Atlantic and Pacific. Panama assumed full control of the canal at the end of 1999."
     ],
     "tasks": [
-      "Put the events in chronological order.",
-      "Compare the evidence behind both perspectives.",
-      "Check your prediction against the historical record."
+      "Why did the designers deliberately flood a large part of the route?"
     ],
     "dialogue": "Why did the designers deliberately flood a large part of the route?",
     "choices": [
@@ -1525,9 +1494,7 @@
       "On 10 May the lines met at Promontory Summit. Telegraph operators spread news of the ceremony across the country. The precious ceremonial spikes were removed and ordinary hardware secured the track. Journeys that once took months could take days, although passengers still had to make connections."
     ],
     "tasks": [
-      "Put the events in chronological order.",
-      "Compare the evidence behind both perspectives.",
-      "Check your prediction against the historical record."
+      "What would a photograph of the ceremony leave outside the frame?"
     ],
     "dialogue": "What would a photograph of the ceremony leave outside the frame?",
     "choices": [
@@ -1561,9 +1528,7 @@
       "The machine left the rail and travelled 120 feet on the first flight. The brothers took turns. On the fourth flight Wilbur remained in the air for 59 seconds. A gust later overturned the aircraft and damaged it beyond use that season. The photograph survived."
     ],
     "tasks": [
-      "Put the events in chronological order.",
-      "Compare the evidence behind both perspectives.",
-      "Check your prediction against the historical record."
+      "Why did the brothers make three more flights after the first photograph was taken?"
     ],
     "dialogue": "Why did the brothers make three more flights after the first photograph was taken?",
     "choices": [
@@ -1597,9 +1562,7 @@
       "The announcer began reading the time. As soon as the crowd heard the word three, the rest was lost in the noise. The official result was 3 minutes and 59.4 seconds. Just 46 days later John Landy ran faster in Finland. The record had lasted less than seven weeks."
     ],
     "tasks": [
-      "Put the events in chronological order.",
-      "Compare the evidence behind both perspectives.",
-      "Check your prediction against the historical record."
+      "Why would two athletes agree to lead a race they did not expect to win?"
     ],
     "dialogue": "Why would two athletes agree to lead a race they did not expect to win?",
     "choices": [
@@ -1633,9 +1596,7 @@
       "Owens won the 200 metres on 5 August. Four days later he ran the opening leg of the American sprint relay. The team set a world record. Back in the United States he still faced racial segregation, even as crowds celebrated his victories."
     ],
     "tasks": [
-      "Put the events in chronological order.",
-      "Compare the evidence behind both perspectives.",
-      "Check your prediction against the historical record."
+      "What can the results sheet tell us about Berlin, and what does it leave out?"
     ],
     "dialogue": "What can the results sheet tell us about Berlin, and what does it leave out?",
     "choices": [
@@ -1669,9 +1630,7 @@
       "Bikila finished in 2 hours, 15 minutes and 16.2 seconds. He became the first Ethiopian Olympic champion. Four years later he won the marathon again in Tokyo, this time in shoes, only weeks after surgery for appendicitis."
     ],
     "tasks": [
-      "Put the events in chronological order.",
-      "Compare the evidence behind both perspectives.",
-      "Check your prediction against the historical record."
+      "What conclusion about footwear would the second victory make harder to defend?"
     ],
     "dialogue": "What conclusion about footwear would the second victory make harder to defend?",
     "choices": [
@@ -1705,9 +1664,7 @@
       "Once the meaning became clear, the crowd celebrated the first perfect ten in Olympic gymnastics. Comăneci received six more perfect marks in Montreal. She took gold in the individual all-around competition, on the uneven bars and on the balance beam."
     ],
     "tasks": [
-      "Put the events in chronological order.",
-      "Compare the evidence behind both perspectives.",
-      "Check your prediction against the historical record."
+      "How would you explain the score to a spectator who had missed the routine?"
     ],
     "dialogue": "How would you explain the score to a spectator who had missed the routine?",
     "choices": [
@@ -1741,9 +1698,7 @@
       "Rudolph caught the German runner and crossed the line first. She became the first American woman to win three track and field gold medals at a single Olympics. In Clarksville she insisted that the celebration of her return be open to Black and white residents together."
     ],
     "tasks": [
-      "Put the events in chronological order.",
-      "Compare the evidence behind both perspectives.",
-      "Check your prediction against the historical record."
+      "Why did the last race demand something that neither individual sprint could test?"
     ],
     "dialogue": "Why did the last race demand something that neither individual sprint could test?",
     "choices": [
@@ -1777,9 +1732,7 @@
       "Switzer continued to Boston and finished in about four hours and twenty minutes. She later campaigned for more opportunities for women to run. Boston officially admitted women in 1972. In 2017 she returned to the course wearing 261 again, fifty years after the incident."
     ],
     "tasks": [
-      "Put the events in chronological order.",
-      "Compare the evidence behind both perspectives.",
-      "Check your prediction against the historical record."
+      "Why is the difference between running a course and receiving an official number important?"
     ],
     "dialogue": "Why is the difference between running a course and receiving an official number important?",
     "choices": [
@@ -1813,9 +1766,7 @@
       "Near the end of the eighth round Ali stepped away from the ropes and landed a fast combination. Foreman fell and failed to beat the count. Ali was heavyweight champion again. The tactic became widely known as the rope-a-dope."
     ],
     "tasks": [
-      "Put the events in chronological order.",
-      "Compare the evidence behind both perspectives.",
-      "Check your prediction against the historical record."
+      "How could a spectator tell the difference between a boxer trapped on the ropes and one choosing to stay there?"
     ],
     "dialogue": "How could a spectator tell the difference between a boxer trapped on the ropes and one choosing to stay there?",
     "choices": [
@@ -1849,9 +1800,7 @@
       "Goalkeeper Jim Craig and his teammates protected a 4–3 lead until the final horn. Two days later the Americans still had to play Finland. They came from behind again to win 4–2 and secure the gold medal. The Soviet Union took silver."
     ],
     "tasks": [
-      "Put the events in chronological order.",
-      "Compare the evidence behind both perspectives.",
-      "Check your prediction against the historical record."
+      "Why would calling the first game the Olympic final give the wrong impression?"
     ],
     "dialogue": "Why would calling the first game the Olympic final give the wrong impression?",
     "choices": [
@@ -1885,9 +1834,7 @@
       "In extra time Jerzy Dudek twice denied Andriy Shevchenko at close range. In the penalty shootout Dudek saved the final Milan attempt, again from Shevchenko. Liverpool won the shootout 3–2 and lifted the European Cup for the fifth time."
     ],
     "tasks": [
-      "Put the events in chronological order.",
-      "Compare the evidence behind both perspectives.",
-      "Check your prediction against the historical record."
+      "Why did Alonso get a second chance during the match while Shevchenko did not get one after the last save?"
     ],
     "dialogue": "Why did Alonso get a second chance during the match while Shevchenko did not get one after the last save?",
     "choices": [
@@ -1903,7 +1850,16 @@
     "source": "https://en.wikipedia.org/wiki/2005_UEFA_Champions_League_final",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Distinguish the penalties",
+      "action": "Compare Alonso and Shevchenko",
+      "discovery": "Alonso could play the rebound in open play. Shootouts allow no follow-up shot.",
+      "consequences": [
+        "Play continued after Dida’s save.",
+        "Dudek’s final save ended the shootout."
+      ]
+    }
   },
   {
     "id": "seoul-weightlifting",
@@ -1921,9 +1877,7 @@
       "Süleymanoğlu lifted 152.5 kilograms in the snatch and 190 kilograms in the clean and jerk. His total of 342.5 kilograms brought Olympic gold and a world record. He went on to win again in Barcelona and Atlanta, taking three consecutive Olympic titles."
     ],
     "tasks": [
-      "Put the events in chronological order.",
-      "Compare the evidence behind both perspectives.",
-      "Check your prediction against the historical record."
+      "Why do the numbers on a results sheet tell only part of the story of this medal?"
     ],
     "dialogue": "Why do the numbers on a results sheet tell only part of the story of this medal?",
     "choices": [
@@ -2291,29 +2245,38 @@
     "genre": "Horror",
     "addedAt": "2026-12-24T01:27:00+03:00",
     "minutes": 15,
-    "summary": "You came to paint the kitchen before selling your grandmother's house. There is the same size chart under every piece of paper you peel off from the wall.",
-    "cast": "Homeowner",
+    "summary": "The buyers are coming in the morning. All that’s left of Gran’s kitchen is the patch behind the door. One pass of the roller and the wallpaper peels down over your wrist.",
+    "cast": "Heir to the house",
     "scenes": [
-      "You found your brother's name on the first layer. The date was the day you took him to the stream. You were the only one who returned home that evening. You held the baby tooth attached next to the line in your palm.",
-      "Under the next layer the date was a year later. The mark was three centimetres higher. You kept peeling until you needed a ladder to read the last date. Yesterday.",
-      "The plaster behind swelled. An elbow probed the wall from the inside. Your brother called from above your head, near the ceiling. He wanted you to measure his height again."
+      "Your brother’s name is beside the first mark. You held the ruler that summer. He went up on tiptoe and you both got the giggles. You know the date by heart. That afternoon you went down to the creek together. That evening you came home alone. At the end of the pencil line a tiny milk tooth sits under yellowing tape.",
+      "You wet the paper with a hot sponge. The mark beneath is three centimetres higher. Same day, one year later. Gran had the kitchen papered every summer. Damp, Mum always said. Seventeen summers lie at your feet now. You climb the ladder to read the last date. Yesterday. You spent all of yesterday working in here with the door locked.",
+      "On the top rung you press your cheek to the wall. Someone on the other side does the same. An elbow shifts under the plaster. “My heels are down,” says your brother. “You can check.” Water seeps under the skirting board. Two wet footprints end on the toes of your shoes. You take the pencil out of your pocket."
     ],
-    "mechanic": "Leave a mark on the wall for each measurement.",
+    "mechanic": "Compare the first date with the last. Keep track of which side of the wall you’re on.",
     "tasks": [
-      "Watch which direction the lines are moving."
+      "Measure your brother one last time. How old will he be when you let him in?"
     ],
-    "dialogue": "Where will you put the pen?",
+    "dialogue": "Where do you put the pencil?",
     "choices": [
       {
-        "action": "Draw a line on the ceiling",
-        "ending": "The ceiling split in two like paper. As your brother stood up, all the floors rose. Looking from the street, the apartment was now one window taller than the others. You remained tiny in front of that window."
+        "action": "Mark the ceiling",
+        "ending": "The ceiling tears down the middle. As your brother straightens up, the floors above rise with him. You run across the street and count the windows. There’s one extra. Behind it a small child stands on a ladder holding your pencil."
       },
       {
-        "action": "Cross over the first line",
-        "ending": "The plaster collapsed down to his knees. A boy with a wet apron came into the kitchen. As soon as you held your hand, your mother's writing appeared on the wall. This time he started measuring your height."
+        "action": "Trace the first mark",
+        "ending": "Plaster crumbles at knee height. A boy in a wet school smock steps into the kitchen. When you take his hand, Mum’s handwriting appears on the wall. Your name, today’s date. He rests the ruler on your head and asks you to put your heels down."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Find out whose tooth it is",
+      "action": "Steam the tape loose",
+      "discovery": "Mum wrote your name on the back. Your tongue finds a gap where a molar was this morning.",
+      "consequences": [
+        "The child upstairs grins. Your missing tooth gleams in his mouth.",
+        "The boy opens his hand. “You dropped this by the creek.” It’s a childhood photo of you. On the back is a missing person notice."
+      ]
+    }
   },
   {
     "id": "kite-pass",
@@ -2345,7 +2308,16 @@
         "ending": "The mule driver finds old footholds behind the water. You reach the doctor before the wind changes. The kite remains above the pass for a month, marking the hidden path for travellers."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Retrieve the kite",
+      "action": "Untie the tail",
+      "discovery": "A second reel is sewn into the patch.",
+      "consequences": [
+        "Your nephew winds the reel and the kite slides back along the rope.",
+        "A month later you wind in the line together. The patch smells of the falls."
+      ]
+    }
   },
   {
     "id": "water-tax",
@@ -2409,7 +2381,16 @@
         "ending": "The guild shop went back on its promise. The villagers opened a common bakery with the flour collected as punishment. A year later, you appeared before the same throne, this time as the spokesperson of the bakery."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Trace the stone",
+      "action": "Press the broken face into flour",
+      "discovery": "The royal mill’s seal appears in the flour.",
+      "consequences": [
+        "You left the last stone at the palace gate. The miller came to your shop at dawn.",
+        "The inspection reached the palace granary. The miller carried the first sack to the village bakery himself."
+      ]
+    }
   },
   {
     "id": "paired-lamps",
@@ -2446,6 +2427,15 @@
       "question": "How many seconds until both lights flash together again?",
       "answer": 24,
       "solution": "6 × 4 = 8 × 3"
+    },
+    "sideQuest": {
+      "goal": "Teach the rower a silent signal",
+      "action": "Tap the oar twice",
+      "discovery": "Two taps mean lift the blade.",
+      "consequences": [
+        "On the turn the blade clears the rock by a hand’s breadth.",
+        "At dawn the stranded man taps twice. You reach out with the oar."
+      ]
     }
   },
   {
@@ -2510,7 +2500,16 @@
         "ending": "The woman said she was the missing member of the care team. You transmitted the radio conversation to all stations. The cabin stopped in time. A report about the defective door, written three weeks ago, was found in the red bag."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Verify the red bag’s owner",
+      "action": "Zoom in on the tag",
+      "discovery": "An employee number replaces the passenger’s name.",
+      "consequences": [
+        "The inspector finds the number on an erased shift entry.",
+        "She reads her number over the radio. You file the recording with the report."
+      ]
+    }
   },
   {
     "id": "choir-stalls",
@@ -3362,7 +3361,16 @@
         "ending": "Each member signs a new application in front of the board. The developer objects that one cannot join twice. The chair records his admission and counts all three votes. The old vase becomes the ballot box."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Trace the vase",
+      "action": "Lift the felt base",
+      "discovery": "Underneath is the name of the club’s first woman champion.",
+      "consequences": [
+        "Her daughter donates the original score sheet.",
+        "After the count the chair revives the trophy in her name."
+      ]
+    }
   },
   {
     "id": "yellow-bus",
@@ -4214,7 +4222,16 @@
         "ending": "A boy arrives by canoe to collect ripe fruit. He brings you to his school, where every class tends a floating orchard. Your survey becomes the first map of a village that moves with the wind."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Recover the apple’s old name",
+      "action": "Scrape the moss below the house number",
+      "discovery": "Someone carved “Rose Cheek” into the brass. You know Gran’s looping R.",
+      "consequences": [
+        "The gardener handed you the first sapling’s label. It took three tries to get that R right.",
+        "The child marked the only named tree on your map in red. The next day you went looking for the other names."
+      ]
+    }
   },
   {
     "id": "bread-route",
@@ -4224,29 +4241,38 @@
     "genre": "Strategy",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "A bakery cooperative has one van, three ovens and a contract it cannot afford to lose.",
-    "cast": "Dispatch manager",
+    "summary": "Three hundred rolls, two ovens, one van. The mixer gives out an hour and fifty minutes before the first bus leaves.",
+    "cast": "Baker",
     "scenes": [
-      "The school needs three hundred rolls before eight. The hill bakery can bake them all, but the van takes fifty minutes to reach the school. A smaller oven across the street from the school stands empty until seven.",
-      "A broken mixer delays the first batch until half past seven. The driver offers to carry raw dough now. The shop opposite the school can bake only half the order in the remaining time.",
-      "The head teacher calls. Half the children are leaving on an excursion at eight. The others eat at nine. A late delivery costs a week of fuel unless both parties sign a revised schedule."
+      "It’s ten past six. The school order is on your counter. Three hundred rolls by eight. Your oven on the hill can take the lot, but the drive takes fifty minutes. The little bakery opposite the school has a free oven until seven. Last night the owner told you where she keeps the key. In the milk crate.",
+      "The mixer shudders to a stop. Even with a new belt the first batch won’t be ready until half past seven. The driver leans in. “Why wait? I can take the dough now.” You call the other baker. She can turn out a hundred and fifty rolls by eight. No more.",
+      "You hear children in the background when the head teacher calls. Half are leaving for the museum at eight. The rest can eat at nine. A change of schedule needs both signatures or the late fee will cost a week’s fuel. The head has a pen ready. The driver has a hand on the horn."
     ],
-    "mechanic": "Draw two delivery schedules with separate deadlines.",
+    "mechanic": "Allow fifty minutes for delivery. The school bus also passes the hill bakery.",
     "tasks": [
-      "Reserve a return journey for the empty trays."
+      "Feed the first group by eight and the rest by nine. Get the new schedule signed."
     ],
-    "dialogue": "Which promise will you renegotiate?",
+    "dialogue": "Which plan will you put in writing?",
     "choices": [
       {
         "action": "Split the order",
-        "ending": "The nearby oven feeds the travelling pupils. The van returns to the hill for the second batch and reaches the school at nine. The two bakeries agree to share the contract and its modest profit."
+        "ending": "The head signs for two deliveries. Half the dough goes downhill. As the museum group gets its warm rolls the van heads back for the second batch. The last basket reaches school at nine. The bakers split the proceeds and next month’s order."
       },
       {
-        "action": "Move breakfast to the hill",
-        "ending": "The excursion bus stops outside the hill bakery. The children watch the first rolls leave the oven. The van serves the school on time, but the driver spends the afternoon collecting trays from the museum."
+        "action": "Serve breakfast on the hill",
+        "ending": "The head changes the delivery address. The bus pulls up just in time for the children to cheer the first tray out of the oven. The van reaches school on time. That afternoon the driver heads to the museum to collect the trays left on the bus."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Trace the missing trays",
+      "action": "Turn over last week’s receipt",
+      "discovery": "There’s a museum stamp on the back. The caretaker takes empty crates to school at noon.",
+      "consequences": [
+        "He picks up the trays on his way back. The bakers spend their first shared earnings on numbering the trays.",
+        "By the time the driver reaches the museum, the trays are on their way. For once there’s time to see the exhibition."
+      ]
+    }
   },
   {
     "id": "hemline",
@@ -4278,7 +4304,16 @@
         "ending": "They bring uniforms in shopping bags and biscuit tins. By midnight the empty shop is full of people reading to each other. The last person to leave takes the broom and sweeps the floor."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Find the tailor’s first pupil",
+      "action": "Unwrap the broom handle",
+      "discovery": "The customer’s name is scratched into the wood in shaky letters. Your father finished the last one.",
+      "consequences": [
+        "This time the grandfather left the last letter for his grandson.",
+        "When the man picked up the broom, the room fell silent. He taught his first reading lesson standing there."
+      ]
+    }
   },
   {
     "id": "singing-chalk",

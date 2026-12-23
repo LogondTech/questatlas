@@ -31,7 +31,16 @@
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "category": "science-fiction",
     "addedAt": "2026-12-23T21:55:51+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Finde heraus, wer klopft",
+      "action": "Blende den Atem aus",
+      "discovery": "Nach dem dritten Klopfen hörst du den Startton von NAR.",
+      "consequences": [
+        "Ada zieht eine zweite Uhr hervor. Beide blieben in derselben Sekunde stehen.",
+        "NAR weckt dich mit dreimaligem Klopfen. Die Uhr läuft ohne Aufziehen."
+      ]
+    }
   },
   {
     "id": "fener",
@@ -139,7 +148,16 @@
     "source": "https://www.nasa.gov/missions/apollo/apollo-13-mission-details/",
     "category": "history",
     "addedAt": "2026-12-23T23:56:57+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Finde den Hitzeschild",
+      "action": "Vergleiche die Module auf dem Rückweg",
+      "discovery": "Aquarius hielt die Crew am Leben. Odyssey hatte den Hitzeschild für den Wiedereintritt.",
+      "consequences": [
+        "Die Stromreserve sicherte den Rückweg.",
+        "Houston musste neben dem Filteradapter auch den Neustart von Odyssey planen."
+      ]
+    }
   },
   {
     "id": "sputnik-1",
@@ -157,9 +175,7 @@
       "Ungefähr 96 Minuten nach dem Start kam das Signal zurück. Hörer weit über die Sowjetunion hinaus konnten einschalten. Die Batterien hielten drei Wochen. Die stille Kugel kreiste weiter, bis sie am 4. Januar 1958 in der Atmosphäre verglühte."
     ],
     "tasks": [
-      "Ordnet die Ereignisse zeitlich.",
-      "Vergleicht die Belege für beide Sichtweisen.",
-      "Vergleicht eure Vermutung mit der historischen Quelle."
+      "Warum verriet der zweite Durchgang den Ingenieuren mehr als das erste Signal?"
     ],
     "dialogue": "Warum verriet der zweite Durchgang den Ingenieuren mehr als das erste Signal?",
     "choices": [
@@ -175,7 +191,16 @@
     "source": "https://en.wikipedia.org/wiki/Sputnik_1",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Trenne Sendezeit und Flugzeit",
+      "action": "Vergleiche Batterielaufzeit und Wiedereintritt",
+      "discovery": "Die drei Sendewochen deckten nur einen Teil des Flugs bis Januar ab.",
+      "consequences": [
+        "Funkstille belegt keinen Wiedereintritt.",
+        "Das Empfangsprotokoll endet vor dem Flug."
+      ]
+    }
   },
   {
     "id": "yuri-gagarin",
@@ -193,9 +218,7 @@
       "In einer Höhe von etwa sieben Kilometern schleuderte Gagarin aus. Die Kapsel und ihr Passagier landeten unter getrennten Fallschirmen in der Nähe der Wolga. Der Flug dauerte 108 Minuten. Eine Frau und ein junges Mädchen gehörten zu den ersten Menschen, die den Mann im orangefarbenen Anzug sahen."
     ],
     "tasks": [
-      "Ordnet die Ereignisse zeitlich.",
-      "Vergleicht die Belege für beide Sichtweisen.",
-      "Vergleicht eure Vermutung mit der historischen Quelle."
+      "Warum sollte ein Suchtrupp nach zwei Landeplätzen suchen müssen?"
     ],
     "dialogue": "Warum sollte ein Suchtrupp nach zwei Landeplätzen suchen müssen?",
     "choices": [
@@ -229,9 +252,7 @@
       "Tereshkova führte ein Flugprotokoll und fotografierte den Horizont. Am 19. Juni landete sie nach 48 Umrundungen mit dem Fallschirm in der Altai-Region. Die erste Frau, die ins All flog, hatte auf diesem Flug länger dort verbracht als alle amerikanischen Astronauten, die vor ihr geflogen waren, zusammen."
     ],
     "tasks": [
-      "Ordnet die Ereignisse zeitlich.",
-      "Vergleicht die Belege für beide Sichtweisen.",
-      "Vergleicht eure Vermutung mit der historischen Quelle."
+      "Welche Fähigkeit des Flugclubs war am letzten Tag am wichtigsten?"
     ],
     "dialogue": "Welche Fähigkeit des Flugclubs war am letzten Tag am wichtigsten?",
     "choices": [
@@ -265,9 +286,7 @@
       "Eagle landete am 20. Juli im Meer der Ruhe. Die Astronauten sammelten Proben und setzten Instrumente ein, bevor sie abhoben, um zu Collins zurückzukehren. Am 24. Juli kehrten alle drei in Kolumbien zur Erde zurück und landeten im Pazifik."
     ],
     "tasks": [
-      "Ordnet die Ereignisse zeitlich.",
-      "Vergleicht die Belege für beide Sichtweisen.",
-      "Vergleicht eure Vermutung mit der historischen Quelle."
+      "Welche Informationen mussten Armstrong erreichen, auch wenn der Computer überlastet war?"
     ],
     "dialogue": "Welche Informationen mussten Armstrong erreichen, auch wenn der Computer überlastet war?",
     "choices": [
@@ -301,9 +320,7 @@
       "Am 25. August überflog die Sonde den Nordpol von Neptun. Die Schwerkraft richtete ihren Weg auf Triton, wo die Kamera dunkle Streifen und Wolken aufzeichnete, die über der gefrorenen Oberfläche aufstiegen. Voyager 2 setzte seinen Weg südlich der Planetenebene fort und erreichte 2018 den interstellaren Raum."
     ],
     "tasks": [
-      "Ordnet die Ereignisse zeitlich.",
-      "Vergleicht die Belege für beide Sichtweisen.",
-      "Vergleicht eure Vermutung mit der historischen Quelle."
+      "Was wäre mit den Fotos passiert, wenn das Team auf Live-Anweisungen gewartet hätte?"
     ],
     "dialogue": "Was wäre mit den Fotos passiert, wenn das Team auf Live-Anweisungen gewartet hätte?",
     "choices": [
@@ -337,9 +354,7 @@
       "Nach der Freigabe öffneten die Kontrolleure das Teleskop und testeten die Ausrichtung. Im Januar 1994 sah die Öffentlichkeit scharf aufgelöste Sterne, bei denen die Originalfotos ausgebreitete Lichtflecken gezeigt hatten. Der Originalspiegel befand sich immer noch im Orbit und hatte genau den gleichen Fehler."
     ],
     "tasks": [
-      "Ordnet die Ereignisse zeitlich.",
-      "Vergleicht die Belege für beide Sichtweisen.",
-      "Vergleicht eure Vermutung mit der historischen Quelle."
+      "Wie könnte ein zweiter optischer Fehler ein Bild schärfer machen?"
     ],
     "dialogue": "Wie könnte ein zweiter optischer Fehler ein Bild schärfer machen?",
     "choices": [
@@ -370,12 +385,10 @@
     "scenes": [
       "Am 4. Juli 1997 landete Mars Pathfinder auf einer felsigen Ebene namens Ares Vallis. Ein Fallschirm und Raketen bremsten den Lander ab, bevor er in eine Ansammlung aufgeblasener Säcke fiel. Es prallte über den Boden und kam schließlich zum Stehen.",
       "Als sich die Plattform entfaltete, verfing sich der Stoff eines Airbags an einer Platte. Die Kontrolleure untersuchten die Bilder, hoben eine Tafel an und zogen weiteres Material ein. Sie mussten eine Rampe für Sojourner auswählen, einen sechsrädrigen Rover von der Größe eines Mikrowellenherds.",
-      "Sojourner rollte die hintere Rampe hinunter und begann, Steine ​​zu untersuchen. Es platzierte einen Sensor an ihren Oberflächen, um die chemische Zusammensetzung zu messen. Der Rover war für einen einwöchigen Einsatz konzipiert und fast drei Monate lang im Einsatz. Die letzte erfolgreiche Kommunikation mit dem Lander erfolgte am 27. September."
+      "Sojourner rollte die hintere Rampe hinunter und begann, Steine zu untersuchen. Es platzierte einen Sensor an ihren Oberflächen, um die chemische Zusammensetzung zu messen. Der Rover war für einen einwöchigen Einsatz konzipiert und fast drei Monate lang im Einsatz. Die letzte erfolgreiche Kommunikation mit dem Lander erfolgte am 27. September."
     ],
     "tasks": [
-      "Ordnet die Ereignisse zeitlich.",
-      "Vergleicht die Belege für beide Sichtweisen.",
-      "Vergleicht eure Vermutung mit der historischen Quelle."
+      "Warum brauchte das Team ein Bild des Bodens, bevor es den Rover bewegte?"
     ],
     "dialogue": "Warum brauchte das Team ein Bild des Bodens, bevor es den Rover bewegte?",
     "choices": [
@@ -409,9 +422,7 @@
       "Am 15. September 2017 blieb die Antenne auf die Erde gerichtet, als Cassini in die Atmosphäre eintrat. Triebwerke kämpften gegen den wachsenden Widerstand an, bis sie das Schiff nicht mehr stabil halten konnten. Das Signal verschwand. Das Raumschiff zerbrach hoch über den Wolken."
     ],
     "tasks": [
-      "Ordnet die Ereignisse zeitlich.",
-      "Vergleicht die Belege für beide Sichtweisen.",
-      "Vergleicht eure Vermutung mit der historischen Quelle."
+      "Warum änderte die Entdeckung eines Ozeans den Plan für das Ende der Mission?"
     ],
     "dialogue": "Warum änderte die Entdeckung eines Ozeans den Plan für das Ende der Mission?",
     "choices": [
@@ -445,9 +456,7 @@
       "Die Controller führten Experimente mit der ersten Batterie durch und erhielten die Ergebnisse, bevor Philae in den Winterschlaf ging. Im Jahr 2015 kehrten kurze Signale zurück. Im September 2016 fand eine Kamera auf Rosetta schließlich den Lander eingeklemmt in einer dunklen Spalte, wobei ein Bein am Felsen sichtbar war."
     ],
     "tasks": [
-      "Ordnet die Ereignisse zeitlich.",
-      "Vergleicht die Belege für beide Sichtweisen.",
-      "Vergleicht eure Vermutung mit der historischen Quelle."
+      "Welche Experimente würden Sie priorisieren, wenn der nächste Sonnenaufgang den Akku möglicherweise nicht mehr auflädt?"
     ],
     "dialogue": "Welche Experimente würden Sie priorisieren, wenn der nächste Sonnenaufgang den Akku möglicherweise nicht mehr auflädt?",
     "choices": [
@@ -481,15 +490,13 @@
       "Eine Trümmerwolke breitete sich im Weltraum aus. In den folgenden Tagen maßen Beobachter die wiederkehrenden Helligkeitseinbrüche. Das erste im Oktober bekannt gegebene Ergebnis war eine Verkürzung der Umlaufdauer um etwa 32 Minuten. Der kleinere Asteroid vollendete seinen Umlauf früher."
     ],
     "tasks": [
-      "Ordnet die Ereignisse zeitlich.",
-      "Vergleicht die Belege für beide Sichtweisen.",
-      "Vergleicht eure Vermutung mit der historischen Quelle."
+      "Welche Beobachtung könnte eine spektakuläre Kollision von einer messbaren Änderung der Umlaufbahn unterscheiden?"
     ],
     "dialogue": "Welche Beobachtung könnte eine spektakuläre Kollision von einer messbaren Änderung der Umlaufbahn unterscheiden?",
     "choices": [
       {
         "action": "Aus der Nähe",
-        "ending": "Auf den letzten Fotos füllten einzelne Steine ​​den Rahmen. Diese Bilder stellten fest, wo das Raumschiff eingeschlagen hatte, konnten jedoch die neue Umlaufbahn nicht bestimmen."
+        "ending": "Auf den letzten Fotos füllten einzelne Steine den Rahmen. Diese Bilder stellten fest, wo das Raumschiff eingeschlagen hatte, konnten jedoch die neue Umlaufbahn nicht bestimmen."
       },
       {
         "action": "Im Zusammenhang",
@@ -517,9 +524,7 @@
       "Die Titanic verschwand am 15. April gegen 2:20 Uhr morgens. Carpathia erreichte die Boote gegen Morgengrauen. Die Besatzung nutzte Seile, Leitern und Schlingen, um mehr als 700 Überlebende an Bord zu bringen. Mehr als 1.500 Menschen starben. Das Rettungsschiff brachte die Überlebenden nach New York."
     ],
     "tasks": [
-      "Ordnet die Ereignisse zeitlich.",
-      "Vergleicht die Belege für beide Sichtweisen.",
-      "Vergleicht eure Vermutung mit der historischen Quelle."
+      "Warum spielte die scheinbare Sicherheit des Decks eine Rolle, als die ersten Boote abfuhren?"
     ],
     "dialogue": "Warum spielte die scheinbare Sicherheit des Decks eine Rolle, als die ersten Boote abfuhren?",
     "choices": [
@@ -553,9 +558,7 @@
       "Navigator Frank Worsley fand die Insel nach mehr als zwei Wochen auf See. Sie landeten weit entfernt von den Walfangstationen. Drei Männer durchquerten das bergige Landesinnere zu Fuß. Ice schlug mehrere Rettungsversuche zurück, bevor das chilenische Schiff Yelcho am 30. August Elephant Island erreichte. Alle 22 Männer waren am Leben."
     ],
     "tasks": [
-      "Ordnet die Ereignisse zeitlich.",
-      "Vergleicht die Belege für beide Sichtweisen.",
-      "Vergleicht eure Vermutung mit der historischen Quelle."
+      "Warum geriet die Expedition immer noch in Gefahr, wenn sie trockenes Land erreichte?"
     ],
     "dialogue": "Warum geriet die Expedition immer noch in Gefahr, wenn sie trockenes Land erreichte?",
     "choices": [
@@ -589,9 +592,7 @@
       "Im Dezember überquerten Fernando Parrado und Roberto Canessa die Berge zu Fuß. Ein Fluss trennte sie von einem chilenischen Maultiertreiber, Sergio Catalán. Eine um einen Stein gewickelte Botschaft überquerte das Wasser. Am 22. und 23. Dezember kehrten Hubschrauber für die anderen zurück. Sechzehn Menschen überlebten."
     ],
     "tasks": [
-      "Ordnet die Ereignisse zeitlich.",
-      "Vergleicht die Belege für beide Sichtweisen.",
-      "Vergleicht eure Vermutung mit der historischen Quelle."
+      "Welches Objekt aus dem Flugzeug ermöglichte eine lange Reise zu Fuß?"
     ],
     "dialogue": "Welches Objekt aus dem Flugzeug ermöglichte eine lange Reise zu Fuß?",
     "choices": [
@@ -625,9 +626,7 @@
       "Mehrere Bohrteams arbeiteten an breiteren Strecken. Im Oktober war ein Schacht bereit für eine schlanke Rettungskapsel namens Fénix. Kurz nach Mitternacht am 13. Oktober tauchte Florencio Ávalos als Erster auf. Luis Urzúa, der Schichtleiter, kam als Letzter unter den Bergleuten heraus. Alle 33 kehrten nach 69 Tagen unter der Erde zurück."
     ],
     "tasks": [
-      "Ordnet die Ereignisse zeitlich.",
-      "Vergleicht die Belege für beide Sichtweisen.",
-      "Vergleicht eure Vermutung mit der historischen Quelle."
+      "Was änderte sich, als die erste Übung die Schutzhütte erreichte, und was blieb unmöglich?"
     ],
     "dialogue": "Was änderte sich, als die erste Übung die Schutzhütte erreichte, und was blieb unmöglich?",
     "choices": [
@@ -661,9 +660,7 @@
       "Das Flugzeug landete auf dem Fluss in der Nähe von Midtown Manhattan. Wasser drang in den hinteren Teil der Kabine ein. Die Passagiere bewegten sich zu den Flügeln und den vorderen Ausgängen. Fähren erreichten sie innerhalb weniger Minuten. Alle 155 überlebten, mehrere Menschen erlitten jedoch schwere Verletzungen."
     ],
     "tasks": [
-      "Ordnet die Ereignisse zeitlich.",
-      "Vergleicht die Belege für beide Sichtweisen.",
-      "Vergleicht eure Vermutung mit der historischen Quelle."
+      "Was würde eine Karte der Flughäfen der Besatzung nicht sagen?"
     ],
     "dialogue": "Was würde eine Karte der Flughäfen der Besatzung nicht sagen?",
     "choices": [
@@ -679,7 +676,16 @@
     "source": "https://en.wikipedia.org/wiki/US_Airways_Flight_1549",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Zeichne den Fluchtweg",
+      "action": "Finde die Eintrittsstelle des Wassers",
+      "discovery": "Hinten drang Wasser ein. Die Passagiere gingen nach vorn und auf die Tragflächen.",
+      "consequences": [
+        "Die Tragflächen dienten als Warteflächen.",
+        "Fähren setzten die Evakuierung auf dem Fluss fort."
+      ]
+    }
   },
   {
     "id": "thailand-cave-rescue",
@@ -697,9 +703,7 @@
       "Die Teams pumpten Wasser, verteilten Vorräte entlang der Route und probten die Rettung. Spezialtaucher brachten die Kinder unter ärztlicher Aufsicht durch die untergetauchten Abschnitte. Vier erschienen am 8. Juli, vier weitere am nächsten Tag. Am 10. Juli gelangten die verbliebenen Jungen und ihr Trainer in Sicherheit."
     ],
     "tasks": [
-      "Ordnet die Ereignisse zeitlich.",
-      "Vergleicht die Belege für beide Sichtweisen.",
-      "Vergleicht eure Vermutung mit der historischen Quelle."
+      "Warum änderte die Entdeckung der Gruppe den Rettungsplan, ohne die Gefahr zu beseitigen?"
     ],
     "dialogue": "Warum änderte die Entdeckung der Gruppe den Rettungsplan, ohne die Gefahr zu beseitigen?",
     "choices": [
@@ -733,9 +737,7 @@
       "Am 4. September brannte die Kathedrale. Als der Wind nachließ und die Brandschutzmaßnahmen wirksam wurden, konnte der Hauptbrand am 5. September eingedämmt werden. Tausende Häuser waren verloren gegangen. Neue Bauvorschriften erforderten mehr Ziegel und Stein, obwohl viele Straßen ihren alten Routen folgten."
     ],
     "tasks": [
-      "Ordnet die Ereignisse zeitlich.",
-      "Vergleicht die Belege für beide Sichtweisen.",
-      "Vergleicht eure Vermutung mit der historischen Quelle."
+      "Welche Verluste könnten durch eine Brandschneise verhindert werden und wer würde die unmittelbaren Kosten tragen?"
     ],
     "dialogue": "Welche Verluste könnten durch eine Brandschneise verhindert werden und wer würde die unmittelbaren Kosten tragen?",
     "choices": [
@@ -769,9 +771,7 @@
       "Die königliche Regierung organisierte Hilfsmaßnahmen und schickte Fragen an die Gemeinden zu den Erschütterungen, Änderungen des Wasserstands und den Schäden. Die Antworten bewahrten Beobachtungen von vielen Orten. In der Unterstadt ersetzte ein neues Netz breiter Straßen einen Großteil des zerstörten Viertels. Bauherren bauten Holzrahmen in Mauerwerksgebäude ein."
     ],
     "tasks": [
-      "Ordnet die Ereignisse zeitlich.",
-      "Vergleicht die Belege für beide Sichtweisen.",
-      "Vergleicht eure Vermutung mit der historischen Quelle."
+      "Welche Informationen würden verloren gehen, wenn die Ermittler nur die Zahl der zerstörten Häuser erfassen würden?"
     ],
     "dialogue": "Welche Informationen würden verloren gehen, wenn die Ermittler nur die Zahl der zerstörten Häuser erfassen würden?",
     "choices": [
@@ -805,9 +805,7 @@
       "Als die Flüssigkeit abkühlte, wurde es schwieriger, sich hindurchzubewegen. Einundzwanzig Menschen starben. Eine lange juristische Untersuchung untersuchte den Bau des Panzers und die Behauptung des Unternehmens, Sabotage begangen zu haben. Der Wirtschaftsprüfer machte das Unternehmen verantwortlich. Boston verschärfte die Aufsicht über Bauprojekte."
     ],
     "tasks": [
-      "Ordnet die Ereignisse zeitlich.",
-      "Vergleicht die Belege für beide Sichtweisen.",
-      "Vergleicht eure Vermutung mit der historischen Quelle."
+      "Warum waren frühere Berichte über kleine Lecks nach dem Einsturz des Tanks wichtig?"
     ],
     "dialogue": "Warum waren frühere Berichte über kleine Lecks nach dem Einsturz des Tanks wichtig?",
     "choices": [
@@ -841,9 +839,7 @@
       "Fast zweitausend Menschen starben und Tausende wurden verletzt. Ein Schneesturm erschwerte die Erleichterung am nächsten Tag. Medizinische Teams und Hilfsgüter trafen per Bahn ein, darunter auch Hilfe aus Massachusetts. Später schickte Halifax zum Dank einen Weihnachtsbaum nach Boston, eine Geste, die zu einer jährlichen Tradition wurde."
     ],
     "tasks": [
-      "Ordnet die Ereignisse zeitlich.",
-      "Vergleicht die Belege für beide Sichtweisen.",
-      "Vergleicht eure Vermutung mit der historischen Quelle."
+      "Warum konnte eine Eisenbahnnachricht weiter verbreiten als eine gerufene Warnung vom Ufer aus?"
     ],
     "dialogue": "Warum konnte eine Eisenbahnnachricht weiter verbreiten als eine gerufene Warnung vom Ufer aus?",
     "choices": [
@@ -877,9 +873,7 @@
       "Jean-François Champollion verglich mehrere Inschriften und stützte sich auf seine koptischen Kenntnisse. Im Jahr 1822 legte er den Beweis vor, dass Hieroglyphen sowohl Töne als auch Ideen darstellen könnten. Die Arbeiten dauerten jahrelang an, aber Texte zu Denkmälern in ganz Ägypten enthielten allmählich Namen und Sätze."
     ],
     "tasks": [
-      "Ordnet die Ereignisse zeitlich.",
-      "Vergleicht die Belege für beide Sichtweisen.",
-      "Vergleicht eure Vermutung mit der historischen Quelle."
+      "Warum war ein königlicher Name nützlicher als ein einzelnes Bild eines Vogels?"
     ],
     "dialogue": "Warum war ein königlicher Name nützlicher als ein einzelnes Bild eines Vogels?",
     "choices": [
@@ -895,7 +889,16 @@
     "source": "https://en.wikipedia.org/wiki/Rosetta_Stone",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Verfolge die Kopien",
+      "action": "Vergleiche die Wege von Stein und Text",
+      "discovery": "Der Stein kam nach England. Kopien ließen sich andernorts untersuchen.",
+      "consequences": [
+        "Ein Name ließ sich auch fern vom Stein vergleichen.",
+        "Weitere Inschriften erweiterten die Beleglage."
+      ]
+    }
   },
   {
     "id": "tutankhamun",
@@ -913,9 +916,7 @@
       "Das Team fotografierte, nummerierte und stabilisierte Objekte, bevor es sie bewegte. Im Februar 1923 wurde die Grabkammer eröffnet. Ineinander verschachtelte Schreine umgaben den Sarkophag. Die Räumung des Grabes dauerte etwa ein Jahrzehnt, und die Aufzeichnungen bewahrten die Beziehungen zwischen Tausenden von Objekten, die später in Museen separat ausgestellt wurden."
     ],
     "tasks": [
-      "Ordnet die Ereignisse zeitlich.",
-      "Vergleicht die Belege für beide Sichtweisen.",
-      "Vergleicht eure Vermutung mit der historischen Quelle."
+      "Was könnte verloren gehen, wenn die Goldgegenstände zuerst herausgetragen würden?"
     ],
     "dialogue": "Was könnte verloren gehen, wenn die Goldgegenstände zuerst herausgetragen würden?",
     "choices": [
@@ -949,9 +950,7 @@
       "1963 schlossen die französischen Behörden die Höhle für die Öffentlichkeit. Spezialisten arbeiteten daran, den Schaden einzudämmen. 1983 wurde in der Nähe eine Nachbildung zweier berühmter Abschnitte eröffnet. Besucher konnten erneut den gemalten Herden folgen, während die ursprünglichen Galerien unter Beobachtung blieben."
     ],
     "tasks": [
-      "Ordnet die Ereignisse zeitlich.",
-      "Vergleicht die Belege für beide Sichtweisen.",
-      "Vergleicht eure Vermutung mit der historischen Quelle."
+      "Wie könnte die Entdeckung weitergegeben werden, ohne die Gemälde einer anderen Menschenmenge auszusetzen?"
     ],
     "dialogue": "Wie könnte die Entdeckung weitergegeben werden, ohne die Gemälde einer anderen Menschenmenge auszusetzen?",
     "choices": [
@@ -985,9 +984,7 @@
       "Mithilfe von Münzen konnte die Bestattung auf das frühe siebte Jahrhundert datiert werden. Pretty spendete die Funde dem British Museum. Während des Krieges wurden die Objekte in London unter der Erde aufbewahrt. Restauratoren setzten den Helm später aus Hunderten von Fragmenten zusammen. Die Identität der dort begrabenen Person bleibt ungewiss."
     ],
     "tasks": [
-      "Ordnet die Ereignisse zeitlich.",
-      "Vergleicht die Belege für beide Sichtweisen.",
-      "Vergleicht eure Vermutung mit der historischen Quelle."
+      "Wie zeichnet man ein Schiff auf, das verschwinden würde, wenn man es anheben würde?"
     ],
     "dialogue": "Wie zeichnet man ein Schiff auf, das verschwinden würde, wenn man es anheben würde?",
     "choices": [
@@ -1021,9 +1018,7 @@
       "Im Jahr 1863 goss sein Team Gips in Hohlräume und wartete, bis dieser ausgehärtet war, bevor er die umgebende Ablagerung entfernte. Die Abgüsse bewahrten Stofffalten und Details der Körperhaltung. Spätere Forscher nutzten die Bildgebung, um zu untersuchen, was im Inneren verblieben war, ohne die Gipsabdrücke auseinanderzubrechen."
     ],
     "tasks": [
-      "Ordnet die Ereignisse zeitlich.",
-      "Vergleicht die Belege für beide Sichtweisen.",
-      "Vergleicht eure Vermutung mit der historischen Quelle."
+      "Was kann der Umriss eines Körpers zeigen und was kann er uns niemals über eine Person verraten?"
     ],
     "dialogue": "Was kann der Umriss eines Körpers zeigen und was kann er uns niemals über eine Person verraten?",
     "choices": [
@@ -1057,9 +1052,7 @@
       "Die Zahnräder verbanden die Zyklen von Mond und Sonne mit Kalenderanzeigen und Vorhersagen von Sonnenfinsternissen. Eine Person, die den Mechanismus dreht, könnte Daten erforschen, die weit über ein einziges Leben hinausgehen. Fehlende Teile lassen noch Raum für konkurrierende Rekonstruktionen des Frontdisplays."
     ],
     "tasks": [
-      "Ordnet die Ereignisse zeitlich.",
-      "Vergleicht die Belege für beide Sichtweisen.",
-      "Vergleicht eure Vermutung mit der historischen Quelle."
+      "Wie würden Sie eine vorgeschlagene Anordnung von Zahnrädern testen, ohne die ursprüngliche Bronze zu zerstören?"
     ],
     "dialogue": "Wie würden Sie eine vorgeschlagene Anordnung von Zahnrädern testen, ohne die ursprüngliche Bronze zu zerstören?",
     "choices": [
@@ -1093,9 +1086,7 @@
       "Über der ersten Grube wurde 1979 ein Museum eröffnet. Spätere Ausgrabungen förderten weitere Formationen und neue Beweise dafür zutage, wie Werkstätten die Figuren herstellten. Die Teams verbringen jetzt viel Zeit damit, die Farbe zu stabilisieren und Fragmente abzugleichen. Die zentrale Grabkammer des Kaisers bleibt ungeöffnet."
     ],
     "tasks": [
-      "Ordnet die Ereignisse zeitlich.",
-      "Vergleicht die Belege für beide Sichtweisen.",
-      "Vergleicht eure Vermutung mit der historischen Quelle."
+      "Warum könnte sich ein Ausgrabungsteam dazu entschließen, eine bemalte Figur teilweise begraben zu lassen?"
     ],
     "dialogue": "Warum könnte sich ein Ausgrabungsteam dazu entschließen, eine bemalte Figur teilweise begraben zu lassen?",
     "choices": [
@@ -1129,9 +1120,7 @@
       "Im Jahr 2001 wurde bei einer Untersuchung eine Pfeilspitze in der linken Schulter festgestellt. Weitere Scans zeigten eine Beschädigung eines großen Blutgefäßes. Die Entdeckung veränderte die Erklärungen für den Tod des Mannes, obwohl es keine erhaltenen Beweise gibt, die die Person identifizieren, die ihn erschossen hat. Das Museum bewahrt den Körper in einer Kühlkammer auf."
     ],
     "tasks": [
-      "Ordnet die Ereignisse zeitlich.",
-      "Vergleicht die Belege für beide Sichtweisen.",
-      "Vergleicht eure Vermutung mit der historischen Quelle."
+      "Welche Schlussfolgerung änderte sich, als die Pfeilspitze auf dem Scan erschien?"
     ],
     "dialogue": "Welche Schlussfolgerung änderte sich, als die Pfeilspitze auf dem Scan erschien?",
     "choices": [
@@ -1165,9 +1154,7 @@
       "Die Forscher verglichen die Archäologie, das Datum der Knochen, historische Berichte und genetische Beweise lebender Verwandter. Im Februar 2013 gab die Universität die Identifizierung von Richard III. bekannt. Im März 2015 wurden seine sterblichen Überreste in der Kathedrale von Leicester beigesetzt."
     ],
     "tasks": [
-      "Ordnet die Ereignisse zeitlich.",
-      "Vergleicht die Belege für beide Sichtweisen.",
-      "Vergleicht eure Vermutung mit der historischen Quelle."
+      "Welche Beweise wären noch von Bedeutung, wenn das Skelett außerhalb der Kirche gefunden worden wäre?"
     ],
     "dialogue": "Welche Beweise wären noch von Bedeutung, wenn das Skelett außerhalb der Kirche gefunden worden wäre?",
     "choices": [
@@ -1201,9 +1188,7 @@
       "Am 11. Oktober 1982 hob ein Schwimmkran den Rumpf an. An Land wurde das Holz feucht gehalten und später jahrelang mit einer stabilisierenden Substanz behandelt, bevor es kontrolliert trocknete. Ein Museum in Portsmouth brachte die erhaltene Seite des Schiffes zusammen mit Gegenständen, die von seinen Decks geborgen wurden."
     ],
     "tasks": [
-      "Ordnet die Ereignisse zeitlich.",
-      "Vergleicht die Belege für beide Sichtweisen.",
-      "Vergleicht eure Vermutung mit der historischen Quelle."
+      "Warum stellte frische Luft eine neue Gefahr für ein Schiff dar, das Jahrhunderte unter Wasser überlebt hatte?"
     ],
     "dialogue": "Warum stellte frische Luft eine neue Gefahr für ein Schiff dar, das Jahrhunderte unter Wasser überlebt hatte?",
     "choices": [
@@ -1237,9 +1222,7 @@
       "Die Menge wuchs immer weiter. Am späten Abend öffneten die Wachen den Übergang ohne die üblichen Kontrollen. Es folgten weitere Kontrollpunkte. Die Menschen trafen Verwandte, gingen durch unbekannte Straßen und kehrten noch vor dem Morgen nach Hause zurück. Die formelle Wiedervereinigung Deutschlands erfolgte fast elf Monate später, am 3. Oktober 1990."
     ],
     "tasks": [
-      "Ordnet die Ereignisse zeitlich.",
-      "Vergleicht die Belege für beide Sichtweisen.",
-      "Vergleicht eure Vermutung mit der historischen Quelle."
+      "Wie konnte dieselbe Ankündigung am Kontrollpunkt zwei unterschiedliche Erwartungen hervorrufen?"
     ],
     "dialogue": "Wie konnte dieselbe Ankündigung am Kontrollpunkt zwei unterschiedliche Erwartungen hervorrufen?",
     "choices": [
@@ -1273,9 +1256,7 @@
       "Am 6. April sammelte Gandhi unter Missachtung des Gesetzes Salz vom Ufer. Anderswo begannen die Menschen, Salz herzustellen oder zu sammeln. Es folgten Massenverhaftungen, darunter auch die Inhaftierung Gandhis im Mai. Die Steuer überlebte den Marsch, aber eine Bewegung, die auf einer Straße begonnen hatte, konnte sich nun entlang einer Küste wiederholen."
     ],
     "tasks": [
-      "Ordnet die Ereignisse zeitlich.",
-      "Vergleicht die Belege für beide Sichtweisen.",
-      "Vergleicht eure Vermutung mit der historischen Quelle."
+      "Warum ermöglichte die Wahl des Salzes Menschen fernab von Dandi die Teilnahme?"
     ],
     "dialogue": "Warum ermöglichte die Wahl des Salzes Menschen fernab von Dandi die Teilnahme?",
     "choices": [
@@ -1309,9 +1290,7 @@
       "1956 entschied ein Bundesgericht im Fall Browder gegen Gayle gegen die Rassentrennung. Der Oberste Gerichtshof bestätigte die Entscheidung. Nachdem der Befehl im Dezember in Montgomery eintraf, beendeten die Organisatoren den Boykott. Am 21. Dezember stiegen schwarze Passagiere nach 381 Tagen Protest in integrierte Busse ein."
     ],
     "tasks": [
-      "Ordnet die Ereignisse zeitlich.",
-      "Vergleicht die Belege für beide Sichtweisen.",
-      "Vergleicht eure Vermutung mit der historischen Quelle."
+      "Was wäre aus dem Boykott geworden, wenn die Fahrgemeinschaften nach der ersten Woche eingestellt worden wären?"
     ],
     "dialogue": "Was wäre aus dem Boykott geworden, wenn die Fahrgemeinschaften nach der ersten Woche eingestellt worden wären?",
     "choices": [
@@ -1345,9 +1324,7 @@
       "Im September verabschiedete der Rat den Gesetzentwurf mit 20 zu 18 Stimmen. Am 19. September unterzeichnete der Gouverneur ihn als Gesetz. Frauen beeilten sich, sich vor der Wahl im November registrieren zu lassen. Zum ersten Mal konnten Frauen in einem selbstverwalteten Land an nationalen Parlamentswahlen teilnehmen. Das Recht, für das Parlament zu kandidieren, wurde 1919 eingeführt."
     ],
     "tasks": [
-      "Ordnet die Ereignisse zeitlich.",
-      "Vergleicht die Belege für beide Sichtweisen.",
-      "Vergleicht eure Vermutung mit der historischen Quelle."
+      "Warum wurde die Registrierung dringend, sobald sich das Gesetz änderte?"
     ],
     "dialogue": "Warum wurde die Registrierung dringend, sobald sich das Gesetz änderte?",
     "choices": [
@@ -1381,9 +1358,7 @@
       "Jean-Jacques Dessalines und andere Kommandeure setzten den Kampf fort. Die Krankheit schwächte die französische Expedition. Im November 1803 gewannen haitianische Streitkräfte die Schlacht von Vertières. Am 1. Januar 1804 wurde in Gonaïves die Unabhängigkeit ausgerufen. Louverture war Monate zuvor in einem französischen Gefängnis gestorben."
     ],
     "tasks": [
-      "Ordnet die Ereignisse zeitlich.",
-      "Vergleicht die Belege für beide Sichtweisen.",
-      "Vergleicht eure Vermutung mit der historischen Quelle."
+      "Warum konnte ein früheres Dekret zur Abschaffung der Sklaverei die Frage der Unabhängigkeit nicht klären?"
     ],
     "dialogue": "Warum konnte ein früheres Dekret zur Abschaffung der Sklaverei die Frage der Unabhängigkeit nicht klären?",
     "choices": [
@@ -1417,9 +1392,7 @@
       "Am folgenden Tag wählte die Versammlung Mustafa Kemal zu ihrem Präsidenten. Sie organisierte einen Exekutivrat und leitete den nationalen Kampf. Im Januar 1921 wurde der Nation durch eine neue Verfassung die Souveränität verliehen. Das Datum des ersten Treffens wurde in der Türkei zum Nationalfeiertag."
     ],
     "tasks": [
-      "Ordnet die Ereignisse zeitlich.",
-      "Vergleicht die Belege für beide Sichtweisen.",
-      "Vergleicht eure Vermutung mit der historischen Quelle."
+      "Warum spielte neben den Neuwahlen auch die Ankunft von Abgeordneten aus Istanbul eine Rolle?"
     ],
     "dialogue": "Warum spielte neben den Neuwahlen auch die Ankunft von Abgeordneten aus Istanbul eine Rolle?",
     "choices": [
@@ -1453,9 +1426,7 @@
       "Der Afrikanische Nationalkongress gewann 252 der 400 Sitze in der Nationalversammlung. Am 9. Mai wählte die Versammlung Mandela zum Präsidenten. Am nächsten Tag trat er in Pretoria sein Amt an der Spitze einer Regierung der nationalen Einheit an. Eine gewöhnliche Abstimmung war Teil einer verfassungsmäßigen Machtübertragung geworden."
     ],
     "tasks": [
-      "Ordnet die Ereignisse zeitlich.",
-      "Vergleicht die Belege für beide Sichtweisen.",
-      "Vergleicht eure Vermutung mit der historischen Quelle."
+      "Warum gehört ein kleiner Aufkleber auf einem Stimmzettel in die Geschichte dieser Wahl?"
     ],
     "dialogue": "Warum gehört ein kleiner Aufkleber auf einem Stimmzettel in die Geschichte dieser Wahl?",
     "choices": [
@@ -1489,9 +1460,7 @@
       "Am 15. August 1914 machte das Dampfschiff Ancon die offizielle Eröffnungsfahrt. Schleusen hoben die Schiffe etwa 26 Meter weit zum See und ließen sie auf der anderen Seite wieder sinken. Die Route verkürzte die Reisen zwischen Atlantik und Pazifik. Panama übernahm Ende 1999 die volle Kontrolle über den Kanal."
     ],
     "tasks": [
-      "Ordnet die Ereignisse zeitlich.",
-      "Vergleicht die Belege für beide Sichtweisen.",
-      "Vergleicht eure Vermutung mit der historischen Quelle."
+      "Warum haben die Planer bewusst einen großen Teil der Strecke überschwemmt?"
     ],
     "dialogue": "Warum haben die Planer bewusst einen großen Teil der Strecke überschwemmt?",
     "choices": [
@@ -1525,9 +1494,7 @@
       "Am 10. Mai trafen sich die Linien beim Promontory Summit. Telegrafenbetreiber verbreiteten die Nachricht von der Zeremonie im ganzen Land. Die kostbaren zeremoniellen Spikes wurden entfernt und die Strecke mit gewöhnlicher Hardware gesichert. Reisen, die früher Monate dauerten, konnten Tage dauern, obwohl die Passagiere immer noch umsteigen mussten."
     ],
     "tasks": [
-      "Ordnet die Ereignisse zeitlich.",
-      "Vergleicht die Belege für beide Sichtweisen.",
-      "Vergleicht eure Vermutung mit der historischen Quelle."
+      "Was würde ein Foto der Zeremonie außerhalb des Rahmens hinterlassen?"
     ],
     "dialogue": "Was würde ein Foto der Zeremonie außerhalb des Rahmens hinterlassen?",
     "choices": [
@@ -1561,9 +1528,7 @@
       "Die Maschine verließ die Schiene und flog beim ersten Flug 120 Fuß weit. Die Brüder wechselten sich ab. Beim vierten Flug blieb Wilbur 59 Sekunden in der Luft. Eine Böe kippte das Flugzeug später um und beschädigte es, sodass es in dieser Saison nicht mehr einsatzbereit war. Das Foto ist erhalten geblieben."
     ],
     "tasks": [
-      "Ordnet die Ereignisse zeitlich.",
-      "Vergleicht die Belege für beide Sichtweisen.",
-      "Vergleicht eure Vermutung mit der historischen Quelle."
+      "Warum unternahmen die Brüder nach der Aufnahme des ersten Fotos noch drei weitere Flüge?"
     ],
     "dialogue": "Warum unternahmen die Brüder nach der Aufnahme des ersten Fotos noch drei weitere Flüge?",
     "choices": [
@@ -1597,9 +1562,7 @@
       "Der Ansager begann, die Uhrzeit abzulesen. Sobald die Menge das Wort „drei“ hörte, versank der Rest im Lärm. Das offizielle Ergebnis war 3 Minuten und 59,4 Sekunden. Nur 46 Tage später lief John Landy in Finnland schneller. Der Rekord hatte weniger als sieben Wochen gehalten."
     ],
     "tasks": [
-      "Ordnet die Ereignisse zeitlich.",
-      "Vergleicht die Belege für beide Sichtweisen.",
-      "Vergleicht eure Vermutung mit der historischen Quelle."
+      "Warum sollten sich zwei Athleten darauf einigen, ein Rennen anzuführen, von dem sie nicht erwartet hatten, dass sie es gewinnen würden?"
     ],
     "dialogue": "Warum sollten sich zwei Athleten darauf einigen, ein Rennen anzuführen, von dem sie nicht erwartet hatten, dass sie es gewinnen würden?",
     "choices": [
@@ -1633,9 +1596,7 @@
       "Owens gewann am 5. August die 200 Meter. Vier Tage später leitete er die erste Etappe der amerikanischen Sprintstaffel. Das Team stellte einen Weltrekord auf. Zurück in den Vereinigten Staaten war er immer noch mit der Rassentrennung konfrontiert, auch wenn Menschenmengen seine Siege feierten."
     ],
     "tasks": [
-      "Ordnet die Ereignisse zeitlich.",
-      "Vergleicht die Belege für beide Sichtweisen.",
-      "Vergleicht eure Vermutung mit der historischen Quelle."
+      "Was verrät uns das Ergebnisblatt über Berlin und was lässt es aus?"
     ],
     "dialogue": "Was verrät uns das Ergebnisblatt über Berlin und was lässt es aus?",
     "choices": [
@@ -1669,9 +1630,7 @@
       "Bikila war in 2 Stunden, 15 Minuten und 16,2 Sekunden fertig. Er wurde der erste äthiopische Olympiasieger. Vier Jahre später gewann er in Tokio erneut den Marathon, dieses Mal in Schuhen, nur wenige Wochen nach einer Blinddarmentzündungsoperation."
     ],
     "tasks": [
-      "Ordnet die Ereignisse zeitlich.",
-      "Vergleicht die Belege für beide Sichtweisen.",
-      "Vergleicht eure Vermutung mit der historischen Quelle."
+      "Welche Schlussfolgerung zum Schuhwerk würde durch den zweiten Sieg schwieriger zu verteidigen sein?"
     ],
     "dialogue": "Welche Schlussfolgerung zum Schuhwerk würde durch den zweiten Sieg schwieriger zu verteidigen sein?",
     "choices": [
@@ -1705,9 +1664,7 @@
       "Als die Bedeutung klar wurde, feierte die Menge die erste perfekte Zehn im olympischen Turnen. Comăneci erhielt in Montreal sechs weitere perfekte Noten. Sie holte Gold im Einzel-Mehrkampf, am Stufenbarren und am Schwebebalken."
     ],
     "tasks": [
-      "Ordnet die Ereignisse zeitlich.",
-      "Vergleicht die Belege für beide Sichtweisen.",
-      "Vergleicht eure Vermutung mit der historischen Quelle."
+      "Wie würden Sie einem Zuschauer, der die Übung verpasst hat, den Spielstand erklären?"
     ],
     "dialogue": "Wie würden Sie einem Zuschauer, der die Übung verpasst hat, den Spielstand erklären?",
     "choices": [
@@ -1741,9 +1698,7 @@
       "Rudolph fing den deutschen Läufer ein und überquerte als Erster die Ziellinie. Sie war die erste Amerikanerin, die bei einer einzigen Olympiade drei Leichtathletik-Goldmedaillen gewann. In Clarksville bestand sie darauf, dass die Feier ihrer Rückkehr schwarzen und weißen Bewohnern gemeinsam offen stehen sollte."
     ],
     "tasks": [
-      "Ordnet die Ereignisse zeitlich.",
-      "Vergleicht die Belege für beide Sichtweisen.",
-      "Vergleicht eure Vermutung mit der historischen Quelle."
+      "Warum verlangte das letzte Rennen etwas, das keiner der einzelnen Sprinter testen konnte?"
     ],
     "dialogue": "Warum verlangte das letzte Rennen etwas, das keiner der einzelnen Sprinter testen konnte?",
     "choices": [
@@ -1777,9 +1732,7 @@
       "Switzer fuhr weiter nach Boston und war in etwa vier Stunden und zwanzig Minuten fertig. Später setzte sie sich für mehr Möglichkeiten für Frauen ein, zu kandidieren. Boston nahm 1972 offiziell Frauen auf. 2017 kehrte sie fünfzig Jahre nach dem Vorfall in der Kleidung 261 wieder zum Golfplatz zurück."
     ],
     "tasks": [
-      "Ordnet die Ereignisse zeitlich.",
-      "Vergleicht die Belege für beide Sichtweisen.",
-      "Vergleicht eure Vermutung mit der historischen Quelle."
+      "Warum ist der Unterschied zwischen der Durchführung eines Kurses und dem Erhalt einer offiziellen Nummer wichtig?"
     ],
     "dialogue": "Warum ist der Unterschied zwischen der Durchführung eines Kurses und dem Erhalt einer offiziellen Nummer wichtig?",
     "choices": [
@@ -1813,9 +1766,7 @@
       "Gegen Ende der achten Runde löste sich Ali von den Seilen und landete eine schnelle Kombination. Foreman stürzte und schaffte es nicht, die Zählung zu übertreffen. Ali war erneut Weltmeister im Schwergewicht. Die Taktik wurde weithin als Rope-a-Dope bekannt."
     ],
     "tasks": [
-      "Ordnet die Ereignisse zeitlich.",
-      "Vergleicht die Belege für beide Sichtweisen.",
-      "Vergleicht eure Vermutung mit der historischen Quelle."
+      "Wie könnte ein Zuschauer den Unterschied zwischen einem Boxer, der in den Seilen gefangen ist, und einem Boxer erkennen, der sich dafür entscheidet, dort zu bleiben?"
     ],
     "dialogue": "Wie könnte ein Zuschauer den Unterschied zwischen einem Boxer, der in den Seilen gefangen ist, und einem Boxer erkennen, der sich dafür entscheidet, dort zu bleiben?",
     "choices": [
@@ -1849,9 +1800,7 @@
       "Torhüter Jim Craig und seine Teamkollegen verteidigten bis zum Schlusshorn einen 4:3-Vorsprung. Zwei Tage später mussten die Amerikaner noch gegen Finnland spielen. Sie kamen erneut von hinten, gewannen mit 4:2 und sicherten sich die Goldmedaille. Die Sowjetunion holte Silber."
     ],
     "tasks": [
-      "Ordnet die Ereignisse zeitlich.",
-      "Vergleicht die Belege für beide Sichtweisen.",
-      "Vergleicht eure Vermutung mit der historischen Quelle."
+      "Warum sollte es den falschen Eindruck erwecken, das erste Spiel als olympisches Finale zu bezeichnen?"
     ],
     "dialogue": "Warum sollte es den falschen Eindruck erwecken, das erste Spiel als olympisches Finale zu bezeichnen?",
     "choices": [
@@ -1885,9 +1834,7 @@
       "In der Verlängerung parierte Jerzy Dudek zweimal aus kurzer Distanz gegen Andriy Shevchenko. Im Elfmeterschießen rettete Dudek den letzten Versuch von Milan, wiederum vor Shevchenko. Liverpool gewann das Shootout mit 3:2 und holte sich zum fünften Mal den Europapokal."
     ],
     "tasks": [
-      "Ordnet die Ereignisse zeitlich.",
-      "Vergleicht die Belege für beide Sichtweisen.",
-      "Vergleicht eure Vermutung mit der historischen Quelle."
+      "Warum bekam Alonso während des Spiels eine zweite Chance, während Shevchenko nach der letzten Parade keine bekam?"
     ],
     "dialogue": "Warum bekam Alonso während des Spiels eine zweite Chance, während Shevchenko nach der letzten Parade keine bekam?",
     "choices": [
@@ -1903,7 +1850,16 @@
     "source": "https://en.wikipedia.org/wiki/2005_UEFA_Champions_League_final",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Unterscheide die Strafstöße",
+      "action": "Vergleiche Alonso und Schewtschenko",
+      "discovery": "Alonso durfte im Spiel nachschießen. Im Elfmeterschießen geht das nicht.",
+      "consequences": [
+        "Nach Didas Parade lief das Spiel weiter.",
+        "Dudeks letzte Parade beendete das Elfmeterschießen."
+      ]
+    }
   },
   {
     "id": "seoul-weightlifting",
@@ -1921,9 +1877,7 @@
       "Süleymanoğlu hob 152,5 Kilogramm im Reißen und 190 Kilogramm im Stoßen. Sein Gesamtgewicht von 342,5 Kilogramm brachte ihm olympisches Gold und einen Weltrekord. Anschließend gewann er erneut in Barcelona und Atlanta und holte sich drei olympische Titel in Folge."
     ],
     "tasks": [
-      "Ordnet die Ereignisse zeitlich.",
-      "Vergleicht die Belege für beide Sichtweisen.",
-      "Vergleicht eure Vermutung mit der historischen Quelle."
+      "Warum erzählen die Zahlen auf einem Ergebnisblatt nur einen Teil der Geschichte dieser Medaille?"
     ],
     "dialogue": "Warum erzählen die Zahlen auf einem Ergebnisblatt nur einen Teil der Geschichte dieser Medaille?",
     "choices": [
@@ -2285,35 +2239,44 @@
   },
   {
     "id": "lime-room",
-    "title": "Tünchen",
+    "title": "Der letzte Anstrich",
     "category": "horror",
     "genres": [],
     "genre": "Horror",
     "addedAt": "2026-12-24T01:27:00+03:00",
     "minutes": 15,
-    "summary": "Sie kamen, um die Küche zu streichen, bevor Sie das Haus Ihrer Großmutter verkauften. Unter jedem Stück Papier, das Sie von der Wand abziehen, befindet sich die gleiche Größentabelle.",
-    "cast": "Gastgeber",
+    "summary": "Morgen früh kommen die Käufer. In Omas Küche fehlt nur noch die Stelle hinter der Tür. Kaum setzt du die Rolle an, löst sich die Tapete und fällt dir übers Handgelenk.",
+    "cast": "Erbe des Hauses",
     "scenes": [
-      "Du hast den Namen deines Bruders auf der ersten Ebene gefunden. Das Datum war der Tag, an dem Sie ihn zum Bach mitgenommen haben. Du warst der Einzige, der an diesem Abend nach Hause kam. Sie hielten den Milchzahn neben der Linie in Ihrer Handfläche.",
-      "In der zweiten Ebene lag das Datum um ein Jahr voraus. Die Linie war auch drei Zoll höher. Du hast weiter die Papiere abgezogen. Um die letzte Zeile zu lesen, musste man die Treppe hinaufsteigen. Es wurde gestern geworfen.",
-      "Der Putz dahinter ist aufgequollen. Ein Ellbogen tastete von innen gegen die Wand. Dein Bruder rief über deinem Kopf, nahe der Decke. Er wollte, dass du seine Größe noch einmal misst."
+      "Neben dem ersten Strich steht der Name deines Bruders. Damals hast du ihm das Lineal auf den Kopf gelegt. Er stellte sich auf die Zehenspitzen und ihr musstet beide kichern. Du kennst das Datum auswendig. Am Nachmittag seid ihr zusammen zum Bach gegangen. Am Abend bist du allein heimgekommen. Am Ende des Strichs klebt unter vergilbtem Klebeband ein winziger Milchzahn.",
+      "Mit einem heißen, nassen Schwamm weichst du die Tapete ein. Der Strich darunter liegt drei Zentimeter höher. Derselbe Tag, ein Jahr später. Oma ließ jeden Sommer neu tapezieren. Wegen der Feuchtigkeit, sagte Mama. Jetzt liegen siebzehn Sommer vor deinen Füßen. Für das letzte Datum musst du auf die Leiter. Gestern. Dabei hast du gestern den ganzen Tag bei abgeschlossener Tür hier gearbeitet.",
+      "Auf der obersten Sprosse legst du die Wange an die Wand. Auf der anderen Seite tut es dir jemand gleich. Unter dem Putz bewegt sich ein Ellbogen. »Die Fersen sind unten«, sagt dein Bruder. »Schau ruhig nach.« Unter der Fußleiste sickert Wasser hervor. Zwei nasse Fußabdrücke enden auf deinen Schuhspitzen. Du ziehst den Bleistift aus der Tasche."
     ],
-    "mechanic": "Hinterlassen Sie für jede Messung eine Markierung an der Wand.",
+    "mechanic": "Vergleiche das erste und das letzte Datum. Achte darauf, auf welcher Seite der Wand du stehst.",
     "tasks": [
-      "Beobachten Sie, in welche Richtung sich die Linien bewegen."
+      "Miss deinen Bruder ein letztes Mal. Wie alt soll er sein, wenn du ihn hereinlässt?"
     ],
-    "dialogue": "Wo wirst du den Stift hinstellen?",
+    "dialogue": "Wo setzt du den Stift an?",
     "choices": [
       {
-        "action": "Zeichnen Sie eine Linie an die Decke",
-        "ending": "Die Decke spaltete sich wie Papier in zwei Teile. Als dein Bruder aufstand, hoben sich alle Böden. Von der Straße aus betrachtet war die Wohnung nun ein Fenster höher als die anderen. Du bliebst winzig vor diesem Fenster."
+        "action": "Einen Strich an die Decke ziehen",
+        "ending": "Die Decke reißt in der Mitte auf. Dein Bruder richtet sich auf und hebt die Stockwerke über euch an. Du rennst über die Straße und zählst die Fenster. Eins ist dazugekommen. Dahinter steht ein kleines Kind mit deinem Bleistift auf einer Leiter."
       },
       {
-        "action": "Überqueren Sie die erste Linie",
-        "ending": "Der Gips fiel bis zu seinen Knien herunter. Ein Junge mit einer nassen Schürze kam in die Küche. Sobald du deine Hand gehalten hast, erschien die Schrift deiner Mutter an der Wand. Diesmal hat er angefangen, deine Größe zu messen."
+        "action": "Den ersten Strich nachziehen",
+        "ending": "Auf Kniehöhe bröckelt der Putz. Ein Junge im nassen Schulkittel tritt in die Küche. Als du seine Hand nimmst, erscheint Mamas Handschrift an der Wand. Dein Name, das heutige Datum. Er legt dir das Lineal auf den Kopf und bittet dich, die Fersen auf den Boden zu stellen."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Finde heraus, wem der Zahn gehört",
+      "action": "Das Klebeband mit Dampf lösen",
+      "discovery": "Auf die Rückseite hat Mama deinen Namen geschrieben. Deine Zunge ertastet eine Lücke. Heute Morgen war da noch ein Backenzahn.",
+      "consequences": [
+        "Das Kind oben grinst. In seinem Mund blitzt dein fehlender Zahn.",
+        "Der Junge öffnet die Hand. »Das hast du am Bach verloren.« Ein Kinderfoto von dir. Auf der Rückseite steht eine Vermisstenanzeige."
+      ]
+    }
   },
   {
     "id": "kite-pass",
@@ -2345,7 +2308,16 @@
         "ending": "Der Maultiertreiber findet hinter dem Wasser alte Stützpunkte. Sie erreichen den Arzt, bevor sich der Wind dreht. Der Drachen bleibt einen Monat lang über dem Pass und markiert den verborgenen Weg für Reisende."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Hol den Drachen zurück",
+      "action": "Löse den Knoten am Schwanz",
+      "discovery": "Im Flicken steckt eine zweite Spule.",
+      "consequences": [
+        "Dein Neffe kurbelt und der Drachen gleitet am Seil zurück.",
+        "Einen Monat später rollt ihr die Schnur auf. Der Flicken riecht nach dem Wasserfall."
+      ]
+    }
   },
   {
     "id": "water-tax",
@@ -2391,7 +2363,7 @@
     "cast": "Herrscher für einen Tag",
     "scenes": [
       "Auf dem Thron sitzt jedes Jahr die Person, die für einen Tag in der Stadt das höchste Gebot abgibt. Sie haben all Ihre Ersparnisse ausgegeben, um die Steuerschuld der Bäcker zu streichen. Die Gilde gibt dir einen Laden, wenn die Schulden beglichen sind.",
-      "Deine Mutter hat den Mehlsack vor dem Thron geleert. Es kamen kleine schwarze Steine ​​heraus. Bäcker fügten dem Mehl der Dorfbewohner Steine ​​hinzu, so dass es schwer auf der Waage lag. Deine Mutter hatte deinen Namen als Zeugin aufgeschrieben.",
+      "Deine Mutter hat den Mehlsack vor dem Thron geleert. Es kamen kleine schwarze Steine heraus. Bäcker fügten dem Mehl der Dorfbewohner Steine hinzu, so dass es schwer auf der Waage lag. Deine Mutter hatte deinen Namen als Zeugin aufgeschrieben.",
       "Bis zum Sonnenuntergang kann man nur eine Entscheidung treffen. Der Palastschreiber überreichte die fertige Steuerbescheinigung. Deine Mutter hat den Stein unten im Beutel auf der leeren Waagschale liegen lassen."
     ],
     "mechanic": "Lassen Sie einen Spieler im Namen der Gilde verteidigen.",
@@ -2402,14 +2374,23 @@
     "choices": [
       {
         "action": "Steuerschuld löschen",
-        "ending": "Am nächsten Morgen haben Sie Ihr Geschäft eröffnet. Ihr erster Kunde war Ihre Mutter. Er wog sein Brot auf seiner eigenen Waage und zahlte einen Stein weniger. Jeder auf dem Markt beobachtete ihn. Bis zum Abend hast du alle Steine ​​zurückgeholt."
+        "ending": "Am nächsten Morgen haben Sie Ihr Geschäft eröffnet. Ihr erster Kunde war Ihre Mutter. Er wog sein Brot auf seiner eigenen Waage und zahlte einen Stein weniger. Jeder auf dem Markt beobachtete ihn. Bis zum Abend hast du alle Steine zurückgeholt."
       },
       {
         "action": "Überprüfen Sie die Waage",
         "ending": "Der Zunftladen hat sein Versprechen gebrochen. Mit dem gesammelten Mehl eröffneten die Dorfbewohner zur Strafe eine gemeinsame Bäckerei. Ein Jahr später traten Sie vor demselben Thron auf, diesmal als Sprecher der Bäckerei."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Ermittle die Herkunft des Steins",
+      "action": "Drück die Bruchfläche ins Mehl",
+      "discovery": "Im Mehl erscheint das Siegel der königlichen Mühle.",
+      "consequences": [
+        "Den letzten Stein legst du ans Palasttor. Im Morgengrauen kommt der Müller in deinen Laden.",
+        "Die Prüfung erreicht den königlichen Speicher. Der Müller trägt den ersten Sack selbst zur Dorfbäckerei."
+      ]
+    }
   },
   {
     "id": "paired-lamps",
@@ -2446,6 +2427,15 @@
       "question": "Nach wie vielen Sekunden leuchten beide wieder gleichzeitig?",
       "answer": 24,
       "solution": "6 × 4 = 8 × 3"
+    },
+    "sideQuest": {
+      "goal": "Vereinbare ein stilles Zeichen",
+      "action": "Klopfe zweimal ans Ruder",
+      "discovery": "Zweimal heißt Blatt aus dem Wasser.",
+      "consequences": [
+        "In der Kurve gleitet das Blatt eine Handbreit über den Fels.",
+        "Am Morgen klopft der Mann zweimal. Du reichst ihm das Ruder."
+      ]
     }
   },
   {
@@ -2510,7 +2500,16 @@
         "ending": "Die Frau sagte, sie sei das vermisste Mitglied des Pflegeteams. Sie haben das Funkgespräch an alle Sender übertragen. Die Kabine blieb rechtzeitig stehen. In der roten Tasche wurde ein vor drei Wochen verfasster Bericht über die defekte Tür gefunden."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Prüfe, wem die rote Tasche gehört",
+      "action": "Vergrößere das Etikett",
+      "discovery": "Statt eines Namens steht da eine Personalnummer.",
+      "consequences": [
+        "Der Prüfer findet sie in einer gelöschten Dienstplanzeile.",
+        "Sie gibt die Nummer durch. Du legst die Aufnahme zum Bericht."
+      ]
+    }
   },
   {
     "id": "choir-stalls",
@@ -2652,7 +2651,7 @@
     "cast": "Basarinspektor",
     "scenes": [
       "Die Karawane wollte gerade losfahren. Ein Kunde sagte, dass sich am Boden des von ihm gekauften Safrans getrocknete Kräuter befanden. Der Verkäufer stellte die letzten neun Kartons in einer Reihe auf und verlangte die Zahlung für alle, wenn man die Siegel brach.",
-      "Die gefälschte Box war leichter als die anderen. Neben der Zweischalenwaage standen zwei Steine. Nach jedem Wiegen steckte der Verkäufer einen der Steine ​​in die Tasche.",
+      "Die gefälschte Box war leichter als die anderen. Neben der Zweischalenwaage standen zwei Steine. Nach jedem Wiegen steckte der Verkäufer einen der Steine in die Tasche.",
       "Sie haben die Kisten in drei gleich große Gruppen aufgeteilt. Die dritte Gruppe blieb am Tisch. Wenn die ersten beiden Gruppen gleich wären, würde es ausreichen, die beiden verbleibenden Kästchen zu vergleichen."
     ],
     "mechanic": "Zeichnen Sie drei mögliche Ergebnisse jeder Wägung.",
@@ -2690,7 +2689,7 @@
     "scenes": [
       "Ein Gemeindeinspektor plant, das Fenster mit Ziegeln abzudichten. Bevor die Arbeit beginnt, folgen Sie der Katze zu einem Fischstand. Der Eigentümer rechnet jede Sardine auf das Konto eines pensionierten Trägers ab, der im letzten Winter verstorben ist.",
       "Hinter dem Fenster liegt eine einzelne Tafel mit einem Stundenplan. Der erste Buchstabe jedes stornierten Ziels ist eingekreist. Zusammen bilden sie den Namen einer Küstenstadt.",
-      "Der letzte Bus in diese Stadt fährt in neun Minuten ab. Eine Frau klopft mit einem Gehstock auf die Ziegelsteine ​​unter dem Fenster. Die Katze lässt den Fisch vor ihren Füßen fallen und wartet."
+      "Der letzte Bus in diese Stadt fährt in neun Minuten ab. Eine Frau klopft mit einem Gehstock auf die Ziegelsteine unter dem Fenster. Die Katze lässt den Fisch vor ihren Füßen fallen und wartet."
     ],
     "mechanic": "Lesen Sie die stornierten Ziele der Reihe nach.",
     "tasks": [
@@ -3362,7 +3361,16 @@
         "ending": "Jedes Mitglied unterschreibt vor dem Vorstand einen neuen Antrag. Der Entwickler beanstandet, dass man nicht zweimal beitreten kann. Der Vorsitzende protokolliert seine Zulassung und zählt alle drei Stimmen. Die alte Vase wird zur Wahlurne."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Ermittle die Herkunft der Vase",
+      "action": "Hebe den Filz an",
+      "discovery": "Darunter steht der Name der ersten Vereinsmeisterin.",
+      "consequences": [
+        "Ihre Tochter stiftet den ersten Spielbericht.",
+        "Nach der Abstimmung wird der Pokal wieder in ihrem Namen ausgespielt."
+      ]
+    }
   },
   {
     "id": "yellow-bus",
@@ -3471,7 +3479,7 @@
     "summary": "Im Innenhof eines Badehauses wird nur die äußere Reihe blauer Fliesen verlegt. Für die Ecken verlangt der Meister das doppelte Honorar.",
     "cast": "Fliesenmeister",
     "scenes": [
-      "Der Hof war sieben Ziegel lang und fünf Ziegel breit. In die Mitte wurden weiße Steine ​​gelegt. Rundherum war Platz für eine blaue Bank.",
+      "Der Hof war sieben Ziegel lang und fünf Ziegel breit. In die Mitte wurden weiße Steine gelegt. Rundherum war Platz für eine blaue Bank.",
       "Der Meister berechnete die Summe der beiden langen und zwei kurzen Seiten. Als der Lehrling in jeder Ecke ein Plättchen liegen ließ, waren vier Plättchen zu viel. Der Meister sagte, wenn Sie Einwände erheben, wird er die Arbeiten einstellen.",
       "Der Badbesitzer hat Sie gebeten, den korrekten Betrag in das Hauptbuch einzutragen. Im Ofen befand sich noch ein letztes Blech mit Kacheln. Jeder verbleibende Stein konnte für die Reparatur des Brunnens verwendet werden."
     ],
@@ -3770,7 +3778,7 @@
     "cast": "Glasschutz",
     "scenes": [
       "Als die Prinzessin klein war, spielte sie im bunten Schatten. Jetzt wird der Palast belagert. Steinmetze entfernen den Mörtel rund um das Fenster. Sie werden Sie innerhalb einer Stunde an die Wahlurne schicken.",
-      "Das durch das rote Glas fallende Licht gibt den Blick auf verborgene Türen frei. Blaues Glas trägt Geräusche weit weg. Die Prinzessin fand im Hof ​​zwei verletzte Dienstmädchen und weigerte sich, sie gehen zu lassen.",
+      "Das durch das rote Glas fallende Licht gibt den Blick auf verborgene Türen frei. Blaues Glas trägt Geräusche weit weg. Die Prinzessin fand im Hof zwei verletzte Dienstmädchen und weigerte sich, sie gehen zu lassen.",
       "Wenn die Sonne untergeht, fällt das Licht nur auf einen Teil von dir. Die Prinzessin nahm einen Stein in die Hand. Wenn er das Glas entfernt, verblasst der Rest des Zaubers."
     ],
     "mechanic": "Wenn die Prinzessin um Hilfe bittet, antworten Sie nur mit Farben.",
@@ -3785,7 +3793,7 @@
       },
       {
         "action": "Gib mir das Blau",
-        "ending": "Die Stimme der Prinzessin durchbrach die Belagerungslinie. Ihre Schwester, die in der gegnerischen Armee war, stoppte das Feuer. Als sich die beiden Brüder im Hof ​​trafen, hörten sie einander zum ersten Mal vor dem zerbrochenen Fenster zu."
+        "ending": "Die Stimme der Prinzessin durchbrach die Belagerungslinie. Ihre Schwester, die in der gegnerischen Armee war, stoppte das Feuer. Als sich die beiden Brüder im Hof trafen, hörten sie einander zum ersten Mal vor dem zerbrochenen Fenster zu."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
@@ -4214,7 +4222,16 @@
         "ending": "Ein Junge kommt mit dem Kanu, um reife Früchte zu sammeln. Er bringt Sie zu seiner Schule, wo jede Klasse einen schwimmenden Obstgarten pflegt. Ihre Vermessung wird zur ersten Karte eines Dorfes, das sich mit dem Wind bewegt."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Finde den alten Apfelnamen",
+      "action": "Kratz das Moos unter der Hausnummer ab",
+      "discovery": "Ins Messing ist »Rosenbacke« geritzt. Du erkennst Omas geschwungenes R.",
+      "consequences": [
+        "Der Gärtner ließ dich das erste Schild beschriften. Für das R brauchtest du drei Versuche.",
+        "Das Kind markierte den einzigen Baum mit Namen rot auf der Karte. Am nächsten Tag habt ihr euch nach den anderen Namen erkundigt."
+      ]
+    }
   },
   {
     "id": "bread-route",
@@ -4224,29 +4241,38 @@
     "genre": "Strategie",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Eine Bäckereigenossenschaft verfügt über einen Lieferwagen, drei Öfen und einen Vertrag, dessen Verlust sie sich nicht leisten kann.",
-    "cast": "Versandleiter",
+    "summary": "Dreihundert Brötchen, zwei Öfen, ein Lieferwagen. Eine Stunde und fünfzig Minuten vor Abfahrt des ersten Busses streikt die Knetmaschine.",
+    "cast": "Bäcker",
     "scenes": [
-      "Die Schule braucht vor acht dreihundert Brötchen. Die Bergbäckerei kann sie alle backen, aber der Van braucht fünfzig Minuten, um die Schule zu erreichen. Ein kleinerer Ofen gegenüber der Schule steht bis sieben leer.",
-      "Ein kaputter Mixer verzögert die erste Charge bis halb acht. Der Fahrer bietet an, jetzt rohen Teig zu tragen. Der Laden gegenüber der Schule kann in der verbleibenden Zeit nur noch die Hälfte der Bestellung backen.",
-      "Der Schulleiter ruft an. Die Hälfte der Kinder macht um acht Uhr einen Ausflug. Die anderen essen um neun. Eine verspätete Lieferung kostet eine Woche Treibstoff, es sei denn, beide Parteien unterzeichnen einen geänderten Zeitplan."
+      "Es ist zehn nach sechs. Auf der Theke liegt der Auftrag der Schule. Dreihundert Brötchen bis acht. In deinen Ofen oben am Hang passen alle auf einmal, aber die Fahrt dauert fünfzig Minuten. In der kleinen Bäckerei gegenüber der Schule ist der Ofen bis sieben frei. Gestern Abend hat dir die Inhaberin verraten, wo der Schlüssel liegt. Im Milchkasten.",
+      "Die Knetmaschine ruckelt und bleibt stehen. Selbst mit einem neuen Riemen wird die erste Ladung erst um halb acht fertig. Der Fahrer steckt den Kopf zur Tür herein. »Warum warten? Ich kann den Teig gleich mitnehmen.« Du rufst die Bäckerin an. Hundertfünfzig Brötchen schafft sie bis acht. Mehr nicht.",
+      "Als der Schulleiter anruft, hörst du Kinderstimmen. Die Hälfte fährt um acht ins Museum. Die anderen können um neun essen. Ohne zwei Unterschriften unter dem neuen Zeitplan kostet die Verspätung eine Wochenration Sprit. Der Schulleiter hat den Stift in der Hand, der Fahrer die Hand auf der Hupe."
     ],
-    "mechanic": "Zeichnen Sie zwei Lieferpläne mit separaten Fristen.",
+    "mechanic": "Rechne fünfzig Minuten für die Fahrt ein. Der Schulbus kommt auch an deiner Bäckerei vorbei.",
     "tasks": [
-      "Reservieren Sie für die leeren Tabletts eine Rückfahrt."
+      "Versorge die erste Gruppe bis acht und den Rest bis neun. Lass dir den neuen Plan unterschreiben."
     ],
-    "dialogue": "Welches Versprechen werden Sie neu verhandeln?",
+    "dialogue": "Welchen Plan legst du zur Unterschrift vor?",
     "choices": [
       {
-        "action": "Teilen Sie die Bestellung auf",
-        "ending": "Der nahegelegene Ofen ernährt die reisenden Schüler. Der Transporter kehrt für die zweite Ladung zum Hügel zurück und erreicht die Schule um neun. Die beiden Bäckereien vereinbaren, den Vertrag und den bescheidenen Gewinn zu teilen."
+        "action": "Den Auftrag teilen",
+        "ending": "Der Schulleiter bestätigt zwei Lieferzeiten. Die Hälfte des Teigs fährt ins Tal. Während die erste Gruppe warme Brötchen bekommt, holt der Fahrer die zweite Ladung ab. Um neun ist der letzte Korb in der Schule. Ihr teilt euch den Erlös und den nächsten Monatsauftrag."
       },
       {
-        "action": "Frühstück auf den Hügel verlegen",
-        "ending": "Der Ausflugsbus hält vor der Bergbäckerei. Die Kinder schauen zu, wie die ersten Brötchen den Ofen verlassen. Der Transporter fährt pünktlich zur Schule, aber der Fahrer verbringt den Nachmittag damit, Tabletts aus dem Museum einzusammeln."
+        "action": "Frühstück am Hang anbieten",
+        "ending": "Der Schulleiter ändert die Lieferadresse. Als das erste Blech aus dem Ofen kommt, jubeln die Kinder vor der Bäckerei. Der Lieferwagen erreicht die Schule rechtzeitig. Nachmittags fährt der Fahrer zum Museum, um die Bleche aus dem Bus zu holen."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Finde die fehlenden Bleche",
+      "action": "Dreh den alten Lieferschein um",
+      "discovery": "Hinten ist ein Museumsstempel. Der Hausmeister bringt mittags leere Kisten zur Schule.",
+      "consequences": [
+        "Auf dem Rückweg nimmt er die Bleche mit. Vom ersten gemeinsamen Gewinn lassen die Bäcker die Bleche nummerieren.",
+        "Als der Fahrer am Museum ankommt, sind die Bleche schon unterwegs. Zum ersten Mal hat er Zeit für die Ausstellung."
+      ]
+    }
   },
   {
     "id": "hemline",
@@ -4278,7 +4304,16 @@
         "ending": "Sie bringen Uniformen in Einkaufstüten und Keksdosen mit. Um Mitternacht ist der leere Laden voller Leute, die sich gegenseitig vorlesen. Wer als Letzter geht, nimmt den Besen und fegt den Boden."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Finde den ersten Schüler des Schneiders",
+      "action": "Wickle den Besenstiel aus",
+      "discovery": "Im Holz steht ungelenk der Name des Kunden. Den letzten Buchstaben hat dein Vater vollendet.",
+      "consequences": [
+        "Diesmal überließ der Großvater den letzten Buchstaben seinem Enkel.",
+        "Als der Mann den Besen nahm, wurde es still. Im Stehen gab er seine erste Lesestunde."
+      ]
+    }
   },
   {
     "id": "singing-chalk",

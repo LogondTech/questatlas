@@ -31,7 +31,7 @@
     "terms": "QuestAtlas’a atıf yap, lisansa bağlantı ver ve değişiklikleri belirt. Metni ticari projelerde de paylaşabilir ve uyarlayabilirsin.",
     "language": "Dil",
     "tools": "Geliştirici araçları",
-    "instructions": "Yerel MCP için node ile mcp.js dosyasını çalıştır. Arama ve okuma araçları",
+    "instructions": "Üç parçayı hikâyede geçtikleri sırayla seç.",
     "category": "Kategori",
     "story": "Hikâye",
     "history": "Tarihe iki açıdan bak",
@@ -93,7 +93,14 @@
     "retry": "Tekrar dene",
     "solution": "Çözüm",
     "results": "Arama sonuçları",
-    "loadMore": "Daha fazla göster"
+    "loadMore": "Daha fazla göster",
+    "mainQuest": "Ana görev",
+    "sideQuest": "Yan görev",
+    "sequence": "Olayları yeniden kur",
+    "restart": "Baştan dene",
+    "done": "Tamamlandı",
+    "playTime": "Oyun süresi",
+    "readingTime": "Tahmini okuma süresi"
   },
   "en": {
     "name": "English",
@@ -127,7 +134,7 @@
     "terms": "Credit QuestAtlas, link to the licence and note any changes. You may share and adapt the text, including for commercial projects.",
     "language": "Language",
     "tools": "Developer tools",
-    "instructions": "For local MCP, run mcp.js with node. Search and reading tools",
+    "instructions": "Select the three fragments in the order they appear in the story.",
     "category": "Genre",
     "story": "Story",
     "history": "Two views of history",
@@ -189,7 +196,14 @@
     "retry": "Try again",
     "solution": "Solution",
     "results": "Search results",
-    "loadMore": "Show more"
+    "loadMore": "Show more",
+    "mainQuest": "Main quest",
+    "sideQuest": "Side quest",
+    "sequence": "Reconstruct the sequence",
+    "restart": "Start over",
+    "done": "Completed",
+    "playTime": "Play time",
+    "readingTime": "Estimated reading time"
   },
   "de": {
     "name": "Deutsch",
@@ -223,7 +237,7 @@
     "terms": "Nenne QuestAtlas, verlinke die Lizenz und gib Änderungen an. Du darfst den Text auch für kommerzielle Projekte teilen und bearbeiten.",
     "language": "Sprache",
     "tools": "Entwicklerwerkzeuge",
-    "instructions": "Für lokales MCP starte mcp.js mit node. Werkzeuge zum Suchen und Lesen",
+    "instructions": "Wähle die drei Textstellen in der Reihenfolge aus, in der sie in der Geschichte vorkommen.",
     "category": "Genre",
     "story": "Geschichte",
     "history": "Geschichte aus zwei Blickwinkeln",
@@ -285,7 +299,14 @@
     "retry": "Noch einmal",
     "solution": "Lösung",
     "results": "Suchergebnisse",
-    "loadMore": "Mehr anzeigen"
+    "loadMore": "Mehr anzeigen",
+    "mainQuest": "Hauptaufgabe",
+    "sideQuest": "Nebenaufgabe",
+    "sequence": "Rekonstruiere den Ablauf",
+    "restart": "Neu beginnen",
+    "done": "Geschafft",
+    "playTime": "Spielzeit",
+    "readingTime": "Geschätzte Lesezeit"
   },
   "fr": {
     "name": "Français",
@@ -319,7 +340,7 @@
     "terms": "Citez QuestAtlas, ajoutez un lien vers la licence et précisez les modifications. Le partage et l’adaptation du texte sont autorisés, même à des fins commerciales.",
     "language": "Langue",
     "tools": "Outils de développement",
-    "instructions": "Pour utiliser MCP en local, lancez mcp.js avec node. Outils de recherche et de lecture",
+    "instructions": "Sélectionne les trois extraits dans l’ordre du récit.",
     "category": "Genre",
     "story": "Récit",
     "history": "Deux regards sur l’histoire",
@@ -381,7 +402,14 @@
     "retry": "Réessayez",
     "solution": "Solution",
     "results": "Résultats de recherche",
-    "loadMore": "Afficher plus"
+    "loadMore": "Afficher plus",
+    "mainQuest": "Quête principale",
+    "sideQuest": "Quête secondaire",
+    "sequence": "Reconstituer le récit",
+    "restart": "Recommencer",
+    "done": "Terminé",
+    "playTime": "Durée de jeu",
+    "readingTime": "Temps de lecture estimé"
   },
   "it": {
     "name": "Italiano",
@@ -415,7 +443,7 @@
     "terms": "Cita QuestAtlas, inserisci il link alla licenza e indica le modifiche. Puoi condividere e adattare il testo anche per progetti commerciali.",
     "language": "Lingua",
     "tools": "Strumenti di sviluppo",
-    "instructions": "Per MCP in locale avvia mcp.js con node. Strumenti di ricerca e lettura",
+    "instructions": "Seleziona i tre brani nell’ordine in cui compaiono nel racconto.",
     "category": "Genere",
     "story": "Racconto",
     "history": "Due sguardi sulla storia",
@@ -477,7 +505,14 @@
     "retry": "Riprova",
     "solution": "Soluzione",
     "results": "Risultati della ricerca",
-    "loadMore": "Mostra altro"
+    "loadMore": "Mostra altro",
+    "mainQuest": "Missione principale",
+    "sideQuest": "Missione secondaria",
+    "sequence": "Ricostruisci la sequenza",
+    "restart": "Ricomincia",
+    "done": "Completata",
+    "playTime": "Durata del gioco",
+    "readingTime": "Tempo di lettura stimato"
   },
   "es": {
     "name": "Español",
@@ -511,7 +546,7 @@
     "terms": "Cita a QuestAtlas, enlaza la licencia e indica los cambios. Puedes compartir y adaptar el texto incluso con fines comerciales.",
     "language": "Idioma",
     "tools": "Herramientas de desarrollo",
-    "instructions": "Para usar MCP en local, ejecuta mcp.js con node. Herramientas de búsqueda y lectura",
+    "instructions": "Selecciona los tres fragmentos en el orden en que aparecen en la historia.",
     "category": "Género",
     "story": "Historia",
     "history": "Dos miradas al pasado",
@@ -573,7 +608,14 @@
     "retry": "Inténtalo de nuevo",
     "solution": "Solución",
     "results": "Resultados de búsqueda",
-    "loadMore": "Mostrar más"
+    "loadMore": "Mostrar más",
+    "mainQuest": "Misión principal",
+    "sideQuest": "Misión secundaria",
+    "sequence": "Reconstruye la secuencia",
+    "restart": "Volver a empezar",
+    "done": "Completada",
+    "playTime": "Duración del juego",
+    "readingTime": "Tiempo de lectura estimado"
   },
   "ar": {
     "name": "العربية",
@@ -607,7 +649,7 @@
     "terms": "انسب النص إلى QuestAtlas وأرفق رابط الترخيص وبيّن التعديلات. يمكنك مشاركة النص وتكييفه حتى للمشاريع التجارية.",
     "language": "اللغة",
     "tools": "أدوات المطورين",
-    "instructions": "لاستخدام MCP محليًا شغّل mcp.js بواسطة node. أدوات البحث والقراءة",
+    "instructions": "اختر المقاطع الثلاثة حسب ترتيب ورودها في القصة.",
     "category": "الفئة",
     "story": "القصة",
     "history": "التاريخ من زاويتين",
@@ -669,6 +711,13 @@
     "retry": "حاول مجددًا",
     "solution": "الحل",
     "results": "نتائج البحث",
-    "loadMore": "عرض المزيد"
+    "loadMore": "عرض المزيد",
+    "mainQuest": "المهمة الرئيسية",
+    "sideQuest": "مهمة جانبية",
+    "sequence": "أعد ترتيب الأحداث",
+    "restart": "ابدأ من جديد",
+    "done": "اكتملت المهمة",
+    "playTime": "مدة اللعب",
+    "readingTime": "وقت القراءة المقدّر"
   }
 }

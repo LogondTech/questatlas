@@ -1,20 +1,89 @@
+"use client";
+import { fragment, sequence } from "../src/sequence";
+import { useState } from "react";
 import type { Story } from "../src/story";
+import { words, type Lang } from "../src/languages";
+
+type Props = Pick<Story, "choices" | "sideQuest" | "scenes" | "id"> & {
+  heading: string;
+  lang: Lang;
+};
+
 export default function EndingPreview({
+  id,
   choices,
   heading,
-}: {
-  choices: Story["choices"];
-  heading: string;
-}) {
+  lang,
+  sideQuest,
+  scenes,
+}: Props) {
+  const t = words[lang];
+  const [picks, setPicks] = useState<number[]>([]);
+  const [investigated, setInvestigated] = useState(false);
+  const complete = sideQuest ? investigated : picks.length === scenes.length;
+  const failed = picks.some((value, index) => value !== index);
+  const order = sequence(id);
   return (
-    <section className="outcomes">
-      <h2>{heading}</h2>
-      {choices.map((choice) => (
-        <details key={choice.action} name="ending">
-          <summary>{choice.action}</summary>
-          <blockquote>{choice.ending}</blockquote>
-        </details>
-      ))}
-    </section>
+    <>
+      <details className="quest side">
+        <summary>
+          {sideQuest ? t.sideQuest + " · " + sideQuest.goal : t.sequence}{" "}
+          {complete && !failed && "✓"}
+        </summary>
+        {sideQuest ? (
+          investigated ? (
+            <p role="status">{sideQuest.discovery}</p>
+          ) : (
+            <button onClick={() => setInvestigated(true)}>
+              {sideQuest.action}
+            </button>
+          )
+        ) : (
+          <>
+            <p>{t.instructions}</p>
+            {order.map((index) => (
+              <button
+                key={index}
+                disabled={failed || picks.includes(index)}
+                onClick={() => setPicks([...picks, index])}
+              >
+                <b>
+                  {picks.includes(index)
+                    ? (picks.indexOf(index) + 1).toLocaleString(lang)
+                    : "·"}
+                </b>
+                {fragment(scenes[index])}
+              </button>
+            ))}
+          </>
+        )}
+        <output aria-live="polite">
+          {failed ? t.retry : complete ? t.done : ""}
+        </output>
+        {(investigated || picks.length > 0) && (
+          <button
+            className="restart"
+            onClick={() => {
+              setPicks([]);
+              setInvestigated(false);
+            }}
+          >
+            {t.restart}
+          </button>
+        )}
+      </details>
+      <section className="outcomes">
+        <h2>{heading}</h2>
+        {choices.map((choice, i) => (
+          <details key={choice.action} name="ending">
+            <summary>{choice.action}</summary>
+            <blockquote>{choice.ending}</blockquote>
+            {investigated && sideQuest && (
+              <blockquote>{sideQuest.consequences[i]}</blockquote>
+            )}
+          </details>
+        ))}
+      </section>
+    </>
   );
 }

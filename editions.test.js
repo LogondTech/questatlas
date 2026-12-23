@@ -119,8 +119,57 @@ test("Individual covers and distinct story outcomes", async () => {
     for (const lang of langs) {
       const story = editions[lang].find((s) => s.id === id);
       assert.equal(new Set(story.scenes).size, 3, lang + id);
-      assert.notEqual(story.choices[0].ending, story.choices[1].ending, lang + id);
+      assert.notEqual(
+        story.choices[0].ending,
+        story.choices[1].ending,
+        lang + id,
+      );
     }
   }
   assert.equal(covers.size, ids.length);
+});
+
+test("Every category has a localized branching side quest and every story has a goal", () => {
+  const branches = editions.tr.filter((s) => s.sideQuest);
+  assert.deepEqual(
+    new Set(branches.map((s) => s.category)),
+    new Set(Object.keys(words.tr.categories)),
+  );
+  for (const lang of langs) {
+    assert.deepEqual(
+      editions[lang].filter((s) => s.sideQuest).map((s) => s.id),
+      branches.map((s) => s.id),
+    );
+    for (const s of editions[lang]) {
+      assert.ok(s.tasks.length && s.tasks.every((task) => task.trim()));
+      const side = s.sideQuest;
+      if (!side) continue;
+      assert.equal(side.consequences.length, s.choices.length);
+      assert.equal(new Set(side.consequences).size, s.choices.length);
+      for (const text of [
+        side.goal,
+        side.action,
+        side.discovery,
+        ...side.consequences,
+      ]) {
+        assert.ok(text.trim() && !s.scenes.includes(text));
+        if (lang !== "tr")
+          assert.ok(!JSON.stringify(branches).includes(text), lang + s.id);
+      }
+    }
+  }
+});
+
+test("Timeline fragments preserve German dates and distinguish all three scenes", async () => {
+  const { fragment, sequence } = await import("./src/sequence.ts");
+  assert.equal(
+    fragment("Am 12. April begann die Reise. Danach schlief er."),
+    "Am 12. April begann die Reise.",
+  );
+  for (const lang of langs) {
+    for (const s of editions[lang].filter((s) => !s.sideQuest)) {
+      assert.equal(new Set(s.scenes.map(fragment)).size, 3, lang + s.id);
+      assert.notDeepEqual(sequence(s.id), [0, 1, 2]);
+    }
+  }
 });

@@ -31,7 +31,16 @@
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "category": "science-fiction",
     "addedAt": "2026-12-23T21:55:51+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Scopri chi bussa",
+      "action": "Escludi il respiro dalla traccia",
+      "discovery": "Al terzo colpo senti NAR avviarsi.",
+      "consequences": [
+        "Ada estrae un altro orologio. Si sono fermati allo stesso secondo.",
+        "NAR ti sveglia con tre colpi. L’orologio va senza bisogno di caricarlo."
+      ]
+    }
   },
   {
     "id": "fener",
@@ -139,7 +148,16 @@
     "source": "https://www.nasa.gov/missions/apollo/apollo-13-mission-details/",
     "category": "history",
     "addedAt": "2026-12-23T23:56:57+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Trova lo scudo termico",
+      "action": "Confronta i moduli al ritorno",
+      "discovery": "Aquarius teneva in vita l’equipaggio. Odyssey aveva lo scudo per il rientro.",
+      "consequences": [
+        "Risparmiare energia permise di usare la capsula al ritorno.",
+        "Houston doveva pianificare anche il riavvio di Odyssey."
+      ]
+    }
   },
   {
     "id": "sputnik-1",
@@ -157,9 +175,7 @@
       "Circa 96 minuti dopo il lancio il segnale è tornato. Gli ascoltatori ben oltre l'Unione Sovietica potevano sintonizzarsi. Le batterie duravano tre settimane. La sfera silenziosa continuò a girare finché non bruciò nell'atmosfera il 4 gennaio 1958."
     ],
     "tasks": [
-      "Mettete gli eventi in ordine cronologico.",
-      "Confrontate le prove a sostegno delle due prospettive.",
-      "Verificate la vostra ipotesi sulla fonte storica."
+      "Perché il secondo passaggio ha detto agli ingegneri più del primo segnale?"
     ],
     "dialogue": "Perché il secondo passaggio ha detto agli ingegneri più del primo segnale?",
     "choices": [
@@ -175,7 +191,16 @@
     "source": "https://en.wikipedia.org/wiki/Sputnik_1",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Distingui trasmissione e volo",
+      "action": "Confronta autonomia e rientro",
+      "discovery": "Le tre settimane di trasmissioni coprono solo parte del volo durato fino a gennaio.",
+      "consequences": [
+        "Il silenzio radio non dimostra il rientro.",
+        "Il registro di ascolto finisce prima del volo."
+      ]
+    }
   },
   {
     "id": "yuri-gagarin",
@@ -193,9 +218,7 @@
       "Ad un'altitudine di circa sette chilometri Gagarin fu espulso. La capsula e il suo passeggero scesero con paracadute separati vicino al Volga. Il volo è durato 108 minuti. Una donna e una ragazza furono tra le prime a vedere l'uomo vestito di arancione."
     ],
     "tasks": [
-      "Mettete gli eventi in ordine cronologico.",
-      "Confrontate le prove a sostegno delle due prospettive.",
-      "Verificate la vostra ipotesi sulla fonte storica."
+      "Perché una squadra di ricerca dovrebbe cercare due siti di atterraggio?"
     ],
     "dialogue": "Perché una squadra di ricerca dovrebbe cercare due siti di atterraggio?",
     "choices": [
@@ -229,9 +252,7 @@
       "Tereshkova teneva un registro di volo e fotografava l'orizzonte. Il 19 giugno si è lanciata con il paracadute al suolo nella regione dell'Altai dopo 48 orbite. La prima donna a volare nello spazio aveva trascorso più tempo su questo volo di tutti gli astronauti americani che avevano volato prima di lei messi insieme."
     ],
     "tasks": [
-      "Mettete gli eventi in ordine cronologico.",
-      "Confrontate le prove a sostegno delle due prospettive.",
-      "Verificate la vostra ipotesi sulla fonte storica."
+      "Quale abilità del club di volo è stata più importante l'ultimo giorno?"
     ],
     "dialogue": "Quale abilità del club di volo è stata più importante l'ultimo giorno?",
     "choices": [
@@ -265,9 +286,7 @@
       "L'Aquila atterrò nel Mare della Tranquillità il 20 luglio. Gli astronauti raccolsero campioni e dispiegarono strumenti prima di decollare per raggiungere Collins. Il 24 luglio tutti e tre tornarono sulla Terra in Columbia, ammarando nel Pacifico."
     ],
     "tasks": [
-      "Mettete gli eventi in ordine cronologico.",
-      "Confrontate le prove a sostegno delle due prospettive.",
-      "Verificate la vostra ipotesi sulla fonte storica."
+      "Quali informazioni dovevano arrivare ad Armstrong anche se il computer era sovraccarico?"
     ],
     "dialogue": "Quali informazioni dovevano arrivare ad Armstrong anche se il computer era sovraccarico?",
     "choices": [
@@ -301,9 +320,7 @@
       "Il 25 agosto la sonda ha sorvolato il polo nord di Nettuno. La gravità ha piegato il suo percorso verso Tritone, dove la telecamera ha registrato strisce scure e pennacchi che si innalzavano sopra la superficie ghiacciata. La Voyager 2 ha proseguito a sud del piano dei pianeti e ha raggiunto lo spazio interstellare nel 2018."
     ],
     "tasks": [
-      "Mettete gli eventi in ordine cronologico.",
-      "Confrontate le prove a sostegno delle due prospettive.",
-      "Verificate la vostra ipotesi sulla fonte storica."
+      "Cosa sarebbe successo alle fotografie se la squadra avesse aspettato istruzioni dal vivo?"
     ],
     "dialogue": "Cosa sarebbe successo alle fotografie se la squadra avesse aspettato istruzioni dal vivo?",
     "choices": [
@@ -337,9 +354,7 @@
       "Dopo il rilascio, i controllori hanno aperto il telescopio e testato l'allineamento. Nel gennaio 1994 il pubblico vide stelle nettamente definite laddove le fotografie originali avevano mostrato chiazze di luce diffuse. Lo specchio originale era ancora in orbita, con esattamente lo stesso difetto."
     ],
     "tasks": [
-      "Mettete gli eventi in ordine cronologico.",
-      "Confrontate le prove a sostegno delle due prospettive.",
-      "Verificate la vostra ipotesi sulla fonte storica."
+      "Come può un secondo errore ottico rendere un'immagine più nitida?"
     ],
     "dialogue": "Come può un secondo errore ottico rendere un'immagine più nitida?",
     "choices": [
@@ -373,9 +388,7 @@
       "Il Sojourner rotolò giù dalla rampa posteriore e cominciò a esaminare le rocce. Ha posizionato un sensore contro le loro superfici per misurare la composizione chimica. Progettato per una settimana di lavoro, il rover ha operato per quasi tre mesi. L'ultima comunicazione riuscita con il lander è avvenuta il 27 settembre."
     ],
     "tasks": [
-      "Mettete gli eventi in ordine cronologico.",
-      "Confrontate le prove a sostegno delle due prospettive.",
-      "Verificate la vostra ipotesi sulla fonte storica."
+      "Perché la squadra aveva bisogno di una foto del terreno prima di spostare il rover?"
     ],
     "dialogue": "Perché la squadra aveva bisogno di una foto del terreno prima di spostare il rover?",
     "choices": [
@@ -409,9 +422,7 @@
       "Il 15 settembre 2017 l'antenna è rimasta puntata verso la Terra mentre Cassini entrava nell'atmosfera. I propulsori combatterono la crescente resistenza finché non riuscirono più a mantenere stabile l'imbarcazione. Il segnale svanì. La navicella spaziale si spezzò in alto sopra le nuvole."
     ],
     "tasks": [
-      "Mettete gli eventi in ordine cronologico.",
-      "Confrontate le prove a sostegno delle due prospettive.",
-      "Verificate la vostra ipotesi sulla fonte storica."
+      "Perché la scoperta di un oceano ha cambiato il piano per la fine della missione?"
     ],
     "dialogue": "Perché la scoperta di un oceano ha cambiato il piano per la fine della missione?",
     "choices": [
@@ -445,9 +456,7 @@
       "I controllori hanno eseguito esperimenti sulla batteria iniziale e hanno ricevuto i risultati prima che Philae entrasse in ibernazione. Brevi segnali sono tornati nel 2015. Nel settembre 2016 una telecamera su Rosetta ha finalmente trovato il lander incastrato in una fessura buia, con una gamba visibile contro la roccia."
     ],
     "tasks": [
-      "Mettete gli eventi in ordine cronologico.",
-      "Confrontate le prove a sostegno delle due prospettive.",
-      "Verificate la vostra ipotesi sulla fonte storica."
+      "A quali esperimenti daresti la priorità se la prossima alba potrebbe non caricare la batteria?"
     ],
     "dialogue": "A quali esperimenti daresti la priorità se la prossima alba potrebbe non caricare la batteria?",
     "choices": [
@@ -481,9 +490,7 @@
       "Un pennacchio di detriti si diffuse nello spazio. Nei giorni successivi gli osservatori hanno misurato i nuovi cali di luminosità. Il primo risultato annunciato in ottobre era una riduzione di circa 32 minuti nel periodo orbitale. L'asteroide più piccolo avrebbe completato il suo giro prima."
     ],
     "tasks": [
-      "Mettete gli eventi in ordine cronologico.",
-      "Confrontate le prove a sostegno delle due prospettive.",
-      "Verificate la vostra ipotesi sulla fonte storica."
+      "Quale osservazione potrebbe distinguere una collisione spettacolare da un cambiamento misurabile dell'orbita?"
     ],
     "dialogue": "Quale osservazione potrebbe distinguere una collisione spettacolare da un cambiamento misurabile dell'orbita?",
     "choices": [
@@ -517,9 +524,7 @@
       "Il Titanic è scomparso intorno alle 2:20 del 15 aprile. Carpathia raggiunse le barche verso l'alba. Il suo equipaggio ha utilizzato corde, scale e imbracature per portare a bordo più di 700 sopravvissuti. Morirono più di 1.500 persone. La nave di salvataggio portò i sopravvissuti a New York."
     ],
     "tasks": [
-      "Mettete gli eventi in ordine cronologico.",
-      "Confrontate le prove a sostegno delle due prospettive.",
-      "Verificate la vostra ipotesi sulla fonte storica."
+      "Perché l'apparente sicurezza del ponte era importante quando le prime barche partirono?"
     ],
     "dialogue": "Perché l'apparente sicurezza del ponte era importante quando le prime barche partirono?",
     "choices": [
@@ -550,12 +555,10 @@
     "scenes": [
       "Nel gennaio 1915 la nave Endurance rimase intrappolata nel Mare di Weddell. La spedizione aveva previsto di attraversare l'Antartide a piedi. Invece, l'equipaggio guardò il ghiaccio che li portava lontano dalla loro destinazione. A ottobre la pressione aveva spaccato lo scafo. Gli uomini hanno spostato le provviste e tre barche sul ghiaccio.",
       "Mesi dopo il ghiaccio si sciolse sotto il campo. I 28 uomini raggiunsero l'Isola dell'Elefante nell'aprile 1916. Da lì non passava alcuna rotta marittima regolare. Shackleton e cinque compagni partirono sulla piccola barca James Caird per la Georgia del Sud, lasciando 22 uomini al comando di Frank Wild.",
-      "Il navigatore Frank Worsley trovò l'isola dopo più di due settimane in mare. Sono atterrati lontano dalle stazioni baleniere. Tre uomini attraversarono a piedi l'entroterra montuoso. L'Ice ha sconfitto diversi tentativi di salvataggio prima che la nave cilena Yelcho raggiungesse l'Isola degli Elefanti il ​​30 agosto. Tutti i 22 uomini erano vivi."
+      "Il navigatore Frank Worsley trovò l'isola dopo più di due settimane in mare. Sono atterrati lontano dalle stazioni baleniere. Tre uomini attraversarono a piedi l'entroterra montuoso. L'Ice ha sconfitto diversi tentativi di salvataggio prima che la nave cilena Yelcho raggiungesse l'Isola degli Elefanti il 30 agosto. Tutti i 22 uomini erano vivi."
     ],
     "tasks": [
-      "Mettete gli eventi in ordine cronologico.",
-      "Confrontate le prove a sostegno delle due prospettive.",
-      "Verificate la vostra ipotesi sulla fonte storica."
+      "Perché il raggiungimento della terraferma lasciava comunque la spedizione in pericolo?"
     ],
     "dialogue": "Perché il raggiungimento della terraferma lasciava comunque la spedizione in pericolo?",
     "choices": [
@@ -589,9 +592,7 @@
       "A dicembre Fernando Parrado e Roberto Canessa hanno attraversato le montagne a piedi. Un fiume li separava da un mulattiere cileno, Sergio Catalán. Un messaggio avvolto attorno a una pietra attraversò l'acqua. Gli elicotteri sono tornati per gli altri il 22 e 23 dicembre. Sedici persone sono sopravvissute."
     ],
     "tasks": [
-      "Mettete gli eventi in ordine cronologico.",
-      "Confrontate le prove a sostegno delle due prospettive.",
-      "Verificate la vostra ipotesi sulla fonte storica."
+      "Quale oggetto dell'aereo ha reso possibile un lungo viaggio a piedi?"
     ],
     "dialogue": "Quale oggetto dell'aereo ha reso possibile un lungo viaggio a piedi?",
     "choices": [
@@ -625,9 +626,7 @@
       "Diverse squadre di perforazione hanno lavorato su percorsi più ampi. In ottobre un pozzo era pronto per una snella capsula di salvataggio chiamata Fénix. Poco dopo la mezzanotte del 13 ottobre Florencio Ávalos emerse per primo. Ultimo tra i minatori è uscito Luis Urzúa, il capoturno. Tutti e 33 tornarono dopo 69 giorni sottoterra."
     ],
     "tasks": [
-      "Mettete gli eventi in ordine cronologico.",
-      "Confrontate le prove a sostegno delle due prospettive.",
-      "Verificate la vostra ipotesi sulla fonte storica."
+      "Cosa è cambiato quando la prima esercitazione è arrivata al rifugio, e cosa è rimasto impossibile?"
     ],
     "dialogue": "Cosa è cambiato quando la prima esercitazione è arrivata al rifugio, e cosa è rimasto impossibile?",
     "choices": [
@@ -661,9 +660,7 @@
       "L'aereo è atterrato sul fiume vicino a Midtown Manhattan. L'acqua è entrata nella parte posteriore della cabina. I passeggeri si sono spostati verso le ali e le uscite anteriori. I traghetti li raggiunsero in pochi minuti. Tutti i 155 sopravvissuti sono sopravvissuti, anche se diverse persone hanno riportato ferite gravi."
     ],
     "tasks": [
-      "Mettete gli eventi in ordine cronologico.",
-      "Confrontate le prove a sostegno delle due prospettive.",
-      "Verificate la vostra ipotesi sulla fonte storica."
+      "Cosa non direbbe all'equipaggio una mappa degli aeroporti?"
     ],
     "dialogue": "Cosa non direbbe all'equipaggio una mappa degli aeroporti?",
     "choices": [
@@ -673,13 +670,22 @@
       },
       {
         "action": "In prospettiva",
-        "ending": "Per gli equipaggi dei traghetti il ​​percorso familiare dei passeggeri è diventato una scena di salvataggio. Le loro navi erano già abbastanza vicine da raggiungere le persone in volo nelle temperature invernali."
+        "ending": "Per gli equipaggi dei traghetti il percorso familiare dei passeggeri è diventato una scena di salvataggio. Le loro navi erano già abbastanza vicine da raggiungere le persone in volo nelle temperature invernali."
       }
     ],
     "source": "https://en.wikipedia.org/wiki/US_Airways_Flight_1549",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Traccia il percorso di evacuazione",
+      "action": "Individua l’ingresso dell’acqua",
+      "discovery": "L’acqua entrava da dietro. I passeggeri si spostarono in avanti e sulle ali.",
+      "consequences": [
+        "Le ali servirono da zona di attesa.",
+        "I traghetti proseguirono l’evacuazione sul fiume."
+      ]
+    }
   },
   {
     "id": "thailand-cave-rescue",
@@ -697,9 +703,7 @@
       "Le squadre hanno pompato acqua, posizionato rifornimenti lungo il percorso e provato il salvataggio. Subacquei specializzati hanno portato i bambini attraverso le sezioni sommerse sotto controllo medico. Quattro uscirono l'8 luglio, altri quattro il giorno successivo. Il 10 luglio i ragazzi rimasti e il loro allenatore si sono messi in salvo."
     ],
     "tasks": [
-      "Mettete gli eventi in ordine cronologico.",
-      "Confrontate le prove a sostegno delle due prospettive.",
-      "Verificate la vostra ipotesi sulla fonte storica."
+      "Perché la scoperta del gruppo ha cambiato il piano di salvataggio senza porre fine al pericolo?"
     ],
     "dialogue": "Perché la scoperta del gruppo ha cambiato il piano di salvataggio senza porre fine al pericolo?",
     "choices": [
@@ -733,9 +737,7 @@
       "Il 4 settembre la cattedrale bruciò. Quando il vento si è attenuato e le barriere tagliafuoco sono entrate in vigore, l'incendio principale è stato contenuto entro il 5 settembre. Migliaia di case erano andate perdute. Le nuove regole edilizie richiedevano più mattoni e pietre, sebbene molte strade seguissero i vecchi tracciati."
     ],
     "tasks": [
-      "Mettete gli eventi in ordine cronologico.",
-      "Confrontate le prove a sostegno delle due prospettive.",
-      "Verificate la vostra ipotesi sulla fonte storica."
+      "Quali perdite potrebbe evitare un tagliafuoco e chi ne sosterrebbe i costi immediati?"
     ],
     "dialogue": "Quali perdite potrebbe evitare un tagliafuoco e chi ne sosterrebbe i costi immediati?",
     "choices": [
@@ -769,9 +771,7 @@
       "Il governo reale ha organizzato i soccorsi e ha inviato domande alle parrocchie riguardo alle scosse, ai cambiamenti nel livello dell'acqua e ai danni. Le risposte hanno conservato osservazioni da molti luoghi. Nella città bassa una nuova griglia di ampie strade sostituì gran parte del quartiere in rovina. I costruttori hanno incorporato strutture in legno negli edifici in muratura."
     ],
     "tasks": [
-      "Mettete gli eventi in ordine cronologico.",
-      "Confrontate le prove a sostegno delle due prospettive.",
-      "Verificate la vostra ipotesi sulla fonte storica."
+      "Quali informazioni andrebbero perse se gli investigatori registrassero solo il numero delle case distrutte?"
     ],
     "dialogue": "Quali informazioni andrebbero perse se gli investigatori registrassero solo il numero delle case distrutte?",
     "choices": [
@@ -805,9 +805,7 @@
       "Man mano che il liquido si raffreddava, diventava più difficile spostarsi. Morirono ventuno persone. Una lunga inchiesta legale ha esaminato la costruzione del carro armato e la denuncia di sabotaggio avanzata dalla compagnia. Il revisore dei conti ha ritenuto responsabile la società. Boston ha rafforzato la supervisione dei progetti di costruzione."
     ],
     "tasks": [
-      "Mettete gli eventi in ordine cronologico.",
-      "Confrontate le prove a sostegno delle due prospettive.",
-      "Verificate la vostra ipotesi sulla fonte storica."
+      "Perché le prime segnalazioni di piccole perdite erano importanti dopo il crollo del serbatoio?"
     ],
     "dialogue": "Perché le prime segnalazioni di piccole perdite erano importanti dopo il crollo del serbatoio?",
     "choices": [
@@ -838,12 +836,10 @@
     "scenes": [
       "Il 6 dicembre la nave francese Mont-Blanc entrò in una parte stretta del porto di Halifax trasportando esplosivi. La nave norvegese Imo era in partenza. Dopo una serie di manovre i due si sono scontrati. Il carburante si è rovesciato sul ponte e ha preso fuoco. L'equipaggio della nave abbandonata Mont-Blanc.",
       "A terra, lo spedizioniere ferroviario Vince Coleman apprese che la nave avrebbe potuto esplodere. Si stava avvicinando un treno passeggeri. Ha inviato un avvertimento tramite il telegrafo. Poco dopo le 9 il carico è esploso. L'esplosione distrusse gran parte del distretto di Richmond e uccise Coleman.",
-      "Quasi duemila persone morirono e migliaia rimasero ferite. Una tempesta di neve ha complicato il sollievo il giorno successivo. Squadre mediche e rifornimenti sono arrivati ​​​​per ferrovia, compreso l'aiuto dal Massachusetts. Halifax in seguito inviò un albero di Natale a Boston in segno di ringraziamento, un gesto che divenne una tradizione annuale."
+      "Quasi duemila persone morirono e migliaia rimasero ferite. Una tempesta di neve ha complicato il sollievo il giorno successivo. Squadre mediche e rifornimenti sono arrivati per ferrovia, compreso l'aiuto dal Massachusetts. Halifax in seguito inviò un albero di Natale a Boston in segno di ringraziamento, un gesto che divenne una tradizione annuale."
     ],
     "tasks": [
-      "Mettete gli eventi in ordine cronologico.",
-      "Confrontate le prove a sostegno delle due prospettive.",
-      "Verificate la vostra ipotesi sulla fonte storica."
+      "Perché un messaggio ferroviario potrebbe viaggiare più lontano di un avvertimento gridato dal lungomare?"
     ],
     "dialogue": "Perché un messaggio ferroviario potrebbe viaggiare più lontano di un avvertimento gridato dal lungomare?",
     "choices": [
@@ -877,9 +873,7 @@
       "Jean-François Champollion ha confrontato diverse iscrizioni e ha attinto alla sua conoscenza del copto. Nel 1822 presentò la prova che i geroglifici potevano rappresentare suoni così come idee. Il lavoro continuò per anni, ma i testi sui monumenti di tutto l’Egitto avevano cominciato a produrre nomi e frasi."
     ],
     "tasks": [
-      "Mettete gli eventi in ordine cronologico.",
-      "Confrontate le prove a sostegno delle due prospettive.",
-      "Verificate la vostra ipotesi sulla fonte storica."
+      "Perché un nome reale era più utile dell'immagine isolata di un uccello?"
     ],
     "dialogue": "Perché un nome reale era più utile dell'immagine isolata di un uccello?",
     "choices": [
@@ -895,7 +889,16 @@
     "source": "https://en.wikipedia.org/wiki/Rosetta_Stone",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Segui le copie",
+      "action": "Confronta i viaggi del testo e della pietra",
+      "discovery": "La pietra arrivò in Inghilterra. Le copie circolarono altrove.",
+      "consequences": [
+        "Si poteva confrontare un nome anche lontano dalla pietra.",
+        "Altre iscrizioni ampliarono il confronto."
+      ]
+    }
   },
   {
     "id": "tutankhamun",
@@ -913,9 +916,7 @@
       "Il team ha fotografato, numerato e stabilizzato gli oggetti prima di spostarli. Nel febbraio 1923 fu aperta la camera sepolcrale. Santuari annidati circondavano il sarcofago. Lo sgombero della tomba richiese circa un decennio e i documenti conservarono le relazioni tra migliaia di oggetti che i musei avrebbero successivamente esposto separatamente."
     ],
     "tasks": [
-      "Mettete gli eventi in ordine cronologico.",
-      "Confrontate le prove a sostegno delle due prospettive.",
-      "Verificate la vostra ipotesi sulla fonte storica."
+      "Cosa si potrebbe perdere portando via prima gli oggetti d'oro?"
     ],
     "dialogue": "Cosa si potrebbe perdere portando via prima gli oggetti d'oro?",
     "choices": [
@@ -949,9 +950,7 @@
       "Nel 1963 le autorità francesi chiusero la grotta al pubblico. Gli specialisti hanno lavorato per contenere i danni. Nel 1983 nelle vicinanze è stata aperta una replica di due celebri sezioni. I visitatori potevano ancora una volta seguire le mandrie dipinte mentre le gallerie originarie rimanevano sotto osservazione."
     ],
     "tasks": [
-      "Mettete gli eventi in ordine cronologico.",
-      "Confrontate le prove a sostegno delle due prospettive.",
-      "Verificate la vostra ipotesi sulla fonte storica."
+      "Come si potrebbe condividere la scoperta senza esporre i dipinti a un'altra folla?"
     ],
     "dialogue": "Come si potrebbe condividere la scoperta senza esporre i dipinti a un'altra folla?",
     "choices": [
@@ -985,9 +984,7 @@
       "Le monete hanno contribuito a datare la sepoltura all'inizio del VII secolo. Pretty ha donato i reperti al British Museum. Durante la guerra gli oggetti furono custoditi sottoterra a Londra. I restauratori hanno successivamente assemblato l'elmo da centinaia di frammenti. L'identità della persona ivi sepolta rimane incerta."
     ],
     "tasks": [
-      "Mettete gli eventi in ordine cronologico.",
-      "Confrontate le prove a sostegno delle due prospettive.",
-      "Verificate la vostra ipotesi sulla fonte storica."
+      "Come si registra una nave che scomparirebbe se la sollevassi?"
     ],
     "dialogue": "Come si registra una nave che scomparirebbe se la sollevassi?",
     "choices": [
@@ -1021,9 +1018,7 @@
       "Nel 1863 la sua squadra versò il gesso nelle cavità e attese che si solidificasse prima di rimuovere il deposito circostante. I calchi conservano pieghe di stoffa e dettagli di postura. Successivamente i ricercatori hanno utilizzato l'imaging per esaminare ciò che era rimasto all'interno senza rompere i calchi."
     ],
     "tasks": [
-      "Mettete gli eventi in ordine cronologico.",
-      "Confrontate le prove a sostegno delle due prospettive.",
-      "Verificate la vostra ipotesi sulla fonte storica."
+      "Cosa può mostrare la sagoma di un corpo e cosa non potrà mai dirci di una persona?"
     ],
     "dialogue": "Cosa può mostrare la sagoma di un corpo e cosa non potrà mai dirci di una persona?",
     "choices": [
@@ -1057,9 +1052,7 @@
       "Gli ingranaggi collegavano i cicli della Luna e del Sole alle visualizzazioni del calendario e alle previsioni delle eclissi. Una persona che gira il meccanismo potrebbe esplorare date ben oltre la singola vita. Le parti mancanti lasciano ancora spazio a ricostruzioni concorrenti del display frontale."
     ],
     "tasks": [
-      "Mettete gli eventi in ordine cronologico.",
-      "Confrontate le prove a sostegno delle due prospettive.",
-      "Verificate la vostra ipotesi sulla fonte storica."
+      "Come testeresti una disposizione proposta di ingranaggi senza disturbare il bronzo originale?"
     ],
     "dialogue": "Come testeresti una disposizione proposta di ingranaggi senza disturbare il bronzo originale?",
     "choices": [
@@ -1093,9 +1086,7 @@
       "Un museo è stato aperto sopra la prima fossa nel 1979. Scavi successivi hanno rivelato ulteriori formazioni e nuove prove di come i laboratori realizzassero le figure. Le squadre ora trascorrono lunghi periodi stabilizzando il colore e abbinando i frammenti. La camera funeraria centrale dell’imperatore rimane chiusa."
     ],
     "tasks": [
-      "Mettete gli eventi in ordine cronologico.",
-      "Confrontate le prove a sostegno delle due prospettive.",
-      "Verificate la vostra ipotesi sulla fonte storica."
+      "Perché una squadra di scavi potrebbe decidere di lasciare una figura dipinta parzialmente sepolta?"
     ],
     "dialogue": "Perché una squadra di scavi potrebbe decidere di lasciare una figura dipinta parzialmente sepolta?",
     "choices": [
@@ -1129,9 +1120,7 @@
       "Nel 2001 un esame rivelò una punta di freccia nella spalla sinistra. Ulteriori scansioni hanno mostrato danni a un importante vaso sanguigno. La scoperta ha cambiato le spiegazioni sulla morte dell’uomo, anche se nessuna prova sopravvissuta identifica la persona che gli ha sparato. Il museo conserva il corpo in una camera refrigerata."
     ],
     "tasks": [
-      "Mettete gli eventi in ordine cronologico.",
-      "Confrontate le prove a sostegno delle due prospettive.",
-      "Verificate la vostra ipotesi sulla fonte storica."
+      "Quale conclusione è cambiata quando la punta della freccia è apparsa sulla scansione?"
     ],
     "dialogue": "Quale conclusione è cambiata quando la punta della freccia è apparsa sulla scansione?",
     "choices": [
@@ -1165,9 +1154,7 @@
       "I ricercatori hanno confrontato l'archeologia, la datazione delle ossa, i resoconti storici e le prove genetiche di parenti viventi. Nel febbraio 2013 l'università ha annunciato l'identificazione di Riccardo III. Nel marzo 2015 i suoi resti furono sepolti nella cattedrale di Leicester."
     ],
     "tasks": [
-      "Mettete gli eventi in ordine cronologico.",
-      "Confrontate le prove a sostegno delle due prospettive.",
-      "Verificate la vostra ipotesi sulla fonte storica."
+      "Quali prove avrebbero ancora importanza se lo scheletro fosse stato trovato fuori dalla chiesa?"
     ],
     "dialogue": "Quali prove avrebbero ancora importanza se lo scheletro fosse stato trovato fuori dalla chiesa?",
     "choices": [
@@ -1201,9 +1188,7 @@
       "L'11 ottobre 1982 una gru galleggiante sollevò lo scafo. A terra il legname veniva mantenuto umido e successivamente trattato per anni con una sostanza stabilizzante prima dell'essiccazione controllata. Un museo a Portsmouth ha riunito il lato sopravvissuto della nave insieme agli oggetti recuperati dai suoi ponti."
     ],
     "tasks": [
-      "Mettete gli eventi in ordine cronologico.",
-      "Confrontate le prove a sostegno delle due prospettive.",
-      "Verificate la vostra ipotesi sulla fonte storica."
+      "Perché l'aria fresca rappresentava un nuovo pericolo per una nave sopravvissuta per secoli sott'acqua?"
     ],
     "dialogue": "Perché l'aria fresca rappresentava un nuovo pericolo per una nave sopravvissuta per secoli sott'acqua?",
     "choices": [
@@ -1237,9 +1222,7 @@
       "La folla continuava a crescere. A tarda sera le guardie hanno aperto il valico senza i consueti controlli. Seguirono altri checkpoint. Le persone incontravano i parenti, camminavano per strade sconosciute e tornavano a casa prima del mattino. La riunificazione formale della Germania avvenne quasi undici mesi dopo, il 3 ottobre 1990."
     ],
     "tasks": [
-      "Mettete gli eventi in ordine cronologico.",
-      "Confrontate le prove a sostegno delle due prospettive.",
-      "Verificate la vostra ipotesi sulla fonte storica."
+      "Come potrebbe lo stesso annuncio produrre due diverse aspettative al posto di blocco?"
     ],
     "dialogue": "Come potrebbe lo stesso annuncio produrre due diverse aspettative al posto di blocco?",
     "choices": [
@@ -1273,9 +1256,7 @@
       "Il 6 aprile Gandhi raccolse il sale dalla riva sfidando la legge. Le persone altrove iniziarono a produrre o raccogliere sale. Seguirono arresti di massa, inclusa la detenzione di Gandhi a maggio. La tassa è sopravvissuta alla marcia, ma un movimento iniziato su una strada potrebbe ora ripetersi lungo una costa."
     ],
     "tasks": [
-      "Mettete gli eventi in ordine cronologico.",
-      "Confrontate le prove a sostegno delle due prospettive.",
-      "Verificate la vostra ipotesi sulla fonte storica."
+      "Perché la scelta del sale ha permesso la partecipazione di persone lontane da Dandi?"
     ],
     "dialogue": "Perché la scelta del sale ha permesso la partecipazione di persone lontane da Dandi?",
     "choices": [
@@ -1309,9 +1290,7 @@
       "Nel 1956 una corte federale si pronunciò contro la segregazione nel caso Browder v. Gayle. La Corte Suprema ha confermato la decisione. Dopo che l'ordine è arrivato a Montgomery a dicembre, gli organizzatori hanno posto fine al boicottaggio. Il 21 dicembre i passeggeri neri sono saliti sugli autobus integrati dopo 381 giorni di protesta."
     ],
     "tasks": [
-      "Mettete gli eventi in ordine cronologico.",
-      "Confrontate le prove a sostegno delle due prospettive.",
-      "Verificate la vostra ipotesi sulla fonte storica."
+      "Cosa sarebbe successo al boicottaggio se i car pooling fossero cessati dopo la prima settimana?"
     ],
     "dialogue": "Cosa sarebbe successo al boicottaggio se i car pooling fossero cessati dopo la prima settimana?",
     "choices": [
@@ -1345,9 +1324,7 @@
       "A settembre il consiglio ha approvato il disegno di legge con 20 voti favorevoli e 18 contrari. Il 19 settembre il governatore l'ha convertito in legge. Le donne si sono affrettate a registrarsi prima delle elezioni di novembre. Per la prima volta le donne in un paese autonomo potrebbero votare alle elezioni parlamentari nazionali. Il diritto di candidarsi al Parlamento arrivò nel 1919."
     ],
     "tasks": [
-      "Mettete gli eventi in ordine cronologico.",
-      "Confrontate le prove a sostegno delle due prospettive.",
-      "Verificate la vostra ipotesi sulla fonte storica."
+      "Perché la registrazione è diventata urgente non appena è cambiata la legge?"
     ],
     "dialogue": "Perché la registrazione è diventata urgente non appena è cambiata la legge?",
     "choices": [
@@ -1381,9 +1358,7 @@
       "Jean-Jacques Dessalines e altri comandanti continuarono la lotta. La malattia indebolì la spedizione francese. Nel novembre 1803 le forze haitiane vinsero la battaglia di Vertières. Il 1° gennaio 1804 fu proclamata a Gonaïves l'indipendenza. Louverture era morto mesi prima in una prigione francese."
     ],
     "tasks": [
-      "Mettete gli eventi in ordine cronologico.",
-      "Confrontate le prove a sostegno delle due prospettive.",
-      "Verificate la vostra ipotesi sulla fonte storica."
+      "Perché un precedente decreto che aboliva la schiavitù non è riuscito a risolvere la questione dell’indipendenza?"
     ],
     "dialogue": "Perché un precedente decreto che aboliva la schiavitù non è riuscito a risolvere la questione dell’indipendenza?",
     "choices": [
@@ -1417,9 +1392,7 @@
       "Il giorno successivo l'assemblea ha eletto Mustafa Kemal come presidente. Organizzò un consiglio esecutivo e diresse la lotta nazionale. Nel gennaio 1921 una nuova costituzione conferiva la sovranità alla nazione. La data del primo incontro è diventata festa nazionale in Turchia."
     ],
     "tasks": [
-      "Mettete gli eventi in ordine cronologico.",
-      "Confrontate le prove a sostegno delle due prospettive.",
-      "Verificate la vostra ipotesi sulla fonte storica."
+      "Perché è stato importante l’arrivo dei deputati da Istanbul insieme alle nuove elezioni?"
     ],
     "dialogue": "Perché è stato importante l’arrivo dei deputati da Istanbul insieme alle nuove elezioni?",
     "choices": [
@@ -1449,13 +1422,11 @@
     "mechanic": "Fermatevi dopo ogni scena. Annotate ciò che sapete e discutete il passo successivo prima di leggere l’esito.",
     "scenes": [
       "Per decenni le leggi sull’apartheid avevano escluso la maggioranza nera dal potere politico nazionale. I negoziati seguirono il rilascio di Nelson Mandela nel 1990. Una costituzione provvisoria creò un quadro per un’elezione alla quale potevano partecipare adulti di tutti i gruppi razziali.",
-      "La violenza ha minacciato la transizione. L'Inkatha Freedom Party ha accettato di partecipare poco prima dell'inizio delle votazioni. Le schede elettorali erano già state stampate, quindi i funzionari hanno aggiunto il partito con adesivi. Alcuni seggi elettorali hanno dovuto affrontare carenze e lunghi ritardi poiché gli elettori sono arrivati ​​in numero tale da testare le nuove disposizioni.",
+      "La violenza ha minacciato la transizione. L'Inkatha Freedom Party ha accettato di partecipare poco prima dell'inizio delle votazioni. Le schede elettorali erano già state stampate, quindi i funzionari hanno aggiunto il partito con adesivi. Alcuni seggi elettorali hanno dovuto affrontare carenze e lunghi ritardi poiché gli elettori sono arrivati in numero tale da testare le nuove disposizioni.",
       "L'African National Congress ha vinto 252 dei 400 seggi dell'Assemblea nazionale. Il 9 maggio l'assemblea elesse presidente Mandela. Il giorno successivo si insediò a Pretoria alla guida di un governo di unità nazionale. Lo scrutinio ordinario era diventato parte di un trasferimento di potere costituzionale."
     ],
     "tasks": [
-      "Mettete gli eventi in ordine cronologico.",
-      "Confrontate le prove a sostegno delle due prospettive.",
-      "Verificate la vostra ipotesi sulla fonte storica."
+      "Perché un piccolo adesivo su una scheda elettorale appartiene alla storia di queste elezioni?"
     ],
     "dialogue": "Perché un piccolo adesivo su una scheda elettorale appartiene alla storia di queste elezioni?",
     "choices": [
@@ -1489,9 +1460,7 @@
       "Il 15 agosto 1914 il piroscafo Ancon fece il transito ufficiale di apertura. Le chiuse sollevavano le navi per circa 26 metri verso il lago e le calavano dall'altra parte. La rotta accorciò i viaggi tra l'Atlantico e il Pacifico. Panama ha assunto il pieno controllo del canale alla fine del 1999."
     ],
     "tasks": [
-      "Mettete gli eventi in ordine cronologico.",
-      "Confrontate le prove a sostegno delle due prospettive.",
-      "Verificate la vostra ipotesi sulla fonte storica."
+      "Perché i progettisti hanno deliberatamente allagato gran parte del percorso?"
     ],
     "dialogue": "Perché i progettisti hanno deliberatamente allagato gran parte del percorso?",
     "choices": [
@@ -1525,9 +1494,7 @@
       "Il 10 maggio le linee si sono incontrate al Promontory Summit. Gli operatori del telegrafo diffondono la notizia della cerimonia in tutto il Paese. Le preziose punte cerimoniali furono rimosse e l'hardware ordinario assicurò la pista. Viaggi che una volta richiedevano mesi potevano durare giorni, anche se i passeggeri dovevano comunque effettuare coincidenze."
     ],
     "tasks": [
-      "Mettete gli eventi in ordine cronologico.",
-      "Confrontate le prove a sostegno delle due prospettive.",
-      "Verificate la vostra ipotesi sulla fonte storica."
+      "Cosa lascerebbe fuori dall’inquadratura una fotografia della cerimonia?"
     ],
     "dialogue": "Cosa lascerebbe fuori dall’inquadratura una fotografia della cerimonia?",
     "choices": [
@@ -1561,9 +1528,7 @@
       "La macchina lasciò il binario e percorse 120 piedi durante il primo volo. I fratelli si sono alternati. Nel quarto volo Wilbur rimase in aria per 59 secondi. Successivamente una raffica ribaltò l'aereo e lo danneggiò oltre l'uso quella stagione. La fotografia è sopravvissuta."
     ],
     "tasks": [
-      "Mettete gli eventi in ordine cronologico.",
-      "Confrontate le prove a sostegno delle due prospettive.",
-      "Verificate la vostra ipotesi sulla fonte storica."
+      "Perché i fratelli fecero altri tre voli dopo che fu scattata la prima fotografia?"
     ],
     "dialogue": "Perché i fratelli fecero altri tre voli dopo che fu scattata la prima fotografia?",
     "choices": [
@@ -1597,9 +1562,7 @@
       "L'annunciatore cominciò a leggere l'ora. Non appena la folla udì la parola tre, il resto si perse nel rumore. Il risultato ufficiale è stato di 3 minuti e 59,4 secondi. Solo 46 giorni dopo John Landy correva più veloce in Finlandia. Il record era durato meno di sette settimane."
     ],
     "tasks": [
-      "Mettete gli eventi in ordine cronologico.",
-      "Confrontate le prove a sostegno delle due prospettive.",
-      "Verificate la vostra ipotesi sulla fonte storica."
+      "Perché due atleti dovrebbero accettare di condurre una gara che non si aspettavano di vincere?"
     ],
     "dialogue": "Perché due atleti dovrebbero accettare di condurre una gara che non si aspettavano di vincere?",
     "choices": [
@@ -1633,9 +1596,7 @@
       "Owens ha vinto i 200 metri il 5 agosto. Quattro giorni dopo ha corso la tappa di apertura della staffetta sprint americana. La squadra ha stabilito un record mondiale. Tornato negli Stati Uniti, dovette ancora affrontare la segregazione razziale, anche se la folla celebrava le sue vittorie."
     ],
     "tasks": [
-      "Mettete gli eventi in ordine cronologico.",
-      "Confrontate le prove a sostegno delle due prospettive.",
-      "Verificate la vostra ipotesi sulla fonte storica."
+      "Cosa può dirci il foglio dei risultati su Berlino e cosa lascia fuori?"
     ],
     "dialogue": "Cosa può dirci il foglio dei risultati su Berlino e cosa lascia fuori?",
     "choices": [
@@ -1669,9 +1630,7 @@
       "Bikila ha terminato in 2 ore, 15 minuti e 16,2 secondi. È diventato il primo campione olimpico etiope. Quattro anni dopo vinse nuovamente la maratona a Tokyo, questa volta con le scarpe, solo poche settimane dopo l'intervento chirurgico per l'appendicite."
     ],
     "tasks": [
-      "Mettete gli eventi in ordine cronologico.",
-      "Confrontate le prove a sostegno delle due prospettive.",
-      "Verificate la vostra ipotesi sulla fonte storica."
+      "Quale conclusione sulle calzature renderebbe più difficile difendere la seconda vittoria?"
     ],
     "dialogue": "Quale conclusione sulle calzature renderebbe più difficile difendere la seconda vittoria?",
     "choices": [
@@ -1705,11 +1664,9 @@
       "Una volta chiarito il significato, il pubblico ha festeggiato il primo dieci perfetto della ginnastica olimpica. Comăneci ha ricevuto altri sei voti perfetti a Montreal. Ha vinto l'oro nella competizione individuale a tutto tondo, sulle parallele asimmetriche e sulla trave di equilibrio."
     ],
     "tasks": [
-      "Mettete gli eventi in ordine cronologico.",
-      "Confrontate le prove a sostegno delle due prospettive.",
-      "Verificate la vostra ipotesi sulla fonte storica."
+      "Come spiegheresti il punteggio a uno spettatore che si è perso la routine?"
     ],
-    "dialogue": "Come spiegheresti il ​​punteggio a uno spettatore che si è perso la routine?",
+    "dialogue": "Come spiegheresti il punteggio a uno spettatore che si è perso la routine?",
     "choices": [
       {
         "action": "Da vicino",
@@ -1741,9 +1698,7 @@
       "Rudolph raggiunse il corridore tedesco e tagliò per primo il traguardo. È diventata la prima donna americana a vincere tre medaglie d'oro nell'atletica leggera in una singola Olimpiade. A Clarksville ha insistito affinché la celebrazione del suo ritorno fosse aperta insieme ai residenti bianchi e neri."
     ],
     "tasks": [
-      "Mettete gli eventi in ordine cronologico.",
-      "Confrontate le prove a sostegno delle due prospettive.",
-      "Verificate la vostra ipotesi sulla fonte storica."
+      "Perché l'ultima gara richiedeva qualcosa che nessuno dei due sprint individuali poteva testare?"
     ],
     "dialogue": "Perché l'ultima gara richiedeva qualcosa che nessuno dei due sprint individuali poteva testare?",
     "choices": [
@@ -1777,9 +1732,7 @@
       "Switzer proseguì per Boston e terminò in circa quattro ore e venti minuti. Successivamente ha condotto una campagna per maggiori opportunità per le donne di correre. Boston ha ammesso ufficialmente le donne nel 1972. Nel 2017 è tornata sul campo indossando nuovamente il 261, cinquant'anni dopo l'incidente."
     ],
     "tasks": [
-      "Mettete gli eventi in ordine cronologico.",
-      "Confrontate le prove a sostegno delle due prospettive.",
-      "Verificate la vostra ipotesi sulla fonte storica."
+      "Perché è importante la differenza tra svolgere un corso e ricevere un numero ufficiale?"
     ],
     "dialogue": "Perché è importante la differenza tra svolgere un corso e ricevere un numero ufficiale?",
     "choices": [
@@ -1813,9 +1766,7 @@
       "Verso la fine dell'ottavo round Ali si è allontanato dalle corde ed ha ottenuto una combinazione veloce. Foreman è caduto e non è riuscito a battere il conteggio. Ali era di nuovo campione dei pesi massimi. La tattica divenne ampiamente nota come corda-a-dope."
     ],
     "tasks": [
-      "Mettete gli eventi in ordine cronologico.",
-      "Confrontate le prove a sostegno delle due prospettive.",
-      "Verificate la vostra ipotesi sulla fonte storica."
+      "Come potrebbe uno spettatore distinguere tra un pugile intrappolato alle corde e uno che sceglie di restare lì?"
     ],
     "dialogue": "Come potrebbe uno spettatore distinguere tra un pugile intrappolato alle corde e uno che sceglie di restare lì?",
     "choices": [
@@ -1849,9 +1800,7 @@
       "Il portiere Jim Craig e i suoi compagni di squadra hanno protetto il vantaggio di 4–3 fino al suono finale. Due giorni dopo gli americani dovevano ancora affrontare la Finlandia. Sono tornati di nuovo in rimonta vincendo 4–2 e assicurandosi la medaglia d'oro. L'Unione Sovietica ha preso l'argento."
     ],
     "tasks": [
-      "Mettete gli eventi in ordine cronologico.",
-      "Confrontate le prove a sostegno delle due prospettive.",
-      "Verificate la vostra ipotesi sulla fonte storica."
+      "Perché chiamare la prima partita la finale olimpica dovrebbe dare un'impressione sbagliata?"
     ],
     "dialogue": "Perché chiamare la prima partita la finale olimpica dovrebbe dare un'impressione sbagliata?",
     "choices": [
@@ -1885,9 +1834,7 @@
       "Nei supplementari Jerzy Dudek ha respinto due volte Andriy Shevchenko da distanza ravvicinata. Ai calci di rigore Dudek para l'ultimo tentativo del Milan, sempre di Shevchenko. Il Liverpool ha vinto i rigori 3–2 e ha vinto la Coppa dei Campioni per la quinta volta."
     ],
     "tasks": [
-      "Mettete gli eventi in ordine cronologico.",
-      "Confrontate le prove a sostegno delle due prospettive.",
-      "Verificate la vostra ipotesi sulla fonte storica."
+      "Perché Alonso ha avuto una seconda possibilità durante la partita mentre Shevchenko non ne ha avuta nessuna dopo l'ultima parata?"
     ],
     "dialogue": "Perché Alonso ha avuto una seconda possibilità durante la partita mentre Shevchenko non ne ha avuta nessuna dopo l'ultima parata?",
     "choices": [
@@ -1903,7 +1850,16 @@
     "source": "https://en.wikipedia.org/wiki/2005_UEFA_Champions_League_final",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Distingui i rigori",
+      "action": "Confronta Alonso e Ševčenko",
+      "discovery": "Alonso poteva ribattere in rete durante la gara. Nella serie finale non è consentito.",
+      "consequences": [
+        "Dopo la parata di Dida il gioco continua.",
+        "L’ultima parata di Dudek chiude la serie."
+      ]
+    }
   },
   {
     "id": "seoul-weightlifting",
@@ -1921,9 +1877,7 @@
       "Süleymanoğlu ha sollevato 152,5 chilogrammi nello strappo e 190 chilogrammi nello slancio. Il suo totale di 342,5 chilogrammi ha portato l'oro olimpico e un record mondiale. Ha continuato a vincere di nuovo a Barcellona e ad Atlanta, conquistando tre titoli olimpici consecutivi."
     ],
     "tasks": [
-      "Mettete gli eventi in ordine cronologico.",
-      "Confrontate le prove a sostegno delle due prospettive.",
-      "Verificate la vostra ipotesi sulla fonte storica."
+      "Perché i numeri sulla classifica raccontano solo una parte della storia di questa medaglia?"
     ],
     "dialogue": "Perché i numeri sulla classifica raccontano solo una parte della storia di questa medaglia?",
     "choices": [
@@ -1965,7 +1919,7 @@
     "choices": [
       {
         "action": "Usa le pinze",
-        "ending": "L'ultima stampa mostra un pilota di salvataggio che taglia il ghiaccio sopra di te. Nessuno dei due orologi si muove. Segni il punto debole sul soffitto e senti il ​​suo trapano cambiare direzione."
+        "ending": "L'ultima stampa mostra un pilota di salvataggio che taglia il ghiaccio sopra di te. Nessuno dei due orologi si muove. Segni il punto debole sul soffitto e senti il suo trapano cambiare direzione."
       },
       {
         "action": "Tieni la stampa",
@@ -2285,35 +2239,44 @@
   },
   {
     "id": "lime-room",
-    "title": "Imbiancare",
+    "title": "Una mano di bianco",
     "category": "horror",
     "genres": [],
     "genre": "Horror",
     "addedAt": "2026-12-24T01:27:00+03:00",
     "minutes": 15,
-    "summary": "Sei venuto a dipingere la cucina prima di vendere la casa di tua nonna. C'è la stessa tabella delle taglie sotto ogni pezzo di carta che stacchi dal muro.",
-    "cast": "Ospite",
+    "summary": "I compratori arrivano domattina. Nella cucina della nonna manca solo il pezzo dietro la porta. Alla prima passata di rullo la carta da parati si stacca e ti ricade sul polso.",
+    "cast": "Erede della casa",
     "scenes": [
-      "Hai trovato il nome di tuo fratello sul primo strato. La data era il giorno in cui l'hai portato al ruscello. Quella sera sei stato l'unico a tornare a casa. Hai tenuto il dente da latte attaccato vicino alla linea nel palmo della mano.",
-      "Nel secondo strato la data era un anno avanti. La linea era anche tre pollici più alta. Hai continuato a staccare le carte. Bisognava salire le scale per leggere l'ultima riga. È stato lanciato ieri.",
-      "L'intonaco dietro si è gonfiato. Un gomito scrutò il muro dall'interno. Tuo fratello ha chiamato da sopra la tua testa, vicino al soffitto. Voleva che misurassi di nuovo la sua altezza."
+      "Accanto alla prima tacca c’è il nome di tuo fratello. Quell’estate reggevi tu il righello. Si era alzato in punta di piedi e vi era venuto da ridere. Conosci la data a memoria. Quel pomeriggio siete andati insieme al torrente. La sera a casa sei tornato solo tu. In fondo alla riga, sotto un pezzo di nastro adesivo ingiallito, c’è un minuscolo dente da latte.",
+      "Ammorbidisci la carta con una spugna imbevuta d’acqua calda. La tacca sotto è tre centimetri più in alto. Stesso giorno, un anno dopo. La nonna faceva cambiare la tappezzeria ogni estate. Per via dell’umidità, diceva mamma. Ora hai diciassette estati ai tuoi piedi. Per leggere l’ultima data devi salire sulla scala. Ieri. Eppure ieri hai lavorato qui tutto il giorno con la porta chiusa a chiave.",
+      "Dall’ultimo piolo appoggi la guancia al muro. Qualcuno dall’altra parte fa lo stesso. Un gomito si muove sotto l’intonaco. «Ho i talloni per terra», dice tuo fratello. «Guarda pure.» Da sotto il battiscopa filtra acqua. Due impronte di piedi bagnati finiscono sulla punta delle tue scarpe. Tiri fuori la matita dalla tasca."
     ],
-    "mechanic": "Lascia un segno sul muro per ogni misurazione.",
+    "mechanic": "Confronta la prima data con l’ultima. Fa’ attenzione a quale lato del muro ti trovi.",
     "tasks": [
-      "Osserva in quale direzione si muovono le linee."
+      "Misura tuo fratello un’ultima volta. Quanti anni avrà quando lo farai entrare?"
     ],
-    "dialogue": "Dove metterai la penna?",
+    "dialogue": "Dove appoggi la matita?",
     "choices": [
       {
-        "action": "Disegna una linea sul soffitto",
-        "ending": "Il soffitto si spaccò in due come carta. Quando tuo fratello si alzò, tutti i piani si alzarono. Guardando dalla strada, l'appartamento adesso era una finestra più alta delle altre. Sei rimasto minuscolo davanti a quella finestra."
+        "action": "Segna il soffitto",
+        "ending": "Il soffitto si strappa a metà. Tuo fratello si raddrizza e solleva i piani superiori. Corri dall’altra parte della strada e conti le finestre. Ce n’è una in più. Dietro il vetro, un bambino in cima a una scala stringe la tua matita."
       },
       {
-        "action": "Attraversa la prima riga",
-        "ending": "L'intonaco gli crollò fino alle ginocchia. In cucina entrò un ragazzo con il grembiule bagnato. Non appena ti hai preso la mano, sul muro è apparsa la scritta di tua madre. Questa volta ha iniziato a misurare la tua altezza."
+        "action": "Ripassa la prima tacca",
+        "ending": "L’intonaco si sgretola all’altezza delle tue ginocchia. Un bambino col grembiule fradicio entra in cucina. Quando gli prendi la mano, sul muro compare la grafia di mamma. Il tuo nome, la data di oggi. Ti posa il righello sulla testa e ti chiede di abbassare i talloni."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Scopri di chi è il dente",
+      "action": "Stacca il nastro col vapore",
+      "discovery": "Sul retro mamma ha scritto il tuo nome. Con la lingua senti un vuoto. Stamattina lì c’era un molare.",
+      "consequences": [
+        "Il bambino lassù sorride. Nella sua bocca luccica il dente che ti manca.",
+        "Il bambino apre la mano. «Ti è caduta al torrente.» È una tua foto da piccolo. Sul retro c’è un avviso di scomparsa."
+      ]
+    }
   },
   {
     "id": "kite-pass",
@@ -2345,7 +2308,16 @@
         "ending": "Il mulattiere trova vecchi appigli dietro l'acqua. Raggiungi il dottore prima che il vento cambi. L'aquilone rimane sopra il passo per un mese, segnando il sentiero nascosto per i viaggiatori."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Recupera l’aquilone",
+      "action": "Sciogli il nodo della coda",
+      "discovery": "Nella toppa è cucito un secondo rocchetto.",
+      "consequences": [
+        "Tuo nipote avvolge il filo. L’aquilone torna scivolando lungo la corda.",
+        "Un mese dopo riavvolgete il filo insieme. La toppa ha l’odore della cascata."
+      ]
+    }
   },
   {
     "id": "water-tax",
@@ -2409,7 +2381,16 @@
         "ending": "Il negozio della gilda ha mantenuto la sua promessa. Gli abitanti del villaggio aprirono un panificio comune con la farina raccolta come punizione. Un anno dopo sei comparso davanti allo stesso trono, questa volta come portavoce della panetteria."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Scopri da dove viene la pietra",
+      "action": "Premi la parte spezzata nella farina",
+      "discovery": "Appare il sigillo del mulino reale.",
+      "consequences": [
+        "Lasci l’ultima pietra al portone del palazzo. All’alba il mugnaio entra nella tua bottega.",
+        "L’ispezione arriva al granaio reale. Il mugnaio porta di persona il primo sacco al forno del villaggio."
+      ]
+    }
   },
   {
     "id": "paired-lamps",
@@ -2434,7 +2415,7 @@
     "choices": [
       {
         "action": "Aspettare le luci",
-        "ending": "Quando il rematore finì di contare, sull'acqua si aprì un sottile sentiero. Hai rotto il timone. Sei entrato nel cancello sei secondi prima delle rocce. Tuo padre è salito sulla barca al porto senza toglierti il ​​timone per la prima volta."
+        "ending": "Quando il rematore finì di contare, sull'acqua si aprì un sottile sentiero. Hai rotto il timone. Sei entrato nel cancello sei secondi prima delle rocce. Tuo padre è salito sulla barca al porto senza toglierti il timone per la prima volta."
       },
       {
         "action": "Cavallo di ferro",
@@ -2446,6 +2427,15 @@
       "question": "Dopo quanti secondi si accendono di nuovo insieme le due luci?",
       "answer": 24,
       "solution": "6 × 4 = 8 × 3"
+    },
+    "sideQuest": {
+      "goal": "Concorda un segnale silenzioso",
+      "action": "Batti due volte sul remo",
+      "discovery": "Due colpi per alzare la pala.",
+      "consequences": [
+        "Alla virata la pala sfiora lo scoglio.",
+        "All’alba il naufrago batte due colpi. Gli porgi il remo."
+      ]
     }
   },
   {
@@ -2510,7 +2500,16 @@
         "ending": "La donna ha detto che era il membro scomparso del team di assistenza. Hai trasmesso la conversazione radiofonica a tutte le stazioni. La cabina si fermò in tempo. Nella borsa rossa è stato trovato un rapporto sulla porta difettosa, scritto tre settimane fa."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Identifica la proprietaria della borsa rossa",
+      "action": "Ingrandisci l’etichetta",
+      "discovery": "Al posto del nome c’è una matricola.",
+      "consequences": [
+        "L’ispettore la ritrova su una riga cancellata dei turni.",
+        "Lei detta il numero via radio. Alleghi la registrazione al rapporto."
+      ]
+    }
   },
   {
     "id": "choir-stalls",
@@ -3362,7 +3361,16 @@
         "ending": "Ogni membro firma una nuova domanda davanti al consiglio direttivo. Lo sviluppatore obietta che non è possibile partecipare due volte. Il presidente registra la sua ammissione e conta tutti e tre i voti. Il vecchio vaso diventa l'urna elettorale."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Rintraccia la proprietaria del vaso",
+      "action": "Solleva il feltro",
+      "discovery": "Sotto c’è il nome della prima campionessa del circolo.",
+      "consequences": [
+        "Sua figlia dona il formulario originale.",
+        "Dopo il voto la coppa torna in palio a suo nome."
+      ]
+    }
   },
   {
     "id": "yellow-bus",
@@ -3520,7 +3528,7 @@
     "choices": [
       {
         "action": "Scherma la bobina",
-        "ending": "Una mano entra nella cornice e solleva la chiesa. Il villaggio era un modello costruito per un memoriale dell'alluvione. La medaglia premiava l'accuratezza della ricostruzione. Inviti il ​​venditore a presentare il film."
+        "ending": "Una mano entra nella cornice e solleva la chiesa. Il villaggio era un modello costruito per un memoriale dell'alluvione. La medaglia premiava l'accuratezza della ricostruzione. Inviti il venditore a presentare il film."
       },
       {
         "action": "Intervista alla troupe della TV via cavo",
@@ -3604,7 +3612,7 @@
     "summary": "Tu sarai l'interprete durante l'incontro finale tra il drago e la città. La stessa parola significa sia tassa che dono in due lingue.",
     "cast": "Traduttore di draghi",
     "scenes": [
-      "Ogni anno la città inviava dieci sacchi di grano alla grotta. Quest'anno sono arrivati ​​solo due sacchi a causa della siccità. Quando il drago li vide, cominciò a recitare un'antica poesia di cortesia.",
+      "Ogni anno la città inviava dieci sacchi di grano alla grotta. Quest'anno sono arrivati solo due sacchi a causa della siccità. Quando il drago li vide, cominciò a recitare un'antica poesia di cortesia.",
       "Il sindaco pensava che la poesia fosse una minaccia. Fece segno ai suoi soldati. Hai sentito il nome del tuo insegnante nell'ultimo verso. La poesia era un giuramento di ricambiare il dono fatto con un dono più grande.",
       "Il drago aprì la porta della caverna. Dentro c'era del grano vecchio di dieci anni. Il Presidente vi ha consegnato il testo del primo accordo. C'era la firma di tuo padre sotto la parola tassa."
     ],
@@ -4214,7 +4222,16 @@
         "ending": "Un ragazzo arriva in canoa per raccogliere i frutti maturi. Ti porta nella sua scuola, dove ogni classe si prende cura di un frutteto galleggiante. Il tuo rilievo diventa la prima mappa di un villaggio che si muove con il vento."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Ritrova il nome della mela",
+      "action": "Raschia il muschio sotto il numero",
+      "discovery": "Sull’ottone è inciso «Guancia di rosa». Riconosci la G della nonna.",
+      "consequences": [
+        "Il giardiniere ti affida la prima etichetta. Ci vogliono tre tentativi per imitare quella G.",
+        "Il bambino segna in rosso l’unico albero con un nome sulla mappa. Il giorno dopo andate a chiedere i nomi degli altri."
+      ]
+    }
   },
   {
     "id": "bread-route",
@@ -4224,29 +4241,38 @@
     "genre": "Strategia",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Una cooperativa di panificazione ha un furgone, tre forni e un contratto che non può permettersi di perdere.",
-    "cast": "Responsabile della spedizione",
+    "summary": "Trecento panini, due forni, un furgone. L’impastatrice si ferma un’ora e cinquanta prima della partenza del pullman.",
+    "cast": "Fornaio",
     "scenes": [
-      "La scuola ha bisogno di trecento rotoli prima delle otto. Il panificio della collina li può cuocere tutti, ma il furgone impiega cinquanta minuti per raggiungere la scuola. Un forno più piccolo dall'altra parte della strada rispetto alla scuola resta vuoto fino alle sette.",
-      "Un mixer rotto ritarda la prima infornata fino alle sette e mezza. L'autista si offre di portare subito la pasta cruda. Il negozio di fronte alla scuola può cuocere solo la metà dell'ordine nel tempo rimanente.",
-      "Il preside chiama. Metà dei bambini partiranno per un'escursione alle otto. Gli altri mangiano alle nove. Una consegna in ritardo costa una settimana di carburante, a meno che entrambe le parti non firmino un programma rivisto."
+      "Sono le sei e dieci. Sul banco c’è l’ordine della scuola. Trecento panini per le otto. Nel tuo forno in collina ci stanno tutti, ma per arrivare a scuola servono cinquanta minuti. Il forno di fronte alla scuola è libero fino alle sette. Ieri sera la proprietaria ti ha detto dove lascia la chiave. Nella cassetta del latte.",
+      "L’impastatrice ha un sussulto e si blocca. Anche cambiando la cinghia la prima infornata sarà pronta solo alle sette e mezza. L’autista si affaccia. «Perché aspettare? Porto giù l’impasto adesso.» Telefoni alla fornaia. Per le otto può sfornare centocinquanta panini. Non uno di più.",
+      "Quando chiama il preside senti le voci dei bambini. Metà parte per il museo alle otto. Gli altri possono mangiare alle nove. Senza entrambe le firme sul nuovo orario la penale vale una settimana di carburante. Il preside ha la penna in mano. L’autista ha la mano sul clacson."
     ],
-    "mechanic": "Disegna due programmi di consegna con scadenze separate.",
+    "mechanic": "Calcola cinquanta minuti di viaggio. Anche il pullman passa davanti al tuo forno.",
     "tasks": [
-      "Prenota un viaggio di ritorno per i vassoi vuoti."
+      "Servi il primo gruppo entro le otto e gli altri entro le nove. Fai firmare il nuovo orario."
     ],
-    "dialogue": "Quale promessa rinegozierai?",
+    "dialogue": "Quale piano farai firmare?",
     "choices": [
       {
-        "action": "Dividi l'ordine",
-        "ending": "Il forno vicino dà da mangiare agli alunni in viaggio. Il furgone torna in collina per il secondo lotto e alle nove arriva a scuola. Le due panetterie decidono di spartirsi il contratto e il suo modesto profitto."
+        "action": "Dividi l’ordine",
+        "ending": "Il preside firma per due consegne. Metà dell’impasto scende a valle. Mentre il primo gruppo riceve i panini caldi, il furgone risale per la seconda infornata. Alle nove arriva l’ultima cesta. I due forni si dividono l’incasso e l’ordine del mese prossimo."
       },
       {
-        "action": "Sposta la colazione sulla collina",
-        "ending": "L'autobus per le escursioni si ferma davanti al panificio della collina. I bambini osservano l'uscita dei primi panini dal forno. Il furgone arriva puntuale alla scuola, ma l'autista passa il pomeriggio a raccogliere i vassoi del museo."
+        "action": "Servi la colazione in collina",
+        "ending": "Il preside cambia l’indirizzo di consegna. Il pullman si ferma al forno. I bambini applaudono quando esce la prima teglia. Il furgone raggiunge la scuola in orario. Nel pomeriggio l’autista va al museo a recuperare le teglie rimaste sul pullman."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Rintraccia le teglie scomparse",
+      "action": "Gira la vecchia bolla di consegna",
+      "discovery": "Sul retro c’è il timbro del museo. A mezzogiorno il custode porta le casse vuote a scuola.",
+      "consequences": [
+        "Al ritorno ritira le teglie. Con il primo guadagno comune i fornai le fanno numerare.",
+        "Quando l’autista arriva al museo, le teglie sono già partite. Per una volta ha tempo di vedere la mostra."
+      ]
+    }
   },
   {
     "id": "hemline",
@@ -4278,7 +4304,16 @@
         "ending": "Portano le uniformi nelle borse della spesa e nelle scatole di biscotti. A mezzanotte il negozio vuoto è pieno di gente che legge tra loro. L'ultima persona che esce prende la scopa e spazza il pavimento."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Trova il primo allievo del sarto",
+      "action": "Togli la stoffa dal manico della scopa",
+      "discovery": "Nel legno è inciso il nome del cliente con mano incerta. Tuo padre ha finito l’ultima lettera.",
+      "consequences": [
+        "Stavolta il nonno lascia l’ultima lettera al nipote.",
+        "Quando l’uomo afferra la scopa, cala il silenzio. In piedi dà la sua prima lezione di lettura."
+      ]
+    }
   },
   {
     "id": "singing-chalk",

@@ -118,19 +118,29 @@ export function Theme({ lang }: { lang: Lang }) {
   );
 }
 
+import { useRouter, usePathname } from "next/navigation";
 import { Search } from "lucide-react";
 export function TopSearch({ lang }: { lang: Lang }) {
+  const router = useRouter();
+  const pathname = usePathname();
   const field = useRef<HTMLInputElement>(null);
   useEffect(() => {
     if (field.current)
       field.current.value = new URLSearchParams(location.search).get("q") || "";
-  }, []);
+  }, [pathname]);
   return (
     <form
       role="search"
       className="top-search"
       action={url(lang, "search")}
       method="get"
+      onSubmit={(event) => {
+        event.preventDefault();
+        const q = field.current?.value.trim() || "";
+        const target =
+          url(lang, "search") + (q ? "?" + new URLSearchParams({ q }) : "");
+        router.push(target);
+      }}
     >
       <input
         name="q"

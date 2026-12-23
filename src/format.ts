@@ -1,3 +1,4 @@
+import { fragment, sequence } from "./sequence.ts";
 import { words, path, origin, type Lang } from "./languages.ts";
 import type { Story } from "./story.ts";
 const fold = (s: string) =>
@@ -27,6 +28,10 @@ export function search(stories: Story[], q = "", lang: Lang = "tr") {
         s.puzzle?.question,
         ...(s.scenes ?? []),
         ...s.tasks,
+        s.sideQuest?.goal,
+        s.sideQuest?.action,
+        s.sideQuest?.discovery,
+        ...(s.sideQuest?.consequences ?? []),
         ...s.choices.flatMap((c) => [c.action, c.ending]),
       ].join(" "),
     );
@@ -45,9 +50,16 @@ export function markdown(s: Story, lang: Lang = "tr") {
       s.cast,
       "## " + t.rules,
       s.mechanic,
-      "## " + t.tasks,
+      "## " + t.mainQuest,
       ...s.tasks.map((task, i) => i + 1 + ". " + task),
-      s.dialogue,
+      s.tasks.includes(s.dialogue) ? null : s.dialogue,
+      "## " + (s.sideQuest ? t.sideQuest : t.sequence),
+      ...(s.sideQuest
+        ? [s.sideQuest.goal, s.sideQuest.action, s.sideQuest.discovery]
+        : [
+            t.instructions,
+            ...sequence(s.id).map((i) => fragment(s.scenes[i])),
+          ]),
       ...(s.puzzle
         ? [
             t.categories.puzzles,
@@ -61,7 +73,16 @@ export function markdown(s: Story, lang: Lang = "tr") {
           ]
         : []),
       "## " + (s.source ? t.history : t.choose),
-      ...s.choices.map((c) => "### " + c.action + "\n\n" + c.ending),
+      ...s.choices.map(
+        (c, i) =>
+          "### " +
+          c.action +
+          "\n\n" +
+          c.ending +
+          (s.sideQuest
+            ? "\n\n" + t.sideQuest + " · " + s.sideQuest.consequences[i]
+            : ""),
+      ),
       s.source,
       s.license,
       origin + path(lang, s.id),

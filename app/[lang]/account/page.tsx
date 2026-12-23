@@ -1,4 +1,3 @@
-import { Header } from "../../SiteHeader";
 import { words, type Lang } from "../../../src/languages";
 import Account from "../../hesap/Account";
 import labels from "../../hesap/labels.json";
@@ -13,7 +12,6 @@ export default async function Page({ params }: Props) {
   const { lang } = await params;
   return (
     <>
-      <Header lang={lang} route="account" />
       <main id="icerik" className="container page-content">
         <h1>{words[lang].account}</h1>
         <p className="page-intro">{labels[lang].intro}</p>
