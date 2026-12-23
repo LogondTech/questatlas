@@ -1,0 +1,80 @@
+[
+  {
+    "id": "yanki",
+    "title": "Yankı İstasyonu",
+    "genre": "Bilim kurgu",
+    "minutes": 35,
+    "summary": "Ay yörüngesinde terk edilmiş bir istasyondan yardım çağrısı geliyor. Kayıttaki ses sana ait ve tarih yarını gösteriyor.",
+    "cast": "Pilot Ada ve yalnızca geçmiş zamanla konuşan uçuş bilgisayarı NAR.",
+    "mechanic": "Her kayıt dinlendiğinde saat üç dakika ilerler. On ikinci dakikada istasyon gölgeye girer ve son seçeneğin kilitlenir.",
+    "tasks": [
+      "Kenetlen ve hava kilidinin saatini Dünya saatiyle eşleştir.",
+      "Üç kanaldaki parazitleri üst üste getirerek çağrının koordinatlarını bul.",
+      "Koordinatların kendi kokpitini gösterdiğini NAR ile doğrula. Gölgeye girmeden karar ver."
+    ],
+    "dialogue": "NAR — Seni kurtarmıştım. Ada — Sonra ne oldu? NAR — Beni buraya bıraktın.",
+    "choices": [
+      {
+        "action": "Çağrıyı tekrarla",
+        "ending": "Dünkü Ada rotasını değiştirir. Sen kurtulursun ama NAR yeniden beklemeye başlar."
+      },
+      {
+        "action": "Gölgeyi bekle",
+        "ending": "Verici susar. NAR yedek güçle ilk kez gelecek zamanda konuşur. İkiniz de bir sonraki gemiye kadar uyuyacaksınız."
+      }
+    ],
+    "license": "Özel demo · Yerel prototip ve AI ile inceleme. Yayın ve ticari kullanım için izin gerekir."
+  },
+  {
+    "id": "fener",
+    "title": "Sis Nöbeti",
+    "genre": "Korku",
+    "minutes": 25,
+    "summary": "Her ışık dönüşünde kayalıklara bir adım daha yaklaşan bir gemi var. Liman defterine göre tam kırk yıl önce batmış.",
+    "cast": "Fener bekçisi Ekin ve telsizdeki çocuk Cem.",
+    "mechanic": "Kolu çevirerek ışığı yönlendir. Karanlıkta ayak sesleri yaklaşır, ışıkta gemi hareket eder.",
+    "tasks": [
+      "Merceği temizle ve güvertedeki numarayı oku.",
+      "Seyir defterinde numarayı bul. Mürettebat listesinde Cem’in adını işaretle.",
+      "Merceği kıyıdaki çana ya da açık denize sabitle."
+    ],
+    "dialogue": "Cem — Annem beni iskelede bekliyor mu? Ekin — İskele yıllar önce söküldü.",
+    "choices": [
+      {
+        "action": "Çanı aydınlat",
+        "ending": "Çan kırk kez çalar. Islak ayak izleri bekçi evinde biter. Sabah defterde senin adın vardır."
+      },
+      {
+        "action": "Denize çevir",
+        "ending": "Gemi sisin içinde çözülür. Kıyıda sabaha kadar tek bir çocuk şarkısı duyulur."
+      }
+    ],
+    "license": "Özel demo · Yerel prototip ve AI ile inceleme. Yayın ve ticari kullanım için izin gerekir."
+  },
+  {
+    "id": "bahce",
+    "title": "Kum Saati Bahçesi",
+    "genre": "Bulmaca",
+    "minutes": 40,
+    "summary": "Çölde son vahaya su taşıyorsun. Burada her çiçek açtığında başka bir bitki bir mevsim yaşlanıyor.",
+    "cast": "Çırak Lale ve kökleriyle konuşan yaşlı nar ağacı.",
+    "mechanic": "İki saksı arasında mevsim aktar. Kıştan sonra bitki kurur. Her hamleyi geri alabilirsin.",
+    "tasks": [
+      "Yazdaki naneden ilkbahardaki güle bir mevsim vererek ilk kapıyı aç.",
+      "Gülün gölgesindeki kanalı temizle ve suyu köklere taşı.",
+      "Son damlayı nar ağacı ile tohum yatağı arasında paylaştırmadan birini seç."
+    ],
+    "dialogue": "Nar — Ben senin yaşındayken bu kumların altında bir nehir vardı.",
+    "choices": [
+      {
+        "action": "Narı sula",
+        "ending": "Kökler eski yatağı yarar. Köy suya kavuşur ama bahçe tek ağaçla kalır."
+      },
+      {
+        "action": "Tohumları sula",
+        "ending": "Kervan fideleri komşu köylere götürür. Bir yıl sonra çölde yeşil bir yol belirir."
+      }
+    ],
+    "license": "Özel demo · Yerel prototip ve AI ile inceleme. Yayın ve ticari kullanım için izin gerekir."
+  }
+]
