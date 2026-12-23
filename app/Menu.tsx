@@ -7,6 +7,15 @@ export function Menu({ lang, route }: { lang: Lang; route: string }) {
   const menu = useRef<HTMLDetailsElement>(null);
   useEffect(() => {
     const el = menu.current!;
+    const header = el.closest("header")!;
+    const measure = () =>
+      document.documentElement.style.setProperty(
+        "--header",
+        header.offsetHeight + "px",
+      );
+    const observer = new ResizeObserver(measure);
+    observer.observe(header);
+    measure();
     const outside = (event: Event) => {
       if (!el.contains(event.target as Node)) el.open = false;
     };
@@ -20,6 +29,7 @@ export function Menu({ lang, route }: { lang: Lang; route: string }) {
     document.addEventListener("focusin", outside);
     document.addEventListener("keydown", key);
     return () => {
+      observer.disconnect();
       document.removeEventListener("pointerdown", outside);
       document.removeEventListener("focusin", outside);
       document.removeEventListener("keydown", key);

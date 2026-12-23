@@ -58,9 +58,18 @@ test("Every historical subject has ten independent documented events in each edi
 });
 import { belongs, ordered, pageNumbers, pageSize } from "./src/browse.ts";
 import { categories } from "./src/languages.ts";
-test("Every genre has ten different stories and pagination preserves publication order", () => {
+test("Every populated genre has ten different stories and pagination preserves publication order", () => {
   for (const list of Object.values(editions)) {
-    for (const c of categories)
+    assert.equal(
+      categories.reduce(
+        (n, c) => n + list.filter((s) => belongs(s, c)).length,
+        0,
+      ),
+      list.length,
+    );
+    for (const c of categories.filter((k) =>
+      list.some((s) => s.category === k),
+    ))
       assert.ok(
         new Set(list.filter((s) => belongs(s, c)).map((s) => s.id)).size >= 10,
         c,

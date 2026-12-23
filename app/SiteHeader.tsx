@@ -4,12 +4,14 @@ import { Menu, Skip } from "./Menu";
 import "@fontsource-variable/inter";
 import "@fontsource-variable/manrope";
 import "./site.css";
-import "./atlas.css";
+
 function Brand({ lang }: { lang: Lang }) {
   return (
     <a href={url(lang)} dir="ltr" className="brand">
       <Compass size={29} />
-      QuestAtlas
+      <span>
+        Quest<b>Atlas</b>
+      </span>
     </a>
   );
 }
@@ -76,7 +78,7 @@ export function Header({ lang, route = "" }: { lang: Lang; route?: string }) {
             <a
               key={key}
               href={url(lang, key)}
-              aria-current={route === key ? "page" : undefined}
+              aria-current={route.split("/")[0] === key ? "page" : undefined}
             >
               {label}
             </a>

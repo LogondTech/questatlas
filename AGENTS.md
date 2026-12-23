@@ -27,3 +27,4 @@ Kullanıcı gizli `LogondTech/questatlas` deposundaki `main` dalının Cloudflar
 - Her tarihsel konuda en az on kaynaklı olay, her türde en az on ayrı öykü, yedi dilde aynı kaynak ve tarih, ayrı kurgu etiketi, görsel lisansları ve özgün anlatım koşullarını koru. Kaynak metni ile çevirileri editoryal açıdan karşılaştır.
 - Gizlilik metinlerini veri akışı ve çerez süreleriyle eşleştir. Depo görünürlüğünü kullanıcı yönetiyor.
 - Öykülerde eklenme zamanı ile olay yılını ayrı tut. Eklenme zamanına göre sıralamayı, filtreli sayfa bağlantılarını ve mobilde iki sütunlu katalog düzenini denetle. Zekâ oyunlarında çözümü ve Arapça rakam girişini test et.
+- Her hikâye yalnızca kendi ana kategorisinde sayılır. Boş türlerin hedefe ulaşmadığını ayrıca raporla.

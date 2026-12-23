@@ -1,7 +1,7 @@
 import type { Story } from "./story.ts";
 export const pageSize = 20;
 export function belongs(s: Story, category?: string | null) {
-  return !category || s.category === category || s.genres.includes(category);
+  return !category || s.category === category;
 }
 export function ordered(list: Story[], oldest = false) {
   return list.toSorted(

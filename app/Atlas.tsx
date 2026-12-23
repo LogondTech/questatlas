@@ -1,5 +1,24 @@
 import Puzzle from "./Puzzle";
-import { ArrowLeft } from "lucide-react";
+import {
+  ArrowLeft,
+  ArrowUpRight,
+  LayoutGrid,
+  Ghost,
+  Mountain,
+  Rocket,
+  Dices,
+  Brain,
+  Search,
+  Activity,
+  Compass,
+  ChessKnight,
+  Feather,
+  Orbit,
+  LifeBuoy,
+  Amphora,
+  Landmark,
+  Trophy,
+} from "lucide-react";
 import { belongs, ordered } from "../src/browse";
 import Policy from "./Policy";
 import type { Metadata } from "next";
@@ -66,7 +85,9 @@ export function seo(lang: Lang, route = ""): Metadata {
   const images = [
     origin +
       storyCover(
-        s?.id ?? ordered(editions[lang]).find((s) => belongs(s, cat))!.id,
+        s?.id ??
+          ordered(editions[lang]).find((s) => belongs(s, cat))?.id ??
+          "apollo-11",
       ),
   ];
   return {
@@ -84,6 +105,27 @@ export function seo(lang: Lang, route = ""): Metadata {
     twitter: { card: "summary_large_image", title, description, images },
   };
 }
+const genreIcons = {
+  horror: Ghost,
+  adventure: Mountain,
+  "science-fiction": Rocket,
+  rpg: Dices,
+  puzzles: Brain,
+  mystery: Search,
+  thriller: Activity,
+  exploration: Compass,
+  strategy: ChessKnight,
+  fiction: Feather,
+  space: Orbit,
+  survival: LifeBuoy,
+  archaeology: Amphora,
+  history: Landmark,
+  sports: Trophy,
+};
+function GenreIcon({ category }: { category: Category }) {
+  const Icon = genreIcons[category];
+  return <Icon size={17} strokeWidth={1.7} />;
+}
 function Topics({ lang, current }: { lang: Lang; current?: string }) {
   const t = words[lang];
   return (
@@ -92,6 +134,7 @@ function Topics({ lang, current }: { lang: Lang; current?: string }) {
         href={url(lang, "catalog")}
         aria-current={!current ? "page" : undefined}
       >
+        <LayoutGrid size={17} />
         {t.all}
         <small>{editions[lang].length}</small>
       </a>
@@ -104,6 +147,7 @@ function Topics({ lang, current }: { lang: Lang; current?: string }) {
             href={url(lang, "categories/" + c)}
             aria-current={current === c ? "page" : undefined}
           >
+            <GenreIcon category={c} />
             {t.categories[c]}
             <small>
               {editions[lang]
@@ -154,15 +198,50 @@ export function Directory({ lang, route }: { lang: Lang; route: string }) {
       </>
     );
   }
-  const sections = route === "sitemap" || route === "categories";
+  if (route === "categories")
+    return (
+      <>
+        <Header lang={lang} route={route} />
+        <main id="main" className="container directory">
+          <header className="directory-head">
+            <h1>{t.topics}</h1>
+            <a href={url(lang, "catalog")}>
+              {t.catalog} <ArrowUpRight size={17} />
+            </a>
+          </header>
+          {[categories.slice(0, 10), categories.slice(10)].map((group, i) => (
+            <section key={i}>
+              <h2>{i ? t.subjects : t.modes}</h2>
+              <div className="tiles">
+                {group.map((c) => (
+                  <a key={c} href={url(lang, "categories/" + c)}>
+                    <img
+                      src={"/genres/" + c + ".svg"}
+                      width="480"
+                      height="300"
+                      alt=""
+                    />
+                    <div>
+                      <h3>{t.categories[c]}</h3>
+                      <small>
+                        {stories
+                          .filter((s) => belongs(s, c))
+                          .length.toLocaleString(lang)}{" "}
+                        {t.total}
+                      </small>
+                    </div>
+                  </a>
+                ))}
+              </div>
+            </section>
+          ))}
+        </main>
+      </>
+    );
   return (
     <>
       <Header lang={lang} route={route} />
       <main id="main" className="container page-content">
-        <div className="eyebrow">
-          <span />
-          QuestAtlas · {stories.length.toLocaleString(lang)} {t.total}
-        </div>
         <h1>{heading(lang, route)}</h1>
         {route === "privacy" || route === "cookies" ? (
           <Policy lang={lang} cookies={route === "cookies"} />
@@ -209,7 +288,7 @@ export function Directory({ lang, route }: { lang: Lang; route: string }) {
           <>
             <p className="page-intro">{t.intro}</p>
 
-            {sections ? (
+            {route === "sitemap" ? (
               <>
                 {route === "sitemap" && (
                   <nav className="map-nav">
@@ -224,19 +303,9 @@ export function Directory({ lang, route }: { lang: Lang; route: string }) {
                   </nav>
                 )}
                 <div className="index-grid">
-                  {categories.map((c, i) => (
+                  {categories.map((c) => (
                     <section key={c}>
                       <a href={url(lang, "categories/" + c)}>
-                        <img
-                          src={storyCover(
-                            stories.filter((s) => belongs(s, c))[
-                              i % stories.filter((s) => belongs(s, c)).length
-                            ].id,
-                          )}
-                          width="480"
-                          height="220"
-                          alt=""
-                        />
                         <h2>{t.categories[c]} ↗</h2>
                       </a>
                       {stories
@@ -336,7 +405,7 @@ export function Reader({ lang, id }: { lang: Lang; id: string }) {
             <div className="detail-copy">
               <section className="prose" itemProp="articleBody">
                 {!s.source && (
-                  <p>
+                  <p className="role">
                     <strong>
                       {t.cast} · {s.cast}
                     </strong>

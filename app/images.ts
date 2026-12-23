@@ -1,6 +1,9 @@
+import covers from "../src/genre-covers.json";
 import images from "../src/photos.json";
 export const photo = (id: string) => images[id as keyof typeof images];
 export function storyCover(id: string) {
+  if (Object.hasOwn(covers, id))
+    return "/genres/" + covers[id as keyof typeof covers] + ".svg";
   if (photo(id)) return photo(id).src;
   if (
     [
