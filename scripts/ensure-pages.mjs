@@ -1,4 +1,10 @@
-// One-time setup. Cloudflare builds future pushes without a CI runner.
+import { execFileSync } from "node:child_process";
+import { verifyProduction } from "./production.mjs";
+
+const verifyOnly = process.argv[2] === "--verify";
+if (process.argv.length > 2 && (!verifyOnly || process.argv.length !== 3)) {
+  throw new Error("Usage: node scripts/ensure-pages.mjs [--verify]");
+}
 const account = process.env.CLOUDFLARE_ACCOUNT_ID?.trim();
 const token = process.env.CLOUDFLARE_API_TOKEN?.trim();
 if (!account || !/^[a-f0-9]{32}$/i.test(account) || !token) {
@@ -48,7 +54,9 @@ async function projectRequest(create = false) {
   return payload.result;
 }
 
-const project = (await projectRequest()) ?? (await projectRequest(true));
+let project = await projectRequest();
+if (!project && verifyOnly) throw new Error("Pages project not found.");
+project ??= await projectRequest(true);
 if (project.name !== name || project.subdomain !== host) {
   throw new Error("Cloudflare assigned a different pages.dev address. Check the project in Pages.");
 }
@@ -65,3 +73,11 @@ if (project.production_branch !== "main" ||
   throw new Error("Check the production branch, automatic deployment and build settings on Pages.");
 }
 console.log("Confirmed Cloudflare Pages Git integration for LogondTech/questatlas main.");
+
+if (verifyOnly) {
+  const expected = execFileSync("git", ["rev-parse", "--verify", "refs/remotes/origin/main"], {
+    encoding: "utf8",
+  }).trim();
+  verifyProduction(project, expected);
+  console.log("Production matches origin/main at " + expected);
+}

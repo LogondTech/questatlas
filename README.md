@@ -53,6 +53,8 @@ search_scenarios aracına q gönderin. Dönen id ile get_scenario çağırın.
 
 Alternatif olarak bağlantı yetkisi verildikten sonra ilk kurulumu `node scripts/ensure-pages.mjs` ile yapabilirsiniz. Çalıştırma ortamına `CLOUDFLARE_ACCOUNT_ID` ve **Account → Cloudflare Pages → Edit** izinli `CLOUDFLARE_API_TOKEN` değerlerini güvenli biçimde tanımlayın. Komut GitHub kaynaklı bir Pages projesi oluşturur veya mevcut projenin yapılandırmasını doğrular. Her yayın Cloudflare tarafında `main` dalından derlenir. `QUESTATLAS_BASE_URL=https://questatlas.pages.dev npm run smoke` komutu canlı sayfaları ve API'yi kontrol eder.
 
+Kurulumdan sonra Git erişimi ve Cloudflare Pages okuma yetkisi olan bir ortamda aynı iki değişkenle `npm run verify:pages` çalıştırın. Komut `origin/main` bilgisini yeniler, Git bağlantısını denetler ve üretimdeki başarılı dağıtımın tam commit kimliğini karşılaştırır. Eşleşirse canlı sayfaları ve API’yi sınar. Pages projesi oluşturmaz ve ayarları değiştirmez. Yeni bir gönderimin otomatik yayımlandığını doğrulamak için dağıtım tamamlandığında komutu tekrar çalıştırın.
+
 D1 olmadan da çalışır. D1 kullanmak için Cloudflare hesabında veritabanı oluşturduktan sonra wrangler.jsonc içine gerçek kimlikle şu alanı ekleyin. Önizleme ve üretim verilerini ayrı tutun.
 
 ```json

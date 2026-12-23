@@ -9,12 +9,13 @@
     "cloudflare": "wrangler pages dev out --ip 127.0.0.1 --port 3000",
     "db:local": "node scripts/seed.ts && wrangler d1 migrations apply DB --local -c wrangler.local.jsonc && wrangler d1 execute DB --local -c wrangler.local.jsonc --file=dist/seed.sql",
     "preview:d1": "npm run db:local && wrangler pages dev out --d1 DB=00000000-0000-0000-0000-000000000001 --ip 127.0.0.1 --port 8789",
-    "test": "node --test app.test.js account.test.js",
+    "test": "node --test app.test.js account.test.js production.test.js",
     "typecheck": "tsc --noEmit",
     "check": "npm test && npm run build && npm run typecheck && wrangler pages functions build --outdir=dist/functions",
     "mcp": "node mcp.js",
     "deploy": "npm run check && wrangler pages deploy out --project-name questatlas",
     "smoke": "node scripts/smoke.mjs",
+    "verify:pages": "git fetch origin main:refs/remotes/origin/main && node scripts/ensure-pages.mjs --verify && node scripts/smoke.mjs --production",
     "package:pages": "npm run check && node scripts/stage-pages.mjs"
   },
   "dependencies": {

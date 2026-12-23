@@ -1,7 +1,9 @@
 import assert from "node:assert/strict";
 import { stories } from "../src/catalog.ts";
 
-const origin = process.env.QUESTATLAS_BASE_URL ?? "http://127.0.0.1:8789";
+const origin = process.argv.includes("--production")
+  ? "https://questatlas.pages.dev"
+  : process.env.QUESTATLAS_BASE_URL ?? "http://127.0.0.1:8789";
 const request = (path) => fetch(new URL(path, origin));
 const catalog = "/api/scenarios";
 
