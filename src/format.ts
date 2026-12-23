@@ -8,25 +8,29 @@ const fold = (s: string) =>
     .replaceAll("ı", "i")
     .replaceAll("ß", "ss")
     .replaceAll("’", "'");
-export function search(stories: Story[], q = "") {
-  const words = fold(q).trim().split(/\s+/).filter(Boolean);
-  if (!words.length) return stories;
+export function search(stories: Story[], q = "", lang: Lang = "tr") {
+  const tokens = fold(q).trim().split(/\s+/).filter(Boolean);
+  if (!tokens.length) return stories;
   return stories.filter((s) => {
     const text = fold(
       [
         s.id,
         s.title,
         s.genre,
+        ...(s.genres ?? []).map(
+          (k) => words[lang].categories[k as keyof typeof words.tr.categories],
+        ),
         s.summary,
         s.cast,
         s.mechanic,
         s.dialogue,
+        s.puzzle?.question,
         ...(s.scenes ?? []),
         ...s.tasks,
         ...s.choices.flatMap((c) => [c.action, c.ending]),
       ].join(" "),
     );
-    return words.every((word) => text.includes(word));
+    return tokens.every((word) => text.includes(word));
   });
 }
 export function markdown(s: Story, lang: Lang = "tr") {
@@ -44,6 +48,18 @@ export function markdown(s: Story, lang: Lang = "tr") {
       "## " + t.tasks,
       ...s.tasks.map((task, i) => i + 1 + ". " + task),
       s.dialogue,
+      ...(s.puzzle
+        ? [
+            t.categories.puzzles,
+            s.puzzle.question,
+            t.solution +
+              " · " +
+              s.puzzle.solution +
+              " (" +
+              s.puzzle.answer +
+              ")",
+          ]
+        : []),
       "## " + (s.source ? t.history : t.choose),
       ...s.choices.map((c) => "### " + c.action + "\n\n" + c.ending),
       s.source,

@@ -1,5 +1,8 @@
 export interface Story {
   id: string;
+  puzzle?: { question: string; answer: number; solution: string };
+  addedAt: string;
+  genres: string[];
   category: string;
   year?: number;
   title: string;

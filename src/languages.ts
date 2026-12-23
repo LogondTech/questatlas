@@ -1,3 +1,4 @@
+import { pageNumbers, catalogRoute } from "./browse.ts";
 import ui from "./locale-data.cjs";
 export type Lang = keyof typeof ui;
 export type Category = keyof typeof ui.tr.categories;
@@ -26,10 +27,10 @@ export function path(l: Lang, id = "") {
 export function download(l: Lang, id: string) {
   return "/downloads/" + l + "/" + slug(id);
 }
-export function pages() {
+export function pages(count: number) {
   return [
     "",
-    "catalog",
+    ...pageNumbers(count).map(catalogRoute),
     "developers",
     "sitemap",
     "privacy",

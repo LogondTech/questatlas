@@ -108,3 +108,11 @@ Hesaplar için aynı Pages projesine D1 ve GitHub OAuth bağlayın.
    ```
 
 İlk giriş üye profili oluşturur. Yönetici kullanıcıları etkinleştirebilir, askıya alabilir veya rollerini değiştirebilir. Askıya alma mevcut oturumları geçersiz kılar. GitHub hesabının kimliği ve kullanıcı adı saklanır. Parolalar, e-posta adresleri ve OAuth erişim belirteçleri QuestAtlas veritabanına yazılmaz. Hesap API'si önbelleğe alınmaz.
+
+### Katalog, türler ve zekâ oyunları
+
+`addedAt` ilk eklenme zamanıdır. Eski kayıtlarda Git geçmişi esas alınır. Yeni öyküyü aynı ISO 8601 zaman damgasıyla yedi kataloğa ekleyin. Birlikte yayımlananlar dosya sırasını korur. `year` anlatılan olayın yılıdır. Varsayılan görünüm eklenme zamanına göre azalan sırada 20 kayıt gösterir. İkinci katalog sayfası örneği `/tr/catalog/page/2/`. Arama, sıralama, süre ve türe göre daraltılan listelerde sorgu parametreleri kullanılır.
+
+`category` ana konuyu veya türü, `genres` diğer ilgili türleri taşır. Kategori sayıları kesişebilir. Tarihsel konularda en az on farklı kaynaklı olay, kurgu türlerinde en az on farklı öykü korunur. Rol yapma etiketinde oyuncu bir karakter adına seçim yapar. Gerçek olaylarda sonuç değişmez. `puzzles` kayıtlarında `puzzle.question`, sayısal `puzzle.answer` ve `puzzle.solution` bulunur. Yanıt tarayıcıda kontrol edilir. Bu bölümdeki soruları ve çözümleri Markdown ve JSON indirmelerinde de doğrulayın.
+
+Yeni dokuz kısa kurgunun Türkçe ve İngilizce metinleri, her öyküye özgü çizimleri ve mantık soruları bu proje için hazırlandı. Diğer beş dildeki öykü çevirilerinin ilk taslağında Google Translate kullanıldı. Dil editörü kontrolü bekleniyor.

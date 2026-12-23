@@ -17,7 +17,7 @@ server.registerTool(
   },
   ({ q, lang = "tr" }) =>
     result(
-      search(editions[lang], q).map(
+      search(editions[lang], q, lang).map(
         ({ id, title, genre, summary, license }) => ({
           id,
           title,

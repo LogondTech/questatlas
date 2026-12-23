@@ -50,7 +50,10 @@ test("MCP search and get", async (t) => {
       await call("get_scenario", { id: "echo-station", lang }),
       list[0],
     );
-  const [hit] = await call("search_scenarios", { q: "korku" });
+  const hits = await call("search_scenarios", { q: "korku" });
+  assert.ok(hits.length >= 10);
+  const hit = hits.find((s) => s.id === "fener");
+  assert.ok(hit);
   assert.deepEqual(await call("get_scenario", { id: hit.id }), stories[1]);
 });
 

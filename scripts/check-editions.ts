@@ -7,7 +7,7 @@ const map = read("/sitemap.xml");
 const base = "https://questatlas.pages.dev";
 for (const lang of langs) {
   for (const name of [
-    ...pages(),
+    ...pages(editions[lang].length),
     ...editions[lang].map((s) => "stories/" + slug(s.id)),
   ]) {
     const route = url(lang, name);

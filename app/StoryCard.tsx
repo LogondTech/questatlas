@@ -1,7 +1,7 @@
 import { path, words, type Lang } from "../src/languages";
 import type { Story } from "../src/story";
 import { storyCover } from "./images";
-import { ArrowUpRight } from "lucide-react";
+
 export default function StoryCard({
   story: s,
   lang,
@@ -12,7 +12,7 @@ export default function StoryCard({
   const t = words[lang];
   return (
     <article className="entry">
-      <a href={path(lang, s.id)}>
+      <a href={path(lang, s.id)} title={s.summary}>
         <div className="poster">
           <img
             loading="lazy"
@@ -26,11 +26,7 @@ export default function StoryCard({
         <div className="byline">
           {s.genre} <i /> {s.minutes.toLocaleString(lang)} {t.minutes}
         </div>
-        <h3>
-          {s.title}
-          <ArrowUpRight size={18} />
-        </h3>
-        <p>{s.summary}</p>
+        <h3>{s.title}</h3>
       </a>
     </article>
   );

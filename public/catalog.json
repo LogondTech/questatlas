@@ -29,7 +29,16 @@
       "Koltuğun astarını yırtıyorsun. Vericiye kendi el yazınla bir not iliştirmişsin. «Bu sefer onu da götür.» Gölge camın kenarına değiyor. Kapsülün tek güç yuvası var. Ya verici ya NAR."
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
-    "category": "space"
+    "category": "science-fiction",
+    "addedAt": "2026-12-23T21:55:51+03:00",
+    "genres": [
+      "adventure",
+      "thriller",
+      "rpg",
+      "mystery",
+      "horror",
+      "fiction"
+    ]
   },
   {
     "id": "fener",
@@ -61,7 +70,15 @@
       "Işığı durdurunca aşağıdan çıplak ayak sesleri geliyor. Eski iskele çanının ipi merdiven boşluğundan yukarı uzanıyor. Ucunda senin elin var. İpi ne zaman tuttuğunu hatırlamıyorsun."
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
-    "category": "survival"
+    "category": "horror",
+    "addedAt": "2026-12-23T21:55:51+03:00",
+    "genres": [
+      "adventure",
+      "thriller",
+      "rpg",
+      "mystery",
+      "fiction"
+    ]
   },
   {
     "id": "bahce",
@@ -93,7 +110,19 @@
       "Bir kol narın köklerine, öteki kervanın yarın götüreceği tohumlara uzanıyor. İki oluğu da ıslatacak kadar su yok. Ustanın haritasında ilk kez bir yeri sen çizeceksin."
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
-    "category": "archaeology"
+    "category": "puzzles",
+    "addedAt": "2026-12-23T21:55:51+03:00",
+    "genres": [
+      "adventure",
+      "rpg",
+      "mystery",
+      "fiction"
+    ],
+    "puzzle": {
+      "question": "Kökler 5, tohumlar 3 ölçek su ister. Yolda 3 ölçek dökülüyor. İki kolu da sulamak için yola en az kaç ölçekle çıkmalısın?",
+      "answer": 11,
+      "solution": "5 + 3 + 3 = 11"
+    }
   },
   {
     "id": "apollo-13",
@@ -126,7 +155,13 @@
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "source": "https://www.nasa.gov/missions/apollo/apollo-13-mission-details/",
-    "category": "history"
+    "category": "history",
+    "addedAt": "2026-12-23T23:56:57+03:00",
+    "genres": [
+      "adventure",
+      "strategy",
+      "thriller"
+    ]
   },
   {
     "id": "sputnik-1",
@@ -160,7 +195,11 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Sputnik_1",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": [
+      "exploration"
+    ]
   },
   {
     "id": "yuri-gagarin",
@@ -194,7 +233,12 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Vostok_1",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": [
+      "adventure",
+      "exploration"
+    ]
   },
   {
     "id": "vostok-6",
@@ -228,7 +272,11 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Vostok_6",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": [
+      "exploration"
+    ]
   },
   {
     "id": "apollo-11",
@@ -262,7 +310,12 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Apollo_11",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": [
+      "adventure",
+      "exploration"
+    ]
   },
   {
     "id": "voyager-2",
@@ -296,7 +349,12 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Voyager_2",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": [
+      "adventure",
+      "exploration"
+    ]
   },
   {
     "id": "hubble-repair",
@@ -330,7 +388,12 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/STS-61",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": [
+      "exploration",
+      "strategy"
+    ]
   },
   {
     "id": "mars-pathfinder",
@@ -364,7 +427,11 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Mars_Pathfinder",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": [
+      "exploration"
+    ]
   },
   {
     "id": "cassini-finale",
@@ -398,7 +465,11 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Cassini%E2%80%93Huygens",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": [
+      "exploration"
+    ]
   },
   {
     "id": "philae-landing",
@@ -432,7 +503,12 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Philae_(spacecraft)",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": [
+      "adventure",
+      "exploration"
+    ]
   },
   {
     "id": "dart-impact",
@@ -466,7 +542,11 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Double_Asteroid_Redirection_Test",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": [
+      "strategy"
+    ]
   },
   {
     "id": "titanic-rescue",
@@ -500,7 +580,12 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Sinking_of_the_Titanic",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": [
+      "adventure",
+      "thriller"
+    ]
   },
   {
     "id": "endurance-expedition",
@@ -534,7 +619,13 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Imperial_Trans-Antarctic_Expedition",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": [
+      "adventure",
+      "exploration",
+      "thriller"
+    ]
   },
   {
     "id": "andes-flight-571",
@@ -568,7 +659,12 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Uruguayan_Air_Force_Flight_571",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": [
+      "adventure",
+      "thriller"
+    ]
   },
   {
     "id": "chile-mine-rescue",
@@ -602,7 +698,13 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/2010_Copiapo_mining_accident",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": [
+      "adventure",
+      "strategy",
+      "thriller"
+    ]
   },
   {
     "id": "hudson-landing",
@@ -636,7 +738,12 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/US_Airways_Flight_1549",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": [
+      "adventure",
+      "thriller"
+    ]
   },
   {
     "id": "thailand-cave-rescue",
@@ -670,7 +777,13 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Tham_Luang_cave_rescue",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": [
+      "adventure",
+      "strategy",
+      "thriller"
+    ]
   },
   {
     "id": "great-fire-of-london",
@@ -704,7 +817,11 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Great_Fire_of_London",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": [
+      "thriller"
+    ]
   },
   {
     "id": "lisbon-earthquake",
@@ -738,7 +855,11 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/1755_Lisbon_earthquake",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": [
+      "thriller"
+    ]
   },
   {
     "id": "boston-molasses-flood",
@@ -772,7 +893,11 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Great_Molasses_Flood",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": [
+      "thriller"
+    ]
   },
   {
     "id": "halifax-explosion",
@@ -806,7 +931,11 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Halifax_Explosion",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": [
+      "thriller"
+    ]
   },
   {
     "id": "rosetta-stone",
@@ -840,7 +969,9 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Rosetta_Stone",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": []
   },
   {
     "id": "tutankhamun",
@@ -874,7 +1005,11 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Discovery_of_the_tomb_of_Tutankhamun",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": [
+      "exploration"
+    ]
   },
   {
     "id": "lascaux-cave",
@@ -908,7 +1043,12 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Lascaux",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": [
+      "adventure",
+      "exploration"
+    ]
   },
   {
     "id": "sutton-hoo",
@@ -942,7 +1082,11 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Sutton_Hoo",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": [
+      "exploration"
+    ]
   },
   {
     "id": "pompeii-casts",
@@ -976,7 +1120,9 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Pompeii",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": []
   },
   {
     "id": "antikythera-mechanism",
@@ -1010,7 +1156,9 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Antikythera_mechanism",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": []
   },
   {
     "id": "terracotta-army",
@@ -1044,7 +1192,9 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Terracotta_Army",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": []
   },
   {
     "id": "ice-man",
@@ -1078,7 +1228,9 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/%C3%96tzi",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": []
   },
   {
     "id": "richard-iii",
@@ -1112,7 +1264,9 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Exhumation_and_reburial_of_Richard_III_of_England",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": []
   },
   {
     "id": "mary-rose",
@@ -1146,7 +1300,11 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Mary_Rose",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": [
+      "exploration"
+    ]
   },
   {
     "id": "berlin-wall",
@@ -1180,7 +1338,9 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Fall_of_the_Berlin_Wall",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": []
   },
   {
     "id": "salt-march",
@@ -1214,7 +1374,11 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Salt_March",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": [
+      "strategy"
+    ]
   },
   {
     "id": "montgomery-boycott",
@@ -1248,7 +1412,11 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Montgomery_bus_boycott",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": [
+      "strategy"
+    ]
   },
   {
     "id": "new-zealand-vote",
@@ -1282,7 +1450,11 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Women's_suffrage_in_New_Zealand",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": [
+      "strategy"
+    ]
   },
   {
     "id": "haitian-revolution",
@@ -1316,7 +1488,9 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Haitian_Revolution",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": []
   },
   {
     "id": "first-assembly",
@@ -1350,7 +1524,11 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Grand_National_Assembly_of_Turkey",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": [
+      "strategy"
+    ]
   },
   {
     "id": "south-africa-election",
@@ -1384,7 +1562,9 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/1994_South_African_general_election",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": []
   },
   {
     "id": "panama-canal",
@@ -1418,7 +1598,11 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Panama_Canal",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": [
+      "strategy"
+    ]
   },
   {
     "id": "transcontinental-railroad",
@@ -1452,7 +1636,11 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/First_transcontinental_railroad",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": [
+      "strategy"
+    ]
   },
   {
     "id": "wright-flight",
@@ -1486,7 +1674,11 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Wright_Flyer",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": [
+      "adventure"
+    ]
   },
   {
     "id": "four-minute-mile",
@@ -1520,7 +1712,9 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Four-minute_mile",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": []
   },
   {
     "id": "jesse-owens",
@@ -1554,7 +1748,9 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Jesse_Owens",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": []
   },
   {
     "id": "rome-marathon",
@@ -1588,7 +1784,9 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Abebe_Bikila",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": []
   },
   {
     "id": "perfect-ten",
@@ -1622,7 +1820,9 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Nadia_Com%C4%83neci",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": []
   },
   {
     "id": "wilma-rudolph",
@@ -1656,7 +1856,9 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Wilma_Rudolph",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": []
   },
   {
     "id": "boston-261",
@@ -1690,7 +1892,9 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Kathrine_Switzer",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": []
   },
   {
     "id": "kinshasa-fight",
@@ -1724,7 +1928,11 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/The_Rumble_in_the_Jungle",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": [
+      "strategy"
+    ]
   },
   {
     "id": "lake-placid",
@@ -1758,7 +1966,11 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Miracle_on_Ice",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": [
+      "strategy"
+    ]
   },
   {
     "id": "istanbul-final",
@@ -1792,7 +2004,11 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/2005_UEFA_Champions_League_final",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": [
+      "strategy"
+    ]
   },
   {
     "id": "seoul-weightlifting",
@@ -1826,6 +2042,417 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Naim_S%C3%BCleymano%C4%9Flu",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": []
+  },
+  {
+    "id": "negative-six",
+    "category": "science-fiction",
+    "genres": [
+      "horror",
+      "rpg",
+      "puzzles",
+      "mystery",
+      "fiction",
+      "thriller"
+    ],
+    "addedAt": "2026-12-24T00:47:00+03:00",
+    "title": "Altıncı negatif",
+    "genre": "Bilim kurgu",
+    "minutes": 10,
+    "summary": "Kutup istasyonunda fotoğraf basıyorsun. Her baskı, kâğıdı elinde tutanın ömründen altı dakika götürüyor.",
+    "scenes": [
+      "İlk karede karanlık odayı tepeden görüyorsun. Kapüşonundaki beyaz dikişleri sayabiliyorsun. Tezgâhın öbür ucunda Ada filmi banyo tankına sarıyor. Saati seninkinden altı dakika ileride.",
+      "İkinci kâğıdı kırmızı lambanın altına sürüyorsun. Bu kez Ada yerde yatıyor. Nabzına bakmak için bileğini kavrıyorsun. Başparmağının altında saatin yelkovanı altı dakika ileri sıçrıyor.",
+      "Kutuda tek yaprak kaldı. Ada iki karede de tavan penceresine dayanmış bir yüz fark ediyor. En yakın istasyon kızakla dört gün ötede. Cebine çelik bir maşa sıkıştırıyor."
+    ],
+    "cast": "Fotoğraf laborantı",
+    "mechanic": "Rolüne gir. Karar vermeden önce ipuçlarından birini gerekçe göster.",
+    "tasks": [
+      "İki saatin gösterdiği zamanı ayrı ayrı kaydet.",
+      "Son baskıya ömründen vermeden bakmanın yolunu bul."
+    ],
+    "dialogue": "Fotoğrafları kim çekti?",
+    "choices": [
+      {
+        "action": "Maşayı kullan",
+        "ending": "Son karede bir kurtarma pilotu tepenizdeki buzu kesiyor. İkinizin de saati yerinde. Tavandaki ince noktayı işaretliyorsun. Matkabın sesi yön değiştiriyor."
+      },
+      {
+        "action": "Kâğıdı eline al",
+        "ending": "Pilotun gözlerinden bakıyorsun. Cam bir çatının altında iki beden var. Aşağıdaki kadın başını kaldırana kadar cama vuruyorsun. Yüzü senin yüzün. Altı dakikası kaldı."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "puzzle": {
+      "question": "İkinci baskıdan sonra iki saatin arasında 12 dakika var. İlerideki saati takan kişi bir baskı daha tutarsa fark kaç dakika olur?",
+      "answer": 18,
+      "solution": "12 + 6 = 18"
+    }
+  },
+  {
+    "id": "night-tram",
+    "category": "horror",
+    "genres": [
+      "science-fiction",
+      "rpg",
+      "puzzles",
+      "mystery",
+      "fiction",
+      "thriller",
+      "adventure"
+    ],
+    "addedAt": "2026-12-24T00:47:00+03:00",
+    "title": "Son bilet",
+    "genre": "Korku",
+    "minutes": 10,
+    "summary": "Raylar kapanmasın diye her gece sular altındaki mahalleden boş bir tramvay geçiriyorsun. Bu gece biri tam ücret ödedi.",
+    "scenes": [
+      "Bozuk paraları bir tabağa topluyorsun. Hâlâ sıcaklar. Sayaç üç yolcu gösteriyor ama bütün koltuklar katlı. Ön camın iç yüzünde ıslak bir el izi beliriyor.",
+      "Eski pazarda elinde hava dolu bir kavanozla bir çocuk biniyor. Bir sonraki durağı atlaman için yalvarıyor. Haritaya göre sırada yolculuğa başladığın depo var.",
+      "Sayaç üç parayı geri veriyor. Çocuk kavanozu kulağına dayıyor. İçeride bozuk para sayan kendi sesini duyuyorsun. Her sayışında biraz daha hızlanıyor."
+    ],
+    "cast": "Vatman",
+    "mechanic": "Rolüne gir. Karar vermeden önce ipuçlarından birini gerekçe göster.",
+    "tasks": [
+      "Geçtiğin durakları sırayla çiz.",
+      "Aynı biletin kaç kez ödendiğini hesapla."
+    ],
+    "dialogue": "Depoya varınca zili çalacak mısın?",
+    "choices": [
+      {
+        "action": "Kapıları aç",
+        "ending": "Perona senden üç tane iniyor. En yaşlın paltonu alıyor, en gencin koltuğuna oturuyor. Yıllar sonra ilk kez eve gün ışığında yürüyorsun."
+      },
+      {
+        "action": "Kavanozu kır",
+        "ending": "Tek bir soluk bütün vagonu dolduruyor. Dışarıdaki su sokak hizasına iniyor. Çocuk pazarda inerken koltuğa kuru bir bilet bırakıyor. Üzerinde yarının tarihi var."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "puzzle": {
+      "question": "Sayaç 3 yolcu gösteriyor. Her turda aynı 3 para yeniden sayılıyor. Üç tur daha sonra sayaç kaç gösterir?",
+      "answer": 12,
+      "solution": "3 + 3 × 3 = 12"
+    }
+  },
+  {
+    "id": "salt-choir",
+    "category": "horror",
+    "genres": [
+      "science-fiction",
+      "rpg",
+      "puzzles",
+      "mystery",
+      "fiction",
+      "thriller"
+    ],
+    "addedAt": "2026-12-24T00:47:00+03:00",
+    "title": "Tuz korosu",
+    "genre": "Korku",
+    "minutes": 10,
+    "summary": "Kurtarma sondajı seksen yıldır kapalı bir galeriye ulaşıyor. Aşağıda işçiler vardiya listesini şarkı gibi okuyor.",
+    "scenes": [
+      "Bir mikrofon sarkıtıyorsun. On iki ses on iki isim söylüyor. On üçüncü isim seninki. Baban mutfak bıçaklarını bilerken bu ezgiyi mırıldanır, son ölçüyü hep yarım bırakırdı.",
+      "Kafes altı kişilik. Boş yolluyorsun. Her biri yetişkin bir erkek ağırlığında altı düzgün tuz öbeğiyle dönüyor. Aşağıda altı ses hâlâ şarkı söylüyor.",
+      "İkinci seferde kafese biniyorsun. Lambanın ışığında kayanın içinde bir sıra açık ağız parıldıyor. Baban adının ilk hecesini söylüyor ve bekliyor."
+    ],
+    "cast": "Kuyu makinisti",
+    "mechanic": "Rolüne gir. Karar vermeden önce ipuçlarından birini gerekçe göster.",
+    "tasks": [
+      "Her seferden sonra sesleri say.",
+      "Kafesin insanları mı yoksa ağırlıklarını mı taşıdığına karar ver."
+    ],
+    "dialogue": "Şarkı nasıl bitiyor?",
+    "choices": [
+      {
+        "action": "Adını tamamla",
+        "ending": "Kaya bir mutfağa açılıyor. Baban bıçağı bırakıyor. Yukarıda kurtarma ekibi yedinci öbeği tartıp sessizce adının üstünü çiziyor."
+      },
+      {
+        "action": "İsimleri tersten oku",
+        "ending": "Öbekler eriyip madenden dışarı uzanan ayak izlerine dönüşüyor. Soyunma odasına on iki adam giriyor. Biri çizmelerinin bağlarını kesmek için bıçak istiyor."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "puzzle": {
+      "question": "Kafes altı kişilik. Her çıkışta operatör de içindeyse on iki işçiyi çıkarmak en az kaç sefer sürer?",
+      "answer": 3,
+      "solution": "5 + 5 + 2 = 12"
+    }
+  },
+  {
+    "id": "blue-hour",
+    "category": "science-fiction",
+    "genres": [
+      "horror",
+      "rpg",
+      "puzzles",
+      "mystery",
+      "fiction",
+      "thriller"
+    ],
+    "addedAt": "2026-12-24T00:47:00+03:00",
+    "title": "Mavinin dört saniyesi",
+    "genre": "Bilim kurgu",
+    "minutes": 10,
+    "summary": "İki güneşli bir gezegende okulun panjurlarına bakıyorsun. Bir çocuk her sıranın altına üçüncü bir gölge çizmiş.",
+    "scenes": [
+      "Öğle vakti iki güneş dört saniye üst üste geliyor. Her sıranın tek gölgesi olmalı. Tahtanın yanına bir kamera kurup çocuklardan kıpırdamamalarını istiyorsun.",
+      "İlk karede bir sıranın altından ince mavi bir gölge süzülüyor. İkincide duvara tırmanıyor. Üçüncüde düğmeye ulaşıyor. Dördüncü kare kapkara.",
+      "Yoklama defterinde fazladan bir isim var. Panjurun arkasından ince bir ses pencere kenarına oturup oturamayacağını soruyor. Çocuklar çoktan yer açmış."
+    ],
+    "cast": "Okul görevlisi",
+    "mechanic": "Rolüne gir. Karar vermeden önce ipuçlarından birini gerekçe göster.",
+    "tasks": [
+      "Her karede gölgenin konumunu çiz.",
+      "Gölgeyi pencereye doğru düşürebilecek ışığı bul."
+    ],
+    "dialogue": "Öğrenci panjurun hangi tarafında?",
+    "choices": [
+      {
+        "action": "Objektifi kapat",
+        "ending": "Mavi şekil duvardan silinip kameranın içine kıvrılıyor. Akşam sınıf fotoğrafında gözlük takan her çocuğun camlarında fazladan bir yüz var."
+      },
+      {
+        "action": "Panjurları aç",
+        "ending": "Zeminden mavi bir ışık sütunu yükseliyor. Camın altında başka bir sınıf yukarı bakıyor. Öbür tarafta bir çocuk seni üç gölgeli çizmiş."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "puzzle": {
+      "question": "Kamera saniyede bir kare çekiyor. İlk kareyle karanlık kare arasında kaç saniye geçer?",
+      "answer": 3,
+      "solution": "0 → 1 → 2 → 3"
+    }
+  },
+  {
+    "id": "whale-road",
+    "category": "science-fiction",
+    "genres": [
+      "horror",
+      "rpg",
+      "puzzles",
+      "mystery",
+      "fiction",
+      "thriller",
+      "adventure"
+    ],
+    "addedAt": "2026-12-24T00:47:00+03:00",
+    "title": "Balina yolu",
+    "genre": "Bilim kurgu",
+    "minutes": 10,
+    "summary": "Vapurun siste soyu tükenmiş bir balinanın ses kaydını izliyor. Araç güvertesinden ikinci bir balina cevap vermeye başladı.",
+    "scenes": [
+      "Müze bu kaydı denizde çalman için sana para ödüyor. Kırk saniyede bir pes bir nota camı titretiyor. Bu gece cevap her tekrarda on saniye daha erken geliyor.",
+      "Motoru durmuş bir soğutuculu kamyon buluyorsun. Sıra sıra cam tüplerde son göç yolundan toplanmış deniz suyu var. En yakındaki tüp titreşerek rafın kenarına ilerliyor.",
+      "İki sesin çakışmasına on saniye kaldı. Lombardan koyu renkli bir sırtın sudan yükseldiğini görüyorsun. Vapurun bir ucundan öbürüne uzanıyor."
+    ],
+    "cast": "Vapur kaptanı",
+    "mechanic": "Rolüne gir. Karar vermeden önce ipuçlarından birini gerekçe göster.",
+    "tasks": [
+      "İki çağrı arasındaki süreleri kadrana işle.",
+      "Güvertenin kayıttan önce titreşeceği anı hesapla."
+    ],
+    "dialogue": "Son on saniyeyi nasıl kullanacaksın?",
+    "choices": [
+      {
+        "action": "Kaydı durdur",
+        "ending": "Bir sonraki notayı güverte tek başına söylüyor. Uzaktaki şamandıralar sırayla cevap verip kıyıya güvenli bir yol çiziyor. Müzenin bandını bir daha çalmıyorsun."
+      },
+      {
+        "action": "Tüpleri boşalt",
+        "ending": "Siste kara bir geçit açılıyor. Dümeni zorlayan vapur güneye dönüyor. Şafakta yolcular su basan güvertenin camlarından arabalarının yanında yüzen balina yavrularını seyrediyor."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "puzzle": {
+      "question": "İlk cevap kayıttan 30 saniye sonra geliyor. İlk kez kaçıncı cevap kayıttan önce gelir?",
+      "answer": 5,
+      "solution": "30 → 20 → 10 → 0 → −10"
+    }
+  },
+  {
+    "id": "red-thread",
+    "category": "horror",
+    "genres": [
+      "science-fiction",
+      "rpg",
+      "puzzles",
+      "mystery",
+      "fiction",
+      "thriller"
+    ],
+    "addedAt": "2026-12-24T00:47:00+03:00",
+    "title": "Kırmızı iplik",
+    "genre": "Korku",
+    "minutes": 10,
+    "summary": "Dağ kliniğindeki ameliyat robotu içeri giren herkesin ceplerini dikerek kapatıyor.",
+    "scenes": [
+      "Sıkışmış bir iğneyi onarmaya geldin. Bekleme salonunda hastalar düzgün kırmızı dikişleri çekiştiriyor. Küçük bir kız sol eliyle sana küt uçlu bir makas uzatıyor. Sağ eli paltosunun içine dikilmiş.",
+      "Makine algıladığı her kalp atışını bir ameliyat olarak kaydediyor. Taşınabilir monitörün kızın yeninde iki nabız buluyor. Kız nefesini tuttuğunda biri yavaşlıyor. Öteki hızlanıyor.",
+      "Kumaşın arkasına bir ışık tutuyorsun. Beş parmaktan beş gölge düşüyor. Sonra altıncı bir parmak makasın sapına dolanıyor."
+    ],
+    "cast": "Tıbbi cihaz teknisyeni",
+    "mechanic": "Rolüne gir. Karar vermeden önce ipuçlarından birini gerekçe göster.",
+    "tasks": [
+      "Kız nefesini tutarken iki nabzı karşılaştır.",
+      "Kumaşa dokunmadan gölgeleri ayırmanın yolunu bul."
+    ],
+    "dialogue": "Makas şimdi kimin elinde?",
+    "choices": [
+      {
+        "action": "Lambayı söndür",
+        "ending": "Fazladan nabız kesiliyor. Kız elini boş manşetten çekip çıkarıyor. Kapının altından ince kırmızı bir iplik güneşli bekleme salonuna uzanıyor."
+      },
+      {
+        "action": "Dikişi kes",
+        "ending": "İkinci bir el fayanslara düşüp robotun altına kaçıyor. Makine iğnesine iplik geçiriyor. Bu kez perdeleri birbirine dikmeye başlıyor."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "puzzle": {
+      "question": "Bir nabız 4, öbürü 6 saniyede bir monitörü yakıyor. Şimdi birlikte yandılar. Kaç saniye sonra ilk kez tekrar çakışırlar?",
+      "answer": 12,
+      "solution": "4 × 3 = 6 × 2 = 12"
+    }
+  },
+  {
+    "id": "bell-diver",
+    "category": "horror",
+    "genres": [
+      "science-fiction",
+      "rpg",
+      "puzzles",
+      "mystery",
+      "fiction",
+      "thriller",
+      "adventure"
+    ],
+    "addedAt": "2026-12-24T00:47:00+03:00",
+    "title": "Çan dalgıcı",
+    "genre": "Korku",
+    "minutes": 10,
+    "summary": "Barajın altında kalmış bir kasabada saatleri onarıyorsun. Su çekildiğinde kilise çanı dönen her dalgıç için bir kez çalıyor.",
+    "scenes": [
+      "Dört kişi çatıdan içeri dalıyorsunuz. Kule saati vadinin sular altında kaldığı gün sekizi çeyrek geçe durmuş. Kasanın içinde gümüş bir balık yelkovanın etrafında dönüyor.",
+      "Üç dalgıç yüzeye çıkıyor. Başlığının içinden dört çan sesi duyuyorsun. Hava göstergen hâlâ dolu. Aşağıdaki meydanda bir fener, mahsur kalırsanız kullanacağınız işareti veriyor.",
+      "Bir dükkânın vitrinine yüzüyorsun. Yansımada teknede çoktan dört dalgıç oturuyor. Biri yedek saatini kuruyor. İbreler geriye, sekizi çeyrek geçeye doğru dönüyor."
+    ],
+    "cast": "Sualtı saatçisi",
+    "mechanic": "Rolüne gir. Karar vermeden önce ipuçlarından birini gerekçe göster.",
+    "tasks": [
+      "Dalgıç sayısıyla çan seslerini ayrı ayrı kaydet.",
+      "İki sayının ilk kez nerede ayrıldığını bul."
+    ],
+    "dialogue": "Beşinci vuruşu kim bekliyor?",
+    "choices": [
+      {
+        "action": "Yelkovanı kurtar",
+        "ending": "Balık dişlilerin arasından fırlıyor. Saat bir dakika ilerliyor ve meydan sabah trafiğiyle doluyor. Bir dükkân sahibi ters işleyen saatini tamir etmen için seni içeri çağırıyor."
+      },
+      {
+        "action": "Çanın dilini sök",
+        "ending": "Sessizce yüzeye çıkıyorsun. Teknenin dibinde üzerinde adın yazan ıslak bir dalgıç giysisi var. Diğerleri kıyıya dönmeye razı olmadan önce seni iki kez sayıyor."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "puzzle": {
+      "question": "Yedek saat 08.36’yı gösteriyor. Kule saatine ulaşması için kaç dakika geriye gitmeli?",
+      "answer": 21,
+      "solution": "8:36 − 8:15 = 21"
+    }
+  },
+  {
+    "id": "ash-library",
+    "category": "science-fiction",
+    "genres": [
+      "horror",
+      "rpg",
+      "puzzles",
+      "mystery",
+      "fiction",
+      "thriller"
+    ],
+    "addedAt": "2026-12-24T00:47:00+03:00",
+    "title": "Kül kütüphanesi",
+    "genre": "Bilim kurgu",
+    "minutes": 10,
+    "summary": "Makinen yanmış bir kitabın son sayfasını küllerinden okuyabiliyor. Dul bir kadın sana bir kül kabıyla kütüphane kartı getiriyor.",
+    "scenes": [
+      "Kart matbaa yangınında kaybolan bir dizgiciye ait. Okuyucuya bir kaşık kül döküyorsun. Bir polisiye romanın son cümlesini taşıyan kâğıt şerit çıkıyor.",
+      "Kadın başını sallıyor. Kocası dizgiye hep son sayfadan başlarmış. İkinci kaşığı deniyorsun. Makine aynı cümleyi bir kelime eksik basıyor. Camın arkasında küçücük bir el harfleri yeniden diziyor.",
+      "İki şeridi lambanın üstünde çakıştırıyorsun. Eksik kelime sokağının adı. Üçüncü şerit sıcacık çıkmaya başlıyor. Palton duman kokuyor."
+    ],
+    "cast": "Arşiv memuru",
+    "mechanic": "Rolüne gir. Karar vermeden önce ipuçlarından birini gerekçe göster.",
+    "tasks": [
+      "Şeritleri noktalama işaretlerine göre hizala.",
+      "Üçüncü şeridi okumadan boşluklarda saklı adresi bul."
+    ],
+    "dialogue": "Sıradaki yangın nerede başlayacak?",
+    "choices": [
+      {
+        "action": "Şeridi oku",
+        "ending": "Üzerinde daire numaran var. Komşunu zamanında arayıp herkesi dışarı çıkarıyorsun. Ertesi sabah enkazda hâlâ son sayfayı dizen bir baskı makinesi buluyorsun."
+      },
+      {
+        "action": "Silindirleri ters çevir",
+        "ending": "Kâğıt içeri kayıyor ve bir adam masanın üstüne kül öksürüyor. Kadın koluna giriyor. Kapanış saatine kadar kütüphanedeki her kitap ilk sayfasını kaybediyor."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "puzzle": {
+      "question": "İlk şeritteki kapı numarasının rakamları toplamı 8. Rakamları ters çevirince sayı 54 artıyor. İlk sayı neydi?",
+      "answer": 17,
+      "solution": "71 − 54 = 17"
+    }
+  },
+  {
+    "id": "sleep-cars",
+    "category": "science-fiction",
+    "genres": [
+      "horror",
+      "rpg",
+      "puzzles",
+      "mystery",
+      "fiction",
+      "thriller",
+      "adventure"
+    ],
+    "addedAt": "2026-12-24T00:47:00+03:00",
+    "title": "Boş yatak",
+    "genre": "Bilim kurgu",
+    "minutes": 10,
+    "summary": "Ay limanına giden gece treninde yolculara sekiz saatlik uyku satıyorsun. Yedi numaradaki yolcu dokuzuncu saati satın almış.",
+    "scenes": [
+      "Gece yarısı biletleri deliyorsun. Yedi numaralı yatak boş ama battaniye inip kalkıyor. Koridorda kâğıt önlüklü bir kadın kızının hangi kompartımanda uyuduğunu hatırlamaya çalışıyor.",
+      "Saat sekizde perdeler açılıyor. Altı numaradaki çocuk dışında herkes uyanıyor. Kadın iki bilet gösteriyor. Numaraları aynı ama birine hilal, öbürüne daire şeklinde delik açılmış.",
+      "Delikleri üst üste getiriyorsun. Pencerenin dışındaki ayın biçimini alıyorlar. Tren bir saat boyunca tutulmanın gölgesinde kalacak. Yedi numaranın battaniyesinden küçük bir el uzanıyor."
+    ],
+    "cast": "Yataklı vagon görevlisi",
+    "mechanic": "Rolüne gir. Karar vermeden önce ipuçlarından birini gerekçe göster.",
+    "tasks": [
+      "Biletlerdeki delikleri çiz ve üst üste getir.",
+      "Tutulma sırasında hangi yataktaki yolcunun uyanık olduğunu bul."
+    ],
+    "dialogue": "Anneye hangi bileti geri vereceksin?",
+    "choices": [
+      {
+        "action": "Hilali ver",
+        "ending": "Altıdaki çocuk gözlerini açıyor. Annesi onu kahvaltıya götürüyor. Yedide çok daha yaşlı bir kadın öbür yanına dönüp dönüş yolunda kendisini uyandırmanı istiyor."
+      },
+      {
+        "action": "Daireyi ver",
+        "ending": "Anne yediye uzanıp kayboluyor. Güneş geri döndüğünde çocuk yalnız uyanıyor. Avucunda elli yıl önce seferden kaldırılmış bir trenin iki bileti var."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "puzzle": {
+      "question": "Yedideki yolcu gece yarısı uyudu. Saat 08.15 olduğunda satın aldığı uykudan kaç dakika kalır?",
+      "answer": 45,
+      "solution": "09:00 − 08:15 = 45 min"
+    }
   }
 ]

@@ -24,5 +24,6 @@ Kullanıcı gizli `LogondTech/questatlas` deposundaki `main` dalının Cloudflar
 
 - İç bağlantılarda `src/languages.ts` yardımcılarını kullan. Sayfa geçişlerinde İngilizce yolları ve dil kodunu koru. Eski adresleri 301 ile yönlendir.
 - Mobilde ve masaüstünde dil menüsünde yalnızca güncel dil işaretlenmeli. Arapça hizasını, Escape ile kapanmayı, sayfa korunmasını ve REST/MCP dilini denetle.
-- Her kategoride en az on kaynaklı olay, yedi dilde aynı kaynak ve tarih, ayrı kurgu etiketi, görsel lisansları ve özgün anlatım koşullarını koru. Kaynak metni ile çevirileri editoryal açıdan karşılaştır.
+- Her tarihsel konuda en az on kaynaklı olay, her türde en az on ayrı öykü, yedi dilde aynı kaynak ve tarih, ayrı kurgu etiketi, görsel lisansları ve özgün anlatım koşullarını koru. Kaynak metni ile çevirileri editoryal açıdan karşılaştır.
 - Gizlilik metinlerini veri akışı ve çerez süreleriyle eşleştir. Depo görünürlüğünü kullanıcı yönetiyor.
+- Öykülerde eklenme zamanı ile olay yılını ayrı tut. Eklenme zamanına göre sıralamayı, filtreli sayfa bağlantılarını ve mobilde iki sütunlu katalog düzenini denetle. Zekâ oyunlarında çözümü ve Arapça rakam girişini test et.

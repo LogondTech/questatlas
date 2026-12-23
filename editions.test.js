@@ -41,9 +41,9 @@ test("All seven editions have complete, separately addressable stories", () => {
     }
   }
 });
-test("Every category has ten independent documented events in each edition", () => {
+test("Every historical subject has ten independent documented events in each edition", () => {
   for (const list of Object.values(editions)) {
-    const cats = new Set(list.map((s) => s.category));
+    const cats = new Set(list.filter((s) => s.source).map((s) => s.category));
     assert.ok(cats.size >= 5);
     for (const c of cats) {
       const real = list.filter((s) => s.category === c && s.source);
@@ -53,6 +53,52 @@ test("Every category has ten independent documented events in each edition", () 
         assert.ok(s.scenes.join(" ").length > 340, s.id);
         assert.equal(new Set(s.scenes).size, 3);
       }
+    }
+  }
+});
+import { belongs, ordered, pageNumbers, pageSize } from "./src/browse.ts";
+import { categories } from "./src/languages.ts";
+test("Every genre has ten different stories and pagination preserves publication order", () => {
+  for (const list of Object.values(editions)) {
+    for (const c of categories)
+      assert.ok(
+        new Set(list.filter((s) => belongs(s, c)).map((s) => s.id)).size >= 10,
+        c,
+      );
+    const sorted = ordered(list);
+    assert.ok(
+      sorted.every(
+        (s, i) =>
+          Number.isFinite(Date.parse(s.addedAt)) &&
+          (!i || Date.parse(sorted[i - 1].addedAt) >= Date.parse(s.addedAt)),
+      ),
+    );
+    assert.deepEqual(
+      pageNumbers(list.length).flatMap((n) =>
+        sorted.slice((n - 1) * pageSize, n * pageSize),
+      ),
+      sorted,
+    );
+    assert.deepEqual(
+      list.map((s) => s.addedAt),
+      editions.tr.map((s) => s.addedAt),
+    );
+  }
+});
+test("Logic games have localized questions and matching solutions", () => {
+  for (const list of Object.values(editions)) {
+    const games = list.filter((s) => belongs(s, "puzzles"));
+    assert.equal(
+      new Set(games.map((s) => s.puzzle?.question)).size,
+      games.length,
+    );
+    for (const s of games) {
+      assert.ok(s.puzzle?.question.trim() && s.puzzle.solution.trim(), s.id);
+      assert.ok(Number.isInteger(s.puzzle.answer));
+      assert.equal(
+        s.puzzle.answer,
+        editions.tr.find((x) => x.id === s.id).puzzle.answer,
+      );
     }
   }
 });

@@ -29,7 +29,16 @@
       "Strappi la fodera. Sul trasmettitore c’è un biglietto scritto di tuo pugno. «Stavolta porta con te anche NAR.» L’ombra sfiora l’oblò. Nella capsula c’è una sola presa. O il trasmettitore o NAR."
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
-    "category": "space"
+    "category": "science-fiction",
+    "addedAt": "2026-12-23T21:55:51+03:00",
+    "genres": [
+      "adventure",
+      "thriller",
+      "rpg",
+      "mystery",
+      "horror",
+      "fiction"
+    ]
   },
   {
     "id": "fener",
@@ -61,7 +70,15 @@
       "Fermi il fascio di luce. Piedi nudi battono sui gradini. La corda della vecchia campana del pontile sale nella tromba delle scale. All’altro capo c’è la tua mano. Non ricordi di averla afferrata."
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
-    "category": "survival"
+    "category": "horror",
+    "addedAt": "2026-12-23T21:55:51+03:00",
+    "genres": [
+      "adventure",
+      "thriller",
+      "rpg",
+      "mystery",
+      "fiction"
+    ]
   },
   {
     "id": "bahce",
@@ -93,7 +110,19 @@
       "Un ramo porta al melograno, l’altro ai semi che partiranno domani con la carovana. L’acqua non basta per entrambi. Per la prima volta tocca a te tracciare una linea sulla mappa del maestro."
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
-    "category": "archaeology"
+    "category": "puzzles",
+    "addedAt": "2026-12-23T21:55:51+03:00",
+    "genres": [
+      "adventure",
+      "rpg",
+      "mystery",
+      "fiction"
+    ],
+    "puzzle": {
+      "question": "Servono 5 misure d’acqua per le radici e 3 per i semi. Ne perdi 3 lungo la strada. Quante ne devi portare come minimo?",
+      "answer": 11,
+      "solution": "5 + 3 + 3 = 11"
+    }
   },
   {
     "id": "apollo-13",
@@ -126,7 +155,13 @@
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "source": "https://www.nasa.gov/missions/apollo/apollo-13-mission-details/",
-    "category": "history"
+    "category": "history",
+    "addedAt": "2026-12-23T23:56:57+03:00",
+    "genres": [
+      "adventure",
+      "strategy",
+      "thriller"
+    ]
   },
   {
     "id": "sputnik-1",
@@ -160,7 +195,11 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Sputnik_1",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": [
+      "exploration"
+    ]
   },
   {
     "id": "yuri-gagarin",
@@ -194,7 +233,12 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Vostok_1",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": [
+      "adventure",
+      "exploration"
+    ]
   },
   {
     "id": "vostok-6",
@@ -228,7 +272,11 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Vostok_6",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": [
+      "exploration"
+    ]
   },
   {
     "id": "apollo-11",
@@ -262,7 +310,12 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Apollo_11",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": [
+      "adventure",
+      "exploration"
+    ]
   },
   {
     "id": "voyager-2",
@@ -296,7 +349,12 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Voyager_2",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": [
+      "adventure",
+      "exploration"
+    ]
   },
   {
     "id": "hubble-repair",
@@ -330,7 +388,12 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/STS-61",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": [
+      "exploration",
+      "strategy"
+    ]
   },
   {
     "id": "mars-pathfinder",
@@ -364,7 +427,11 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Mars_Pathfinder",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": [
+      "exploration"
+    ]
   },
   {
     "id": "cassini-finale",
@@ -398,7 +465,11 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Cassini%E2%80%93Huygens",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": [
+      "exploration"
+    ]
   },
   {
     "id": "philae-landing",
@@ -432,7 +503,12 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Philae_(spacecraft)",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": [
+      "adventure",
+      "exploration"
+    ]
   },
   {
     "id": "dart-impact",
@@ -466,7 +542,11 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Double_Asteroid_Redirection_Test",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": [
+      "strategy"
+    ]
   },
   {
     "id": "titanic-rescue",
@@ -500,7 +580,12 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Sinking_of_the_Titanic",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": [
+      "adventure",
+      "thriller"
+    ]
   },
   {
     "id": "endurance-expedition",
@@ -534,7 +619,13 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Imperial_Trans-Antarctic_Expedition",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": [
+      "adventure",
+      "exploration",
+      "thriller"
+    ]
   },
   {
     "id": "andes-flight-571",
@@ -568,7 +659,12 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Uruguayan_Air_Force_Flight_571",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": [
+      "adventure",
+      "thriller"
+    ]
   },
   {
     "id": "chile-mine-rescue",
@@ -602,7 +698,13 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/2010_Copiapo_mining_accident",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": [
+      "adventure",
+      "strategy",
+      "thriller"
+    ]
   },
   {
     "id": "hudson-landing",
@@ -636,7 +738,12 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/US_Airways_Flight_1549",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": [
+      "adventure",
+      "thriller"
+    ]
   },
   {
     "id": "thailand-cave-rescue",
@@ -670,7 +777,13 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Tham_Luang_cave_rescue",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": [
+      "adventure",
+      "strategy",
+      "thriller"
+    ]
   },
   {
     "id": "great-fire-of-london",
@@ -704,7 +817,11 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Great_Fire_of_London",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": [
+      "thriller"
+    ]
   },
   {
     "id": "lisbon-earthquake",
@@ -738,7 +855,11 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/1755_Lisbon_earthquake",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": [
+      "thriller"
+    ]
   },
   {
     "id": "boston-molasses-flood",
@@ -772,7 +893,11 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Great_Molasses_Flood",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": [
+      "thriller"
+    ]
   },
   {
     "id": "halifax-explosion",
@@ -806,7 +931,11 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Halifax_Explosion",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": [
+      "thriller"
+    ]
   },
   {
     "id": "rosetta-stone",
@@ -840,7 +969,9 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Rosetta_Stone",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": []
   },
   {
     "id": "tutankhamun",
@@ -874,7 +1005,11 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Discovery_of_the_tomb_of_Tutankhamun",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": [
+      "exploration"
+    ]
   },
   {
     "id": "lascaux-cave",
@@ -908,7 +1043,12 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Lascaux",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": [
+      "adventure",
+      "exploration"
+    ]
   },
   {
     "id": "sutton-hoo",
@@ -942,7 +1082,11 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Sutton_Hoo",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": [
+      "exploration"
+    ]
   },
   {
     "id": "pompeii-casts",
@@ -976,7 +1120,9 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Pompeii",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": []
   },
   {
     "id": "antikythera-mechanism",
@@ -1010,7 +1156,9 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Antikythera_mechanism",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": []
   },
   {
     "id": "terracotta-army",
@@ -1044,7 +1192,9 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Terracotta_Army",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": []
   },
   {
     "id": "ice-man",
@@ -1078,7 +1228,9 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/%C3%96tzi",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": []
   },
   {
     "id": "richard-iii",
@@ -1112,7 +1264,9 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Exhumation_and_reburial_of_Richard_III_of_England",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": []
   },
   {
     "id": "mary-rose",
@@ -1146,7 +1300,11 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Mary_Rose",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": [
+      "exploration"
+    ]
   },
   {
     "id": "berlin-wall",
@@ -1180,7 +1338,9 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Fall_of_the_Berlin_Wall",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": []
   },
   {
     "id": "salt-march",
@@ -1214,7 +1374,11 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Salt_March",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": [
+      "strategy"
+    ]
   },
   {
     "id": "montgomery-boycott",
@@ -1248,7 +1412,11 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Montgomery_bus_boycott",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": [
+      "strategy"
+    ]
   },
   {
     "id": "new-zealand-vote",
@@ -1282,7 +1450,11 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Women's_suffrage_in_New_Zealand",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": [
+      "strategy"
+    ]
   },
   {
     "id": "haitian-revolution",
@@ -1316,7 +1488,9 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Haitian_Revolution",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": []
   },
   {
     "id": "first-assembly",
@@ -1350,7 +1524,11 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Grand_National_Assembly_of_Turkey",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": [
+      "strategy"
+    ]
   },
   {
     "id": "south-africa-election",
@@ -1384,7 +1562,9 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/1994_South_African_general_election",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": []
   },
   {
     "id": "panama-canal",
@@ -1418,7 +1598,11 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Panama_Canal",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": [
+      "strategy"
+    ]
   },
   {
     "id": "transcontinental-railroad",
@@ -1452,7 +1636,11 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/First_transcontinental_railroad",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": [
+      "strategy"
+    ]
   },
   {
     "id": "wright-flight",
@@ -1486,7 +1674,11 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Wright_Flyer",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": [
+      "adventure"
+    ]
   },
   {
     "id": "four-minute-mile",
@@ -1520,7 +1712,9 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Four-minute_mile",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": []
   },
   {
     "id": "jesse-owens",
@@ -1554,7 +1748,9 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Jesse_Owens",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": []
   },
   {
     "id": "rome-marathon",
@@ -1588,7 +1784,9 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Abebe_Bikila",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": []
   },
   {
     "id": "perfect-ten",
@@ -1622,7 +1820,9 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Nadia_Com%C4%83neci",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": []
   },
   {
     "id": "wilma-rudolph",
@@ -1656,7 +1856,9 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Wilma_Rudolph",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": []
   },
   {
     "id": "boston-261",
@@ -1690,7 +1892,9 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Kathrine_Switzer",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": []
   },
   {
     "id": "kinshasa-fight",
@@ -1724,7 +1928,11 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/The_Rumble_in_the_Jungle",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": [
+      "strategy"
+    ]
   },
   {
     "id": "lake-placid",
@@ -1758,7 +1966,11 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Miracle_on_Ice",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": [
+      "strategy"
+    ]
   },
   {
     "id": "istanbul-final",
@@ -1792,7 +2004,11 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/2005_UEFA_Champions_League_final",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": [
+      "strategy"
+    ]
   },
   {
     "id": "seoul-weightlifting",
@@ -1826,6 +2042,417 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Naim_S%C3%BCleymano%C4%9Flu",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": []
+  },
+  {
+    "id": "negative-six",
+    "category": "science-fiction",
+    "genres": [
+      "horror",
+      "rpg",
+      "puzzles",
+      "mystery",
+      "fiction",
+      "thriller"
+    ],
+    "addedAt": "2026-12-24T00:47:00+03:00",
+    "title": "Il sesto negativo",
+    "genre": "Fantascienza",
+    "minutes": 10,
+    "summary": "Sviluppi fotografie in una stazione polare. Ogni stampa toglie sei minuti alla vita di chi la possiede.",
+    "scenes": [
+      "Il primo foglio mostra la camera oscura dall'alto. Puoi contare i punti bianchi sul tuo cappuccio. Dall'altra parte della panchina, Ada sta avvolgendo la pellicola in un serbatoio. Il suo orologio è sei minuti avanti al tuo.",
+      "Fai scorrere un secondo foglio sotto la lampada rossa. Questa volta Ada è distesa sul pavimento. Le afferri il polso per controllarle il polso. Sotto il tuo pollice le lancette dell'orologio saltano avanti di sei minuti.",
+      "Rimane solo un foglio non esposto. Ada vede un volto premuto contro il lucernario in entrambe le stampe. La stazione abitata più vicina è a quattro giorni di slitta. Ti infila in tasca un paio di pinze d'acciaio."
+    ],
+    "cast": "Tecnico di camera oscura",
+    "mechanic": "Resta nel personaggio. Motiva la scelta con un indizio.",
+    "tasks": [
+      "Tieni traccia del tempo su ciascun polso separatamente.",
+      "Trova un modo per ispezionare l'ultima stampa senza pagarla."
+    ],
+    "dialogue": "Chi ha scattato le fotografie?",
+    "choices": [
+      {
+        "action": "Usa le pinze",
+        "ending": "L'ultima stampa mostra un pilota di salvataggio che taglia il ghiaccio sopra di te. Nessuno dei due orologi si muove. Segni il punto debole sul soffitto e senti il ​​suo trapano cambiare direzione."
+      },
+      {
+        "action": "Tieni la stampa",
+        "ending": "Vedi attraverso gli occhi del pilota. Due corpi giacciono sotto un tetto di vetro. Picchi sul vetro finché la donna di sotto non alza lo sguardo. Ha la tua faccia e le restano sei minuti."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "puzzle": {
+      "question": "Gli orologi hanno 12 minuti di scarto. Chi porta quello più avanti prende un’altra stampa. Di quanti minuti è ora lo scarto?",
+      "answer": 18,
+      "solution": "12 + 6 = 18"
+    }
+  },
+  {
+    "id": "night-tram",
+    "category": "horror",
+    "genres": [
+      "science-fiction",
+      "rpg",
+      "puzzles",
+      "mystery",
+      "fiction",
+      "thriller",
+      "adventure"
+    ],
+    "addedAt": "2026-12-24T00:47:00+03:00",
+    "title": "L'ultima tariffa",
+    "genre": "Horror",
+    "minutes": 10,
+    "summary": "Ogni notte la città fa circolare un tram vuoto attraverso il quartiere allagato per mantenere i binari liberi. Stasera qualcuno ha pagato l’importo esatto.",
+    "scenes": [
+      "Raccogli le monete in un piattino. Sono ancora calde. Il contatore conta tre passeggeri, ma ogni posto è ripiegato. All'interno del parabrezza appare l'impronta di una mano bagnata.",
+      "Al vecchio mercato sale un ragazzo con un barattolo d'aria. Ti implora di saltare la fermata successiva. Sulla mappa del percorso la fermata successiva è il deposito da cui sei partito.",
+      "Tre monete scivolano fuori dal contatore. Il ragazzo ti tiene il barattolo contro l'orecchio. Al suo interno ti senti contare il resto, ogni volta un po' più velocemente."
+    ],
+    "cast": "Tranviere",
+    "mechanic": "Resta nel personaggio. Motiva la scelta con un indizio.",
+    "tasks": [
+      "Disegna il percorso man mano che superi ogni fermata.",
+      "Calcola quante volte è stata pagata la stessa tariffa."
+    ],
+    "dialogue": "Suonerai il campanello al deposito?",
+    "choices": [
+      {
+        "action": "Apri le porte",
+        "ending": "Tre versioni di te scendono sulla banchina. Il più grande prende il tuo cappotto, il più giovane prende il tuo posto. Per la prima volta dopo anni torni a casa alla luce del giorno."
+      },
+      {
+        "action": "Rompi il barattolo",
+        "ending": "Un solo respiro riempie la carrozza. L'acqua fuori cade al livello della strada. Il ragazzo scende al mercato e ti lascia un biglietto asciutto con la data di domani."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "puzzle": {
+      "question": "Il contatore segna 3. A ogni giro conta di nuovo le stesse 3 monete. Quanto segnerà dopo altri tre giri?",
+      "answer": 12,
+      "solution": "3 + 3 × 3 = 12"
+    }
+  },
+  {
+    "id": "salt-choir",
+    "category": "horror",
+    "genres": [
+      "science-fiction",
+      "rpg",
+      "puzzles",
+      "mystery",
+      "fiction",
+      "thriller"
+    ],
+    "addedAt": "2026-12-24T00:47:00+03:00",
+    "title": "Il coro del sale",
+    "genre": "Horror",
+    "minutes": 10,
+    "summary": "Un'esercitazione di salvataggio in miniera raggiunge una camera sigillata da ottant'anni. I lavoratori sottostanti cantano l'elenco dei turni.",
+    "scenes": [
+      "Abbassi un microfono. Dodici voci cantano dodici nomi. Il tredicesimo nome è tuo. Tuo padre cantava questa melodia mentre affilava i coltelli da cucina, lasciando sempre incompiuta la battuta finale.",
+      "La gabbia può ospitare sei persone. Lo mandi vuoto. Ritorna con sei mucchi ordinati di sale, ciascuno del peso di un uomo adulto. Sei voci continuano di seguito.",
+      "Nella seconda discesa si pedala all'interno. Nel raggio della lampada brilla nella roccia una fila di bocche aperte. Tuo padre canta la prima metà del tuo nome e aspetta."
+    ],
+    "cast": "Operatore dell'ascensore",
+    "mechanic": "Resta nel personaggio. Motiva la scelta con un indizio.",
+    "tasks": [
+      "Conta le voci dopo ogni viaggio.",
+      "Decidi se la gabbia trasporta le persone o il loro peso."
+    ],
+    "dialogue": "Come finisce la canzone?",
+    "choices": [
+      {
+        "action": "Finisci il tuo nome",
+        "ending": "La roccia si apre in una cucina. Tuo padre posa il coltello. In alto, la squadra di soccorso pesa una settima pila e cancella silenziosamente il tuo nome dalla lista."
+      },
+      {
+        "action": "Canta i nomi al contrario",
+        "ending": "I mucchi si dissolvono in impronte che conducono fuori dalla miniera. Dodici uomini entrano nello spogliatoio. Uno chiede un coltello per tagliare i lacci degli stivali."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "puzzle": {
+      "question": "La cabina porta sei persone, compreso il manovratore a ogni salita. Quante salite servono per dodici minatori?",
+      "answer": 3,
+      "solution": "5 + 5 + 2 = 12"
+    }
+  },
+  {
+    "id": "blue-hour",
+    "category": "science-fiction",
+    "genres": [
+      "horror",
+      "rpg",
+      "puzzles",
+      "mystery",
+      "fiction",
+      "thriller"
+    ],
+    "addedAt": "2026-12-24T00:47:00+03:00",
+    "title": "Quattro secondi di azzurro",
+    "genre": "Fantascienza",
+    "minutes": 10,
+    "summary": "Su un pianeta con due soli mantieni le saracinesche di una scuola. Un bambino ha disegnato una terza ombra sotto ogni scrivania.",
+    "scenes": [
+      "A mezzogiorno i due soli si sovrappongono per quattro secondi. Ogni scrivania dovrebbe proiettare un'unica ombra. Metti una macchina fotografica accanto alla lavagna e chiedi ai bambini di rimanere perfettamente immobili.",
+      "Nel primo fotogramma una sottile ombra blu striscia fuori da sotto una scrivania. Nella seconda si arrampica sul muro. Nella terza si raggiunge l'interruttore. Il quarto fotogramma è nero.",
+      "Il registro della classe ora contiene un nome in più. Una vocina dietro le persiane chiede se può sedersi vicino alla finestra. I bambini hanno già fatto posto."
+    ],
+    "cast": "Custode della scuola",
+    "mechanic": "Resta nel personaggio. Motiva la scelta con un indizio.",
+    "tasks": [
+      "Disegna l'ombra in ogni fotogramma.",
+      "Individua la luce che proietterebbe un'ombra verso la finestra."
+    ],
+    "dialogue": "Da quale lato della persiana si trova la pupilla?",
+    "choices": [
+      {
+        "action": "Coprire l'obiettivo",
+        "ending": "La forma blu scompare dal muro e si rannicchia all'interno della fotocamera. Quella sera la fotografia di classe ha un volto in più in ogni paio di occhiali."
+      },
+      {
+        "action": "Alzate le tapparelle",
+        "ending": "Un raggio di luce blu sale attraverso il pavimento. Sotto il vetro un'altra classe guarda in alto. Un bambino dall'altra parte ti ha disegnato con tre ombre."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "puzzle": {
+      "question": "La fotocamera scatta una foto al secondo. Quanti secondi passano dal primo scatto alla foto nera?",
+      "answer": 3,
+      "solution": "0 → 1 → 2 → 3"
+    }
+  },
+  {
+    "id": "whale-road",
+    "category": "science-fiction",
+    "genres": [
+      "horror",
+      "rpg",
+      "puzzles",
+      "mystery",
+      "fiction",
+      "thriller",
+      "adventure"
+    ],
+    "addedAt": "2026-12-24T00:47:00+03:00",
+    "title": "La strada delle balene",
+    "genre": "Fantascienza",
+    "minutes": 10,
+    "summary": "Il tuo traghetto segue il richiamo registrato di una balena estinta attraverso la nebbia. Una seconda balena ha cominciato a rispondere dal ponte auto.",
+    "scenes": [
+      "Il museo ti paga per riprodurre la registrazione in mare. Ogni quaranta secondi una nota bassa fa tremare il parabrezza. Stasera la nota di risposta arriva dieci secondi prima ad ogni ripetizione.",
+      "Trovi un camion frigorifero con il motore spento. All'interno, file di cilindri di vetro contengono l'acqua di mare raccolta lungo l'ultima rotta migratoria. Il cilindro più vicino vibra abbastanza forte da poter attraversare lo scaffale.",
+      "Mancano dieci secondi alla coincidenza delle due chiamate. Attraverso l'oblò si vede emergere dall'acqua un dorso scuro. Percorre l'intera lunghezza del traghetto."
+    ],
+    "cast": "Capitano del traghetto",
+    "mechanic": "Resta nel personaggio. Motiva la scelta con un indizio.",
+    "tasks": [
+      "Segna gli intervalli tra le due chiamate su un orologio.",
+      "Prevedi quando il deck inizierà a vibrare prima che la registrazione venga riprodotta."
+    ],
+    "dialogue": "Cosa fare con gli ultimi dieci secondi?",
+    "choices": [
+      {
+        "action": "Interrompe la registrazione",
+        "ending": "Il mazzo canta da solo la nota successiva. Una linea di boe distanti risponde in sequenza, tracciando un passaggio sicuro verso riva. Non ascolterai mai più la cassetta del museo."
+      },
+      {
+        "action": "Svuotare le bombole",
+        "ending": "Un canale nero si apre nella nebbia. Il traghetto gira a sud contro il timone. All'alba i passeggeri guardano i vitelli nuotare accanto alle loro auto attraverso i finestrini del ponte allagato."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "puzzle": {
+      "question": "La prima risposta arriva con 30 secondi di ritardo. Qual è il numero della prima risposta che precede la registrazione?",
+      "answer": 5,
+      "solution": "30 → 20 → 10 → 0 → −10"
+    }
+  },
+  {
+    "id": "red-thread",
+    "category": "horror",
+    "genres": [
+      "science-fiction",
+      "rpg",
+      "puzzles",
+      "mystery",
+      "fiction",
+      "thriller"
+    ],
+    "addedAt": "2026-12-24T00:47:00+03:00",
+    "title": "Il filo rosso",
+    "genre": "Horror",
+    "minutes": 10,
+    "summary": "Il robot chirurgico di una clinica di montagna ha iniziato a cucire le tasche di chiunque entri.",
+    "scenes": [
+      "Arrivi per riparare un ago inceppato. La sala d'attesa è piena di pazienti che tirano le cuciture rosse e ordinate. Una bambina ti offre un paio di forbici smussate con la mano sinistra. La sua mano destra è cucita nel cappotto.",
+      "La macchina registra un'operazione per ogni battito cardiaco rilevato. Il tuo monitor portatile rileva due impulsi nella manica della ragazza. Uno rallenta quando trattiene il respiro. L'altro accelera.",
+      "Fai scivolare una luce dietro la stoffa. Cinque dita proiettano cinque ombre. Quindi un sesto dito si avvolge attorno al manico delle forbici."
+    ],
+    "cast": "Tecnico medico",
+    "mechanic": "Resta nel personaggio. Motiva la scelta con un indizio.",
+    "tasks": [
+      "Confronta i due impulsi mentre la ragazza trattiene il respiro.",
+      "Scegli un modo per separare le ombre senza toccare la manica."
+    ],
+    "dialogue": "Di chi è la mano che tiene le forbici adesso?",
+    "choices": [
+      {
+        "action": "Spegnere la lampada",
+        "ending": "L'impulso extra si ferma. La ragazza libera la mano dal polsino vuoto. Sotto la porta un sottile filo rosso conduce fino alla soleggiata sala d'attesa."
+      },
+      {
+        "action": "Taglia la cucitura",
+        "ending": "Una lancetta dei secondi cade sulle piastrelle e corre sotto il robot. La macchina infila l'ago. Questa volta inizia a cucire insieme le tende."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "puzzle": {
+      "question": "Una spia lampeggia ogni 4 secondi, l’altra ogni 6. Ora lampeggiano insieme. Fra quanti secondi accadrà di nuovo?",
+      "answer": 12,
+      "solution": "4 × 3 = 6 × 2 = 12"
+    }
+  },
+  {
+    "id": "bell-diver",
+    "category": "horror",
+    "genres": [
+      "science-fiction",
+      "rpg",
+      "puzzles",
+      "mystery",
+      "fiction",
+      "thriller",
+      "adventure"
+    ],
+    "addedAt": "2026-12-24T00:47:00+03:00",
+    "title": "Il sommozzatore di campane",
+    "genre": "Horror",
+    "minutes": 10,
+    "summary": "Ripari gli orologi in una città sommersa da una diga. Con l'acqua bassa la campana della chiesa suona una volta per ogni sub che ritorna.",
+    "scenes": [
+      "Quattro di voi scendono dal tetto. L'orologio del campanile si fermò alle otto e un quarto del giorno in cui la valle fu allagata. All'interno della cassa, un pesce d'argento nuota attorno alla lancetta dei minuti.",
+      "Tre subacquei emergono. Senti quattro colpi attraverso il tuo casco. L'indicatore dell'aria è ancora pieno. Dalla piazza sottostante, una lampada lampeggia il segnale che hai accettato di utilizzare se qualcuno fosse rimasto intrappolato.",
+      "Nuoti fino alla vetrina di un negozio. Nel riflesso quattro subacquei sono già seduti sulla barca. Uno sta caricando il tuo orologio di riserva. Le sue lancette si muovono all'indietro verso le otto e un quarto."
+    ],
+    "cast": "Orologiaio subacqueo",
+    "mechanic": "Resta nel personaggio. Motiva la scelta con un indizio.",
+    "tasks": [
+      "Tieni il conto dei tuffatori e dei colpi di campana.",
+      "Individua il primo momento in cui i due conteggi non sono d'accordo."
+    ],
+    "dialogue": "Chi aspetta il quinto colpo?",
+    "choices": [
+      {
+        "action": "Libera la lancetta dei minuti",
+        "ending": "Il pesce sfreccia attraverso gli ingranaggi. L'orologio avanza di un minuto e la piazza si riempie del traffico mattutino. Un negoziante ti fa cenno di aggiustare un orologio che gira al contrario."
+      },
+      {
+        "action": "Rimuovere il batacchio",
+        "ending": "Emergi in silenzio. Sul fondo della barca c'è una muta con sopra il tuo nome. Gli altri ti contano due volte prima di accettare di remare indietro."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "puzzle": {
+      "question": "L’orologio di riserva segna le 8:36. Di quanti minuti deve tornare indietro per segnare l’ora del campanile?",
+      "answer": 21,
+      "solution": "8:36 − 8:15 = 21"
+    }
+  },
+  {
+    "id": "ash-library",
+    "category": "science-fiction",
+    "genres": [
+      "horror",
+      "rpg",
+      "puzzles",
+      "mystery",
+      "fiction",
+      "thriller"
+    ],
+    "addedAt": "2026-12-24T00:47:00+03:00",
+    "title": "Biblioteca di cenere",
+    "genre": "Fantascienza",
+    "minutes": 10,
+    "summary": "Una macchina legge dalle ceneri l'ultima pagina di un libro bruciato. Una vedova ti porta un'urna e una tessera della biblioteca.",
+    "scenes": [
+      "La cartolina appartiene a un tipografo scomparso nell'incendio della tipografia. Dai un cucchiaio di cenere al lettore. Ne emerge una striscia di carta che riporta l'ultima riga di un romanzo poliziesco.",
+      "La vedova scuote la testa. Suo marito impostava sempre per prima l'ultima pagina. Provi con un secondo cucchiaio. La macchina stampa la stessa riga con una parola mancante. Attraverso il vetro vedi una piccola mano che riordina i caratteri.",
+      "Appoggia entrambe le strisce sopra la lampada. La parola mancante è il nome della tua strada. Una terza striscia comincia ad emergere, ancora calda. C'è odore di fumo sul tuo cappotto."
+    ],
+    "cast": "Impiegato d'archivio",
+    "mechanic": "Resta nel personaggio. Motiva la scelta con un indizio.",
+    "tasks": [
+      "Allinea le strisce in base alla punteggiatura.",
+      "Trova l'indirizzo nascosto negli spazi vuoti prima di leggere la terza striscia."
+    ],
+    "dialogue": "Dove inizierà il prossimo incendio?",
+    "choices": [
+      {
+        "action": "Leggi la striscia",
+        "ending": "Fornisce il numero del tuo appartamento. Chiami il vicino in tempo per far uscire tutti. La mattina dopo, tra le rovine, trovi una macchina da stampa che sta ancora impostando l'ultima pagina."
+      },
+      {
+        "action": "Invertire i rulli",
+        "ending": "Il foglio rientra e un uomo tossisce cenere sulla tua scrivania. La vedova lo prende sottobraccio. All'ora di chiusura ogni libro della biblioteca ha perso la prima pagina."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "puzzle": {
+      "question": "Le due cifre del numero civico sommate danno 8. Invertendole, il numero aumenta di 54. Qual era il numero originale?",
+      "answer": 17,
+      "solution": "71 − 54 = 17"
+    }
+  },
+  {
+    "id": "sleep-cars",
+    "category": "science-fiction",
+    "genres": [
+      "horror",
+      "rpg",
+      "puzzles",
+      "mystery",
+      "fiction",
+      "thriller",
+      "adventure"
+    ],
+    "addedAt": "2026-12-24T00:47:00+03:00",
+    "title": "La cuccetta vuota",
+    "genre": "Fantascienza",
+    "minutes": 10,
+    "summary": "Sul treno notturno per il porto lunare vendi ai passeggeri otto ore di sonno. Qualcuno nella cuccetta sette ha comprato una nona ora.",
+    "scenes": [
+      "Timbra i biglietti a mezzanotte. La cuccetta sette è vuota, ma la sua coperta si alza e si abbassa. Nel corridoio una donna con un abito di carta cerca di ricordare in quale scompartimento dorme sua figlia.",
+      "Alle otto si alzano le saracinesche. Tutti i passeggeri si svegliano tranne una bambina nella cuccetta sei. La donna mostra due biglietti. I numeri corrispondono, ma su uno è perforata una mezzaluna e sull'altro c'è un foro rotondo.",
+      "Sovrapponi i fori dei biglietti. Formano il contorno della luna fuori dalla finestra. Per un'ora il treno sarà in eclissi. Una piccola mano esce da sotto la coperta nella cuccetta sette."
+    ],
+    "cast": "Assistente del vagone letto",
+    "mechanic": "Resta nel personaggio. Motiva la scelta con un indizio.",
+    "tasks": [
+      "Disegna i buchi nei due biglietti e sovrapponili.",
+      "Decidi quale cuccetta è sveglia durante l'eclissi."
+    ],
+    "dialogue": "Quale biglietto restituisci alla madre?",
+    "choices": [
+      {
+        "action": "Restituisci la mezzaluna",
+        "ending": "La bambina della cuccetta sei apre gli occhi. Sua madre la porta giù a fare colazione. Nella cuccetta sette una donna molto più anziana si volta e ti chiede di svegliarla nel viaggio di ritorno."
+      },
+      {
+        "action": "Riporta il cerchio",
+        "ending": "La madre si infila nella cuccetta sette e scompare. Quando ritorna il sole la bambina si sveglia da sola. Nel suo pugno ci sono due biglietti di un treno che ha smesso di circolare cinquant'anni fa."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "puzzle": {
+      "question": "Il passeggero della cuccetta sette si è addormentato a mezzanotte. Alle 8:15 quanti minuti di sonno gli restano?",
+      "answer": 45,
+      "solution": "09:00 − 08:15 = 45 min"
+    }
   }
 ]

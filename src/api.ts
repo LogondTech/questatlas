@@ -45,6 +45,7 @@ export async function api(method: string, url: URL, db?: Database) {
       search(
         local.filter((s) => !published || published.has(s.id)),
         q,
+        lang,
       ),
     );
   }

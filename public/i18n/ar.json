@@ -29,7 +29,16 @@
       "تشقّين البطانة. على جهاز الإرسال ورقة بخطكِ تقول «خذي نار معكِ هذه المرة». يلامس الظل حافة النافذة. في الكبسولة مقبس واحد. إما جهاز الإرسال وإما نار."
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
-    "category": "space"
+    "category": "science-fiction",
+    "addedAt": "2026-12-23T21:55:51+03:00",
+    "genres": [
+      "adventure",
+      "thriller",
+      "rpg",
+      "mystery",
+      "horror",
+      "fiction"
+    ]
   },
   {
     "id": "fener",
@@ -61,7 +70,15 @@
       "توقف دوران الضوء. ترتطم أقدام حافية بالدرج. يمتد حبل جرس الرصيف القديم صعودًا في بئر السلّم. وفي الطرف الآخر يدك. لا تذكر متى أمسكت به."
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
-    "category": "survival"
+    "category": "horror",
+    "addedAt": "2026-12-23T21:55:51+03:00",
+    "genres": [
+      "adventure",
+      "thriller",
+      "rpg",
+      "mystery",
+      "fiction"
+    ]
   },
   {
     "id": "bahce",
@@ -93,7 +110,19 @@
       "تنتهي شعبة عند جذور الرمّانة والأخرى عند البذور التي ستحملها القافلة غدًا. الماء لا يكفي للشعبتين. للمرة الأولى سترسمين بيدكِ خطًا على خريطة معلّمكِ."
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
-    "category": "archaeology"
+    "category": "puzzles",
+    "addedAt": "2026-12-23T21:55:51+03:00",
+    "genres": [
+      "adventure",
+      "rpg",
+      "mystery",
+      "fiction"
+    ],
+    "puzzle": {
+      "question": "تحتاج الجذور إلى ٥ أكواب ماء والبذور إلى ٣. ينسكب منك ٣ في الطريق. ما أقل عدد من الأكواب عليك حمله؟",
+      "answer": 11,
+      "solution": "5 + 3 + 3 = 11"
+    }
   },
   {
     "id": "apollo-13",
@@ -126,7 +155,13 @@
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "source": "https://www.nasa.gov/missions/apollo/apollo-13-mission-details/",
-    "category": "history"
+    "category": "history",
+    "addedAt": "2026-12-23T23:56:57+03:00",
+    "genres": [
+      "adventure",
+      "strategy",
+      "thriller"
+    ]
   },
   {
     "id": "sputnik-1",
@@ -160,7 +195,11 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Sputnik_1",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": [
+      "exploration"
+    ]
   },
   {
     "id": "yuri-gagarin",
@@ -194,7 +233,12 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Vostok_1",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": [
+      "adventure",
+      "exploration"
+    ]
   },
   {
     "id": "vostok-6",
@@ -228,7 +272,11 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Vostok_6",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": [
+      "exploration"
+    ]
   },
   {
     "id": "apollo-11",
@@ -262,7 +310,12 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Apollo_11",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": [
+      "adventure",
+      "exploration"
+    ]
   },
   {
     "id": "voyager-2",
@@ -296,7 +349,12 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Voyager_2",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": [
+      "adventure",
+      "exploration"
+    ]
   },
   {
     "id": "hubble-repair",
@@ -330,7 +388,12 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/STS-61",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": [
+      "exploration",
+      "strategy"
+    ]
   },
   {
     "id": "mars-pathfinder",
@@ -364,7 +427,11 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Mars_Pathfinder",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": [
+      "exploration"
+    ]
   },
   {
     "id": "cassini-finale",
@@ -398,7 +465,11 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Cassini%E2%80%93Huygens",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": [
+      "exploration"
+    ]
   },
   {
     "id": "philae-landing",
@@ -432,7 +503,12 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Philae_(spacecraft)",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": [
+      "adventure",
+      "exploration"
+    ]
   },
   {
     "id": "dart-impact",
@@ -466,7 +542,11 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Double_Asteroid_Redirection_Test",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": [
+      "strategy"
+    ]
   },
   {
     "id": "titanic-rescue",
@@ -500,7 +580,12 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Sinking_of_the_Titanic",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": [
+      "adventure",
+      "thriller"
+    ]
   },
   {
     "id": "endurance-expedition",
@@ -534,7 +619,13 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Imperial_Trans-Antarctic_Expedition",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": [
+      "adventure",
+      "exploration",
+      "thriller"
+    ]
   },
   {
     "id": "andes-flight-571",
@@ -568,7 +659,12 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Uruguayan_Air_Force_Flight_571",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": [
+      "adventure",
+      "thriller"
+    ]
   },
   {
     "id": "chile-mine-rescue",
@@ -602,7 +698,13 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/2010_Copiapo_mining_accident",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": [
+      "adventure",
+      "strategy",
+      "thriller"
+    ]
   },
   {
     "id": "hudson-landing",
@@ -636,7 +738,12 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/US_Airways_Flight_1549",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": [
+      "adventure",
+      "thriller"
+    ]
   },
   {
     "id": "thailand-cave-rescue",
@@ -670,7 +777,13 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Tham_Luang_cave_rescue",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": [
+      "adventure",
+      "strategy",
+      "thriller"
+    ]
   },
   {
     "id": "great-fire-of-london",
@@ -704,7 +817,11 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Great_Fire_of_London",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": [
+      "thriller"
+    ]
   },
   {
     "id": "lisbon-earthquake",
@@ -738,7 +855,11 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/1755_Lisbon_earthquake",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": [
+      "thriller"
+    ]
   },
   {
     "id": "boston-molasses-flood",
@@ -772,7 +893,11 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Great_Molasses_Flood",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": [
+      "thriller"
+    ]
   },
   {
     "id": "halifax-explosion",
@@ -806,7 +931,11 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Halifax_Explosion",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": [
+      "thriller"
+    ]
   },
   {
     "id": "rosetta-stone",
@@ -840,7 +969,9 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Rosetta_Stone",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": []
   },
   {
     "id": "tutankhamun",
@@ -874,7 +1005,11 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Discovery_of_the_tomb_of_Tutankhamun",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": [
+      "exploration"
+    ]
   },
   {
     "id": "lascaux-cave",
@@ -908,7 +1043,12 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Lascaux",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": [
+      "adventure",
+      "exploration"
+    ]
   },
   {
     "id": "sutton-hoo",
@@ -942,7 +1082,11 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Sutton_Hoo",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": [
+      "exploration"
+    ]
   },
   {
     "id": "pompeii-casts",
@@ -976,7 +1120,9 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Pompeii",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": []
   },
   {
     "id": "antikythera-mechanism",
@@ -1010,7 +1156,9 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Antikythera_mechanism",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": []
   },
   {
     "id": "terracotta-army",
@@ -1044,7 +1192,9 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Terracotta_Army",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": []
   },
   {
     "id": "ice-man",
@@ -1078,7 +1228,9 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/%C3%96tzi",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": []
   },
   {
     "id": "richard-iii",
@@ -1112,7 +1264,9 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Exhumation_and_reburial_of_Richard_III_of_England",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": []
   },
   {
     "id": "mary-rose",
@@ -1146,7 +1300,11 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Mary_Rose",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": [
+      "exploration"
+    ]
   },
   {
     "id": "berlin-wall",
@@ -1180,7 +1338,9 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Fall_of_the_Berlin_Wall",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": []
   },
   {
     "id": "salt-march",
@@ -1214,7 +1374,11 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Salt_March",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": [
+      "strategy"
+    ]
   },
   {
     "id": "montgomery-boycott",
@@ -1248,7 +1412,11 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Montgomery_bus_boycott",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": [
+      "strategy"
+    ]
   },
   {
     "id": "new-zealand-vote",
@@ -1282,7 +1450,11 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Women's_suffrage_in_New_Zealand",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": [
+      "strategy"
+    ]
   },
   {
     "id": "haitian-revolution",
@@ -1316,7 +1488,9 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Haitian_Revolution",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": []
   },
   {
     "id": "first-assembly",
@@ -1350,7 +1524,11 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Grand_National_Assembly_of_Turkey",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": [
+      "strategy"
+    ]
   },
   {
     "id": "south-africa-election",
@@ -1384,7 +1562,9 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/1994_South_African_general_election",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": []
   },
   {
     "id": "panama-canal",
@@ -1418,7 +1598,11 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Panama_Canal",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": [
+      "strategy"
+    ]
   },
   {
     "id": "transcontinental-railroad",
@@ -1452,7 +1636,11 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/First_transcontinental_railroad",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": [
+      "strategy"
+    ]
   },
   {
     "id": "wright-flight",
@@ -1486,7 +1674,11 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Wright_Flyer",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": [
+      "adventure"
+    ]
   },
   {
     "id": "four-minute-mile",
@@ -1520,7 +1712,9 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Four-minute_mile",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": []
   },
   {
     "id": "jesse-owens",
@@ -1554,7 +1748,9 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Jesse_Owens",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": []
   },
   {
     "id": "rome-marathon",
@@ -1588,7 +1784,9 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Abebe_Bikila",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": []
   },
   {
     "id": "perfect-ten",
@@ -1622,7 +1820,9 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Nadia_Com%C4%83neci",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": []
   },
   {
     "id": "wilma-rudolph",
@@ -1656,7 +1856,9 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Wilma_Rudolph",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": []
   },
   {
     "id": "boston-261",
@@ -1690,7 +1892,9 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Kathrine_Switzer",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": []
   },
   {
     "id": "kinshasa-fight",
@@ -1724,7 +1928,11 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/The_Rumble_in_the_Jungle",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": [
+      "strategy"
+    ]
   },
   {
     "id": "lake-placid",
@@ -1758,7 +1966,11 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Miracle_on_Ice",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": [
+      "strategy"
+    ]
   },
   {
     "id": "istanbul-final",
@@ -1792,7 +2004,11 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/2005_UEFA_Champions_League_final",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": [
+      "strategy"
+    ]
   },
   {
     "id": "seoul-weightlifting",
@@ -1826,6 +2042,417 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Naim_S%C3%BCleymano%C4%9Flu",
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "addedAt": "2026-12-24T00:32:13+03:00",
+    "genres": []
+  },
+  {
+    "id": "negative-six",
+    "category": "science-fiction",
+    "genres": [
+      "horror",
+      "rpg",
+      "puzzles",
+      "mystery",
+      "fiction",
+      "thriller"
+    ],
+    "addedAt": "2026-12-24T00:47:00+03:00",
+    "title": "الصورة السالبة السادسة",
+    "genre": "خيال علمي",
+    "minutes": 10,
+    "summary": "تقوم بتطوير الصور الفوتوغرافية في محطة قطبية. كل طبعة تستغرق ست دقائق من عمر من يحملها.",
+    "scenes": [
+      "تُظهر الورقة الأولى الغرفة المظلمة من الأعلى. يمكنك حساب الغرز البيضاء على قلنسوتك. على الجانب الآخر من الطاولة تلف آدا الفيلم داخل خزان التحميض. ساعتها تسبق ساعتك بست دقائق",
+      "قمت بتمرير ورقة ثانية تحت المصباح الأحمر. هذه المرة آدا مستلقية على الأرض. أمسك معصمها لتفحص نبضها. تحت إبهامك، تقفز عقارب ساعتها إلى الأمام لمدة ست دقائق.",
+      "تبقى ورقة واحدة فقط غير مكشوفة. تكتشف آدا وجهًا مضغوطًا على الكوة في كلتا الطبعتين. أقرب محطة مأهولة على بعد أربعة أيام بالزلاجات. إنها تضع زوجًا من الملقط الفولاذي في جيبك."
+    ],
+    "cast": "فني غرف مظلمة",
+    "mechanic": "تقمص دورك واستند إلى دليل قبل اتخاذ القرار.",
+    "tasks": [
+      "تتبع الوقت على كل معصم على حدة.",
+      "ابحث عن طريقة لفحص النسخة المطبوعة الأخيرة دون دفع ثمنها."
+    ],
+    "dialogue": "من التقط الصور؟",
+    "choices": [
+      {
+        "action": "استخدم الملقط",
+        "ending": "تُظهر الطبعة الأخيرة طيار إنقاذ وهو يقطع الجليد فوقك. لا تتحرك عقارب أي من الساعتين. تضع علامة على أرق نقطة في السقف فتسمع المثقاب يغيّر اتجاهه."
+      },
+      {
+        "action": "أمسك الصورة بيدك",
+        "ending": "ترى من خلال عيون الطيار. جثتان ترقدان تحت سقف زجاجي. تطرق الزجاج حتى ترفع المرأة في الأسفل رأسها. لها وجهك ولم يبق لها سوى ست دقائق."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "puzzle": {
+      "question": "الفارق الآن ١٢ دقيقة. إذا حمل صاحب الساعة المتقدمة صورة أخرى فكم دقيقة يصبح الفارق؟",
+      "answer": 18,
+      "solution": "12 + 6 = 18"
+    }
+  },
+  {
+    "id": "night-tram",
+    "category": "horror",
+    "genres": [
+      "science-fiction",
+      "rpg",
+      "puzzles",
+      "mystery",
+      "fiction",
+      "thriller",
+      "adventure"
+    ],
+    "addedAt": "2026-12-24T00:47:00+03:00",
+    "title": "الأجرة الأخيرة",
+    "genre": "رعب",
+    "minutes": 10,
+    "summary": "تدير المدينة ترامًا فارغًا عبر المنطقة التي غمرتها الفيضانات كل ليلة لإبقاء القضبان خالية. الليلة دفع أحدهم الأجرة كاملة بلا زيادة.",
+    "scenes": [
+      "تجمع القطع النقدية في صحن صغير. ما زالت دافئة. يحسب عداد الأجرة ثلاثة ركاب، ولكن كل مقعد مطوي. تظهر بصمة يد مبللة على الجزء الداخلي من الزجاج الأمامي.",
+      "في السوق القديم يصعد صبي إلى الترام حاملاً جرة من الهواء. يطلب منك تخطي المحطة التالية. على خريطة الطريق، المحطة التالية هي المستودع الذي بدأت منه.",
+      "تنزلق ثلاث عملات معدنية إلى خارج العداد. يحمل الصبي الجرة على أذنك. وفي داخله تسمع صوتك وأنت تعدّ النقود، بشكل أسرع قليلاً في كل مرة."
+    ],
+    "cast": "سائق الترام",
+    "mechanic": "تقمص دورك واستند إلى دليل قبل اتخاذ القرار.",
+    "tasks": [
+      "ارسم المسار أثناء مرورك بكل محطة.",
+      "احسب عدد المرات التي تم فيها دفع نفس الأجرة."
+    ],
+    "dialogue": "هل ستدق الجرس في المستودع؟",
+    "choices": [
+      {
+        "action": "افتح الأبواب",
+        "ending": "تنزل ثلاث نسخ منك إلى الرصيف. الأكبر يأخذ معطفك، والأصغر يأخذ مكانك. لأول مرة منذ سنوات تعود إلى المنزل في وضح النهار."
+      },
+      {
+        "action": "اكسر المرطبان",
+        "ending": "نفس واحد يملأ العربة. المياه في الخارج تنخفض إلى مستوى الشارع. ينزل الصبي عند السوق ويترك لك تذكرة جافة بتاريخ غد."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "puzzle": {
+      "question": "يشير العدّاد إلى ٣ ويحسب العملات الثلاث نفسها في كل دورة. كم سيشير بعد ثلاث دورات أخرى؟",
+      "answer": 12,
+      "solution": "3 + 3 × 3 = 12"
+    }
+  },
+  {
+    "id": "salt-choir",
+    "category": "horror",
+    "genres": [
+      "science-fiction",
+      "rpg",
+      "puzzles",
+      "mystery",
+      "fiction",
+      "thriller"
+    ],
+    "addedAt": "2026-12-24T00:47:00+03:00",
+    "title": "جوقة الملح",
+    "genre": "رعب",
+    "minutes": 10,
+    "summary": "يصل تمرين إنقاذ الألغام إلى غرفة مغلقة منذ ثمانين عامًا. العمال أدناه يغنون قائمة الورديات.",
+    "scenes": [
+      "قمت بخفض الميكروفون. اثنا عشر صوتًا يغني اثني عشر اسمًا. الاسم الثالث عشر هو لك. كان والدك يغني هذه النغمة أثناء شحذ سكاكين مطبخه، وكان دائمًا يترك القطعة الأخيرة غير مكتملة.",
+      "القفص يتسع لستة أشخاص. قمت بإرساله إلى أسفل فارغة. تعود ومعها ستة أكوام مرتبة من الملح، كل منها بوزن رجل بالغ. ستة أصوات تستمر أدناه.",
+      "في النزول الثاني تركب بالداخل. في شعاع المصباح، يتلألأ صف من الأفواه المفتوحة في الصخر. والدك يغني النصف الأول من اسمك وينتظر."
+    ],
+    "cast": "مشغل الرفع",
+    "mechanic": "تقمص دورك واستند إلى دليل قبل اتخاذ القرار.",
+    "tasks": [
+      "عد الأصوات بعد كل رحلة.",
+      "قرر ما إذا كان القفص يحمل الأشخاص أو وزنهم."
+    ],
+    "dialogue": "كيف تنتهي الأغنية؟",
+    "choices": [
+      {
+        "action": "انهي اسمك",
+        "ending": "الصخرة تفتح على المطبخ. والدك يضع السكين جانبا. في الأعلى، يزن فريق الإنقاذ الكومة السابعة ويقوم بشطب اسمك من القائمة بهدوء."
+      },
+      {
+        "action": "ردد الأسماء بالعكس",
+        "ending": "تذوب الأكوام في آثار أقدام تؤدي إلى خارج المنجم. دخل اثنا عشر رجلاً إلى غرفة تغيير الملابس. يطلب أحدهم سكينًا لقطع أربطة حذائه."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "puzzle": {
+      "question": "يتسع المصعد لستة أشخاص بمن فيهم المشغّل في كل صعود. كم رحلة صعود تلزم لنقل اثني عشر عاملًا؟",
+      "answer": 3,
+      "solution": "5 + 5 + 2 = 12"
+    }
+  },
+  {
+    "id": "blue-hour",
+    "category": "science-fiction",
+    "genres": [
+      "horror",
+      "rpg",
+      "puzzles",
+      "mystery",
+      "fiction",
+      "thriller"
+    ],
+    "addedAt": "2026-12-24T00:47:00+03:00",
+    "title": "أربع ثوان من اللون الأزرق",
+    "genre": "خيال علمي",
+    "minutes": 10,
+    "summary": "على كوكب له شمسان، تقوم بصيانة مصاريع المدرسة. قام طفل برسم ظل ثالث تحت كل مكتب.",
+    "scenes": [
+      "عند الظهر تتداخل الشمسان لمدة أربع ثواني. يجب أن يلقي كل مكتب ظلًا واحدًا. تضع كاميرا بجانب السبورة وتطلب من الأطفال أن يقفوا ساكنين تمامًا.",
+      "في الإطار الأول، يزحف ظل أزرق رقيق من أسفل المكتب. وفي الثانية يتسلق الجدار. وفي الثالثة يصل إلى التبديل. الإطار الرابع أسود.",
+      "يحتوي سجل الفصل الآن على اسم آخر. صوت صغير خلف المصاريع يسأل عما إذا كان يمكنه الجلوس بالقرب من النافذة. لقد أفسح الأطفال المجال بالفعل."
+    ],
+    "cast": "حارس المدرسة",
+    "mechanic": "تقمص دورك واستند إلى دليل قبل اتخاذ القرار.",
+    "tasks": [
+      "ارسم الظل في كل إطار.",
+      "حدد موقع الضوء الذي من شأنه أن يلقي بظلاله على النافذة."
+    ],
+    "dialogue": "على أي جانب من المصراع يقع التلميذ؟",
+    "choices": [
+      {
+        "action": "قم بتغطية العدسة",
+        "ending": "يختفي الشكل الأزرق من على الحائط ويتجعد داخل الكاميرا. في ذلك المساء، كان لصورة الفصل وجه إضافي في كل زوج من النظارات."
+      },
+      {
+        "action": "ارفع الستائر",
+        "ending": "عمود من الضوء الأزرق يرتفع عبر الأرض. تحت الزجاج ينظر فصل دراسي آخر. لقد رسمك طفل على الجانب الآخر بثلاثة ظلال."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "puzzle": {
+      "question": "تلتقط الكاميرا صورة كل ثانية. كم ثانية تمر بين الصورة الأولى والصورة السوداء؟",
+      "answer": 3,
+      "solution": "0 → 1 → 2 → 3"
+    }
+  },
+  {
+    "id": "whale-road",
+    "category": "science-fiction",
+    "genres": [
+      "horror",
+      "rpg",
+      "puzzles",
+      "mystery",
+      "fiction",
+      "thriller",
+      "adventure"
+    ],
+    "addedAt": "2026-12-24T00:47:00+03:00",
+    "title": "طريق الحوت",
+    "genre": "خيال علمي",
+    "minutes": 10,
+    "summary": "تتبع العبارة الخاصة بك نداء مسجل لحوت منقرض عبر الضباب. بدأ الحوت الثاني بالرد من سطح السيارة.",
+    "scenes": [
+      "المتحف يدفع لك مقابل تشغيل التسجيل في البحر. كل أربعين ثانية، تصدر نغمة منخفضة تهز الزجاج الأمامي. الليلة تصل ملاحظة الرد قبل عشر ثوانٍ من كل تكرار.",
+      "تجد شاحنة مبردة ومحركها متوقف. وفي الداخل، توجد صفوف من الأسطوانات الزجاجية تحتوي على مياه البحر المجمعة على طول طريق الهجرة الأخير. أقرب أسطوانة تهتز بقوة كافية للسير عبر الرف.",
+      "هناك عشر ثوانٍ متبقية قبل أن تتزامن المكالمتان. من خلال الكوة ترى ظهرًا مظلمًا يرتفع من الماء. يمتد على طول العبارة بالكامل."
+    ],
+    "cast": "كابتن العبارة",
+    "mechanic": "تقمص دورك واستند إلى دليل قبل اتخاذ القرار.",
+    "tasks": [
+      "ضع علامة على الفجوات بين المكالمتين على مدار الساعة.",
+      "توقع متى ستبدأ المجموعة في الاهتزاز قبل تشغيل التسجيل."
+    ],
+    "dialogue": "ماذا تفعل في العشر ثواني الأخيرة؟",
+    "choices": [
+      {
+        "action": "أوقف التسجيل",
+        "ending": "سطح السفينة يغني النغمة التالية وحدها. يجيب خط من العوامات البعيدة بالتسلسل، متتبعًا ممرًا آمنًا إلى الشاطئ. لن تقوم بتشغيل شريط المتحف مرة أخرى."
+      },
+      {
+        "action": "إفراغ الاسطوانات",
+        "ending": "تفتح قناة سوداء في الضباب. تتجه العبارة جنوبًا مقابل الدفة. وبحلول الفجر، كان الركاب يشاهدون العجول تسبح بجانب سياراتهم من خلال نوافذ السطح الذي غمرته المياه."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "puzzle": {
+      "question": "يتأخر الرد الأول ٣٠ ثانية. ما رقم أول رد يسبق التسجيل؟",
+      "answer": 5,
+      "solution": "30 → 20 → 10 → 0 → −10"
+    }
+  },
+  {
+    "id": "red-thread",
+    "category": "horror",
+    "genres": [
+      "science-fiction",
+      "rpg",
+      "puzzles",
+      "mystery",
+      "fiction",
+      "thriller"
+    ],
+    "addedAt": "2026-12-24T00:47:00+03:00",
+    "title": "الخيط الأحمر",
+    "genre": "رعب",
+    "minutes": 10,
+    "summary": "بدأ الروبوت الجراحي في عيادة جبلية بخياطة جيوب كل من يدخل إليها.",
+    "scenes": [
+      "وصلت لإصلاح إبرة محشورة. غرفة الانتظار مليئة بالمرضى الذين يجرون طبقات حمراء أنيقة. فتاة صغيرة تقدم لك مقصًا غير حاد بيدها اليسرى. يدها اليمنى مخيطة في معطفها.",
+      "يسجل الجهاز عملية واحدة لكل نبضة قلب يكتشفها. وجدت شاشتك المحمولة نبضتين في أكمام الفتاة. يتباطأ المرء عندما تحبس أنفاسها. والآخر يسرع.",
+      "تنزلق ضوءًا خلف القماش. خمسة أصابع تلقي خمسة ظلال. ثم يلتف الإصبع السادس حول مقبض المقص."
+    ],
+    "cast": "فني طبي",
+    "mechanic": "تقمص دورك واستند إلى دليل قبل اتخاذ القرار.",
+    "tasks": [
+      "قارن بين النبضتين بينما تحبس الفتاة أنفاسها.",
+      "اختر طريقة لفصل الظلال دون لمس الغلاف."
+    ],
+    "dialogue": "من يحمل المقص الآن؟",
+    "choices": [
+      {
+        "action": "أطفئ المصباح",
+        "ending": "يتوقف النبض الزائد. تسحب الفتاة يدها من خلال الكفة الفارغة. تحت الباب يوجد خيط أحمر رفيع يؤدي إلى غرفة الانتظار المضاءة بنور الشمس."
+      },
+      {
+        "action": "اقطع الغرزة",
+        "ending": "تسقط اليد الثانية على البلاط وتسقط أسفل الروبوت. تقوم الآلة بتمرير إبرتها. هذه المرة يبدأ بخياطة الستائر معًا."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "puzzle": {
+      "question": "يومض ضوء كل ٤ ثوانٍ والآخر كل ٦ ثوانٍ. ومضا معًا الآن. بعد كم ثانية يتزامنان مجددًا؟",
+      "answer": 12,
+      "solution": "4 × 3 = 6 × 2 = 12"
+    }
+  },
+  {
+    "id": "bell-diver",
+    "category": "horror",
+    "genres": [
+      "science-fiction",
+      "rpg",
+      "puzzles",
+      "mystery",
+      "fiction",
+      "thriller",
+      "adventure"
+    ],
+    "addedAt": "2026-12-24T00:47:00+03:00",
+    "title": "غواص الجرس",
+    "genre": "رعب",
+    "minutes": 10,
+    "summary": "تقوم بإصلاح الساعات في بلدة مغمورة بالسد. عند انخفاض المياه، يقرع جرس الكنيسة مرة واحدة لكل غواص يعود.",
+    "scenes": [
+      "أربعة منكم ينزلون من خلال السقف. توقفت ساعة برج الكنيسة عند الساعة الثامنة والربع يوم غمر الوادي. داخل العلبة، تسبح سمكة فضية حول عقرب الدقائق.",
+      "سطح ثلاثة غواصين. تسمع أربع ضربات من خلال خوذتك. لا يزال مقياس الهواء الخاص بك يقرأ بالكامل. من المربع الموجود بالأسفل، يومض مصباح بالإشارة التي وافقت على استخدامها إذا حوصر أي شخص.",
+      "أنت تسبح إلى نافذة المتجر. في الانعكاس، يجلس أربعة غواصين بالفعل في القارب. الأول هو لف ساعتك الاحتياطية. تتحرك عقاربها إلى الخلف نحو الساعة الثامنة والربع."
+    ],
+    "cast": "صانع ساعات تحت الماء",
+    "mechanic": "تقمص دورك واستند إلى دليل قبل اتخاذ القرار.",
+    "tasks": [
+      "احتفظ بسجل للغواصين وضربات الجرس.",
+      "حدد اللحظة الأولى التي يختلف فيها الحسابان."
+    ],
+    "dialogue": "من ينتظر السكتة الدماغية الخامسة؟",
+    "choices": [
+      {
+        "action": "حرر عقرب الدقائق",
+        "ending": "السمكة تنطلق عبر التروس. تتقدم الساعة دقيقة واحدة وتمتلئ الساحة بحركة المرور في الصباح. يوجهك صاحب متجر لإصلاح ساعة تعمل للخلف."
+      },
+      {
+        "action": "انزع لسان الجرس",
+        "ending": "أنت تطفو على السطح في صمت. في الجزء السفلي من القارب توجد بدلة مبللة عليها اسمك. يحسبك الآخرون مرتين قبل أن يوافقوا على التراجع."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "puzzle": {
+      "question": "تشير الساعة الاحتياطية إلى ٨:٣٦. كم دقيقة عليها أن تعود إلى الوراء لتطابق ساعة البرج؟",
+      "answer": 21,
+      "solution": "8:36 − 8:15 = 21"
+    }
+  },
+  {
+    "id": "ash-library",
+    "category": "science-fiction",
+    "genres": [
+      "horror",
+      "rpg",
+      "puzzles",
+      "mystery",
+      "fiction",
+      "thriller"
+    ],
+    "addedAt": "2026-12-24T00:47:00+03:00",
+    "title": "مكتبة الرماد",
+    "genre": "خيال علمي",
+    "minutes": 10,
+    "summary": "آلة تقرأ الصفحة الأخيرة من كتاب محترق من رماده. أرملة تجلب لك جرة وبطاقة مكتبة.",
+    "scenes": [
+      "البطاقة مملوكة لعامل طباعة اختفى في حريق مطبعة. أنت تغذي ملعقة من الرماد في القارئ. يظهر شريط من الورق يحمل السطر الأخير من رواية بوليسية.",
+      "الأرملة تهز رأسها. يقوم زوجها دائمًا بتعيين الصفحة الأخيرة أولاً. يمكنك تجربة ملعقة ثانية. يقوم الجهاز بطباعة نفس السطر مع فقدان كلمة واحدة. من خلال الزجاج ترى يدًا صغيرة تعيد ترتيب الكتابة.",
+      "يمكنك وضع كلا الشريطين فوق المصباح. الكلمة المفقودة هي اسم الشارع الخاص بك. يبدأ الشريط الثالث في الظهور، ولا يزال ساخنًا. هناك رائحة دخان على معطفك."
+    ],
+    "cast": "كاتب الأرشيف",
+    "mechanic": "تقمص دورك واستند إلى دليل قبل اتخاذ القرار.",
+    "tasks": [
+      "قم بمحاذاة الشرائط بواسطة علامات الترقيم.",
+      "ابحث عن العنوان المخفي في الفجوات قبل قراءة الشريط الثالث."
+    ],
+    "dialogue": "أين سيبدأ الحريق القادم؟",
+    "choices": [
+      {
+        "action": "اقرأ الشريط",
+        "ending": "يعطي رقم شقتك. يمكنك الاتصال بالجار في الوقت المناسب لإخراج الجميع. في الأنقاض في صباح اليوم التالي تجد مطبعة لا تزال تطبع الصفحة الأخيرة."
+      },
+      {
+        "action": "عكس البكرات",
+        "ending": "تنزلق الورقة مرة أخرى إلى الداخل ويسعل رجل الرماد على مكتبك. الأرملة تأخذ ذراعه. بحلول وقت الإغلاق، فقد كل كتاب في المكتبة صفحته الأولى."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "puzzle": {
+      "question": "مجموع رقمي المنزل ٨. إذا عكست ترتيبهما زاد العدد بمقدار ٥٤. ما رقم المنزل الأصلي؟",
+      "answer": 17,
+      "solution": "71 − 54 = 17"
+    }
+  },
+  {
+    "id": "sleep-cars",
+    "category": "science-fiction",
+    "genres": [
+      "horror",
+      "rpg",
+      "puzzles",
+      "mystery",
+      "fiction",
+      "thriller",
+      "adventure"
+    ],
+    "addedAt": "2026-12-24T00:47:00+03:00",
+    "title": "السرير الفارغ",
+    "genre": "خيال علمي",
+    "minutes": 10,
+    "summary": "في قطار الليل المتجه إلى الميناء القمري تبيع الركاب ثماني ساعات من النوم. اشترى راكب السرير السابع ساعة تاسعة.",
+    "scenes": [
+      "تثقب التذاكر عند منتصف الليل. السرير السابع فارغ لكن غطاءه يعلو ويهبط. في الممر تحاول امرأة ترتدي ثوبًا ورقيًا أن تتذكر في أي مقصورة تنام ابنتها.",
+      "في الثامنة ترتفع الستائر. يستيقظ الجميع إلا طفلة في السرير السادس. تريك المرأة تذكرتين تحملان الرقم نفسه. في إحداهما ثقب على شكل هلال وفي الأخرى ثقب دائري.",
+      "تضع التذكرتين إحداهما فوق الأخرى فيرسم الثقبان شكل القمر خلف النافذة. سيبقى القطار في ظل الخسوف ساعة كاملة. تمتد يد صغيرة من تحت غطاء السرير السابع."
+    ],
+    "cast": "مراقب عربة النوم",
+    "mechanic": "تقمص دورك واستند إلى دليل قبل اتخاذ القرار.",
+    "tasks": [
+      "ارسم الثقبين ثم طابق الرسمين.",
+      "حدد أي الراكبين يستيقظ أثناء الخسوف."
+    ],
+    "dialogue": "أي التذكرتين تعيد إلى الأم؟",
+    "choices": [
+      {
+        "action": "أعد تذكرة الهلال",
+        "ending": "تفتح الطفلة في السرير السادس عينيها وتأخذها أمها إلى الإفطار. في السرير السابع تتقلب امرأة مسنة وتطلب منك إيقاظها في رحلة العودة."
+      },
+      {
+        "action": "أعد تذكرة الدائرة",
+        "ending": "تصعد الأم إلى السرير السابع وتختفي. عندما تعود الشمس تستيقظ الطفلة وحدها. في يدها تذكرتان لقطار توقفت رحلاته قبل خمسين عامًا."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "puzzle": {
+      "question": "نام راكب السرير السابع عند منتصف الليل. كم دقيقة تبقّت من نومه المدفوع عند الساعة ٨:١٥؟",
+      "answer": 45,
+      "solution": "09:00 − 08:15 = 45 min"
+    }
   }
 ]

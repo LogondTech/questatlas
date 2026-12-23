@@ -1,19 +1,10 @@
+import Puzzle from "./Puzzle";
+import { ArrowLeft } from "lucide-react";
+import { belongs, ordered } from "../src/browse";
 import Policy from "./Policy";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import {
-  ArrowRight,
-  ArrowLeft,
-  Download,
-  Braces,
-  Clock3,
-  Orbit,
-  LifeBuoy,
-  Landmark,
-  Trophy,
-  Amphora,
-  Code2,
-} from "lucide-react";
+import { Download, Braces, Clock3, Code2 } from "lucide-react";
 import { editions } from "../src/editions";
 import {
   words,
@@ -31,24 +22,13 @@ import {
 } from "../src/languages";
 import { Header } from "./SiteHeader";
 import { photo, storyCover } from "./images";
-import StoryCard from "./StoryCard";
+
 import Library from "./Library";
 import EndingPreview from "./EndingPreview";
-const picks = [
-  "apollo-11",
-  "hudson-landing",
-  "tutankhamun",
-  "montgomery-boycott",
-  "istanbul-final",
-  "cassini-finale",
-  "wilma-rudolph",
-  "pompeii-casts",
-];
-function selection(lang: Lang) {
-  return picks.map((id) => editions[lang].find((s) => s.id === id)!);
-}
 function heading(lang: Lang, route: string) {
   const t = words[lang];
+  if (route.startsWith("catalog/page/"))
+    return t.library + " · " + t.page + " " + route.split("/").at(-1);
   const sections: Record<string, string> = {
     privacy: t.privacy,
     cookies: t.cookies,
@@ -72,7 +52,7 @@ export function seo(lang: Lang, route = ""): Metadata {
     s?.summary ??
     (cat
       ? editions[lang]
-          .filter((s) => s.category === cat && s.source)
+          .filter((s) => belongs(s, cat))
           .slice(0, 4)
           .map((s) => s.title)
           .join(" · ")
@@ -86,7 +66,7 @@ export function seo(lang: Lang, route = ""): Metadata {
   const images = [
     origin +
       storyCover(
-        s?.id ?? selection(lang).find((s) => !cat || s.category === cat)!.id,
+        s?.id ?? ordered(editions[lang]).find((s) => belongs(s, cat))!.id,
       ),
   ];
   return {
@@ -107,92 +87,73 @@ export function seo(lang: Lang, route = ""): Metadata {
 function Topics({ lang, current }: { lang: Lang; current?: string }) {
   const t = words[lang];
   return (
-    <nav className="topics" aria-label={t.topics}>
-      {categories.map((c, i) => {
-        const Icon = [Orbit, LifeBuoy, Amphora, Landmark, Trophy][i];
-        return (
+    <nav className="rail" aria-label={t.topics}>
+      <a
+        href={url(lang, "catalog")}
+        aria-current={!current ? "page" : undefined}
+      >
+        {t.all}
+        <small>{editions[lang].length}</small>
+      </a>
+      {categories.map((c) => (
+        <div key={c}>
+          {(c === "horror" || c === "space") && (
+            <strong>{c === "space" ? t.subjects : t.modes}</strong>
+          )}
           <a
-            key={c}
-            aria-current={current === c ? "page" : undefined}
             href={url(lang, "categories/" + c)}
+            aria-current={current === c ? "page" : undefined}
           >
-            <Icon size={19} />
             {t.categories[c]}
             <small>
               {editions[lang]
-                .filter((s) => s.category === c)
+                .filter((s) => belongs(s, c))
                 .length.toLocaleString(lang)}
             </small>
           </a>
-        );
-      })}
+        </div>
+      ))}
     </nav>
   );
 }
 export function Home({ lang }: { lang: Lang }) {
-  const t = words[lang],
-    [s, ...others] = selection(lang);
-  return (
-    <>
-      <Header lang={lang} />
-      <main className="container" id="main">
-        <section className="lead">
-          <img fetchPriority="high" src={storyCover(s.id)} alt="" />
-          <div className="lead-text">
-            <p className="kicker">
-              <span />
-              {t.feature} · {s.year}
-            </p>
-            <h1>
-              {s.title.split(" · ")[0]}
-              <br />
-              {s.title.split(" · ")[1]}
-            </h1>
-            <p>{s.summary}</p>
-            <a className="button button-primary" href={path(lang, s.id)}>
-              {t.open}
-              <ArrowRight size={18} />
-            </a>
-          </div>
-        </section>
-        <Topics lang={lang} />
-        <section className="shelf">
-          <div className="shelf-head">
-            <h2>{t.collection}</h2>
-            <a className="text-link" href={url(lang, "catalog")}>
-              {t.catalog} · {editions[lang].length.toLocaleString(lang)}{" "}
-              <ArrowRight size={17} />
-            </a>
-          </div>
-          <div className="story-grid">
-            {[
-              ...others,
-              editions[lang].find((s) => s.id === "hubble-repair")!,
-            ].map((s) => (
-              <StoryCard key={s.id} lang={lang} story={s} />
-            ))}
-          </div>
-        </section>
-        <section className="shelf">
-          <div className="shelf-head">
-            <h2>{t.fiction}</h2>
-          </div>
-          <div className="story-grid trio">
-            {editions[lang]
-              .filter((s) => !s.source)
-              .map((s) => (
-                <StoryCard key={s.id} lang={lang} story={s} />
-              ))}
-          </div>
-        </section>
-      </main>
-    </>
-  );
+  return <Directory lang={lang} route="" />;
 }
 export function Directory({ lang, route }: { lang: Lang; route: string }) {
   const t = words[lang],
     cat = route.startsWith("categories/") ? route.split("/")[1] : undefined;
-  const stories = editions[lang].filter((s) => !cat || s.category === cat);
+  const stories = ordered(editions[lang].filter((s) => belongs(s, cat)));
+  if (
+    !route ||
+    route === "catalog" ||
+    route.startsWith("catalog/page/") ||
+    cat
+  ) {
+    const page = Number(route.split("/")[2] || 1);
+    return (
+      <>
+        <Header lang={lang} route={route} />
+        <main id="main" className="container browse">
+          <Topics lang={lang} current={cat} />
+          <section className="shelf">
+            <Library
+              lang={lang}
+              stories={stories}
+              route={route}
+              initialPage={page}
+              heading={
+                !route
+                  ? t.newest
+                  : cat
+                    ? t.categories[cat as Category]
+                    : t.library
+              }
+            />
+          </section>
+        </main>
+      </>
+    );
+  }
   const sections = route === "sitemap" || route === "categories";
   return (
     <>
@@ -247,7 +208,7 @@ export function Directory({ lang, route }: { lang: Lang; route: string }) {
         ) : (
           <>
             <p className="page-intro">{t.intro}</p>
-            <Topics lang={lang} current={cat} />
+
             {sections ? (
               <>
                 {route === "sitemap" && (
@@ -267,7 +228,11 @@ export function Directory({ lang, route }: { lang: Lang; route: string }) {
                     <section key={c}>
                       <a href={url(lang, "categories/" + c)}>
                         <img
-                          src={storyCover(picks[i])}
+                          src={storyCover(
+                            stories.filter((s) => belongs(s, c))[
+                              i % stories.filter((s) => belongs(s, c)).length
+                            ].id,
+                          )}
                           width="480"
                           height="220"
                           alt=""
@@ -275,7 +240,7 @@ export function Directory({ lang, route }: { lang: Lang; route: string }) {
                         <h2>{t.categories[c]} ↗</h2>
                       </a>
                       {stories
-                        .filter((s) => s.category === c)
+                        .filter((s) => belongs(s, c))
                         .map((s) => (
                           <a
                             className="index-link"
@@ -292,9 +257,7 @@ export function Directory({ lang, route }: { lang: Lang; route: string }) {
                   ))}
                 </div>
               </>
-            ) : (
-              <Library stories={stories} lang={lang} />
-            )}
+            ) : null}
           </>
         )}
       </main>
@@ -308,7 +271,7 @@ export function Reader({ lang, id }: { lang: Lang; id: string }) {
   const category = s.category as Category;
   const file = download(lang, s.id),
     image = photo(s.id);
-  const group = editions[lang].filter((r) => r.category === category);
+  const group = ordered(editions[lang].filter((r) => belongs(r, category)));
   const next = group[(group.indexOf(s) + 1) % group.length];
   return (
     <>
@@ -360,12 +323,27 @@ export function Reader({ lang, id }: { lang: Lang; id: string }) {
                   {s.minutes.toLocaleString(lang)} {t.minutes}
                 </span>
                 {s.source ? t.views : t.paths}
+                <time dateTime={s.addedAt}>
+                  {t.added} ·{" "}
+                  {new Date(s.addedAt).toLocaleDateString(lang, {
+                    timeZone: "Europe/Istanbul",
+                  })}
+                </time>
               </div>
             </div>
           </div>
           <div className="detail-grid">
             <div className="detail-copy">
               <section className="prose" itemProp="articleBody">
+                {!s.source && (
+                  <p>
+                    <strong>
+                      {t.cast} · {s.cast}
+                    </strong>
+                    <br />
+                    {s.tasks[0]}
+                  </p>
+                )}
                 {s.scenes.map((scene, i) => (
                   <p key={i}>{scene}</p>
                 ))}
@@ -377,6 +355,7 @@ export function Reader({ lang, id }: { lang: Lang; id: string }) {
                   </a>
                 )}
               </section>
+              {s.puzzle && <Puzzle lang={lang} puzzle={s.puzzle} />}
               <EndingPreview
                 choices={s.choices}
                 heading={s.source ? t.history : t.choose}
