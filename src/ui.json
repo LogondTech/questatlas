@@ -77,7 +77,7 @@
     "status": "QuestAtlas bağımsız bir geliştirme projesidir. Bu teknik açıklama taslaktır. Veri sorumlusunun kimliği, özel başvuru kanalı, saklama süreleri ve uluslararası aktarım koşulları henüz kesinleşmedi. Kişisel bilgilerinizi herkese açık GitHub kayıtlarına yazmayın.",
     "processing": "Okumak ve indirmek için hesap gerekmez. Cloudflare sayfaları sunmak ve ağı korumak için IP adresini ve istek bilgilerini işleyebilir. Katalog araması tarayıcıda çalışır. Doğrudan API sorguları sunucuya iletilir. Harici bağlantıları açtığınızda ilgili sitenin kuralları geçerlidir.",
     "profileNote": "GitHub girişi etkinleştirilirse profil ve yetki yönetimi için GitHub kimliği, kullanıcı adı, görünen ad, rol, hesap durumu ve oturum özetleri D1’de tutulur. Çıkış mevcut oturumu sonlandırır, profili silmez.",
-    "cookieNote": "Uygulama reklam veya analiz çerezi kullanmaz. Dil adresle belirlenir. Aşağıdaki zorunlu çerezler yalnızca giriş sırasında kullanılır. Tarayıcı ayarlarından silinebilir veya engellenebilir. Engellemek girişi durdurabilir. Cloudflare kendi güvenlik çerezlerini kullanabilir.",
+    "cookieNote": "Uygulama reklam veya analiz çerezi kullanmaz. Dil adresle belirlenir. Aşağıdaki zorunlu çerezler yalnızca giriş sırasında kullanılır. Tarayıcı ayarlarından silinebilir veya engellenebilir. Engellemek girişi durdurabilir. Cloudflare kendi güvenlik çerezlerini kullanabilir. Tema ve dil seçimin bu tarayıcıda yerel olarak saklanır. Site verilerini temizleyerek silebilirsin.",
     "oauth": "GitHub doğrulaması · en fazla 10 dakika",
     "session": "Oturum · en fazla 7 gün",
     "rightsNote": "Uygulanabilir hukuka göre bilgi alma, erişim, düzeltme, silme ve itiraz haklarınız olabilir. Türkiye’de KVKK m. 11 ve 13 kapsamındaki talepler önce veri sorumlusuna yöneltilir. AB’de GDPR kapsamında yerel denetim makamına şikâyet hakkı bulunur. Dil seçimi hangi hukukun uygulanacağını belirlemez.",
@@ -91,7 +91,9 @@
     "answer": "Cevap",
     "correct": "Doğru",
     "retry": "Tekrar dene",
-    "solution": "Çözüm"
+    "solution": "Çözüm",
+    "results": "Arama sonuçları",
+    "loadMore": "Daha fazla göster"
   },
   "en": {
     "name": "English",
@@ -171,7 +173,7 @@
     "status": "QuestAtlas is an independent project in development. This technical notice is a draft. The controller’s identity, private contact channel, retention schedule and international transfer arrangements have yet to be confirmed. Never post personal data in public GitHub issues.",
     "processing": "Reading and downloading require no account. Cloudflare may process IP addresses and request data for delivery and security. Catalog search runs in your browser. Direct API queries reach the server. External sites apply their own policies when opened.",
     "profileNote": "If GitHub sign-in is enabled, D1 stores the GitHub ID, username, display name, role, account status and session hashes for authentication and access control. Signing out ends the current session and retains the profile.",
-    "cookieNote": "The app uses no advertising or analytics cookies. The URL determines the language. The essential cookies below are only used for sign-in. You can clear or block them in your browser. Blocking them can prevent login. Cloudflare may set security cookies.",
+    "cookieNote": "The app uses no advertising or analytics cookies. The URL determines the language. The essential cookies below are only used for sign-in. You can clear or block them in your browser. Blocking them can prevent login. Cloudflare may set security cookies. Theme and language preferences are stored locally in this browser. Clear site data to remove them.",
     "oauth": "GitHub verification · up to 10 minutes",
     "session": "Session · up to 7 days",
     "rightsNote": "Applicable law may grant rights to information, access, correction, deletion and objection. In Türkiye, requests under KVKK articles 11 and 13 go to the controller first. In the EU, the GDPR allows complaints to local supervisory authorities. Language does not determine jurisdiction.",
@@ -185,7 +187,9 @@
     "answer": "Answer",
     "correct": "Correct",
     "retry": "Try again",
-    "solution": "Solution"
+    "solution": "Solution",
+    "results": "Search results",
+    "loadMore": "Show more"
   },
   "de": {
     "name": "Deutsch",
@@ -265,7 +269,7 @@
     "status": "QuestAtlas ist ein unabhängiges Projekt in Entwicklung. Diese technische Information ist ein Entwurf. Verantwortliche Stelle, vertraulicher Kontakt, Speicherfristen und internationale Übermittlungen sind noch zu klären. Bitte keine persönlichen Daten auf GitHub veröffentlichen.",
     "processing": "Lesen und Herunterladen sind ohne Konto möglich. Cloudflare kann IP-Adressen und Anfragedaten zur Auslieferung und Sicherheit verarbeiten. Die Katalogsuche läuft im Browser. Direkte API-Anfragen erreichen den Server. Externe Seiten haben eigene Richtlinien.",
     "profileNote": "Bei aktivierter GitHub-Anmeldung speichert D1 GitHub-ID, Benutzername, Anzeigename, Rolle, Kontostatus und Sitzungs-Hashes zur Zugriffskontrolle. Abmelden beendet die Sitzung. Das Profil bleibt bestehen.",
-    "cookieNote": "Die App setzt keine Werbe- oder Analyse-Cookies. Die URL legt die Sprache fest. Die folgenden notwendigen Cookies dienen nur der Anmeldung. Sie können sie im Browser löschen oder sperren. Das kann die Anmeldung verhindern. Cloudflare kann Sicherheits-Cookies setzen.",
+    "cookieNote": "Die App setzt keine Werbe- oder Analyse-Cookies. Die URL legt die Sprache fest. Die folgenden notwendigen Cookies dienen nur der Anmeldung. Sie können sie im Browser löschen oder sperren. Das kann die Anmeldung verhindern. Cloudflare kann Sicherheits-Cookies setzen. Design und Sprache werden lokal im Browser gespeichert. Löschen Sie die Websitedaten, um die Auswahl zu entfernen.",
     "oauth": "GitHub-Prüfung · bis zu 10 Minuten",
     "session": "Sitzung · bis zu 7 Tage",
     "rightsNote": "Je nach anwendbarem Recht bestehen Rechte auf Auskunft, Berichtigung, Löschung und Widerspruch. In der Türkei sind Anträge nach Art. 11 und 13 KVKK zuerst an die verantwortliche Stelle zu richten. Die DSGVO sieht Beschwerden bei der zuständigen Aufsicht vor. Die Sprache bestimmt nicht die Rechtsordnung.",
@@ -279,7 +283,9 @@
     "answer": "Antwort",
     "correct": "Richtig",
     "retry": "Noch einmal",
-    "solution": "Lösung"
+    "solution": "Lösung",
+    "results": "Suchergebnisse",
+    "loadMore": "Mehr anzeigen"
   },
   "fr": {
     "name": "Français",
@@ -359,7 +365,7 @@
     "status": "QuestAtlas est un projet indépendant en développement. Cette notice technique est provisoire. L’identité du responsable, le canal confidentiel, les durées de conservation et les conditions de transfert international restent à préciser. Ne publiez aucune donnée personnelle sur GitHub.",
     "processing": "Aucun compte n’est nécessaire pour lire ou télécharger. Cloudflare peut traiter les adresses IP et les requêtes pour assurer la diffusion et la sécurité. La recherche se fait dans le navigateur. Les requêtes API vont au serveur. Les sites externes ont leurs propres règles.",
     "profileNote": "Si la connexion GitHub est activée, D1 conserve identifiant GitHub, pseudonyme, nom affiché, rôle, état du compte et empreintes de session pour gérer les accès. La déconnexion conserve le profil.",
-    "cookieNote": "Aucun cookie publicitaire ou de mesure d’audience dans l’application. La langue dépend de l’URL. Ces cookies essentiels servent à la connexion. Vous pouvez les supprimer ou les bloquer dans le navigateur, ce qui peut empêcher la connexion. Cloudflare peut déposer des cookies de sécurité.",
+    "cookieNote": "Aucun cookie publicitaire ou de mesure d’audience dans l’application. La langue dépend de l’URL. Ces cookies essentiels servent à la connexion. Vous pouvez les supprimer ou les bloquer dans le navigateur, ce qui peut empêcher la connexion. Cloudflare peut déposer des cookies de sécurité. Le thème et la langue sont enregistrés dans ce navigateur. Effacez les données du site pour les supprimer.",
     "oauth": "Vérification GitHub · 10 minutes maximum",
     "session": "Session · 7 jours maximum",
     "rightsNote": "Selon la loi applicable, vous pouvez demander accès, rectification, effacement ou opposition. En Turquie, les demandes au titre des articles 11 et 13 de la KVKK sont adressées d’abord au responsable. Dans l’UE, le RGPD permet de saisir l’autorité de contrôle locale. La langue ne détermine pas la juridiction.",
@@ -373,7 +379,9 @@
     "answer": "Réponse",
     "correct": "Bonne réponse",
     "retry": "Réessayez",
-    "solution": "Solution"
+    "solution": "Solution",
+    "results": "Résultats de recherche",
+    "loadMore": "Afficher plus"
   },
   "it": {
     "name": "Italiano",
@@ -453,7 +461,7 @@
     "status": "QuestAtlas è un progetto indipendente in sviluppo. Questa informativa tecnica è provvisoria. Restano da definire titolare, contatto riservato, tempi di conservazione e condizioni dei trasferimenti internazionali. Non pubblicare dati personali su GitHub.",
     "processing": "Lettura e download non richiedono un account. Cloudflare può trattare indirizzi IP e richieste per fornire e proteggere il servizio. La ricerca avviene nel browser. Le richieste API arrivano al server. I siti esterni applicano le proprie regole.",
     "profileNote": "Se attivo, l’accesso GitHub usa D1 per conservare ID GitHub, nome utente, nome visualizzato, ruolo, stato e hash delle sessioni per gestire gli accessi. Uscire non elimina il profilo.",
-    "cookieNote": "L’app non usa cookie pubblicitari o di analisi. La lingua dipende dall’URL. I cookie essenziali qui sotto servono solo per l’accesso. Puoi eliminarli o bloccarli nel browser, impedendo eventualmente l’accesso. Cloudflare può usare cookie di sicurezza.",
+    "cookieNote": "L’app non usa cookie pubblicitari o di analisi. La lingua dipende dall’URL. I cookie essenziali qui sotto servono solo per l’accesso. Puoi eliminarli o bloccarli nel browser, impedendo eventualmente l’accesso. Cloudflare può usare cookie di sicurezza. Tema e lingua vengono salvati in questo browser. Cancella i dati del sito per rimuoverli.",
     "oauth": "Verifica GitHub · fino a 10 minuti",
     "session": "Sessione · fino a 7 giorni",
     "rightsNote": "La legge applicabile può riconoscere accesso, rettifica, cancellazione e opposizione. In Turchia le richieste ai sensi degli articoli 11 e 13 della KVKK vanno prima al titolare. Nell’UE il GDPR consente reclami all’autorità locale. La lingua non determina la giurisdizione.",
@@ -467,7 +475,9 @@
     "answer": "Risposta",
     "correct": "Corretto",
     "retry": "Riprova",
-    "solution": "Soluzione"
+    "solution": "Soluzione",
+    "results": "Risultati della ricerca",
+    "loadMore": "Mostra altro"
   },
   "es": {
     "name": "Español",
@@ -547,7 +557,7 @@
     "status": "QuestAtlas es un proyecto independiente en desarrollo. Este aviso técnico es provisional. Quedan por confirmar la identidad del responsable, el canal privado, los plazos de conservación y las condiciones de transferencia internacional. No publiques datos personales en GitHub.",
     "processing": "Para leer o descargar no necesitas cuenta. Cloudflare puede tratar la IP y las solicitudes para servir y proteger el sitio. La búsqueda funciona en el navegador. Las consultas directas a la API llegan al servidor. Los sitios externos aplican sus propias políticas.",
     "profileNote": "Si se habilita el acceso con GitHub, D1 guarda el identificador de GitHub, usuario, nombre visible, rol, estado y hashes de sesión para gestionar el acceso. Cerrar sesión conserva el perfil.",
-    "cookieNote": "La aplicación no usa cookies de publicidad ni de análisis. El idioma depende de la URL. Estas cookies esenciales solo se usan para acceder a la cuenta. Puedes borrarlas o bloquearlas en el navegador, lo que podría impedir el acceso. Cloudflare puede usar cookies de seguridad.",
+    "cookieNote": "La aplicación no usa cookies de publicidad ni de análisis. El idioma depende de la URL. Estas cookies esenciales solo se usan para acceder a la cuenta. Puedes borrarlas o bloquearlas en el navegador, lo que podría impedir el acceso. Cloudflare puede usar cookies de seguridad. El tema y el idioma se guardan en este navegador. Borra los datos del sitio para eliminarlos.",
     "oauth": "Verificación de GitHub · hasta 10 minutos",
     "session": "Sesión · hasta 7 días",
     "rightsNote": "Según la ley aplicable puedes solicitar acceso, rectificación, supresión y oposición. En Turquía las solicitudes de los artículos 11 y 13 de la KVKK se dirigen primero al responsable. En la UE el RGPD permite reclamar ante la autoridad local. El idioma no determina la jurisdicción.",
@@ -561,7 +571,9 @@
     "answer": "Respuesta",
     "correct": "Correcto",
     "retry": "Inténtalo de nuevo",
-    "solution": "Solución"
+    "solution": "Solución",
+    "results": "Resultados de búsqueda",
+    "loadMore": "Mostrar más"
   },
   "ar": {
     "name": "العربية",
@@ -641,7 +653,7 @@
     "status": "مشروع QuestAtlas مستقل وقيد التطوير. هذا الإشعار التقني مسودة. لم تتحدد بعد هوية المسؤول عن المعالجة وقناة التواصل الخاصة ومدد الاحتفاظ وشروط نقل البيانات دوليًا. لا تنشر بيانات شخصية في صفحات GitHub العامة.",
     "processing": "لا تتطلب القراءة والتنزيل حسابًا. قد تعالج Cloudflare عنوان الإنترنت وبيانات الطلب لتقديم الخدمة وحمايتها. يعمل البحث في المتصفح وتصل طلبات واجهة البرمجة المباشرة إلى الخادم. تطبّق المواقع الخارجية سياساتها الخاصة.",
     "profileNote": "إذا فُعّل تسجيل الدخول عبر GitHub، تحفظ D1 معرّف GitHub واسم المستخدم والاسم الظاهر والدور وحالة الحساب وبصمات الجلسات لإدارة الدخول. يبقى الملف الشخصي بعد تسجيل الخروج.",
-    "cookieNote": "لا يستخدم التطبيق ملفات تعريف ارتباط للإعلان أو التحليلات. يحدد الرابط اللغة. الملفات الضرورية أدناه مخصّصة لتسجيل الدخول فقط. يمكنك حذفها أو حظرها من المتصفح، وقد يمنع الحظر تسجيل الدخول. قد تستخدم Cloudflare ملفات أمان.",
+    "cookieNote": "لا يستخدم التطبيق ملفات تعريف ارتباط للإعلان أو التحليلات. يحدد الرابط اللغة. الملفات الضرورية أدناه مخصّصة لتسجيل الدخول فقط. يمكنك حذفها أو حظرها من المتصفح، وقد يمنع الحظر تسجيل الدخول. قد تستخدم Cloudflare ملفات أمان. يُحفظ اختيار اللغة والمظهر محليًا في هذا المتصفح. يمكنك حذفه بمسح بيانات الموقع.",
     "oauth": "التحقق عبر GitHub · حتى ١٠ دقائق",
     "session": "الجلسة · حتى ٧ أيام",
     "rightsNote": "قد يمنحك القانون المعمول به حق الاطلاع والتصحيح والحذف والاعتراض. في تركيا توجَّه الطلبات بموجب المادتين ١١ و١٣ من KVKK أولًا إلى المسؤول عن المعالجة. وفي الاتحاد الأوروبي يمكن تقديم شكوى لهيئة الرقابة المحلية بموجب GDPR. لا تحدّد اللغة القانون الواجب التطبيق.",
@@ -655,6 +667,8 @@
     "answer": "الإجابة",
     "correct": "صحيح",
     "retry": "حاول مجددًا",
-    "solution": "الحل"
+    "solution": "الحل",
+    "results": "نتائج البحث",
+    "loadMore": "عرض المزيد"
   }
 }

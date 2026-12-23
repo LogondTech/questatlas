@@ -4183,5 +4183,965 @@
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "orchard-sea",
+    "title": "Yüzen bahçe",
+    "category": "exploration",
+    "genres": [],
+    "genre": "Keşif",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "Su üstünde sürüklenen bir elma ağacı, seni yıllar önce baraj altında kalan aile bahçesine götürüyor.",
+    "cast": "Kıyı haritacısı",
+    "scenes": [
+      "Vapur kaptanı akıntıya karşı giden bir ağaç gördüğünü telsizden bildirdi. Sandala atlayıp peşine düştün. Köklerin altındaki saz örgüsüne paslı bir bahçe kapısı takılmış. Menteşelerin arasından kekik fışkırıyor.",
+      "Bir elmayı ikiye böldün. İçi pembe. Büyükannen baraj yapılmadan önce tam bu elmadan yetiştirirdi. Kapıdaki pirinç numarayı eski tapu krokisinde buldun. Parsel on iki metre suyun altında.",
+      "Akşama doğru ada dar bir koya yöneldi. Kıyıda bir sıra kütük, her birinde taze aşı izleri var. Birileri bu bahçeleri yıllardır suya bırakıyor."
+    ],
+    "mechanic": "Adanın izlediği yolu krokiye işle.",
+    "tasks": [
+      "Ağaçla kütüklerin kabuklarını karşılaştır."
+    ],
+    "dialogue": "Bahçeye bakan kişiyi nasıl bulacaksın?",
+    "choices": [
+      {
+        "action": "Koyun içlerine ilerle",
+        "ending": "Koyun sonunda yaşlı bir bahçıvan, son dalları yüzen fidanlıklara aşılıyor. Birlikte saz yataklarını rüzgârdan korunaklı bir yere bağladınız. Ekimde vapur büfesinde otuz yıl sonra ilk kez pembe elmalı turta satıldı."
+      },
+      {
+        "action": "Kapının yanında bekle",
+        "ending": "Meyveleri toplamaya bir çocuk geldi. Seni her sınıfın bir yüzen bahçeye baktığı okuluna götürdü. Çizdiğin kroki, rüzgârla yer değiştiren bir köyün ilk haritası oldu."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "bread-route",
+    "title": "Ekmeğin yolu",
+    "category": "strategy",
+    "genres": [],
+    "genre": "Strateji",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "Bir fırın kooperatifinin bir minibüsü, üç fırını ve kaybetmeyi göze alamayacağı bir sözleşmesi var.",
+    "cast": "Sevkiyat sorumlusu",
+    "scenes": [
+      "Okulun sekizden önce üç yüz küçük ekmeğe ihtiyacı var. Tepedeki fırın hepsini pişirebilir ama minibüsün okula ulaşması elli dakika sürer. Okulun karşısındaki daha küçük bir fırın saat yediye kadar boş duruyor.",
+      "Bozulan bir karıştırıcı ilk partiyi yedi buçuğa kadar erteliyor. Şoför artık çiğ hamur taşımayı teklif ediyor. Okulun karşısındaki dükkan, kalan sürede siparişin yalnızca yarısını pişirebiliyor.",
+      "Okul müdürü çağırıyor. Çocukların yarısı sekizde geziye çıkıyor. Diğerleri dokuzda yemek yerler. Her iki taraf da revize edilmiş bir program imzalamadıkça, geç teslimat bir haftalık yakıt masrafına neden olur."
+    ],
+    "mechanic": "Ayrı son tarihlere sahip iki teslimat programı çizin.",
+    "tasks": [
+      "Boş tepsiler için bir dönüş yolculuğu rezervasyonu yapın."
+    ],
+    "dialogue": "Hangi sözü yeniden müzakere edeceksiniz?",
+    "choices": [
+      {
+        "action": "Siparişi ikiye böl",
+        "ending": "Yakındaki fırın, seyahat eden öğrencileri besliyor. Minibüs ikinci parti için tepeye dönüyor ve saat dokuzda okula varıyor. İki fırın sözleşmeyi ve mütevazı kârını paylaşmayı kabul ediyor."
+      },
+      {
+        "action": "Kahvaltıyı tepeye taşı",
+        "ending": "Gezi otobüsü tepedeki fırının önünde durmaktadır. Çocuklar ilk ekmeklerin fırından çıkışını izliyorlar. Minibüs okula zamanında hizmet veriyor, ancak sürücü öğleden sonrayı müzeden tepsileri toplayarak geçiriyor."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "hemline",
+    "title": "Dikiş payı",
+    "category": "fiction",
+    "genres": [],
+    "genre": "Kurgu",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "Bir terzi kırk yıldır her okul üniformasında fazladan bir inç kumaş bırakıyor.",
+    "cast": "Terzinin kızı",
+    "scenes": [
+      "Sabah bir adamın küçük lacivert bir ceket getirdiği dükkânı devralırsınız. Torunu için kolların uzatılmasını istiyor. Manşetin içinde babanın dikkatli el yazısıyla yazılmış bir satır buluyorsun.",
+      "Bu sözler, ilk ceketinin parasını yerleri süpürerek ödeyen bir çocuğu anlatıyor. Adam süpürgeyi hatırlıyor. Okuma alıştırması yapmak için kapıyı kapattıktan sonra babanın onun kalmasına ne kadar sık izin verdiğini unutmuştu.",
+      "Akşama kadar altı manşet daha söküyorsun. Her birinin içinde birinin yaptığı küçük bir iyilik yazılı. Dükkân sahibi anahtarları almaya geliyor. Oysa sen çoktan başka bir şehirde iş buldun."
+    ],
+    "mechanic": "Bir notu sahibine yüksek sesle okuyun.",
+    "tasks": [
+      "Hangi anıların mağazaya, hangilerinin çocuklara ait olduğuna karar verin."
+    ],
+    "dialogue": "Kumaşın son santimini ne yapacaksın?",
+    "choices": [
+      {
+        "action": "Torunun ceketini bitir",
+        "ending": "Manşetin içine boş bir pamuklu şerit dikiyorsunuz. Büyükbaba ilk satırı kendisi yazıyor. Yıllar sonra yeni adresinize, kılıfının üç kuşaktan oluşan el yazısıyla kaplı olduğu bir paket gelir."
+      },
+      {
+        "action": "Eski öğrencileri çağır",
+        "ending": "Üniformaları alışveriş poşetleri ve bisküvi kutularında getiriyorlar. Gece yarısına gelindiğinde boş dükkan birbirine kitap okuyan insanlarla doluyor. En son çıkan kişi süpürgeyi alıp yerleri süpürür."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "singing-chalk",
+    "title": "Kayalıkların şarkısı",
+    "category": "exploration",
+    "genres": [],
+    "genre": "Keşif",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "Kıyıda her sabah yalnızca üç dakika duyulan bir akor var. Demiryolu kapanmadan son kaydı sen alacaksın.",
+    "cast": "Ses kayıt uzmanı",
+    "scenes": [
+      "Tebeşir kayalıklarına kuş seslerini kaydetmeye geldin. Gün doğarken pes bir ses kumsalı doldurdu. Martılar sustu. Sonra çadırının arkasından ikinci bir nota yükseldi.",
+      "Mikrofonları içeri taşıyınca çimenlerin arasında sıra sıra delikler buldun. Her dalgada deliklerden hava üflüyor. Emekli bir taş ocağı işçisi burnun altından geçen eski bir tüneli hatırlıyor.",
+      "Ertesi gün deniz geç yükseldi ama akor aynı dakikada başladı. Tam o sırada körfezin karşısında sabah treni yarma geçide girdi. Yarın son sefer yapılacak."
+    ],
+    "mechanic": "Seslerin geldiği yerleri işaretle.",
+    "tasks": [
+      "Dalgaların aralığını tren saatleriyle karşılaştır."
+    ],
+    "dialogue": "Son sabah mikrofonu nereye bırakacaksın?",
+    "choices": [
+      {
+        "action": "Demiryoluna bırak",
+        "ending": "Tekerlekler toprağa gömülü bir demir boruyu titretiyor. Kıyıdaki mağaralar bu titreşimden bir akor çıkarıyor. Son seferde makinist yavaşlayınca bütün kayalık bir oktav aşağı kaydı."
+      },
+      {
+        "action": "Deliklerin üstüne yerleştir",
+        "ending": "Kayıtta tren geçerken hava akımının yön değiştirdiği duyuluyor. İşçi, kayıp galerinin havalandırma deliklerini tanıdı. Belediye buruna inşaat izni vermeden önce galeriyi haritaya işledi."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "harvest-banks",
+    "title": "İki yaka",
+    "category": "strategy",
+    "genres": [],
+    "genre": "Strateji",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "Bir çiftçi köyünün, kar erimeden önce bir bent kapağını onarmaya yetecek kerestesi var.",
+    "cast": "Su işleri sorumlusu",
+    "scenes": [
+      "Doğu kapısı gelecek yılın tohumluklarını koruyor. Batı kapısı pazara giden tek yolu koruyor. Bu yılki meyve satışlarından 12 aile geçimini sağlıyor. Her evin tohuma ihtiyacı vardır.",
+      "Marangozunuz her iki onarım için de üç gün tahmininde bulunuyor. Çözünme dörtte başlıyor. Bir tekne sahibi, filosunu piyasa geçiş ücretlerinden kalıcı bir pay karşılığında teklif ediyor.",
+      "Manastırın tohumun yarısına yetecek büyüklükte kuru bir çatı katı vardır. Çiftçilerin kendileri taşıması halinde, bekçisi bu gece tahıl kabul edebilir. Aynı çiftçiler sizin tamir ekibinizdir."
+    ],
+    "mechanic": "İşçileri günlük olarak depolama ve onarım işlerine atayın.",
+    "tasks": [
+      "Kötü bir hasatta hangi yükümlülüklerin hayatta kalacağını hesaplayın."
+    ],
+    "dialogue": "Kereste nereye gidecek?",
+    "choices": [
+      {
+        "action": "Tohumları koru",
+        "ending": "Batı yolu sular altında kaldı. Gişe yerine meyve ikram ederek tekneleri bir sezonluk kiralıyorsunuz. Elmaların üçte biri rıhtımda bozulur ama her aile baharda tam bir tarla eker."
+      },
+      {
+        "action": "Yolu koru",
+        "ending": "Çiftçiler tohumun yarısını bir gecede taşırlar. Yol açık kalıyor ve meyveler iyi satılıyor. Gelecek yıl köy komşularından tohum satın alıyor ve en fakir tarlaları nadasa bırakıyor."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "sunday-plates",
+    "title": "Pazar tabakları",
+    "category": "fiction",
+    "genres": [],
+    "genre": "Kurgu",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "Annen her pazar çeyizinden bir tabak satıyor. Bir gün bir yabancı bütün takımı geri getiriyor.",
+    "cast": "Pazarcı",
+    "scenes": [
+      "Annen parayı dans dersleri için kullandı. Her satıştan sonra bir mendile paraları sayar ve pazar tezgahları arasında yeni bir adım atmaya çalışırdı. Alyansını derse hiç takmadı.",
+      "On ikinci Pazar günü bir adam tanıdık mavi tabaklarla dolu bir kutuyu boşaltıyor. Bunları açılmadan başarısız olan bir restoran için satın aldı. Parasını geri ister. Annen zaten harcadı.",
+      "O akşam dans öğretmeni on iki kişiye akşam yemeği hazırlayabilecek birini tanıyıp tanımadığınızı soruyor. Adam hâlâ boş kutunun üzerinde oturuyor, koluyla bir tabağı parlatıyor."
+    ],
+    "mechanic": "Alıcının ne pişirmeyi umduğunu öğrenin.",
+    "tasks": [
+      "Annenizin karşılayabileceği bir çözüm önerin."
+    ],
+    "dialogue": "Masaya ne koyacaksın?",
+    "choices": [
+      {
+        "action": "Akşam yemeği düzenle",
+        "ending": "Adam yanmış soğanla mercimek pişiriyor. Annen tabaklar ıslanırken ona yavaşça dönmeyi öğretiyor. Dokuz yıldır bir Pazar akşam yemeği kulübü işletiyorlar ve bunun kimin fikri olduğu konusunda asla anlaşamıyorlar."
+      },
+      {
+        "action": "Tezgâhı ona bırak",
+        "ending": "On bir tabak satıyor ve birini mutfağı için saklıyor. Anneniz ilk halka açık performansını pazar meydanında veriyor. Daha sonra son mavi tabakta ona bir dilim portakallı kek ikram ediyor."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "cloud-forest",
+    "title": "Bulutların üstündeki orman",
+    "category": "exploration",
+    "genres": [],
+    "genre": "Keşif",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "Dağ yolunun son virajından sarkan ip merdivenin ucu sisin içinde kayboluyor.",
+    "cast": "Orman mühendisi",
+    "scenes": [
+      "Yol işçileri merdivenin eski kahve çiftliğinden kaldığını söyledi. Yarı yolda açık renkli ağaçtan yeni yontulmuş bir basamağa rastladın. Üstünde henüz kurumamış bir ayak izi var.",
+      "Sisin üstündeki platformda bir yağış ölçer ve sıra sıra fide tepsileri duruyor. Her tepside ağaçlarını kaybetmiş bir vadinin adı yazılı. İnce bir tel karşı sırta uzanıyor.",
+      "Telin üzerinde bir sepet kaydı. Karşıdaki kadın sarı eşarbıyla sana işaret ediyor. Aşağıda işçiler kesilecek ağaçları boyamaya başladı."
+    ],
+    "mechanic": "Platformlar arasındaki bağlantıları çiz.",
+    "tasks": [
+      "Fidanlığı taşıyan ağaçları belirle."
+    ],
+    "dialogue": "İşçilere ne göstereceksin?",
+    "choices": [
+      {
+        "action": "Kabloyu izle",
+        "ending": "Teli izleyince sırtın ardında bir okula ulaştın. Öğrenciler yol boyunca binlerce fidan dikmiş. Öğretmenleri ölçüme katıldı ve ustabaşı virajı aşağıya taşıdı."
+      },
+      {
+        "action": "Suyu ölç",
+        "ending": "Ölçer, köye yağmurla düşenden fazla suyu sisten topluyor. Rakamları gören ustabaşı en uzun ağaçlara dokunmadı. Platformlar artık kalıcı bir gözlem istasyonu."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "third-colour",
+    "title": "Üçüncü renk",
+    "category": "strategy",
+    "genres": [],
+    "genre": "Strateji",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "İki rakip gazete matbaacısının seçim gecesi son mavi mürekkebinize ihtiyacı var.",
+    "cast": "Matbaa sahibi",
+    "scenes": [
+      "Bir gazete peşin ödeme yaptı. Diğeri ise ilçe haritasını basabilecek kadar geniş tek baskı makinesinin sahibi. Çıraklarınız her oy verme yerine ücretsiz bir sonuç sayfası sözü verdi.",
+      "İlk sonuçlar en büyük bölgede bir eşitlik olduğunu gösteriyor. Yeniden sayım, haritanın son halini iki saat geciktirecektir. Son tren o saatten önce kalkıyor. Bir kurye ilk baskının hazır olup olmadığını soruyor.",
+      "Kırmızı ve siyah mürekkep bol. Haritacı bölgeleri renk yerine farklı tarama desenleriyle ayırabilir. Ama yeni kalıpları hazırlamak için bütün ekibin ücretli baskıyı bırakması gerekiyor."
+    ],
+    "mechanic": "Her plakaya eklenen yükümlülükleri listeleyin.",
+    "tasks": [
+      "Yeniden sayımdan önce hangi bilgilerin güvenli bir şekilde seyahat edebileceğini seçin."
+    ],
+    "dialogue": "Trende ne bırakılmalı?",
+    "choices": [
+      {
+        "action": "Geçici sonuçları gönder",
+        "ending": "Peşin ödeyen gazetenin künyesini mavi basıyorsun. Tren, yeniden sayım için boş alanla birlikte bölge toplamlarını taşıyor. Güneş doğarken çıraklar istasyonlarda bekleyen kopyaların üzerine son numarayı damgalıyorlar."
+      },
+      {
+        "action": "Tarafsız bir harita bas",
+        "ending": "Ekip gece boyunca her iki gazetenin de kullanabileceği çizgili bir harita üzerinde çalışıyor. Tren boş gidiyor. Avansı iade edersiniz ancak harita bir sonraki seçim için standart plaka olur."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "lost-vowels",
+    "title": "Kayıp ünlüler",
+    "category": "fiction",
+    "genres": [],
+    "genre": "Kurgu",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "Kız kardeşiniz ziyaret ettiği her şehirden sesli harfleri atlayarak kartpostal gönderiyor.",
+    "cast": "Bulmaca editörü",
+    "scenes": [
+      "Çocukken telgraflardan tasarruf etmek için özel bir yazım sistemi icat ettiniz. Kardeşin onu telgraflar kaybolduktan sonra bile sakladı. Her ay eksik harfleri doldurup mutfak masasının üzerine başka bir kartpostal iliştiriyorsunuz.",
+      "İçinde kendi sokağınızın fotoğrafının olduğu bir kart gelir. Arkasında çocukluk dilinizde ev ya da utanç anlamına gelebilecek bir kelime var. Posta damgası dünün tarihidir.",
+      "Bavulunu istasyonun vestiyerinde buluyorsun. Görevli, bir kadının yüksek sesle bir cümlenin provasını yaptığını hatırlıyor. Kulpun altına okul konserine iki bilet bıraktı."
+    ],
+    "mechanic": "Kartı her iki şekilde de okuyun.",
+    "tasks": [
+      "Birlikte katıldığınız son konseri hatırlayın."
+    ],
+    "dialogue": "Onu nerede bekleyeceksin?",
+    "choices": [
+      {
+        "action": "Boş koltuğa otur",
+        "ending": "Kız kardeşiniz ikinci şarkı sırasında geliyor. Çocukluk dilinizin sözlerini unuttu. O ünsüz harfleri söylerken sen sesli harfleri söylüyorsun. Son nakaratta ikiniz de gülüyorsunuz."
+      },
+      {
+        "action": "Mutfağa dön",
+        "ending": "Kartpostalların altında kırmızı kalemle oturuyor. Geceyi birbirinizin çevirilerini düzelterek geçirirsiniz. Son karttaki kelime annenizin doğduğu sokağın adıydı."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "sand-ink",
+    "title": "Silinen kıyı çizgisi",
+    "category": "exploration",
+    "genres": [],
+    "genre": "Keşif",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "Çöl haritasında yalnızca kâğıt ıslandığında görünen mavi bir hat buldun.",
+    "cast": "Harita restoratörü",
+    "scenes": [
+      "Çatıdan sızan su, on dokuzuncu yüzyıldan kalma haritada koyu bir şerit bırakmıştı. Kurulayınca şerit kayboldu. Büyütecin altında kâğıdın liflerine bastırılmış mavi mineral taneleri gördün.",
+      "Hat, hâlâ tekne yapılan üç köyden geçiyor. Kimse oralarda bir nehir hatırlamıyor. Son köyde bir marangoz sana altına kızak takılmış bir tekne gösterdi.",
+      "Gece yağan yağmur kumu sert, parlak bir düzlüğe çevirdi. Marangoz küçük bir yelken açtı. Atölyenin çatısından beyaz direklerin görünmez hattı izlediğini seçebiliyorsun."
+    ],
+    "mechanic": "Direkleri eski haritayla eşleştir.",
+    "tasks": [
+      "Kızakların hangi zeminde işlediğini bul."
+    ],
+    "dialogue": "Rotayı nasıl inceleyeceksin?",
+    "choices": [
+      {
+        "action": "Marangozla yola çık",
+        "ending": "Tekne ıslak kilin üzerinden tuz pazarına kadar kaydı. Haritaya mevsimlik bir yol çizdin. Yolcuların yağmur bekleyebileceği her sığınağı tek tek işaretledin."
+      },
+      {
+        "action": "Direğin dibini kaz",
+        "ending": "Direk, halatların aşındırdığı taş bir yuvaya oturuyor. Kilin altında eski bir gölden kalma kabuklar buldun. Yeni haritanda aynı çizgi, aralarında yüzyıllar olan iki yolculuğu anlatıyor."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "coalition-pier",
+    "title": "İskele için beş oy",
+    "category": "strategy",
+    "genres": [],
+    "genre": "Strateji",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "Bir köy meclisi, hibenin süresi dolmadan önce bir balıkçı iskelesi ile bir yolcu iskelesi arasında seçim yapmak zorundadır.",
+    "cast": "Meclis başkanı",
+    "scenes": [
+      "Dört meclis üyesi balıkçı filosundan yana. Üçü işe gidip gelenleri temsil ediyor. Adadaki iki hemşire, hastalar için korunaklı bir yer olmadığı için her iki planı da desteklemeyi reddediyor. Sonucu beş oy belirler.",
+      "Hibe bir sahanlığı ve bir rampayı kapsamaktadır. Balıkçılar eğer şafak vakti gelirse çatı için kereste teklif ediyorlar. İşe gidip gelenlerin işlerini sürdürebilmeleri için güneş doğmadan önce iki yola ihtiyaçları var.",
+      "Gelgit grafiği, büyük balıkçı teknelerinin bu ay ancak yediden sonra boşaltılabileceğini gösteriyor. Gelecek ay en iyi saatleri daha erkene kaydırılacak. Hemşireler değişime dayanacak bir garanti istiyor."
+    ],
+    "mechanic": "Herhangi bir oyu iki kez saymadan çoğunluğu oluşturun.",
+    "tasks": [
+      "Zaman çizelgesini her iki gelgit haritasına göre test edin."
+    ],
+    "dialogue": "Hangi anlaşmayı oylamaya sunacaksınız?",
+    "choices": [
+      {
+        "action": "Acil geçiş hakkı tanı",
+        "ending": "Hemşireler ve işe gidip gelenler çoğunluğu oluşturuyor. İlk ambulans botu fırtına sırasında rampayı kullanıyor. Balıkçılar, her yeni gelgit haritasında duyurulan boşaltma aralıkları karşılığında daha sonra bir çatı sağlıyorlar."
+      },
+      {
+        "action": "Sabah saatlerini dönüşümlü paylaş",
+        "ending": "Balıkçı filosu ve bir yolcu bir deneme takvimini onaylıyor. Kaçırılan bir bağlantı, işe gidip gelen kişinin sabah vardiyasına mal olur. Bir dilekçeyle geri döner ve duruşma bitmeden kalıcı olarak erken ayrılma hakkını kazanır."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "one-chair",
+    "title": "Kalecinin sandalyesi",
+    "category": "fiction",
+    "genres": [],
+    "genre": "Kurgu",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "Emekli bir kaleci her cumartesi futbol sahasının kenarına katlanır bir sandalye taşıyor ve asla oturmuyor.",
+    "cast": "Saha görevlisi",
+    "scenes": [
+      "Kulüp, televizyonda yayınlanan bir maçtan önce taç çizgisini temizlemenizi istiyor. Yaşlı adam sandalye dışında her şeyin yerini değiştirmeyi kabul eder. Tuvali gezici bir sirkin soluk adını taşıyor.",
+      "Kulüp binasındaki bir fotoğraf, devre arası performansı sırasında sandalyede dengede duran bir kadını gösteriyor. Kaleci iki elini havaya kaldırmış halde onun arkasında durmaktadır. Kalede olduğundan daha korkmuş görünüyor.",
+      "Kızı bir alet kutusuyla gelir. Bugün annesinin sekseninci doğum günü olacaktı. Kameralar başlamadan önce çimlerde beş dakika oynamasını istiyor."
+    ],
+    "mechanic": "Sandalyenin neden hala bir kaleciye ihtiyacı olduğunu sorun.",
+    "tasks": [
+      "İkinci bir çift el için eski fotoğrafa bakın."
+    ],
+    "dialogue": "Kulüp onlara ne sunabilir?",
+    "choices": [
+      {
+        "action": "Sahayı onlara bırak",
+        "ending": "Kızı tamir edilen sandalyenin üzerinde duruyor. Babası alışkanlıkla ellerini kaldırıyor. Güvenli bir şekilde aşağı indi ve onu koltuğa oturttu. Maçın tamamını oradan izliyor."
+      },
+      {
+        "action": "Boş tribünü aç",
+        "ending": "Ön sırada fotoğrafı yeniden canlandırıyorlar. Fotoğrafı çimlerden çekiyorsunuz. Sopa onu orijinalinin yanına asınca yaşlı adam sonunda sandalyeyi katlamana izin veriyor."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "ceiling-garden",
+    "title": "Tavanda açan çiçekler",
+    "category": "exploration",
+    "genres": [],
+    "genre": "Keşif",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "Demiryolunun altındaki mağarada baş aşağı büyüyen bir çayır keşfettin.",
+    "cast": "Mağara rehberi",
+    "scenes": [
+      "Baş lambanın ışığı bir çatlaktan sarkan sarı çiçeğe vurdu. Biraz ileride yüzlerce sap, zemindeki soluk bir şeride doğru eğilmiş. Giriş çok geride kaldı.",
+      "Lambayı söndürdün. Dar bir bacadan süzülen güneş ışığı beyaz bir kayaya çarpıp tavana yayılıyor. Yansımanın çevresine biri küçük aynalar dizmiş.",
+      "Bir aynanın arkasında köy kayıtlarından silinmiş demiryolu bahçıvanının baş harfleri var. Dışarıda işçiler bacayı çakılla doldurmaya hazırlanıyor."
+    ],
+    "mechanic": "Işığın geliş yolunu çiz.",
+    "tasks": [
+      "Kışın güneş alçaldığında aynaların işlevini düşün."
+    ],
+    "dialogue": "Çayırı nasıl koruyacaksın?",
+    "choices": [
+      {
+        "action": "Kökleri izle",
+        "ending": "Kökler tünelin üstündeki eski bir fide yatağına çıkıyor. Bahçıvanın kızı ekim defterini getirdi. Birlikte demiryolu idaresini bacaya şeffaf bir kapak takmaya ikna ettiniz."
+      },
+      {
+        "action": "Aynaları incele",
+        "ending": "Öğleden sonra her aynanın yakaladığı ışığı ayrı ayrı kaydettin. Müze bu ölçülerle çalışan bir maket yaptı. Artık çiçeklerin dönüşünü mağaraya girmeden izlemek mümkün."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "chess-factory",
+    "title": "Son ahşap at",
+    "category": "strategy",
+    "genres": [],
+    "genre": "Strateji",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "Bir oyuncak üreticisinin, bir turnuva siparişini uyumsuz satranç taşlarıyla dolu bir atölyeyle tamamlaması gerekiyor.",
+    "cast": "Atölye sorumlusu",
+    "scenes": [
+      "Otuz tahta hazır. On sette at eksik, on sette ise fil eksik. En iyi oymacınız cumaya kadar on iki parçayı bitirebilir. Organizatörün açılış töreninde oynanabilir yirmi dört tahtaya ihtiyacı var.",
+      "Çırağın eksik atların beyaz, eksik fillerin siyah olduğunu fark etti. Sağlam yarımları eşleştirirseniz tek taş oymadan yirmi takım tamamlayabilirsiniz. Kalan kereste ince işçilik için fazla yaş.",
+      "Komşu bir okul altı adet plastik set sunuyor. Öğrencileri de karşılığında turnuvada yer istiyor. Sponsor, tamamen ahşap bir etkinliğin fotoğraflarının parasını ödedi."
+    ],
+    "mechanic": "Her değişimden sonra tam panoları sayın.",
+    "tasks": [
+      "Sponsorun talebini oyun kurallarından ayırın."
+    ],
+    "dialogue": "Salonu nasıl dolduracaksınız?",
+    "choices": [
+      {
+        "action": "Okuldan takım ödünç al",
+        "ending": "Sponsor ön sıralardaki ahşap panoların fotoğrafını çekiyor. Turnuvaya altı öğrenci katılıyor. Biri finale ulaşır ve onu ilk rauntta geçiren plastik şövalyeyi elinde tutmayı ister."
+      },
+      {
+        "action": "Eksik taşları çiftler hâlinde oy",
+        "ending": "Oymacı eksik parçaları eşleştirerek altı tahtayı daha tamamlar. Kuru salonda iki kişi ayrıldı. Tam yirmi dört oyun başlıyor. Pazartesi günü çırak yeni kurutma odasının sorumluluğunu üstlenir."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "laundry-list",
+    "title": "Gömleklerdeki adresler",
+    "category": "fiction",
+    "genres": [],
+    "genre": "Kurgu",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "Bir oğul, ebeveynlerinin evlilik geçmişini, iade edilen gömlek paketinin üzerindeki etiketlerden öğreniyor.",
+    "cast": "Çamaşırhane görevlisi",
+    "scenes": [
+      "Baban dükkân kapanana kadar her perşembe gömleklerini toplardı. Son envanter sırasında parasını ödediği ancak asla eve götürmediği bir paket keşfedersiniz. Her tasma farklı bir adres taşır.",
+      "Birincisi ailenizin buluştuğu odaya ait. İkincisi şehrin karşısındaki bir otel. Üçüncüsü büyüdüğünüz apartman dairesi. Başından beri hep orada birlikte yaşadıklarına inanmıştın.",
+      "Annen otel etiketini tanıyor. Size bir yıl boyunca ayrı kaldıklarını, çamaşır yıkamak ve sizinle ilgili haberleri paylaşmak için haftada bir buluştuklarını anlatıyor. Dördüncü bir etiket cebin içinde katlanmış halde kalır."
+    ],
+    "mechanic": "Adresleri kumaşın yaşına göre sıralayın.",
+    "tasks": [
+      "Annenize hangi perşembe gününü en iyi hatırladığını sorun."
+    ],
+    "dialogue": "Son etiketi kim açmalı?",
+    "choices": [
+      {
+        "action": "Etiketi annene ver",
+        "ending": "Deniz kenarında neredeyse satın alacakları evin adresini okuyor. İlkbaharda onu oraya götürürsün. Bir dakika kapıda duruyor ve sonra uzun yoldan eve gitmeyi istiyor."
+      },
+      {
+        "action": "Birlikte oku",
+        "ending": "Etikette çamaşırhanenin adresi yer almaktadır. Baban, onu tekrar görmek için bir bahaneye ihtiyacı olursa diye, bir paketi hazır tutması için katipe para ödedi. Annen gömlekleri eve götürür."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "cold-current",
+    "title": "Gölün altındaki nehir",
+    "category": "exploration",
+    "genres": [],
+    "genre": "Keşif",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "Ilık bir gölde yüzen kadın, saçına takılmış ince bir buz parçasıyla kıyıya dönüyor.",
+    "cast": "Tatlı su dalgıcı",
+    "scenes": [
+      "Kıyının on noktasında suya termometre indirdin. Dokuz ölçüm aynı çıktı. Onuncuda soğuk bir akıntı aleti iskelenin altına çekti.",
+      "Akıntıyla küçücük sedir kıymıkları geliyor. En yakın sedirlik kireçtaşı sırtının ötesinde. Oradaki değirmenin çarkı, köylülerin göleti doldurduğu hafta durmuş.",
+      "Yüzer kamera suyun altındaki taş kemere ulaştı. Arkasında bir çark ağır ağır dönüyor. Hava kararmadan geçidin ancak bir ucunu inceleyebilirsin."
+    ],
+    "mechanic": "Sıcaklığın değiştiği hattı işaretle.",
+    "tasks": [
+      "Çarkı değirmenin eski çizimleriyle karşılaştır."
+    ],
+    "dialogue": "Hangi uçtan başlayacaksın?",
+    "choices": [
+      {
+        "action": "Değirmene tırman",
+        "ending": "Yıkık duvarın arkasında yazın bile kar suyuyla beslenen bir kaynak buldun. Su hâlâ alttaki çarkı çeviriyor. Değirmencinin torunu kapağı kaldırıp çocukluğundaki sesi yeniden duydu."
+      },
+      {
+        "action": "Kamerayı izle",
+        "ending": "Kemerin ardında su basmış bir kereste deposu var. Kirişlere kazınan tarihler gölün ne kadar yükseldiğini gösteriyor. Fotoğraflarından bordrolara hiç girmemiş işçilerin adları da okundu."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "shared-wind",
+    "title": "Rüzgârdan payımıza düşen",
+    "category": "strategy",
+    "genres": [],
+    "genre": "Strateji",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "Tepedeki bir türbin mandıra soğutucusuna ve köy sinemasına güç veriyor. Akşam tahmini yalnızca doksan dakikalık rüzgar vaat ediyor.",
+    "cast": "Şebeke sorumlusu",
+    "scenes": [
+      "Süt saat altıda geliyor. Gece kamyonu kalkmadan soğutulması gerek. Sinemada bu akşam sessiz filme bir piyanist eşlik edecek. Dönüş biletini gösterimden alacağı ücretle ödeyecek.",
+      "Soğutucunun kesintisiz bir saate ihtiyacı var. Projektörün yetmiş dakikaya ihtiyacı var. Bir pil her iki cihazı da yirmi dakika boyunca çalıştırabilir. Tam piyanist otururken rüzgâr başlıyor.",
+      "Mum ışığında uzun bir giriş yapmayı teklif ediyor. Süt ürünleri müdürü kamyonu geciktirebilir, ancak sürücü her fazladan çeyrek saat için ücret alır."
+    ],
+    "mechanic": "Mevcut gücün her dakikasını bir zaman çizelgesinde işaretleyin.",
+    "tasks": [
+      "Pili kullandıktan sonra bile eksikliği tespit edin."
+    ],
+    "dialogue": "İzleyiciden neyi kabul etmesini isteyeceksiniz?",
+    "choices": [
+      {
+        "action": "Programı kısalt",
+        "ending": "Piyanist açılış sahnelerini müzikal bir hikaye gibi canlandırıyor. Seyirci son elli dakikayı ekranda görüyor. Soğuk süt zamanında çıkar. Piyanist eksik sahneleri canlandırmak için ikinci bir davet alır."
+      },
+      {
+        "action": "Gösterimi başka salona taşı",
+        "ending": "Mandıra ilk önce rüzgarı kullanıyor. Köy binası film için elle çalıştırılan projektörünü ödünç veriyor. Gönüllüler sırayla kola geçerler. Resim bazen çocukların hoşuna gidecek şekilde müziğin önüne geçiyor."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "last-dub",
+    "title": "Odadaki son ses",
+    "category": "fiction",
+    "genres": [],
+    "genre": "Kurgu",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "Restore edilmiş bir komedide merhum kardeşinin sesinin yerini alması için bir dublaj oyuncusu tutulur.",
+    "cast": "Seslendirme sanatçısı",
+    "scenes": [
+      "Hasarlı sahne on bir saniye sürüyor. Kardeşin elinde kırık bir şemsiyeyle mutfağa giriyor. Masadaki oyuncu daha ağzını açmadan gülmeye başlıyor. Orijinal senaryoyu kimse saklamadı.",
+      "Altı ayrı espri deniyorsun. Yönetmen üçüncüyü beğeniyor. Senin aklınsa ses teknisyeninde. Kardeşinin sesini öyle iyi taklit etmişsin ki adam bir an arkasında biri var sanıp döndü.",
+      "Öğle arasında masadaki oyuncu kaldığı huzurevinden arıyor. Kardeşin o gün ondan sıradan bir şey söylemesini istemiş. Onu güldüren, kardeşinin ayağında kendi terliklerini görmesiymiş."
+    ],
+    "mechanic": "Sahneyi bir kez sessiz izleyin.",
+    "tasks": [
+      "Seyircinin eksik espriyi duymasının gerekip gerekmediğini seçin."
+    ],
+    "dialogue": "Neyi kaydedeceksin?",
+    "choices": [
+      {
+        "action": "Kendi sesini kullan",
+        "ending": "Kuru çorapların nerede olduğunu soruyorsun. Oyuncu sonucu duyunca tekrar gülüyor. Prömiyerde adınız kardeşinizin adının ardından aynı satırda eşit derecede küçük harflerle yazılacak."
+      },
+      {
+        "action": "Sessizliği koru",
+        "ending": "Şemsiyenin fayanslara damlamasını kaydediyorsunuz. Seyirci üçüncü düşüşte gülmeye başlıyor. Karanlıkta kız kardeşinin her zaman hayal ettiği cümleyi fısıldadığını duyuyorsun” dedi."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "lichen-road",
+    "title": "Turuncu yol",
+    "category": "exploration",
+    "genres": [],
+    "genre": "Keşif",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "Buzulun üzerindeki turuncu yol hiçbir tırmanış rehberinde görünmüyor.",
+    "cast": "Doğa araştırmacısı",
+    "scenes": [
+      "Vadiden bakınca çizgiyi boya sandın. Buza çıkınca turuncu likenle kaplı binlerce taş gördün. Her biri altındaki buzu küçük bir çanak biçiminde eritecek kadar sıcak.",
+      "Şerit buzulun akışına karşı yukarı uzanıyor. Bir taşın yanına numaralı bir işaret bıraktın. Bir hafta sonra ikisi de aşağı taşınmıştı. Turuncu çizgi hâlâ aynı yerdeydi.",
+      "Yukarıdan bir taş gürültüsü geldi. Dürbünle bakınca uçurumdaki bir yarıktan yeni turuncu taşların yuvarlandığını gördün. Buzul, hiç görmediğin bir yerden parçalar taşıyor."
+    ],
+    "mechanic": "Tek bir taşın hareketini kaydet.",
+    "tasks": [
+      "Buzun yaşıyla likenin yaşını ayrı değerlendir."
+    ],
+    "dialogue": "Turuncu yolun başlangıcını nerede arayacaksın?",
+    "choices": [
+      {
+        "action": "Kayalığı incele",
+        "ending": "Öğleden sonra güneş alan korunaklı bir çıkıntı turuncu bir bahçeyle kaplı. Karşı yamaçtan fotoğrafını çektin. Dağcılık kulübü yeni rotayı bahçenin uzağından geçirdi."
+      },
+      {
+        "action": "Taşların izini sür",
+        "ending": "Buzulun eteğinde çimenlerin altında ikinci bir şerit buldun. İki çizgi, buzun eskiden nereye kadar indiğini gösterdi. Numaralı işaretin kalıcı ölçüm ağının ilk noktası oldu."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "narrow-quay",
+    "title": "Dar rıhtım",
+    "category": "strategy",
+    "genres": [],
+    "genre": "Strateji",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "Limanın tek bir derin iskelesi ve gelgitle yarışan iki gemisi var.",
+    "cast": "Liman müdürü",
+    "scenes": [
+      "Bir tahıl gemisinin boşaltılması için iki saate ihtiyaç vardır. Daha küçük bir feribotun onarım ekibini indirmesi için otuz dakikaya ihtiyacı var. Doksan dakika içinde su, tahıl gemisinin ayrılamayacağı kadar sığ olacak.",
+      "Deniz sakin kalırsa feribot mürettebatı ihaleyle karaya çıkabilir. Onarım ekibi şehirdeki pompa için ağır bir motor taşıyor. Tahıl tüccarı kaçırılan her gelgit için tam gün ücret alıyor.",
+      "Kargonun yarısını boşaltmanın, geminin su çekimini kalkış penceresini uzatacak kadar azaltacağını öğreniyorsunuz. Depoda tam olarak bu miktarda yer var. Tüccar geri kalanı için yazılı teminat istiyor."
+    ],
+    "mechanic": "Yatak doluluğunu gelgit tablosuyla karşılaştırın.",
+    "tasks": [
+      "Bir gecelik gecikmenin maliyetini kimin üstleneceğine karar verin."
+    ],
+    "dialogue": "Hangi gemi ilk önce yanaşıyor?",
+    "choices": [
+      {
+        "action": "Tahılın yarısını boşalt",
+        "ending": "Daha hafif olan gemi kalan kargoyla birlikte yola çıkar. Feribot hava kararmadan hemen önce motoru indiriyor. Kasaba, acil su arabalarında biriktirilen parayla ikinci bir teslimat satın alıyor."
+      },
+      {
+        "action": "Onarım ekibini karaya çıkar",
+        "ending": "Pompa akşam saatlerinden önce çalışmaya başlıyor. Tahıl gemisi geceyi rıhtımın yanında geçirir. Tüccar, mürettebatın dönüş yolculuğu için tatlı su alması durumunda ücretin yarısından feragat etmeyi kabul eder."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "small-change",
+    "title": "Bir cep dolusu bozuk para",
+    "category": "fiction",
+    "genres": [],
+    "genre": "Kurgu",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "Bir otobüs şoförü, son düzenli yolcuya veda hediyesi almak için yolcuların geride bıraktığı paraları biriktiriyor.",
+    "cast": "Otobüs şoförü",
+    "scenes": [
+      "Cuma günü hat kapanıyor. Sarı paltolu kadın yirmi yıldır mezarlık durağında otobüsüne binip yüzme havuzunda iniyor. Hep tam para veriyor. Elinde de bir kese kâğıdı dolusu armut.",
+      "Havuz görevlisine kadının ne tür bir hediyeden hoşlanacağını soruyorsun. Meğer onu bir kez olsun yüzerken görmemiş. Kadın her sabah lobiden geçip arka kapıdan bostanlara çıkıyormuş.",
+      "Cuma sabahı kadın otobüse bir armut fidanıyla biniyor. Kese kâğıdı boş. Anahtarları teslim etmeden önce son bir kez yolu uzatıp garajın önünden geçmeni istiyor."
+    ],
+    "mechanic": "Yolcunun son duraktan sonra nereye gittiğini öğren.",
+    "tasks": [
+      "Bozuk paralarla bu hattı hatırlatacak kalıcı bir şey yap."
+    ],
+    "dialogue": "Ağaç nerede büyümeli?",
+    "choices": [
+      {
+        "action": "Fidanı garaja dik",
+        "ending": "Bozuk paralar bir küreğe yetiyor. Toprağı kazarken kadın, senden önce bu hattın şoförünün kocası olduğunu anlatıyor. Beş yıl sonra yeni şoförler ilk armutlarını burada yiyor."
+      },
+      {
+        "action": "Fidanı havuza götür",
+        "ending": "Görevli fidanı sulamayı üstleniyor. Parayla ağacın yanına bir bank alıyorsun. Pazartesi kadın elinde iki kese kâğıdıyla yürüyerek geliyor. Seni bostanların arasındaki kestirme yoldan eve götürüyor."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "harbour-below",
+    "title": "Meydanın altındaki liman",
+    "category": "exploration",
+    "genres": [],
+    "genre": "Keşif",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "Bir müzisyen mazgala diyapazonunu düşürüyor. Ses pazarın karşı ucundan geliyor.",
+    "cast": "Kent kâşifi",
+    "scenes": [
+      "Balık tezgâhlarının altından aynı notayı duydun. Satıcılardan biri gevşek bir döşeme taşını kaldırdı. Altında her basamağında aynı kavisli yara olan bir merdiven çıktı.",
+      "Pazar bekçisiyle tonozlu bir odaya indin. Duvar boyunca omuz hizasında demir halkalar var. Meydanın taşlarını üstlerine gemi adları kazınmış kirişler taşıyor.",
+      "Dar bir açıklıktan tuzlu hava geliyor. Suyun eriştiği en yüksek çizginin hemen üstünde kil tabletler yığılmış. Zeminden su sızmaya başladı."
+    ],
+    "mechanic": "Halkalar arasındaki mesafeyi ölç.",
+    "tasks": [
+      "Basamakların neden tek yandan aşındığını düşün."
+    ],
+    "dialogue": "Önce neyi kayda alacaksın?",
+    "choices": [
+      {
+        "action": "Odanın planını çiz",
+        "ending": "Halkaların arası eski balıkçı teknelerinin enine uyuyor. Meydan korunaklı bir limanın üzerine kurulmuş. Şimdi alışverişe gelenler cam bir döşemeden, dedelerinin balıkları boşalttığı merdiveni görebiliyor."
+      },
+      {
+        "action": "Tabletleri fotoğrafla",
+        "ending": "Tabletlerde tekneleri merdivenden çeken kadınların ücretleri yazıyor. İsimleri pazarın tabelalarına döndü. Müzisyen diyapazonunu yüz yıldır halatların sürtündüğü bir olukta buldu."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "garden-pact",
+    "title": "Sera anlaşması",
+    "category": "strategy",
+    "genres": [],
+    "genre": "Strateji",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "Alışılmadık derecede soğuk bir bahar döneminde üç mahalle bahçesi tek bir sera için yarışıyor.",
+    "cast": "Tohum sorumlusu",
+    "scenes": [
+      "Okulun ekime hazır fasulyeleri var. Klinik, mutfağı için şifalı bitkiler yetiştiriyor. Bir mülteci derneği, evden bir domates çeşidinin son tohumlarını getirdi. Her grup en sıcak bankı ister.",
+      "Fasulyelerin kapalı alanda sadece bir haftaya ihtiyacı var. Domateslerin bir aya ihtiyacı var. Her akşam birileri üzerlerini örterse otlar soğuğa dayanabilir. Gönüllü listenizde hafta sonu vardiyaları dışında isim yok.",
+      "Okul görevlisi, çocukların hafta içi serayı kullanabilmeleri durumunda hafta sonu yardımı sunmaktadır. Dernek onlara tohumun nasıl saklanacağını öğretebilir ancak üyeleri öğleden sonraya kadar çalışır."
+    ],
+    "mechanic": "Dört haftalık bir rotasyon hazırlayın.",
+    "tasks": [
+      "Hiç karşılaşmayan gruplar arasında bilgi aktarmanın bir yolunu bulun."
+    ],
+    "dialogue": "İlk önce en sıcak sırayı kim alır?",
+    "choices": [
+      {
+        "action": "Domatesle başla",
+        "ending": "Çocuklar fidanların yanına resimli sorular bırakırlar. Her sabah kartların arkasında cevaplar buluyorlar. Geç don ilk fasulyeleri alır ama ikinci ekim okul mutfağını doldurur."
+      },
+      {
+        "action": "Fasulyeyle başla",
+        "ending": "Görevli güneşli bir sınıfı geçici bir çocuk odasına dönüştürür. Domateslerin çoğu taşınmadan sağ kurtuldu. Sonbaharda üç grup bir yemeği paylaşıyor ve saklanan tohumlardan oluşan küçük bir zarfı bölüşüyorlar."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "apricot-stones",
+    "title": "Kayısı çekirdekleri",
+    "category": "fiction",
+    "genres": [],
+    "genre": "Kurgu",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "İki kuzen, çocukken icat ettikleri oyunu oynayarak kendilerine miras kalan bir avluyu bölerler.",
+    "cast": "Büyük kuzen",
+    "scenes": [
+      "Noter planda çeşmenin tam ortasından bir çizgi geçirdi. Kuzenin masaya bir kese kayısı çekirdeği boşalttı. Çocukken oynadığınız oyunda çekirdek nerede durursa orası atan kişinin olurdu.",
+      "Öğleden sonra kapı eşiğinden avluya çekirdek yuvarladınız. Eğri döşeme hepsini aynı köşeye sürükledi. Oynayan taşın altında çocukken kazandıklarınızı koyduğunuz teneke kutuyu buldunuz.",
+      "Kutudan iki pusula çıktı. Avluyu ıslık çalmayı ilk öğrenen kuzen alacaktı. Kuzenin öğleden beri dişlerinin arasından ıslık çalıyordu. Şimdi fark etmeni bekliyordu."
+    ],
+    "mechanic": "Döşemeyi taşımadan önce kuralları yeniden oluşturun.",
+    "tasks": [
+      "Çocukluk vaadinin hâlâ geçerli olup olmadığına karar verin."
+    ],
+    "dialogue": "Mirası nasıl halledeceksin?",
+    "choices": [
+      {
+        "action": "Sözünü tut",
+        "ending": "Kuzenin avluyu alıp sana üstündeki odaları veriyor. Her akşam siz kayısı sepetini indirene kadar aşağıdan ıslık çalıyor. Ağustos ayına gelindiğinde sepet sinyal olmadan seyahat ediyor."
+      },
+      {
+        "action": "Son bir el oyna",
+        "ending": "Plakayı ters çeviriyorsun. Taşlar her yöne yuvarlanıyor. Noter geri döndüğünde seni her iki mülkün içinden geçen, çeşmenin yanında iki sandalyenin sığabileceği kadar geniş, dolambaçlı bir yol çizerken bulur."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "star-well",
+    "title": "Kuyunun dibindeki yıldızlar",
+    "category": "exploration",
+    "genres": [],
+    "genre": "Keşif",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "Öğle vakti kuru bir kuyunun dibinde yıldızlar görünüyor.",
+    "cast": "Gözlemevi çırağı",
+    "scenes": [
+      "Köylüler aşağıdaki yedi parlak noktayı tanımanı istedi. Bildiğin bir takımyıldıza benziyor ama yıldızlardan biri komşusuna fazla yakın. Güneşi bir bulut örtünce yedisi de söndü.",
+      "Kuyuya beyaz bir bez indirdin. Üzerine yedi ışık düştü. Bez aşağı indikçe noktalar birbirinden uzaklaştı. Yıkık gözlemevinin küçük bir penceresi kuyuya bakıyor.",
+      "Pencerenin arkasındaki pirinç levhaya yedi cam boncuk takılmış. Biri bir olukta kayıyor. Bir çocuk, dedesinin her bahar o boncuğu oynattığını söyledi."
+    ],
+    "mechanic": "İki derinlikteki desenleri karşılaştır.",
+    "tasks": [
+      "Hareketli boncuğun işlevini araştır."
+    ],
+    "dialogue": "Hangi gözlem soruyu çözer?",
+    "choices": [
+      {
+        "action": "İlkbaharda gündoğumunu izle",
+        "ending": "Tarlaların ekim için yeterince ışık aldığı ilk sabah hareketli nokta bir çentiğe değdi. Köy eski tarım takvimine kavuştu. Sen de çentiklerin altına gözlem tarihini kazıdın."
+      },
+      {
+        "action": "Gözlemevi defterlerini oku",
+        "ending": "Gökbilimci kuyuyu çocuklara uzaklığın görünür konumu nasıl değiştirdiğini öğretmek için kullanmış. En küçük öğrencisi köyün haritacısı olmuştu. Yeni bir boncuk getirip aynı dersi bu kez o verdi."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "two-casts",
+    "title": "Bir oyun, iki topluluk",
+    "category": "strategy",
+    "genres": [],
+    "genre": "Strateji",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "Turnedeki tiyatronun iki salonu da açık tutabilmesi için aynı akşam iki kasabada perde açması gerekiyor.",
+    "cast": "Tiyatro yönetmeni",
+    "scenes": [
+      "Biletler basılınca hatayı gördün. Saat yedide hem vadide hem tepede sahneniz var. İki kasaba arası bir saat. Altı konuşmalı rol için sekiz oyuncun ve tek takım kostümün var.",
+      "Yazar, seyirci koronun yerini alırsa dört oyunculu kısa bir uyarlamaya izin veriyor. Vadideki koro şarkıları ezbere biliyor. Tepedeki seyircilerse oyunu ilk kez izleyecek.",
+      "Fırtına yüzünden kostümleri taşıyan minibüs yola çıkamıyor. Kostüm sorumlusu bir sandık çift taraflı palto getiriyor. Oyunu hizmetçilerin gözünden anlatmayı öneriyor."
+    ],
+    "mechanic": "İki kasabaya da dörder oyuncu gönder.",
+    "tasks": [
+      "Son sahneden önce iki seyirci grubunun da bilmesi gerekenleri belirle."
+    ],
+    "dialogue": "Oyuncuları nasıl paylaştıracaksın?",
+    "choices": [
+      {
+        "action": "Ustalarla yeni oyuncuları eşleştir",
+        "ending": "İki topluluk da dört paltoyla doğaçlama yapıyor. Vadide koro şarkılarını söylüyor. Tepede seyirciler ellerine tutuşturulan kartlardan okuyor. Ertesi yaz iki yorum aynı festivalde buluşuyor."
+      },
+      {
+        "action": "Yazarı tepedeki kasabaya gönder",
+        "ending": "Yazar tepede boşta kalan rolleri anlatıyor. Vadidekiler anlatıcı olmadan oynarken daha sessiz bir son keşfediyor. Oyunun basılı hâlinde iki son da yer alıyor. Yazar iki kasabaya da teşekkür ediyor."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "weather-book",
+    "title": "Hava günlüğü",
+    "category": "fiction",
+    "genres": [],
+    "genre": "Kurgu",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "Bir kız, annesinin elli yıl boyunca tuttuğu hava durumu günlüğündeki son girişi seçmelidir.",
+    "cast": "Radyo sunucusu",
+    "scenes": [
+      "Annen her sabah saat yedide ateşini kaydederdi. Her okumanın yanına bir komşusu hakkında bir cümle yazdı. Yerel radyo istasyonu cenazesinden sonraki son haftanın kayıtlarını yayınlamak istiyor.",
+      "Salı günü yoğun kar yağışı ve bir düğün kaydetti. Çarşamba günü kar eridi ve çift ödünç aldıkları merdiveni iade etti. Perşembe sadece bir sıcaklık ve küçük bir kuş çizimi içerir.",
+      "Merdiveni ödünç veren komşu stüdyoya bir kafes getiriyor. İçinde programınızın açılış notalarını ıslıkla çalan bir kanarya var. Annen aylardır ona melodiyi öğretiyordu."
+    ],
+    "mechanic": "Günlük girişlerini komşunun hesabıyla eşleştirin.",
+    "tasks": [
+      "Özel bir günlüğün ne kadarının yayına ait olduğuna karar verin."
+    ],
+    "dialogue": "Yayını nasıl kapatacaksınız?",
+    "choices": [
+      {
+        "action": "Mikrofonu aç",
+        "ending": "Kuş şarkı söylemeyi reddediyor. On bir saniyelik sessizliğin ardından gülüyorsunuz ve kanarya mükemmel bir şekilde cevap veriyor. Dinleyiciler yıllarca o anın kayıtlarını gönderiyorlar. En kısa olanı sende kalsın."
+      },
+      {
+        "action": "Sıcaklığı oku",
+        "ending": "Son okumayı annenin kusursuz sesiyle yapıyorsun. Komşu kanaryayı evine götürür. Her sabah saat yedide işe gitmek üzere yola çıkmadan önce açık pencereden melodiyi duyarsınız."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "moss-letter",
+    "title": "Yosundan mektuplar",
+    "category": "exploration",
+    "genres": [],
+    "genre": "Keşif",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "Postacıların uğramadığı yayladan canlı bir kartpostal aldın.",
+    "cast": "Botanikçi",
+    "scenes": [
+      "Ağaç kabuğundan zarfın içinde kırmızı yünle işlenmiş kare bir yosun parçası var. Desen, kışlakların ötesindeki yaylanın eşyükselti çizgileriyle örtüşüyor.",
+      "Desen seni çobanların battaniye yıkadığı kaynağa götürdü. Kıyılara kırmızı lifler tutunmuş. Aşağıya doğru her yosun parçasında başka renkte ince şeritler beliriyor.",
+      "En yukarıdaki gölcükte ahşap bir çerçeve battaniyeyi suyun altında tutuyor. Yaşlı dokumacı yünün üzerinden ilk yeşil tabakayı kaldırırken sana kartpostalının sağ salim ulaşıp ulaşmadığını sordu."
+    ],
+    "mechanic": "Renkleri dere kollarıyla eşleştir.",
+    "tasks": [
+      "Desenin yünden yosuna nasıl geçtiğini incele."
+    ],
+    "dialogue": "Kasabaya ne götüreceksin?",
+    "choices": [
+      {
+        "action": "Canlı bir örnek götür",
+        "ending": "Dokumacı küçük bir kareyi nemli beze sardı. Seranda kuruyan ilk renkler, yazın önce hangi derelerin suyunu kaybettiğini gösterdi. Çobanlar ertesi yıl güzergâhlarını buna göre çizdi."
+      },
+      {
+        "action": "Tezgâhın çizimini götür",
+        "ending": "Kasabanın kaynağına ikinci bir çerçeve kurdun. Çocuklar kendi haritalarını yosuna dokudu. İlk cevap kartı yaylaya bir çobanın cebinde ulaştı."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "island-reserve",
+    "title": "Adanın son unu",
+    "category": "strategy",
+    "genres": [],
+    "genre": "Strateji",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "Feribot grevi, adadaki bir dükkânı altı günlük un ve yarın teslim edilmesi gereken bir düğün emriyle karşı karşıya bırakır.",
+    "cast": "Bakkal",
+    "scenes": [
+      "Düğün ailesi kışın kırk ekmeğin parasını ödedi. Bunları şimdi pişirmek unun üçte birini tüketecektir. Okul mutfağı zaten günlük düzenini azalttı. Feribot şirketi dönüş tarihi vermeyi reddediyor.",
+      "Bir meyve bahçesi sahibi, gözlemedeki un yerine geçebilecek kurutulmuş kestane sunuyor. Eski değirmeni işletmek için iki kişiye ihtiyaç var. Her iki eğitimli değirmenci de düğün ziyafetini hazırlıyor.",
+      "Akşam karanlığında çift dükkânı ziyaret eder. Misafirlerine verdikleri sözü tutmamaktansa töreni ertelemeyi tercih ediyorlar. Okulun aşçısı akşam yemeğini oyun alanında düzenlemeyi öneriyor."
+    ],
+    "mechanic": "Dört günlük ve sekiz günlük grev kapsamındaki rezervleri karşılaştırın.",
+    "tasks": [
+      "Düğün misafirlerinin paylaşabileceği bir pay seçin."
+    ],
+    "dialogue": "Çifte nasıl bir teklif yapacaksınız?",
+    "choices": [
+      {
+        "action": "Sofrayı herkese aç",
+        "ending": "Değirmenciler gece boyunca kestane öğütüyor. Düğün davetlileri her eve gözleme ikram ediyor. Son çuval sekizinci sabah feribot dönene kadar sürer. Oyun alanında çiftin uzun masası bulunuyor."
+      },
+      {
+        "action": "Ekmeği sonra pişir",
+        "ending": "Depozitoyu haftalık olarak küçük miktarlarda iade edersiniz. Çift, değirmenin yanında sessizce evlenir. Malzemeler geri geldiğinde, okul çocukları kırk küçük somun pişirip bunları bir alay halinde yeni evlilere teslim ediyorlar."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "linen-screen",
+    "title": "Keten perde",
+    "category": "fiction",
+    "genres": [],
+    "genre": "Kurgu",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "Şehirdeki son sinema projektörünü sattı. Bir aile, kırk yıldır görmeyi bekledikleri bir filmle gelir.",
+    "cast": "Sinema sahibi",
+    "scenes": [
+      "Film, artık sınırın ötesindeki bir köydeki düğünü gösteriyor. Gelin yetişkin oğullarıyla birlikte geldi. Bir kaza yürüme şeklini değiştirmeden önce babalarının dansını görmelerini istiyor.",
+      "Alıcının projektörü dün aldığını açıklıyorsunuz. En küçük oğul filmi çıkış tabelasına doğru tutuyor. Her küçük karede babası kameraya doğru daha da eğiliyor gibi görünüyor.",
+      "Gelin bir sonraki hareketi hatırlıyor. Ayakkabılarını çıkarıyor ve senden çamaşır paravanını indirmeni istiyor. Oğulları ön sıradaki sandalyeleri kenara çekiyor."
+    ],
+    "mechanic": "Çerçeveleri sırayla inceleyin.",
+    "tasks": [
+      "Gelinden müziği tarif etmesini isteyin."
+    ],
+    "dialogue": "Eksik dansı nasıl göstereceksin?",
+    "choices": [
+      {
+        "action": "Perdede gölge oyunu kur",
+        "ending": "Bir çalışma lambasının gölgesi çarşafın üzerine düşüyor. Oğulları, üç siluet birlikte seyirciye doğru eğilene kadar adımları kopyalıyor. Bir sonraki hafta sandalyeleri satarsınız ama perde sizde kalır."
+      },
+      {
+        "action": "Kareleri tek tek yansıt",
+        "ending": "Ödünç alınan bir slayt görüntüleyici duvardaki her kareyi büyütür. Gelin masanızdaki ritmi vuruyor. Oğulları, babalarının resmin hemen dışında küçük bir çocuğa doğru dans ettiğini keşfederler."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
   }
 ]

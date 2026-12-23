@@ -52,6 +52,7 @@ function heading(lang: Lang, route: string) {
     privacy: t.privacy,
     cookies: t.cookies,
     catalog: t.library,
+    search: t.results,
     developers: t.tools,
     sitemap: t.map,
     categories: t.topics,
@@ -170,6 +171,7 @@ export function Directory({ lang, route }: { lang: Lang; route: string }) {
   if (
     !route ||
     route === "catalog" ||
+    route === "search" ||
     route.startsWith("catalog/page/") ||
     cat
   ) {
@@ -186,11 +188,13 @@ export function Directory({ lang, route }: { lang: Lang; route: string }) {
               route={route}
               initialPage={page}
               heading={
-                !route
-                  ? t.newest
-                  : cat
-                    ? t.categories[cat as Category]
-                    : t.library
+                route === "search"
+                  ? t.results
+                  : !route
+                    ? t.newest
+                    : cat
+                      ? t.categories[cat as Category]
+                      : t.library
               }
             />
           </section>
@@ -345,7 +349,7 @@ export function Reader({ lang, id }: { lang: Lang; id: string }) {
   return (
     <>
       <Header lang={lang} route={"stories/" + id} />
-      <main id="main" className="container page-content">
+      <main id="main" className="container page-content reader">
         <a
           className="text-link back-link"
           href={url(lang, "categories/" + category)}
@@ -357,7 +361,7 @@ export function Reader({ lang, id }: { lang: Lang; id: string }) {
           <meta itemProp="inLanguage" content={lang} />
           <meta itemProp="author" content="QuestAtlas" />
           <link itemProp="mainEntityOfPage" href={origin + path(lang, s.id)} />
-          <div className="detail-hero">
+          <aside className="detail-hero">
             <figure>
               <img
                 itemProp="image"
@@ -400,19 +404,31 @@ export function Reader({ lang, id }: { lang: Lang; id: string }) {
                 </time>
               </div>
             </div>
-          </div>
+            <details className="reader-download">
+              <summary>
+                <Download size={16} />
+                {t.download}
+              </summary>
+              <a className="button button-primary" href={file + ".md"} download>
+                <Download size={17} /> Markdown
+              </a>
+              <a
+                className="button button-outline"
+                href={file + ".json"}
+                download
+              >
+                <Braces size={17} /> JSON
+              </a>
+              <h3>{t.rights}</h3>
+              <a itemProp="license" className="text-link" href={licence}>
+                CC BY 4.0 ↗
+              </a>
+              <p>{t.terms}</p>
+            </details>
+          </aside>
           <div className="detail-grid">
             <div className="detail-copy">
               <section className="prose" itemProp="articleBody">
-                {!s.source && (
-                  <p className="role">
-                    <strong>
-                      {t.cast} · {s.cast}
-                    </strong>
-                    <br />
-                    {s.tasks[0]}
-                  </p>
-                )}
                 {s.scenes.map((scene, i) => (
                   <p key={i}>{scene}</p>
                 ))}
@@ -429,8 +445,8 @@ export function Reader({ lang, id }: { lang: Lang; id: string }) {
                 choices={s.choices}
                 heading={s.source ? t.history : t.choose}
               />
-              <section>
-                <h2>{t.rules}</h2>
+              <details className="rules">
+                <summary>{t.rules}</summary>
                 <p>
                   <strong>{t.cast} · </strong>
                   <bdi>{s.cast}</bdi>
@@ -441,30 +457,12 @@ export function Reader({ lang, id }: { lang: Lang; id: string }) {
                     <li key={task}>{task}</li>
                   ))}
                 </ol>
-              </section>
+              </details>
               <a className="next-story" href={path(lang, next.id)}>
                 <small>{t.next}</small>
                 <h2>{next.title} →</h2>
               </a>
             </div>
-            <aside className="download-panel">
-              <h2>{t.download}</h2>
-              <a className="button button-primary" href={file + ".md"} download>
-                <Download size={17} /> Markdown
-              </a>
-              <a
-                className="button button-outline"
-                href={file + ".json"}
-                download
-              >
-                <Braces size={17} /> JSON
-              </a>
-              <h3>{t.rights}</h3>
-              <a itemProp="license" className="text-link" href={licence}>
-                CC BY 4.0 ↗
-              </a>
-              <p>{t.terms}</p>
-            </aside>
           </div>
         </article>
       </main>

@@ -17,9 +17,7 @@ export function slug(id: string) {
   return slugs[id] ?? id;
 }
 export function url(l: Lang, route = "") {
-  return !route && l === "tr"
-    ? "/"
-    : "/" + l + "/" + (route ? route + "/" : "");
+  return !route ? "/" + l + "/" : "/" + l + "/" + (route ? route + "/" : "");
 }
 export function path(l: Lang, id = "") {
   return url(l, id ? "stories/" + slug(id) : "");

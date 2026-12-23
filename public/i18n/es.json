@@ -4183,5 +4183,965 @@
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "orchard-sea",
+    "title": "Huerto en el mar",
+    "category": "exploration",
+    "genres": [],
+    "genre": "Exploración",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "Un manzano que crece en una isla a la deriva lleva a un topógrafo de regreso a un huerto inundado.",
+    "cast": "topógrafo costero",
+    "scenes": [
+      "El capitán del ferry informa que un árbol se mueve contra la corriente. Lo sigues en un bote de remos. Debajo de las raíces, una espesa estera de juncos lleva una puerta oxidada y un parche de tomillo en flor.",
+      "La fruta tiene la pulpa rosada de una variedad que tu abuela cultivaba antes de que se llenara el depósito. Un número de latón en la puerta coincide con un diagrama de su antiguo estudio topográfico. La trama se encuentra a doce metros bajo el agua.",
+      "Al anochecer, la isla gira hacia una estrecha ensenada. En la orilla se encuentran cortes recientes en una hilera de tocones. Alguien lleva años liberando estos jardines."
+    ],
+    "mechanic": "Traza el curso de la isla en el mapa anterior.",
+    "tasks": [
+      "Compara la corteza del árbol flotante con los tocones."
+    ],
+    "dialogue": "¿Cómo rastrearás el jardín hasta su guardián?",
+    "choices": [
+      {
+        "action": "Sigue la entrada",
+        "ending": "Un jardinero jubilado está injertando las últimas ramas supervivientes en parterres flotantes. La ayudas a anclarlos en una cala protegida. En octubre, por primera vez en treinta años, el ferry sirve tarta de manzana rosa."
+      },
+      {
+        "action": "Espera en la puerta",
+        "ending": "Un niño llega en canoa para recoger fruta madura. Te lleva a su escuela, donde cada clase cuida un huerto flotante. Tu encuesta se convierte en el primer mapa de un pueblo que se mueve con el viento."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "bread-route",
+    "title": "La ruta del pan",
+    "category": "strategy",
+    "genres": [],
+    "genre": "Estrategia",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "Una cooperativa de panadería tiene una furgoneta, tres hornos y un contrato que no puede permitirse perder.",
+    "cast": "gerente de despacho",
+    "scenes": [
+      "La escuela necesita trescientos rollos antes de las ocho. La panadería de la colina puede hornearlos todos, pero la furgoneta tarda cincuenta minutos en llegar a la escuela. Un horno más pequeño al otro lado de la calle de la escuela permanece vacío hasta las siete.",
+      "Una batidora rota retrasa la primera tanda hasta las siete y media. El conductor se ofrece a llevar ahora la masa cruda. La tienda de enfrente de la escuela sólo puede hornear la mitad del pedido en el tiempo restante.",
+      "El director llama. La mitad de los niños se van de excursión a las ocho. Los demás comen a las nueve. Una entrega tardía cuesta una semana de combustible a menos que ambas partes firmen un cronograma revisado."
+    ],
+    "mechanic": "Dibuje dos calendarios de entrega con plazos separados.",
+    "tasks": [
+      "Reserve un viaje de regreso para las bandejas vacías."
+    ],
+    "dialogue": "¿Qué promesa renegociarás?",
+    "choices": [
+      {
+        "action": "dividir el pedido",
+        "ending": "El horno cercano alimenta a los alumnos viajeros. La furgoneta regresa a la colina para el segundo lote y llega a la escuela a las nueve. Las dos panaderías acuerdan compartir el contrato y su modesto beneficio."
+      },
+      {
+        "action": "Mueve el desayuno a la colina.",
+        "ending": "El autobús turístico para delante de la panadería de la colina. Los niños ven los primeros panecillos salir del horno. La furgoneta llega a la escuela a tiempo, pero el conductor pasa la tarde recogiendo bandejas del museo."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "hemline",
+    "title": "El margen de costura",
+    "category": "fiction",
+    "genres": [],
+    "genre": "Ficción",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "Un sastre lleva cuarenta años dejando un centímetro extra de tela en cada uniforme escolar.",
+    "cast": "hija del sastre",
+    "scenes": [
+      "La mañana que heredas la tienda, un hombre trae una diminuta chaqueta azul marino. Quiere que le alarguen las mangas a su nieto. Dentro del brazalete encuentras una línea escrita con la cuidadosa letra de tu padre.",
+      "Las palabras describen a un niño que pagó su primera chaqueta barriendo el suelo. El hombre recuerda la escoba. Había olvidado con qué frecuencia tu padre le dejaba quedarse después del cierre para practicar la lectura.",
+      "Por la noche habrás abierto seis esposas más. Cada uno contiene una pequeña cuenta de una bondad. El propietario llega a recoger las llaves. Ya has aceptado un trabajo en otra ciudad."
+    ],
+    "mechanic": "Lea una nota en voz alta a su dueño.",
+    "tasks": [
+      "Decide qué recuerdos pertenecen a la tienda y cuáles pertenecen a los niños."
+    ],
+    "dialogue": "¿Qué harás con el último centímetro de tela?",
+    "choices": [
+      {
+        "action": "Terminar la chaqueta del nieto.",
+        "ending": "Coses una tira de algodón en blanco dentro del puño. El abuelo escribe él mismo la primera línea. Años más tarde, llega a su nueva dirección un paquete que contiene una funda cubierta con tres generaciones de escritura a mano."
+      },
+      {
+        "action": "Invitar a los antiguos alumnos.",
+        "ending": "Traen uniformes en bolsas de la compra y latas de galletas. A medianoche, la tienda vacía se llena de gente leyendo entre ellos. El último en salir coge la escoba y barre el suelo."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "singing-chalk",
+    "title": "Los acantilados cantantes",
+    "category": "exploration",
+    "genres": [],
+    "genre": "Exploración",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "Un ingeniero de sonido graba un acorde que dura sólo tres minutos cada mañana.",
+    "cast": "registrador de campo",
+    "scenes": [
+      "Vienes a la costa de Creta para registrar las aves que anidan. Justo después del amanecer una nota baja llena la playa. Las gaviotas dejan de cantar. Una segunda nota se une desde algún lugar detrás de tu tienda.",
+      "Al mover los micrófonos tierra adentro se revela una hilera de pequeños agujeros en el césped. De ellos sale aire cada vez que rompe una ola. Un cantero jubilado recuerda un túnel que discurría bajo el promontorio.",
+      "A la mañana siguiente la marea llega más tarde, pero el acorde empieza en el mismo minuto. Al otro lado de la bahía, el primer tren entra en un corte. Puedes grabar un amanecer más antes de que cierre el ferrocarril."
+    ],
+    "mechanic": "Marca la posición de cada sonido.",
+    "tasks": [
+      "Separa el ritmo de las olas del horario del tren."
+    ],
+    "dialogue": "¿Dónde dejarás la grabadora?",
+    "choices": [
+      {
+        "action": "Al lado del ferrocarril",
+        "ending": "Las ruedas excitan un tubo de hierro enterrado. En la playa las cuevas convierten su vibración en una cuerda. En el último trayecto el conductor reduce la velocidad y todo el acantilado se desliza suavemente hacia abajo una octava."
+      },
+      {
+        "action": "sobre los agujeros",
+        "ending": "La grabación captura el aire dando marcha atrás cuando pasa el tren. El cantero reconoce los respiraderos de una galería perdida. El consejo lo mapea antes de permitir que nadie construya en el promontorio."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "harvest-banks",
+    "title": "Las dos orillas",
+    "category": "strategy",
+    "genres": [],
+    "genre": "Estrategia",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "Una aldea agrícola tiene suficiente madera para reparar una compuerta antes de que se derrita la nieve.",
+    "cast": "Administrador del agua",
+    "scenes": [
+      "La puerta oriental protege las semillas para el próximo año. La puerta occidental protege el único camino al mercado. Doce familias viven de las ventas de fruta de este año. Cada hogar necesita la semilla.",
+      "Su carpintero estima tres días para cualquiera de las reparaciones. El deshielo comienza en cuatro. El propietario de un barco ofrece su flota a cambio de una parte permanente de los peajes del mercado.",
+      "El monasterio tiene un altillo seco con capacidad para la mitad de las semillas. Su guardián puede aceptar grano esta noche si los agricultores lo transportan ellos mismos. Esos mismos granjeros son su equipo de reparación."
+    ],
+    "mechanic": "Asignar trabajadores al almacenamiento y reparaciones por día.",
+    "tasks": [
+      "Calcule qué obligaciones sobreviven a una mala cosecha."
+    ],
+    "dialogue": "¿Adónde irá la madera?",
+    "choices": [
+      {
+        "action": "Proteger la semilla",
+        "ending": "La carretera occidental se inunda. Alquilas los barcos por una temporada ofreciendo fruta en lugar de peajes. Un tercio de las manzanas se echan a perder en el muelle, pero cada familia planta un campo completo en primavera."
+      },
+      {
+        "action": "proteger el camino",
+        "ending": "Los agricultores trasladan la mitad de la semilla durante la noche. El camino permanece abierto y la fruta se vende bien. El año que viene, el pueblo compra semillas a sus vecinos y deja en barbecho los campos más pobres."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "sunday-plates",
+    "title": "Los platos del domingo",
+    "category": "fiction",
+    "genres": [],
+    "genre": "Ficción",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "Una mujer vende un plato de su servicio de bodas todos los domingos hasta que un extraño le devuelve el juego completo.",
+    "cast": "comerciante de mercado",
+    "scenes": [
+      "Tu madre usó el dinero para lecciones de baile. Después de cada venta contaba las monedas en un pañuelo y practicaba un nuevo paso entre los puestos del mercado. Ella nunca usó su anillo de bodas para ir a clase.",
+      "El duodécimo domingo, un hombre descarga una caja de platos azules que le resultan familiares. Los compró para un restaurante que fracasó antes de abrir. Le gustaría que le devolvieran su dinero. Tu madre ya lo gastó.",
+      "Esa noche su profesora de baile le pregunta si conoce a alguien que pueda preparar la cena para doce personas. El hombre sigue sentado sobre la caja vacía, limpiando un plato con la manga."
+    ],
+    "mechanic": "Descubra qué esperaba cocinar el comprador.",
+    "tasks": [
+      "Ofrezca un acuerdo que su madre pueda pagar."
+    ],
+    "dialogue": "¿Qué pondrás sobre la mesa?",
+    "choices": [
+      {
+        "action": "organizar una cena",
+        "ending": "El hombre cocina lentejas con cebolla quemada. Tu madre le enseña a girar lentamente mientras los platos se remojan. Dirigen un club de cena dominical durante nueve años y nunca se ponen de acuerdo sobre de quién fue la idea."
+      },
+      {
+        "action": "Ofrécele el puesto",
+        "ending": "Vende once platos y guarda uno para su cocina. Tu madre hace su primera actuación pública en la plaza del mercado. Después le sirve un trozo de tarta de naranja en el último plato azul."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "cloud-forest",
+    "title": "Un bosque sobre las nubes",
+    "category": "exploration",
+    "genres": [],
+    "genre": "Exploración",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "Una escalera de cuerda desaparece entre un dosel muy por encima de la última curva de una carretera de montaña.",
+    "cast": "Topógrafo de árboles",
+    "scenes": [
+      "El personal de la carretera considera que la escalera es una reliquia de la antigua finca cafetera. A mitad de camino encontrarás un nuevo peldaño tallado en madera pálida. Una huella húmeda todavía marca su centro.",
+      "Por encima de la niebla, una plataforma de madera sostiene un pluviómetro y una hilera de bandejas de semillas. Cada bandeja lleva el nombre de un valle que ha perdido sus árboles. Un cable delgado corre hacia la siguiente cresta.",
+      "Ves una canasta moviéndose a lo largo del cable. Una mujer en el andén opuesto hace señales con un pañuelo amarillo. Abajo, el equipo comienza a marcar los árboles para su eliminación."
+    ],
+    "mechanic": "Dibuja los enlaces entre plataformas.",
+    "tasks": [
+      "Identificar qué árboles sostienen el vivero."
+    ],
+    "dialogue": "¿Qué pruebas le traerás a la tripulación?",
+    "choices": [
+      {
+        "action": "rastrear el cable",
+        "ending": "Sigues las plataformas hasta una escuela escondida detrás de la cresta. Sus alumnos han plantado miles de plántulas a lo largo del camino. Su profesor se une a la encuesta y el equipo avanza la curva cuesta abajo."
+      },
+      {
+        "action": "medir el agua",
+        "ending": "El medidor recoge más agua de la niebla que la que recibe el pueblo cuando llueve. Le muestras las figuras al capataz. Los árboles más altos permanecen en pie y los andenes se convierten en una estación meteorológica permanente."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "third-colour",
+    "title": "El tercer color",
+    "category": "strategy",
+    "genres": [],
+    "genre": "Estrategia",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "Dos impresores de periódicos rivales necesitan tu último barril de tinta azul la noche de las elecciones.",
+    "cast": "Dueño de imprenta",
+    "scenes": [
+      "Un periódico ha pagado por adelantado. El otro posee la única imprenta con capacidad suficiente para imprimir el mapa del distrito. Sus aprendices han prometido una hoja de resultados gratuita en cada colegio electoral.",
+      "Los primeros resultados muestran un empate en el distrito más grande. Un recuento retrasará el mapa final dos horas. El último tren sale antes de esa hora. Un mensajero pregunta si la primera edición está lista.",
+      "La tinta roja y negra sigue siendo abundante. El cartógrafo puede reemplazar el color con sombreado, pero preparar las nuevas placas aleja a todo el personal de la edición paga."
+    ],
+    "mechanic": "Enumere las obligaciones adjuntas a cada placa.",
+    "tasks": [
+      "Elige qué información puede viajar de forma segura antes del recuento."
+    ],
+    "dialogue": "¿Qué debería dejar en el tren?",
+    "choices": [
+      {
+        "action": "Enviar una tabla provisional",
+        "ending": "El periódico prepago recibe su cabecera azul. El tren lleva los totales del distrito con un espacio en blanco para el recuento. Al amanecer los aprendices estampan el número definitivo en los ejemplares que esperan en las estaciones."
+      },
+      {
+        "action": "Imprime un mapa neutral",
+        "ending": "El equipo trabaja toda la noche en un mapa rayado que ambos periódicos pueden utilizar. El tren sale vacío. Te devuelven el anticipo, pero el mapa se convierte en la placa estándar para las próximas elecciones."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "lost-vowels",
+    "title": "Las vocales que faltan",
+    "category": "fiction",
+    "genres": [],
+    "genre": "Ficción",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "Tu hermana envía postales de cada ciudad que visita, omitiendo siempre las vocales.",
+    "cast": "editor de crucigramas",
+    "scenes": [
+      "De niños inventaste un sistema de ortografía privado para ahorrar dinero en telegramas. Tu hermana lo conservó mucho después de que desaparecieran los telegramas. Cada mes, completa las letras que faltan y coloca otra postal encima de la mesa de la cocina.",
+      "Te llega una tarjeta con una fotografía de tu propia calle. En la parte de atrás hay una palabra que podría significar hogar o vergüenza en el lenguaje de tu infancia. El matasellos es de la fecha de ayer.",
+      "Encuentras su maleta en el guardarropa de la estación. El asistente recuerda a una mujer practicando una frase en voz alta. Dejó dos entradas para el concierto de la escuela debajo del asa."
+    ],
+    "mechanic": "Lea la tarjeta en ambos sentidos.",
+    "tasks": [
+      "Recuerda el último concierto al que asistieron juntos."
+    ],
+    "dialogue": "¿Dónde la esperarás?",
+    "choices": [
+      {
+        "action": "Toma el asiento vacío",
+        "ending": "Tu hermana llega durante la segunda canción. Ha olvidado las palabras de tu lenguaje infantil. Cantas las vocales mientras ella articula las consonantes. En el último estribillo ambos os estáis riendo."
+      },
+      {
+        "action": "volver a la cocina",
+        "ending": "Está sentada debajo de las postales con un lápiz rojo. Pasan la noche corrigiendo las traducciones de los demás. La palabra de la última tarjeta era el nombre de la calle donde nació tu madre."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "sand-ink",
+    "title": "La costa que desaparece",
+    "category": "exploration",
+    "genres": [],
+    "genre": "Exploración",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "Un cartógrafo encuentra una línea azul en un mapa del desierto que aparece sólo cuando el papel se moja.",
+    "cast": "Conservador de mapas",
+    "scenes": [
+      "Un techo con goteras deja una cinta oscura a lo largo de un estudio del siglo XIX. Secas la sábana y la cinta desaparece. Debajo de una lente se encuentran granos de mineral azul presionados en las fibras.",
+      "La línea cruza tres asentamientos donde la gente todavía construye barcos. Nadie recuerda un río. En el tercer pueblo, un carpintero le muestra un barco con patines debajo del casco.",
+      "Después de una noche de lluvia, la arena se endurece formando una llanura brillante. El carpintero iza una pequeña vela. Desde el techo del taller se puede ver una cadena de postes blancos siguiendo la línea invisible."
+    ],
+    "mechanic": "Compara las publicaciones con el mapa húmedo.",
+    "tasks": [
+      "Descubra para qué superficie fueron diseñados los corredores."
+    ],
+    "dialogue": "¿Cómo inspeccionarás la ruta?",
+    "choices": [
+      {
+        "action": "Viajar con el carpintero",
+        "ending": "El barco navega sobre arcilla húmeda hasta un mercado de sal al borde de la llanura. Vuelve a dibujar la línea azul como una carretera estacional y marca cada refugio donde un marinero puede esperar a que llueva."
+      },
+      {
+        "action": "Excavar un poste",
+        "ending": "El poste se encuentra dentro de un casquillo de piedra desgastado por cuerdas. Debajo de la arcilla se encuentran conchas de un antiguo lago. El nuevo mapa muestra dos viajes en la misma línea, separados por siglos."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "coalition-pier",
+    "title": "Cinco votos por un muelle",
+    "category": "strategy",
+    "genres": [],
+    "genre": "Estrategia",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "El ayuntamiento debe elegir entre un muelle de pesca y un desembarcadero de pasajeros antes de que expire la subvención.",
+    "cast": "presidente del consejo",
+    "scenes": [
+      "Cuatro concejales favorecen a la flota pesquera. Tres representan a los viajeros. Dos enfermeras de la isla se niegan a apoyar ninguno de los planes sin un lugar protegido para los pacientes. Cinco votos deciden el resultado.",
+      "La subvención cubre un rellano y una rampa. Los pescadores ofrecen madera para el techo si llegan las horas del amanecer. Los viajeros necesitan dos salidas antes del amanecer para conservar sus trabajos.",
+      "Un gráfico de mareas muestra que los barcos pesqueros más grandes sólo pueden descargar después de las siete de este mes. El mes que viene, su mejor horario cambiará más temprano. Las enfermeras quieren una garantía que sobreviva al cambio."
+    ],
+    "mechanic": "Construya una mayoría sin contar ningún voto dos veces.",
+    "tasks": [
+      "Pruebe el horario con ambas cartas de mareas."
+    ],
+    "dialogue": "¿Qué acuerdo someterá a votación?",
+    "choices": [
+      {
+        "action": "Reservar acceso de emergencia",
+        "ending": "Las enfermeras y los viajeros forman la mayoría. El primer barco ambulancia utiliza la rampa durante una tormenta. Los pescadores proporcionan un techo más tarde a cambio de espacios de descarga anunciados con cada nueva tabla de mareas."
+      },
+      {
+        "action": "Rotar las horas del amanecer",
+        "ending": "La flota pesquera y un viajero aprueban un calendario de pruebas. Una conexión perdida le cuesta al viajero su turno de mañana. Ella regresa con una petición y obtiene una salida anticipada permanente antes de que finalice el juicio."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "one-chair",
+    "title": "Una silla para el portero",
+    "category": "fiction",
+    "genres": [],
+    "genre": "Ficción",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "Un portero retirado lleva todos los sábados una silla plegable al borde de un campo de fútbol y nunca se sienta.",
+    "cast": "jardinero",
+    "scenes": [
+      "El club te pide que despejes la línea de banda antes de un partido televisado. El anciano accede a mover todo menos la silla. Su lienzo lleva el descolorido nombre de un circo ambulante.",
+      "Una fotografía en la casa club muestra a una mujer balanceándose en una silla durante una actuación de entretiempo. El portero está detrás de ella con ambas manos levantadas. Parece más asustado que nunca en la portería.",
+      "Su hija llega con una caja de herramientas. Hoy habría sido el ochenta cumpleaños de su madre. Pide cinco minutos sobre el césped antes de que comiencen las cámaras."
+    ],
+    "mechanic": "Pregunte por qué la silla todavía necesita un portero.",
+    "tasks": [
+      "Consulte la fotografía antigua para ver un segundo par de manos."
+    ],
+    "dialogue": "¿Qué les puede ofrecer el club?",
+    "choices": [
+      {
+        "action": "Dales el tono",
+        "ending": "La hija está de pie sobre la silla reparada. Su padre levanta las manos por costumbre. Ella baja con seguridad y lo guía hacia el asiento. Desde allí mira todo el partido."
+      },
+      {
+        "action": "Abre el stand vacío",
+        "ending": "Recrean la fotografía en primera fila. Tomas la foto desde la hierba. Cuando el club lo cuelga al lado del original, el anciano finalmente le permite doblar la silla."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "ceiling-garden",
+    "title": "Flores en el techo",
+    "category": "exploration",
+    "genres": [],
+    "genre": "Exploración",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "Un explorador de cuevas descubre una pradera que crece al revés debajo de un corte de ferrocarril.",
+    "cast": "guía de cuevas",
+    "scenes": [
+      "Su faro capta una flor amarilla que cuelga de una grieta. Más adentro, cientos de tallos se inclinan hacia una franja pálida en el suelo de la cueva. La entrada más cercana está muy detrás de ti.",
+      "Apagas la lámpara. La luz del sol se cuela a través de un estrecho conducto, incide sobre una lámina de piedra blanca y se extiende por el techo. Cerca del reflejo alguien ha dispuesto pequeños espejos en el polvo.",
+      "Un espejo lleva las iniciales de un jardinero ferroviario que desapareció de los registros del pueblo. Afuera, los trabajadores se preparan para llenar el pozo con grava."
+    ],
+    "mechanic": "Traza el camino de la luz del sol.",
+    "tasks": [
+      "Identifica el objeto que mantiene vivas las flores en invierno."
+    ],
+    "dialogue": "¿Cómo protegerás el prado?",
+    "choices": [
+      {
+        "action": "Sigue las raíces",
+        "ending": "Las raíces conducen a un semillero abandonado encima del túnel. La hija del jardinero trae sus notas sobre la plantación. Juntos convenceréis al ferrocarril para que cubra el pozo con una rejilla transparente."
+      },
+      {
+        "action": "Estudia los espejos",
+        "ending": "Registras cómo cada espejo capta un rayo de tarde diferente. Un museo local construye un modelo funcional. Los visitantes ahora pueden ver cómo cambian las flores sin perturbar la cueva."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "chess-factory",
+    "title": "El último caballo de madera",
+    "category": "strategy",
+    "genres": [],
+    "genre": "Estrategia",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "Un fabricante de juguetes debe finalizar el encargo de un torneo con un taller lleno de piezas de ajedrez que no coinciden.",
+    "cast": "supervisor de taller",
+    "scenes": [
+      "Treinta tableros están listos. Diez conjuntos carecen de caballo y diez de alfil. Tu mejor tallador puede terminar doce piezas antes del viernes. El organizador necesita veinticuatro tableros jugables en la ceremonia de apertura.",
+      "Un aprendiz se da cuenta de que las piezas que faltan pertenecen a colores opuestos. Al intercambiar ejércitos completos entre conjuntos, puede ensamblar veinte tableros terminados sin tallar nada. La madera sobrante está demasiado verde para trabajos delicados.",
+      "Una escuela vecina ofrece seis juegos de plástico. Sus alumnos quieren a cambio plazas en el torneo. El patrocinador ha pagado las fotografías de un evento íntegramente de madera."
+    ],
+    "mechanic": "Cuente los tableros completos después de cada intercambio.",
+    "tasks": [
+      "Separar la petición del patrocinador de las reglas de juego."
+    ],
+    "dialogue": "¿Cómo llenarás el salón?",
+    "choices": [
+      {
+        "action": "Tomar prestados los juegos escolares",
+        "ending": "El patrocinador fotografía las tablas de madera de las primeras filas. Seis alumnos se unen al torneo. Una llega a la final y pide conservar el caballo de plástico que la llevó a pasar la primera ronda."
+      },
+      {
+        "action": "Tallar pares iguales",
+        "ending": "El tallador completa seis tablas más emparejando las piezas que faltan. Dos se dividieron en el pasillo seco. Comienzan exactamente veinticuatro juegos. El lunes el aprendiz se hace cargo del nuevo secadero."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "laundry-list",
+    "title": "La lista de lavandería",
+    "category": "fiction",
+    "genres": [],
+    "genre": "Ficción",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "Un hijo aprende la historia del matrimonio de sus padres a través de las etiquetas de un paquete de camisetas devueltas.",
+    "cast": "empleado de lavandería",
+    "scenes": [
+      "Tu padre recogía sus camisetas todos los jueves hasta que cerraba la tienda. Durante el inventario final, descubres un paquete que pagó pero que nunca se llevó a casa. Cada collar lleva una dirección diferente.",
+      "El primero pertenece a la habitación donde se conocieron tus padres. El segundo es un hotel al otro lado de la ciudad. El tercero es el apartamento donde creciste. Siempre habías creído que vivían allí juntos desde el principio.",
+      "Tu madre reconoce la etiqueta del hotel. Ella te cuenta que pasaron un año separados y se reunieron una vez a la semana para intercambiar ropa y noticias sobre ti. Una cuarta etiqueta permanece doblada dentro de un bolsillo."
+    ],
+    "mechanic": "Ordena las direcciones por edad de la tela.",
+    "tasks": [
+      "Pregúntale a tu madre qué jueves recuerda mejor."
+    ],
+    "dialogue": "¿Quién debería abrir la última etiqueta?",
+    "choices": [
+      {
+        "action": "Dáselo a tu madre",
+        "ending": "Lee la dirección de una casa que casi compraron junto al mar. La llevas allí en primavera. Se queda un minuto en la puerta y luego pide volver a casa por el largo camino."
+      },
+      {
+        "action": "Léelo juntos",
+        "ending": "La etiqueta lleva la dirección de la propia lavandería. Tu padre le pagó al empleado para que tuviera un paquete listo en caso de que alguna vez necesitara una excusa para volver a verla. Tu madre lleva las camisetas a casa."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "cold-current",
+    "title": "Un río debajo del lago",
+    "category": "exploration",
+    "genres": [],
+    "genre": "Exploración",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "Una nadadora regresa de un lago cálido con una tira de hielo atrapada en el pelo.",
+    "cast": "Buceador de agua dulce",
+    "scenes": [
+      "Se baja un termómetro en diez puntos a lo largo de la orilla. Nueve lecturas coinciden. En el décimo, un estrecho chorro de agua fría arrastra el instrumento de lado debajo del muelle.",
+      "El arroyo arrastra diminutas astillas de cedro. Los cedros más cercanos crecen más allá de una cresta de piedra caliza. Un viejo molino en esa cresta dejó de funcionar la semana en que el pueblo llenó el lago.",
+      "Una cámara flotante sigue el agua fría hasta un arco de piedra sumergido. Una rueda de madera gira lentamente detrás de él. Hay suficiente luz natural para inspeccionar ambos extremos del pasaje."
+    ],
+    "mechanic": "Marque el límite de temperatura.",
+    "tasks": [
+      "Compare la rueda con los dibujos del molino."
+    ],
+    "dialogue": "¿Qué final explorarás?",
+    "choices": [
+      {
+        "action": "Subir al molino",
+        "ending": "Detrás de un muro derrumbado se encuentra un manantial alimentado por la nieve del verano. Su agua todavía impulsa la rueda inferior. El nieto del molinero abre una trampilla y oye las máquinas de su infancia."
+      },
+      {
+        "action": "Sigue la cámara",
+        "ending": "El arco conduce a un almacén de madera inundado. Las fechas talladas muestran hasta qué punto ha crecido el lago. Sus fotografías ayudan al pueblo a recuperar los nombres de los trabajadores que faltan en los registros del molino."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "shared-wind",
+    "title": "Una parte del viento",
+    "category": "strategy",
+    "genres": [],
+    "genre": "Estrategia",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "Una turbina en la cima de una colina alimenta un refrigerador de productos lácteos y un cine de pueblo. El pronóstico de la tarde promete sólo noventa minutos de viento.",
+    "cast": "Coordinador de red",
+    "scenes": [
+      "La leche llega a las seis y hay que enfriarla antes de que salga el camión nocturno. El cine ha vendido entradas para una película muda con un pianista en directo. La actuación final paga su viaje a casa.",
+      "La nevera necesita una hora ininterrumpida. El proyector necesita setenta minutos. Una batería puede hacer funcionar cualquiera de los dispositivos durante veinte minutos. El viento comienza justo cuando el pianista se sienta.",
+      "Se ofrece a tocar una larga introducción a la luz de las velas. El encargado de la lechería puede retrasar el camión, pero el conductor cobra por cada cuarto de hora extra."
+    ],
+    "mechanic": "Marque cada minuto de energía disponible en una línea de tiempo.",
+    "tasks": [
+      "Identifique el déficit incluso después de usar la batería."
+    ],
+    "dialogue": "¿Qué le pedirás al público que acepte?",
+    "choices": [
+      {
+        "action": "Acortar el programa",
+        "ending": "El pianista interpreta las escenas iniciales a modo de historia musical. El público ve los últimos cincuenta minutos en pantalla. La leche fría sale a tiempo. El pianista recibe una segunda invitación para interpretar las escenas que faltan."
+      },
+      {
+        "action": "Mover la proyección",
+        "ending": "La lechería utiliza primero el viento. El ayuntamiento presta su proyector manual para la película. Los voluntarios se turnan en el mango. A veces, la imagen se adelanta a la música, para deleite de los niños."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "last-dub",
+    "title": "La última voz en la habitación",
+    "category": "fiction",
+    "genres": [],
+    "genre": "Ficción",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "Contratan a un actor de doblaje para reemplazar la voz de su difunto hermano en una comedia restaurada.",
+    "cast": "actor de voz",
+    "scenes": [
+      "La escena del daño dura once segundos. Tu hermano entra a la cocina con un paraguas roto. La actriz en la mesa se echa a reír antes de abrir la boca. Nadie conservó el guión original.",
+      "Intentas seis chistes diferentes. Al director le gusta el tercero. No le gusta la forma en que su imitación hace que el ingeniero de sonido se dé vuelta, esperando que haya alguien más detrás de él.",
+      "Durante el almuerzo la actriz llama desde su residencia de ancianos. Recuerda que tu hermano le pidió que dijera algo normal. Ella se había estado riendo porque él llevaba sus pantuflas."
+    ],
+    "mechanic": "Mira la escena una vez sin sonido.",
+    "tasks": [
+      "Elija si el público necesita escuchar el chiste que falta."
+    ],
+    "dialogue": "¿Qué grabarás?",
+    "choices": [
+      {
+        "action": "Usa tu propia voz",
+        "ending": "Preguntas dónde están los calcetines secos. La actriz vuelve a reír al escuchar el resultado. En el estreno tu nombre sigue al de tu hermano en la misma línea, en letras igualmente minúsculas."
+      },
+      {
+        "action": "mantén el silencio",
+        "ending": "Grabas el paraguas goteando sobre las baldosas. El público empieza a reírse de la tercera gota. En la oscuridad escuchas a tu hermana susurrar la frase que siempre imaginó que decía."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "lichen-road",
+    "title": "El camino naranja",
+    "category": "exploration",
+    "genres": [],
+    "genre": "Exploración",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "Una franja naranja sobre un glaciar marca una ruta ausente en todas las guías de escalada.",
+    "cast": "naturalista de montaña",
+    "scenes": [
+      "Desde el valle la franja parece pintura. Sobre el hielo se encuentran miles de piedras cubiertas de líquenes anaranjados. Cada piedra está lo suficientemente caliente como para derretir una taza poco profunda debajo de ella.",
+      "La franja corre cuesta arriba contra el aparente movimiento del glaciar. Colocas un marcador numerado al lado de una piedra. Una semana después, ambos han ido cuesta abajo, pero la raya sigue ahí.",
+      "Un desprendimiento de rocas resuena en la cuenca superior. A través de binoculares ves nuevas piedras anaranjadas que salen rodando de una grieta en el acantilado. El glaciar ha ido arrastrando trozos de un paisaje invisible."
+    ],
+    "mechanic": "Registra el movimiento de una sola piedra.",
+    "tasks": [
+      "Distinguir la edad del liquen de la edad del hielo."
+    ],
+    "dialogue": "¿Dónde comienza el camino naranja?",
+    "choices": [
+      {
+        "action": "Examina el acantilado",
+        "ending": "Una repisa protegida sostiene un jardín de color naranja brillante calentado por el sol de la tarde. Lo fotografía desde el otro lado de la cuenca. El club de escalada aleja la ruta propuesta del frágil saliente."
+      },
+      {
+        "action": "Sigue las piedras cuesta abajo",
+        "ending": "Al pie del glaciar se encuentra una segunda franja naranja enterrada bajo un campo de hierba. Las dos líneas revelan hasta dónde llegó el hielo. Tu marcador se suma a una encuesta permanente."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "narrow-quay",
+    "title": "El muelle estrecho",
+    "category": "strategy",
+    "genres": [],
+    "genre": "Estrategia",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "El puerto tiene un único atracadero profundo y dos barcos que navegan con la marea baja.",
+    "cast": "Capitán de puerto",
+    "scenes": [
+      "Un barco de cereales necesita dos horas para descargarse. Un ferry más pequeño necesita treinta minutos para desembarcar un equipo de reparación. En noventa minutos el agua será demasiado poco profunda para que el barco de granos pueda zarpar.",
+      "La tripulación del ferry puede desembarcar mediante lancha auxiliar si el mar permanece en calma. El equipo de reparación lleva un motor pesado para la bomba de la ciudad. El comerciante de cereales cobra un día completo por cada marea perdida.",
+      "Aprende que descargar la mitad de la carga reducirá el calado del barco lo suficiente como para ampliar su ventana de salida. En el almacén hay espacio precisamente para esa cantidad. El comerciante quiere una garantía por escrito por el resto."
+    ],
+    "mechanic": "Compara la ocupación de los atraques con la tabla de mareas.",
+    "tasks": [
+      "Decida quién corre con el costo de un retraso nocturno."
+    ],
+    "dialogue": "¿Qué barco atraca primero?",
+    "choices": [
+      {
+        "action": "Descargar la mitad del grano.",
+        "ending": "El barco más ligero parte con el resto de la carga. El ferry aterriza el motor justo antes de que oscurezca. La ciudad compra una segunda entrega con el dinero ahorrado en carros de agua de emergencia."
+      },
+      {
+        "action": "Aterriza el equipo de reparación",
+        "ending": "La bomba se pone en marcha antes de la hora punta de la tarde. El barco de cereales pasa la noche junto al muelle. El comerciante se compromete a renunciar a la mitad de la tarifa cuando la tripulación reciba agua dulce para el viaje de regreso."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "small-change",
+    "title": "Un bolsillo lleno de monedas",
+    "category": "fiction",
+    "genres": [],
+    "genre": "Ficción",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "Un conductor de autobús guarda las monedas que dejan los pasajeros para comprar un regalo de despedida para el último pasajero habitual.",
+    "cast": "conductor de autobús",
+    "scenes": [
+      "La ruta cierra el viernes. Desde hace veinte años una mujer con un abrigo amarillo cabalga desde el cementerio hasta la piscina. Ella siempre paga con la tarifa exacta y lleva una bolsa de papel con peras.",
+      "Le preguntas al encargado de la piscina qué le gustaría. Nunca la ha visto nadar. Cada mañana cruza el vestíbulo y sale por la puerta trasera hacia una hilera de huertos.",
+      "El viernes embarca con un peral joven. La bolsa de papel está vacía. Ella te pide que tomes el camino largo más allá del depósito antes de devolver las llaves."
+    ],
+    "mechanic": "Sigue su viaje más allá de la última parada.",
+    "tasks": [
+      "Encuentra un uso para las monedas que dure más que la ruta."
+    ],
+    "dialogue": "¿Dónde debería crecer el árbol?",
+    "choices": [
+      {
+        "action": "Plántalo en el depósito.",
+        "ending": "Compras una pala con las monedas. La mujer explica que su marido condujo su ruta antes que usted. Los nuevos conductores comen allí sus primeras peras cinco años después."
+      },
+      {
+        "action": "Llévalo a la piscina",
+        "ending": "El asistente accede a regarlo. Gastas las monedas en un banco al lado del árbol. El lunes la mujer llega a pie con dos bolsas de papel y te enseña el atajo por los jardines."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "harbour-below",
+    "title": "Un puerto bajo la plaza",
+    "category": "exploration",
+    "genres": [],
+    "genre": "Exploración",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "Un músico callejero deja caer un diapasón por un desagüe y lo oye sonar en todo el mercado.",
+    "cast": "explorador urbano",
+    "scenes": [
+      "La nota vuelve de debajo de los puestos de pescado. Un vendedor levanta un adoquín suelto y revela un tramo de escaleras. Cada uno lleva la misma cicatriz curva a lo largo de su borde.",
+      "Con el encargado del mercado desciendes a una cámara abovedada. Anillos de hierro se alinean en las paredes a la altura de los hombros. El pavimento de arriba descansa sobre vigas de madera marcadas con los nombres de los barcos.",
+      "En el otro extremo, una estrecha abertura deja entrar una bocanada de aire salado. Una pila de tablillas de arcilla se encuentra justo encima de la marca del nivel máximo del agua. La marea está subiendo por el suelo."
+    ],
+    "mechanic": "Mida el espaciado de los anillos.",
+    "tasks": [
+      "Descubre por qué los escalones están desgastados en un lado."
+    ],
+    "dialogue": "¿Qué documentarás primero?",
+    "choices": [
+      {
+        "action": "dibujar la cámara",
+        "ending": "Los anillos coinciden con el ancho de los viejos barcos de pesca. La plaza fue construida sobre un puerto protegido. Un panel de vidrio ahora permite a los compradores ver los escalones donde sus abuelos descargaban la pesca de la mañana."
+      },
+      {
+        "action": "Fotografiar las tabletas",
+        "ending": "Las tablillas registran los pagos a las mujeres que subían los barcos por las escaleras. Sus nombres vuelven a los carteles del mercado. El músico recupera su diapasón de una ranura desgastada por cien años de cuerda."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "garden-pact",
+    "title": "El pacto del jardín",
+    "category": "strategy",
+    "genres": [],
+    "genre": "Estrategia",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "Tres jardines vecinales compiten por un único invernadero durante una primavera inusualmente fría.",
+    "cast": "Coordinador de semillas",
+    "scenes": [
+      "La escuela tiene frijoles listos para trasplantar. La clínica cultiva hierbas para su cocina. Una asociación de refugiados ha traído de casa las últimas semillas de una variedad de tomate. Cada grupo solicita el banco más cálido.",
+      "Los frijoles sólo necesitan una semana en el interior. Los tomates necesitan un mes. Las hierbas toleran el frío si alguien las cubre todas las noches. Su lista de voluntarios no tiene nombres aparte de los turnos de fin de semana.",
+      "El conserje de la escuela ofrece ayuda los fines de semana si los niños pueden utilizar el invernadero entre semana. La asociación puede enseñarles cómo conservar semillas, pero sus miembros trabajan hasta última hora de la tarde."
+    ],
+    "mechanic": "Prepare una rotación de cuatro semanas.",
+    "tasks": [
+      "Encuentre una manera de transmitir conocimientos entre grupos que nunca se reúnen."
+    ],
+    "dialogue": "¿Quién consigue primero el banco más cálido?",
+    "choices": [
+      {
+        "action": "Empieza con los tomates.",
+        "ending": "Los niños dejan preguntas ilustradas al lado de las plántulas. Cada mañana encuentran respuestas en el reverso de las tarjetas. Una helada tardía se lleva los primeros frijoles, pero la segunda siembra llena la cocina de la escuela."
+      },
+      {
+        "action": "Empieza con los frijoles",
+        "ending": "El cuidador convierte un aula soleada en una guardería temporal. La mayoría de los tomates sobreviven a la mudanza. En otoño, los tres grupos comparten una comida y se reparten un pequeño sobre de semillas guardadas."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "apricot-stones",
+    "title": "Huesos de albaricoque",
+    "category": "fiction",
+    "genres": [],
+    "genre": "Ficción",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "Dos primos dividen un patio heredado jugando al juego que inventaron cuando eran niños.",
+    "cast": "prima mayor",
+    "scenes": [
+      "El notario traza una línea recta a través de la fuente. Tu prima vacía silenciosamente una bolsa de huesos de albaricoque sobre el escritorio. En tu antiguo juego, una piedra podía reclamar cualquier trozo de terreno donde dejara de rodar.",
+      "Pasas la tarde rodando piedras desde la puerta. El pavimento irregular hace que casi todos vayan hacia la misma esquina. Debajo de una losa suelta encuentras la caja de hojalata donde guardabas las ganancias de tu infancia.",
+      "En el interior hay dos trozos de papel que prometen el patio al primo hermano que aprende a silbar. Tu primo ha estado silbando entre dientes toda la tarde. Él espera que te des cuenta."
+    ],
+    "mechanic": "Reconstruya las reglas antes de mover la losa.",
+    "tasks": [
+      "Decide si la promesa de la infancia todavía cuenta."
+    ],
+    "dialogue": "¿Cómo liquidarás la herencia?",
+    "choices": [
+      {
+        "action": "Honra la promesa",
+        "ending": "Tu prima ocupa el patio y te cede las habitaciones de encima. Todas las noches silba desde abajo hasta que bajas una cesta para los albaricoques. En agosto la cesta viaja sin señal."
+      },
+      {
+        "action": "Juega una ronda final",
+        "ending": "Le das la vuelta a la losa. Las piedras ruedan en todas direcciones. El notario regresa y lo encuentra dibujando un camino sinuoso a través de ambas propiedades, lo suficientemente ancho para dos sillas al lado de la fuente."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "star-well",
+    "title": "Estrellas en el fondo de un pozo",
+    "category": "exploration",
+    "genres": [],
+    "genre": "Exploración",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "Un pozo seco muestra un trozo de cielo nocturno a media tarde.",
+    "cast": "Aprendiz de observatorio",
+    "scenes": [
+      "Los aldeanos te piden que identifiques siete puntos brillantes debajo del pozo. Se parecen a una constelación familiar, excepto que una estrella está demasiado cerca de su vecina. Una nube pasajera hace que todos los puntos se desvanezcan.",
+      "Se introduce un paño blanco en el eje. Aparecen siete manchas en él. A medida que la tela desciende, las manchas se separan. Una pequeña ventana en el observatorio en ruinas da al pozo.",
+      "Detrás de la ventana, una placa de latón sostiene siete cuentas de vidrio. Una cuenta puede deslizarse a lo largo de una ranura. Una niña te cuenta que su abuelo la trasladaba cada primavera."
+    ],
+    "mechanic": "Compare el patrón en dos profundidades.",
+    "tasks": [
+      "Encuentra la razón por la que un punto puede moverse."
+    ],
+    "dialogue": "¿Qué observación resolverá la cuestión?",
+    "choices": [
+      {
+        "action": "Mira el amanecer de primavera",
+        "ending": "El punto en movimiento toca una muesca la primera mañana en que los campos reciben suficiente luz para plantar. El pueblo recupera su calendario agrícola. Agrega la fecha de su observación debajo de las marcas antiguas."
+      },
+      {
+        "action": "Leer los cuadernos del observatorio.",
+        "ending": "El astrónomo utilizó el pozo para enseñar a los niños cómo la distancia cambia la posición aparente. Su alumno más joven se convirtió en el agrimensor del pueblo. Ella regresa con una cuenta nueva y vuelve a enseñar la lección."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "two-casts",
+    "title": "Una obra, dos compañías",
+    "category": "strategy",
+    "genres": [],
+    "genre": "Estrategia",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "Un teatro itinerante debe presentarse en dos ciudades la misma noche para mantener ambos lugares abiertos.",
+    "cast": "director de la empresa",
+    "scenes": [
+      "Un error de reserva sitúa la jugada final en el valle y en la cresta a las siete. El viaje entre ellos dura una hora. Tienes ocho actores para una obra con seis papeles hablantes y un conjunto de vestuario.",
+      "El dramaturgo permite que cuatro actores interpreten una versión más corta si el público aporta el coro. El coro del valle conoce las canciones. El público de Ridge nunca ha visto la obra.",
+      "Una tormenta cancela la furgoneta de disfraces. La encargada de vestuario llega con un baúl de abrigos reversibles y una propuesta para contar la historia desde el punto de vista de los sirvientes."
+    ],
+    "mechanic": "Asigna cuatro artistas a cada ciudad.",
+    "tasks": [
+      "Decide qué deben entender los dos espectadores antes de la escena final."
+    ],
+    "dialogue": "¿Cómo dividirá la empresa?",
+    "choices": [
+      {
+        "action": "Emparejar a los veteranos con los recién llegados",
+        "ending": "Ambos grupos improvisan alrededor de los mismos cuatro abrigos. El coro del valle canta el coro mientras el público de la cresta lo lee en tarjetas escritas a mano. Las dos versiones se encuentran en un festival el verano siguiente."
+      },
+      {
+        "action": "Enviar al escritor cuesta arriba",
+        "ending": "El dramaturgo narra los papeles que faltan en la cresta. Los actores del valle actúan sin narrador y descubren un final más tranquilo. La edición publicada incluye ambos finales y acredita los dos pueblos."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "weather-book",
+    "title": "El libro del tiempo",
+    "category": "fiction",
+    "genres": [],
+    "genre": "Ficción",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "Una hija debe elegir la última entrada en el diario meteorológico que su madre llevó durante cincuenta años.",
+    "cast": "presentador de radio",
+    "scenes": [
+      "Tu madre registraba la temperatura a las siete de la mañana. Al lado de cada lectura escribió una frase sobre un vecino. La emisora de radio local quiere retransmitir la última semana de entradas tras su funeral.",
+      "El martes grabó fuertes nevadas y una boda. El miércoles la nieve se derritió y la pareja devolvió una escalera prestada. El jueves contiene sólo una temperatura y un pequeño dibujo de un pájaro.",
+      "El vecino que prestó la escalera trae una jaula al estudio. En su interior hay un canario que silba las notas iniciales de tu programa. Tu madre le había estado enseñando la melodía durante meses."
+    ],
+    "mechanic": "Relaciona las entradas del diario con la cuenta del vecino.",
+    "tasks": [
+      "Decide qué parte de un diario privado debe estar al aire."
+    ],
+    "dialogue": "¿Cómo cerrarás la transmisión?",
+    "choices": [
+      {
+        "action": "abre el micrófono",
+        "ending": "El pájaro se niega a cantar. Después de once segundos de silencio te ríes, y el canario responde perfectamente. Los oyentes envían grabaciones del momento durante años. Te quedas con el más corto."
+      },
+      {
+        "action": "leer la temperatura",
+        "ending": "Das la lectura final con la voz precisa de tu madre. La vecina se lleva al canario a casa. Todas las mañanas, a las siete, escuchas la melodía a través de la ventana abierta antes de irte a trabajar."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "moss-letter",
+    "title": "Una carta de musgo",
+    "category": "exploration",
+    "genres": [],
+    "genre": "Exploración",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "Un botánico de campo recibe una postal viviente desde una meseta que ningún cartero visita.",
+    "cast": "botánico",
+    "scenes": [
+      "La envoltura está hecha de corteza. En su interior hay un cuadrado de musgo bordado con hilo de lana rojo. El patrón coincide con los contornos de una meseta más allá de los pastos invernales.",
+      "Sigues el patrón hasta un manantial donde los pastores lavan sus mantas. Fibras rojas se aferran a las orillas. Cada parche de musgo río abajo contiene otro color, dispuesto en franjas estrechas.",
+      "En la piscina más alta encontrarás un marco de madera que sostiene una manta debajo del agua. Un tejedor anciano levanta la primera sábana verde de lana. Ella pregunta si tu postal sobrevivió al viaje."
+    ],
+    "mechanic": "Relaciona cada color con un afluente.",
+    "tasks": [
+      "Observe cómo el tejedor transfiere el patrón."
+    ],
+    "dialogue": "¿Qué debería viajar de regreso a la ciudad?",
+    "choices": [
+      {
+        "action": "Toma una muestra viva",
+        "ending": "La tejedora envuelve un pequeño cuadrado en un paño húmedo. En su invernadero, sus colores revelan qué arroyos se secan primero. El próximo verano los pastores utilizan las plazas para planificar su ruta."
+      },
+      {
+        "action": "Toma el dibujo del telar.",
+        "ending": "Construyes un segundo marco al lado del manantial de la ciudad. Los niños tejen sus propios mapas en el musgo. La primera postal de regreso llega a la meseta en el bolsillo de un abrigo de pastor."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "island-reserve",
+    "title": "La reserva de harina de la isla",
+    "category": "strategy",
+    "genres": [],
+    "genre": "Estrategia",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "Una huelga de ferry deja una tienda de la isla con seis días de harina y un pedido de boda que vence mañana.",
+    "cast": "tendero",
+    "scenes": [
+      "La familia nupcial pagó cuarenta panes en invierno. Hornearlos ahora consumirá un tercio de la harina. La cocina del colegio ya ha reducido su pedido diario. La compañía de ferry se niega a prometer una fecha de regreso.",
+      "El propietario de un huerto ofrece castañas secas que pueden sustituir un poco de harina en el pan plano. El antiguo molino necesita dos personas para su funcionamiento. Ambos molineros entrenados están preparando el banquete de bodas.",
+      "Al anochecer la pareja visita la tienda. Prefieren posponer la ceremonia antes que romper una promesa hecha a sus invitados. La cocinera de la escuela sugiere cenar en el patio de recreo."
+    ],
+    "mechanic": "Compare las reservas bajo una huelga de cuatro y ocho días.",
+    "tasks": [
+      "Elige una ración que los invitados a la boda puedan compartir."
+    ],
+    "dialogue": "¿Qué propuesta le harás a la pareja?",
+    "choices": [
+      {
+        "action": "Abre la fiesta a todos.",
+        "ending": "Los molineros muelen castañas durante la noche. Los invitados a la boda sirven pan plano en todos los hogares. El último saco dura hasta que regresa el ferry a la octava mañana. El patio de recreo alberga la larga mesa de la pareja."
+      },
+      {
+        "action": "Retrasar la cocción",
+        "ending": "Devuelves el depósito en pequeñas cantidades semanales. La pareja se casa tranquilamente junto al molino. Cuando regresan las provisiones, los niños de la escuela hornean cuarenta panes pequeños y los entregan en procesión a los recién casados."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "linen-screen",
+    "title": "La pantalla de lino",
+    "category": "fiction",
+    "genres": [],
+    "genre": "Ficción",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "El último cine de la ciudad ha vendido su proyector. Llega una familia con una película que han esperado cuarenta años para ver.",
+    "cast": "Dueño del cine",
+    "scenes": [
+      "La película muestra una boda en un pueblo que ahora se encuentra al otro lado de la frontera. La novia ha venido con sus hijos adultos. Quiere que vean bailar a su padre antes de que un accidente cambiara su forma de caminar.",
+      "Explica que el comprador recogió el proyector ayer. El hijo menor sostiene la película contra la señal de salida. En cada pequeño cuadro, su padre parece inclinarse más hacia la cámara.",
+      "La novia recuerda el siguiente movimiento. Se quita los zapatos y te pide que bajes el biombo de lino. Sus hijos apartan la primera fila de sillas."
+    ],
+    "mechanic": "Inspeccione los cuadros en secuencia.",
+    "tasks": [
+      "Pídele a la novia que describa la música."
+    ],
+    "dialogue": "¿Cómo mostrarás el baile que falta?",
+    "choices": [
+      {
+        "action": "Usa la pantalla como teatro de sombras",
+        "ending": "Una lámpara de trabajo proyecta su sombra sobre la ropa. Sus hijos copian los pasos hasta que tres siluetas se inclinan juntas hacia el público. Vendes las sillas la semana siguiente pero te quedas con la pantalla."
+      },
+      {
+        "action": "Proyectar los marcos individuales",
+        "ending": "Un visor de diapositivas prestado amplía cada cuadro de la pared. La novia marca el ritmo en tu escritorio. Sus hijos descubren que su padre había estado bailando hacia un niño pequeño justo fuera de la imagen."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
   }
 ]

@@ -4183,5 +4183,965 @@
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "orchard-sea",
+    "title": "Orchard at sea",
+    "category": "exploration",
+    "genres": [],
+    "genre": "Exploration",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "An apple tree growing on a drifting island leads a surveyor back to a drowned orchard.",
+    "cast": "Coastal surveyor",
+    "scenes": [
+      "The ferry captain reports a tree moving against the tide. You follow it in a rowing boat. Beneath the roots a thick mat of reeds carries a rusted gate and a patch of flowering thyme.",
+      "The fruit has the pink flesh of a variety your grandmother grew before the reservoir filled. A brass number on the gate matches a plot on her old land survey. The plot lies twelve metres underwater.",
+      "At dusk the island turns towards a narrow inlet. On the bank you find fresh cuts on a row of stumps. Someone has been releasing these gardens for years."
+    ],
+    "mechanic": "Plot the island’s course on the old survey.",
+    "tasks": [
+      "Compare the bark on the floating tree with the stumps."
+    ],
+    "dialogue": "How will you trace the garden back to its keeper?",
+    "choices": [
+      {
+        "action": "Follow the inlet",
+        "ending": "A retired gardener is grafting the last surviving branches onto floating beds. You help her anchor them in a sheltered cove. In October the ferry serves pink apple pie for the first time in thirty years."
+      },
+      {
+        "action": "Wait by the gate",
+        "ending": "A boy arrives by canoe to collect ripe fruit. He brings you to his school, where every class tends a floating orchard. Your survey becomes the first map of a village that moves with the wind."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "bread-route",
+    "title": "The bread route",
+    "category": "strategy",
+    "genres": [],
+    "genre": "Strategy",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "A bakery cooperative has one van, three ovens and a contract it cannot afford to lose.",
+    "cast": "Dispatch manager",
+    "scenes": [
+      "The school needs three hundred rolls before eight. The hill bakery can bake them all, but the van takes fifty minutes to reach the school. A smaller oven across the street from the school stands empty until seven.",
+      "A broken mixer delays the first batch until half past seven. The driver offers to carry raw dough now. The shop opposite the school can bake only half the order in the remaining time.",
+      "The head teacher calls. Half the children are leaving on an excursion at eight. The others eat at nine. A late delivery costs a week of fuel unless both parties sign a revised schedule."
+    ],
+    "mechanic": "Draw two delivery schedules with separate deadlines.",
+    "tasks": [
+      "Reserve a return journey for the empty trays."
+    ],
+    "dialogue": "Which promise will you renegotiate?",
+    "choices": [
+      {
+        "action": "Split the order",
+        "ending": "The nearby oven feeds the travelling pupils. The van returns to the hill for the second batch and reaches the school at nine. The two bakeries agree to share the contract and its modest profit."
+      },
+      {
+        "action": "Move breakfast to the hill",
+        "ending": "The excursion bus stops outside the hill bakery. The children watch the first rolls leave the oven. The van serves the school on time, but the driver spends the afternoon collecting trays from the museum."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "hemline",
+    "title": "The extra inch",
+    "category": "fiction",
+    "genres": [],
+    "genre": "Fiction",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "A tailor has been leaving an extra inch of cloth in every school uniform for forty years.",
+    "cast": "Tailor’s daughter",
+    "scenes": [
+      "On the morning you inherit the shop a man brings in a tiny navy jacket. He wants the sleeves lengthened for his grandson. Inside the cuff you find a line of writing in your father’s careful hand.",
+      "The words describe a boy who paid for his first jacket by sweeping the floor. The man remembers the broom. He had forgotten how often your father let him stay after closing to practise reading.",
+      "By evening you have opened six more cuffs. Each contains a small account of a kindness. The landlord arrives to collect the keys. You have already accepted a job in another town."
+    ],
+    "mechanic": "Read one note aloud to its owner.",
+    "tasks": [
+      "Decide which memories belong to the shop and which belong to the children."
+    ],
+    "dialogue": "What will you do with the last inch of cloth?",
+    "choices": [
+      {
+        "action": "Finish the grandson’s jacket",
+        "ending": "You sew a blank cotton strip inside the cuff. The grandfather writes the first line himself. Years later a parcel arrives at your new address containing a sleeve covered in three generations of handwriting."
+      },
+      {
+        "action": "Invite the former pupils",
+        "ending": "They bring uniforms in shopping bags and biscuit tins. By midnight the empty shop is full of people reading to each other. The last person to leave takes the broom and sweeps the floor."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "singing-chalk",
+    "title": "The singing cliffs",
+    "category": "exploration",
+    "genres": [],
+    "genre": "Exploration",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "A sound engineer records a chord that exists for only three minutes each morning.",
+    "cast": "Field recordist",
+    "scenes": [
+      "You come to the chalk coast to record nesting birds. Just after sunrise a low note fills the beach. The gulls stop calling. A second note joins it from somewhere behind your tent.",
+      "Moving the microphones inland reveals a line of small holes in the turf. Air rises from them whenever a wave breaks. A retired quarry worker remembers a tunnel running under the headland.",
+      "The following morning the tide arrives later, yet the chord begins at the same minute. Across the bay the first train enters a cutting. You can record one more sunrise before the railway closes."
+    ],
+    "mechanic": "Mark the position of each sound.",
+    "tasks": [
+      "Separate the rhythm of the waves from the train timetable."
+    ],
+    "dialogue": "Where will you leave the recorder?",
+    "choices": [
+      {
+        "action": "Beside the railway",
+        "ending": "The wheels excite a buried iron pipe. At the beach the caves turn its vibration into a chord. On the last journey the driver slows down and the whole cliff slides gently down an octave."
+      },
+      {
+        "action": "Over the holes",
+        "ending": "The recording captures air reversing as the train passes. The quarry worker recognises the breathing shafts of a lost gallery. The council maps it before allowing anyone to build on the headland."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "harvest-banks",
+    "title": "The two banks",
+    "category": "strategy",
+    "genres": [],
+    "genre": "Strategy",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "A farming village has enough timber to repair one floodgate before the snow melts.",
+    "cast": "Water steward",
+    "scenes": [
+      "The eastern gate protects seed grain for next year. The western gate protects the only road to market. Twelve families live on this year’s fruit sales. Every household needs the seed.",
+      "Your carpenter estimates three days for either repair. The thaw begins in four. A boat owner offers her fleet in exchange for a permanent share of the market tolls.",
+      "The monastery has a dry loft large enough for half the seed. Its keeper can accept grain tonight if the farmers carry it themselves. Those same farmers are your repair crew."
+    ],
+    "mechanic": "Assign workers to storage and repairs by day.",
+    "tasks": [
+      "Calculate which obligations survive a poor harvest."
+    ],
+    "dialogue": "Where will the timber go?",
+    "choices": [
+      {
+        "action": "Protect the seed",
+        "ending": "The western road floods. You hire the boats for one season by offering fruit instead of tolls. A third of the apples spoil on the quay, but every family plants a full field in spring."
+      },
+      {
+        "action": "Protect the road",
+        "ending": "The farmers move half the seed overnight. The road stays open and the fruit sells well. Next year the village buys seed from its neighbours and leaves the poorest fields fallow."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "sunday-plates",
+    "title": "The Sunday plates",
+    "category": "fiction",
+    "genres": [],
+    "genre": "Fiction",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "A woman sells one plate from her wedding service every Sunday until a stranger returns the whole set.",
+    "cast": "Market trader",
+    "scenes": [
+      "Your mother used the money for dancing lessons. After each sale she would count the coins into a handkerchief and practise a new step between the market stalls. She never wore her wedding ring to class.",
+      "On the twelfth Sunday a man unloads a box of familiar blue plates. He bought them for a restaurant that failed before opening. He would like his money back. Your mother has already spent it.",
+      "That evening her dance teacher asks whether you know anyone who can provide supper for twelve people. The man is still sitting on the empty box, polishing a plate with his sleeve."
+    ],
+    "mechanic": "Find out what the buyer had hoped to cook.",
+    "tasks": [
+      "Offer a settlement your mother can afford."
+    ],
+    "dialogue": "What will you put on the table?",
+    "choices": [
+      {
+        "action": "Arrange a supper",
+        "ending": "The man cooks lentils with burnt onions. Your mother teaches him a slow turn while the plates soak. They run a Sunday supper club for nine years and never agree on whose idea it was."
+      },
+      {
+        "action": "Offer him the stall",
+        "ending": "He sells eleven plates and keeps one for his kitchen. Your mother gives her first public performance in the market square. Afterwards he serves her a slice of orange cake on the last blue plate."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "cloud-forest",
+    "title": "A forest above the clouds",
+    "category": "exploration",
+    "genres": [],
+    "genre": "Exploration",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "A rope ladder disappears into a canopy high above the last bend of a mountain road.",
+    "cast": "Tree surveyor",
+    "scenes": [
+      "The road crew calls the ladder a relic of the old coffee estate. Halfway up you find a new rung carved from pale wood. A wet footprint still marks its centre.",
+      "Above the mist a wooden platform holds a rain gauge and a row of seed trays. Each tray bears the name of a valley that has lost its trees. A thin cable runs towards the next ridge.",
+      "You see a basket moving along the cable. A woman on the opposite platform signals with a yellow scarf. Below, the crew starts marking trees for removal."
+    ],
+    "mechanic": "Sketch the links between platforms.",
+    "tasks": [
+      "Identify which trees support the nursery."
+    ],
+    "dialogue": "What evidence will you bring to the crew?",
+    "choices": [
+      {
+        "action": "Trace the cable",
+        "ending": "You follow the platforms to a school hidden behind the ridge. Its pupils have planted thousands of seedlings along the road. Their teacher joins the survey and the crew moves the bend downhill."
+      },
+      {
+        "action": "Measure the water",
+        "ending": "The gauge collects more water from fog than the village receives in rain. You show the figures to the foreman. The tallest trees remain standing and the platforms become a permanent weather station."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "third-colour",
+    "title": "The third colour",
+    "category": "strategy",
+    "genres": [],
+    "genre": "Strategy",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "Two rival newspaper printers need your last barrel of blue ink on election night.",
+    "cast": "Print shop owner",
+    "scenes": [
+      "One paper has paid in advance. The other owns the only press wide enough to print the district map. Your apprentices have promised a free results sheet to every polling station.",
+      "The early returns show a tie in the largest district. A recount will delay the final map by two hours. The last train leaves before then. A courier asks whether the first edition is ready.",
+      "Red and black ink remain plentiful. The mapmaker can replace colour with hatching, but preparing the new plates takes the entire staff away from the paid edition."
+    ],
+    "mechanic": "List the obligations attached to each plate.",
+    "tasks": [
+      "Choose which information can safely travel before the recount."
+    ],
+    "dialogue": "What should leave on the train?",
+    "choices": [
+      {
+        "action": "Send a provisional table",
+        "ending": "The prepaid paper gets its blue masthead. The train carries district totals with a blank space for the recount. At sunrise the apprentices stamp the final number on copies waiting at the stations."
+      },
+      {
+        "action": "Print a neutral map",
+        "ending": "The team works through the night on a striped map that both papers can use. The train leaves empty. You refund the advance, but the map becomes the standard plate for the next election."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "lost-vowels",
+    "title": "The missing vowels",
+    "category": "fiction",
+    "genres": [],
+    "genre": "Fiction",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "Your sister sends postcards from every city she visits, always leaving out the vowels.",
+    "cast": "Crossword editor",
+    "scenes": [
+      "As children you invented a private spelling system to save money on telegrams. Your sister kept it long after telegrams disappeared. Each month you fill in the missing letters and pin another postcard above the kitchen table.",
+      "A card arrives with a photograph of your own street. On the back is a word that could mean either home or shame in your childhood language. The postmark is yesterday’s date.",
+      "You find her suitcase in the station cloakroom. The attendant remembers a woman practising a sentence aloud. She left two tickets to the school concert under the handle."
+    ],
+    "mechanic": "Read the card both ways.",
+    "tasks": [
+      "Remember the last concert you attended together."
+    ],
+    "dialogue": "Where will you wait for her?",
+    "choices": [
+      {
+        "action": "Take the empty seat",
+        "ending": "Your sister arrives during the second song. She has forgotten the words of your childhood language. You sing the vowels while she mouths the consonants. By the last chorus both of you are laughing."
+      },
+      {
+        "action": "Return to the kitchen",
+        "ending": "She is sitting beneath the postcards with a red pencil. You spend the night correcting each other’s translations. The word on the last card was the name of the street where your mother was born."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "sand-ink",
+    "title": "The disappearing coastline",
+    "category": "exploration",
+    "genres": [],
+    "genre": "Exploration",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "A mapmaker finds a blue line on a desert map that appears only when the paper gets wet.",
+    "cast": "Map conservator",
+    "scenes": [
+      "A leaking roof leaves a dark ribbon across a nineteenth-century survey. You blot the sheet and the ribbon vanishes. Under a lens you find grains of blue mineral pressed into the fibres.",
+      "The line crosses three settlements where people still build boats. Nobody remembers a river. In the third village a carpenter shows you a boat with runners underneath its hull.",
+      "After a night of rain the sand hardens into a shining plain. The carpenter raises a small sail. From the workshop roof you can see a chain of white posts following the invisible line."
+    ],
+    "mechanic": "Compare the posts with the wet map.",
+    "tasks": [
+      "Find out which surface the runners were designed to cross."
+    ],
+    "dialogue": "How will you survey the route?",
+    "choices": [
+      {
+        "action": "Travel with the carpenter",
+        "ending": "The boat skims across wet clay to a salt market at the edge of the plain. You redraw the blue line as a seasonal road and mark every shelter where a sailor can wait for rain."
+      },
+      {
+        "action": "Excavate one post",
+        "ending": "The post stands inside a stone socket worn smooth by ropes. Beneath the clay you find shells from an ancient lake. The new map shows two journeys along the same line, separated by centuries."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "coalition-pier",
+    "title": "Five votes for a pier",
+    "category": "strategy",
+    "genres": [],
+    "genre": "Strategy",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "A village council must choose between a fishing pier and a passenger landing before a grant expires.",
+    "cast": "Council chair",
+    "scenes": [
+      "Four councillors favour the fishing fleet. Three represent commuters. Two island nurses refuse to support either plan without a sheltered place for patients. Five votes decide the outcome.",
+      "The grant covers one landing and a ramp. The fishermen offer timber for a roof if they get the dawn hours. Commuters need two departures before sunrise to keep their jobs.",
+      "A tide chart shows that the larger fishing boats can unload only after seven this month. Next month their best hour shifts earlier. The nurses want a guarantee that will survive the change."
+    ],
+    "mechanic": "Build a majority without counting any vote twice.",
+    "tasks": [
+      "Test the timetable against both tide charts."
+    ],
+    "dialogue": "Which agreement will you put to a vote?",
+    "choices": [
+      {
+        "action": "Reserve emergency access",
+        "ending": "The nurses and commuters form a majority. The first ambulance boat uses the ramp during a storm. The fishermen supply a roof later in exchange for unloading slots announced with each new tide chart."
+      },
+      {
+        "action": "Rotate the dawn hours",
+        "ending": "The fishing fleet and one commuter approve a trial calendar. A missed connection costs the commuter her morning shift. She returns with a petition and wins a permanent early departure before the trial ends."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "one-chair",
+    "title": "A chair for the goalkeeper",
+    "category": "fiction",
+    "genres": [],
+    "genre": "Fiction",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "A retired goalkeeper carries a folding chair to the edge of a football pitch every Saturday and never sits down.",
+    "cast": "Groundskeeper",
+    "scenes": [
+      "The club asks you to clear the touchline before a televised match. The old man agrees to move everything except the chair. Its canvas bears the faded name of a travelling circus.",
+      "A photograph in the clubhouse shows a woman balancing on the chair during a half-time performance. The goalkeeper is standing behind her with both hands raised. He looks more frightened than he ever did in goal.",
+      "His daughter arrives with a toolbox. Today would have been her mother’s eightieth birthday. She asks for five minutes on the grass before the cameras start."
+    ],
+    "mechanic": "Ask why the chair still needs a goalkeeper.",
+    "tasks": [
+      "Check the old photograph for a second pair of hands."
+    ],
+    "dialogue": "What can the club offer them?",
+    "choices": [
+      {
+        "action": "Give them the pitch",
+        "ending": "The daughter stands on the repaired chair. Her father raises his hands out of habit. She steps down safely and guides him into the seat. He watches the entire match from there."
+      },
+      {
+        "action": "Open the empty stand",
+        "ending": "They recreate the photograph in the front row. You take the picture from the grass. When the club hangs it beside the original, the old man finally lets you fold the chair."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "ceiling-garden",
+    "title": "Flowers on the ceiling",
+    "category": "exploration",
+    "genres": [],
+    "genre": "Exploration",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "A cave explorer discovers a meadow growing upside down beneath a railway cutting.",
+    "cast": "Cave guide",
+    "scenes": [
+      "Your headlamp catches a yellow flower hanging from a crack. Farther inside, hundreds of stems lean towards a pale stripe on the cave floor. The nearest entrance is far behind you.",
+      "You switch off the lamp. Sunlight pours through a narrow shaft, strikes a sheet of white stone and spreads across the ceiling. Near the reflection someone has arranged small mirrors in the dust.",
+      "One mirror carries the initials of a railway gardener who disappeared from the village records. Outside, workers are preparing to fill the shaft with gravel."
+    ],
+    "mechanic": "Trace the path of the sunlight.",
+    "tasks": [
+      "Identify the object that keeps the flowers alive in winter."
+    ],
+    "dialogue": "How will you protect the meadow?",
+    "choices": [
+      {
+        "action": "Follow the roots",
+        "ending": "The roots lead to an abandoned seed bed above the tunnel. The gardener’s daughter brings his planting notes. Together you persuade the railway to cover the shaft with a transparent grate."
+      },
+      {
+        "action": "Study the mirrors",
+        "ending": "You record how each mirror catches a different afternoon ray. A local museum builds a working model. Visitors can now watch the flowers turn without disturbing the cave."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "chess-factory",
+    "title": "The last wooden knight",
+    "category": "strategy",
+    "genres": [],
+    "genre": "Strategy",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "A toy maker must finish a tournament order with a workshop full of mismatched chess pieces.",
+    "cast": "Workshop supervisor",
+    "scenes": [
+      "Thirty boards are ready. Ten sets lack a knight and ten lack a bishop. Your best carver can finish twelve pieces by Friday. The organiser needs twenty-four playable boards at the opening ceremony.",
+      "An apprentice notices that the missing pieces belong to opposite colours. By exchanging complete armies between sets she can assemble twenty finished boards without carving anything. The leftover wood is too green for delicate work.",
+      "A neighbouring school offers six plastic sets. Its pupils want places in the tournament in return. The sponsor has paid for photographs of an entirely wooden event."
+    ],
+    "mechanic": "Count complete boards after each exchange.",
+    "tasks": [
+      "Separate the sponsor’s request from the rules of play."
+    ],
+    "dialogue": "How will you fill the hall?",
+    "choices": [
+      {
+        "action": "Borrow the school sets",
+        "ending": "The sponsor photographs the wooden boards in the front rows. Six pupils join the tournament. One reaches the final and asks to keep the plastic knight that brought her through the first round."
+      },
+      {
+        "action": "Carve matching pairs",
+        "ending": "The carver completes six more boards by pairing the missing pieces. Two split in the dry hall. Exactly twenty-four games begin. On Monday the apprentice takes charge of the new drying room."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "laundry-list",
+    "title": "The laundry list",
+    "category": "fiction",
+    "genres": [],
+    "genre": "Fiction",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "A son learns the history of his parents’ marriage from the labels on a bundle of returned shirts.",
+    "cast": "Laundry clerk",
+    "scenes": [
+      "Your father collected his shirts every Thursday until the shop closed. During the final inventory you discover a bundle he paid for but never took home. Each collar carries a different address.",
+      "The first belongs to the room where your parents met. The second is a hotel across town. The third is the apartment where you grew up. You had always believed they lived there together from the beginning.",
+      "Your mother recognises the hotel label. She tells you they spent a year apart, meeting once a week to exchange laundry and news about you. A fourth label remains folded inside a pocket."
+    ],
+    "mechanic": "Order the addresses by the age of the fabric.",
+    "tasks": [
+      "Ask your mother which Thursday she remembers best."
+    ],
+    "dialogue": "Who should open the last label?",
+    "choices": [
+      {
+        "action": "Give it to your mother",
+        "ending": "She reads the address of a house they almost bought by the sea. You take her there in spring. She stands at the gate for a minute and then asks to go home by the long road."
+      },
+      {
+        "action": "Read it together",
+        "ending": "The label bears the address of the laundry itself. Your father paid the clerk to keep one bundle ready in case he ever needed an excuse to see her again. Your mother takes the shirts home."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "cold-current",
+    "title": "A river beneath the lake",
+    "category": "exploration",
+    "genres": [],
+    "genre": "Exploration",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "A swimmer returns from a warm lake with a strip of ice caught in her hair.",
+    "cast": "Freshwater diver",
+    "scenes": [
+      "You lower a thermometer at ten points along the shore. Nine readings agree. At the tenth a narrow stream of cold water pulls the instrument sideways beneath the pier.",
+      "The stream carries tiny splinters of cedar. The nearest cedars grow beyond a limestone ridge. An old mill on that ridge stopped turning the week the village filled the lake.",
+      "A floating camera follows the cold water to a submerged stone arch. A wooden wheel turns slowly behind it. There is enough daylight to inspect either end of the passage."
+    ],
+    "mechanic": "Mark the temperature boundary.",
+    "tasks": [
+      "Compare the wheel with the mill drawings."
+    ],
+    "dialogue": "Which end will you explore?",
+    "choices": [
+      {
+        "action": "Climb to the mill",
+        "ending": "Behind a collapsed wall you find a spring fed by summer snow. Its water still drives the lower wheel. The miller’s grandson opens a viewing hatch and hears the machinery of his childhood."
+      },
+      {
+        "action": "Follow the camera",
+        "ending": "The arch leads into a flooded timber store. Carved dates show how far the lake has risen. Your photographs help the village recover the names of workers missing from the mill records."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "shared-wind",
+    "title": "A share of the wind",
+    "category": "strategy",
+    "genres": [],
+    "genre": "Strategy",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "A hilltop turbine powers a dairy cooler and a village cinema. The evening forecast promises only ninety minutes of wind.",
+    "cast": "Grid coordinator",
+    "scenes": [
+      "Milk arrives at six and must be chilled before the night truck leaves. The cinema has sold tickets to a silent film with a live pianist. The final performance pays for her journey home.",
+      "The cooler needs an uninterrupted hour. The projector needs seventy minutes. A battery can run either device for twenty minutes. The wind begins just as the pianist sits down.",
+      "She offers to play a long introduction by candlelight. The dairy manager can delay the truck, but the driver charges for every extra quarter of an hour."
+    ],
+    "mechanic": "Mark each minute of available power on a timeline.",
+    "tasks": [
+      "Identify the shortfall even after using the battery."
+    ],
+    "dialogue": "What will you ask the audience to accept?",
+    "choices": [
+      {
+        "action": "Shorten the programme",
+        "ending": "The pianist performs the opening scenes as a musical story. The audience sees the last fifty minutes on screen. Cold milk leaves on time. The pianist receives a second invitation to perform the missing scenes."
+      },
+      {
+        "action": "Move the screening",
+        "ending": "The dairy uses the wind first. The village hall lends its hand-operated projector for the film. Volunteers take turns at the handle. The picture occasionally races ahead of the music, to the delight of the children."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "last-dub",
+    "title": "The last voice in the room",
+    "category": "fiction",
+    "genres": [],
+    "genre": "Fiction",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "A dubbing actor is hired to replace the voice of his late brother in a restored comedy.",
+    "cast": "Voice actor",
+    "scenes": [
+      "The damaged scene lasts eleven seconds. Your brother walks into a kitchen carrying a broken umbrella. The actress at the table starts laughing before he opens his mouth. Nobody kept the original script.",
+      "You try six different jokes. The director likes the third. You dislike the way your imitation makes the sound engineer turn around, expecting someone else to be standing behind him.",
+      "During lunch the actress calls from her retirement home. She remembers your brother asking her to say something ordinary. She had been laughing because he was wearing her slippers."
+    ],
+    "mechanic": "Watch the scene once without sound.",
+    "tasks": [
+      "Choose whether the audience needs to hear the missing joke."
+    ],
+    "dialogue": "What will you record?",
+    "choices": [
+      {
+        "action": "Use your own voice",
+        "ending": "You ask where the dry socks are. The actress laughs again when she hears the result. At the premiere your name follows your brother’s on the same line, in equally small letters."
+      },
+      {
+        "action": "Keep the silence",
+        "ending": "You record the umbrella dripping onto the tiles. The audience starts laughing at the third drop. In the dark you hear your sister whisper the line she has always imagined he said."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "lichen-road",
+    "title": "The orange road",
+    "category": "exploration",
+    "genres": [],
+    "genre": "Exploration",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "An orange stripe on a glacier marks a route absent from every climbing guide.",
+    "cast": "Mountain naturalist",
+    "scenes": [
+      "From the valley the stripe looks like paint. On the ice you find thousands of stones covered in orange lichen. Each stone is warm enough to melt a shallow cup beneath it.",
+      "The stripe runs uphill against the apparent movement of the glacier. You place a numbered marker beside one stone. A week later both have moved downhill, yet the stripe is still there.",
+      "A rockfall rattles across the upper basin. Through binoculars you spot new orange stones rolling out of a crack in the cliff. The glacier has been carrying pieces of an unseen landscape."
+    ],
+    "mechanic": "Record the movement of a single stone.",
+    "tasks": [
+      "Distinguish the age of the lichen from the age of the ice."
+    ],
+    "dialogue": "Where does the orange road begin?",
+    "choices": [
+      {
+        "action": "Survey the cliff",
+        "ending": "A sheltered ledge supports a bright orange garden warmed by the afternoon sun. You photograph it from across the basin. The climbing club moves its proposed route away from the fragile ledge."
+      },
+      {
+        "action": "Follow the stones downhill",
+        "ending": "At the glacier’s foot you find a second orange stripe buried beneath a field of grass. The two lines reveal how far the ice once reached. Your marker joins a permanent survey."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "narrow-quay",
+    "title": "The narrow quay",
+    "category": "strategy",
+    "genres": [],
+    "genre": "Strategy",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "The harbour has a single deep berth and two ships racing a falling tide.",
+    "cast": "Harbour master",
+    "scenes": [
+      "A grain ship needs two hours to unload. A smaller ferry needs thirty minutes to land a repair team. In ninety minutes the water will be too shallow for the grain ship to leave.",
+      "The ferry crew can land by tender if the sea stays calm. The repair team carries a heavy motor for the town pump. The grain merchant charges a full day for every missed tide.",
+      "You learn that unloading half the cargo will reduce the ship’s draft enough to extend its departure window. The warehouse has room for precisely that amount. The merchant wants a written guarantee for the rest."
+    ],
+    "mechanic": "Compare berth occupancy with the tide table.",
+    "tasks": [
+      "Decide who carries the cost of an overnight delay."
+    ],
+    "dialogue": "Which vessel takes the berth first?",
+    "choices": [
+      {
+        "action": "Unload half the grain",
+        "ending": "The lighter ship leaves with the remaining cargo. The ferry lands the motor just before dark. The town buys a second delivery with the money saved on emergency water carts."
+      },
+      {
+        "action": "Land the repair team",
+        "ending": "The pump starts before the evening rush. The grain ship spends the night alongside the quay. The merchant agrees to waive half the fee when the crew receives fresh water for the return voyage."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "small-change",
+    "title": "A pocketful of change",
+    "category": "fiction",
+    "genres": [],
+    "genre": "Fiction",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "A bus driver saves the coins passengers leave behind to buy a farewell gift for the last regular passenger.",
+    "cast": "Bus driver",
+    "scenes": [
+      "The route closes on Friday. For twenty years a woman in a yellow coat has ridden from the cemetery to the swimming pool. She always pays with the exact fare and carries a paper bag of pears.",
+      "You ask the pool attendant what she might like. He has never seen her swim. Each morning she crosses the lobby and walks out through the back door towards a row of allotments.",
+      "On Friday she boards carrying a young pear tree. The paper bag is empty. She asks you to take the long route past the depot before you return the keys."
+    ],
+    "mechanic": "Follow her journey beyond the last stop.",
+    "tasks": [
+      "Find a use for the coins that will outlast the route."
+    ],
+    "dialogue": "Where should the tree grow?",
+    "choices": [
+      {
+        "action": "Plant it at the depot",
+        "ending": "You buy a spade with the coins. The woman explains that her husband drove your route before you did. The new drivers eat their first pears there five years later."
+      },
+      {
+        "action": "Take it to the pool",
+        "ending": "The attendant agrees to water it. You spend the coins on a bench beside the tree. On Monday the woman arrives on foot with two paper bags and teaches you the shortcut through the gardens."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "harbour-below",
+    "title": "A harbour under the square",
+    "category": "exploration",
+    "genres": [],
+    "genre": "Exploration",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "A street musician drops a tuning fork through a drain and hears it ring across the market.",
+    "cast": "Urban explorer",
+    "scenes": [
+      "The note comes back from under the fish stalls. A vendor lifts a loose paving stone and reveals a flight of steps. Each one bears the same curved scar along its edge.",
+      "With the market keeper you descend into a vaulted chamber. Iron rings line the walls at shoulder height. The paving above rests on wooden beams marked with the names of ships.",
+      "At the far end a narrow opening admits a breath of salt air. A stack of clay tablets sits just above the high water mark. The tide is rising through the floor."
+    ],
+    "mechanic": "Measure the spacing of the rings.",
+    "tasks": [
+      "Work out why the steps are worn on one side."
+    ],
+    "dialogue": "What will you document first?",
+    "choices": [
+      {
+        "action": "Draw the chamber",
+        "ending": "The rings match the width of old fishing boats. The square was built over a sheltered harbour. A glass panel now lets shoppers see the steps where their grandparents unloaded the morning catch."
+      },
+      {
+        "action": "Photograph the tablets",
+        "ending": "The tablets record payments to women who hauled boats up the steps. Their names return to the market signs. The musician recovers his tuning fork from a groove worn by a hundred years of rope."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "garden-pact",
+    "title": "The garden pact",
+    "category": "strategy",
+    "genres": [],
+    "genre": "Strategy",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "Three neighbourhood gardens compete for a single greenhouse during an unusually cold spring.",
+    "cast": "Seed coordinator",
+    "scenes": [
+      "The school has beans ready to transplant. The clinic grows herbs for its kitchen. A refugee association has brought the last seeds of a tomato variety from home. Each group requests the warmest bench.",
+      "The beans need only a week indoors. The tomatoes need a month. Herbs tolerate the cold if somebody covers them every evening. Your volunteer roster has no names beside the weekend shifts.",
+      "The school caretaker offers weekend help if the children can use the greenhouse on weekdays. The association can teach them how to save seed, but its members work until late afternoon."
+    ],
+    "mechanic": "Prepare a four-week rotation.",
+    "tasks": [
+      "Find a way to pass knowledge between groups that never meet."
+    ],
+    "dialogue": "Who gets the warmest bench first?",
+    "choices": [
+      {
+        "action": "Start with the tomatoes",
+        "ending": "The children leave illustrated questions beside the seedlings. Each morning they find answers on the backs of the cards. A late frost takes the first beans, but the second planting fills the school kitchen."
+      },
+      {
+        "action": "Start with the beans",
+        "ending": "The caretaker converts a sunny classroom into a temporary nursery. Most of the tomatoes survive the move. In autumn the three groups share a meal and divide a small envelope of saved seeds."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "apricot-stones",
+    "title": "Apricot stones",
+    "category": "fiction",
+    "genres": [],
+    "genre": "Fiction",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "Two cousins divide an inherited courtyard by playing the game they invented as children.",
+    "cast": "Older cousin",
+    "scenes": [
+      "The notary draws a straight line through the fountain. Your cousin quietly empties a pouch of apricot stones onto the desk. In your old game a stone could claim any patch of ground where it stopped rolling.",
+      "You spend the afternoon rolling stones from the doorstep. The uneven paving sends almost every one towards the same corner. Under a loose slab you find the tin box where you kept your childhood winnings.",
+      "Inside are two slips of paper promising the courtyard to the first cousin who learns to whistle. Your cousin has been whistling through his teeth all afternoon. He waits for you to notice."
+    ],
+    "mechanic": "Reconstruct the rules before moving the slab.",
+    "tasks": [
+      "Decide whether the childhood promise still counts."
+    ],
+    "dialogue": "How will you settle the inheritance?",
+    "choices": [
+      {
+        "action": "Honour the promise",
+        "ending": "Your cousin takes the courtyard and gives you the rooms above it. Every evening he whistles from below until you lower a basket for the apricots. By August the basket travels without a signal."
+      },
+      {
+        "action": "Play one final round",
+        "ending": "You turn the slab over. The stones roll in every direction. The notary returns to find you drawing a single winding path through both properties, wide enough for two chairs beside the fountain."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "star-well",
+    "title": "Stars at the bottom of a well",
+    "category": "exploration",
+    "genres": [],
+    "genre": "Exploration",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "A dry well shows a patch of night sky in the middle of the afternoon.",
+    "cast": "Observatory apprentice",
+    "scenes": [
+      "The villagers ask you to identify seven bright points below the well. They resemble a familiar constellation, except that one star is too close to its neighbour. A passing cloud makes every point vanish.",
+      "You lower a white cloth into the shaft. Seven spots appear on it. As the cloth descends the spots move apart. A small window in the ruined observatory faces the well.",
+      "Behind the window a brass plate holds seven glass beads. One bead can slide along a groove. A child tells you that her grandfather moved it every spring."
+    ],
+    "mechanic": "Compare the pattern at two depths.",
+    "tasks": [
+      "Find the reason one point can move."
+    ],
+    "dialogue": "Which observation will settle the question?",
+    "choices": [
+      {
+        "action": "Watch the spring sunrise",
+        "ending": "The moving spot touches a notch on the first morning the fields receive enough light for planting. The village restores its agricultural calendar. You add the date of your observation beneath the old marks."
+      },
+      {
+        "action": "Read the observatory notebooks",
+        "ending": "The astronomer used the well to teach children how distance changes apparent position. His youngest pupil became the village surveyor. She returns with a new bead and teaches the lesson again."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "two-casts",
+    "title": "Two casts for one stage",
+    "category": "strategy",
+    "genres": [],
+    "genre": "Strategy",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "A touring theatre must perform in two towns on the same evening to keep both venues open.",
+    "cast": "Company director",
+    "scenes": [
+      "A booking error puts the final play in the valley and on the ridge at seven. Travel between them takes an hour. You have eight actors for a play with six speaking roles and one set of costumes.",
+      "The playwright allows four actors to perform a shorter version if the audience supplies the chorus. The valley choir knows the songs. The ridge audience has never seen the play.",
+      "A storm cancels the costume van. The wardrobe mistress arrives with a trunk of reversible coats and a proposal to tell the story from the servants’ point of view."
+    ],
+    "mechanic": "Assign four performers to each town.",
+    "tasks": [
+      "Decide what the two audiences must understand before the final scene."
+    ],
+    "dialogue": "How will you divide the company?",
+    "choices": [
+      {
+        "action": "Pair veterans with newcomers",
+        "ending": "Both groups improvise around the same four coats. The valley choir sings the chorus while the ridge audience reads it from handwritten cards. The two versions meet at a festival the following summer."
+      },
+      {
+        "action": "Send the writer uphill",
+        "ending": "The playwright narrates the missing roles on the ridge. The valley actors perform without a narrator and discover a quieter ending. The published edition includes both endings and credits the two towns."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "weather-book",
+    "title": "The weather book",
+    "category": "fiction",
+    "genres": [],
+    "genre": "Fiction",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "A daughter must choose the final entry in the weather diary her mother kept for fifty years.",
+    "cast": "Radio presenter",
+    "scenes": [
+      "Your mother recorded the temperature at seven every morning. Beside each reading she wrote a sentence about a neighbour. The local radio station wants to broadcast the last week of entries after her funeral.",
+      "On Tuesday she recorded heavy snow and a wedding. On Wednesday the snow melted and the couple returned a borrowed ladder. Thursday contains only a temperature and a tiny drawing of a bird.",
+      "The neighbour who lent the ladder brings a cage to the studio. Inside is a canary that whistles the opening notes of your programme. Your mother had been teaching it the tune for months."
+    ],
+    "mechanic": "Match the diary entries with the neighbour’s account.",
+    "tasks": [
+      "Decide how much of a private diary belongs on the air."
+    ],
+    "dialogue": "How will you close the broadcast?",
+    "choices": [
+      {
+        "action": "Open the microphone",
+        "ending": "The bird refuses to sing. After eleven seconds of silence you laugh, and the canary answers perfectly. Listeners send recordings of the moment for years. You keep the shortest one."
+      },
+      {
+        "action": "Read the temperature",
+        "ending": "You give the final reading in your mother’s precise voice. The neighbour takes the canary home. Every morning at seven you hear the tune through the open window before you leave for work."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "moss-letter",
+    "title": "Mail carried by moss",
+    "category": "exploration",
+    "genres": [],
+    "genre": "Exploration",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "A field botanist receives a living postcard from a plateau no postal worker visits.",
+    "cast": "Botanist",
+    "scenes": [
+      "The envelope is made of bark. Inside lies a square of moss embroidered with a red woollen thread. The pattern matches the contours of a plateau beyond the winter pastures.",
+      "You follow the pattern to a spring where shepherds wash their blankets. Red fibres cling to the banks. Each patch of moss downstream contains another colour, arranged in narrow stripes.",
+      "At the highest pool you find a wooden frame holding a blanket beneath the water. An elderly weaver is lifting the first green sheet from the wool. She asks if your postcard survived the journey."
+    ],
+    "mechanic": "Match each colour to a tributary.",
+    "tasks": [
+      "Observe how the weaver transfers the pattern."
+    ],
+    "dialogue": "What should travel back to town?",
+    "choices": [
+      {
+        "action": "Take a living sample",
+        "ending": "The weaver wraps a small square in damp cloth. In your greenhouse its colours reveal which streams dry first. The next summer shepherds use the squares to plan their route."
+      },
+      {
+        "action": "Take the loom drawing",
+        "ending": "You build a second frame beside the town spring. Children weave their own maps into the moss. The first return postcard reaches the plateau in a shepherd’s coat pocket."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "island-reserve",
+    "title": "The island reserve",
+    "category": "strategy",
+    "genres": [],
+    "genre": "Strategy",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "A ferry strike leaves an island shop with six days of flour and a wedding order due tomorrow.",
+    "cast": "Storekeeper",
+    "scenes": [
+      "The wedding family paid for forty loaves in winter. Baking them now will consume a third of the flour. The school kitchen has already reduced its daily order. The ferry company refuses to promise a return date.",
+      "An orchard owner offers dried chestnuts that can replace some flour in flatbread. The old mill needs two people to operate it. Both trained millers are preparing the wedding feast.",
+      "At dusk the couple visits the shop. They would rather postpone the ceremony than break a promise to their guests. The school cook suggests holding dinner in the playground."
+    ],
+    "mechanic": "Compare reserves under a four-day and an eight-day strike.",
+    "tasks": [
+      "Choose a ration that the wedding guests can share."
+    ],
+    "dialogue": "What proposal will you make to the couple?",
+    "choices": [
+      {
+        "action": "Open the feast to everyone",
+        "ending": "The millers grind chestnuts through the night. The wedding guests serve flatbread to every household. The last sack lasts until the ferry returns on the eighth morning. The playground keeps the couple’s long table."
+      },
+      {
+        "action": "Delay the baking",
+        "ending": "You return the deposit in small weekly amounts. The couple marries quietly beside the mill. When supplies return the school children bake forty tiny loaves and deliver them in a procession to the newlyweds."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "linen-screen",
+    "title": "The linen screen",
+    "category": "fiction",
+    "genres": [],
+    "genre": "Fiction",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "The last cinema in town has sold its projector. A family arrives with a film they have waited forty years to see.",
+    "cast": "Cinema owner",
+    "scenes": [
+      "The film shows a wedding in a village that now lies across a border. The bride has come with her adult sons. She wants them to see their father dance before an accident changed the way he walked.",
+      "You explain that the buyer collected the projector yesterday. The youngest son holds the film against the exit sign. In each tiny frame his father appears to be leaning farther towards the camera.",
+      "The bride remembers the next movement. She takes off her shoes and asks you to lower the linen screen. Her sons move the front row of chairs aside."
+    ],
+    "mechanic": "Inspect the frames in sequence.",
+    "tasks": [
+      "Ask the bride to describe the music."
+    ],
+    "dialogue": "How will you show the missing dance?",
+    "choices": [
+      {
+        "action": "Use the screen as a shadow theatre",
+        "ending": "A work lamp throws her shadow onto the linen. Her sons copy the steps until three silhouettes lean towards the audience together. You sell the chairs the following week but keep the screen."
+      },
+      {
+        "action": "Project the individual frames",
+        "ending": "A borrowed slide viewer enlarges each frame on the wall. The bride taps the rhythm on your desk. Her sons discover that their father had been dancing towards a small child just outside the picture."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
   }
 ]

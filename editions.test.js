@@ -58,7 +58,7 @@ test("Every historical subject has ten independent documented events in each edi
 });
 import { belongs, ordered, pageNumbers, pageSize } from "./src/browse.ts";
 import { categories } from "./src/languages.ts";
-test("Every populated genre has ten different stories and pagination preserves publication order", () => {
+test("Every genre has ten different stories and pagination preserves publication order", () => {
   for (const list of Object.values(editions)) {
     assert.equal(
       categories.reduce(
@@ -67,9 +67,7 @@ test("Every populated genre has ten different stories and pagination preserves p
       ),
       list.length,
     );
-    for (const c of categories.filter((k) =>
-      list.some((s) => s.category === k),
-    ))
+    for (const c of categories)
       assert.ok(
         new Set(list.filter((s) => belongs(s, c)).map((s) => s.id)).size >= 10,
         c,
@@ -110,4 +108,19 @@ test("Logic games have localized questions and matching solutions", () => {
       );
     }
   }
+});
+
+test("Individual covers and distinct story outcomes", async () => {
+  const { readFile } = await import("node:fs/promises");
+  const ids = JSON.parse(await readFile("src/plates.json", "utf8"));
+  const covers = new Set();
+  for (const id of ids) {
+    covers.add(await readFile(`public/plates/${id}.svg`, "utf8"));
+    for (const lang of langs) {
+      const story = editions[lang].find((s) => s.id === id);
+      assert.equal(new Set(story.scenes).size, 3, lang + id);
+      assert.notEqual(story.choices[0].ending, story.choices[1].ending, lang + id);
+    }
+  }
+  assert.equal(covers.size, ids.length);
 });

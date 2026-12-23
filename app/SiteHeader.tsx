@@ -1,6 +1,6 @@
 import { Compass, CircleUserRound, Code2, Map as MapIcon } from "lucide-react";
 import { words, url, licence, github, type Lang } from "../src/languages";
-import { Menu, Skip } from "./Menu";
+import { Menu, Skip, Theme, TopSearch } from "./Menu";
 import "@fontsource-variable/inter";
 import "@fontsource-variable/manrope";
 import "./site.css";
@@ -24,7 +24,14 @@ export function Frame({
 }) {
   const t = words[lang];
   return (
-    <html lang={lang} dir={lang === "ar" ? "rtl" : "ltr"}>
+    <html
+      suppressHydrationWarning
+      lang={lang}
+      dir={lang === "ar" ? "rtl" : "ltr"}
+    >
+      <head>
+        <script src="/theme.js" />
+      </head>
       <body>
         <Skip label={t.skip} />
         {children}
@@ -69,6 +76,7 @@ export function Header({ lang, route = "" }: { lang: Lang; route?: string }) {
     <header className="site-header">
       <div className="container header-inner">
         <Brand lang={lang} />
+        <TopSearch lang={lang} />
         <nav className="main-nav">
           {[
             ["catalog", t.catalog],
@@ -85,6 +93,7 @@ export function Header({ lang, route = "" }: { lang: Lang; route?: string }) {
           ))}
         </nav>
         <div className="actions">
+          <Theme lang={lang} />
           <Menu lang={lang} route={route} />
           <a
             className="user"

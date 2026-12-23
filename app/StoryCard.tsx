@@ -4,9 +4,11 @@ import { storyCover } from "./images";
 
 export default function StoryCard({
   story: s,
+  excerpt,
   lang,
 }: {
   story: Story;
+  excerpt?: boolean;
   lang: Lang;
 }) {
   const t = words[lang];
@@ -27,6 +29,7 @@ export default function StoryCard({
           {s.genre} <i /> {s.minutes.toLocaleString(lang)} {t.minutes}
         </div>
         <h3>{s.title}</h3>
+        {excerpt && <p>{s.summary}</p>}
       </a>
     </article>
   );

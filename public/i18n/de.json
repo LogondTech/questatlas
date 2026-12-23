@@ -4183,5 +4183,965 @@
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "orchard-sea",
+    "title": "Obstgarten am Meer",
+    "category": "exploration",
+    "genres": [],
+    "genre": "Entdeckungen",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "Ein Apfelbaum, der auf einer treibenden Insel wächst, führt einen Vermesser zurück zu einem versunkenen Obstgarten.",
+    "cast": "Küstenvermesser",
+    "scenes": [
+      "Der Fährkapitän meldet einen Baum, der sich gegen den Strom bewegt. Sie folgen ihm in einem Ruderboot. Unter den Wurzeln trägt eine dicke Schilfmatte ein verrostetes Tor und ein Stück blühenden Thymian.",
+      "Die Frucht hat das rosafarbene Fruchtfleisch einer Sorte, die Ihre Großmutter angebaut hat, bevor sich das Reservoir füllte. Eine Messingnummer am Tor entspricht einem Grundstück auf ihrer alten Landvermessung. Das Grundstück liegt zwölf Meter unter Wasser.",
+      "In der Abenddämmerung wendet sich die Insel einer schmalen Bucht zu. Am Ufer findet man an einer Reihe von Baumstümpfen frische Schnitte. Jemand gibt diese Gärten seit Jahren frei."
+    ],
+    "mechanic": "Zeichnen Sie den Kurs der Insel anhand der alten Vermessung ein.",
+    "tasks": [
+      "Vergleichen Sie die Rinde des schwimmenden Baumes mit den Baumstümpfen."
+    ],
+    "dialogue": "Wie können Sie den Garten bis zu seinem Besitzer zurückverfolgen?",
+    "choices": [
+      {
+        "action": "Folgen Sie dem Einlass",
+        "ending": "Ein pensionierter Gärtner pfropft die letzten verbliebenen Zweige auf Schwebebeete. Du hilfst ihr, sie in einer geschützten Bucht zu verankern. Im Oktober serviert die Fähre zum ersten Mal seit dreißig Jahren wieder rosa Apfelkuchen."
+      },
+      {
+        "action": "Warten Sie am Tor",
+        "ending": "Ein Junge kommt mit dem Kanu, um reife Früchte zu sammeln. Er bringt Sie zu seiner Schule, wo jede Klasse einen schwimmenden Obstgarten pflegt. Ihre Vermessung wird zur ersten Karte eines Dorfes, das sich mit dem Wind bewegt."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "bread-route",
+    "title": "Die Brotroute",
+    "category": "strategy",
+    "genres": [],
+    "genre": "Strategie",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "Eine Bäckereigenossenschaft verfügt über einen Lieferwagen, drei Öfen und einen Vertrag, dessen Verlust sie sich nicht leisten kann.",
+    "cast": "Versandleiter",
+    "scenes": [
+      "Die Schule braucht vor acht dreihundert Brötchen. Die Bergbäckerei kann sie alle backen, aber der Van braucht fünfzig Minuten, um die Schule zu erreichen. Ein kleinerer Ofen gegenüber der Schule steht bis sieben leer.",
+      "Ein kaputter Mixer verzögert die erste Charge bis halb acht. Der Fahrer bietet an, jetzt rohen Teig zu tragen. Der Laden gegenüber der Schule kann in der verbleibenden Zeit nur noch die Hälfte der Bestellung backen.",
+      "Der Schulleiter ruft an. Die Hälfte der Kinder macht um acht Uhr einen Ausflug. Die anderen essen um neun. Eine verspätete Lieferung kostet eine Woche Treibstoff, es sei denn, beide Parteien unterzeichnen einen geänderten Zeitplan."
+    ],
+    "mechanic": "Zeichnen Sie zwei Lieferpläne mit separaten Fristen.",
+    "tasks": [
+      "Reservieren Sie für die leeren Tabletts eine Rückfahrt."
+    ],
+    "dialogue": "Welches Versprechen werden Sie neu verhandeln?",
+    "choices": [
+      {
+        "action": "Teilen Sie die Bestellung auf",
+        "ending": "Der nahegelegene Ofen ernährt die reisenden Schüler. Der Transporter kehrt für die zweite Ladung zum Hügel zurück und erreicht die Schule um neun. Die beiden Bäckereien vereinbaren, den Vertrag und den bescheidenen Gewinn zu teilen."
+      },
+      {
+        "action": "Frühstück auf den Hügel verlegen",
+        "ending": "Der Ausflugsbus hält vor der Bergbäckerei. Die Kinder schauen zu, wie die ersten Brötchen den Ofen verlassen. Der Transporter fährt pünktlich zur Schule, aber der Fahrer verbringt den Nachmittag damit, Tabletts aus dem Museum einzusammeln."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "hemline",
+    "title": "Die Nahtzugabe",
+    "category": "fiction",
+    "genres": [],
+    "genre": "Fiktion",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "Seit vierzig Jahren lässt ein Schneider in jeder Schuluniform einen Zentimeter Stoff übrig.",
+    "cast": "Tochter des Schneiders",
+    "scenes": [
+      "An dem Morgen, als Sie den Laden erben, bringt ein Mann eine winzige Marinejacke mit. Er möchte, dass die Ärmel für seinen Enkel verlängert werden. Im Inneren der Manschette finden Sie eine Zeile mit der sorgfältigen Handschrift Ihres Vaters.",
+      "Die Worte beschreiben einen Jungen, der seine erste Jacke bezahlte, indem er den Boden fegte. Der Mann erinnert sich an den Besen. Er hatte vergessen, wie oft dein Vater ihn nach Ladenschluss bleiben ließ, um das Lesen zu üben.",
+      "Bis zum Abend haben Sie sechs weitere Handschellen geöffnet. Jedes enthält einen kleinen Bericht über eine Freundlichkeit. Der Vermieter kommt, um die Schlüssel abzuholen. Sie haben bereits einen Job in einer anderen Stadt angenommen."
+    ],
+    "mechanic": "Lesen Sie dem Besitzer eine Notiz vor.",
+    "tasks": [
+      "Entscheiden Sie, welche Erinnerungen zum Laden und welche zu den Kindern gehören."
+    ],
+    "dialogue": "Was machen Sie mit dem letzten Zentimeter Stoff?",
+    "choices": [
+      {
+        "action": "Beenden Sie die Jacke des Enkels",
+        "ending": "Sie nähen einen leeren Baumwollstreifen in die Manschette. Der Großvater schreibt die erste Zeile selbst. Jahre später kommt an Ihrer neuen Adresse ein Paket an, das eine Hülle enthält, die mit drei Generationen Handschrift bedeckt ist."
+      },
+      {
+        "action": "Laden Sie die ehemaligen Schüler ein",
+        "ending": "Sie bringen Uniformen in Einkaufstüten und Keksdosen mit. Um Mitternacht ist der leere Laden voller Leute, die sich gegenseitig vorlesen. Wer als Letzter geht, nimmt den Besen und fegt den Boden."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "singing-chalk",
+    "title": "Die singenden Klippen",
+    "category": "exploration",
+    "genres": [],
+    "genre": "Entdeckungen",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "Ein Tontechniker nimmt jeden Morgen einen Akkord auf, der nur drei Minuten lang existiert.",
+    "cast": "Field-Recorder",
+    "scenes": [
+      "Sie kommen an die Kreideküste, um nistende Vögel zu registrieren. Kurz nach Sonnenaufgang erfüllt ein leiser Ton den Strand. Die Möwen hören auf zu rufen. Eine zweite Note kommt von irgendwo hinter Ihrem Zelt dazu.",
+      "Wenn man die Mikrofone landeinwärts bewegt, kommt eine Reihe kleiner Löcher im Rasen zum Vorschein. Immer wenn eine Welle bricht, steigt Luft aus ihnen auf. Ein pensionierter Steinbrucharbeiter erinnert sich an einen Tunnel, der unter der Landzunge verläuft.",
+      "Am nächsten Morgen kommt die Flut später, doch der Akkord beginnt in derselben Minute. Auf der anderen Seite der Bucht fährt der erste Zug in eine Einschnitte ein. Sie können noch einen Sonnenaufgang aufnehmen, bevor die Bahn schließt."
+    ],
+    "mechanic": "Markieren Sie die Position jedes Tons.",
+    "tasks": [
+      "Trennen Sie den Rhythmus der Wellen vom Zugfahrplan."
+    ],
+    "dialogue": "Wo lassen Sie den Rekorder?",
+    "choices": [
+      {
+        "action": "Neben der Eisenbahn",
+        "ending": "Die Räder treiben ein vergrabenes Eisenrohr an. Am Strand verwandeln die Höhlen ihre Vibration in einen Akkord. Auf der letzten Fahrt wird der Fahrer langsamer und die ganze Klippe rutscht sanft eine Oktave nach unten."
+      },
+      {
+        "action": "Über den Löchern",
+        "ending": "Die Aufnahme erfasst die Luftumkehr, während der Zug vorbeifährt. Der Steinbrucharbeiter erkennt die Atemschächte eines verlorenen Stollens. Der Rat kartiert es, bevor es irgendjemandem gestattet wird, auf der Landzunge zu bauen."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "harvest-banks",
+    "title": "Die beiden Ufer",
+    "category": "strategy",
+    "genres": [],
+    "genre": "Strategie",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "Ein Bauerndorf hat genug Holz, um ein Schleusentor zu reparieren, bevor der Schnee schmilzt.",
+    "cast": "Wasserverwalter",
+    "scenes": [
+      "Das Osttor schützt das Saatkorn für das nächste Jahr. Das Westtor schützt die einzige Straße zum Markt. Zwölf Familien leben vom diesjährigen Obstverkauf. Jeder Haushalt braucht das Saatgut.",
+      "Ihr Schreiner veranschlagt für jede Reparatur drei Tage. Das Tauwetter beginnt um vier Uhr. Ein Bootsbesitzer bietet seine Flotte gegen einen dauerhaften Anteil an den Marktgebühren an.",
+      "Das Kloster verfügt über einen Trockenboden, der groß genug für die Hälfte der Saat ist. Der Hüter kann heute Abend Getreide annehmen, wenn die Bauern es selbst tragen. Dieselben Bauern sind Ihr Reparaturteam."
+    ],
+    "mechanic": "Weisen Sie Arbeiter tageweise für Lagerung und Reparaturen zu.",
+    "tasks": [
+      "Berechnen Sie, welche Verpflichtungen eine schlechte Ernte überstehen."
+    ],
+    "dialogue": "Wohin soll das Holz gehen?",
+    "choices": [
+      {
+        "action": "Schützen Sie das Saatgut",
+        "ending": "Die westliche Straße ist überschwemmt. Sie mieten die Boote für eine Saison, indem Sie Obst anstelle von Mautgebühren anbieten. Ein Drittel der Äpfel verderben am Kai, aber jede Familie bepflanzt im Frühling ein ganzes Feld."
+      },
+      {
+        "action": "Schützen Sie die Straße",
+        "ending": "Die Bauern bewegen die Hälfte des Saatguts über Nacht. Die Straße bleibt offen und die Früchte verkaufen sich gut. Im nächsten Jahr kauft das Dorf Saatgut von seinen Nachbarn und lässt die ärmsten Felder brach liegen."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "sunday-plates",
+    "title": "Die Sonntagsteller",
+    "category": "fiction",
+    "genres": [],
+    "genre": "Fiktion",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "Eine Frau verkauft jeden Sonntag einen Teller aus ihrem Hochzeitsservice, bis ein Fremder das gesamte Set zurückgibt.",
+    "cast": "Markthändler",
+    "scenes": [
+      "Deine Mutter hat das Geld für Tanzunterricht verwendet. Nach jedem Verkauf zählte sie die Münzen in ein Taschentuch und übte einen neuen Schritt zwischen den Marktständen. Sie trug ihren Ehering nie im Unterricht.",
+      "Am zwölften Sonntag lädt ein Mann eine Kiste mit bekannten blauen Tellern aus. Er kaufte sie für ein Restaurant, das vor der Eröffnung scheiterte. Er möchte sein Geld zurück. Deine Mutter hat es bereits ausgegeben.",
+      "An diesem Abend fragt ihre Tanzlehrerin, ob Sie jemanden kennen, der für zwölf Personen ein Abendessen anbieten kann. Der Mann sitzt immer noch auf der leeren Kiste und poliert mit dem Ärmel einen Teller."
+    ],
+    "mechanic": "Finden Sie heraus, was der Käufer kochen wollte.",
+    "tasks": [
+      "Bieten Sie eine Abfindung an, die sich Ihre Mutter leisten kann."
+    ],
+    "dialogue": "Was werden Sie auf den Tisch legen?",
+    "choices": [
+      {
+        "action": "Organisieren Sie ein Abendessen",
+        "ending": "Der Mann kocht Linsen mit angebrannten Zwiebeln. Deine Mutter bringt ihm bei, sich langsam zu drehen, während die Teller einweichen. Sie leiten neun Jahre lang einen Club zum Sonntagsessen und sind sich nie einig, wessen Idee das war."
+      },
+      {
+        "action": "Bieten Sie ihm den Stand an",
+        "ending": "Er verkauft elf Teller und behält einen für seine Küche. Ihre Mutter gibt ihren ersten öffentlichen Auftritt auf dem Marktplatz. Anschließend serviert er ihr auf dem letzten blauen Teller ein Stück Orangenkuchen."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "cloud-forest",
+    "title": "Ein Wald über den Wolken",
+    "category": "exploration",
+    "genres": [],
+    "genre": "Entdeckungen",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "Eine Strickleiter verschwindet in einem Blätterdach hoch über der letzten Kurve einer Bergstraße.",
+    "cast": "Baumvermesser",
+    "scenes": [
+      "Die Straßencrew nennt die Leiter ein Relikt der alten Kaffeeplantage. Auf halber Höhe finden Sie eine neue, aus hellem Holz geschnitzte Sprosse. Ein nasser Fußabdruck markiert noch immer seine Mitte.",
+      "Über dem Nebel stehen auf einer Holzplattform ein Regenmesser und eine Reihe Saatschalen. Jedes Tablett trägt den Namen eines Tals, das seine Bäume verloren hat. Ein dünnes Kabel verläuft zum nächsten Grat.",
+      "Sie sehen einen Korb, der sich entlang des Kabels bewegt. Eine Frau auf dem gegenüberliegenden Bahnsteig signalisiert mit einem gelben Schal. Unten beginnt die Crew damit, Bäume zum Entfernen zu markieren."
+    ],
+    "mechanic": "Skizzieren Sie die Verbindungen zwischen Plattformen.",
+    "tasks": [
+      "Identifizieren Sie, welche Bäume die Baumschule unterstützen."
+    ],
+    "dialogue": "Welche Beweise werden Sie der Besatzung vorlegen?",
+    "choices": [
+      {
+        "action": "Verfolgen Sie das Kabel",
+        "ending": "Sie folgen den Plattformen zu einer Schule, die hinter dem Bergrücken versteckt ist. Seine Schüler haben Tausende von Setzlingen entlang der Straße gepflanzt. Ihr Lehrer nimmt an der Befragung teil und die Crew fährt die Kurve bergab."
+      },
+      {
+        "action": "Messen Sie das Wasser",
+        "ending": "Der Pegel sammelt mehr Wasser aus Nebel, als das Dorf durch Regen erhält. Sie zeigen dem Vorarbeiter die Figuren. Die höchsten Bäume bleiben stehen und die Bahnsteige werden zu einer permanenten Wetterstation."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "third-colour",
+    "title": "Die dritte Farbe",
+    "category": "strategy",
+    "genres": [],
+    "genre": "Strategie",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "Zwei rivalisierende Zeitungsdruckereien benötigen am Wahlabend Ihr letztes Fass blauer Tinte.",
+    "cast": "Inhaber einer Druckerei",
+    "scenes": [
+      "Ein Papier wurde im Voraus bezahlt. Der andere besitzt die einzige Druckmaschine, die breit genug ist, um die Bezirkskarte zu drucken. Ihre Auszubildenden haben jedem Wahllokal einen kostenlosen Ergebnisbogen versprochen.",
+      "Die frühen Ergebnisse zeigen einen Gleichstand im größten Bezirk. Eine Nachzählung wird die endgültige Karte um zwei Stunden verzögern. Der letzte Zug fährt vorher ab. Ein Kurier fragt, ob die Erstausgabe fertig sei.",
+      "Rote und schwarze Tinte sind weiterhin reichlich vorhanden. Der Kartenersteller kann die Farbe durch Schraffur ersetzen, aber durch die Vorbereitung der neuen Platten wird das gesamte Personal von der kostenpflichtigen Ausgabe abgezogen."
+    ],
+    "mechanic": "Listen Sie die mit jedem Schild verbundenen Verpflichtungen auf.",
+    "tasks": [
+      "Wählen Sie vor der Nachzählung aus, welche Informationen sicher übertragen werden können."
+    ],
+    "dialogue": "Was soll im Zug bleiben?",
+    "choices": [
+      {
+        "action": "Senden Sie einen vorläufigen Tisch",
+        "ending": "Das Prepaid-Papier erhält sein blaues Impressum. Der Zug trägt Bezirkssummen mit einem Leerzeichen für die Nachzählung. Bei Sonnenaufgang stempeln die Lehrlinge die Endnummer auf die an den Bahnhöfen bereitstehenden Exemplare."
+      },
+      {
+        "action": "Drucken Sie eine neutrale Karte",
+        "ending": "Das Team arbeitet die ganze Nacht über an einer gestreiften Karte, die beide Zeitungen verwenden können. Der Zug fährt leer ab. Sie erstatten den Vorschuss zurück, aber die Karte wird zum Standardschild für die nächste Wahl."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "lost-vowels",
+    "title": "Die fehlenden Vokale",
+    "category": "fiction",
+    "genres": [],
+    "genre": "Fiktion",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "Deine Schwester schickt von jeder Stadt, die sie besucht, Postkarten und lässt dabei immer die Vokale weg.",
+    "cast": "Kreuzworträtsel-Editor",
+    "scenes": [
+      "Als Kinder haben Sie ein privates Rechtschreibsystem erfunden, um bei Telegrammen Geld zu sparen. Deine Schwester hat es behalten, lange nachdem die Telegramme verschwunden waren. Jeden Monat ergänzen Sie die fehlenden Buchstaben und heften eine weitere Postkarte über den Küchentisch.",
+      "Es kommt eine Karte mit einem Foto Ihrer eigenen Straße. Auf der Rückseite steht ein Wort, das in der Sprache Ihrer Kindheit entweder Heimat oder Schande bedeuten könnte. Der Poststempel ist vom gestrigen Datum.",
+      "Sie finden ihren Koffer in der Garderobe des Bahnhofs. Der Wärter erinnert sich an eine Frau, die laut einen Satz geübt hat. Unter dem Griff hinterließ sie zwei Karten für das Schulkonzert."
+    ],
+    "mechanic": "Lesen Sie die Karte in beide Richtungen.",
+    "tasks": [
+      "Erinnern Sie sich an das letzte Konzert, das Sie gemeinsam besucht haben."
+    ],
+    "dialogue": "Wo wirst du auf sie warten?",
+    "choices": [
+      {
+        "action": "Nehmen Sie den freien Platz ein",
+        "ending": "Deine Schwester kommt während des zweiten Liedes. Sie hat die Worte Ihrer Kindheitssprache vergessen. Sie singen die Vokale, während sie die Konsonanten ausspricht. Beim letzten Refrain lachen Sie beide."
+      },
+      {
+        "action": "Kehre in die Küche zurück",
+        "ending": "Sie sitzt mit einem Rotstift unter den Postkarten. Sie verbringen die Nacht damit, die Übersetzungen des anderen zu korrigieren. Das Wort auf der letzten Karte war der Name der Straße, in der deine Mutter geboren wurde."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "sand-ink",
+    "title": "Die verschwindende Küste",
+    "category": "exploration",
+    "genres": [],
+    "genre": "Entdeckungen",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "Ein Kartograph findet auf einer Wüstenkarte eine blaue Linie, die nur erscheint, wenn das Papier nass wird.",
+    "cast": "Kartenkonservator",
+    "scenes": [
+      "Ein undichtes Dach hinterlässt ein dunkles Band in einer Vermessung aus dem 19. Jahrhundert. Sie tupfen das Blatt ab und das Band verschwindet. Unter einer Linse finden Sie in die Fasern eingepresste blaue Mineralkörner.",
+      "Die Linie durchquert drei Siedlungen, in denen noch immer Boote gebaut werden. Niemand erinnert sich an einen Fluss. Im dritten Dorf zeigt Ihnen ein Zimmermann ein Boot mit Kufen unter dem Rumpf.",
+      "Nach einer Regennacht verhärtet sich der Sand zu einer leuchtenden Ebene. Der Zimmermann hisst ein kleines Segel. Vom Dach der Werkstatt aus sieht man eine Kette weißer Pfosten, die der unsichtbaren Linie folgt."
+    ],
+    "mechanic": "Vergleichen Sie die Beiträge mit der Wet-Map.",
+    "tasks": [
+      "Finden Sie heraus, welche Oberfläche die Läufer überqueren sollten."
+    ],
+    "dialogue": "Wie werden Sie die Route vermessen?",
+    "choices": [
+      {
+        "action": "Reisen Sie mit dem Zimmermann",
+        "ending": "Das Boot gleitet über feuchten Lehm zu einem Salzmarkt am Rande der Ebene. Sie zeichnen die blaue Linie als saisonale Straße um und markieren jeden Schutzraum, in dem ein Segler auf Regen warten kann."
+      },
+      {
+        "action": "Graben Sie einen Pfosten aus",
+        "ending": "Der Pfosten steht in einem von Seilen glattgeschliffenen Steinsockel. Unter dem Lehm finden Sie Muscheln aus einem alten See. Die neue Karte zeigt zwei Reisen entlang derselben Linie, getrennt durch Jahrhunderte."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "coalition-pier",
+    "title": "Fünf Stimmen für einen Pier",
+    "category": "strategy",
+    "genres": [],
+    "genre": "Strategie",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "Ein Dorfrat muss sich zwischen einem Angelsteg und einem Passagieranlegeplatz entscheiden, bevor ein Zuschuss ausläuft.",
+    "cast": "Ratsvorsitzender",
+    "scenes": [
+      "Vier Stadträte befürworten die Fischereiflotte. Drei repräsentieren Pendler. Zwei Inselkrankenschwestern weigern sich, einen der beiden Pläne zu unterstützen, ohne einen geschützten Platz für Patienten zu haben. Fünf Stimmen entscheiden über das Ergebnis.",
+      "Der Zuschuss umfasst einen Treppenabsatz und eine Rampe. Die Fischer bieten Holz für ein Dach an, wenn sie die Morgenstunden haben. Pendler brauchen zwei Abfahrten vor Sonnenaufgang, um ihren Arbeitsplatz zu behalten.",
+      "Eine Gezeitenkarte zeigt, dass die größeren Fischerboote diesen Monat erst nach sieben Uhr entladen werden können. Nächsten Monat verschiebt sich ihre beste Stunde früher. Die Pflegekräfte wollen eine Garantie, die den Wandel übersteht."
+    ],
+    "mechanic": "Bilden Sie eine Mehrheit, ohne eine Stimme doppelt zu zählen.",
+    "tasks": [
+      "Testen Sie den Zeitplan anhand beider Gezeitenkarten."
+    ],
+    "dialogue": "Über welches Abkommen werden Sie abstimmen?",
+    "choices": [
+      {
+        "action": "Notzugang reservieren",
+        "ending": "Die Pflegekräfte und Pendler bilden die Mehrheit. Das erste Rettungsboot nutzt die Rampe während eines Sturms. Die Fischer liefern später ein Dach im Austausch gegen Entladeplätze, die mit jeder neuen Gezeitenkarte bekannt gegeben werden."
+      },
+      {
+        "action": "Drehen Sie die Morgenstunden",
+        "ending": "Die Fischereiflotte und ein Pendler genehmigen einen Testkalender. Ein verpasster Anschluss kostet die Pendlerin ihre Morgenschicht. Sie kehrt mit einer Petition zurück und setzt sich vor Ende des Prozesses für eine endgültige vorzeitige Abreise durch."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "one-chair",
+    "title": "Ein Stuhl für den Torwart",
+    "category": "fiction",
+    "genres": [],
+    "genre": "Fiktion",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "Ein pensionierter Torwart trägt jeden Samstag einen Klappstuhl an den Rand eines Fußballfeldes und setzt sich nie hin.",
+    "cast": "Platzwart",
+    "scenes": [
+      "Der Verein bittet Sie, vor einem im Fernsehen übertragenen Spiel die Seitenlinie zu räumen. Der alte Mann willigt ein, alles außer dem Stuhl zu bewegen. Die Leinwand trägt den verblassten Namen eines Wanderzirkus.",
+      "Ein Foto im Clubhaus zeigt eine Frau, die während einer Halbzeitvorstellung auf dem Stuhl balanciert. Der Torwart steht mit erhobenen Händen hinter ihr. Er sieht verängstigter aus als jemals zuvor im Tor.",
+      "Seine Tochter kommt mit einem Werkzeugkasten. Heute wäre der achtzigste Geburtstag ihrer Mutter gewesen. Sie bittet um fünf Minuten im Gras, bevor die Kameras starten."
+    ],
+    "mechanic": "Fragen Sie, warum der Stuhl noch einen Torwart braucht.",
+    "tasks": [
+      "Überprüfen Sie das alte Foto auf ein zweites Paar Hände."
+    ],
+    "dialogue": "Was kann ihnen der Verein bieten?",
+    "choices": [
+      {
+        "action": "Geben Sie ihnen den Platz",
+        "ending": "Die Tochter steht auf dem reparierten Stuhl. Ihr Vater hebt aus Gewohnheit die Hände. Sie steigt sicher herunter und führt ihn auf den Sitz. Von dort aus verfolgt er das gesamte Spiel."
+      },
+      {
+        "action": "Öffnen Sie den leeren Ständer",
+        "ending": "Sie stellen das Foto in der ersten Reihe nach. Du machst das Bild vom Gras aus. Als der Club ihn neben das Original hängt, lässt der alte Mann endlich zu, dass man den Stuhl zusammenfaltet."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "ceiling-garden",
+    "title": "Blumen an der Decke",
+    "category": "exploration",
+    "genres": [],
+    "genre": "Entdeckungen",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "Ein Höhlenforscher entdeckt eine kopfüber wachsende Wiese unter einem Eisenbahndurchschnitt.",
+    "cast": "Höhlenführer",
+    "scenes": [
+      "Ihr Scheinwerfer fängt eine gelbe Blume ein, die aus einer Ritze hängt. Weiter im Inneren neigen sich Hunderte von Stängeln zu einem hellen Streifen auf dem Höhlenboden. Der nächste Eingang liegt weit hinter Ihnen.",
+      "Sie schalten die Lampe aus. Sonnenlicht strömt durch einen schmalen Schacht, trifft auf eine weiße Steinplatte und breitet sich über die Decke aus. In der Nähe des Spiegelbildes hat jemand kleine Spiegel im Staub angebracht.",
+      "Ein Spiegel trägt die Initialen eines Eisenbahngärtners, der aus den Aufzeichnungen des Dorfes verschwunden ist. Draußen bereiten sich Arbeiter darauf vor, den Schacht mit Kies zu füllen."
+    ],
+    "mechanic": "Verfolgen Sie den Weg des Sonnenlichts.",
+    "tasks": [
+      "Identifizieren Sie den Gegenstand, der die Blumen im Winter am Leben hält."
+    ],
+    "dialogue": "Wie schützen Sie die Wiese?",
+    "choices": [
+      {
+        "action": "Folgen Sie den Wurzeln",
+        "ending": "Die Wurzeln führen zu einem verlassenen Saatbeet oberhalb des Tunnels. Die Tochter des Gärtners bringt seine Pflanznotizen. Gemeinsam überzeugen Sie die Bahn, den Schacht mit einem transparenten Gitter abzudecken."
+      },
+      {
+        "action": "Studieren Sie die Spiegel",
+        "ending": "Sie zeichnen auf, wie jeder Spiegel einen anderen Nachmittagsstrahl einfängt. Ein örtliches Museum baut ein funktionierendes Modell. Besucher können jetzt zusehen, wie sich die Blumen verwandeln, ohne die Höhle zu stören."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "chess-factory",
+    "title": "Der letzte Holzspringer",
+    "category": "strategy",
+    "genres": [],
+    "genre": "Strategie",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "Ein Spielzeughersteller muss einen Turnierauftrag mit einer Werkstatt voller nicht übereinstimmender Schachfiguren abschließen.",
+    "cast": "Werkstattleiter",
+    "scenes": [
+      "Dreißig Bretter sind fertig. In zehn Sätzen fehlt ein Springer und in zehn Sätzen fehlt ein Läufer. Ihr bester Schnitzer kann bis Freitag zwölf Stücke fertigstellen. Der Veranstalter benötigt zur Eröffnungsfeier 24 spielbare Spielbretter.",
+      "Ein Lehrling bemerkt, dass die fehlenden Teile zu entgegengesetzten Farben gehören. Durch den Austausch kompletter Armeen zwischen den Sets kann sie zwanzig fertige Bretter zusammenbauen, ohne etwas zu schnitzen. Das übrig gebliebene Holz ist zu grün für feine Arbeiten.",
+      "Eine benachbarte Schule bietet sechs Plastiksets an. Die Schüler verlangen im Gegenzug Plätze im Turnier. Der Sponsor hat die Fotos einer komplett aus Holz gefertigten Veranstaltung bezahlt."
+    ],
+    "mechanic": "Zählen Sie nach jedem Austausch komplette Bretter.",
+    "tasks": [
+      "Trennen Sie die Anfrage des Sponsors von den Spielregeln."
+    ],
+    "dialogue": "Wie füllen Sie die Halle?",
+    "choices": [
+      {
+        "action": "Leihen Sie sich die Schulsets aus",
+        "ending": "Der Sponsor fotografiert die Holzbretter in den ersten Reihen. Sechs Schüler nehmen am Turnier teil. Eine erreicht das Finale und bittet darum, den Plastikritter zu behalten, der sie durch die erste Runde gebracht hat."
+      },
+      {
+        "action": "Schnitze passende Paare",
+        "ending": "Der Schnitzer vervollständigt sechs weitere Bretter, indem er die fehlenden Teile paart. Zwei trennten sich in der Trockenhalle. Es beginnen genau vierundzwanzig Spiele. Am Montag übernimmt der Azubi die Leitung des neuen Trockenraums."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "laundry-list",
+    "title": "Die Wäscheliste",
+    "category": "fiction",
+    "genres": [],
+    "genre": "Fiktion",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "Ein Sohn erfährt anhand der Etiketten auf einem Bündel zurückgegebener Hemden die Geschichte der Ehe seiner Eltern.",
+    "cast": "Wäschereiangestellter",
+    "scenes": [
+      "Dein Vater hat jeden Donnerstag seine Hemden abgeholt, bis der Laden geschlossen hat. Bei der letzten Inventur entdecken Sie ein Bündel, das er bezahlt, aber nie mit nach Hause genommen hat. Jedes Halsband trägt eine andere Adresse.",
+      "Der erste gehört zu dem Raum, in dem sich deine Eltern kennengelernt haben. Das zweite ist ein Hotel am anderen Ende der Stadt. Die dritte ist die Wohnung, in der Sie aufgewachsen sind. Sie hatten von Anfang an immer geglaubt, dass sie dort zusammenlebten.",
+      "Deine Mutter kennt das Hotellabel. Sie erzählt Ihnen, dass sie ein Jahr getrennt verbracht haben und sich einmal pro Woche getroffen haben, um Wäsche und Neuigkeiten über Sie auszutauschen. Ein viertes Etikett bleibt gefaltet in einer Tasche."
+    ],
+    "mechanic": "Ordnen Sie die Adressen nach dem Alter des Stoffes.",
+    "tasks": [
+      "Fragen Sie Ihre Mutter, an welchen Donnerstag sie sich am besten erinnert."
+    ],
+    "dialogue": "Wer soll das letzte Etikett öffnen?",
+    "choices": [
+      {
+        "action": "Gib es deiner Mutter",
+        "ending": "Sie liest die Adresse eines Hauses vor, das sie fast am Meer gekauft hätten. Du bringst sie im Frühling dorthin. Sie steht eine Minute am Tor und bittet dann darum, auf dem langen Weg nach Hause zu gehen."
+      },
+      {
+        "action": "Lesen Sie es gemeinsam",
+        "ending": "Auf dem Etikett ist die Adresse der Wäscherei selbst angegeben. Dein Vater hat den Angestellten dafür bezahlt, ein Bündel bereitzuhalten, für den Fall, dass er jemals einen Vorwand brauchte, sie wiederzusehen. Deine Mutter nimmt die Hemden mit nach Hause."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "cold-current",
+    "title": "Ein Fluss unterhalb des Sees",
+    "category": "exploration",
+    "genres": [],
+    "genre": "Entdeckungen",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "Eine Schwimmerin kommt mit einem Eisstreifen im Haar aus einem warmen See zurück.",
+    "cast": "Süßwassertaucher",
+    "scenes": [
+      "Sie senken ein Thermometer an zehn Punkten entlang des Ufers ab. Neun Lesungen stimmen überein. Am zehnten Punkt zieht ein schmaler Strahl kalten Wassers das Instrument seitwärts unter den Pier.",
+      "Der Bach trägt winzige Zedernsplitter. Die nächstgelegenen Zedern wachsen jenseits eines Kalksteinrückens. Eine alte Mühle auf diesem Bergrücken hörte in der Woche, in der das Dorf den See füllte, auf zu drehen.",
+      "Eine schwebende Kamera folgt dem kalten Wasser zu einem versunkenen Steinbogen. Dahinter dreht sich langsam ein Holzrad. Es gibt genügend Tageslicht, um beide Enden des Durchgangs zu inspizieren."
+    ],
+    "mechanic": "Markieren Sie die Temperaturgrenze.",
+    "tasks": [
+      "Vergleichen Sie das Rad mit den Mühlenzeichnungen."
+    ],
+    "dialogue": "Welches Ende werden Sie erkunden?",
+    "choices": [
+      {
+        "action": "Aufstieg zur Mühle",
+        "ending": "Hinter einer eingestürzten Mauer findet man eine Quelle, die von Sommerschnee gespeist wird. Sein Wasser treibt immer noch das untere Rad an. Der Enkel des Müllers öffnet eine Sichtluke und hört die Maschinen seiner Kindheit."
+      },
+      {
+        "action": "Folgen Sie der Kamera",
+        "ending": "Der Bogen führt in ein überflutetes Holzlager. Eingeschnitzte Daten zeigen, wie weit der See gestiegen ist. Ihre Fotos helfen dem Dorf, die Namen der in den Mühlenunterlagen vermissten Arbeiter wiederzufinden."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "shared-wind",
+    "title": "Ein Teil des Windes",
+    "category": "strategy",
+    "genres": [],
+    "genre": "Strategie",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "Eine Turbine auf einem Hügel treibt einen Milchkühler und ein Dorfkino an. Die Abendvorhersage verspricht nur neunzig Minuten Wind.",
+    "cast": "Netzkoordinator",
+    "scenes": [
+      "Die Milch kommt um sechs Uhr an und muss gekühlt werden, bevor der Nachtwagen abfährt. Das Kino hat Karten für einen Stummfilm mit Live-Pianist verkauft. Die letzte Aufführung bezahlt ihre Heimreise.",
+      "Der Kühler benötigt eine ununterbrochene Stunde. Der Projektor benötigt siebzig Minuten. Ein Akku kann jedes Gerät zwanzig Minuten lang betreiben. Der Wind setzt gerade ein, als sich der Pianist setzt.",
+      "Sie bietet an, bei Kerzenlicht eine lange Einleitung zu spielen. Der Molkereimanager kann den LKW verzögern, aber der Fahrer berechnet für jede weitere Viertelstunde eine Gebühr."
+    ],
+    "mechanic": "Markieren Sie jede Minute verfügbarer Leistung auf einer Zeitleiste.",
+    "tasks": [
+      "Identifizieren Sie den Mangel auch nach der Verwendung des Akkus."
+    ],
+    "dialogue": "Was werden Sie vom Publikum verlangen?",
+    "choices": [
+      {
+        "action": "Verkürzen Sie das Programm",
+        "ending": "Der Pianist spielt die Eröffnungsszenen als musikalische Geschichte. Das Publikum sieht die letzten fünfzig Minuten auf dem Bildschirm. Kalte Milch kommt pünktlich. Der Pianist erhält eine zweite Einladung, die fehlenden Szenen aufzuführen."
+      },
+      {
+        "action": "Verschieben Sie die Abschirmung",
+        "ending": "Die Molkerei nutzt zunächst den Wind. Für den Film stellt das Gemeindehaus seinen handbetriebenen Projektor zur Verfügung. Am Griff wechseln sich Freiwillige ab. Gelegentlich rast das Bild der Musik voraus, zur Freude der Kinder."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "last-dub",
+    "title": "Die letzte Stimme im Raum",
+    "category": "fiction",
+    "genres": [],
+    "genre": "Fiktion",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "Ein Synchronschauspieler wird engagiert, um die Stimme seines verstorbenen Bruders in einer restaurierten Komödie zu ersetzen.",
+    "cast": "Synchronsprecher",
+    "scenes": [
+      "Die beschädigte Szene dauert elf Sekunden. Dein Bruder kommt mit einem kaputten Regenschirm in die Küche. Die Schauspielerin am Tisch beginnt zu lachen, bevor er den Mund öffnet. Niemand hat das ursprüngliche Drehbuch behalten.",
+      "Sie probieren sechs verschiedene Witze aus. Dem Regisseur gefällt der Dritte. Es gefällt Ihnen nicht, wie Ihre Nachahmung den Tontechniker dazu bringt, sich umzudrehen und zu erwarten, dass jemand anderes hinter ihm steht.",
+      "Während des Mittagessens ruft die Schauspielerin aus ihrem Altersheim an. Sie erinnert sich, dass Ihr Bruder sie gebeten hat, etwas Gewöhnliches zu sagen. Sie hatte gelacht, weil er ihre Hausschuhe trug."
+    ],
+    "mechanic": "Sehen Sie sich die Szene einmal ohne Ton an.",
+    "tasks": [
+      "Wählen Sie, ob das Publikum den fehlenden Witz hören muss."
+    ],
+    "dialogue": "Was wirst du aufnehmen?",
+    "choices": [
+      {
+        "action": "Benutzen Sie Ihre eigene Stimme",
+        "ending": "Sie fragen, wo die trockenen Socken sind. Die Schauspielerin lacht erneut, als sie das Ergebnis hört. Bei der Premiere folgt Ihr Name dem Ihres Bruders in derselben Zeile und in ebenso kleinen Buchstaben."
+      },
+      {
+        "action": "Bewahre das Schweigen",
+        "ending": "Sie nehmen auf, wie der Regenschirm auf die Fliesen tropft. Beim dritten Tropfen fängt das Publikum an zu lachen. Im Dunkeln hörst du deine Schwester den Satz flüstern, den er sich immer vorgestellt hat."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "lichen-road",
+    "title": "Die orangefarbene Straße",
+    "category": "exploration",
+    "genres": [],
+    "genre": "Entdeckungen",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "Ein orangefarbener Streifen auf einem Gletscher markiert eine Route, die in keinem Kletterführer zu finden ist.",
+    "cast": "Bergnaturforscher",
+    "scenes": [
+      "Vom Tal aus sieht der Streifen aus wie Farbe. Auf dem Eis finden Sie Tausende von Steinen, die mit orangefarbenen Flechten bedeckt sind. Jeder Stein ist warm genug, um eine flache Tasse darunter zu schmelzen.",
+      "Der Streifen verläuft entgegen der scheinbaren Bewegung des Gletschers bergauf. Du legst einen nummerierten Marker neben einen Stein. Eine Woche später ging es mit beiden bergab, aber der Streifen ist immer noch da.",
+      "Ein Steinschlag prasselt über das obere Becken. Durch ein Fernglas entdecken Sie neue orangefarbene Steine, die aus einem Spalt in der Klippe rollen. Der Gletscher hat Teile einer unsichtbaren Landschaft mit sich getragen."
+    ],
+    "mechanic": "Zeichnen Sie die Bewegung eines einzelnen Steins auf.",
+    "tasks": [
+      "Unterscheiden Sie das Alter der Flechten vom Alter des Eises."
+    ],
+    "dialogue": "Wo beginnt die orangefarbene Straße?",
+    "choices": [
+      {
+        "action": "Beobachten Sie die Klippe",
+        "ending": "Ein geschützter Felsvorsprung trägt einen leuchtend orangefarbenen Garten, der von der Nachmittagssonne erwärmt wird. Sie fotografieren es von der anderen Seite des Beckens aus. Der Kletterverein verlegt seinen Routenvorschlag weg vom fragilen Felsvorsprung."
+      },
+      {
+        "action": "Folgen Sie den Steinen bergab",
+        "ending": "Am Fuße des Gletschers finden Sie einen zweiten orangefarbenen Streifen, der unter einer Grasfläche verborgen ist. Die beiden Linien verraten, wie weit das Eis einst reichte. Ihr Marker nimmt an einer permanenten Umfrage teil."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "narrow-quay",
+    "title": "Der schmale Kai",
+    "category": "strategy",
+    "genres": [],
+    "genre": "Strategie",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "Der Hafen verfügt über einen einzigen tiefen Liegeplatz und zwei Schiffe, die gegen die Ebbe antreten.",
+    "cast": "Hafenmeister",
+    "scenes": [
+      "Das Entladen eines Getreideschiffs dauert zwei Stunden. Eine kleinere Fähre braucht dreißig Minuten, um ein Reparaturteam an Land zu bringen. In neunzig Minuten wird das Wasser zu flach sein, als dass das Getreideschiff abfahren könnte.",
+      "Bei ruhiger See kann die Fährmannschaft per Tender anlanden. Das Reparaturteam trägt einen schweren Motor für die Stadtpumpe. Der Getreidehändler berechnet für jede verpasste Flut einen ganzen Tag.",
+      "Sie erfahren, dass das Entladen der Hälfte der Ladung den Tiefgang des Schiffes so weit verringert, dass sich das Abfahrtsfenster verlängert. Genau für diese Menge ist im Lager Platz. Für den Rest möchte der Händler eine schriftliche Garantie."
+    ],
+    "mechanic": "Vergleichen Sie die Liegeplatzbelegung mit der Gezeitentabelle.",
+    "tasks": [
+      "Entscheiden Sie, wer die Kosten einer Verspätung über Nacht trägt."
+    ],
+    "dialogue": "Welches Schiff nimmt zuerst den Liegeplatz ein?",
+    "choices": [
+      {
+        "action": "Entladen Sie die Hälfte des Getreides",
+        "ending": "Das leichtere Schiff fährt mit der restlichen Ladung ab. Kurz vor Einbruch der Dunkelheit landet der Motor der Fähre. Mit dem gesparten Geld für Notwasserwagen kauft die Stadt eine zweite Lieferung."
+      },
+      {
+        "action": "Landen Sie das Reparaturteam",
+        "ending": "Die Pumpe startet vor dem abendlichen Ansturm. Das Getreideschiff übernachtet am Kai. Der Händler verpflichtet sich, auf die Hälfte der Gebühr zu verzichten, wenn die Besatzung für die Rückreise frisches Wasser erhält."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "small-change",
+    "title": "Eine Tasche voller Kleingeld",
+    "category": "fiction",
+    "genres": [],
+    "genre": "Fiktion",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "Ein Busfahrer spart die zurückgelassenen Münzen der Fahrgäste, um ein Abschiedsgeschenk für den letzten regulären Fahrgast zu kaufen.",
+    "cast": "Busfahrer",
+    "scenes": [
+      "Die Route endet am Freitag. Seit zwanzig Jahren reitet eine Frau im gelben Mantel vom Friedhof zum Schwimmbad. Sie bezahlt immer mit dem genauen Fahrpreis und hat eine Papiertüte mit Birnen dabei.",
+      "Sie fragen die Bademeisterin, was ihr gefallen könnte. Er hat sie noch nie schwimmen sehen. Jeden Morgen durchquert sie die Lobby und geht durch die Hintertür hinaus zu einer Reihe von Schrebergärten.",
+      "Am Freitag geht sie mit einem jungen Birnbaum an Bord. Die Papiertüte ist leer. Sie bittet Sie, den langen Weg am Depot vorbei zu nehmen, bevor Sie die Schlüssel zurückgeben."
+    ],
+    "mechanic": "Verfolgen Sie ihre Reise über die letzte Station hinaus.",
+    "tasks": [
+      "Finden Sie eine Verwendung für die Münzen, die die Route überdauert."
+    ],
+    "dialogue": "Wo soll der Baum wachsen?",
+    "choices": [
+      {
+        "action": "Pflanzen Sie es im Depot",
+        "ending": "Mit den Münzen kauft man einen Spaten. Die Frau erklärt, dass ihr Mann Ihre Route vor Ihnen gefahren ist. Fünf Jahre später essen die neuen Fahrer dort ihre ersten Birnen."
+      },
+      {
+        "action": "Bring es zum Pool",
+        "ending": "Der Wärter erklärt sich bereit, es zu gießen. Die Münzen gibst du auf einer Bank neben dem Baum aus. Am Montag kommt die Frau zu Fuß mit zwei Papiertüten und zeigt Ihnen die Abkürzung durch die Gärten."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "harbour-below",
+    "title": "Ein Hafen unter dem Platz",
+    "category": "exploration",
+    "genres": [],
+    "genre": "Entdeckungen",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "Ein Straßenmusiker lässt eine Stimmgabel durch einen Abfluss fallen und hört sie über den Markt klingeln.",
+    "cast": "Stadtforscher",
+    "scenes": [
+      "Der Zettel kommt unter den Fischständen hervor. Ein Verkäufer hebt einen losen Pflasterstein hoch und bringt eine Treppe zum Vorschein. Jedes trägt am Rand die gleiche gebogene Narbe.",
+      "Mit dem Marktwärter steigen Sie in eine gewölbte Kammer hinab. Eisenringe säumen die Wände auf Schulterhöhe. Das darüber liegende Pflaster ruht auf Holzbalken, auf denen Schiffsnamen angebracht sind.",
+      "Am anderen Ende lässt eine schmale Öffnung salzige Luft einatmen. Ein Stapel Tontafeln liegt knapp über der Hochwassermarke. Die Flut steigt durch den Boden."
+    ],
+    "mechanic": "Messen Sie den Abstand der Ringe.",
+    "tasks": [
+      "Finden Sie heraus, warum die Stufen einseitig abgenutzt sind."
+    ],
+    "dialogue": "Was werden Sie zuerst dokumentieren?",
+    "choices": [
+      {
+        "action": "Zeichne die Kammer",
+        "ending": "Die Ringe entsprechen der Breite alter Fischerboote. Der Platz wurde über einem geschützten Hafen errichtet. Durch eine Glasscheibe können Käufer jetzt die Stufen sehen, auf denen ihre Großeltern den Morgenfang abgeladen haben."
+      },
+      {
+        "action": "Fotografieren Sie die Tabletten",
+        "ending": "Auf den Tafeln sind Zahlungen an Frauen verzeichnet, die Boote die Stufen hinaufschleppten. Ihre Namen kehren auf die Marktschilder zurück. Der Musiker findet seine Stimmgabel aus einer Rille, die ein hundert Jahre altes Seil hinterlassen hat."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "garden-pact",
+    "title": "Der Gartenpakt",
+    "category": "strategy",
+    "genres": [],
+    "genre": "Strategie",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "Drei Nachbarschaftsgärten konkurrieren während eines ungewöhnlich kalten Frühlings um ein einziges Gewächshaus.",
+    "cast": "Saatkoordinator",
+    "scenes": [
+      "Die Schule hat Bohnen zum Umpflanzen bereit. Die Klinik baut Kräuter für ihre Küche an. Ein Flüchtlingsverein hat die letzten Samen einer Tomatensorte aus der Heimat mitgebracht. Jede Gruppe verlangt die wärmste Bank.",
+      "Im Innenbereich brauchen die Bohnen nur eine Woche. Die Tomaten brauchen einen Monat. Kräuter vertragen die Kälte, wenn sie jeden Abend abgedeckt werden. Ihr Freiwilligendienstplan enthält außer den Wochenendschichten keine Namen.",
+      "Der Schulwart bietet Wochenendhilfe an, wenn die Kinder das Gewächshaus wochentags nutzen können. Der Verein kann ihnen beibringen, wie man Saatgut rettet, aber seine Mitglieder arbeiten bis zum späten Nachmittag."
+    ],
+    "mechanic": "Bereiten Sie eine vierwöchige Rotation vor.",
+    "tasks": [
+      "Finden Sie einen Weg, Wissen zwischen Gruppen weiterzugeben, die sich nie treffen."
+    ],
+    "dialogue": "Wer bekommt zuerst die wärmste Bank?",
+    "choices": [
+      {
+        "action": "Beginnen Sie mit den Tomaten",
+        "ending": "Die Kinder legen illustrierte Fragen neben die Setzlinge. Jeden Morgen finden sie Antworten auf der Rückseite der Karten. Ein Spätfrost vernichtet die ersten Bohnen, aber die zweite Aussaat füllt die Schulküche."
+      },
+      {
+        "action": "Beginnen Sie mit den Bohnen",
+        "ending": "Der Hausmeister verwandelt ein sonniges Klassenzimmer in einen provisorischen Kindergarten. Die meisten Tomaten überleben den Umzug. Im Herbst nehmen die drei Gruppen an einer gemeinsamen Mahlzeit teil und teilen sich einen kleinen Umschlag mit geretteten Samen."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "apricot-stones",
+    "title": "Aprikosenkerne",
+    "category": "fiction",
+    "genres": [],
+    "genre": "Fiktion",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "Zwei Cousins teilen einen geerbten Hof, indem sie das Spiel spielen, das sie als Kinder erfunden haben.",
+    "cast": "Älterer Cousin",
+    "scenes": [
+      "Der Notar zeichnet eine gerade Linie durch den Brunnen. Ihr Cousin schüttet leise einen Beutel Aprikosenkerne auf den Schreibtisch. In Ihrem alten Spiel konnte ein Stein jedes Stück Boden beanspruchen, auf dem er aufhörte zu rollen.",
+      "Sie verbringen den Nachmittag damit, Steine von der Haustür aus zu rollen. Der unebene Bodenbelag schickt fast alle in die gleiche Ecke. Unter einer losen Platte finden Sie die Blechdose, in der Sie Ihre Kindheitsgewinne aufbewahrt haben.",
+      "Darin liegen zwei Zettel, die dem Cousin ersten Grades, der pfeifen lernt, den Hof versprechen. Dein Cousin hat den ganzen Nachmittag durch die Zähne gepfiffen. Er wartet darauf, dass Sie es bemerken."
+    ],
+    "mechanic": "Rekonstruieren Sie die Regeln, bevor Sie die Platte verschieben.",
+    "tasks": [
+      "Entscheiden Sie, ob das Kindheitsversprechen noch zählt."
+    ],
+    "dialogue": "Wie regeln Sie das Erbe?",
+    "choices": [
+      {
+        "action": "Halten Sie das Versprechen ein",
+        "ending": "Dein Cousin übernimmt den Hof und überlässt dir die Räume darüber. Jeden Abend pfeift er von unten, bis man einen Korb für die Aprikosen herunterlässt. Im August bewegt sich der Korb ohne Signal."
+      },
+      {
+        "action": "Spielen Sie eine letzte Runde",
+        "ending": "Du drehst die Platte um. Die Steine rollen in alle Richtungen. Der Notar kehrt zurück und stellt fest, dass Sie einen einzigen gewundenen Weg durch beide Grundstücke zeichnen, der breit genug ist, um zwei Stühle neben dem Brunnen zu platzieren."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "star-well",
+    "title": "Sterne am Grund eines Brunnens",
+    "category": "exploration",
+    "genres": [],
+    "genre": "Entdeckungen",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "Ein trockener Brunnen zeigt mitten am Nachmittag ein Stück Nachthimmel.",
+    "cast": "Observatoriumslehrling",
+    "scenes": [
+      "Die Dorfbewohner bitten Sie, sieben helle Punkte unterhalb des Brunnens zu identifizieren. Sie ähneln einer bekannten Konstellation, nur dass ein Stern seinem Nachbarn zu nahe ist. Eine vorbeiziehende Wolke lässt jeden Punkt verschwinden.",
+      "Sie senken ein weißes Tuch in den Schacht. Darauf erscheinen sieben Flecken. Beim Absenken des Tuches entfernen sich die Flecken. Ein kleines Fenster in der zerstörten Sternwarte blickt auf den Brunnen.",
+      "Hinter dem Fenster hält eine Messingplatte sieben Glasperlen. Eine Perle kann entlang einer Rille gleiten. Ein Kind erzählt Ihnen, dass sein Großvater es jedes Frühjahr verschoben hat."
+    ],
+    "mechanic": "Vergleichen Sie das Muster in zwei Tiefen.",
+    "tasks": [
+      "Finden Sie den Grund, warum sich ein Punkt verschieben kann."
+    ],
+    "dialogue": "Welche Beobachtung wird die Frage klären?",
+    "choices": [
+      {
+        "action": "Beobachten Sie den Frühlingssonnenaufgang",
+        "ending": "Am ersten Morgen, an dem die Felder ausreichend Licht für die Bepflanzung erhalten, erreicht der bewegliche Fleck eine Kerbe. Das Dorf stellt seinen landwirtschaftlichen Kalender wieder her. Unter den alten Markierungen tragen Sie das Datum Ihrer Beobachtung ein."
+      },
+      {
+        "action": "Lesen Sie die Notizbücher der Sternwarte",
+        "ending": "Der Astronom nutzte den Brunnen, um Kindern beizubringen, wie die Entfernung die scheinbare Position verändert. Sein jüngster Schüler wurde Dorfvermesser. Sie kehrt mit einer neuen Perle zurück und erteilt die Lektion noch einmal."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "two-casts",
+    "title": "Ein Stück, zwei Ensembles",
+    "category": "strategy",
+    "genres": [],
+    "genre": "Strategie",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "Ein Tourneetheater muss am selben Abend in zwei Städten auftreten, um beide Spielstätten geöffnet zu halten.",
+    "cast": "Firmendirektor",
+    "scenes": [
+      "Aufgrund eines Buchungsfehlers beginnt das letzte Spiel im Tal und auf dem Bergrücken um sieben Uhr. Die Fahrt zwischen ihnen dauert eine Stunde. Sie haben acht Schauspieler für ein Stück mit sechs Sprechrollen und einem Kostümsatz.",
+      "Der Dramatiker lässt vier Schauspieler eine kürzere Fassung aufführen, wenn das Publikum den Refrain übernimmt. Der Talchor kennt die Lieder. Das Ridge-Publikum hat das Stück noch nie gesehen.",
+      "Ein Sturm bricht den Kostümtransporter ab. Die Garderobenmeisterin kommt mit einer Truhe voller Wendemäntel und dem Vorschlag, die Geschichte aus der Sicht der Diener zu erzählen."
+    ],
+    "mechanic": "Weisen Sie jeder Stadt vier Künstler zu.",
+    "tasks": [
+      "Entscheiden Sie, was die beiden Zuschauer vor der Schlussszene verstehen müssen."
+    ],
+    "dialogue": "Wie werden Sie das Unternehmen aufteilen?",
+    "choices": [
+      {
+        "action": "Bringen Sie Veteranen mit Neulingen zusammen",
+        "ending": "Beide Gruppen improvisieren um die gleichen vier Mäntel. Der Talchor singt den Refrain, während das Gratpublikum ihn von handgeschriebenen Karten vorliest. Die beiden Versionen treffen auf einem Festival im folgenden Sommer aufeinander."
+      },
+      {
+        "action": "Schicken Sie den Autor bergauf",
+        "ending": "Der Dramatiker erzählt die fehlenden Rollen auf dem Grat. Die Talschauspieler treten ohne Erzähler auf und entdecken ein ruhigeres Ende. Die veröffentlichte Ausgabe enthält sowohl Endungen als auch Credits der beiden Städte."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "weather-book",
+    "title": "Das Wetterbuch",
+    "category": "fiction",
+    "genres": [],
+    "genre": "Fiktion",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "Eine Tochter muss den letzten Eintrag im Wettertagebuch auswählen, das ihre Mutter fünfzig Jahre lang geführt hat.",
+    "cast": "Radiomoderator",
+    "scenes": [
+      "Deine Mutter hat jeden Morgen um sieben Uhr die Temperatur gemessen. Neben jeder Lesung schrieb sie einen Satz über einen Nachbarn. Der örtliche Radiosender will die Einträge der letzten Woche nach ihrer Beerdigung übertragen.",
+      "Am Dienstag verzeichnete sie starken Schneefall und eine Hochzeit. Am Mittwoch schmolz der Schnee und das Paar gab eine geliehene Leiter zurück. Der Donnerstag enthält nur eine Temperatur und eine winzige Zeichnung eines Vogels.",
+      "Der Nachbar, der die Leiter geliehen hat, bringt einen Käfig mit ins Studio. Darin befindet sich ein Kanarienvogel, der die Eröffnungsnoten Ihrer Sendung pfeift. Deine Mutter hatte ihm die Melodie monatelang beigebracht."
+    ],
+    "mechanic": "Ordnen Sie die Tagebucheinträge dem Konto des Nachbarn zu.",
+    "tasks": [
+      "Entscheiden Sie, wie viel von einem privaten Tagebuch in die Luft gehört."
+    ],
+    "dialogue": "Wie werden Sie die Übertragung beenden?",
+    "choices": [
+      {
+        "action": "Öffnen Sie das Mikrofon",
+        "ending": "Der Vogel weigert sich zu singen. Nach elf Sekunden Stille lachst du und der Kanarienvogel antwortet perfekt. Hörer senden über Jahre hinweg Aufnahmen des Augenblicks. Sie behalten den kürzesten."
+      },
+      {
+        "action": "Lesen Sie die Temperatur ab",
+        "ending": "Die letzte Lesung halten Sie mit der präzisen Stimme Ihrer Mutter. Der Nachbar nimmt den Kanarienvogel mit nach Hause. Jeden Morgen um sieben hört man die Melodie durch das offene Fenster, bevor man zur Arbeit geht."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "moss-letter",
+    "title": "Ein Brief aus Moos",
+    "category": "exploration",
+    "genres": [],
+    "genre": "Entdeckungen",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "Ein Feldbotaniker erhält eine lebende Postkarte von einem Plateau, das kein Postangestellter besucht.",
+    "cast": "Botaniker",
+    "scenes": [
+      "Der Umschlag besteht aus Rinde. Im Inneren liegt ein mit rotem Wollfaden besticktes Moosquadrat. Das Muster entspricht den Konturen eines Plateaus jenseits der Winterweiden.",
+      "Sie folgen dem Muster bis zu einer Quelle, wo Hirten ihre Decken waschen. Rote Fasern kleben an den Ufern. Jeder Moosfleck stromabwärts enthält eine andere Farbe, die in schmalen Streifen angeordnet ist.",
+      "Am höchsten Becken finden Sie einen Holzrahmen, der eine Decke unter Wasser hält. Ein älterer Weber hebt das erste grüne Blatt aus der Wolle. Sie fragt, ob Ihre Postkarte die Reise überlebt hat."
+    ],
+    "mechanic": "Ordnen Sie jede Farbe einem Nebenfluss zu.",
+    "tasks": [
+      "Beobachten Sie, wie der Weber das Muster überträgt."
+    ],
+    "dialogue": "Was soll zurück in die Stadt reisen?",
+    "choices": [
+      {
+        "action": "Nehmen Sie eine lebende Probe",
+        "ending": "Der Weber wickelt ein kleines Quadrat in feuchtes Tuch. In Ihrem Gewächshaus verraten die Farben, welche Bäche zuerst trocknen. Die nächsten Sommerhirten nutzen die Plätze zur Routenplanung."
+      },
+      {
+        "action": "Nehmen Sie die Webstuhlzeichnung",
+        "ending": "Sie bauen einen zweiten Rahmen neben der Stadtquelle. Kinder weben ihre eigenen Karten ins Moos. Die erste Rückpostkarte erreicht das Plateau in der Tasche eines Hirtenmantels."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "island-reserve",
+    "title": "Die Mehlvorräte der Insel",
+    "category": "strategy",
+    "genres": [],
+    "genre": "Strategie",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "Ein Fährstreik hinterlässt einen Laden auf der Insel mit Mehl für sechs Tage und einer Hochzeitsbestellung, die morgen fällig ist.",
+    "cast": "Ladenbesitzer",
+    "scenes": [
+      "Die Hochzeitsfamilie bezahlte im Winter vierzig Brote. Wenn Sie sie jetzt backen, wird ein Drittel des Mehls verbraucht. Die Schulküche hat ihre tägliche Bestellung bereits reduziert. Die Fährgesellschaft weigert sich, einen Rückflugtermin zuzusagen.",
+      "Ein Obstgartenbesitzer bietet getrocknete Kastanien an, die etwas Mehl im Fladenbrot ersetzen können. Die alte Mühle braucht zwei Leute, um sie zu bedienen. Die beiden gelernten Müller bereiten das Hochzeitsfest vor.",
+      "In der Abenddämmerung besucht das Paar den Laden. Sie würden die Zeremonie lieber verschieben, als ein Versprechen gegenüber ihren Gästen zu brechen. Der Schulkoch schlägt vor, das Abendessen auf dem Spielplatz abzuhalten."
+    ],
+    "mechanic": "Vergleichen Sie die Reserven bei einem viertägigen und einem achttägigen Streik.",
+    "tasks": [
+      "Wählen Sie eine Ration, die die Hochzeitsgäste teilen können."
+    ],
+    "dialogue": "Welchen Vorschlag werden Sie dem Paar machen?",
+    "choices": [
+      {
+        "action": "Öffnen Sie das Fest für alle",
+        "ending": "Die Müller mahlen die ganze Nacht über Kastanien. Die Hochzeitsgäste servieren jedem Haushalt Fladenbrot. Der letzte Sack reicht bis zur Rückkehr der Fähre am achten Morgen. Auf dem Spielplatz steht der lange Tisch des Paares."
+      },
+      {
+        "action": "Verzögern Sie das Backen",
+        "ending": "Sie erstatten die Kaution in kleinen wöchentlichen Beträgen zurück. Das Paar heiratet in aller Stille neben der Mühle. Wenn die Vorräte zurückkommen, backen die Schulkinder vierzig kleine Brote und überreichen sie in einer Prozession dem Brautpaar."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "linen-screen",
+    "title": "Die Leinwand",
+    "category": "fiction",
+    "genres": [],
+    "genre": "Fiktion",
+    "addedAt": "2026-12-24T01:40:00+03:00",
+    "minutes": 15,
+    "summary": "Das letzte Kino der Stadt hat seinen Projektor verkauft. Eine Familie kommt mit einem Film, auf den sie vierzig Jahre gewartet hat.",
+    "cast": "Kinobesitzer",
+    "scenes": [
+      "Der Film zeigt eine Hochzeit in einem Dorf, das jetzt jenseits der Grenze liegt. Die Braut ist mit ihren erwachsenen Söhnen gekommen. Sie möchte, dass sie ihren Vater tanzen sehen, bevor ein Unfall seine Gangart verändert.",
+      "Sie erklären, dass der Käufer den Projektor gestern abgeholt hat. Der jüngste Sohn hält den Film gegen das Ausgangsschild. In jedem winzigen Bild scheint sich sein Vater weiter zur Kamera zu beugen.",
+      "Die Braut erinnert sich an die nächste Bewegung. Sie zieht ihre Schuhe aus und bittet Sie, den Leinenschirm herunterzulassen. Ihre Söhne schieben die erste Stuhlreihe beiseite."
+    ],
+    "mechanic": "Überprüfen Sie die Frames der Reihe nach.",
+    "tasks": [
+      "Bitten Sie die Braut, die Musik zu beschreiben."
+    ],
+    "dialogue": "Wie zeigen Sie den fehlenden Tanz?",
+    "choices": [
+      {
+        "action": "Nutzen Sie die Leinwand als Schattentheater",
+        "ending": "Eine Arbeitslampe wirft ihren Schatten auf die Wäsche. Ihre Söhne ahmen die Schritte nach, bis sich drei Silhouetten gemeinsam dem Publikum zuneigen. Sie verkaufen die Stühle in der folgenden Woche, behalten aber den Bildschirm."
+      },
+      {
+        "action": "Projizieren Sie die einzelnen Frames",
+        "ending": "Ein geliehener Diabetrachter vergrößert jedes Bild an der Wand. Die Braut klopft den Rhythmus auf Ihrem Schreibtisch. Ihre Söhne entdecken, dass ihr Vater direkt außerhalb des Bildes auf ein kleines Kind zugetanzt hatte."
+      }
+    ],
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
   }
 ]

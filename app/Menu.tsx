@@ -49,6 +49,11 @@ export function Menu({ lang, route }: { lang: Lang; route: string }) {
             key={l}
             href={url(l, route)}
             hrefLang={l}
+            onClick={() => {
+              try {
+                localStorage.setItem("questatlas-language", l);
+              } catch {}
+            }}
           >
             <bdi lang={l}>{words[l].name}</bdi>
             {lang === l ? (
@@ -76,5 +81,68 @@ export function Skip({ label }: { label: string }) {
     >
       {label}
     </button>
+  );
+}
+
+import { Sun, Moon } from "lucide-react";
+export function Theme({ lang }: { lang: Lang }) {
+  const [light, dark] = {
+    tr: ["Açık tema", "Koyu tema"],
+    en: ["Light theme", "Dark theme"],
+    fr: ["Thème clair", "Thème sombre"],
+    de: ["Helles Design", "Dunkles Design"],
+    es: ["Tema claro", "Tema oscuro"],
+    it: ["Tema chiaro", "Tema scuro"],
+    ar: ["المظهر الفاتح", "المظهر الداكن"],
+  }[lang];
+  return (
+    <button
+      className="theme"
+      onClick={() => {
+        const root = document.documentElement;
+        root.dataset.theme = root.dataset.theme === "light" ? "dark" : "light";
+        try {
+          localStorage.setItem("questatlas-theme", root.dataset.theme);
+        } catch {}
+      }}
+    >
+      <span title={light}>
+        <Sun size={19} />
+        <span className="sr">{light}</span>
+      </span>
+      <span title={dark}>
+        <Moon size={19} />
+        <span className="sr">{dark}</span>
+      </span>
+    </button>
+  );
+}
+
+import { Search } from "lucide-react";
+export function TopSearch({ lang }: { lang: Lang }) {
+  const field = useRef<HTMLInputElement>(null);
+  useEffect(() => {
+    if (field.current)
+      field.current.value = new URLSearchParams(location.search).get("q") || "";
+  }, []);
+  return (
+    <form
+      role="search"
+      className="top-search"
+      action={url(lang, "search")}
+      method="get"
+    >
+      <input
+        name="q"
+        type="search"
+        aria-label={words[lang].search}
+        placeholder={words[lang].search}
+        ref={field}
+        maxLength={160}
+      />
+      <button aria-label={words[lang].search} type="submit">
+        <Search size={19} />
+      </button>
+    </form>
   );
 }
