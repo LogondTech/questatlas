@@ -7289,46 +7289,52 @@
     "genre": "Esplorazione",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Una striscia arancione su un ghiacciaio segna un percorso assente da ogni guida di arrampicata.",
-    "cast": "Naturalista di montagna",
+    "summary": "Sul ghiacciaio corre una striscia arancione. Non compare in nessuna delle tue guide di alpinismo.",
+    "cast": "Stai censendo la flora intorno al ghiacciaio. Suna, la gestrice del rifugio, ti ha portato le ultime bozze della nuova guida.",
     "scenes": [
-      "Dalla valle la striscia sembra vernice. Sul ghiaccio trovi migliaia di pietre ricoperte di licheni arancioni. Ogni pietra è abbastanza calda da sciogliere una tazza poco profonda al di sotto di essa.",
-      "Lungo il bordo occidentale della striscia l'acqua di disgelo scorre limpida. Dall'altro lato sul fondo di ciascuna tazza si raccoglie un po' di polvere arancione. Le macchie di licheni dall'aspetto più antico crescono su pietre che presentano ancora angoli acuti e schegge fresche lungo i bordi.",
-      "La striscia corre in salita contrastando il movimento apparente del ghiacciaio. Metti un segnalino numerato accanto a una pietra. Una settimana dopo entrambi hanno iniziato a scendere, ma la striscia è ancora lì.",
-      "Una seconda fotografia scattata dalla posizione originale del treppiede mostra uno spazio vuoto dove un tempo si trovava la pietra numerata. Più in alto sul pendio si è aperta la stessa fessura tra un'altra coppia di pietre. I due spazi si allineano con una stretta fenditura sopra il ghiaccio.",
-      "Una frana di massi rimbomba attraverso il bacino superiore. Attraverso il binocolo vedi nuove pietre arancioni che rotolano fuori da una fessura nella scogliera. Il ghiacciaio ha trasportato pezzi di un paesaggio invisibile."
+      "Accanto alla linea arancione Suna ha disegnato a matita un coltello e una forchetta. «Secondo me per pranzo sono qui. E poi è impossibile perdersi.» Prendi il binocolo e vai alla finestra. Vista dal prato, la striscia è larga una spanna. Sotto la parete si interrompe di colpo.",
+      "Rileggi gli appunti del primo giorno. Quando lavoravate in cordata nella parte bassa del ghiacciaio, da lontano vi era sembrata vernice. Da vicino si distinguevano migliaia di pietre coperte di licheni arancioni. I sassi più piccoli, scaldati dal sole, avevano sciolto il ghiaccio formando conche poco profonde.",
+      "Sul margine ovest della striscia l’acqua di fusione scorre limpida. Dall’altra parte sul fondo di ogni conca si deposita un po’ di polvere arancione. Proprio i licheni che paiono più vecchi crescono su pietre dagli spigoli vivi, con fratture recenti.",
+      "In una foto c’è una pietra piatta che starebbe nel palmo di una mano. Sulla superficie due anelli arancioni si toccano. Suna si toglie gli occhiali e tira fuori una lente dalla tasca. «Questa la riconoscerei fra mille.» Sulla pagina del taccuino dove hai segnato il punto del ritrovamento hai disegnato un otto.",
+      "Una settimana fa hai piantato nel ghiaccio accanto alla pietra la palina numero sette. Oggi rimetti i piedi del treppiede nelle tre tacche sul versante opposto e scatti una seconda foto. Suna sovrappone le due stampe in controluce. «La riga è sempre lì. Ma i ghiacciai non si muovevano?»",
+      "Fai coincidere il comignolo del rifugio sulle due foto. Poi cercate il sette. Un metro e quaranta più a valle. L’otto è sceso insieme a lui. Stavolta Suna mette il righello di traverso sulla striscia. I margini coincidono quasi alla perfezione.",
+      "In lontananza sembra che un camion stia scaricando ghiaia. Quando alzi il binocolo il rumore è già cessato. Suna ti guida. «Cerca la cresta che sembra un pettine sdentato. Terzo vuoto da sinistra.»",
+      "Dalla spaccatura rotolano giù dei sassi. Uno rimbalza due volte sul ghiaccio. A ogni giro in aria una faccia manda un lampo arancione. Il vuoto che avevate notato ieri in cima alla striscia si sta riempiendo. Suna cancella coltello e forchetta. Sulla carta restano due solchi sottili.",
+      "Il tipografo arriva con la corriera. Hai tempo per una sola foto di dettaglio. Dall’osservatorio di fronte si vede l’imbocco della spaccatura. Molto più in basso, ben oltre l’attuale fronte del ghiacciaio, spicca un puntino arancione dove il torrente ha inciso il prato."
     ],
-    "mechanic": "Registra il movimento di una singola pietra.",
+    "mechanic": "Mostra a chi legge la guida come si forma la striscia.",
     "tasks": [
-      "Distinguere l'età dei licheni da quella del ghiaccio."
+      "Allinea le foto prendendo come riferimento il comignolo.",
+      "Controlla la posizione della palina sette e della pietra con l’otto.",
+      "Segna sulla carta la zona esposta alla caduta di sassi."
     ],
-    "dialogue": "Dove inizia la strada arancione?",
+    "dialogue": "Quale foto scatterai per la guida?",
     "choices": [
       {
-        "action": "Esamina la scogliera",
-        "ending": "Una sporgenza riparata sostiene un giardino arancione brillante riscaldato dal sole pomeridiano. Lo fotografi dall'altra parte del bacino. Il club di arrampicata allontana la via proposta dalla fragile cengia."
+        "action": "Inquadra la spaccatura dal versante opposto",
+        "ending": "Il sole del pomeriggio illumina una stretta cengia nella spaccatura. Fra i licheni arancioni spicca il bianco di una frattura recente. Suna scrive sotto la foto «Pranzo al rifugio». In attesa di un sopralluogo il club alpino ritira dalla guida la traversata proposta. La prima domenica ci sono sei binocoli sul davanzale e sei scodelle di minestra sul tavolo. Nessuno riesce a mangiarla calda."
       },
       {
-        "action": "Seguire le pietre in discesa",
-        "ending": "Ai piedi del ghiacciaio trovi una seconda striscia arancione sepolta sotto un campo erboso. Le due linee rivelano la distanza raggiunta una volta dal ghiaccio. Il tuo marcatore si unisce a un sondaggio permanente."
+        "action": "Ingrandisci il puntino nel prato",
+        "ending": "Sulla sponda scavata dal torrente, sotto le radici dell’erba, affiora una seconda fascia di pietre. Suna tira fuori una vecchia cartolina. Il ghiaccio arriva fino alla curva che oggi fa il torrente. Nella guida stampano la cartolina accanto alla tua foto. Basta voltare il foglio trasparente perché il ghiaccio torni a coprire il prato."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Distinguere l'età della roccia dall'età del ghiaccio",
-      "action": "Quale oggetto in movimento potrebbe trasportare una vecchia macchia di licheni sul ghiaccio più giovane?",
+      "goal": "Quale faccia della pietra ha preso il sole per prima?",
+      "action": "Da cosa deduci che il lichene cresceva già sulla pietra quando è caduta sul ghiaccio?",
       "investigation": {
-        "clue": "La prima pietra arancione è calda sopra e congelata nel ghiaccio sottostante. Lungo un bordo il lichene termina con una nuova rottura, netta come un taglio nella carta.",
+        "clue": "Una frattura taglia di netto uno degli anelli arancioni. La superficie esposta è bianca. La conca nel ghiaccio è più larga di stamattina.",
         "options": [
-          "Un'ombra proiettata da una nuvola",
-          "Una pietra caduta dal dirupo"
+          "Dalla conca che si allarga durante il giorno",
+          "Dall’anello interrotto dalla frattura recente"
         ],
         "answer": 1
       },
-      "discovery": "La parte inferiore della pietra è nuda. La superficie arancione è stata esposta alla luce molto prima della caduta e ha continuato il suo viaggio in cima al ghiacciaio.",
+      "discovery": "Nel dettaglio si vede che la stessa frattura taglia tre pieghe dell’anello. Il lichene è cresciuto prima che la roccia si spaccasse. Gli anelli non ti dicono quanto sia vecchio il ghiaccio.",
       "consequences": [
-        "La cicatrice vuota sulla sporgenza corrisponde alla pietra. La tua mappa registra una fonte di caduta massi dove un esploratore precedente potrebbe aver tracciato un sentiero.",
-        "Ai piedi del ghiacciaio le pietre giacciono nell'ordine in cui il ghiaccio le ha liberate. La striscia arancione è una registrazione del movimento piuttosto che una traccia da seguire."
+        "Suna accosta i due bordi bianchi nelle foto. Non potete stabilire il punto preciso da cui si è staccato quel sasso. Sulla carta tratteggiate tutto il cono di detriti sotto la spaccatura.",
+        "Suna aveva cominciato a contare gli anelli del lichene per datare la cartolina. Ora punta la lente sul retro. L’anno sul timbro postale sbiadito vi permette di fissare la data più tarda possibile per lo scatto."
       ]
     }
   },

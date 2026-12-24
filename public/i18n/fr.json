@@ -7289,46 +7289,52 @@
     "genre": "Exploration",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Une bande orange sur un glacier marque un itinéraire absent de tous les guides d'escalade.",
-    "cast": "Naturaliste de montagne",
+    "summary": "Une bande orange traverse le glacier. Aucun topo d’alpinisme ne la mentionne.",
+    "cast": "Tu recenses la flore autour du glacier. Suna, la gardienne du refuge, t’apporte les dernières épreuves du nouveau guide.",
     "scenes": [
-      "Depuis la vallée, la bande ressemble à de la peinture. Sur la glace, vous trouvez des milliers de pierres couvertes de lichen orange. Chaque pierre est suffisamment chaude pour faire fondre une tasse peu profonde en dessous.",
-      "Le long du bord ouest de la bande, l’eau de fonte est claire. De l’autre côté, un peu de poussière orange s’accumule au fond de chaque tasse. Les parcelles de lichen les plus anciennes poussent sur des pierres qui présentent encore des angles vifs et des éclats frais le long de leurs bords.",
-      "La bande monte contre le mouvement apparent du glacier. Vous placez un marqueur numéroté à côté d’une pierre. Une semaine plus tard, les deux ont baissé, mais la bande est toujours là.",
-      "Une deuxième photographie prise depuis la position originale du trépied montre un espace là où se trouvait la pierre numérotée. Plus haut sur la pente, le même espace s'est ouvert entre une autre paire de pierres. Les deux espaces s'alignent avec une étroite fente au-dessus de la glace.",
-      "Un éboulement résonne dans le bassin supérieur. À l’aide de jumelles, vous apercevez de nouvelles pierres orange sortant d’une fissure dans la falaise. Le glacier a transporté des morceaux d'un paysage invisible."
+      "Suna a dessiné au crayon une fourchette et un couteau à côté du trait orange. « Je me suis dit qu’ils y seraient pour midi. Et puis, impossible de se perdre. » Tu prends les jumelles et tu vas à la fenêtre. Vue du pré, la bande fait à peine la largeur d’une main. Elle s’interrompt net au pied de la paroi.",
+      "Tu relis tes notes du premier jour. Quand ta cordée travaillait sur le bas du glacier, vous aviez pris la bande pour de la peinture. De près, on distinguait des lichens orange sur des milliers de pierres. Les petites pierres chauffées par le soleil avaient creusé de légères dépressions en faisant fondre la glace.",
+      "Sur le bord ouest, l’eau de fonte est limpide. De l’autre côté, un peu de poussière orange se dépose au fond de chaque creux. Les lichens qui semblent les plus vieux sont fixés sur des pierres aux arêtes encore vives, avec des cassures toutes fraîches.",
+      "Sur une photo, une pierre plate tiendrait dans le creux de la main. Deux anneaux orange s’y touchent. Suna retire ses lunettes et sort une loupe de sa poche. « Celle-là, je la reconnaîtrais entre mille. » Sur la page de ton carnet où tu as noté l’endroit, tu as dessiné un huit.",
+      "Il y a une semaine, tu as planté la balise numéro sept dans la glace à côté de la pierre. Aujourd’hui tu replaces les pieds du trépied dans les trois encoches du versant opposé et tu reprends la photo. Suna superpose les tirages à contre-jour. « Le trait n’a pas bougé. Je croyais que ça avançait, un glacier. »",
+      "Tu fais d’abord coïncider les deux images de la cheminée du refuge. Puis vous cherchez le sept. Un mètre quarante plus bas. Le huit a fait le voyage avec lui. Cette fois, Suna pose la règle en travers de la bande. Les bords se superposent presque parfaitement.",
+      "Au loin on dirait un camion qui déverse du gravier. Le temps de lever les jumelles, le bruit a cessé. Suna te guide. « Cherche la crête en forme de peigne édenté. Troisième brèche en partant de la gauche. »",
+      "Des pierres dévalent la fissure. L’une d’elles rebondit deux fois sur la glace. À chaque tour en l’air, une face lance un éclat orange. Le vide que vous aviez repéré hier en haut de la bande se comble. Suna gomme les couverts. Il reste deux fins sillons dans le papier.",
+      "L’imprimeur arrive par le car. Tu as le temps de faire une seule photo de détail. De l’observatoire d’en face, on voit l’entrée de la fissure. Bien plus bas, au-delà du front actuel du glacier, un point orange se détache là où le ruisseau entaille le pré."
     ],
-    "mechanic": "Enregistrez le mouvement d’une seule pierre.",
+    "mechanic": "Montre aux lecteurs du guide comment la bande se forme.",
     "tasks": [
-      "Distinguer l'âge du lichen de l'âge de la glace."
+      "Aligne les deux photos sur la cheminée du refuge.",
+      "Vérifie la position de la balise sept et de la pierre marquée d’un huit.",
+      "Délimite sur la carte la zone exposée aux chutes de pierres."
     ],
-    "dialogue": "Où commence la route orange ?",
+    "dialogue": "Quelle photo prendras-tu pour le guide ?",
     "choices": [
       {
-        "action": "Examinez la falaise",
-        "ending": "Un rebord abrité soutient un jardin orange vif réchauffé par le soleil de l'après-midi. Vous le photographiez de l’autre côté du bassin. Le club d'escalade éloigne le parcours proposé de la corniche fragile."
+        "action": "Photographier la fissure du versant opposé",
+        "ending": "Le soleil de l’après-midi éclaire une vire étroite dans la fissure. Une cassure blanche tranche sur les lichens orange. Suna écrit sous la photo « Déjeuner au refuge ». Le club retire la traversée du guide en attendant une reconnaissance. Le premier dimanche, six paires de jumelles sont alignées sur le rebord de la fenêtre. Six bols de soupe attendent sur la table. Personne ne mange sa soupe chaude."
       },
       {
-        "action": "Suivez les pierres en descente",
-        "ending": "Au pied du glacier, vous trouvez une deuxième bande orange enfouie sous un champ d’herbe. Les deux lignes révèlent la distance parcourue par la glace. Votre marqueur rejoint une enquête permanente."
+        "action": "Zoomer sur le point orange dans le pré",
+        "ending": "Sous les racines de l’herbe, le ruisseau a mis au jour une deuxième bande de pierres. Suna sort une vieille carte postale. La glace y atteint le coude que fait le ruisseau aujourd’hui. Dans le guide, la carte postale et ta photo sont imprimées côte à côte. Il suffit de rabattre le feuillet transparent pour que la glace recouvre à nouveau le pré."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Distinguer l'âge de la roche de celui de la glace",
-      "action": "Quel objet en mouvement pourrait transporter une vieille plaque de lichen sur de la glace plus jeune ?",
+      "goal": "Quelle face de la pierre a vu le soleil en premier ?",
+      "action": "Quel indice permet de penser que le lichen poussait déjà sur la pierre lorsqu’elle est tombée sur la glace ?",
       "investigation": {
-        "clue": "La première pierre orange est chaude sur le dessus et gelée sur la glace en dessous. Le long d’un bord, le lichen se termine par une nouvelle cassure aussi nette qu’une coupure dans du papier.",
+        "clue": "Une cassure coupe net l’un des anneaux orange. La surface mise à nu est blanche. Le creux dans la glace est plus large que ce matin.",
         "options": [
-          "Une ombre projetée par un nuage",
-          "Une pierre tombée de la falaise"
+          "Le creux qui s’élargit au fil de la journée",
+          "L’anneau interrompu par la cassure récente"
         ],
         "answer": 1
       },
-      "discovery": "Le dessous de la pierre est nu. La surface orange a été exposée à la lumière bien avant la chute et a continué son voyage au sommet du glacier.",
+      "discovery": "Le gros plan montre que la même cassure traverse trois replis de l’anneau. Le lichen a poussé avant que la roche se brise. Les anneaux ne te donnent pas l’âge de la glace.",
       "consequences": [
-        "La cicatrice vide sur le rebord correspond à la pierre. Votre carte indique une source de chutes de pierres où un ancien explorateur aurait pu tracer un sentier.",
-        "Au pied du glacier, les pierres se trouvent dans l'ordre où la glace les a libérées. La bande orange est un enregistrement de mouvement plutôt qu'une piste à suivre."
+        "Suna rapproche les deux arêtes blanches sur les photos. Impossible de savoir d’où cette pierre précise s’est détachée. Vous hachurez tout le cône d’éboulis sous la fissure.",
+        "Suna avait commencé à compter les anneaux du lichen pour dater la carte. Elle tourne sa loupe vers le dos. L’année encore lisible sur le cachet de la poste permet de fixer une date limite pour la prise de vue."
       ]
     }
   },

@@ -7289,46 +7289,52 @@
     "genre": "Exploración",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Una franja naranja sobre un glaciar marca una ruta ausente en todas las guías de escalada.",
-    "cast": "naturalista de montaña",
+    "summary": "Una franja naranja atraviesa el glaciar. No aparece en ninguna de tus guías de montaña.",
+    "cast": "Estás catalogando la flora que rodea el glaciar. Suna, la guarda del refugio, te trae las últimas pruebas de la nueva guía.",
     "scenes": [
-      "Desde el valle la franja parece pintura. Sobre el hielo se encuentran miles de piedras cubiertas de líquenes anaranjados. Cada piedra está lo suficientemente caliente como para derretir una taza poco profunda debajo de ella.",
-      "A lo largo del borde occidental de la franja, el agua de deshielo corre clara. Por el otro lado, se acumula un poco de polvo anaranjado en el fondo de cada taza. Las manchas de líquenes de aspecto más antiguo crecen en piedras que todavía tienen esquinas afiladas y astillas recientes en los bordes.",
-      "La franja corre cuesta arriba contra el aparente movimiento del glaciar. Colocas un marcador numerado al lado de una piedra. Una semana después, ambos han ido cuesta abajo, pero la raya sigue ahí.",
-      "Una segunda fotografía tomada desde la posición original del trípode muestra un hueco donde solía estar la piedra numerada. Más arriba en la pendiente se ha abierto el mismo hueco entre otro par de piedras. Los dos espacios se alinean con una estrecha hendidura sobre el hielo.",
-      "Un desprendimiento de rocas resuena en la cuenca superior. A través de binoculares ves nuevas piedras anaranjadas que salen rodando de una grieta en el acantilado. El glaciar ha ido arrastrando trozos de un paisaje invisible."
+      "Suna ha dibujado un cuchillo y un tenedor a lápiz junto a la línea naranja. «He pensado que llegarán aquí a la hora de comer. Además, es imposible perderse». Coges los prismáticos y te acercas a la ventana. Desde el prado la franja parece de un palmo de ancho. Se corta en seco al pie de la pared.",
+      "Vuelves a las notas del primer día. Cuando trabajabais en cordada en la parte baja del glaciar, de lejos os pareció pintura. De cerca pudisteis distinguir líquenes anaranjados sobre miles de piedras. Las más pequeñas, calientes por el sol, habían derretido el hielo y formado huecos poco profundos.",
+      "En el borde oeste de la franja el agua del deshielo baja limpia. Al otro lado se acumula un poco de polvo anaranjado en el fondo de cada hueco. Los líquenes que parecen más viejos crecen en piedras con aristas afiladas y fracturas recientes.",
+      "En una foto se ve una piedra plana que te cabría en la palma de la mano. Dos anillos naranjas se tocan en la superficie. Suna se quita las gafas y saca una lupa del bolsillo. «Esta la reconocería en cualquier parte». En la página del cuaderno donde anotaste el hallazgo dibujaste un ocho.",
+      "Hace una semana clavaste la baliza número siete en el hielo junto a la piedra. Hoy vuelves a encajar las patas del trípode en las tres muescas de la ladera de enfrente y haces otra foto. Suna superpone las dos copias a contraluz. «La raya no se ha movido. ¿No se suponía que los glaciares avanzaban?»",
+      "Primero haces coincidir en las dos fotos la chimenea del refugio. Luego buscáis el siete. Un metro y cuarenta centímetros más abajo. El ocho ha viajado con él. Suna coloca la regla de través sobre la franja. Los bordes casi coinciden.",
+      "A lo lejos suena como si un camión descargara grava. Para cuando te llevas los prismáticos a los ojos ha cesado el ruido. Suna te orienta. «Busca la cresta que parece un peine al que le faltan dientes. Tercer hueco por la izquierda».",
+      "Por la grieta caen piedras de todos los tamaños. Una rebota dos veces en el hielo. A cada vuelta que da en el aire, una cara lanza un destello naranja. El hueco que visteis ayer al principio de la franja se va llenando. Suna borra los cubiertos. Quedan dos surcos finos en el papel.",
+      "El impresor viene en el autobús. Solo tienes tiempo de hacer una foto de detalle. Desde el observatorio de enfrente se ve la boca de la grieta. Mucho más abajo, pasado el frente actual del glaciar, hay un punto naranja donde el arroyo ha abierto un corte en el prado."
     ],
-    "mechanic": "Registra el movimiento de una sola piedra.",
+    "mechanic": "Muestra a los lectores de la guía cómo se forma la franja.",
     "tasks": [
-      "Distinguir la edad del liquen de la edad del hielo."
+      "Alinea las fotos tomando la chimenea como punto fijo.",
+      "Comprueba la posición de la baliza siete y la piedra del ocho.",
+      "Marca en el mapa la zona de caída de piedras."
     ],
-    "dialogue": "¿Dónde comienza el camino naranja?",
+    "dialogue": "¿Qué foto vas a hacer para la guía?",
     "choices": [
       {
-        "action": "Examina el acantilado",
-        "ending": "Una repisa protegida sostiene un jardín de color naranja brillante calentado por el sol de la tarde. Lo fotografía desde el otro lado de la cuenca. El club de escalada aleja la ruta propuesta del frágil saliente."
+        "action": "Fotografiar la grieta desde la otra ladera",
+        "ending": "El sol de la tarde ilumina una repisa estrecha dentro de la grieta. Entre los líquenes anaranjados destaca el blanco de una fractura reciente. Suna escribe bajo la foto «Se come en el refugio». El club retira la travesía de la guía hasta que pueda examinar el terreno. El primer domingo hay seis pares de prismáticos en el alféizar y seis platos de sopa en la mesa. Nadie se toma la sopa caliente."
       },
       {
-        "action": "Sigue las piedras cuesta abajo",
-        "ending": "Al pie del glaciar se encuentra una segunda franja naranja enterrada bajo un campo de hierba. Las dos líneas revelan hasta dónde llegó el hielo. Tu marcador se suma a una encuesta permanente."
+        "action": "Ampliar el punto naranja del prado",
+        "ending": "En el corte que ha abierto el arroyo asoma una segunda franja de piedras bajo las raíces de la hierba. Suna trae una vieja postal. En ella el hielo llega hasta la curva que hoy describe el arroyo. Imprimen la postal junto a tu foto. Al pasar la lámina transparente que han intercalado en la guía, el hielo vuelve a cubrir el prado."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Distinguir la edad de la roca de la edad del hielo.",
-      "action": "¿Qué objeto en movimiento podría transportar una vieja mancha de liquen sobre hielo más joven?",
+      "goal": "¿Qué cara de la piedra recibió el sol primero?",
+      "action": "¿Qué detalle indica que el liquen ya crecía en la piedra cuando esta cayó sobre el hielo?",
       "investigation": {
-        "clue": "La primera piedra naranja está caliente en la parte superior y congelada en el hielo debajo. A lo largo de un borde, el liquen termina en una nueva rotura, tan limpia como un corte de papel.",
+        "clue": "Una fractura corta de cuajo uno de los anillos naranjas. La superficie al descubierto es blanca. El hueco en el hielo es más ancho que esta mañana.",
         "options": [
-          "Una sombra proyectada por una nube",
-          "Una piedra caída del acantilado."
+          "El hueco que se ensancha durante el día",
+          "El anillo que se interrumpe en la fractura reciente"
         ],
         "answer": 1
       },
-      "discovery": "La parte inferior de la piedra está desnuda. La superficie naranja estuvo expuesta a la luz mucho antes de la caída y continuó su viaje sobre el glaciar.",
+      "discovery": "En la ampliación se ve que la misma fractura atraviesa tres pliegues del anillo. El liquen creció antes de que se partiera la roca. Los anillos no te dicen la edad del hielo.",
       "consequences": [
-        "La cicatriz vacía en la cornisa coincide con la piedra. Su mapa registra una fuente de caída de rocas donde un explorador anterior podría haber trazado un sendero.",
-        "Al pie del glaciar las piedras se encuentran en el orden en que las soltó el hielo. La franja naranja es un registro de movimiento más que un rastro a seguir."
+        "Suna junta los bordes blancos de las dos fotos. No podéis precisar de dónde se desprendió esa piedra. Sombreáis en el mapa todo el cono de derrubios que hay debajo de la grieta.",
+        "Suna había empezado a contar anillos del liquen para fechar la postal. Ahora acerca la lupa al reverso. El año que aún se lee en el matasellos os permite saber hasta qué fecha pudo haberse tomado la foto."
       ]
     }
   },

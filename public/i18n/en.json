@@ -7289,46 +7289,52 @@
     "genre": "Exploration",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "An orange stripe on a glacier marks a route absent from every climbing guide.",
-    "cast": "Mountain naturalist",
+    "summary": "An orange stripe crosses the glacier. You can’t find it in any of the climbing guides.",
+    "cast": "You’re surveying plant life around the glacier. Suna, who runs the mountain hut, has brought the final proofs of the new guide.",
     "scenes": [
-      "From the valley the stripe looks like paint. On the ice you find thousands of stones covered in orange lichen. Each stone is warm enough to melt a shallow cup beneath it.",
-      "Along the western edge of the stripe the meltwater runs clear. On the other side a little orange dust gathers at the bottom of each cup. The oldest-looking patches of lichen grow on stones that still have sharp corners and fresh chips along their edges.",
-      "The stripe runs uphill against the apparent movement of the glacier. You place a numbered marker beside one stone. A week later both have moved downhill, yet the stripe is still there.",
-      "A second photograph taken from the original tripod position shows a gap where the numbered stone used to be. Farther up the slope the same gap has opened between another pair of stones. The two spaces line up with a narrow cleft above the ice.",
-      "A rockfall rattles across the upper basin. Through binoculars you spot new orange stones rolling out of a crack in the cliff. The glacier has been carrying pieces of an unseen landscape."
+      "Suna has pencilled a little knife and fork beside the orange line. “I reckon they’ll be here by lunchtime. No chance of losing the trail, either.” You take the binoculars to the window. Seen from the meadow the stripe is a handspan wide. It ends abruptly beneath the cliff.",
+      "You turn back to your notes from the first day. Working in a rope team on the lower glacier, you’d taken the stripe for paint. Up close you could make out orange lichen on thousands of stones. The smaller stones, warmed by the sun, had melted shallow hollows in the ice.",
+      "Meltwater runs clear down the western edge. On the other side a little orange dust settles in each hollow. Some of the oldest-looking patches of lichen sit on stones with sharp corners and freshly broken edges.",
+      "One photograph shows a flat stone that would fit in the palm of your hand. Two orange rings touch on its surface. Suna takes off her glasses and pulls a hand lens from her pocket. “I’d know that one anywhere.” You drew a figure eight on the page where you logged the stone.",
+      "A week ago you set survey stake number seven in the ice beside it. Today you settle the tripod feet in the same three sockets on the opposite slope and take another photograph. Suna holds the two prints up to the light, one over the other. “The line hasn’t budged. I thought glaciers moved.”",
+      "First you line up the chimney of the hut in both pictures. Then you look for seven. A metre and forty centimetres further down. The figure eight has travelled with it. Suna lays the ruler across the stripe this time. The edges almost coincide.",
+      "Somewhere in the distance a truck seems to be tipping a load of gravel. By the time you raise the binoculars the noise has stopped. Suna talks you in. “Find the ridge that looks like a comb with teeth missing. Third gap from the left.”",
+      "Stones spill out of the cleft. One bounces twice on the ice. With every turn in the air one face flashes orange. The gap you noticed at the head of the stripe yesterday is filling up. Suna rubs out the knife and fork. Two fine scratches remain in the paper.",
+      "The printer is coming on the bus. You have time for one detailed photograph. The lookout across the valley commands a view into the cleft. Far below, well beyond the present snout of the glacier, a speck of orange shows where a stream has cut into the meadow."
     ],
-    "mechanic": "Record the movement of a single stone.",
+    "mechanic": "Show a reader of the guide how the stripe formed.",
     "tasks": [
-      "Distinguish the age of the lichen from the age of the ice."
+      "Align the photographs using the chimney as a fixed point.",
+      "Check the positions of stake seven and the figure eight.",
+      "Mark the area of falling rock on the map."
     ],
-    "dialogue": "Where does the orange road begin?",
+    "dialogue": "Which photograph will you take for the guide?",
     "choices": [
       {
-        "action": "Survey the cliff",
-        "ending": "A sheltered ledge supports a bright orange garden warmed by the afternoon sun. You photograph it from across the basin. The climbing club moves its proposed route away from the fragile ledge."
+        "action": "Photograph the cleft from across the valley",
+        "ending": "Afternoon sun lights a narrow shelf inside the cleft. A fresh white edge gleams among the orange lichens. Suna captions the picture “Lunch at the hut”. The club withdraws its proposed crossing pending a survey. On the first Sunday six pairs of binoculars line the windowsill and six bowls of soup sit on the table. Nobody gets to eat their soup hot."
       },
       {
-        "action": "Follow the stones downhill",
-        "ending": "At the glacier’s foot you find a second orange stripe buried beneath a field of grass. The two lines reveal how far the ice once reached. Your marker joins a permanent survey."
+        "action": "Zoom in on the speck in the meadow",
+        "ending": "In the bank cut by the stream you find a second band of stones below the grass roots. Suna brings out an old postcard. In the picture the ice reaches the bend where the stream runs today. The guide prints the postcard beside your photograph. Turn the transparent overlay and the ice comes sweeping back across the meadow."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Distinguish the age of the rock from the age of the ice",
-      "action": "Which moving object could carry an old patch of lichen onto younger ice?",
+      "goal": "Work out which face of the stone saw sunlight first.",
+      "action": "Which detail suggests the lichen was already on the stone when it landed on the ice?",
       "investigation": {
-        "clue": "The first orange stone is warm on top and frozen to the ice below. Along one edge the lichen ends at a fresh break as clean as a cut in paper.",
+        "clue": "A break cuts one of the orange rings cleanly in half. The exposed face is white. The hollow in the ice is wider than it was this morning.",
         "options": [
-          "A shadow cast by a cloud",
-          "A stone fallen from the cliff"
+          "The hollow widening during the day",
+          "The ring cut short by the fresh break"
         ],
         "answer": 1
       },
-      "discovery": "The underside of the stone is bare. The orange surface was exposed to light long before the fall and continued its journey on top of the glacier.",
+      "discovery": "The close-up shows the same fracture slicing through three folds of the ring. The lichen grew before the rock split. The rings can’t tell you the age of the ice.",
       "consequences": [
-        "The empty scar on the ledge matches the stone. Your map records a source of falling rock where an earlier explorer might have drawn a footpath.",
-        "At the foot of the glacier the stones lie in the order the ice released them. The orange stripe is a record of movement rather than a trail to follow."
+        "Suna puts the two white edges side by side in the photographs. You can’t pin down where a particular stone came loose, so you shade the whole fan of debris below the cleft on the map.",
+        "Suna has started counting lichen rings to date the postcard. Now she turns her lens on the back of the card. The year on the faded postmark gives you the latest possible date for the photograph."
       ]
     }
   },

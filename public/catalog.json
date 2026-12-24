@@ -7290,45 +7290,51 @@
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
     "summary": "Buzulun üzerindeki turuncu yol hiçbir tırmanış rehberinde görünmüyor.",
-    "cast": "Doğa araştırmacısı",
+    "cast": "Buzulun çevresindeki bitki örtüsünü kayda geçiriyorsun. Dağ evini işleten Suna, yeni rehberin matbaaya gitmeden önceki son provasını getirmiş.",
     "scenes": [
-      "Vadiden bakınca çizgiyi boya sandın. Buza çıkınca turuncu likenle kaplı binlerce taş gördün. Her biri altındaki buzu küçük bir çanak biçiminde eritecek kadar sıcak.",
+      "Suna turuncu çizginin yanına küçük bir çatal ve bıçak çizmiş. «Öğlene buraya varırlar diye düşündüm. Yolu kaybetmeleri de imkânsız.» Masadaki dürbünü alıp pencereye gidiyorsun. Çizgi aşağıdaki çayırdan bakınca bir karış eninde. Yukarıda, kayalığın altında birden kesiliyor.",
+      "İlk günün notlarına dönüyorsun. İp arkadaşınla buzulun alt kesiminde çalışırken çizgiyi uzaktan boya sanmıştınız. Yakından bakınca binlerce taşın üstündeki turuncu likenleri seçebilmiştiniz. Güneşin ısıttığı küçük taşlar buzda sığ birer çukur açmıştı.",
       "Şeridin batı kıyısında eriyen buzun suyu berrak. Öte yanda her çukurun dibinde biraz turuncu toz birikiyor. En yaşlı görünen likenler köşeleri hâlâ sivri, kenarları yeni kırılmış taşlarda.",
-      "Şerit buzulun akışına karşı yukarı uzanıyor. Bir taşın yanına numaralı bir işaret bıraktın. Bir hafta sonra ikisi de aşağı taşınmıştı. Turuncu çizgi hâlâ aynı yerdeydi.",
-      "Sehpayı ilk yerine kurup bir fotoğraf daha çekiyorsun. Numaralı taşın eski yerinde boşluk var. Yukarıda başka iki taşın arasında da aynı boşluk açılmış. İkisi buzun üzerindeki dar kaya yarığıyla aynı hizada.",
-      "Yukarıdan bir taş gürültüsü geldi. Dürbünle bakınca uçurumdaki bir yarıktan yeni turuncu taşların yuvarlandığını gördün. Buzul, hiç görmediğin bir yerden parçalar taşıyor."
+      "Fotoğraflardan birinde avucuna sığacak yassı bir taş var. Üstündeki iki turuncu halka birbirine değiyor. Suna gözlüğünü çıkarıp cebinden bir büyüteç alıyor. «Bunu tanırım» diyor. Defterinde taşın yerini not ettiğin sayfaya sekiz rakamını çizmişsin.",
+      "Taşın yanındaki buza yedi numaralı ölçüm çubuğunu dikeli bir hafta oldu. Bugün sehpanın ayaklarını karşı yamaçtaki üç eski yuvaya yerleştirip yeniden fotoğraf çekiyorsun. Suna iki baskıyı üst üste tutuyor. «Çizgi aynı yerde. Hani buzul yürüyordu?»",
+      "Baskıları kaydırıp dağ evinin iki fotoğraftaki bacasını üst üste getiriyorsun. Sonra yediyi arıyorsunuz. Bir metre kırk santim aşağıda. Sekize benzeyen taş da onunla birlikte yol almış. Suna bu kez cetveli şeridin enine koyuyor. İki fotoğrafta şeridin kenarları neredeyse çakışıyor.",
+      "Uzaktan, bir kamyon çakıl döküyormuş gibi bir ses geliyor. Dürbünü kaldırana kadar gürültü kesiliyor. Suna gözünü yamaçtan ayırmadan sana yeri tarif ediyor. «Dişi kırık tarak gibi duran sırtı bul. Soldan üçüncü aralık.»",
+      "Yarıktan irili ufaklı taşlar dökülüyor. Biri buzun üstünde iki kere sekiyor. Havada her dönüşünde bir yüzü turuncu parlıyor. Dün çizginin başında gördüğünüz boşluk giderek doluyor. Suna rehberdeki çatal bıçağı siliyor. Kâğıtta iki ince çizik kalıyor.",
+      "Matbaacı otobüsle gelecek. O gelene kadar tek bir yerin ayrıntılı fotoğrafını çekebilirsin. Karşı yamaçtaki gözlem kulübesinden yarığın ağzı görünüyor. Aşağıda, buzulun bugünkü ucundan çok ötede, derenin çayırı yardığı yerdeyse turuncu bir benek var."
     ],
-    "mechanic": "Tek bir taşın hareketini kaydet.",
+    "mechanic": "Çizginin nasıl oluştuğunu rehberi okuyacak birine göster.",
     "tasks": [
-      "Buzun yaşıyla likenin yaşını ayrı değerlendir."
+      "Bacayı sabit nokta alarak iki fotoğrafı karşılaştır.",
+      "Yedi numaralı çubuğun ve sekiz biçimli lekenin yerini kontrol et.",
+      "Taşların düştüğü alanı haritada işaretle."
     ],
-    "dialogue": "Turuncu yolun başlangıcını nerede arayacaksın?",
+    "dialogue": "Rehber için hangi fotoğrafı çekeceksin?",
     "choices": [
       {
-        "action": "Kayalığı incele",
-        "ending": "Öğleden sonra güneş alan korunaklı bir çıkıntı turuncu bir bahçeyle kaplı. Karşı yamaçtan fotoğrafını çektin. Dağcılık kulübü yeni rotayı bahçenin uzağından geçirdi."
+        "action": "Yarığı karşı yamaçtan görüntüle",
+        "ending": "Öğleden sonra güneş, yarığın içinde dar bir kaya rafını aydınlatıyor. Turuncu likenlerin arasında yeni kırılmış beyaz bir kenar parlıyor. Suna fotoğrafın altına «Öğle yemeği dağ evinde» yazıyor. Kulüp, önerdiği geçişi inceleme bitene kadar rehberden çıkarıyor. İlk pazar pencerenin önünde altı dürbün, masada altı kap çorba var. Kimse çorbasını sıcak içemiyor."
       },
       {
-        "action": "Taşların izini sür",
-        "ending": "Buzulun eteğinde çimenlerin altında ikinci bir şerit buldun. İki çizgi, buzun eskiden nereye kadar indiğini gösterdi. Numaralı işaretin kalıcı ölçüm ağının ilk noktası oldu."
+        "action": "Çayırdaki beneği büyüt",
+        "ending": "Derenin açtığı kesitte ot köklerinin altında ikinci bir taş şeridi beliriyor. Suna eski bir kartpostal getiriyor. Fotoğraftaki buzulun burnu bugün derenin aktığı dönemece kadar uzanıyor. Kartpostalı ve çektiğin fotoğrafı yan yana basıyorlar. Rehberin arasına iliştirilen şeffaf sayfayı çevirince buz çayırın üzerine geri geliyor."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Likenin yaşını buzun yaşından ayır",
-      "action": "Yaşlı bir likeni genç buzun üstüne ne taşımış olabilir?",
+      "goal": "Kırığın izini sür",
+      "action": "Likenin taş buza düşmeden önce büyüdüğünü hangi iz gösteriyor?",
       "investigation": {
-        "clue": "İlk turuncu taşın üstü sıcak, altı buza yapışmış. Bir kenarındaki taze kırık likeni kâğıt gibi dümdüz kesmiş.",
+        "clue": "İki turuncu halkadan biri kırık kenarda bıçakla kesilmiş gibi bitiyor. Kırık yüzey bembeyaz. Buzdaki çukurun kenarıysa bu sabahkinden daha geniş.",
         "options": [
-          "Bulutun gölgesi",
-          "Yamaçtan kopan bir taş"
+          "Gün içinde genişleyen çukur",
+          "Taze kırıkta yarım kalan halka"
         ],
         "answer": 1
       },
-      "discovery": "Taşın altı çıplak. Turuncu yüzü düşmeden çok önce güneş görmüş, sonra buzulun sırtında yoluna devam etmiş.",
+      "discovery": "Yakın çekimde halkanın iç içe üç kıvrımını da aynı kırığın kestiği görülüyor. Önce liken büyümüş, sonra kaya kırılmış. Buzun yaşını bu halkalardan okuyamazsın.",
       "consequences": [
-        "Çıkıntıdaki oyuk taşa tam uyuyor. Başka bir kâşifin patika çizebileceği yere kaya düşmesi tehlikesini işaretliyorsun.",
-        "Buzulun eteğinde taşlar buzdan kurtuldukları sırayla dizilmiş. Turuncu şeride bakınca buzun nereden geçtiğini görüyorsun. Buradan yürünmez."
+        "Suna iki fotoğraftaki beyaz kenarları yan yana koyuyor. Bir taşın tam olarak nereden koptuğunu bilemediğiniz için haritada tek bir nokta yerine yarığın altındaki bütün döküntü alanını tarıyorsunuz.",
+        "Suna kartpostalı tarihlendirmek için liken halkalarını saymaya başlamıştı. Büyüteci bu kez kartın arkasına tutuyor. Silik posta damgasının yılını okuyup fotoğrafın en geç ne zaman çekilmiş olabileceğini yazıyorsunuz."
       ]
     }
   },

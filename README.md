@@ -83,10 +83,11 @@ Her senaryoda en az beş sahne, ana görevler, bir yan görev ve iki sonuç vard
 
 ### Uzun senaryoların dil incelemesi
 
-Aşağıdaki öykülerde Türkçe, İngilizce, Almanca, Fransızca, İtalyanca, İspanyolca ve Arapça metinler sahne sahne karşılaştırıldı. Her öykünün üç ana görevi, yan görevin sonucu ve iki finali birlikte ele alındı. Kalan 128 öykünün uzun sürümleri ve dil incelemeleri henüz tamamlanmadı. Bağımsız ana dil editörü onayı alınmadı.
+Aşağıdaki öykülerde Türkçe, İngilizce, Almanca, Fransızca, İtalyanca, İspanyolca ve Arapça metinler sahne sahne karşılaştırıldı. Her öykünün üç ana görevi, yan görevin sonucu ve iki finali birlikte ele alındı. Kalan 127 öykünün uzun sürümleri ve dil incelemeleri henüz tamamlanmadı. Bağımsız ana dil editörü onayı alınmadı.
 
 | Öykü | İncelemede izlenen ayrıntı |
 | --- | --- |
+| [Turuncu yol](https://questatlas.pages.dev/tr/stories/lichen-road/) | Sabit baca, bir haftada 1,40 metre kayan ölçüm çubuğu, kırık liken halkası ve kartpostalın tarihi |
 | [Odadaki son ses](https://questatlas.pages.dev/tr/stories/last-dub/) | Masa altındaki ikinci mikrofon, Necla’nın terlikleri, on bir saniyelik ses boşluğu ve jenerik |
 | [Rüzgârdan payımıza düşen](https://questatlas.pages.dev/tr/stories/shared-wind/) | 18.00–19.00 arasında soğutma, üç makaranın süreleri ve son yirmi dakikaya ayrılan akü |
 | [Gölün altındaki nehir](https://questatlas.pages.dev/tr/stories/cold-current/) | Sedir talaşı, buz mahzeninin oluğu, eksik sekizinci kanat ve üç kışın imzası |

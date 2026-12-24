@@ -7283,52 +7283,58 @@
   },
   {
     "id": "lichen-road",
-    "title": "Die orangefarbene Straße",
+    "title": "Die orange Spur",
     "category": "exploration",
     "genres": [],
     "genre": "Entdeckungen",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Ein orangefarbener Streifen auf einem Gletscher markiert eine Route, die in keinem Kletterführer zu finden ist.",
-    "cast": "Bergnaturforscher",
+    "summary": "Über den Gletscher zieht sich ein orangefarbener Streifen. In keinem deiner Tourenführer ist er verzeichnet.",
+    "cast": "Du erfasst die Pflanzenwelt am Gletscher. Suna, die Hüttenwirtin, bringt dir die letzten Korrekturabzüge des neuen Tourenführers.",
     "scenes": [
-      "Vom Tal aus sieht der Streifen aus wie Farbe. Auf dem Eis finden Sie Tausende von Steinen, die mit orangefarbenen Flechten bedeckt sind. Jeder Stein ist warm genug, um eine flache Tasse darunter zu schmelzen.",
-      "Am westlichen Rand des Streifens verläuft das Schmelzwasser klar. Auf der anderen Seite sammelt sich am Boden jeder Tasse ein wenig orangefarbener Staub. Die ältesten Flechtenflecken wachsen auf Steinen, die noch scharfe Ecken und frische Splitter an den Rändern aufweisen.",
-      "Der Streifen verläuft entgegen der scheinbaren Bewegung des Gletschers bergauf. Du legst einen nummerierten Marker neben einen Stein. Eine Woche später ging es mit beiden bergab, aber der Streifen ist immer noch da.",
-      "Ein zweites Foto, das aus der ursprünglichen Stativposition aufgenommen wurde, zeigt eine Lücke, wo sich früher der nummerierte Stein befand. Weiter oben am Hang hat sich zwischen einem weiteren Steinpaar die gleiche Lücke geöffnet. Die beiden Räume liegen an einer schmalen Spalte über dem Eis.",
-      "Ein Steinschlag prasselt über das obere Becken. Durch ein Fernglas entdecken Sie neue orangefarbene Steine, die aus einem Spalt in der Klippe rollen. Der Gletscher hat Teile einer unsichtbaren Landschaft mit sich getragen."
+      "Neben die orange Linie hat Suna mit Bleistift Messer und Gabel gezeichnet. „Bis Mittag müssten sie da sein. Und verlaufen kann sich da keiner.“ Du gehst mit dem Fernglas ans Fenster. Von der Wiese aus sieht der Streifen kaum breiter aus als eine Hand. Unter der Felswand hört er schlagartig auf.",
+      "Du schlägst die Notizen vom ersten Tag auf. Als ihr in der Seilschaft am unteren Gletscher gearbeitet habt, hieltet ihr den Streifen zunächst für Farbe. Aus der Nähe waren auf Tausenden von Steinen orange Flechten zu erkennen. Kleine, von der Sonne erwärmte Steine hatten flache Mulden ins Eis geschmolzen.",
+      "Am Westrand des Streifens ist das Schmelzwasser klar. Auf der anderen Seite setzt sich in jeder Mulde etwas orangefarbener Staub ab. Ausgerechnet die Flechten, die am ältesten aussehen, sitzen auf scharfkantigen Steinen mit frischen Bruchstellen.",
+      "Auf einem Foto ist ein flacher, handtellergroßer Stein zu sehen. Zwei orange Ringe berühren sich. Suna nimmt die Brille ab und zieht eine Lupe aus der Tasche. „Den erkenne ich überall wieder.“ Auf die Seite mit dem Fundort hast du eine Acht gemalt.",
+      "Vor einer Woche hast du neben dem Stein die Messstange Nummer sieben ins Eis gesetzt. Heute setzt du die Stativbeine wieder in die drei Vertiefungen am Gegenhang und machst ein zweites Foto. Suna legt die Abzüge übereinander und hält sie gegen das Licht. „Der Streifen ist noch genau da. Ich dachte, so ein Gletscher bewegt sich.“",
+      "Zuerst bringst du den Schornstein der Hütte auf beiden Bildern zur Deckung. Dann sucht ihr die Sieben. Einen Meter vierzig weiter unten. Die Acht ist mitgewandert. Suna legt das Lineal nun quer zum Streifen. Seine Ränder decken sich fast genau.",
+      "In der Ferne klingt es, als würde ein Lastwagen Kies abkippen. Als du das Fernglas hebst, ist schon wieder Ruhe. Suna weist dir die Richtung. „Such den Grat, der aussieht wie ein Kamm mit abgebrochenen Zinken. Die dritte Lücke von links.“",
+      "Aus dem Spalt kullern Steine. Einer springt zweimal auf dem Eis auf. Bei jeder Drehung in der Luft blitzt eine Seite orange auf. Die Lücke, die euch gestern am oberen Ende des Streifens aufgefallen ist, füllt sich. Suna radiert das Besteck weg. Zwei feine Rillen bleiben im Papier.",
+      "Der Drucker kommt mit dem Bus. Bis dahin reicht die Zeit für eine einzige Detailaufnahme. Vom Beobachtungsstand gegenüber siehst du in den Spalt hinein. Weit unterhalb der heutigen Gletscherzunge leuchtet ein winziger orangefarbener Punkt, wo sich der Bach in die Wiese gegraben hat."
     ],
-    "mechanic": "Zeichnen Sie die Bewegung eines einzelnen Steins auf.",
+    "mechanic": "Zeige im Tourenführer, wie der Streifen entsteht.",
     "tasks": [
-      "Unterscheiden Sie das Alter der Flechten vom Alter des Eises."
+      "Richte die Fotos am Schornstein der Hütte aus.",
+      "Prüfe die Lage der Messstange sieben und des Steins mit der Acht.",
+      "Zeichne den Steinschlagbereich auf der Karte ein."
     ],
-    "dialogue": "Wo beginnt die orangefarbene Straße?",
+    "dialogue": "Welches Foto kommt in den Tourenführer?",
     "choices": [
       {
-        "action": "Beobachten Sie die Klippe",
-        "ending": "Ein geschützter Felsvorsprung trägt einen leuchtend orangefarbenen Garten, der von der Nachmittagssonne erwärmt wird. Sie fotografieren es von der anderen Seite des Beckens aus. Der Kletterverein verlegt seinen Routenvorschlag weg vom fragilen Felsvorsprung."
+        "action": "Den Spalt vom Gegenhang aus aufnehmen",
+        "ending": "Die Nachmittagssonne fällt auf ein schmales Felsband im Spalt. Zwischen orangefarbenen Flechten leuchtet eine frische weiße Bruchkante. Suna schreibt unter das Bild „Mittagessen auf der Hütte“. Bis zur Überprüfung streicht der Verein die geplante Querung aus dem Führer. Am ersten Sonntag liegen sechs Ferngläser am Fenster. Sechs Teller Suppe stehen auf dem Tisch. Niemand kommt dazu, die Suppe heiß zu essen."
       },
       {
-        "action": "Folgen Sie den Steinen bergab",
-        "ending": "Am Fuße des Gletschers finden Sie einen zweiten orangefarbenen Streifen, der unter einer Grasfläche verborgen ist. Die beiden Linien verraten, wie weit das Eis einst reichte. Ihr Marker nimmt an einer permanenten Umfrage teil."
+        "action": "Den Punkt in der Wiese heranzoomen",
+        "ending": "Am Bachufer kommt unter den Graswurzeln ein zweites Band aus Steinen zum Vorschein. Suna holt eine alte Postkarte. Darauf reicht das Eis bis zu der Biegung, in der heute der Bach fließt. Im Führer stehen Postkarte und Foto nebeneinander. Wenn man die eingeheftete Folie umblättert, schiebt sich das Eis wieder über die Wiese."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Unterscheiden Sie das Alter des Gesteins vom Alter des Eises",
-      "action": "Welches sich bewegende Objekt könnte einen alten Flechtenfleck auf jüngeres Eis tragen?",
+      "goal": "Welche Seite des Steins lag zuerst in der Sonne?",
+      "action": "Woran erkennst du, dass die Flechte vermutlich schon auf dem Stein wuchs, bevor er aufs Eis fiel?",
       "investigation": {
-        "clue": "Der erste orangefarbene Stein ist oben warm und unten am Eis festgefroren. Entlang einer Kante endet die Flechte in einem frischen Bruch, so sauber wie ein Papierschnitt.",
+        "clue": "Ein frischer Bruch schneidet mitten durch einen der beiden Ringe. Die Bruchfläche ist weiß. Die Mulde im Eis ist größer als heute früh.",
         "options": [
-          "Ein Schatten, der von einer Wolke geworfen wird",
-          "Ein Stein, der von der Klippe gefallen ist"
+          "An der Mulde, die im Lauf des Tages wächst",
+          "Am Ring, der an der Bruchkante abbricht"
         ],
         "answer": 1
       },
-      "discovery": "Die Unterseite des Steins ist blank. Die orangefarbene Oberfläche wurde lange vor dem Fall dem Licht ausgesetzt und setzte ihre Reise auf dem Gletscher fort.",
+      "discovery": "In der Nahaufnahme verläuft derselbe Bruch durch drei Falten des Rings. Erst wuchs die Flechte, dann brach der Fels. Wie alt das Eis ist, verraten die Ringe nicht.",
       "consequences": [
-        "Die leere Narbe auf dem Sims passt zum Stein. Auf Ihrer Karte ist eine Steinschlagquelle verzeichnet, wo ein früherer Entdecker möglicherweise einen Fußweg eingezeichnet hat.",
-        "Am Fuße des Gletschers liegen die Steine in der Reihenfolge, in der das Eis sie freigelassen hat. Der orangefarbene Streifen ist eher eine Aufzeichnung der Bewegung als eine Spur, der man folgen kann."
+        "Suna legt die Fotos mit den weißen Kanten nebeneinander. Die genaue Ausbruchstelle des Steins bleibt ungewiss. Auf der Karte schraffiert ihr den ganzen Schuttfächer unterhalb des Spalts.",
+        "Suna wollte die Postkarte anhand der Flechtenringe datieren. Jetzt nimmt sie die Rückseite unter die Lupe. Am Jahr auf dem verblassten Poststempel lässt sich ablesen, wann das Foto spätestens aufgenommen worden sein muss."
       ]
     }
   },
