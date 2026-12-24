@@ -83,10 +83,13 @@ Her senaryoda en az beş sahne, ana görevler, bir yan görev ve iki sonuç vard
 
 ### Uzun senaryoların dil incelemesi
 
-Aşağıdaki öykülerde Türkçe, İngilizce, Almanca, Fransızca, İtalyanca, İspanyolca ve Arapça metinler sahne sahne karşılaştırıldı. Her öykünün üç ana görevi, yan görevin sonucu ve iki finali birlikte ele alındı. Kalan 143 öykünün uzun sürümleri ve dil incelemeleri henüz tamamlanmadı. Bağımsız ana dil editörü onayı alınmadı.
+Aşağıdaki öykülerde Türkçe, İngilizce, Almanca, Fransızca, İtalyanca, İspanyolca ve Arapça metinler sahne sahne karşılaştırıldı. Her öykünün üç ana görevi, yan görevin sonucu ve iki finali birlikte ele alındı. Kalan 140 öykünün uzun sürümleri ve dil incelemeleri henüz tamamlanmadı. Bağımsız ana dil editörü onayı alınmadı.
 
 | Öykü | İncelemede izlenen ayrıntı |
 | --- | --- |
+| [Kayalıkların şarkısı](https://questatlas.pages.dev/tr/stories/singing-chalk/) | Gelgit ile tren saatleri, iki mikrofon ve kaşıkla iletilen işaret |
+| [İki yaka](https://questatlas.pages.dev/tr/stories/harvest-banks/) | Üç sabah için iş bölümü, yirmi dört çuval tohumluk ve otuz sepet armudun iki plandaki dağılımı |
+| [Pazar tabakları](https://questatlas.pages.dev/tr/stories/sunday-plates/) | On ikinci dersin saati, tabağın arkasındaki çizgiler ve kaşığın sırda bıraktığı iz |
 | [Yüzen bahçe](https://questatlas.pages.dev/tr/stories/orchard-sea/) | Akıntı, çıkrık ve elmanın yerel adındaki ilk harf |
 | [Ekmeğin yolu](https://questatlas.pages.dev/tr/stories/bread-route/) | İki teslim planında elli dakikalık yol ve her yükleme ile boşaltma için beşer dakika |
 | [Dikiş payı](https://questatlas.pages.dev/tr/stories/hemline/) | Manşetin iki yüzündeki el yazıları, makbuz ve süpürgedeki harfler |

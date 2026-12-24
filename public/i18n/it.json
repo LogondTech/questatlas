@@ -6428,52 +6428,57 @@
   },
   {
     "id": "singing-chalk",
-    "title": "Le scogliere cantanti",
+    "title": "Le scogliere che cantano",
     "category": "exploration",
     "genres": [],
     "genre": "Esplorazione",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Un tecnico del suono registra ogni mattina un accordo che esiste solo per tre minuti.",
-    "cast": "Registratore sul campo",
+    "summary": "Ogni mattina sulla spiaggia risuona un accordo. Dura tre minuti. Domani la ferrovia chiude e ti resta una sola occasione per registrarlo.",
+    "cast": "Ti occupi di registrazioni sul campo. Ti accompagna un cavatore in pensione.",
     "scenes": [
-      "Vieni sulla costa gessosa per registrare gli uccelli nidificanti. Subito dopo l'alba una nota bassa riempie la spiaggia. I gabbiani smettono di chiamare. Una seconda nota si unisce a lei da qualche parte dietro la tua tenda.",
-      "Una tazza di metallo è appesa al palo della tenda. Quando le due note si incontrano, la maniglia batte contro il palo con ritmo costante. Una mezza dozzina di gradini lungo la spiaggia la maniglia tace. Ancora pochi passi e si ricomincia, abbastanza forte da rovinare la registrazione.",
-      "Spostando i microfoni verso l'interno si rivela una linea di piccoli buchi nel tappeto erboso. L'aria sale da loro ogni volta che si infrange un'onda. Un cavatore in pensione ricorda un tunnel che corre sotto il promontorio.",
-      "Il cavatore disegna con un bastone nella sabbia gli antichi lavori. Un ramo conduce verso il mare. Un altro si ferma sotto un paio di linee parallele vicino al bordo della scogliera. L'onda successiva spazza via il primo ramo prima che il disegno possa essere fotografato.",
-      "La mattina seguente la marea arriva più tardi, ma l'accordo inizia allo stesso minuto. Dall'altra parte della baia il primo treno entra in una trincea. Puoi registrare un'altra alba prima della chiusura della ferrovia."
+      "Sei qui per registrare i richiami degli uccelli che nidificano sulle scogliere di gesso. Poco dopo l’alba una nota bassa riempie la cala. I gabbiani tacciono. Una seconda nota sale da dietro la tenda.",
+      "In cuffia sembra che qualcuno stia piantando un chiodo nel muro. Dove le note si sovrappongono, il manico della tua tazza smaltata batte contro il palo della tenda. Leghi la tazza a uno spago e cammini lungo la spiaggia. Sei passi e tace. Altri quattro e senti un formicolio al polso. Lasci un sasso accanto a ciascuna delle due impronte.",
+      "Un uomo ti osserva dalla riva. «Ne metta uno anche vicino al mio stivale sinistro». Lavorava alla cava, lassù. Da anni non ci sente più dall’orecchio sinistro. Stamattina la prima vibrazione gli è arrivata dalla suola di quello stivale.",
+      "Salite insieme per il sentiero. Tra i ciuffi d’erba si aprono piccoli fori. L’uomo prende una cartina dalla borsa del tabacco. Quando un’onda si infrange ai piedi della parete, la cartina si solleva. Al ritirarsi dell’acqua aderisce all’orlo del foro. Controlli che il tuo orologio segni la stessa ora del registratore sulla spiaggia.",
+      "Giù sulla sabbia disegna le vecchie gallerie. Una scende verso il mare. L’altra passa sotto due linee parallele. Qui la mano si ferma. «A mezzogiorno ci calavano il cesto con una corda. Quando la mamma dimenticava il cucchiaio battevo sul tubo». Un’onda cancella la prima galleria.",
+      "La mattina dopo, all’ora in cui ieri avevi i piedi a mollo, davanti a te c’è ancora una larga striscia di sabbia asciutta. Il primo colpo nella registrazione arriva puntuale al minuto. Le sei e dodici. Dall’altra parte della baia l’ultimo vagone del merci sparisce nella trincea tra due speroni bianchi.",
+      "Dove sua madre calava il cesto c’è un picchetto giallo che delimita le fondamenta del nuovo albergo. Domattina passerà l’ultimo treno. Nel pomeriggio arriveranno i tecnici per i rilievi. L’uomo lega un’altra cartina al picchetto. «Le faccio sentire una cosa». Intanto nella sua tasca distingui il tintinnio di un cucchiaio tra le chiavi.",
+      "Lasci il primo microfono sulla spiaggia. Il cavo del secondo arriva fino al muro di pietra della vecchia stazione oppure all’ultimo foro nel prato. All’alba dovrai scegliere."
     ],
-    "mechanic": "Segna la posizione di ciascun suono.",
+    "mechanic": "Sincronizza gli orologi dei due registratori. Lasciane uno sulla spiaggia.",
     "tasks": [
-      "Separa il ritmo delle onde dall'orario dei treni."
+      "Segna dove la tazza si ferma e dove torna a vibrare.",
+      "Osserva come si muove la cartina al passaggio di ogni onda.",
+      "Decidi dove sistemare il secondo microfono l’ultima mattina."
     ],
-    "dialogue": "Dove lascerai il registratore?",
+    "dialogue": "Quale suono confronterai con la registrazione della spiaggia?",
     "choices": [
       {
-        "action": "Accanto alla ferrovia",
-        "ending": "Le ruote eccitano un tubo di ferro interrato. In spiaggia le grotte trasformano la sua vibrazione in un accordo. Nell'ultimo viaggio l'autista rallenta e tutta la scogliera scivola dolcemente giù di un'ottava."
+        "action": "Le vibrazioni del muro della stazione",
+        "ending": "Le ruote rallentano e il suono del tubo si fa più grave. All’imbocco della galleria risuona ancora la nota di prima. Per un attimo le senti insieme. Dopo l’ultimo vagone tre colpi sordi attraversano il muro. Sulla traccia della spiaggia li ritrovi dentro un ronzio basso. Il cavatore allontana dal tubo murato il cucchiaio che porta attaccato alle chiavi. «Io davo tre colpi. Due di risposta e sapevo che mi aveva sentito». Gli passi un auricolare. Riascoltate l’ultimo treno. Ti chiede di conservare per intero il lungo silenzio dopo i tre colpi."
       },
       {
-        "action": "Sopra i buchi",
-        "ending": "La registrazione cattura l'inversione dell'aria al passaggio del treno. Il cavatore riconosce i pozzi respiratori di una galleria perduta. Il comune lo mappa prima di consentire a chiunque di costruire sul promontorio."
+        "action": "L’aria che passa nei fori",
+        "ending": "Quando il treno entra nella trincea si leva un lungo lamento. Tra un’onda e l’altra la cartina viene risucchiata. Anche dai tre fori successivi l’aria entra di colpo. Con una manciata di sabbia il cavatore traccia una linea attraverso il sentiero. Il picchetto è proprio in mezzo. Una settimana dopo i sondaggi confermano la presenza di una cavità e le fondamenta vengono spostate. Accanto al foro dove aspettava il pranzo mettono una panchina. La mattina, quando non tira vento, da lì si sente il mare sotto i piedi."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Isolare la vibrazione sepolta",
-      "action": "La marea cambia ma l'accordo mantiene lo stesso tempo. Quale disco può testare un'altra fonte di vibrazione?",
+      "goal": "Scopri che cosa fa vibrare la scogliera",
+      "action": "L’alta marea ritarda, il primo colpo arriva sempre allo stesso minuto. Quali documenti chiedi di vedere?",
       "investigation": {
-        "clue": "All'alba i gabbiani si posano sulla cengia di gesso. Poco prima che il suono raggiunga la spiaggia, ogni uccello alza prima una zampa e poi l'altra.",
+        "clue": "Poco prima che il suono raggiunga la spiaggia, i gabbiani sulla sporgenza bianca cambiano zampa uno dopo l’altro.",
         "options": [
-          "Un calendario di sole alte maree",
-          "L'orario ferroviario"
+          "Solo le tavole di marea",
+          "I registri di transito dei treni"
         ],
         "answer": 1
       },
-      "discovery": "Un treno merci mattutino passa il taglio nel momento esatto in cui inizia l'accordo. Un secondo microfono sulla scogliera rileva le ruote prima che il microfono sulla spiaggia senta la nota.",
+      "discovery": "Il capostazione apre due fogli. Il treno passeggeri passa alle sette. Entrambe le mattine i vagoni carichi di pietra sono entrati nella trincea alle 6.12. Il sasso accanto allo stivale è sulla linea che unisce i binari al tubo.",
       "consequences": [
-        "L'autista si impegna a segnare la posizione del motore quando inizia il suono. Sotto quel punto trovi l'estremità del tubo di ferro.",
-        "Le due registrazioni rivelano un breve ritardo tra le ruote e il flusso d'aria. Segna il passaggio nascosto su una mappa della scogliera."
+        "Il macchinista indica sul disegno dove ha sentito il primo scossone. Lì il cavatore trova l’altro capo del tubo. Dai tre colpi con il cucchiaio. Dall’alto te ne restituisce due.",
+        "Con gli orari di transito sulla mappa, la topografa individua sotto il picchetto una diramazione che curva verso la costa. È lì che ritrovano la carrucola arrugginita del cesto."
       ]
     }
   },
@@ -6485,46 +6490,52 @@
     "genre": "Strategia",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Un villaggio agricolo ha abbastanza legname per riparare una chiusa prima che la neve si sciolga.",
-    "cast": "Steward dell'acqua",
+    "summary": "Fra quattro giorni comincia il disgelo. Il legname basta per una sola paratoia. Salverai le sementi o la strada del mercato?",
+    "cast": "Sei responsabile delle paratoie. Ti aiutano il carpentiere, la barcaiola Suna e il custode del granaio.",
     "scenes": [
-      "La porta orientale protegge il grano da semina per il prossimo anno. La porta occidentale protegge l'unica strada per il mercato. Dodici famiglie vivono della vendita della frutta di quest’anno. Ogni famiglia ha bisogno del seme.",
-      "Alla porta occidentale due carri aspettano fianco a fianco. Uno trasporta pere imballate nella paglia, l'altro ceste vuote per il viaggio di ritorno. Sul primo carro aleggia già l'odore della frutta in fermentazione. L'autista ha cominciato a portare a casa le pere più tenere per i bambini.",
-      "Il tuo falegname stima tre giorni per entrambe le riparazioni. Il disgelo inizia tra quattro. Il proprietario di una barca offre la sua flotta in cambio di una quota permanente dei pedaggi del mercato.",
-      "Il proprietario della barca lega un cesto di frutta tra due panche per mostrare quanto poco si muove sull'acqua. Poi tira fuori un quaderno ereditato da sua madre. L'ultimo accordo sul pedaggio porta ancora i sigilli di tre consiglieri sepolti da tempo.",
-      "Il monastero ha un solaio asciutto abbastanza grande per metà del seme. Il suo custode può accettare il grano stanotte se i contadini lo trasportano da soli. Quegli stessi agricoltori sono la tua squadra di riparazione."
+      "La paratoia a est protegge il grano da seminare l’anno prossimo. Quella a ovest difende l’unica strada per il mercato. Dodici famiglie vivono del ricavato della frutta di quest’anno. Le sementi servono a tutti.",
+      "Alla paratoia ovest il carrettiere apre una pera e te ne porge metà. Il picciolo è ancora verde. Intorno ai semi c’è un alone color miele. «L’avresti mai detto che questa non ci arriva al mercato?» Ai suoi piedi ci sono trenta ceste di pere come quella.",
+      "Il carpentiere ha segnato due angoli sulla prima tavola. Il telaio a est pende da anni. Una volta tagliata per una paratoia, la tavola sarà inutilizzabile per l’altra. Dei tuoi otto braccianti gliene occorrono sei all’alba per tre mattine di fila. Alla quarta l’acqua del disgelo scenderà a valle.",
+      "Conti ventiquattro sacchi nel granaio a est. Nel sottotetto del monastero ce ne stanno dodici. Per scendere a mani vuote e risalire con un sacco ci vuole un’ora. A mezzogiorno il custode smonta la carrucola prima che il vento scaraventi i carichi contro il muro. Tre viaggi a testa ogni mattina.",
+      "Per aiutarti a fare i conti i bambini mettono in fila otto noci sul tavolo. Ne spingi sei verso il carpentiere. Con le due rimaste porti su sei sacchi la prima mattina e altri sei la seconda. Stai pensando a come impiegare quei due braccianti la terza mattina quando entra Suna.",
+      "Sulla barca lega una cesta fra due panche. L’acqua si muove, le pere quasi per niente. Le sue due barche, con due viaggi ciascuna, trasportano in tutto venti ceste. Per caricarle ci vogliono due persone. In cambio Suna vuole una quota del pedaggio sulla strada, per sempre.",
+      "L’ultimo accordo sul suo quaderno porta tre sigilli. I tre consiglieri sono morti da anni. Suna gratta con l’unghia la firma di sua madre. «Quell’inverno i rematori tornarono a mani vuote. Della nostra parte avremmo dovuto riparlare in primavera».",
+      "Pensi alle pere che marciranno prima della vendita. Le offri una cesta per carico, da consegnare prima di mollare gli ormeggi. «Le scelgo io tutte e quattro». Ne indica una in fondo alla pila. Si fa prestare il coltello dal carrettiere e taglia un’altra pera. Questa è bianca fino al torsolo.",
+      "Il carpentiere aspetta con la sega sul ginocchio. Rigiri una noce nel palmo. L’ultima mattina quei due possono assicurare il carico al molo oppure trattare il prezzo delle sementi al casello prima che il mercante entri in paese."
     ],
-    "mechanic": "Assegnare i lavoratori allo stoccaggio e alle riparazioni di giorno.",
+    "mechanic": "Distribuisci il lavoro di otto persone su tre mattine. Al carpentiere ne servono sei ogni giorno.",
     "tasks": [
-      "Calcola quali obblighi sopravvivono ad un raccolto scarso."
+      "Conta i viaggi necessari per portare su dodici sacchi.",
+      "Calcola quante ceste restano ai coltivatori dopo quattro carichi.",
+      "Assegna il lavoro dell’ultima mattina prima del taglio."
     ],
-    "dialogue": "Dove andrà a finire il legname?",
+    "dialogue": "Quale segno deve seguire il carpentiere?",
     "choices": [
       {
-        "action": "Proteggi il seme",
-        "ending": "La strada occidentale è allagata. Noleggiate le barche per una stagione offrendo frutta al posto del pedaggio. Un terzo delle mele marcisce sul molo, ma ogni famiglia pianta un intero campo in primavera."
+        "action": "Ripara la paratoia a est",
+        "ending": "Quando la piena scalza le pietre della strada, al molo hanno già stretto gli ultimi nodi. Salpano venti ceste, quattro per i rematori e sedici per i coltivatori. Con le dieci rimaste sul molo fate lo sciroppo. I bambini raschiano la pentola mentre il carrettiere conta l’incasso. Per l’affitto non basta. In primavera tutti e ventiquattro i sacchi sono asciutti. Suna chiude i conti dell’ultima traversata davanti al paese."
       },
       {
-        "action": "Proteggi la strada",
-        "ending": "Gli agricoltori spostano metà del seme durante la notte. La strada resta aperta e la frutta si vende bene. L’anno successivo il villaggio acquista le sementi dai vicini e lascia incolti i campi più poveri."
+        "action": "Ripara la paratoia a ovest",
+        "ending": "Tutte e trenta le ceste arrivano al mercato. Quando l’acqua defluisce dal granaio spuntano germogli verdi dalla tela. Dodici sacchi persi. I due al casello ne hanno contrattati altri otto in cambio di parte dell’incasso. In primavera seminate venti sacchi. Il campo sassoso che ne richiederebbe altri quattro resta a riposo. Per una volta il carrettiere può pagare l’affitto in anticipo. Il campo vuoto è il suo."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Conservare una riserva asciutta per la primavera",
-      "action": "Quale luogo può immagazzinare i semi sopra l'acqua senza utilizzare legname da riparazione?",
+      "goal": "Assicurati che i prestiti di grano siano equi",
+      "action": "Come verifichi se uno staio contiene la stessa quantità nei due paesi?",
       "investigation": {
-        "clue": "I carpentieri hanno posato il legname vicino all'acqua. Dall'altra parte della valle una lampada arde in un'alta finestra dove una carrucola di legno è ancora sospesa sopra la porta del monastero.",
+        "clue": "Sul davanzale accanto alla carrucola il custode ha messo una misura di rame. Sul manico ci sono due sigilli. I mercanti cambiano misure ogni anno.",
         "options": [
-          "Il soppalco del monastero",
-          "La parte più bassa della strada occidentale"
+          "Confronta con la misura comune del monastero",
+          "Adotta la misura del primo mercante"
         ],
         "answer": 0
       },
-      "discovery": "Un vecchio misurino nel soppalco porta i nomi di due paesi. Il custode si offre di registrare i sacchi separatamente in modo che i semi presi in prestito possano essere restituiti dopo il raccolto.",
+      "discovery": "Le dodici staia segnate dal mercante riempiono solo dieci volte la misura del monastero. Il custode apre un registro per paese, con la stessa unità per entrambi.",
       "consequences": [
-        "Gli equipaggi delle barche riportano la vecchia misura con il primo seme secco. Per la prima volta un villaggio tagliato fuori dall'acqua può prestare grano al suo vicino.",
-        "Quando la strada si apre il custode restituisce i sacchi nell'ordine in cui sono arrivati. La fattoria più povera ottiene il seme prima che i mercanti inizino a scaricare."
+        "Suna riporta la misura di rame. Per la prima volta prestate due staia al paese vicino. Sono i vicini stessi a segnare il debito su entrambi i registri.",
+        "Alla vista dei registri il mercante aggiunge il grano mancante agli otto sacchi. La figlia del carrettiere ne semina una manciata lungo il confine. Porta il primo covone al padre."
       ]
     }
   },
@@ -6536,46 +6547,53 @@
     "genre": "Narrativa",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Una donna vende ogni domenica un piatto del suo servizio nuziale finché uno sconosciuto non le restituisce l'intero servizio.",
-    "cast": "Commerciante di mercato",
+    "summary": "Ogni domenica tua madre vende un piatto del servizio di nozze. La dodicesima domenica uno sconosciuto li riporta tutti e dodici.",
+    "cast": "Dividi un banco al mercato con tua madre. Passano a trovarvi un cuoco e un’insegnante di ballo.",
     "scenes": [
-      "Tua madre ha usato i soldi per lezioni di ballo. Dopo ogni vendita contava le monete in un fazzoletto e si esercitava in un nuovo passo tra le bancarelle del mercato. Non indossava mai l'anello nuziale in classe.",
-      "Nel cammino verso casa si mantenne sulla stretta striscia di pavimentazione liscia fuori dai negozi chiusi. Un riflesso in una finestra buia le diede un compagno per pochi passi. Quando il marciapiede finiva, prendeva il braccio e chiedeva di essere condotta sull'acciottolato.",
-      "La dodicesima domenica un uomo scarica una scatola di piatti blu familiari. Li ha comprati per un ristorante fallito prima dell'apertura. Vorrebbe indietro i suoi soldi. Tua madre li ha già spesi.",
-      "L'uomo ha portato anche il menu. Un tipografo gli diede un centinaio di copie a credito. Sopra c'è un solo piatto, lenticchie cotte lentamente con cipolla, seguito da uno spazio bianco dove avrebbe voluto scrivere ogni mattina il nome di un dolce diverso.",
-      "Quella sera la sua insegnante di danza ti chiede se conosci qualcuno che possa provvedere alla cena per dodici persone. L'uomo è ancora seduto sulla scatola vuota e lucida un piatto con la manica."
+      "Avete tirato fuori i piatti blu dalla credenza dopo il funerale di tuo padre. I vicini erano venuti a distribuire l’halva. Tra due piatti tua madre ha trovato un ritaglio di giornale ingiallito. La settimana della tua nascita, sopra un cinema, avevano aperto una scuola di ballo. Aveva cerchiato l’annuncio quattro volte con la matita blu.",
+      "La domenica dopo ha messo un piatto in fondo al banco. Verso sera un ragazzino è passato a chiedere il prezzo. La settimana successiva è tornato alla stessa ora. La terza volta non è servita la carta da pacchi. Aveva un panno morbido sotto il braccio.",
+      "Con quei soldi tua madre si pagava le lezioni di ballo. Dopo ogni vendita contava le monete in un fazzoletto e provava un passo nuovo tra i banchi. A lezione non portava mai la fede.",
+      "Una volta le hai corso dietro con l’anello, pensando che l’avesse dimenticato. «Dammi un po’ la mano». Ti ha infilato la fede al dito e ti ha fatto fare un giro. La saldatura in rilievo ti ha graffiato il palmo. Da allora la domenica la fede la tenevi tu.",
+      "Al ritorno seguiva la striscia di lastre lisce davanti ai negozi chiusi. Per qualche passo le faceva da cavaliere il suo riflesso in una vetrina buia. Dove cominciava l’acciottolato ti prendeva sottobraccio e ti chiedeva di guidarla.",
+      "La dodicesima domenica il ragazzino paga al mattino e ritira l’ultimo piatto dopo la lezione di mezzogiorno. Mentre chiudete il banco, un uomo svolge lo stesso panno e vi mette davanti dodici piatti. È lo zio del ragazzo. Ha dovuto lasciare il locale prima ancora di accendere i fornelli. Rivuole i soldi. Tua madre ha già pagato l’ultima lezione.",
+      "Ha portato anche il menù. Il tipografo gliene ha stampati cento a credito. Una sola pietanza, lenticchie cotte a fuoco lento con le cipolle. Sotto ha lasciato uno spazio per scriverci ogni mattina un dolce diverso.",
+      "Tua madre ci scrive «Torta all’arancia». «Ce la grattugia la scorza, vero?» Per la prima volta lui alza la testa. «Con la grattugia fine. Se si arriva al bianco diventa amara». Prende la matita e accanto alla torta disegna un’arancia.",
+      "La sera l’insegnante di ballo ti chiede se conosci qualcuno che possa preparare la cena per dodici. L’uomo è ancora seduto sulla cassa vuota a lucidare un piatto con la manica.",
+      "Tua madre si liscia la gonna. «Se stiamo in cucina, chi balla con me? Stasera è la prima volta che ballo in pubblico». In tasca ritrovi al tatto la saldatura della fede. I soldi raccolti dall’insegnante bastano per pagare il tipografo o per un’altra ora di musica. Il posto al mercato l’hai pagato stamattina."
     ],
-    "mechanic": "Scopri cosa sperava di cucinare l'acquirente.",
+    "mechanic": "Scopri a quali condizioni si accorderebbero tua madre e il cuoco.",
     "tasks": [
-      "Offri un accordo che tua madre può permettersi."
+      "Collega l’annuncio sul giornale alle vendite della domenica.",
+      "Chiedi al cuoco cosa può preparare per dodici con ciò che ha.",
+      "Decidi chi riceverà i soldi e chi resterà al banco."
     ],
-    "dialogue": "Cosa metterete in tavola?",
+    "dialogue": "Che farai quando tua madre scenderà in pista?",
     "choices": [
       {
-        "action": "Organizza una cena",
-        "ending": "L'uomo cucina le lenticchie con le cipolle bruciate. Tua madre gli insegna a girare lentamente mentre i piatti sono in ammollo. Gestiscono un club per la cena domenicale da nove anni e non sono mai d'accordo su chi sia stata l'idea."
+        "action": "Apparecchia per dodici",
+        "ending": "Ti allacci il grembiule e affetti le cipolle. Con un mestolo d’acqua il cuoco stacca dal fondo della pentola i pezzetti dolci e caramellati. I dodici piatti vanno ai ballerini. Voi due vi dividete quello che resta in pentola. Il tipografo viene pagato. Mentre i piatti sono a mollo tua madre insegna al cuoco un giro lento. Nove anni dopo apparecchiate ancora lì ogni domenica. Tu tieni i conti. Sotto l’arancia del primo menù tua madre ha scritto «I piatti li lavano zio e nipote»."
       },
       {
-        "action": "Offrigli il box",
-        "ending": "Vende undici piatti e ne tiene uno per la sua cucina. Tua madre dà la sua prima rappresentazione pubblica nella piazza del mercato. Successivamente le serve una fetta di torta all'arancia sull'ultimo piatto blu."
+        "action": "Presta il banco al cuoco",
+        "ending": "Paghi i musicisti per un’altra ora. Il cuoco scrive i prezzi sul retro dei menù e vende undici piatti. Salda il conto in tipografia e avvolge l’ultimo piatto nel panno. In piazza tua madre ti tende la mano. Stavolta è lei a guidarti nel giro. Finita la musica il cuoco torna dal forno con due fette sottili di torta all’arancia sul piatto blu. Tua madre assaggia un pezzetto di scorza con la punta della lingua. «Si è fermato un attimo prima del bianco»."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Identifica il piatto che tua madre ha tenuto per ultimo",
-      "action": "Come trovare il piatto che usava ogni mattina tra undici abbinati?",
+      "goal": "Trova il piatto della colazione",
+      "action": "Quale dei dodici piatti con lo stesso disegno usava ogni mattina?",
       "investigation": {
-        "clue": "Tua madre mescolava il tè esattamente per otto battute. Anche adesso, mentre aspetta che lo sconosciuto finisca di disfare le valigie, le sue dita tracciano un piccolo cerchio nell'aria.",
+        "clue": "Tua madre contava fino a otto girando il tè, poi posava il cucchiaino a destra della tazza. Mentre il cuoco impila i piatti, la sua mano ripete quel gesto.",
         "options": [
-          "Contare nuovamente i piatti nella scatola",
-          "Cerca un anello usurato sotto lo smalto"
+          "Conta di nuovo i piatti",
+          "Cerca un segno di usura nello smalto"
         ],
         "answer": 1
       },
-      "discovery": "Una sottile mezzaluna segna il punto in cui ha appoggiato il cucchiaino. L'uomo ricorda di aver comprato quel piatto il giorno in cui lei ha ballato per la prima volta accanto al suo banco.",
+      "discovery": "La punta del cucchiaino ha scavato una sottile mezzaluna nello smalto blu. Sotto il piatto trovi dodici tratti a matita. Tua madre ne aggiungeva uno dopo ogni lezione.",
       "consequences": [
-        "Le serve le lenticchie sul piatto consunto. A fine serata usa il cucchiaio per insegnargli il ritmo del suo ballo preferito.",
-        "Il piatto unico della sua cucina ha una piccola mezzaluna sul bordo. Ogni domenica tua madre porta un cucchiaio e qualcosa di caldo da metterci sopra."
+        "Le dai il piatto con la mezzaluna. A fine cena batte otto colpi sul segno con il cucchiaino. Il cuoco è già in piedi prima del nono.",
+        "È quello che il cuoco ha tenuto. La domenica dopo tua madre arriva con un cucchiaino in tasca. Fanno girare il piatto per decidere a chi tocca la prima fetta. La mezzaluna indica te."
       ]
     }
   },

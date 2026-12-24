@@ -6434,46 +6434,51 @@
     "genre": "Entdeckungen",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Ein Tontechniker nimmt jeden Morgen einen Akkord auf, der nur drei Minuten lang existiert.",
-    "cast": "Field-Recorder",
+    "summary": "Drei Minuten lang klingt jeden Morgen ein Akkord über dem Strand. Morgen wird die Bahnstrecke stillgelegt. Dir bleibt eine letzte Aufnahme.",
+    "cast": "Du bist für Tonaufnahmen an der Küste. Ein ehemaliger Arbeiter aus dem Steinbruch begleitet dich.",
     "scenes": [
-      "Sie kommen an die Kreideküste, um nistende Vögel zu registrieren. Kurz nach Sonnenaufgang erfüllt ein leiser Ton den Strand. Die Möwen hören auf zu rufen. Eine zweite Note kommt von irgendwo hinter Ihrem Zelt dazu.",
-      "An der Zeltstange hängt ein Metallbecher. Wenn die beiden Noten aufeinander treffen, schlägt der Griff gleichmäßig gegen die Stange. Ein halbes Dutzend Schritte den Strand hinauf wird es still. Noch ein paar Schritte und es beginnt von neuem, laut genug, um die Aufnahme zu zerstören.",
-      "Wenn man die Mikrofone landeinwärts bewegt, kommt eine Reihe kleiner Löcher im Rasen zum Vorschein. Immer wenn eine Welle bricht, steigt Luft aus ihnen auf. Ein pensionierter Steinbrucharbeiter erinnert sich an einen Tunnel, der unter der Landzunge verläuft.",
-      "Der Steinbrucharbeiter skizziert die alten Anlagen mit einem Stock im Sand. Ein Abzweig führt Richtung Meer. Ein weiterer hält unterhalb zweier paralleler Linien am Rand der Klippe. Die nächste Welle wäscht den ersten Ast weg, bevor die Zeichnung fotografiert werden kann.",
-      "Am nächsten Morgen kommt die Flut später, doch der Akkord beginnt in derselben Minute. Auf der anderen Seite der Bucht fährt der erste Zug in eine Einschnitte ein. Sie können noch einen Sonnenaufgang aufnehmen, bevor die Bahn schließt."
+      "Du willst an den Kreidefelsen die Rufe der brütenden Vögel aufnehmen. Kurz nach Sonnenaufgang zieht ein tiefer Ton über den Strand. Die Möwen verstummen. Hinter deinem Zelt setzt ein zweiter Ton ein.",
+      "Im Kopfhörer klingt es, als schlüge jemand einen Nagel in die Wand. Wo sich die Töne überlagern, klopft der Henkel deines Emaillebechers an die Zeltstange. Du hängst den Becher an eine Schnur und gehst los. Nach sechs Schritten ist Ruhe. Vier Schritte weiter kribbelt dein Handgelenk. Neben beide Fußspuren legst du je einen Stein.",
+      "Ein Mann hat dir dabei zugesehen. »Legen Sie noch einen neben meinen linken Stiefel.« Früher hat er oben im Steinbruch gearbeitet. Auf dem linken Ohr hört er seit Jahren nichts mehr. Heute früh hat er den Ton zuerst durch die Sohle dieses Stiefels gespürt.",
+      "Ihr geht den Pfad hinauf. In der Grasnarbe sind kleine Löcher. Der Mann holt ein Zigarettenblättchen aus seinem Tabaksbeutel. Jedes Mal, wenn eine Welle unten gegen den Fels schlägt, hebt sich das Papier. Läuft das Wasser ab, saugt es sich am Rand des Lochs fest. Du vergleichst deine Uhr mit der Zeit auf dem Aufnahmegerät am Strand.",
+      "Unten zeichnet er die alten Stollen in den Sand. Einer führt zum Meer hinunter. Der andere verläuft unter zwei parallelen Strichen. Hier hält er inne. »Mittags ließen sie an einem Seil den Essenskorb runter. Wenn Mutter den Löffel vergessen hatte, klopfte ich ans Rohr.« Eine Welle spült den ersten Stollen weg.",
+      "Am nächsten Morgen liegt der Sand noch weit hinaus trocken, wo dir gestern das Wasser über die Füße lief. Der erste Schlag auf der Aufnahme kommt zur selben Minute. Sechs Uhr zwölf. Drüben an der Bucht verschwindet der letzte Güterwagen im Einschnitt zwischen zwei weißen Felsen.",
+      "Wo seine Mutter den Korb hinabließ, markiert ein gelber Pflock den Rand des künftigen Hotelfundaments. Morgen früh fährt der letzte Zug. Nachmittags kommt der Vermessungstrupp. Der Mann bindet ein zweites Blättchen an den Pflock. »Ich will Ihnen was vorspielen.« Zwischen den Schlüsseln in seiner Tasche hörst du einen Löffel klirren.",
+      "Das Mikrofon am Strand lässt du stehen. Das Kabel für das zweite reicht bis zur Steinmauer des alten Bahnhofs oder bis zum letzten Loch im Gras. Bei Tagesanbruch musst du dich entscheiden."
     ],
-    "mechanic": "Markieren Sie die Position jedes Tons.",
+    "mechanic": "Stell die Uhren beider Aufnahmegeräte gleich. Eins bleibt am Strand.",
     "tasks": [
-      "Trennen Sie den Rhythmus der Wellen vom Zugfahrplan."
+      "Markiere, wo der Becher verstummt und wo er wieder vibriert.",
+      "Beobachte das Papier, wenn die Wellen kommen und gehen.",
+      "Wähle für den letzten Morgen den zweiten Aufnahmeort."
     ],
-    "dialogue": "Wo lassen Sie den Rekorder?",
+    "dialogue": "Was willst du mit der Aufnahme vom Strand vergleichen?",
     "choices": [
       {
-        "action": "Neben der Eisenbahn",
-        "ending": "Die Räder treiben ein vergrabenes Eisenrohr an. Am Strand verwandeln die Höhlen ihre Vibration in einen Akkord. Auf der letzten Fahrt wird der Fahrer langsamer und die ganze Klippe rutscht sanft eine Oktave nach unten."
+        "action": "Die Schwingungen der Bahnhofsmauer",
+        "ending": "Mit jedem langsameren Radschlag sinkt der Ton im Rohr. Am Stollenmund klingt der alte Ton noch nach. Kurz hörst du beide. Dem letzten Wagen folgen drei dumpfe Schläge. Auf der Strandaufnahme stecken sie in einem tiefen Brummen. Der Mann nimmt den Löffel an seinem Schlüsselbund vom einbetonierten Eisenrohr. »Dreimal hab ich geklopft. Kam zweimal was zurück, hatte sie mich gehört.« Du reichst ihm einen Ohrhörer. Ihr hört den letzten Zug noch einmal. Die lange Stille nach den Schlägen sollst du bitte ganz drauflassen."
       },
       {
-        "action": "Über den Löchern",
-        "ending": "Die Aufnahme erfasst die Luftumkehr, während der Zug vorbeifährt. Der Steinbrucharbeiter erkennt die Atemschächte eines verlorenen Stollens. Der Rat kartiert es, bevor es irgendjemandem gestattet wird, auf der Landzunge zu bauen."
+        "action": "Den Luftzug in den Löchern",
+        "ending": "Als der Zug in den Einschnitt fährt, setzt ein langes Heulen ein. Zwischen zwei Wellen zieht es das Papier ins Loch. An den nächsten drei Löchern ebenso. Mit einer Handvoll Sand zieht der Mann eine Linie quer über den Weg. Der Pflock steht genau darauf. Eine Woche später ist der Hohlraum vermessen. Das Fundament wird versetzt. An dem Loch, wo er früher aufs Essen wartete, steht heute eine Bank. An windstillen Morgen hörst du dort unten das Meer."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Isolieren Sie die verborgene Vibration",
-      "action": "Die Gezeiten ändern sich, aber der Akkord behält die gleiche Zeit. Welche Schallplatte kann eine andere Vibrationsquelle testen?",
+      "goal": "Finde heraus, was den Fels in Schwingung versetzt",
+      "action": "Das Hochwasser kommt später, der erste Schlag immer zur selben Minute. Welche Unterlagen lässt du dir zeigen?",
       "investigation": {
-        "clue": "Im Morgengrauen lassen sich die Möwen auf dem Kreidefelsen nieder. Kurz bevor das Geräusch den Strand erreicht, hebt jeder Vogel einen Fuß und dann den anderen.",
+        "clue": "Kurz bevor der Ton den Strand erreicht, verlagern die Möwen auf dem Kreidevorsprung eine nach der anderen das Gewicht von einem Fuß auf den anderen.",
         "options": [
-          "Ein Kalender mit Flut allein",
-          "Der Bahnfahrplan"
+          "Nur die Gezeitentafeln",
+          "Die Aufzeichnungen zum Zugverkehr"
         ],
         "answer": 1
       },
-      "discovery": "Ein morgendlicher Güterzug passiert den Schnitt genau in dem Moment, in dem der Akkord beginnt. Ein zweites Mikrofon an der Klippe nimmt die Räder auf, bevor das Strandmikrofon den Ton hört.",
+      "discovery": "Der Fahrdienstleiter breitet zwei Bögen aus. Der Personenzug fährt um sieben. Die Steinwagen erreichten den Einschnitt an beiden Tagen um 6.12 Uhr. Der Stein am Stiefel liegt genau auf der Linie zwischen Gleis und Rohr.",
       "consequences": [
-        "Der Fahrer verpflichtet sich, die Position des Motors zu markieren, wenn das Geräusch beginnt. Unter diesem Punkt finden Sie das Ende des Eisenrohrs.",
-        "Die beiden Aufnahmen zeigen eine kurze Verzögerung zwischen den Rädern und dem Luftstrom. Sie markieren den versteckten Durchgang auf einer Karte der Klippe."
+        "Der Lokführer zeichnet die Stelle ein, wo er den ersten Ruck spürte. Dort findet der Mann das andere Rohrende. Du klopfst dreimal mit dem Löffel. Von oben antwortet er zweimal.",
+        "Mit den Durchfahrtszeiten kann die Vermesserin einen zweiten Abzweig verfolgen, der unter dem Pflock zur Küste abbiegt. Dort findet sie die rostige Rolle, über die das Seil des Essenskorbs lief."
       ]
     }
   },
@@ -6485,46 +6490,52 @@
     "genre": "Strategie",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Ein Bauerndorf hat genug Holz, um ein Schleusentor zu reparieren, bevor der Schnee schmilzt.",
-    "cast": "Wasserverwalter",
+    "summary": "In vier Tagen setzt die Schneeschmelze ein. Das Holz reicht für ein einziges Wehrtor. Rettet ihr das Saatgut oder den Weg zum Markt?",
+    "cast": "Du hast die Aufsicht über die Wehre. Dir helfen der Zimmermann, die Fährfrau Suna und der Speichermeister.",
     "scenes": [
-      "Das Osttor schützt das Saatkorn für das nächste Jahr. Das Westtor schützt die einzige Straße zum Markt. Zwölf Familien leben vom diesjährigen Obstverkauf. Jeder Haushalt braucht das Saatgut.",
-      "Am Westtor warten zwei Karren nebeneinander. Einer trägt in Stroh verpackte Birnen, der andere leere Körbe für die Rückreise. Schon über dem ersten Wagen liegt der Geruch gärender Früchte. Der Fahrer hat begonnen, die weichsten Birnen für die Kinder nach Hause zu bringen.",
-      "Ihr Schreiner veranschlagt für jede Reparatur drei Tage. Das Tauwetter beginnt um vier Uhr. Ein Bootsbesitzer bietet seine Flotte gegen einen dauerhaften Anteil an den Marktgebühren an.",
-      "Der Bootsbesitzer bindet einen Obstkorb zwischen zwei Bänken fest, um zu zeigen, wie wenig er sich auf dem Wasser bewegt. Dann holt sie ein Notizbuch hervor, das sie von ihrer Mutter geerbt hat. Der letzte Mautvertrag darin trägt noch die Siegel von drei längst begrabenen Stadträten.",
-      "Das Kloster verfügt über einen Trockenboden, der groß genug für die Hälfte der Saat ist. Der Hüter kann heute Abend Getreide annehmen, wenn die Bauern es selbst tragen. Dieselben Bauern sind Ihr Reparaturteam."
+      "Hinter dem Ostwehr lagert die Saat für das nächste Jahr. Das Westwehr schützt den einzigen Weg zum Markt. Zwölf Familien leben vom Erlös der Obsternte. Saatgut braucht jedes Haus.",
+      "Am Westwehr schneidet der Fuhrmann eine Birne auf und reicht dir eine Hälfte. Der Stiel ist noch grün. Um die Kerne zieht sich ein honigfarbener Ring. »Hättest du der angesehen, dass sie es kaum bis zum Markt schafft?« Zu seinen Füßen stehen dreißig Körbe voller solcher Birnen.",
+      "Der Zimmermann hat zwei Winkel auf die erste Bohle gezeichnet. Der östliche Rahmen steht seit Jahren schief. Was er für das eine Tor zusägt, passt ins andere nicht mehr. Drei Morgen lang braucht er bei Sonnenaufgang sechs deiner acht Leute. Am vierten kommt das Schmelzwasser ins Tal.",
+      "Im östlichen Speicher zählst du vierundzwanzig Säcke. Auf den Klosterboden passen zwölf. Leer hinunter, mit einem Sack wieder hinauf, das dauert eine Stunde. Mittags nimmt der Speichermeister die Seilrolle ab, sonst schlägt der Wind die Säcke gegen die Wand. Drei Gänge pro Kopf und Vormittag.",
+      "Die Kinder legen dir zum Rechnen acht Walnüsse auf den Tisch. Du schiebst sechs zum Zimmermann. Die übrigen zwei schaffen am ersten Morgen sechs Säcke hinauf, am zweiten noch einmal sechs. Du überlegst gerade, wie du die beiden am dritten Morgen einsetzt, da kommt Suna herein.",
+      "In ihrem Kahn bindet sie einen Korb zwischen zwei Sitzbänken fest. Das Wasser schaukelt, die Birnen rühren sich kaum. Mit zwei Booten und je zwei Fahrten kann sie insgesamt zwanzig Körbe befördern. Zum Beladen braucht sie zwei Leute. Dafür will sie auf Dauer einen Anteil am Wegegeld.",
+      "Drei Siegel stehen unter dem letzten Vertrag in ihrem Buch. Alle drei Ratsherren sind seit Jahren tot. Suna kratzt mit dem Fingernagel an der Unterschrift ihrer Mutter. »In dem Winter gingen die Ruderer mit leeren Händen heim. Im Frühjahr wollten wir über unseren Anteil reden.«",
+      "Du denkst an die Birnen, die bis zum Verkauf faulen werden. Du bietest ihr von jeder Ladung einen Korb an, zahlbar vor dem Ablegen. »Alle vier suche ich aus.« Sie zeigt auf einen der untersten Körbe, leiht sich das Messer des Fuhrmanns und teilt eine zweite Birne. Innen ist sie schneeweiß.",
+      "Der Zimmermann wartet, die Säge auf dem Knie. Du rollst eine Walnuss in der Hand. Am letzten Morgen können die beiden am Kai die Ladung festzurren oder am Schlagbaum den Preis für Saatgut aushandeln, bevor der Händler ins Dorf kommt."
     ],
-    "mechanic": "Weisen Sie Arbeiter tageweise für Lagerung und Reparaturen zu.",
+    "mechanic": "Verteile acht Leute auf drei Vormittage. Sechs braucht der Zimmermann jeden Morgen.",
     "tasks": [
-      "Berechnen Sie, welche Verpflichtungen eine schlechte Ernte überstehen."
+      "Berechne die Zahl der Gänge für zwölf Säcke.",
+      "Wie viele Körbe bleiben den Obstbauern nach vier Fahrten?",
+      "Vergib die Arbeit am letzten Morgen vor dem ersten Sägeschnitt."
     ],
-    "dialogue": "Wohin soll das Holz gehen?",
+    "dialogue": "An welcher Linie soll der Zimmermann sägen?",
     "choices": [
       {
-        "action": "Schützen Sie das Saatgut",
-        "ending": "Die westliche Straße ist überschwemmt. Sie mieten die Boote für eine Saison, indem Sie Obst anstelle von Mautgebühren anbieten. Ein Drittel der Äpfel verderben am Kai, aber jede Familie bepflanzt im Frühling ein ganzes Feld."
+        "action": "Das Ostwehr instand setzen",
+        "ending": "Als die Flut das Pflaster aus dem Westweg reißt, sitzen die letzten Knoten. Zwanzig Körbe legen ab, vier für die Ruderer, sechzehn für die Bauern. Die zehn am Kai kocht ihr zu Birnendicksaft ein. Die Kinder kratzen den Topf aus. Der Fuhrmann zählt sein Geld. Für die Pacht reicht es nicht. Im Frühjahr sind alle vierundzwanzig Säcke trocken. Vor dem ganzen Dorf schließt Suna die Abrechnung für die letzte Fahrt ab."
       },
       {
-        "action": "Schützen Sie die Straße",
-        "ending": "Die Bauern bewegen die Hälfte des Saatguts über Nacht. Die Straße bleibt offen und die Früchte verkaufen sich gut. Im nächsten Jahr kauft das Dorf Saatgut von seinen Nachbarn und lässt die ärmsten Felder brach liegen."
+        "action": "Das Westwehr instand setzen",
+        "ending": "Alle dreißig Körbe erreichen den Markt. Als das Wasser aus dem Speicher abläuft, sprießen grüne Spitzen durch die Säcke. Zwölf sind verloren. Die beiden am Schlagbaum haben sich für einen Teil des Obstgeldes acht Säcke gesichert, noch ehe der Händler ins Dorf kam. Im Frühjahr sät ihr zwanzig Säcke aus. Der steinige Acker, für den ihr vier weitere bräuchtet, bleibt brach. Zum ersten Mal kann der Fuhrmann die Pacht im Voraus zahlen. Der leere Acker ist seiner."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Halten Sie einen trockenen Vorrat für den Frühling bereit",
-      "action": "An welchem Ort kann Saatgut über Wasser gelagert werden, ohne dass Reparaturholz verwendet werden muss?",
+      "goal": "Sorge für ein gerechtes Maß beim Saatgutverleih",
+      "action": "Wie lässt sich prüfen, ob ein Scheffel in beiden Dörfern gleich viel fasst?",
       "investigation": {
-        "clue": "Die Zimmerleute haben das Holz neben das Wasser gelegt. Auf der anderen Seite des Tals brennt eine Lampe in einem hohen Fenster, wo noch immer ein hölzerner Flaschenzug über dem Klostertor hängt.",
+        "clue": "Am Fenster neben der Seilrolle steht ein Kupfermaß. Im Griff sind zwei Dorfsiegel eingeschlagen. Die Händler wechseln ihre Maße jedes Jahr.",
         "options": [
-          "Das Klosterloft",
-          "Der unterste Teil der Weststraße"
+          "Mit dem gemeinsamen Maß im Kloster vergleichen",
+          "Das Maß des ersten Händlers nehmen"
         ],
         "answer": 0
       },
-      "discovery": "Ein altes Getreidemaß auf dem Dachboden trägt die Namen zweier Dörfer. Der Halter bietet an, die Säcke separat zu erfassen, sodass geliehenes Saatgut nach der Ernte zurückgegeben werden kann.",
+      "discovery": "Was der Händler als zwölf Scheffel verbucht, füllt das Klostermaß zehnmal. Der Speichermeister legt für jedes Dorf ein Buch an. In beiden gilt dasselbe Maß.",
       "consequences": [
-        "Mit der ersten trockenen Saat bringen die Bootsbesatzungen das alte Maß zurück. Zum ersten Mal kann ein vom Wasser abgeschnittenes Dorf seinem Nachbarn Getreide leihen.",
-        "Sobald die Straße geöffnet ist, gibt der Wärter die Säcke in der Reihenfolge zurück, in der sie angekommen sind. Der ärmste Bauernhof erhält sein Saatgut, bevor die Händler mit dem Abladen beginnen."
+        "Suna bringt das Kupfermaß mit. Erstmals könnt ihr dem Nachbardorf zwei Scheffel leihen. Die Nachbarn tragen selbst in beide Bücher ein, was sie euch schulden.",
+        "Als der Händler die Bücher sieht, füllt er die acht Säcke auf. Die Tochter des Fuhrmanns sät eine Handvoll am Grenzstein aus. Die erste Garbe bringt sie ihrem Vater."
       ]
     }
   },
@@ -6536,46 +6547,53 @@
     "genre": "Fiktion",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Eine Frau verkauft jeden Sonntag einen Teller aus ihrem Hochzeitsservice, bis ein Fremder das gesamte Set zurückgibt.",
-    "cast": "Markthändler",
+    "summary": "Jeden Sonntag verkauft deine Mutter einen Teller aus ihrem Hochzeitsservice. Am zwölften bringt ein Fremder alle zwölf zurück.",
+    "cast": "Du teilst dir einen Marktstand mit deiner Mutter. Ein Koch und eine Tanzlehrerin kommen vorbei.",
     "scenes": [
-      "Deine Mutter hat das Geld für Tanzunterricht verwendet. Nach jedem Verkauf zählte sie die Münzen in ein Taschentuch und übte einen neuen Schritt zwischen den Marktständen. Sie trug ihren Ehering nie im Unterricht.",
-      "Auf dem Heimweg blieb sie auf dem schmalen Streifen glatten Pflasters vor den geschlossenen Geschäften. Ein Spiegelbild in einem dunklen Fenster gab ihr für ein paar Schritte einen Partner. Wenn der Bürgersteig zu Ende war, nahm sie einen Arm und bat darum, über das Kopfsteinpflaster geführt zu werden.",
-      "Am zwölften Sonntag lädt ein Mann eine Kiste mit bekannten blauen Tellern aus. Er kaufte sie für ein Restaurant, das vor der Eröffnung scheiterte. Er möchte sein Geld zurück. Deine Mutter hat es bereits ausgegeben.",
-      "Der Mann hat auch die Speisekarte mitgebracht. Eine Druckerei gab ihm auf Kredit hundert Exemplare. Es gibt nur ein Gericht darauf, langsam gekochte Linsen mit Zwiebeln, gefolgt von einem leeren Feld, in das er jeden Morgen den Namen eines anderen Desserts schreiben wollte.",
-      "An diesem Abend fragt ihre Tanzlehrerin, ob Sie jemanden kennen, der für zwölf Personen ein Abendessen anbieten kann. Der Mann sitzt immer noch auf der leeren Kiste und poliert mit dem Ärmel einen Teller."
+      "Nach der Beerdigung deines Vaters holtet ihr die blauen Teller aus dem Schrank. Die Nachbarn wollten Halva verteilen. Zwischen zwei Tellern fand deine Mutter ein vergilbtes Stück Zeitung. In der Woche deiner Geburt hatte über einem Kino eine Tanzschule aufgemacht. Viermal hatte sie die Anzeige mit einem blauen Stift umkringelt.",
+      "Am Sonntag darauf stellte sie einen Teller ans Ende des Standes. Gegen Abend fragte ein Junge nach dem Preis. Eine Woche später kam er zur selben Zeit wieder. Beim dritten Mal konntest du das Packpapier stecken lassen. Er hatte ein weiches Tuch unterm Arm.",
+      "Vom Erlös nahm deine Mutter Tanzstunden. Nach jedem Verkauf zählte sie das Kleingeld in ein Taschentuch und probierte zwischen den Ständen einen neuen Schritt aus. Zum Unterricht trug sie nie ihren Ehering.",
+      "Einmal liefst du ihr mit dem Ring nach. Du dachtest, sie hätte ihn vergessen. »Gib mal deine Hand her.« Sie steckte dir den Ring an und drehte dich im Kreis. Die raue Lötstelle kratzte dich an der Hand. Von da an hattest du den Ring jeden Sonntag bei dir.",
+      "Auf dem Heimweg hielt sie sich an den schmalen Streifen glatter Platten vor den geschlossenen Läden. Ein paar Schritte lang tanzte ihr Spiegelbild im dunklen Schaufenster mit. Wo das Kopfsteinpflaster anfing, hakte sie sich bei dir ein und bat dich, die Führung zu übernehmen.",
+      "Am zwölften Sonntag zahlt der Junge morgens und holt den letzten Teller nach der Mittagsstunde deiner Mutter ab. Beim Einpacken legt ein Mann zwölf blaue Teller aus demselben Tuch vor euch hin. Er ist der Onkel des Jungen. Noch ehe er den Herd anheizen konnte, musste er sein Lokal räumen. Er will sein Geld zurück. Die letzte Tanzstunde ist schon bezahlt.",
+      "Er hat die Speisekarte dabei. Hundert Stück hat ihm der Drucker angeschrieben. Ein einziges Gericht steht darauf. Linsen, langsam mit Zwiebeln gegart. Darunter wollte er jeden Morgen einen anderen Nachtisch eintragen.",
+      "Deine Mutter schreibt »Orangenkuchen« in die Lücke. »Sie reiben doch die Schale mit hinein?« Zum ersten Mal schaut er auf. »Mit der feinen Reibe. Kommt man ans Weiße, wird’s bitter.« Er nimmt den Stift und zeichnet eine Orange daneben.",
+      "Am Abend fragt dich die Tanzlehrerin, ob du jemanden kennst, der für zwölf Leute kochen kann. Der Mann sitzt noch immer auf der leeren Kiste und poliert einen Teller mit dem Ärmel.",
+      "Deine Mutter streicht sich den Rock glatt. »Wenn wir kochen, wer tanzt dann mit mir? Heute trete ich zum ersten Mal vor Publikum auf.« In der Tasche fühlst du die raue Stelle am Ring. Das Geld der Tanzgruppe reicht für die Druckrechnung oder eine weitere Stunde Musik. Die Standgebühr hast du heute früh bezahlt."
     ],
-    "mechanic": "Finden Sie heraus, was der Käufer kochen wollte.",
+    "mechanic": "Finde heraus, womit deine Mutter und der Koch jeweils einverstanden wären.",
     "tasks": [
-      "Bieten Sie eine Abfindung an, die sich Ihre Mutter leisten kann."
+      "Was hat die Zeitungsanzeige mit den Sonntagsverkäufen zu tun?",
+      "Frag den Koch, was er mit seinen Vorräten für zwölf Leute machen kann.",
+      "Entscheide, wer das Geld bekommt und wer am Stand bleibt."
     ],
-    "dialogue": "Was werden Sie auf den Tisch legen?",
+    "dialogue": "Was machst du, wenn deine Mutter zum Tanz antritt?",
     "choices": [
       {
-        "action": "Organisieren Sie ein Abendessen",
-        "ending": "Der Mann kocht Linsen mit angebrannten Zwiebeln. Deine Mutter bringt ihm bei, sich langsam zu drehen, während die Teller einweichen. Sie leiten neun Jahre lang einen Club zum Sonntagsessen und sind sich nie einig, wessen Idee das war."
+        "action": "Für zwölf decken",
+        "ending": "Du bindest die Schürze um und schneidest Zwiebeln. Mit einer Kelle Wasser löst der Koch den süßen braunen Satz vom Topfboden. Alle zwölf Teller gehen an die Tanzgruppe. Ihr zwei teilt euch den Rest im Topf. Der Drucker bekommt sein Geld. Während die Teller einweichen, zeigt deine Mutter dem Koch eine langsame Drehung. Neun Jahre später deckt ihr noch jeden Sonntag hier den Tisch. Du führst Buch. Unter der Orange auf der ersten Speisekarte steht in Mutters Handschrift »Abwasch machen der Junge und sein Onkel«."
       },
       {
-        "action": "Bieten Sie ihm den Stand an",
-        "ending": "Er verkauft elf Teller und behält einen für seine Küche. Ihre Mutter gibt ihren ersten öffentlichen Auftritt auf dem Marktplatz. Anschließend serviert er ihr auf dem letzten blauen Teller ein Stück Orangenkuchen."
+        "action": "Dem Koch den Stand überlassen",
+        "ending": "Du bezahlst die Musiker für eine weitere Stunde. Der Koch schreibt Preise auf die Rückseiten der Speisekarten und verkauft elf Teller. Er bezahlt den Drucker und wickelt den letzten Teller ein. Auf dem Marktplatz streckt deine Mutter dir die Hand hin. Diesmal führt sie dich durch die Drehung. Als die Musik aufhört, kommt der Koch aus der Backstube. Zwei dünne Scheiben Orangenkuchen liegen auf dem blauen Teller. Deine Mutter prüft ein Stück Schale mit der Zungenspitze. »Genau vorm Weißen aufgehört.«"
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Identifizieren Sie den Teller, den Ihre Mutter zuletzt aufbewahrt hat",
-      "action": "Wie kann man unter elf passenden Tellern den Teller finden, den sie jeden Morgen benutzt hat?",
+      "goal": "Finde Mutters Frühstücksteller",
+      "action": "Welcher der zwölf gleich gemusterten Teller stand jeden Morgen auf dem Tisch?",
       "investigation": {
-        "clue": "Deine Mutter rührte ihren Tee immer genau acht Mal um. Selbst jetzt, während sie darauf wartet, dass der Fremde mit dem Auspacken fertig ist, zeichnen ihre Finger einen kleinen Kreis in die Luft.",
+        "clue": "Beim Umrühren des Tees zählte deine Mutter bis acht. Dann legte sie den Löffel rechts neben die Tasse. Während der Koch die Teller stapelt, macht ihre Hand wieder dieselbe Bewegung.",
         "options": [
-          "Zählen Sie noch einmal die Teller in der Kiste",
-          "Suchen Sie nach einem abgenutzten Ring unter der Glasur"
+          "Zähl die Teller noch einmal",
+          "Such nach Abrieb in der Glasur"
         ],
         "answer": 1
       },
-      "discovery": "Ein schöner Halbmond markiert die Stelle, an der sie ihren Teelöffel abgelegt hat. Der Mann erinnert sich, dass er diesen Teller an dem Tag gekauft hat, als sie zum ersten Mal neben seinem Stand getanzt hat.",
+      "discovery": "Der Löffel hat eine schmale Sichel in die blaue Glasur gerieben. Unten am Boden findest du zwölf Bleistiftstriche. Nach jeder Stunde kam einer dazu.",
       "consequences": [
-        "Er serviert ihr Linsen auf dem abgenutzten Teller. Am Ende des Abends bringt sie ihm mit dem Löffel den Rhythmus ihres Lieblingstanzes bei.",
-        "Der einzelne Teller in seiner Küche hat am Rand einen kleinen Halbmond. Jeden Sonntag bringt deine Mutter einen Löffel und etwas Warmes zum Bestreuen mit."
+        "Du gibst deiner Mutter den Teller mit der Sichel. Nach dem Essen klopft sie mit dem Löffel achtmal darauf. Vor dem neunten Schlag steht der Koch schon auf den Beinen.",
+        "Den hat der Koch behalten. Am nächsten Sonntag bringt deine Mutter einen Löffel mit. Sie drehen den Teller, um das erste Stück zu vergeben. Die Sichel zeigt auf dich."
       ]
     }
   },

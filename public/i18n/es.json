@@ -6428,52 +6428,57 @@
   },
   {
     "id": "singing-chalk",
-    "title": "Los acantilados cantantes",
+    "title": "El canto de los acantilados",
     "category": "exploration",
     "genres": [],
     "genre": "Exploración",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Un ingeniero de sonido graba un acorde que dura sólo tres minutos cada mañana.",
-    "cast": "registrador de campo",
+    "summary": "Cada mañana suena un acorde en la playa durante tres minutos. Mañana cierra la línea de tren. Te queda una última oportunidad para grabarlo.",
+    "cast": "Tú grabas los sonidos de la costa. Te acompaña un cantero jubilado.",
     "scenes": [
-      "Vienes a la costa de Creta para registrar las aves que anidan. Justo después del amanecer una nota baja llena la playa. Las gaviotas dejan de cantar. Una segunda nota se une desde algún lugar detrás de tu tienda.",
-      "Una taza de metal cuelga del poste de la tienda. Cuando las dos notas se encuentran, el mango golpea contra el poste a un ritmo constante. Al subir media docena de escalones por la playa, la manija se calla. Unos pocos pasos más y comienza de nuevo, lo suficientemente alto como para estropear la grabación.",
-      "Al mover los micrófonos tierra adentro se revela una hilera de pequeños agujeros en el césped. De ellos sale aire cada vez que rompe una ola. Un cantero jubilado recuerda un túnel que discurría bajo el promontorio.",
-      "El cantero dibuja los antiguos trabajos con un palo en la arena. Un ramal conduce hacia el mar. Otro se detiene debajo de un par de líneas paralelas cerca del borde del acantilado. La siguiente ola arrastra la primera rama antes de que se pueda fotografiar el dibujo.",
-      "A la mañana siguiente la marea llega más tarde, pero el acorde empieza en el mismo minuto. Al otro lado de la bahía, el primer tren entra en un corte. Puedes grabar un amanecer más antes de que cierre el ferrocarril."
+      "Has venido a grabar las llamadas de las aves que anidan en los acantilados de creta. Poco después de amanecer, una nota grave llena la cala. Callan las gaviotas. A tu espalda, detrás de la tienda, se oye una segunda nota.",
+      "Por los auriculares parece que alguien está clavando una punta en la pared. Donde se juntan las notas, el asa de tu taza de esmalte golpea el palo de la tienda. Cuelgas la taza de un cordel y caminas por la orilla. A los seis pasos calla. Cuatro pasos más y te hormiguea la muñeca. Dejas un guijarro junto a cada una de las dos huellas.",
+      "Un hombre te observa desde la orilla. «Ponga otro al lado de mi bota izquierda». Trabajaba en la cantera de arriba. Hace años que no oye nada del oído izquierdo. Esta mañana lo primero que ha sentido es una vibración en la suela de esa bota.",
+      "Subís por el sendero. Hay pequeños agujeros en el césped. El hombre saca de la petaca un papel de fumar y te lo da. Cada vez que una ola rompe al pie del acantilado, el papel se levanta. Al retirarse el agua se pega al borde del agujero. Compruebas que tu reloj y el de la grabadora de la playa marcan la misma hora.",
+      "Abajo dibuja en la arena las antiguas galerías. Una baja hasta el mar. La otra pasa por debajo de dos rayas paralelas. Ahí se le para la mano. «A mediodía nos bajaban la cesta de la comida con una cuerda. Si a mi madre se le olvidaba la cuchara, yo daba unos golpes en el tubo». Una ola borra la primera galería.",
+      "A la mañana siguiente, a la hora en que ayer te mojabas los pies, aún tienes por delante una ancha franja de arena seca. El primer golpe de la grabación suena en el mismo minuto. Las seis y doce. Al otro lado de la bahía el último vagón del mercancías se pierde en una trinchera entre dos peñascos blancos.",
+      "Donde su madre bajaba la cesta, una estaca amarilla marca el límite de los cimientos del futuro hotel. Mañana por la mañana pasará el último tren. Por la tarde vendrán los topógrafos. El cantero ata otro papel a la estaca. «Quiero que oiga una cosa». Mientras esperas, distingues el tintineo de una cuchara entre las llaves de su bolsillo.",
+      "Dejas el primer micrófono en la playa. El cable del segundo llega hasta el muro de piedra de la vieja estación o hasta el último agujero del prado. Al amanecer tendrás que elegir."
     ],
-    "mechanic": "Marca la posición de cada sonido.",
+    "mechanic": "Sincroniza los relojes de las dos grabadoras. Deja una en la playa.",
     "tasks": [
-      "Separa el ritmo de las olas del horario del tren."
+      "Marca dónde enmudece la taza y dónde vuelve a vibrar.",
+      "Observa cómo se mueve el papel al ir y venir las olas.",
+      "Elige dónde poner el segundo micrófono la última mañana."
     ],
-    "dialogue": "¿Dónde dejarás la grabadora?",
+    "dialogue": "¿Qué sonido vas a comparar con la grabación de la playa?",
     "choices": [
       {
-        "action": "Al lado del ferrocarril",
-        "ending": "Las ruedas excitan un tubo de hierro enterrado. En la playa las cuevas convierten su vibración en una cuerda. En el último trayecto el conductor reduce la velocidad y todo el acantilado se desliza suavemente hacia abajo una octava."
+        "action": "Las vibraciones del muro de la estación",
+        "ending": "Al frenar las ruedas, el tono del tubo se vuelve más grave. En la boca de la galería aún resuena la nota anterior. Por un instante las oyes juntas. Después del último vagón, tres golpes sordos recorren el muro. En la pista de la playa se oyen dentro de un zumbido grave. El cantero aparta del tubo de hierro empotrado en el muro la cuchara que lleva en el llavero. «Yo daba tres golpes. Si me contestaba con dos, es que me había oído». Le pasas un auricular. Volvéis a escuchar el último tren. Te pide que conserves entero el largo silencio que sigue a los tres golpes."
       },
       {
-        "action": "sobre los agujeros",
-        "ending": "La grabación captura el aire dando marcha atrás cuando pasa el tren. El cantero reconoce los respiraderos de una galería perdida. El consejo lo mapea antes de permitir que nadie construya en el promontorio."
+        "action": "El aire que pasa por los agujeros",
+        "ending": "Cuando el tren entra en la trinchera se oye un largo gemido. Entre dos olas el papel se hunde de golpe en el agujero. Los tres siguientes también aspiran aire. Con un puñado de arena el cantero traza una línea que cruza el sendero. La estaca cae justo en medio. Una semana después los sondeos confirman que hay una cavidad y se desplazan los cimientos. Junto al agujero donde él esperaba la comida instalan un banco. Las mañanas sin viento se oye el mar bajo los pies."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Aislar la vibración enterrada",
-      "action": "La marea cambia pero la cuerda mantiene el mismo tiempo. ¿Qué disco puede probar otra fuente de vibración?",
+      "goal": "Averigua qué hace vibrar el acantilado",
+      "action": "La pleamar se retrasa, pero el primer golpe suena siempre en el mismo minuto. ¿Qué documentos pides?",
       "investigation": {
-        "clue": "Al amanecer las gaviotas se posan en el saliente de tiza. Justo antes de que el sonido llegue a la playa, cada pájaro levanta un pie y luego el otro.",
+        "clue": "Justo antes de que el sonido llegue a la playa, las gaviotas de la cornisa blanca cambian de pata una tras otra.",
         "options": [
-          "Un calendario solo de mareas altas",
-          "El horario del ferrocarril"
+          "Solo las tablas de mareas",
+          "Los partes de circulación de trenes"
         ],
         "answer": 1
       },
-      "discovery": "Un tren de carga matutino pasa por el corte en el momento exacto en que comienza el acorde. Un segundo micrófono en el acantilado levanta las ruedas antes de que el micrófono de la playa escuche la nota.",
+      "discovery": "El jefe de estación despliega dos hojas. El tren de viajeros pasa a las siete. Los vagones de piedra entraron en la trinchera a las 6.12 ambas mañanas. El guijarro de la bota queda en la línea que une las vías y el tubo.",
       "consequences": [
-        "El conductor acepta marcar la posición del motor cuando comienza el sonido. Debajo de ese punto encontrarás el final del tubo de hierro.",
-        "Las dos grabaciones revelan un breve retraso entre las ruedas y la ráfaga de aire. Marcas el pasaje oculto en un mapa del acantilado."
+        "El maquinista marca en tu croquis dónde sintió la primera sacudida. Allí encuentra el cantero el otro extremo del tubo. Das tres golpes con la cuchara. Desde arriba te contesta con dos.",
+        "Con las horas de paso en el plano, la topógrafa localiza bajo la estaca un segundo ramal que gira hacia la costa. Allí aparece la polea oxidada de la cesta."
       ]
     }
   },
@@ -6485,46 +6490,52 @@
     "genre": "Estrategia",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Una aldea agrícola tiene suficiente madera para reparar una compuerta antes de que se derrita la nieve.",
-    "cast": "Administrador del agua",
+    "summary": "Faltan cuatro días para el deshielo. La madera alcanza para una sola compuerta. ¿Salvarás el grano de siembra o el camino del mercado?",
+    "cast": "Estás a cargo de las compuertas. Te ayudan el carpintero, la barquera Suna y el encargado del granero.",
     "scenes": [
-      "La puerta oriental protege las semillas para el próximo año. La puerta occidental protege el único camino al mercado. Doce familias viven de las ventas de fruta de este año. Cada hogar necesita la semilla.",
-      "En la puerta occidental esperan dos carros uno al lado del otro. Uno lleva peras envueltas en paja, el otro cestas vacías para el viaje de regreso. El olor a fruta fermentada ya flota sobre el primer carro. El conductor ha empezado a llevarse a casa las peras más tiernas para los niños.",
-      "Su carpintero estima tres días para cualquiera de las reparaciones. El deshielo comienza en cuatro. El propietario de un barco ofrece su flota a cambio de una parte permanente de los peajes del mercado.",
-      "El propietario del barco ata una cesta de frutas entre dos bancos para mostrar lo poco que se mueve en el agua. Luego saca un cuaderno heredado de su madre. El último acuerdo de peaje todavía lleva los sellos de tres concejales enterrados hace mucho tiempo.",
-      "El monasterio tiene un altillo seco con capacidad para la mitad de las semillas. Su guardián puede aceptar grano esta noche si los agricultores lo transportan ellos mismos. Esos mismos granjeros son su equipo de reparación."
+      "La compuerta del este protege el grano para la próxima siembra. La del oeste protege el único camino al mercado. Doce familias viven de la venta de la fruta de este año. Todas necesitan simiente.",
+      "Junto a la compuerta del oeste, el carretero abre una pera y te ofrece la mitad. El rabillo sigue verde. Un cerco de color miel rodea las pepitas. «¿A que no habrías dicho que esta no aguanta hasta el mercado?» A sus pies hay treinta cestas de peras como esa.",
+      "El carpintero ha marcado dos ángulos en el primer tablón. El marco del este se torció hace años. Una vez cortado para una compuerta, el tablón ya no servirá para la otra. De tus ocho peones necesita seis al alba durante tres mañanas. A la cuarta, el agua del deshielo bajará al valle.",
+      "Cuentas veinticuatro sacos en el granero del este. En el desván del monasterio caben doce. Se tarda una hora en bajar de vacío y subir con un saco. Al mediodía el encargado desmonta la polea para que el viento no estrelle la carga contra la pared. Tres viajes por persona cada mañana.",
+      "Los niños ponen ocho nueces en fila sobre la mesa para que hagas cuentas. Deslizas seis hacia el carpintero. Con las dos que quedan subes seis sacos la primera mañana y seis la segunda. Estás pensando qué encargarles a esos dos peones la tercera mañana cuando entra Suna.",
+      "En su barca ata una cesta entre dos bancos. El agua se agita, las peras apenas se mueven. Con dos viajes por barca, sus dos barcas pueden llevar veinte cestas en total. Necesita dos personas para cargarlas. A cambio pide una parte del peaje del camino a perpetuidad.",
+      "El último acuerdo de su cuaderno lleva tres sellos. Hace años que murieron los tres concejales. Suna rasca con la uña la firma de su madre. «Aquel invierno los remeros se fueron a casa con las manos vacías. De nuestra parte íbamos a hablar en primavera».",
+      "Piensas en las peras que se pudrirán antes de la venta. Le ofreces una cesta por viaje, pagadera antes de soltar amarras. «Las cuatro las elijo yo». Señala una del fondo de la pila, pide prestado el cuchillo del carretero y abre otra pera. Esta está blanca hasta el corazón.",
+      "El carpintero espera con la sierra en la rodilla. Haces rodar una nuez en la palma. La última mañana esos dos peones pueden amarrar la carga en el muelle o negociar el precio de la simiente en el puesto de peaje antes de que el mercader entre en el pueblo."
     ],
-    "mechanic": "Asignar trabajadores al almacenamiento y reparaciones por día.",
+    "mechanic": "Reparte el trabajo de ocho personas en tres mañanas. El carpintero necesita seis cada día.",
     "tasks": [
-      "Calcule qué obligaciones sobreviven a una mala cosecha."
+      "Calcula los viajes para subir doce sacos.",
+      "Averigua cuántas cestas les quedan a los productores tras los cuatro viajes.",
+      "Asigna el trabajo de la última mañana antes del primer corte."
     ],
-    "dialogue": "¿Adónde irá la madera?",
+    "dialogue": "¿Por qué línea debe cortar el carpintero?",
     "choices": [
       {
-        "action": "Proteger la semilla",
-        "ending": "La carretera occidental se inunda. Alquilas los barcos por una temporada ofreciendo fruta en lugar de peajes. Un tercio de las manzanas se echan a perder en el muelle, pero cada familia planta un campo completo en primavera."
+        "action": "Repara la compuerta del este",
+        "ending": "Cuando la crecida arranca los adoquines del camino, los dos peones ya han apretado los últimos nudos. Zarpan veinte cestas, cuatro para los remeros y dieciséis para los productores. Con las diez que quedan en el muelle hacéis almíbar. Los niños raspan la olla mientras el carretero cuenta lo ganado. No le alcanza para la renta. En primavera los veinticuatro sacos están secos. Suna cierra las cuentas de la última travesía delante de todo el pueblo."
       },
       {
-        "action": "proteger el camino",
-        "ending": "Los agricultores trasladan la mitad de la semilla durante la noche. El camino permanece abierto y la fruta se vende bien. El año que viene, el pueblo compra semillas a sus vecinos y deja en barbecho los campos más pobres."
+        "action": "Repara la compuerta del oeste",
+        "ending": "Las treinta cestas llegan al mercado. Cuando baja el agua del granero, asoman brotes verdes por la arpillera. Doce sacos perdidos. Los dos peones del peaje han conseguido otros ocho a cambio de parte de la recaudación. En primavera sembráis veinte sacos. La parcela pedregosa que necesitaría otros cuatro queda en barbecho. Por una vez el carretero puede pagar la renta por adelantado. La parcela vacía es la suya."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Mantenga una reserva seca para la primavera.",
-      "action": "¿En qué lugar se pueden almacenar semillas sobre el agua sin utilizar madera de reparación?",
+      "goal": "Comprueba que los préstamos de grano sean justos",
+      "action": "¿Cómo averiguas si una fanega mide lo mismo en las dos aldeas?",
       "investigation": {
-        "clue": "Los carpinteros han colocado la madera junto al agua. Al otro lado del valle, una lámpara arde en una ventana alta donde todavía cuelga una polea de madera sobre la puerta del monasterio.",
+        "clue": "El encargado ha puesto una medida de cobre en la ventana junto a la polea. Lleva dos sellos en el asa. Los mercaderes cambian de medidas cada año.",
         "options": [
-          "El desván del monasterio",
-          "La parte más baja de la carretera occidental."
+          "Compara con la medida común del monasterio",
+          "Usa la medida del primer mercader"
         ],
         "answer": 0
       },
-      "discovery": "En el desván hay un antiguo medidor de grano que lleva los nombres de dos pueblos. El encargado se ofrece a registrar los sacos por separado para poder devolver la semilla prestada después de la cosecha.",
+      "discovery": "Las doce fanegas que apunta el mercader solo llenan diez veces la medida del monasterio. El encargado abre un libro por aldea y utiliza la misma unidad en ambos.",
       "consequences": [
-        "Las tripulaciones del barco traen la medida antigua con la primera semilla seca. Por primera vez un pueblo aislado por agua puede prestar grano a su vecino.",
-        "Cuando se abre el camino el portero devuelve los sacos en el orden en que llegaron. La granja más pobre recibe sus semillas antes de que los comerciantes comiencen a descargarlas."
+        "Suna trae la medida de cobre. Por primera vez prestáis dos fanegas a la aldea vecina. Los propios vecinos anotan la deuda en los dos libros.",
+        "Al ver los libros, el mercader añade lo que falta a los ocho sacos. La hija del carretero siembra un puñado junto al lindero. Le lleva la primera gavilla a su padre."
       ]
     }
   },
@@ -6536,46 +6547,53 @@
     "genre": "Ficción",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Una mujer vende un plato de su servicio de bodas todos los domingos hasta que un extraño le devuelve el juego completo.",
-    "cast": "comerciante de mercado",
+    "summary": "Cada domingo tu madre vende un plato de su vajilla de boda. El duodécimo domingo un desconocido trae los doce de vuelta.",
+    "cast": "Compartes un puesto en el mercado con tu madre. Pasan a veros un cocinero y una profesora de baile.",
     "scenes": [
-      "Tu madre usó el dinero para lecciones de baile. Después de cada venta contaba las monedas en un pañuelo y practicaba un nuevo paso entre los puestos del mercado. Ella nunca usó su anillo de bodas para ir a clase.",
-      "En el camino a casa siguió la estrecha franja de pavimento liso frente a las tiendas cerradas. Un reflejo en una ventana oscura le dio compañero para dar unos pasos. Cuando se acababa el pavimento, la tomaba del brazo y pedía que la condujeran a través de los adoquines.",
-      "El duodécimo domingo, un hombre descarga una caja de platos azules que le resultan familiares. Los compró para un restaurante que fracasó antes de abrir. Le gustaría que le devolvieran su dinero. Tu madre ya lo gastó.",
-      "El hombre también ha traído el menú. Un impresor le dio cien ejemplares a crédito. Sólo hay un plato, lentejas cocidas lentamente con cebolla, seguido de un espacio en blanco donde pretendía escribir el nombre de un postre diferente cada mañana.",
-      "Esa noche su profesora de baile le pregunta si conoce a alguien que pueda preparar la cena para doce personas. El hombre sigue sentado sobre la caja vacía, limpiando un plato con la manga."
+      "Sacasteis los platos azules de la alacena después del entierro de tu padre. Los vecinos habían venido a repartir halva. Tu madre sacó de entre dos platos un recorte de periódico amarillento. La semana en que naciste habían abierto una academia de baile encima de un cine. Había rodeado el anuncio cuatro veces con un lápiz azul.",
+      "El domingo siguiente puso un plato en un extremo del puesto. A última hora de la tarde un chico se acercó a preguntar el precio. Volvió a la misma hora una semana después. A la tercera ya no hizo falta papel de envolver. Traía un paño suave bajo el brazo.",
+      "Con ese dinero tu madre se pagaba las clases de baile. Después de cada venta contaba las monedas en un pañuelo y ensayaba un paso nuevo entre los puestos. Nunca llevaba la alianza a clase.",
+      "Una vez corriste tras ella con el anillo pensando que se le había olvidado. «A ver, dame la mano». Te puso la alianza en el dedo y te hizo dar una vuelta. El reborde de la soldadura te arañó la palma. Desde entonces los domingos guardabas tú el anillo.",
+      "De vuelta a casa seguía la estrecha franja de losas lisas frente a las tiendas cerradas. Durante unos pasos le hacía de pareja su reflejo en un escaparate oscuro. Al empezar los adoquines se agarraba a tu brazo y te pedía que la guiaras.",
+      "El duodécimo domingo el chico paga por la mañana y recoge el último plato después de la clase de mediodía. Mientras recogéis el puesto, un hombre desenvuelve los doce platos del mismo paño y os los pone delante. Es el tío del chico. Tuvo que dejar el local antes de encender los fogones. Quiere recuperar el dinero. Tu madre ya ha pagado su última clase.",
+      "Trae también la carta. El impresor le ha fiado cien copias. Un solo plato, lentejas con cebolla a fuego lento. Debajo ha dejado un hueco para apuntar cada mañana un postre distinto.",
+      "Tu madre escribe «Bizcocho de naranja» en el hueco. «Le pondrá ralladura, ¿verdad?» Él levanta la vista por primera vez. «Con el rallador fino. Si llega a lo blanco, amarga». Toma el lápiz y dibuja una naranja junto al bizcocho.",
+      "Al atardecer la profesora de baile te pregunta si conoces a alguien que pueda preparar una cena para doce. El hombre sigue sentado en la caja vacía, sacándole brillo a un plato con la manga.",
+      "Tu madre se alisa la falda. «Si nos ponemos a cocinar, ¿quién baila conmigo? Hoy es la primera vez que salgo a bailar delante de la gente». En el bolsillo palpas la soldadura del anillo. Lo recaudado por la profesora da para pagar la imprenta o una hora más de música. El puesto lo has pagado esta mañana."
     ],
-    "mechanic": "Descubra qué esperaba cocinar el comprador.",
+    "mechanic": "Averigua qué trato aceptarían tu madre y el cocinero.",
     "tasks": [
-      "Ofrezca un acuerdo que su madre pueda pagar."
+      "Relaciona el anuncio del periódico con las ventas de los domingos.",
+      "Pregunta qué puede preparar para doce con lo que tiene.",
+      "Decide quién cobra y quién se queda en el puesto."
     ],
-    "dialogue": "¿Qué pondrás sobre la mesa?",
+    "dialogue": "¿Qué harás cuando tu madre salga a la pista?",
     "choices": [
       {
-        "action": "organizar una cena",
-        "ending": "El hombre cocina lentejas con cebolla quemada. Tu madre le enseña a girar lentamente mientras los platos se remojan. Dirigen un club de cena dominical durante nueve años y nunca se ponen de acuerdo sobre de quién fue la idea."
+        "action": "Pon la mesa para doce",
+        "ending": "Te atas el delantal y picas las cebollas. Con un cucharón de agua el cocinero despega del fondo de la olla los trocitos dulces y dorados. Los doce platos son para los bailarines. Vosotros dos os repartís lo que queda en la olla. El impresor cobra. Mientras los platos están en remojo, tu madre le enseña al cocinero un giro lento. Nueve años después seguís poniendo esa mesa cada domingo. Tú llevas las cuentas. Bajo la naranja de la primera carta, de puño y letra de tu madre, se lee «Friegan el chico y su tío»."
       },
       {
-        "action": "Ofrécele el puesto",
-        "ending": "Vende once platos y guarda uno para su cocina. Tu madre hace su primera actuación pública en la plaza del mercado. Después le sirve un trozo de tarta de naranja en el último plato azul."
+        "action": "Préstale el puesto al cocinero",
+        "ending": "Pagas a los músicos una hora más. El cocinero apunta los precios al dorso de las cartas y vende once platos. Paga la imprenta y envuelve el último. En la plaza tu madre te tiende la mano. Esta vez te guía ella en el giro. Cuando acaba la música vuelve el cocinero del horno. Trae dos rebanadas finas de bizcocho de naranja en el plato azul. Tu madre prueba una pizca de ralladura con la punta de la lengua. «Ha parado justo antes de llegar a lo blanco»."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Identifica el último plato que tu madre guardó",
-      "action": "¿Cómo puedes encontrar el plato que ella usaba todas las mañanas entre once iguales?",
+      "goal": "Encuentra el plato del desayuno",
+      "action": "¿Cuál de los doce platos con el mismo dibujo usaba cada mañana?",
       "investigation": {
-        "clue": "Tu madre solía revolver su té durante exactamente ocho tiempos. Incluso ahora, mientras espera que el extraño termine de desempacar, sus dedos trazan un pequeño círculo en el aire.",
+        "clue": "Tu madre contaba hasta ocho al remover el té. Luego dejaba la cucharilla a la derecha de la taza. Mientras el cocinero apila los platos, ves que la mano de tu madre repite el gesto.",
         "options": [
-          "Cuente los platos en la caja nuevamente.",
-          "Busque un anillo desgastado debajo del esmalte."
+          "Vuelve a contar los platos",
+          "Busca una zona desgastada en el esmalte"
         ],
         "answer": 1
       },
-      "discovery": "Una fina media luna marca el lugar donde apoyó su cucharilla. El hombre recuerda haber comprado ese plato el día que ella bailó por primera vez junto a su puesto.",
+      "discovery": "La punta de la cucharilla ha dejado una fina media luna en el esmalte azul. Al darle la vuelta al plato encuentras doce rayitas a lápiz. Tu madre añadía una después de cada clase.",
       "consequences": [
-        "Le sirve lentejas en el plato gastado. Al final de la velada, ella utiliza la cuchara para enseñarle el ritmo de su baile favorito.",
-        "El único plato de su cocina tiene una pequeña media luna en el borde. Todos los domingos tu madre trae una cuchara y algo calentito para ponerle."
+        "Le das el plato de la media luna. Al acabar la cena da ocho golpes con la cucharilla en la marca. Antes del noveno el cocinero ya está en pie.",
+        "Es el plato que se ha quedado el cocinero. El domingo siguiente tu madre trae una cucharilla en el bolsillo. Hacen girar el plato para decidir a quién le toca el primer trozo. La media luna te señala a ti."
       ]
     }
   },

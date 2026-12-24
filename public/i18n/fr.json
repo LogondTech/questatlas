@@ -6434,46 +6434,51 @@
     "genre": "Exploration",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Un ingénieur du son enregistre un accord qui n'existe que trois minutes chaque matin.",
-    "cast": "Enregistreur de terrain",
+    "summary": "Chaque matin, un accord résonne sur la plage pendant trois minutes. La ligne de chemin de fer ferme demain. Il te reste une chance de l’enregistrer.",
+    "cast": "Tu enregistres les oiseaux du littoral en compagnie d’un ancien carrier.",
     "scenes": [
-      "Vous venez sur la côte de craie pour enregistrer les oiseaux nicheurs. Juste après le lever du soleil, une note grave remplit la plage. Les mouettes arrêtent d'appeler. Une deuxième note le rejoint quelque part derrière votre tente.",
-      "Une tasse en métal est suspendue au poteau de la tente. Lorsque les deux notes se rencontrent, le manche bat contre la perche à un rythme régulier. Une demi-douzaine de marches en haut de la plage, la poignée devient silencieuse. Encore quelques pas et ça recommence, assez fort pour gâcher l'enregistrement.",
-      "En déplaçant les microphones vers l’intérieur des terres, on découvre une ligne de petits trous dans le gazon. L'air s'en échappe chaque fois qu'une vague se brise. Un ouvrier de carrière à la retraite se souvient d'un tunnel passant sous le promontoire.",
-      "Le carrier dessine les anciens chantiers avec un bâton dans le sable. Une branche mène vers la mer. Un autre s'arrête sous une paire de lignes parallèles près du bord de la falaise. La vague suivante emporte la première branche avant que le dessin puisse être photographié.",
-      "Le lendemain matin, la marée arrive plus tard, mais l'accord commence à la même minute. De l'autre côté de la baie, le premier train entre dans une coupure. Vous pouvez enregistrer un lever de soleil supplémentaire avant la fermeture de la voie ferrée."
+      "Tu es venu sur les falaises de craie pour enregistrer les oiseaux qui y nichent. Au lever du soleil, une note grave emplit la crique. Les goélands se taisent. Une seconde note s’élève derrière ta tente.",
+      "Au casque, on dirait que quelqu’un plante un clou dans un mur. Là où les notes se mêlent, l’anse de ton quart en émail cogne contre le mât de la tente. Tu suspends le quart à une ficelle et tu longes la plage. Six pas, le silence. Quatre de plus, ton poignet picote. Tu poses un galet à côté de chacune des deux empreintes.",
+      "Un homme te regarde faire. « Mettez-en un à côté de ma botte gauche, aussi. » Il travaillait à la carrière, là-haut. Il n’entend plus rien de l’oreille gauche depuis des années. Ce matin, c’est par la semelle de cette botte qu’il a d’abord perçu la vibration.",
+      "Vous remontez le sentier. De petits trous percent le gazon. Le carrier sort une feuille de papier à rouler de sa blague à tabac. Quand une vague frappe le pied de la falaise, la feuille se soulève. Au ressac, elle se plaque contre le bord du trou. Tu vérifies que ta montre donne la même heure que l’enregistreur resté en bas.",
+      "Sur le sable, il dessine les anciennes galeries. L’une descend vers la mer. L’autre passe sous deux traits parallèles. Sa main s’arrête. « À midi, on nous descendait le panier au bout d’une corde. Quand maman oubliait ma cuillère, je tapais sur le tuyau. » Une vague efface la première galerie.",
+      "Le lendemain, une large bande de sable est encore à découvert à l’heure où, la veille, tu avais les pieds dans l’eau. Le premier coup, lui, tombe à la même minute. Six heures douze. De l’autre côté de la baie, le dernier wagon du convoi de marchandises disparaît dans une tranchée entre deux rochers blancs.",
+      "Un piquet jaune marque la limite des fondations du futur hôtel, juste où sa mère descendait le panier. Dernier train demain matin. Les géomètres viendront après le déjeuner. Le carrier fixe une autre feuille au piquet. « J’ai quelque chose à vous faire écouter. » Dans sa poche, tu distingues le tintement d’une cuillère parmi les clés.",
+      "Tu laisses le premier micro sur la plage. Le câble du second va jusqu’au mur de pierre de l’ancienne gare ou jusqu’au dernier trou dans l’herbe. À l’aube, il faudra choisir."
     ],
-    "mechanic": "Marquez la position de chaque son.",
+    "mechanic": "Mets les deux enregistreurs à la même heure. Laisse le premier sur la plage.",
     "tasks": [
-      "Séparez le rythme des vagues des horaires des trains."
+      "Marque les deux endroits où le quart cesse de vibrer puis se remet à trembler.",
+      "Suis le mouvement de la feuille au rythme des vagues.",
+      "Choisis où placer le second micro le dernier matin."
     ],
-    "dialogue": "Où laisserez-vous l’enregistreur ?",
+    "dialogue": "Quel son veux-tu comparer à l’enregistrement de la plage ?",
     "choices": [
       {
-        "action": "A côté du chemin de fer",
-        "ending": "Les roues excitent un tuyau de fer enterré. Sur la plage, les grottes transforment sa vibration en accord. Lors du dernier trajet, le conducteur ralentit et toute la falaise glisse doucement d'une octave."
+        "action": "Les vibrations du mur de la gare",
+        "ending": "Les roues ralentissent et le son du tuyau descend dans les graves. À l’entrée de la galerie, la note précédente résonne encore. Pendant un instant, les deux se mêlent. Après le dernier wagon, trois coups sourds traversent le mur. Sur la plage, on les entend dans un bourdonnement grave. Le carrier écarte du tuyau de fer scellé dans le béton la cuillère accrochée à son trousseau. « Je tapais trois coups. Deux en retour, elle m’avait entendu. » Tu lui tends un écouteur. Vous réécoutez le dernier train. Il te demande de garder jusqu’au bout le long silence qui suit les trois coups."
       },
       {
-        "action": "Au-dessus des trous",
-        "ending": "L'enregistrement capture l'air qui s'inverse au passage du train. Le carrier reconnaît les conduits respiratoires d'une galerie perdue. Le conseil le cartographie avant de permettre à quiconque de construire sur le promontoire."
+        "action": "Le souffle des trous dans l’herbe",
+        "ending": "Un long gémissement monte quand le train entre dans la tranchée. Entre deux vagues, le trou aspire la feuille. Même courant d’air aux trois orifices suivants. D’une poignée de sable, le carrier trace une ligne en travers du sentier. Le piquet tombe en plein dessus. Une semaine plus tard, les sondages confirment la présence d’une cavité. On déplace les fondations. Près du trou où il attendait son déjeuner, on installe un banc. Les matins sans vent, on y entend la mer tout en bas."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Isoler les vibrations enterrées",
-      "action": "La marée change mais l'accord garde le même temps. Quel disque peut tester une autre source de vibration ?",
+      "goal": "Trouve ce qui fait vibrer la falaise",
+      "action": "La pleine mer se décale, le premier coup reste ponctuel à la minute près. Quels documents demandes-tu ?",
       "investigation": {
-        "clue": "A l'aube, les mouettes s'installent sur le rebord de craie. Juste avant que le son n’atteigne la plage, chaque oiseau lève un pied puis l’autre.",
+        "clue": "Juste avant que le son n’atteigne la plage, les goélands posés sur la corniche changent de patte l’un après l’autre.",
         "options": [
-          "Un calendrier des marées hautes seul",
-          "L'horaire ferroviaire"
+          "Les seuls horaires des marées",
+          "Les relevés de passage des trains"
         ],
         "answer": 1
       },
-      "discovery": "Un train de marchandises matinal passe devant la coupe à la minute exacte où la corde commence. Un deuxième microphone placé sur la falaise capte les roues avant que le microphone de la plage n'entende la note.",
+      "discovery": "Le chef de gare déplie deux feuillets. Le train de voyageurs passe à sept heures. Les wagons de pierre sont entrés dans la tranchée à 6 h 12 les deux jours. Le galet près de la botte est dans l’alignement des rails et du tuyau.",
       "consequences": [
-        "Le conducteur s'engage à marquer la position du moteur lorsque le bruit commence. En dessous de ce point, vous trouvez l’extrémité du tuyau en fer.",
-        "Les deux enregistrements révèlent un court délai entre les roues et le souffle de l'air. Vous marquez le passage caché sur une carte de la falaise."
+        "Le conducteur indique sur ton croquis où il a senti la première secousse. Le carrier y découvre l’autre bout du tuyau. Tu frappes trois coups avec la cuillère. D’en haut, il t’en rend deux.",
+        "Grâce aux heures de passage, la géomètre repère sous le piquet un second embranchement qui tourne vers la côte. On y retrouve la poulie rouillée du panier."
       ]
     }
   },
@@ -6485,46 +6490,52 @@
     "genre": "Stratégie",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Un village agricole dispose de suffisamment de bois pour réparer une vanne avant la fonte des neiges.",
-    "cast": "Intendant de l'eau",
+    "summary": "Dans quatre jours, la neige va fondre. Tu as juste assez de bois pour réparer une vanne. Vas-tu sauver les semences ou la route du marché ?",
+    "cast": "Tu as la charge des vannes. Le charpentier, Suna la batelière et le grainetier t’épaulent.",
     "scenes": [
-      "La porte est protège les semences pour l’année prochaine. La porte ouest protège la seule route menant au marché. Douze familles vivent de la vente de fruits cette année. Chaque foyer a besoin de semences.",
-      "A la porte ouest, deux charrettes attendent côte à côte. L'un transporte des poires emballées dans de la paille, l'autre des paniers vides pour le voyage retour. L'odeur des fruits en fermentation plane déjà sur le premier chariot. Le chauffeur a commencé à rapporter à la maison les poires les plus moelleuses pour les enfants.",
-      "Votre menuisier estime trois jours pour l’une ou l’autre réparation. Le dégel commence dans quatre heures. Un propriétaire de bateau propose sa flotte en échange d'une part permanente des péages du marché.",
-      "Le propriétaire du bateau attache une corbeille de fruits entre deux bancs pour montrer à quel point elle bouge peu sur l'eau. Puis elle sort un cahier hérité de sa mère. Le dernier accord de péage porte encore les sceaux de trois conseillers enterrés depuis longtemps.",
-      "Le monastère dispose d'un grenier sec assez grand pour la moitié des graines. Son gardien peut accepter du grain ce soir si les agriculteurs le transportent eux-mêmes. Ces mêmes agriculteurs sont votre équipe de réparation."
+      "La vanne de l’est protège les semences de l’an prochain. Celle de l’ouest, l’unique route du marché. Douze familles vivent de la vente des fruits de cette année. Toutes ont besoin de grain pour semer.",
+      "À la vanne de l’ouest, le charretier coupe une poire et t’en tend la moitié. La queue est encore verte. Un cercle couleur de miel entoure les pépins. « Tu l’aurais cru, toi, qu’elle ne tiendrait pas jusqu’au marché ? » Il a trente paniers de ces poires à ses pieds.",
+      "Le charpentier a tracé deux angles sur le premier madrier. Le cadre de l’est penche depuis des années. Une fois taillé pour une vanne, le bois ne pourra plus servir à l’autre. Sur tes huit ouvriers, il lui en faut six dès l’aube, trois matins de suite. Le quatrième, les eaux de fonte descendront dans la vallée.",
+      "Tu comptes vingt-quatre sacs dans la grange de l’est. Le grenier du monastère peut en accueillir douze. Il faut une heure pour descendre à vide et remonter avec un sac. À midi, le grainetier démonte la poulie de peur que le vent ne projette les charges contre le mur. Trois trajets par personne et par matinée.",
+      "Les enfants alignent huit noix sur la table pour t’aider à compter. Tu en pousses six vers le charpentier. Avec les deux autres, six sacs monteront le premier matin, six le deuxième. Tu cherches quoi faire de ces deux ouvriers le troisième matin quand Suna entre.",
+      "Dans sa barque, elle amarre un panier entre deux bancs. L’eau clapote, les poires bougent à peine. À deux voyages par barque, ses deux embarcations emporteront vingt paniers en tout. Il lui faut deux personnes pour charger. En échange elle veut toucher une part du péage à perpétuité.",
+      "Trois sceaux figurent au bas du dernier contrat de son cahier. Les trois conseillers sont morts depuis des années. Suna gratte de l’ongle la signature de sa mère. « Cet hiver-là, les rameurs sont rentrés les mains vides. On devait reparler de notre part au printemps. »",
+      "Tu penses aux poires qui vont pourrir avant la vente. Tu lui offres un panier par chargement, payable avant de larguer les amarres. « Les quatre, c’est moi qui les choisis. » Elle désigne un panier tout en bas, emprunte le couteau du charretier et ouvre une autre poire. La chair est blanche jusqu’au cœur.",
+      "Le charpentier attend, la scie sur le genou. Tu fais rouler une noix dans ta paume. Le dernier matin, ces deux ouvriers pourront arrimer les paniers sur le quai ou négocier le prix des semences au péage avant l’entrée du marchand au village."
     ],
-    "mechanic": "Affectez les travailleurs au stockage et aux réparations de jour.",
+    "mechanic": "Répartis huit ouvriers sur trois matinées. Le charpentier en prend six chaque matin.",
     "tasks": [
-      "Calculez quelles obligations survivent à une mauvaise récolte."
+      "Compte les trajets nécessaires pour monter douze sacs.",
+      "Calcule la part des producteurs après quatre chargements.",
+      "Attribue le travail du dernier matin avant le premier coup de scie."
     ],
-    "dialogue": "Où ira le bois ?",
+    "dialogue": "Quel trait le charpentier doit-il suivre ?",
     "choices": [
       {
-        "action": "Protéger la graine",
-        "ending": "La route ouest est inondée. Vous louez les bateaux pour une saison en proposant des fruits au lieu de péages. Un tiers des pommes se gâtent sur le quai, mais chaque famille plante un plein champ au printemps."
+        "action": "Réparer la vanne de l’est",
+        "ending": "Quand la crue arrache les pavés de la route, les deux ouvriers ont serré les derniers nœuds. Vingt paniers prennent le large, quatre pour les rameurs, seize pour les producteurs. Avec les dix restés à quai, vous faites du sirop. Les enfants raclent la marmite pendant que le charretier compte sa recette. Il lui manque de quoi payer le fermage. Au printemps, les vingt-quatre sacs sont secs. Suna arrête les comptes de la dernière traversée devant tout le village."
       },
       {
-        "action": "Protéger la route",
-        "ending": "Les agriculteurs déplacent la moitié des semences pendant la nuit. La route reste ouverte et les fruits se vendent bien. L’année prochaine, le village achète des semences à ses voisins et laisse en jachère les champs les plus pauvres."
+        "action": "Réparer la vanne de l’ouest",
+        "ending": "Les trente paniers arrivent au marché. L’eau se retire de la grange et de petites pousses vertes percent la toile. Douze sacs de perdus. Au péage, les deux ouvriers ont négocié huit sacs contre une partie de la recette. Au printemps vous en semez vingt. La parcelle caillouteuse qui en demanderait quatre de plus reste en jachère. Pour une fois le charretier peut payer son fermage d’avance. C’est sa terre qui reste nue."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Gardez une réserve sèche pour le printemps",
-      "action": "Quel endroit peut stocker les graines au-dessus de l’eau sans utiliser de bois de réparation ?",
+      "goal": "Garantis une mesure équitable pour les prêts de grain",
+      "action": "Comment vérifier qu’un boisseau vaut autant dans les deux villages ?",
       "investigation": {
-        "clue": "Les charpentiers ont posé le bois au bord de l'eau. De l'autre côté de la vallée, une lampe brûle dans une haute fenêtre où une poulie en bois est toujours suspendue au-dessus de la porte du monastère.",
+        "clue": "Près de la poulie, le grainetier a posé une mesure en cuivre à la fenêtre. Deux sceaux sont frappés sur l’anse. Les marchands changent de mesures chaque année.",
         "options": [
-          "Le grenier du monastère",
-          "La partie la plus basse de la route ouest"
+          "Comparer avec la mesure commune du monastère",
+          "Adopter celle du premier marchand"
         ],
         "answer": 0
       },
-      "discovery": "Une vieille mesure à grains dans le grenier porte les noms de deux villages. Le détenteur propose d'enregistrer les sacs séparément afin que les semences empruntées puissent être restituées après la récolte.",
+      "discovery": "Les douze boisseaux du marchand ne remplissent que dix fois la mesure du monastère. Le grainetier ouvre un registre par village avec la même unité pour les deux.",
       "consequences": [
-        "Les équipages des bateaux rapportent l'ancienne mesure avec les premières graines sèches. Pour la première fois, un village isolé par les eaux peut prêter des céréales à son voisin.",
-        "Lorsque la route s'ouvre, le gardien rend les sacs dans l'ordre d'arrivée. L'exploitation agricole la plus pauvre reçoit ses semences avant que les marchands ne commencent à les décharger."
+        "Suna rapporte la mesure en cuivre. Pour la première fois, vous prêtez deux boisseaux aux voisins. Ils inscrivent eux-mêmes leur dette dans les deux registres.",
+        "À la vue des registres, le marchand complète les huit sacs. La fille du charretier sème une poignée de grain le long de la parcelle, près de la borne. Elle apporte la première gerbe à son père."
       ]
     }
   },
@@ -6536,46 +6547,53 @@
     "genre": "Fiction",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Une femme vend une assiette de son service de mariage tous les dimanches jusqu'à ce qu'un inconnu lui rende l'ensemble.",
-    "cast": "Commerçant du marché",
+    "summary": "Chaque dimanche, ta mère vend une assiette de son service de mariage. Le douzième dimanche, un inconnu les rapporte toutes les douze.",
+    "cast": "Tu tiens un étal au marché avec ta mère. Un cuisinier et une professeure de danse passent vous voir.",
     "scenes": [
-      "Ta mère a utilisé l'argent pour des cours de danse. Après chaque vente, elle comptait les pièces dans un mouchoir et s'entraînait à un nouveau pas entre les étals du marché. Elle n’a jamais porté son alliance en classe.",
-      "Sur le chemin du retour, elle s'est tenue sur l'étroite bande de pavés lisses située devant les magasins fermés. Un reflet dans une fenêtre sombre lui donna un partenaire pour quelques pas. Quand le trottoir était épuisé, elle prenait le bras et demandait à être conduite sur les pavés.",
-      "Le douzième dimanche, un homme décharge une boîte d'assiettes bleues familières. Il les a achetés pour un restaurant qui a fait faillite avant son ouverture. Il voudrait récupérer son argent. Ta mère l'a déjà dépensé.",
-      "L'homme a aussi apporté le menu. Un imprimeur lui en a donné une centaine d'exemplaires à crédit. Il n'y a qu'un seul plat dessus, des lentilles cuites lentement avec des oignons, suivi d'un espace vide où il voulait écrire le nom d'un dessert différent chaque matin.",
-      "Ce soir-là, son professeur de danse vous demande si vous connaissez quelqu'un qui puisse préparer le dîner de douze personnes. L'homme est toujours assis sur la boîte vide, polissant une assiette avec sa manche."
+      "Vous avez sorti les assiettes bleues du buffet après les obsèques de ton père. Les voisins étaient venus distribuer le halva. Entre deux assiettes, ta mère a trouvé une coupure de journal jaunie. La semaine de ta naissance, une école de danse avait ouvert au-dessus d’un cinéma. Elle avait entouré l’annonce quatre fois au crayon bleu.",
+      "Le dimanche suivant, elle a posé une assiette au bout de l’étal. En fin d’après-midi, un garçon est venu en demander le prix. La semaine d’après, il est revenu à la même heure. À sa troisième visite, plus besoin de papier d’emballage. Il avait un linge doux sous le bras.",
+      "Avec cet argent, ta mère se payait des cours de danse. Après chaque vente, elle comptait ses pièces dans un mouchoir et essayait un nouveau pas entre les étals. Jamais elle ne portait son alliance au cours.",
+      "Un jour, tu lui as couru après avec la bague, pensant qu’elle l’avait oubliée. « Donne un peu ta main. » Elle t’a passé la bague au doigt et t’a fait tourner. La soudure en relief t’a éraflé la paume. Dès lors, tous les dimanches, c’est toi qui gardais l’alliance.",
+      "Au retour, elle suivait l’étroite bande de dalles lisses devant les boutiques fermées. Le temps de quelques pas, son reflet dans une vitrine sombre lui servait de cavalier. Aux premiers pavés, elle prenait ton bras et te demandait de la guider.",
+      "Le douzième dimanche, le garçon paie le matin et prend la dernière assiette après le cours de midi. À la fermeture, un homme déballe devant vous les douze assiettes dans le même linge. C’est son oncle. Il a dû vider son restaurant avant même d’avoir allumé les fourneaux. Il veut récupérer son argent. Ta mère a déjà payé sa dernière leçon.",
+      "Il a apporté le menu. L’imprimeur lui en a tiré cent à crédit. Un seul plat, des lentilles mijotées aux oignons. En dessous, un blanc où il comptait inscrire chaque matin un dessert différent.",
+      "Ta mère y écrit « Gâteau à l’orange ». « Vous y mettrez le zeste, hein ? » Pour la première fois, il lève la tête. « Avec la râpe fine. Si on arrive au blanc, ça devient amer. » Il prend le crayon et dessine une orange à côté du gâteau.",
+      "Le soir, la professeure de danse te demande si tu connais quelqu’un qui pourrait faire à dîner pour douze. L’homme est toujours assis sur la caisse vide, à astiquer une assiette avec sa manche.",
+      "Ta mère lisse sa jupe. « Si on fait la cuisine, qui va danser avec moi ? C’est la première fois que je danse en public. » Au fond de ta poche, tu retrouves du doigt la soudure. La collecte de la professeure peut couvrir la facture de l’imprimeur ou une heure de musique de plus. Tu as payé la place au marché ce matin."
     ],
-    "mechanic": "Découvrez ce que l'acheteur espérait cuisiner.",
+    "mechanic": "Découvre ce que ta mère et le cuisinier accepteraient chacun de leur côté.",
     "tasks": [
-      "Offrez un règlement que votre mère peut se permettre."
+      "Fais le lien entre la petite annonce et les ventes du dimanche.",
+      "Demande au cuisinier ce qu’il peut préparer pour douze avec ses provisions.",
+      "Décide qui touchera l’argent et qui restera au marché."
     ],
-    "dialogue": "Qu'allez-vous mettre sur la table ?",
+    "dialogue": "Que feras-tu quand ta mère entrera en piste ?",
     "choices": [
       {
-        "action": "Organiser un souper",
-        "ending": "L'homme fait cuire des lentilles avec des oignons brûlés. Votre mère lui apprend à tourner lentement pendant que les assiettes trempent. Ils dirigent un club de souper du dimanche depuis neuf ans et ne s'accordent jamais sur l'identité de l'auteur de l'idée."
+        "action": "Mettre douze couverts",
+        "ending": "Tu noues ton tablier et tu éminces les oignons. D’une louche d’eau, le cuisinier décolle les sucs caramélisés au fond de la marmite. Les douze assiettes vont aux danseurs. Vous vous partagez le fond de la marmite. L’imprimeur est payé. Pendant que les assiettes trempent, ta mère apprend au cuisinier à tourner lentement. Neuf ans plus tard, vous mettez toujours cette table le dimanche. Tu tiens les comptes. Sous l’orange du premier menu, ta mère a écrit « Vaisselle à la charge du garçon et de son oncle »."
       },
       {
-        "action": "Offrez-lui le stand",
-        "ending": "Il vend onze assiettes et en garde une pour sa cuisine. Votre mère donne sa première représentation publique sur la place du marché. Ensuite, il lui sert une tranche de gâteau à l'orange sur la dernière assiette bleue."
+        "action": "Prêter ton étal au cuisinier",
+        "ending": "Tu paies une heure de plus aux musiciens. Le cuisinier marque les prix au dos des menus et vend onze assiettes. Il règle l’imprimeur et enveloppe la dernière. Sur la place, ta mère te tend la main. Cette fois, c’est elle qui te fait tourner. Aux dernières notes, le cuisinier revient de la boulangerie. Deux fines tranches de gâteau à l’orange sur l’assiette bleue. Ta mère goûte un éclat de zeste du bout de la langue. « Vous vous êtes arrêté juste avant le blanc. »"
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Identifiez l'assiette que votre mère a gardée en dernier",
-      "action": "Comment retrouver l’assiette qu’elle utilisait chaque matin parmi onze assiettes identiques ?",
+      "goal": "Retrouve l’assiette du petit déjeuner",
+      "action": "Laquelle des douze assiettes au même motif servait tous les matins ?",
       "investigation": {
-        "clue": "Votre mère remuait son thé exactement huit fois. Encore aujourd’hui, alors qu’elle attend que l’inconnu ait fini de déballer, ses doigts tracent un petit cercle dans les airs.",
+        "clue": "Ta mère comptait jusqu’à huit en remuant son thé, puis posait la cuillère à droite de la tasse. Pendant que le cuisinier empile les assiettes, sa main refait le même geste.",
         "options": [
-          "Comptez à nouveau les assiettes dans la boîte",
-          "Cherchez une bague usée sous la glaçure"
+          "Recompte les assiettes",
+          "Cherche une trace d’usure dans l’émail"
         ],
         "answer": 1
       },
-      "discovery": "Un fin croissant marque l'endroit où elle a posé sa cuillère à café. L’homme se souvient avoir acheté cette assiette le jour où elle a dansé pour la première fois à côté de son stand.",
+      "discovery": "La pointe de la cuillère a creusé un mince croissant dans l’émail bleu. Sous l’assiette, douze traits de crayon. Ta mère en ajoutait un après chaque leçon.",
       "consequences": [
-        "Il lui sert des lentilles dans l'assiette usée. En fin de soirée, elle utilise la cuillère pour lui apprendre le rythme de sa danse préférée.",
-        "L'unique assiette de sa cuisine a un petit croissant sur le bord. Chaque dimanche, ta mère apporte une cuillère et quelque chose de chaud à mettre dessus."
+        "Tu lui donnes l’assiette au croissant. À la fin du repas, elle frappe huit coups de cuillère sur la marque. Avant le neuvième, le cuisinier est debout.",
+        "C’est celle que le cuisinier a gardée. Le dimanche suivant, ta mère arrive avec une cuillère en poche. Ils font tourner l’assiette pour attribuer la première part. Le croissant s’arrête devant toi."
       ]
     }
   },

@@ -6435,45 +6435,50 @@
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
     "summary": "Kıyıda her sabah yalnızca üç dakika duyulan bir akor var. Demiryolu kapanmadan son kaydı sen alacaksın.",
-    "cast": "Ses kayıt uzmanı",
+    "cast": "Kıyıda kuş seslerini kaydeden bir ses uzmanı ve emekli bir taş ocağı işçisi",
     "scenes": [
       "Tebeşir kayalıklarına kuş seslerini kaydetmeye geldin. Gün doğarken pes bir ses kumsalı doldurdu. Martılar sustu. Sonra çadırının arkasından ikinci bir nota yükseldi.",
-      "Çadır direğine asılı metal kupanın kulpu iki ses birleşince direğe düzenli aralıklarla vuruyor. Kumsalda altı adım ötede susuyor. Birkaç adım daha atınca kaydı bozacak kadar yüksek sesle yeniden başlıyor.",
-      "Mikrofonları içeri taşıyınca çimenlerin arasında sıra sıra delikler buldun. Her dalgada deliklerden hava üflüyor. Emekli bir taş ocağı işçisi burnun altından geçen eski bir tüneli hatırlıyor.",
-      "Taş ocağının eski işçisi kumlara çubukla galerileri çiziyor. Bir kol denize gidiyor. Öteki uçurum kıyısında iki paralel çizginin altında bitiyor. Fotoğrafını çekemeden bir dalga ilk kolu siliyor.",
-      "Ertesi gün deniz geç yükseldi ama akor aynı dakikada başladı. Tam o sırada körfezin karşısında sabah treni yarma geçide girdi. Yarın son sefer yapılacak."
+      "Kaydı kulaklıkla dinleyince birinin duvara çivi çaktığını sanıyorsun. Sesler üst üste bindiğinde çadır direğindeki emaye kupanın kulpu demire vuruyor. Kupayı bir ipe asıp kıyı boyunca yürüyorsun. Altı adımda susuyor. Dört adım sonra bileğin titriyor. Ayak izlerinin yanına birer taş koyuyorsun.",
+      "Sahilde seni izleyen adam, taşlara bakıp «Bir tane de benim sol çizmenin yanına koy» diyor. Vaktiyle yukarıdaki ocakta çalışmış. Sol kulağı yıllardır duymuyor. O sabah sesi önce çizmesinin tabanında hissetmiş.",
+      "Birlikte patikadan yukarı çıkıyorsunuz. Çimde küçük delikler var. Adam cebinden tütün kesesini çıkarıp sana ince bir sarma kâğıdı veriyor. Deliğin üstüne tuttuğun kâğıt kıpırdamıyor. Her dalga kayalığın dibine vurduğunda kâğıt havalanıyor. Dalgalar çekilirken deliğin ağzına yapışıyor. Sahilde bıraktığın kayıt cihazının saatiyle kol saatini karşılaştırıyorsun.",
+      "Aşağıda kumun üstüne eski galerileri çiziyor. Bir kol denize iniyor. Öteki iki paralel çizginin altına giriyor. Adamın eli tam burada duruyor. «Öğlen paydosunda yemek sepetini iple buradan indirirlerdi. Annem kaşığı koymayı unuttu mu boruya vururdum.» Bir dalga denize giden kolu siliyor.",
+      "İkinci sabah, bir gün önce suya bastığın saatte önünde hâlâ geniş bir kum şeridi var. Buna karşılık kayıttaki ilk vuruşun saati hiç değişmemiş. Altıyı on iki geçiyor. Körfezin karşısında yük vagonlarının sonuncusu da iki beyaz kaya arasındaki yarmada kayboluyor.",
+      "Annesinin sepeti indirdiği yerde sarı bir kazık buluyorsunuz. Yeni otelin temel sınırı. Yarın sabah tren son kez geçecek. Öğleden sonra ölçüm ekibi geliyor. Adam kazığa kesesinden bir kâğıt daha bağlıyor. «Sana bir şey dinleteceğim» diyor. Beklerken cebindeki anahtarların arasında bir kaşığın şıngırdadığını duyuyorsun.",
+      "Kumsaldaki mikrofonun yerini değiştirmiyorsun. İkinci mikrofonun kablosu ya eski istasyonun taş duvarına kadar uzanıyor ya da çimdeki son deliğe. İlk ışıkta ikisinin de başında olamazsın."
     ],
-    "mechanic": "Seslerin geldiği yerleri işaretle.",
+    "mechanic": "İki kayıt cihazının saatini eşleştir. Birini kumsalda sabit tut.",
     "tasks": [
-      "Dalgaların aralığını tren saatleriyle karşılaştır."
+      "Kupanın sustuğu yerle yeniden titrediği yeri işaretle.",
+      "Sarma kâğıdının yönünü dalgalarla karşılaştır.",
+      "Son sabah ikinci mikrofonu nereye koyacağını seç."
     ],
-    "dialogue": "Son sabah mikrofonu nereye bırakacaksın?",
+    "dialogue": "Hangi sesi kumsaldaki kayıtla karşılaştıracaksın?",
     "choices": [
       {
-        "action": "Demiryoluna bırak",
-        "ending": "Tekerlekler toprağa gömülü bir demir boruyu titretiyor. Kıyıdaki mağaralar bu titreşimden bir akor çıkarıyor. Son seferde makinist yavaşlayınca bütün kayalık bir oktav aşağı kaydı."
+        "action": "İstasyon duvarındaki titreşimi",
+        "ending": "Tekerlekler yavaşladıkça borudan gelen ses pesleşiyor. Denize açılan galeride hâlâ önceki nota çınlıyor. İkisini bir an için birlikte duyuyorsun. Son vagondan sonra duvarda üç tok vuruş duyuluyor. Kumsaldaki mikrofon üçünü de daha pes bir uğultunun içinde yakalıyor. İşçi anahtarlığına taktığı eski kaşığı betona gömülü demir borudan çekiyor. «Üç kere vururdum. İki kere vurursa duymuş demekti.» Kulaklığın bir tekini ona veriyorsun. İkiniz son seferin kaydını bir daha dinliyorsunuz. Üç vuruşun ardından uzunca bir sessizlik var. Kaydı o sessizliğin sonuna kadar saklamanı istiyor."
       },
       {
-        "action": "Deliklerin üstüne yerleştir",
-        "ending": "Kayıtta tren geçerken hava akımının yön değiştirdiği duyuluyor. İşçi, kayıp galerinin havalandırma deliklerini tanıdı. Belediye buruna inşaat izni vermeden önce galeriyi haritaya işledi."
+        "action": "Çimdeki deliklerden geçen havayı",
+        "ending": "Tren yarmaya girerken dalgaların arasına uzun bir uğultu karışıyor. İki dalganın arasında kâğıt birden içeri çekiliyor. Sıradaki üç delikte aynı şey oluyor. İşçi bir avuç kumla patikanın üstüne hattı çiziyor. Sarı kazık o çizginin tam ortasında. Ölçüm ekibi ertesi hafta boşluğu doğrulayınca temel yeri değişiyor. Otelin duvarı yapılırken yaşlı adamın eskiden sepet beklediği deliğin yanına bir bank koyuyorlar. Rüzgârsız sabahlarda orada oturup aşağıdaki denizi dinleyebiliyorsun."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Titreşimin kaynağını bul",
-      "action": "Gelgitin saati her gün değişiyor. Ses hep aynı dakikada duyuluyorsa hangi çizelgeye bakarsın?",
+      "goal": "Kayalığı neyin titrettiğini bul",
+      "action": "Denizin yükseldiği saat değişirken ilk vuruşun saati sabit kaldı. Hangi çizelgeyi istersin?",
       "investigation": {
-        "clue": "Gün ağarırken martılar beyaz kayalığa konuyor. Ses kıyıya varmadan hemen önce hepsi önce bir ayağını kaldırıyor, sonra ötekini.",
+        "clue": "Ses kumsala ulaşmadan hemen önce beyaz kayaya dizilmiş martılar sırayla ayak değiştiriyor.",
         "options": [
-          "Yalnızca gelgit takvimine",
-          "Tren seferlerine"
+          "Yalnızca gelgit takvimini",
+          "Trenlerin geçiş kayıtlarını"
         ],
         "answer": 1
       },
-      "discovery": "Sabah yük treni yarmadan geçerken o akor duyuluyor. Kayalıktaki mikrofon tekerleklerin sesini kumsaldakinden önce alıyor.",
+      "discovery": "İstasyondaki görevli önüne iki çizelge seriyor. Yolcu treni yedide. Taş yüklü vagonların yarmaya giriş saati iki sabah da 06.12. Dün işçinin çizmesinin yanına koyduğun taş, raylardan eski boruya uzanan çizginin üstünde.",
       "consequences": [
-        "Makinist ses başladığında lokomotifin nerede olduğunu işaretliyor. Tam altında demir borunun ucunu buluyorsun.",
-        "İki kaydı üst üste koyunca tekerleklerin takırtısıyla hava uğultusu arasındaki gecikmeyi ölçüyorsun. Gizli geçidi haritaya işliyorsun."
+        "Son treni kullanan makinist, ilk sarsıntıyı hissettiği yeri krokiye işliyor. İşçi borunun öteki ucunu orada buluyor. Sen kaşıkla üç kez vuruyorsun. O, yukarıdan iki kez karşılık veriyor.",
+        "Trenin geçiş saatini haritaya ekleyince harita mühendisi, kazığın altından dönüp kıyıya uzanan ikinci bir kolu da arıyor. Eski yemek sepetinin paslı makarası o kolda bulunuyor."
       ]
     }
   },
@@ -6485,46 +6490,52 @@
     "genre": "Strateji",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Kar erimeden iki bent kapağından yalnızca birini onaracak kadar keresteniz var.",
-    "cast": "Su işleri sorumlusu",
+    "summary": "Kar dört gün sonra çözülüyor. Tek bir bendin kapağını onaracak keresten var. Pazara giden yolu mu kurtaracaksın, tohumluğu mu?",
+    "cast": "Bentlerden sen sorumlusun. Marangoz, kayıkçı Suna ve ambarcıyla çalışıyorsun.",
     "scenes": [
       "Doğu kapağının ardında gelecek yılın tohumluğu var. Batıdaki, pazara giden tek yolu koruyor. On iki aile bu yıl sattığı meyveyle geçiniyor. Tohumaysa köydeki herkesin ihtiyacı var.",
-      "Batı kapağında iki araba yan yana bekliyor. Birinde samana sarılı armutlar, ötekinde dönüş için boş sepetler var. İlk arabadan şimdiden ekşi bir koku yükseliyor. Arabacı en yumuşak armutları çocuklarına götürmeye başlamış.",
-      "Marangoz hangi kapağı seçersen seç üç gün istiyor. Kar dört gün sonra çözülmeye başlayacak. Kayıkların sahibi pazar yolunun geçiş ücretinden kalıcı pay alırsa bütün filosunu emrine verecek.",
-      "Kayıkçı iki oturak arasına bir sepet bağlayıp suda ne kadar az sallandığını gösteriyor. Sonra annesinden kalma bir defter çıkarıyor. Son geçiş anlaşmasında çoktan toprağa verilmiş üç meclis üyesinin mührü var.",
-      "Manastırın kuru çatı katına tohumun yarısı sığıyor. Ambarcı bu gece çiftçiler sırtlarında getirirse çuvalları alacak. Ama kapağı da aynı çiftçiler onaracak."
+      "Batı bendinde arabacı bir armudu ikiye yarıp sana uzatıyor. Sapı hâlâ yeşil. İçinde çekirdeklerin çevresini bal rengi bir halka sarmış. «Sen bunu pazara kadar dayanır sanır mıydın?» Ayaklarının dibinde aynı armutlardan otuz sepet var.",
+      "Marangoz ilk kalasın ucuna iki farklı açı çizmiş. Doğu yuvası yıllar önce yana yatmış. Birine göre kestiği tahtayı ötekinde kullanamazsın. Sekiz kişiden altısını üç sabah gün doğarken yanında istiyor. Dördüncü sabah eriyen kar vadiye inecek.",
+      "Doğu ambarında yirmi dört çuvalı tek tek sayıyorsun. Manastırın tavan arasına on ikisi sığıyor. Yokuşu boş inip dolu çıkmak bir saat. Öğlen rüzgârı başlayınca ambarcı, yükler duvara çarpmasın diye makarayı söküyor. Her işçi öğlene kadar üç sefer yapabilir. Her seferde tek çuval.",
+      "Çocuklar hesap için sofraya sekiz ceviz diziyor. Altısını marangozun önüne sürüyorsun. Kalan ikisiyle ilk sabah altı, ikinci sabah altı çuval taşınır. Üçüncü sabah boşta kalan iki kişiyle ne yapacağını düşünürken kayıkçı Suna çıkageliyor.",
+      "Kayığında iki oturak arasına bir sepet bağlıyor. Su dalgalanıyor, armutlar yerinden oynamıyor. İki kayık ikişer sefer yaparsa yirmi sepet taşır. Yüklemede iki kişi ister. Karşılığında geçiş ücretinden süresiz pay istiyor.",
+      "Defterinde son anlaşmanın altında üç mühür var. Üçünün sahibi de yıllar önce ölmüş. Suna annesinin imzasını tırnağıyla kazıyor. «O kış kürekçiler eve eli boş döndü. Bizim payı baharda konuşacaktık.»",
+      "Satamadan çürüyecek armutları düşünüyorsun. Suna’ya her kayık yükünden bir sepeti daha yola çıkmadan vermeyi öneriyorsun. «Dördünü ben seçerim.» En dipteki sepeti gösteriyor. Arabacıdan bıçağını alıp bir armut daha kesiyor. Bu sefer içi bembeyaz.",
+      "Marangoz testereyi dizine dayamış bekliyor. Cevizlerden birini avucunda çeviriyorsun. O iki kişi son sabah ya rıhtımda yük bağlayacak ya da tüccar gelmeden önce yol başında köy için tohum pazarlığı yapacak."
     ],
-    "mechanic": "Her gün kaç kişinin tahıl taşıyacağını, kaç kişinin kapakları onaracağını belirle.",
+    "mechanic": "Sekiz işçiyi üç sabah boyunca paylaştır. Marangoz her sabah altı kişi istiyor.",
     "tasks": [
-      "Hasat kötü geçse bile hangi sözleri tutabileceğini hesapla."
+      "On iki çuvalı yukarı çıkarmak için gereken seferleri hesapla.",
+      "Dört kayık yükünden üreticiye kaç sepet kalacağını bul.",
+      "Kalas kesilmeden üçüncü sabahın işini belirle."
     ],
-    "dialogue": "Kereste nereye gidecek?",
+    "dialogue": "Marangoz hangi çizgiden kessin?",
     "choices": [
       {
-        "action": "Tohumları koru",
-        "ending": "Batı yolunu su basıyor. Kayıkçılara geçiş gelirinden pay vermek yerine meyveyle ödeme yapıp bir mevsimlik anlaşıyorsun. Elmaların üçte biri rıhtımda çürüyor ama baharda her aile tarlasının tamamını ekebiliyor."
+        "action": "Doğu bendini onar",
+        "ending": "Su batı yolunun taşlarını söktüğünde son iki işçi iskeledeki düğümleri sıkmış oluyor. Yirmi sepet suya açılıyor. Dördü kürekçilerin, on altısı çiftçilerin. Rıhtımda kalan on sepeti kaynatıp pekmez yapıyorsunuz. Arabacı, kirasına yetmeyen satış parasını sayarken tencerenin dibini çocuklar sıyırıyor. İlkbaharda yirmi dört çuvalın hepsi kuru. Suna son seferin sayfasını köyün önünde kapatıyor."
       },
       {
-        "action": "Yolu koru",
-        "ending": "Çiftçiler bir gecede tohumluğun yarısını taşıyor. Yol açık, meyve para ediyor. Ertesi yıl köy komşularından tohum satın alıyor. En verimsiz tarlalar nadasa kalıyor."
+        "action": "Batı bendini onar",
+        "ending": "Otuz sepet de pazara varıyor. Doğu ambarındaki su çekilince çuvalların üstünde yeşil filizler görüyorsun. Oradaki on iki çuvalı kaybettin. Yol başındaki iki işçi, meyve parasından ayırdığın payla sekiz çuvalın fiyatını tüccar gelmeden bağlamış. Baharda yirmi çuval ekiyorsunuz. Dört çuvallık taşlı tarla nadasa kalıyor. Arabacı ilk kez kirasını peşin ödeyebiliyor. Boş kalan tarla onun."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Bahara tohumluk ayır",
-      "action": "Onarım için ayrılan kalaslara dokunmadan tohumları nerede kuru tutabilirsin?",
+      "goal": "Tohum borcunu adil bölüştür",
+      "action": "İki köyde de bir kile aynı miktar mı? Nasıl sınarsın?",
       "investigation": {
-        "clue": "Marangozlar kalasları suyun kıyısına dizmiş. Vadinin karşı yamacında, manastır kapısının üstündeki tahta makaranın hemen ardında bir kandil yanıyor.",
+        "clue": "Ambarcı makaranın yanındaki pencereye bakır bir kap koymuş. Sapında iki köyün damgası var. Pazarcılar kendi kaplarını her yıl değiştiriyor.",
         "options": [
-          "Manastırın çatı katında",
-          "Batı yolunun en alçak yerinde"
+          "Manastırdaki ortak ölçüyle karşılaştır",
+          "Pazara gelen ilk tüccarın ölçüsünü kullan"
         ],
         "answer": 0
       },
-      "discovery": "Tavan arasındaki eski kilenin üstünde iki köyün adı kazılı. Ambarcı, hasattan sonra borçlar ödenebilsin diye çuvalları ayrı ayrı kaydetmeyi öneriyor.",
+      "discovery": "Manastırdaki kileyle ölçünce tüccarın on iki kap diye yazdığı buğday on kap çıkıyor. Ambarcı her iki köy için aynı ölçüyle birer teslim defteri açıyor.",
       "consequences": [
-        "Kayıkçılar ilk kuru tohumlarla birlikte eski kileyi de getiriyor. Suların kuşattığı köy ilk kez komşusuna tahıl verebiliyor.",
-        "Yol açılınca ambarcı çuvalları geliş sırasıyla dağıtıyor. Tüccarlar yük indirmeye başlamadan en yoksul çiftçi tohumunu alıyor."
+        "Suna dönüşte ortak kileyi de getiriyor. Komşu köye ilk kez iki kile ödünç veriyorsunuz. Borç alanlar geri verecekleri miktarı iki deftere de kendileri yazıyor.",
+        "Defterleri gören tüccar sekiz çuvalın eksiğini tamamlıyor. Kenara ayırdığınız bir avuçla arabacının kızı sınır taşı boyunca bir sıra buğday ekiyor. Kız ilk demeti babasına götürüyor."
       ]
     }
   },
@@ -6537,45 +6548,52 @@
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
     "summary": "Annen her pazar çeyizinden bir tabak satıyor. On ikinci pazar bir yabancı bütün takımı geri getiriyor.",
-    "cast": "Pazarcı",
+    "cast": "Pazarda annenle aynı tezgâhı paylaşıyorsun. Bir aşçı, bir de dans hocası geliyor.",
     "scenes": [
+      "Mavi tabakları babanın cenazesinin ertesi günü dolaptan çıkardınız. Komşular helva dağıtmaya gelmişti. Annen iki tabağın arasından sararmış bir gazete parçası çekti. Sen doğduğun hafta bir sinemanın üst katında dans kursu açılmış. İlanı mavi kalemle dört kere daire içine almış.",
+      "Sonraki pazar tezgâhın ucuna bir tabak koydu. Akşamüstü bir oğlan gelip fiyatını sordu. Ertesi hafta aynı saatte yine geldi. Üçüncü gelişinde kâğıda sarmana gerek kalmadı. Kolunun altında yumuşak bir bezle gelmişti.",
       "Annen parayı dans derslerine harcıyordu. Her satıştan sonra bozuklukları mendiline sayar, tezgâhların arasında yeni bir adım denerdi. Derse giderken alyansını hiç takmazdı.",
+      "Bir kere alyansı evde unutmasın diye peşinden koştun. «Şu elini ver hele.» Parmağını yüzüğün içinden geçirdi. Sonra seni döndürdü. Çıkıntılı lehim yeri avucunu çizdi. O günden sonra yüzüğü her pazar sen taşıdın.",
       "Eve dönerken kapalı dükkânların önündeki dar, düzgün döşemeden ayrılmazdı. Karanlık vitrindeki yansıması birkaç adım ona eşlik ederdi. Kaldırım bitince koluna girer, arnavutkaldırımında onu senin yönlendirmeni isterdi.",
-      "Adam sandıktan tanıdık mavi tabakları çıkarıyor. Daha açılmadan batmış bir lokanta için almış hepsini. Parasını geri istiyor. Annen çoktan harcamış.",
+      "On ikinci pazar çocuk parasını sabah bırakıyor. Son tabağı annen öğle dersinden dönünce alıyor. Tezgâhı toplarken bir adam aynı bezle sarılmış on iki tabağı önünüze diziyor. Çocuğun dayısıymış. Lokantanın ocağını yakamadan dükkânı boşaltmak zorunda kalmış. Parayı geri istiyor. Annen son dersin ücretini öğlen ödedi.",
       "Adam yanında menüyü de getirmiş. Matbaacı veresiye yüz tane basmış. Tek yemek var. Ağır ateşte soğanla pişmiş mercimek. Altına her sabah başka bir tatlının adını yazmak için boşluk bırakmış.",
-      "O akşam dans hocası on iki kişiye yemek çıkaracak birini tanıyıp tanımadığını soruyor. Adam hâlâ boş sandığın üstünde oturmuş, bir tabağı koluyla parlatıyor."
+      "Annen boşluğa «Portakallı kek» yazıyor. «Kabuğunu da rendelersin, değil mi?» Adam ilk defa başını kaldırıyor. «Rendenin ince tarafıyla. Beyazına gelirsen acıtır.» Kalemi alıp kekin yanına bir portakal çiziyor.",
+      "O akşam dans hocası on iki kişiye yemek çıkaracak birini tanıyıp tanımadığını soruyor. Adam hâlâ boş sandığın üstünde oturmuş, bir tabağı koluyla parlatıyor.",
+      "Annen eteğini düzeltiyor. «Yemek çıkarsa kim dans edecek benimle? Herkesin önünde ilk defa bu akşam döneceğim.» Cebinde yüzüğün pütürlü yerini buluyorsun. Hocanın gece için topladığı para ya aşçının matbaa borcunu kapatır ya da müzisyenler bir saat daha kalır. Tezgâhın kirasını sen sabah ödedin."
     ],
-    "mechanic": "Tabakları satın alan adamın ne pişirmek istediğini öğren.",
+    "mechanic": "Tabakları alan aşçıyla annenin ayrı ayrı neye razı olacağını öğren.",
     "tasks": [
-      "Annenin de karşılayabileceği bir çözüm öner."
+      "Gazetedeki ilanla pazar günkü satışların bağını kur.",
+      "Aşçının elindeki malzemelerle on iki kişiye ne çıkaracağını sor.",
+      "Parayı kimin alacağına ve tezgâhta kimin kalacağına karar ver."
     ],
-    "dialogue": "Masaya ne koyacaksın?",
+    "dialogue": "Annen dansa çıkarken sen ne yapacaksın?",
     "choices": [
       {
-        "action": "Akşam yemeği düzenle",
-        "ending": "Adam soğanı iyice kavurup mercimeği pişiriyor. Tabaklar suda beklerken annen ona ağır ağır dönmeyi öğretiyor. Dokuz yıldır her pazar akşamı sofra kuruyorlar. Fikrin kimden çıktığında hâlâ anlaşamadılar."
+        "action": "On iki kişilik sofrayı kur",
+        "ending": "Önlüğünü takıp soğanları sen doğruyorsun. Adam tencereye yapışan tatlı kahverengi parçaları bir kepçe suyla çözüyor. On iki tabak da dansçıların önünde. İkiniz tencerede kalanı paylaşıyorsunuz. Matbaacı parasını alıyor. Bulaşıklar suda beklerken annen aşçıya ağır ağır dönmeyi öğretiyor. Dokuz yıl sonra hâlâ her pazar orada sofra kuruyorsunuz. Hesabı sen tutuyorsun. İlk akşamın menüsünde portakalın altında annenin el yazısıyla «Bulaşığı oğlanla dayısı yıkayacak» yazıyor."
       },
       {
-        "action": "Tezgâhı ona bırak",
-        "ending": "Adam on bir tabağı satıp birini mutfağına ayırıyor. Annen ilk kez pazar meydanında seyirci önünde dans ediyor. Gösteri bitince adam son mavi tabakta ona bir dilim portakallı kek getiriyor."
+        "action": "Tezgâhı aşçıya bırak",
+        "ending": "Müzisyenlere bir saat daha çalmaları için parayı veriyorsun. Adam boş menülerin arkasına fiyat yazıp on bir tabak satıyor. Matbaa borcunu kapatınca sonuncuyu bezine sarıyor. Meydanda annen elini uzatıyor. Bu kez dönüşte seni o yönlendiriyor. Müzik bittiğinde aşçı fırından dönüyor. Son mavi tabakta iki ince dilim portakallı kek var. Annen kabuğu dilinin ucuyla yokluyor. «Tam beyazına gelmeden durmuşsun.»"
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Annenin en sona sakladığı tabağı bul",
-      "action": "Birbirinin eşi on bir tabaktan hangisini her sabah kullandığını nasıl anlarsın?",
+      "goal": "Annenin kahvaltı tabağını bul",
+      "action": "Aynı desenli on iki tabaktan hangisi her sabah sofraya çıkmış?",
       "investigation": {
-        "clue": "Annen çayını karıştırırken hep sekize kadar sayardı. Şimdi de yabancının kutuyu boşaltmasını beklerken parmakları havada küçük daireler çiziyor.",
+        "clue": "Annen çayını karıştırırken sekize kadar sayardı. Sonra kaşığı fincanın sağına bırakırdı. Aşçı tabakları üst üste koyarken eli yine aynı hareketi yapıyor.",
         "options": [
-          "Kutudaki tabakları yeniden say",
+          "Tabakları bir daha say",
           "Sırın aşındığı yeri ara"
         ],
         "answer": 1
       },
-      "discovery": "Çay kaşığını dayadığı yerde ince bir hilal var. Adam o tabağı annenin tezgâh başında ilk kez dans ettiği gün aldığını hatırlıyor.",
+      "discovery": "Kaşığın ucu mavi sırda ince bir hilal açmış. Tabağı çevirince altına kurşunkalemle çizilmiş on iki küçük çizgi buluyorsun. Annen her dersten sonra bir çizgi atmış.",
       "consequences": [
-        "Adam mercimeği o tabağa koyuyor. Akşamın sonunda annen en sevdiği dansın ritmini kaşıkla vurarak ona öğretiyor.",
-        "Mutfağındaki tek tabağın kenarında küçük bir hilal var. Her pazar annen bir kaşıkla geliyor, bir de tabağa koyacak sıcak bir şeyle."
+        "Hilalli tabağı annene veriyorsun. Sonunda kaşığın ucuyla hilale sekiz kez vuruyor. Aşçı dokuzuncuyu beklemeden ayağa kalkıyor.",
+        "Aşçının sakladığı tabak o. Ertesi pazar annen cebinde bir kaşıkla geliyor. İlk dilimi kimin alacağını belirlemek için tabağı çeviriyorlar. Hilal sana bakıyor."
       ]
     }
   },

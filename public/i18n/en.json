@@ -6434,46 +6434,51 @@
     "genre": "Exploration",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "A sound engineer records a chord that exists for only three minutes each morning.",
-    "cast": "Field recordist",
+    "summary": "Each morning a chord hangs over the beach for three minutes. Tomorrow the railway closes. You have one more chance to record it.",
+    "cast": "A field recordist and a retired quarryman",
     "scenes": [
       "You come to the chalk coast to record nesting birds. Just after sunrise a low note fills the beach. The gulls stop calling. A second note joins it from somewhere behind your tent.",
-      "A metal mug hangs from the tent pole. When the two notes meet, the handle beats against the pole at a steady pace. Half a dozen steps up the beach the handle goes quiet. Another few steps and it begins again, loud enough to spoil the recording.",
-      "Moving the microphones inland reveals a line of small holes in the turf. Air rises from them whenever a wave breaks. A retired quarry worker remembers a tunnel running under the headland.",
-      "The quarry worker sketches the old workings with a stick in the sand. One branch leads towards the sea. Another stops below a pair of parallel lines near the edge of the cliff. The next wave washes the first branch away before the drawing can be photographed.",
-      "The following morning the tide arrives later, yet the chord begins at the same minute. Across the bay the first train enters a cutting. You can record one more sunrise before the railway closes."
+      "In the headphones it sounds as though someone is hammering a nail into a wall. Where the notes overlap, the handle of your enamel mug knocks against the tent pole. You hang the mug from a string and walk along the beach. Six paces and it falls silent. Four more and your wrist tingles. You put a stone beside each footprint.",
+      "A man watching from the strand studies the stones. “Put one by my left boot too.” He used to work in the quarry above. He hasn’t heard a thing on his left side in years. This morning he felt the sound first through the sole of that boot.",
+      "You take the path up together. There are little holes in the turf. The man opens his tobacco pouch and gives you a cigarette paper. When a wave strikes the foot of the cliff, the paper lifts. As the water retreats it sticks to the rim of the hole. You check your watch against the clock on the beach recorder.",
+      "Back on the sand he draws the old workings. One tunnel slopes down to the sea. The other runs under two parallel lines. His hand stops there. “At noon they’d lower the lunch basket on a rope. If Mum forgot my spoon I’d knock on the pipe.” A wave wipes out the seaward tunnel.",
+      "Next morning there’s still a broad strip of sand where yesterday the water covered your feet. The first tap on the recording comes at precisely the same time. Twelve minutes past six. Across the bay the last freight wagon disappears into a cutting between two white outcrops.",
+      "A yellow stake stands where his mother used to lower the basket. The edge of the new hotel foundations. Tomorrow morning is the last train. The surveyors are due after lunch. He ties another cigarette paper to the stake. “There’s something I want you to hear.” While you wait you pick out the clink of a spoon among his keys.",
+      "You leave the beach microphone in place. The lead on the second will reach the stone wall of the old station or the last hole in the turf. At first light you can only be in one place."
     ],
-    "mechanic": "Mark the position of each sound.",
+    "mechanic": "Synchronise the two recorders. Leave one on the beach.",
     "tasks": [
-      "Separate the rhythm of the waves from the train timetable."
+      "Mark where the mug goes quiet and where it vibrates again.",
+      "Watch how the paper moves as each wave breaks and recedes.",
+      "Choose a site for the second microphone on the last morning."
     ],
-    "dialogue": "Where will you leave the recorder?",
+    "dialogue": "Which sound will you compare with the beach recording?",
     "choices": [
       {
-        "action": "Beside the railway",
-        "ending": "The wheels excite a buried iron pipe. At the beach the caves turn its vibration into a chord. On the last journey the driver slows down and the whole cliff slides gently down an octave."
+        "action": "Vibrations in the station wall",
+        "ending": "As the wheels slow, the pitch of the pipe drops. The tunnel mouth holds the old note a moment longer and you hear the two together. After the last wagon passes, three hollow knocks travel through the wall. On the beach track you hear all three inside a deeper hum. The quarryman draws an old spoon on his key ring away from an iron pipe set in concrete. “I’d knock three times. Twice back meant she’d heard.” You give him one earphone. Together you listen to the last train again. After the knocks there’s a long stretch of silence. He asks you to keep it all the way to the end."
       },
       {
-        "action": "Over the holes",
-        "ending": "The recording captures air reversing as the train passes. The quarry worker recognises the breathing shafts of a lost gallery. The council maps it before allowing anyone to build on the headland."
+        "action": "Air moving through the holes",
+        "ending": "A long moan rises as the train enters the cutting. Between waves the paper suddenly pulls inward. The next three holes do the same. The quarryman traces their course across the path with a handful of sand. The yellow stake stands right in the middle. A week later the surveyors confirm the void and move the foundations. When the hotel wall goes up, they put a bench by the hole where he used to wait for lunch. On still mornings you can sit there and listen to the sea below."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Isolate the buried vibration",
-      "action": "The tide shifts but the chord keeps the same time. Which record can test another source of vibration?",
+      "goal": "Identify what sets the cliff vibrating",
+      "action": "High water comes later but the first knock keeps to the minute. Which records do you ask for?",
       "investigation": {
-        "clue": "At dawn the gulls settle on the chalk ledge. Just before the sound reaches the beach, every bird lifts one foot and then the other.",
+        "clue": "Just before the sound reaches the beach the gulls along the chalk ledge shift from foot to foot, one after another.",
         "options": [
-          "A calendar of high tides alone",
-          "The railway timetable"
+          "The tide tables alone",
+          "The train running sheets"
         ],
         "answer": 1
       },
-      "discovery": "A morning freight train passes the cutting at the exact minute the chord begins. A second microphone on the cliff picks up the wheels before the beach microphone hears the note.",
+      "discovery": "The station clerk unfolds two sheets. The passenger train runs at seven. The stone wagons entered the cutting at 6:12 both days. The stone by the man’s boot lies on a line from the tracks to the old pipe.",
       "consequences": [
-        "The driver agrees to mark the position of the engine when the sound begins. Beneath that point you find the end of the iron pipe.",
-        "The two recordings reveal a short delay between the wheels and the rush of air. You mark the hidden passage on a map of the cliff."
+        "The driver marks the first jolt on your sketch. The quarryman finds the far end of the pipe there. You tap three times with the spoon. From above, he answers twice.",
+        "Once you add the train times to the map the surveyor looks for a second branch curving towards the coast under the stake. That’s where they find the rusty pulley for the lunch basket."
       ]
     }
   },
@@ -6486,45 +6491,51 @@
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
     "summary": "A farming village has enough timber to repair one floodgate before the snow melts.",
-    "cast": "Water steward",
+    "cast": "You look after the floodgates with a carpenter, a boat owner called Suna and the keeper of the granary.",
     "scenes": [
       "The eastern gate protects seed grain for next year. The western gate protects the only road to market. Twelve families live on this year’s fruit sales. Every household needs the seed.",
-      "At the western gate two carts wait side by side. One carries pears packed in straw, the other empty baskets for the return journey. The smell of fermenting fruit already hangs over the first cart. The driver has begun taking the softest pears home for the children.",
-      "Your carpenter estimates three days for either repair. The thaw begins in four. A boat owner offers her fleet in exchange for a permanent share of the market tolls.",
-      "The boat owner ties a fruit basket between two benches to show how little it moves on the water. Then she takes out a notebook inherited from her mother. The last toll agreement in it still bears the seals of three councillors long since buried.",
-      "The monastery has a dry loft large enough for half the seed. Its keeper can accept grain tonight if the farmers carry it themselves. Those same farmers are your repair crew."
+      "At the western gate the carter cuts a pear in half and hands it to you. The stalk is still green. A ring the colour of honey has formed around the pips. “Would you have thought that one could wait for market?” Thirty baskets of the same pears stand at his feet.",
+      "The carpenter has drawn two angles on the first plank. The eastern frame tilted years ago. Once cut for one gate, the timber won’t fit the other. He needs six of your eight workers at dawn for three mornings. On the fourth the meltwater will come down the valley.",
+      "You count twenty-four sacks in the eastern granary. The monastery loft holds twelve. It takes an hour to walk down empty and climb back with a sack. At noon the keeper takes down the pulley before the wind can dash the loads against the wall. Three trips per person each morning. One sack per trip.",
+      "The children lay eight walnuts on the table for you. You slide six towards the carpenter. That leaves two people to carry six sacks the first morning and six the second. You’re wondering how to use the spare pair on the third morning when Suna walks in.",
+      "She ties a basket between two thwarts in her boat. The water rocks, the pears hardly move. Two trips apiece with her two boats will take twenty baskets in all. She needs two people to load them. Her price is a share of the road toll in perpetuity.",
+      "Three seals stand below the last agreement in her book. All three men have been dead for years. Suna scratches at her mother’s signature with a fingernail. “That winter the rowers went home empty-handed. We were going to discuss our share in the spring.”",
+      "You think of the pears that will rot before you sell them. You offer her one basket out of each boatload, payable before the boat leaves. “I pick all four.” She points to a basket at the bottom of the stack. Borrowing the carter’s knife, she cuts another pear. This one is white right through.",
+      "The carpenter waits with his saw across his knee. You roll a walnut in your palm. On the last morning those two workers can tie down cargo at the quay or stand at the turnpike to bargain for seed before the merchant reaches the village."
     ],
-    "mechanic": "Assign workers to storage and repairs by day.",
+    "mechanic": "Divide eight workers over three mornings. The carpenter needs six every morning.",
     "tasks": [
-      "Calculate which obligations survive a poor harvest."
+      "Work out the trips needed to get twelve sacks uphill.",
+      "Count the baskets left for the growers after four boatloads.",
+      "Assign the last morning’s work before the first cut."
     ],
-    "dialogue": "Where will the timber go?",
+    "dialogue": "Which line should the carpenter follow?",
     "choices": [
       {
-        "action": "Protect the seed",
-        "ending": "The western road floods. You hire the boats for one season by offering fruit instead of tolls. A third of the apples spoil on the quay, but every family plants a full field in spring."
+        "action": "Repair the eastern gate",
+        "ending": "By the time the flood lifts the paving stones out of the western road, the two loaders have tightened the last knots. Twenty baskets sail, four for the rowers and sixteen for the growers. You boil the ten left on the quay down to syrup. The children scrape the pan as the carter counts his takings, short of the rent. Come spring, all twenty-four sacks are dry. Suna closes the books on the last crossing in front of the village."
       },
       {
-        "action": "Protect the road",
-        "ending": "The farmers move half the seed overnight. The road stays open and the fruit sells well. Next year the village buys seed from its neighbours and leaves the poorest fields fallow."
+        "action": "Repair the western gate",
+        "ending": "All thirty baskets reach market. As the water drains from the eastern granary, green shoots appear through the sacking. Twelve sacks gone. The pair at the turnpike secured a price for eight more before the merchant came into town, paid from the fruit money. In spring you sow twenty sacks. The stony field that would take another four lies fallow. For once the carter can pay his rent in advance. It’s his field that lies empty."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Keep a dry reserve for spring",
-      "action": "Which place can store seed above the water without using any repair timber?",
+      "goal": "Settle seed loans fairly",
+      "action": "Where can you check whether both villages mean the same thing by a bushel?",
       "investigation": {
-        "clue": "The carpenters have laid the timber beside the water. Across the valley a lamp burns in a high window where a wooden pulley still hangs above the monastery gate.",
+        "clue": "The keeper has set a copper measure in the window by the pulley. Two village seals mark the handle. The traders change their measures every year.",
         "options": [
-          "The monastery loft",
-          "The lowest part of the western road"
+          "Check against the shared measure at the monastery",
+          "Use the first trader’s measure"
         ],
         "answer": 0
       },
-      "discovery": "An old grain measure in the loft bears the names of two villages. The keeper offers to record the sacks separately so that borrowed seed can be returned after harvest.",
+      "discovery": "The grain the merchant calls twelve bushels fills the monastery measure ten times. The keeper starts a ledger for each village, both in the same units.",
       "consequences": [
-        "The boat crews bring back the old measure with the first dry seed. For the first time a village cut off by water can lend grain to its neighbour.",
-        "When the road opens the keeper returns the sacks in the order they arrived. The poorest farm gets its seed before the merchants begin unloading."
+        "Suna brings back the copper measure. For the first time you can lend the next village two bushels. The borrowers enter the amount due in both books themselves.",
+        "Faced with the two ledgers, the merchant tops up the eight sacks. The carter’s daughter takes a handful to sow along the field boundary. She brings her father the first sheaf."
       ]
     }
   },
@@ -6536,46 +6547,53 @@
     "genre": "Fiction",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "A woman sells one plate from her wedding service every Sunday until a stranger returns the whole set.",
-    "cast": "Market trader",
+    "summary": "Each Sunday your mother sells a plate from her wedding service. On the twelfth, a stranger brings all twelve back.",
+    "cast": "You share a market stall with your mother. A cook and a dance teacher stop by.",
     "scenes": [
+      "The blue plates came out of the cupboard after your father’s funeral. The neighbours had come to hand round the halva. Your mother pulled a yellowing scrap of newspaper from between two plates. The week you were born, a dance school had opened above a cinema. She’d circled the ad four times in blue pencil.",
+      "The following Sunday she stood a plate at the end of the stall. Late in the afternoon a boy came to ask the price. Next week he came at the same time. The third time you didn’t have to wrap the plate in paper. He’d brought a soft cloth under his arm.",
       "Your mother used the money for dancing lessons. After each sale she would count the coins into a handkerchief and practise a new step between the market stalls. She never wore her wedding ring to class.",
-      "On the walk home she kept to the narrow strip of smooth paving outside the closed shops. A reflection in a dark window gave her a partner for a few steps. When the pavement ran out she would take an arm and ask to be led across the cobbles.",
-      "On the twelfth Sunday a man unloads a box of familiar blue plates. He bought them for a restaurant that failed before opening. He would like his money back. Your mother has already spent it.",
+      "Once you ran after her with the ring, thinking she’d forgotten it. “Give me your hand a minute.” She slipped your finger through the ring and spun you round. A rough seam of solder scratched your palm. After that you carried the ring every Sunday.",
+      "On the way home she kept to the narrow strip of smooth paving outside the shuttered shops. For a few steps her reflection in a dark window gave her a partner. When the pavement ran out she’d take your arm and ask you to lead her across the cobbles.",
+      "On the twelfth Sunday the boy pays in the morning and collects the last plate after your mother’s midday lesson. As you pack up, a man unwraps twelve plates from that same soft cloth. He’s the boy’s uncle. He lost the lease on his restaurant before he could light the stove. He wants his money back. Your mother paid for her last lesson at noon.",
       "The man has brought the menu too. A printer gave him a hundred copies on credit. There is only one dish on it, lentils cooked slowly with onions, followed by a blank space where he meant to write the name of a different dessert each morning.",
-      "That evening her dance teacher asks whether you know anyone who can provide supper for twelve people. The man is still sitting on the empty box, polishing a plate with his sleeve."
+      "Your mother writes “Orange cake” in the gap. “You’ll grate the peel in, won’t you?” He looks up for the first time. “Through the fine holes. Go down to the pith and it’ll turn bitter.” He takes the pencil and draws an orange beside the cake.",
+      "That evening her dance teacher asks whether you know anyone who can provide supper for twelve people. The man is still sitting on the empty box, polishing a plate with his sleeve.",
+      "Your mother smooths her skirt. “If we’re cooking, who’s going to dance with me? Tonight’s my first turn in front of a crowd.” In your pocket you find the rough spot on the ring. The teacher’s collection will cover the cook’s printing bill or another hour of music. You paid for the stall this morning."
     ],
-    "mechanic": "Find out what the buyer had hoped to cook.",
+    "mechanic": "Find out what the cook and your mother would each accept.",
     "tasks": [
-      "Offer a settlement your mother can afford."
+      "Connect the newspaper ad to the Sunday sales.",
+      "Ask what the cook could make for twelve with what he has.",
+      "Decide who gets the money and who stays at the stall."
     ],
-    "dialogue": "What will you put on the table?",
+    "dialogue": "What will you do when your mother steps out to dance?",
     "choices": [
       {
-        "action": "Arrange a supper",
-        "ending": "The man cooks lentils with burnt onions. Your mother teaches him a slow turn while the plates soak. They run a Sunday supper club for nine years and never agree on whose idea it was."
+        "action": "Lay a table for twelve",
+        "ending": "You put on an apron and chop the onions. The cook loosens the sweet brown bits on the bottom of the pot with a ladleful of water. All twelve plates go to the dancers. You two share what’s left in the pot. The printer gets paid. While the plates soak your mother teaches him a slow turn. Nine years on, you still set that table every Sunday. You keep the books. Under the orange on the first menu, in your mother’s hand, it says “Boy and uncle to wash up.”"
       },
       {
-        "action": "Offer him the stall",
-        "ending": "He sells eleven plates and keeps one for his kitchen. Your mother gives her first public performance in the market square. Afterwards he serves her a slice of orange cake on the last blue plate."
+        "action": "Lend the cook your stall",
+        "ending": "You pay the musicians to play another hour. The cook writes prices on the backs of the menus and sells eleven plates. Printing bill paid, he wraps up the last one. Your mother reaches for you in the square. This time she leads you through the turn. As the music ends, the cook comes back from the bakery with two thin slices of orange cake on the last blue plate. Your mother tests a fleck of peel with her tongue. “You stopped just short of the white.”"
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Identify the plate your mother kept last",
-      "action": "How can you find the plate she used every morning among eleven matching ones?",
+      "goal": "Find your mother’s breakfast plate",
+      "action": "Which of the twelve identical plates did she set out every morning?",
       "investigation": {
-        "clue": "Your mother used to stir her tea for exactly eight beats. Even now, while she waits for the stranger to finish unpacking, her fingers trace a small circle in the air.",
+        "clue": "She used to count to eight as she stirred her tea, then set the spoon to the right of the cup. As the cook stacks the plates you see her hand go through the motions again.",
         "options": [
-          "Count the plates in the box again",
-          "Look for a worn ring beneath the glaze"
+          "Count the plates again",
+          "Look for wear in the glaze"
         ],
         "answer": 1
       },
-      "discovery": "A fine crescent marks the place where she rested her teaspoon. The man remembers buying that plate on the day she first danced beside his stall.",
+      "discovery": "The tip of the spoon has worn a thin crescent in the blue glaze. Underneath you find twelve pencil strokes. Your mother added one after each lesson.",
       "consequences": [
-        "He serves her lentils on the worn plate. At the end of the evening she uses the spoon to teach him the rhythm of her favourite dance.",
-        "The single plate in his kitchen has a little crescent at the edge. Every Sunday your mother brings a spoon and something warm to put on it."
+        "You give her the plate with the crescent. At the end of the meal she taps the mark eight times with her spoon. The cook is on his feet before the ninth beat.",
+        "That’s the plate he kept. Next Sunday your mother brings a spoon in her pocket. They spin the plate to see who gets the first slice. The crescent points at you."
       ]
     }
   },
