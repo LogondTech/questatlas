@@ -7231,46 +7231,53 @@
     "genre": "Ficción",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Contratan a un actor de doblaje para reemplazar la voz de su difunto hermano en una comedia restaurada.",
-    "cast": "actor de voz",
+    "summary": "Están restaurando una vieja comedia y faltan once segundos de sonido. Tu hermano murió antes de que empezaran. Te han pedido que lo dobles.",
+    "cast": "Llevas años diciendo las frases de otros en películas ajenas. Hoy en el papel que tienes delante solo pone «Ruido de puerta».",
     "scenes": [
-      "La escena del daño dura once segundos. Tu hermano entra a la cocina con un paraguas roto. La actriz en la mesa se echa a reír antes de abrir la boca. Nadie conservó el guión original.",
-      "En los fotogramas supervivientes, una gota de lluvia cae por un radio doblado del paraguas. El ingeniero de sonido lo utiliza como marcador, deteniendo la película justo cuando cae. En ese instante congelado, la actriz mira directamente al suelo de la cocina.",
-      "Intentas seis chistes diferentes. Al director le gusta el tercero. No le gusta la forma en que su imitación hace que el ingeniero de sonido se dé vuelta, esperando que haya alguien más detrás de él.",
-      "El ingeniero deja el micrófono encendido durante el descanso. Una silla chirría, una cuchara cae en una taza y alguien en el pasillo se ríe. Por primera vez en toda la mañana, la cocina en la pantalla parece un lugar donde la gente podría comer.",
-      "Durante el almuerzo la actriz llama desde su residencia de ancianos. Recuerda que tu hermano le pidió que dijera algo normal. Ella se había estado riendo porque él llevaba sus pantuflas."
+      "Tu hermano entra en la cocina con un paraguas roto. La actriz sentada a la mesa se echa a reír antes de que él abra la boca. Nadie guardó el guion.",
+      "En los fotogramas que se conservan, una gota de lluvia se desliza por una varilla torcida del paraguas. El técnico de sonido la toma como referencia y detiene la película justo cuando cae. La actriz tiene la mirada fija en las baldosas de la cocina.",
+      "«En casa, ¿qué os decíais?», pregunta el director. Recuerdas tu mitad de la conversación palabra por palabra. La suya se te escapa. Los días de lluvia extendíais periódicos detrás de la puerta. Al despegar las hojas mojadas, los resultados del fútbol se quedaban impresos al revés en el linóleo.",
+      "Pruebas seis chistes. Al director le gusta el tercero. Tú sigues pensando en el técnico. Has imitado tan bien la voz de tu hermano que por un momento se ha vuelto, convencido de que había alguien a su espalda.",
+      "Cortas la sexta toma a la mitad. «Perdona», dice el técnico. «Es la costumbre. En cuanto entra alguien por esa puerta, me vuelvo». Hay una puerta a cada lado del cristal. La que ha mirado lleva años tapiada.",
+      "En el descanso deja el micrófono abierto. Una silla roza el suelo, una cucharilla cae en una taza, alguien se ríe en el pasillo. Por primera vez en toda la mañana, la cocina de la pantalla parece un sitio donde uno podría sentarse a comer.",
+      "A la hora de comer llama la actriz desde la residencia. «Tu hermano me pidió que le dijera algo tan corriente que nos creyéramos en casa. Así que le dije, quítate eso de los pies». Al llegar a la última palabra vuelve a reírse. «Calzaba un cuarenta y cinco. Se había puesto mis zapatillas de flores. Con los dos talones en el suelo».",
+      "Das la vuelta a las fotos de vestuario. Al dorso de una hay una nota a lápiz. «Devolver las zapatillas a Necla al terminar el rodaje». Vuelves a llamarla. ¿Se las devolvieron? «Una. La otra me la trajo el cartero al cabo de un mes. En la caja venía también un ojito de cristal azul contra el mal de ojo».",
+      "A última hora de la tarde el técnico vuelve del archivo con una caja más. Aquel día habían puesto otro micrófono debajo de la mesa. En la cinta pone «Cocina, suelo». Ya no esperáis recuperar los once segundos del micro de arriba. Os han reservado una línea en los créditos para dejar constancia de lo que añadáis.",
+      "Tu hermana espera abajo para llevarte a casa. «Ya me acuerdo», dice por teléfono. «Ya sé lo que dijo». La paras a tiempo. «Guárdatelo para el estreno. Cuando lleguemos a esa parte me lo dices al oído»."
     ],
-    "mechanic": "Mira la escena una vez sin sonido.",
+    "mechanic": "Completa los once segundos e indica en los créditos qué sonidos has añadido.",
     "tasks": [
-      "Elija si el público necesita escuchar el chiste que falta."
+      "Sigue la mirada de la actriz cuando cae la gota.",
+      "Contrasta el recuerdo de Necla con la nota de vestuario.",
+      "Marca el fotograma en el que empieza a reírse."
     ],
-    "dialogue": "¿Qué grabarás?",
+    "dialogue": "¿Qué vas a grabar?",
     "choices": [
       {
-        "action": "Usa tu propia voz",
-        "ending": "Preguntas dónde están los calcetines secos. La actriz vuelve a reír al escuchar el resultado. En el estreno tu nombre sigue al de tu hermano en la misma línea, en letras igualmente minúsculas."
+        "action": "Añadir una frase con tu propia voz",
+        "ending": "«¿Dónde hay calcetines secos?» Le pones la grabación a Necla por teléfono. «Ahí sí que te reconozco. Ya de pequeño te cambiabas de calcetines nada más llegar a casa». En el estreno tu hermana te susurra «Yo pensaba que iba a preguntar por el paraguas». Tu nombre va junto al de tu hermano, en la misma línea y con la misma letra diminuta. Al tuyo lo preceden dos palabras. «Voz adicional»."
       },
       {
-        "action": "mantén el silencio",
-        "ending": "Grabas el paraguas goteando sobre las baldosas. El público empieza a reírse de la tercera gota. En la oscuridad escuchas a tu hermana susurrar la frase que siempre imaginó que decía."
+        "action": "Dejar la escena sin diálogo",
+        "ending": "En el estudio grabas el agua que gotea de un paraguas roto sobre una baldosa. En el estreno el público se ríe a la tercera gota. Tu hermana se inclina hacia ti. «Decía, ya estoy en casa». Un poco después, en plena película, te coge la mano. «No. Eso lo decía yo todos los días al volver del colegio». Cuando aparece tu nombre te suelta y hace llover con dos dedos sobre tu rodilla."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Recuperar el sonido debajo del chiste",
-      "action": "¿Qué pista preserva la habitación después de que termina el diálogo que falta?",
+      "goal": "Encuentra el ruido que hizo reír a Necla.",
+      "action": "¿En qué grabación se podrían oír las zapatillas?",
       "investigation": {
-        "clue": "El ingeniero baja las voces hasta que sólo queda la cocina. Recuerdas la forma en que tu hermano solía probar un par de zapatos nuevos deslizándose sobre un piso pulido.",
+        "clue": "Tu hermano estrenaba los zapatos deslizándose por el suelo encerado. El día del rodaje había un micrófono bajo la mesa. En las pruebas de hoy todos estaban sentados.",
         "options": [
-          "La grabación de fondo de la cocina.",
-          "La nueva audición de voz."
+          "En la cinta «Cocina, suelo»",
+          "En las seis pruebas de voz de hoy"
         ],
         "answer": 0
       },
-      "discovery": "Una suela de goma chirría dos veces sobre las baldosas. La actriz comienza a reírse con el segundo chillido, antes de que su hermano pudiera terminar una frase.",
+      "discovery": "Una suela de goma chirría dos veces en las baldosas. Al segundo chirrido los hombros de Necla empiezan a temblar. Tu hermano todavía tiene la boca cerrada.",
       "consequences": [
-        "Dejas un poco de espacio antes de preguntar por los calcetines. En el estreno, la risa comienza con el segundo chillido, tal como sucedió en el estudio.",
-        "El paraguas gotea entre los dos chirridos. La actriz pide una copia de esos once segundos para reproducirla ante sus nietos."
+        "Dejas sitio para los dos chirridos antes de preguntar por los calcetines. En primera fila una mujer se ríe antes de que digas una palabra. Necla se ha puesto sus zapatillas de flores para el estreno.",
+        "Cae una gota entre los dos chirridos. Necla quiere una copia de esos once segundos para sus nietos. La semana siguiente el más pequeño te manda un dibujo. Dos pies con los talones fuera de las zapatillas."
       ]
     }
   },

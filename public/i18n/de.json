@@ -7231,46 +7231,53 @@
     "genre": "Fiktion",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Ein Synchronschauspieler wird engagiert, um die Stimme seines verstorbenen Bruders in einer restaurierten Komödie zu ersetzen.",
-    "cast": "Synchronsprecher",
+    "summary": "Bei der Restaurierung einer alten Komödie fehlen elf Sekunden Ton. Dein Bruder ist tot. Du sollst seinen Part übernehmen.",
+    "cast": "Seit Jahren sprichst du in fremden Filmen fremde Sätze. Heute steht auf dem Blatt vor dir nur „Türgeräusch“.",
     "scenes": [
-      "Die beschädigte Szene dauert elf Sekunden. Dein Bruder kommt mit einem kaputten Regenschirm in die Küche. Die Schauspielerin am Tisch beginnt zu lachen, bevor er den Mund öffnet. Niemand hat das ursprüngliche Drehbuch behalten.",
-      "In den erhaltenen Rahmen läuft ein Regentropfen über eine gebogene Speiche des Regenschirms. Der Tontechniker nutzt es als Markierung und stoppt den Film, sobald er herunterfällt. In diesem eingefrorenen Moment blickt die Schauspielerin direkt auf den Küchenboden.",
-      "Sie probieren sechs verschiedene Witze aus. Dem Regisseur gefällt der Dritte. Es gefällt Ihnen nicht, wie Ihre Nachahmung den Tontechniker dazu bringt, sich umzudrehen und zu erwarten, dass jemand anderes hinter ihm steht.",
-      "Der Techniker lässt in der Pause das Mikrofon eingeschaltet. Ein Stuhl kratzt, ein Löffel fällt in eine Tasse und jemand im Flur lacht. Zum ersten Mal an diesem Morgen sieht die Küche auf dem Bildschirm wie ein Ort aus, an dem tatsächlich gegessen werden könnte.",
-      "Während des Mittagessens ruft die Schauspielerin aus ihrem Altersheim an. Sie erinnert sich, dass Ihr Bruder sie gebeten hat, etwas Gewöhnliches zu sagen. Sie hatte gelacht, weil er ihre Hausschuhe trug."
+      "Dein Bruder kommt mit einem kaputten Schirm in die Küche. Die Schauspielerin am Tisch lacht schon, bevor er den Mund aufmacht. Das Drehbuch hat niemand aufgehoben.",
+      "In den erhaltenen Filmbildern läuft ein Regentropfen an einer verbogenen Schirmstrebe entlang. Der Tontechniker hält das Bild genau in dem Augenblick an, in dem der Tropfen fällt. Der Blick der Frau geht senkrecht nach unten, auf die Küchenfliesen.",
+      "„Was habt ihr denn zu Hause so zueinander gesagt?“, fragt der Regisseur. Deine Hälfte des Gesprächs weißt du noch genau. Seine ist weg. An Regentagen habt ihr hinter der Tür Zeitung ausgelegt. Wenn ihr das nasse Papier abzogt, standen die Fußballergebnisse spiegelverkehrt auf dem Linoleum.",
+      "Du probierst sechs Pointen aus. Dem Regisseur gefällt die dritte. Du denkst an den Tontechniker. Du hast die Stimme deines Bruders so gut getroffen, dass er sich umgedreht hat, als stünde jemand hinter ihm.",
+      "Den sechsten Versuch brichst du ab. „Entschuldige“, sagt er. „Alte Gewohnheit. Wenn da einer zur Tür reinkommt, dreh ich mich um.“ Auf jeder Seite der Scheibe gibt es eine Tür. Die, zu der er geschaut hat, ist seit Jahren zugemauert.",
+      "In der Pause lässt er das Mikrofon an. Ein Stuhl scharrt, ein Löffel fällt in einen Becher, auf dem Flur lacht jemand. Zum ersten Mal an diesem Vormittag sieht die Küche auf der Leinwand so aus, als könnte man sich dort zum Essen hinsetzen.",
+      "Mittags ruft die Schauspielerin aus dem Seniorenheim an. „Dein Bruder meinte, sag was so Alltägliches, dass ich dir glaube, wir wohnen hier. Also hab ich gesagt, zieh das Zeug an deinen Füßen aus.“ Beim letzten Wort lacht sie wieder. „Schuhgröße fünfundvierzig. Und dann meine Blümchenpantoffeln. Beide Fersen auf dem Fußboden.“",
+      "Du drehst die Fotos aus der Kostümabteilung um. Auf einem steht mit Bleistift „Pantoffeln nach Drehschluss an Necla zurückgeben“. Du rufst sie noch mal an. Hat sie sie zurückbekommen? „Einen. Den anderen brachte einen Monat später der Briefträger. Im Karton lag auch ein kleines blaues Auge aus Glas. Gegen den bösen Blick.“",
+      "Am späten Nachmittag bringt der Tontechniker eine letzte Schachtel aus dem Archiv. Damals hing ein zweites Mikro unter dem Tisch. „Küche, Boden“ steht auf dem Band. Die elf Sekunden vom Mikro über den Köpfen habt ihr aufgegeben. Im Abspann ist eine Zeile frei für alles, was ihr ergänzt.",
+      "Unten wartet deine Schwester, um dich heimzufahren. „Jetzt weiß ich’s wieder“, sagt sie am Telefon. „Ich weiß, was er gesagt hat.“ Du unterbrichst sie. „Heb’s dir für die Premiere auf. Wenn die Stelle kommt, sagst du’s mir ins Ohr.“"
     ],
-    "mechanic": "Sehen Sie sich die Szene einmal ohne Ton an.",
+    "mechanic": "Ergänze die elf Sekunden und gib im Abspann an, was neu ist.",
     "tasks": [
-      "Wählen Sie, ob das Publikum den fehlenden Witz hören muss."
+      "Folge dem Blick der Schauspielerin, wenn der Tropfen fällt.",
+      "Vergleiche Neclas Erinnerung mit der Notiz der Kostümabteilung.",
+      "Markiere das erste Bild, auf dem sie lacht."
     ],
-    "dialogue": "Was wirst du aufnehmen?",
+    "dialogue": "Was nimmst du auf?",
     "choices": [
       {
-        "action": "Benutzen Sie Ihre eigene Stimme",
-        "ending": "Sie fragen, wo die trockenen Socken sind. Die Schauspielerin lacht erneut, als sie das Ergebnis hört. Bei der Premiere folgt Ihr Name dem Ihres Bruders in derselben Zeile und in ebenso kleinen Buchstaben."
+        "action": "Einen Satz mit deiner eigenen Stimme",
+        "ending": "„Wo sind die trockenen Socken?“ Du spielst Necla die Aufnahme am Telefon vor. „Das bist jetzt du. Schon als Kind musstest du immer gleich die Socken wechseln, wenn du nach Hause kamst.“ Bei der Premiere flüstert deine Schwester „Ich dachte, er fragt nach dem Schirm.“ Dein Name steht neben dem deines Bruders. Dieselbe Zeile, dieselben winzigen Buchstaben. Vor deinem stehen zwei Wörter. „Zusätzliche Stimme“."
       },
       {
-        "action": "Bewahre das Schweigen",
-        "ending": "Sie nehmen auf, wie der Regenschirm auf die Fliesen tropft. Beim dritten Tropfen fängt das Publikum an zu lachen. Im Dunkeln hörst du deine Schwester den Satz flüstern, den er sich immer vorgestellt hat."
+        "action": "Keinen Text einsprechen",
+        "ending": "Im Studio nimmst du auf, wie Wasser von einem kaputten Schirm auf eine Fliese tropft. Bei der Premiere lacht der Saal beim dritten Tropfen. Deine Schwester beugt sich zu dir. „Er hat gesagt, ich bin wieder da.“ Wenig später, der Film läuft noch, nimmt sie deine Hand. „Nein. Das hab ich immer gesagt, wenn ich aus der Schule kam.“ Als dein Name erscheint, lässt sie los und lässt es mit zwei Fingern auf dein Knie regnen."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Stellen Sie den Ton unter dem Witz wieder her",
-      "action": "Welcher Titel bewahrt den Raum, nachdem der fehlende Dialog endet?",
+      "goal": "Finde das Geräusch, das Necla zum Lachen brachte.",
+      "action": "Auf welcher Aufnahme könnten die Pantoffeln zu hören sein?",
       "investigation": {
-        "clue": "Der Ingenieur dreht die Stimmen leiser, bis nur noch die Küche übrig ist. Du erinnerst dich daran, wie dein Bruder ein neues Paar Schuhe testete, indem er über einen polierten Boden rutschte.",
+        "clue": "Neue Schuhe probierte dein Bruder aus, indem er über den gebohnerten Boden schlitterte. Beim Dreh hing ein Mikro unter dem Tisch. Heute saßen bei den Proben alle auf ihren Stühlen.",
         "options": [
-          "Die Hintergrundaufnahme aus der Küche",
-          "Das neue Stimmvorsprechen"
+          "Auf dem Band „Küche, Boden“",
+          "Auf den sechs Sprechproben von heute"
         ],
         "answer": 0
       },
-      "discovery": "Auf den Fliesen quietscht eine Gummisohle zweimal. Die Schauspielerin beginnt beim zweiten Quietschen zu lachen, bevor Ihr Bruder einen Satz beenden konnte.",
+      "discovery": "Eine Gummisohle quietscht zweimal auf den Fliesen. Beim zweiten Mal beben Neclas Schultern. Dein Bruder hat den Mund noch zu.",
       "consequences": [
-        "Lassen Sie etwas Platz, bevor Sie nach den Socken fragen. Bei der Premiere beginnt das Lachen beim zweiten Quietschen, genau wie im Studio.",
-        "Der Regenschirm tropft zwischen den beiden Quietschen. Die Schauspielerin bittet um eine Kopie dieser elf Sekunden, um sie ihren Enkelkindern vorzuspielen."
+        "Du lässt die Sohle zweimal quietschen, bevor du nach den Socken fragst. In der ersten Reihe lacht eine Frau schon vor deinem ersten Wort. Necla hat zur Premiere ihre Blümchenpantoffeln angezogen.",
+        "Zwischen den beiden Quietschlauten fällt ein Tropfen. Necla möchte eine Kopie der elf Sekunden für ihre Enkel. Eine Woche später kommt ein Brief vom jüngsten Enkelkind. Auf der Zeichnung ragen zwei Fersen weit über den Rand der Pantoffeln."
       ]
     }
   },

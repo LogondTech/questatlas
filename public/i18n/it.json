@@ -7231,46 +7231,53 @@
     "genre": "Narrativa",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Un doppiatore viene ingaggiato per sostituire la voce del suo defunto fratello in una commedia restaurata.",
-    "cast": "Doppiatore",
+    "summary": "Nel restauro di una vecchia commedia mancano undici secondi di sonoro. Tuo fratello è morto e hanno chiesto a te di doppiarlo.",
+    "cast": "Da anni reciti le battute degli altri nei film degli altri. Oggi sul foglio davanti a te c’è scritto solo «Rumore di porta».",
     "scenes": [
-      "La scena danneggiata dura undici secondi. Tuo fratello entra in cucina con un ombrello rotto. L'attrice al tavolo inizia a ridere prima ancora che lui apra bocca. Nessuno ha mantenuto la sceneggiatura originale.",
-      "Nelle cornici superstiti una goccia di pioggia scende lungo un raggio piegato dell'ombrello. L'ingegnere del suono lo usa come indicatore, fermando il film proprio mentre cade. In quell'istante congelato l'attrice guarda dritto verso il pavimento della cucina.",
-      "Provi sei battute diverse. Al regista piace il terzo. Non ti piace il modo in cui la tua imitazione fa girare il tecnico del suono, aspettandosi che qualcun altro sia in piedi dietro di lui.",
-      "L'ingegnere lascia il microfono acceso durante la pausa. Una sedia gratta, un cucchiaio cade in una tazza e qualcuno nel corridoio ride. Per la prima volta in tutta la mattina la cucina sullo schermo sembra un luogo dove le persone potrebbero effettivamente mangiare.",
-      "Durante il pranzo l'attrice telefona dalla sua casa di riposo. Si ricorda che tuo fratello le ha chiesto di dire qualcosa di normale. Lei rideva perché lui indossava le sue pantofole."
+      "Tuo fratello entra in cucina con un ombrello rotto. L’attrice seduta a tavola scoppia a ridere prima ancora che lui apra bocca. Nessuno ha conservato il copione.",
+      "Nei fotogrammi rimasti una goccia di pioggia scorre lungo una stecca storta dell’ombrello. Il fonico la usa come riferimento e ferma il film nell’istante in cui cade. L’attrice guarda dritto alle piastrelle della cucina.",
+      "«A casa cosa vi dicevate?» chiede il regista. La tua metà della conversazione te la ricordi parola per parola. La sua ti sfugge. Nei giorni di pioggia stendevate i giornali dietro la porta. Quando staccavate i fogli bagnati, sul linoleum restavano i risultati delle partite stampati al contrario.",
+      "Provi sei battute. Al regista piace la terza. Tu continui a pensare al fonico. Hai imitato la voce di tuo fratello così bene che per un attimo si è voltato, convinto di avere qualcuno alle spalle.",
+      "Interrompi a metà la sesta prova. «Scusa» dice lui. «L’abitudine. Appena entra qualcuno da quella porta mi giro.» C’è una porta da ciascun lato del vetro. Quella verso cui si è girato è murata da anni.",
+      "Durante la pausa lascia il microfono aperto. Una sedia striscia, un cucchiaino cade in una tazza, qualcuno ride in corridoio. Per la prima volta da stamattina, nella cucina sullo schermo verrebbe voglia di sedersi a mangiare.",
+      "A pranzo l’attrice chiama dalla casa di riposo. «Tuo fratello mi ha detto, dimmi una cosa talmente normale che mi sembri di stare a casa nostra. E io gli ho detto, togliti quella roba dai piedi.» All’ultima parola ride di nuovo. «Portava il quarantacinque. Si era messo le mie ciabatte a fiori. Tutti e due i talloni per terra.»",
+      "Giri le foto di scena del reparto costumi. Sul retro di una c’è una nota a matita. «Restituire le ciabatte a Necla a fine riprese.» La richiami. Gliele hanno restituite? «Una. L’altra me l’ha portata il postino un mese dopo. Nella scatola c’era anche un occhietto di vetro blu contro il malocchio.»",
+      "Nel tardo pomeriggio il fonico torna dall’archivio con un’ultima scatola. Quel giorno avevano messo un altro microfono sotto il tavolo. Sul nastro si legge «Cucina, pavimento». Ormai non sperate più di ritrovare gli undici secondi della presa dall’alto. Nei titoli di coda vi hanno lasciato una riga per indicare cosa aggiungerete.",
+      "Tua sorella aspetta di sotto per darti un passaggio a casa. «Mi è tornato in mente» dice al telefono. «So cosa ha detto.» La fermi appena in tempo. «Tienilo per la prima. Quando arriviamo lì me lo dici all’orecchio.»"
     ],
-    "mechanic": "Guarda la scena una volta senza audio.",
+    "mechanic": "Completa gli undici secondi e indica nei titoli di coda quali suoni hai aggiunto.",
     "tasks": [
-      "Scegli se il pubblico ha bisogno di ascoltare la battuta mancante."
+      "Segui lo sguardo dell’attrice quando cade la goccia.",
+      "Confronta il ricordo di Necla con la nota del reparto costumi.",
+      "Segna il fotogramma in cui lei comincia a ridere."
     ],
-    "dialogue": "Cosa registrerai?",
+    "dialogue": "Cosa registri?",
     "choices": [
       {
-        "action": "Usa la tua voce",
-        "ending": "Chiedi dove sono i calzini asciutti. L'attrice ride di nuovo quando sente il risultato. Alla prima il tuo nome segue quello di tuo fratello sulla stessa riga, in lettere ugualmente piccole."
+        "action": "Aggiungi una battuta con la tua voce",
+        "ending": "«Dove sono i calzini asciutti?» Fai sentire la battuta a Necla al telefono. «Ecco, qui ti riconosco. Anche da piccolo appena entravi in casa ti cambiavi i calzini.» Alla prima tua sorella ti sussurra «Pensavo che chiedesse dell’ombrello». Il tuo nome segue quello di tuo fratello, sulla stessa riga, in lettere altrettanto piccole. Prima del tuo, due parole. «Voce aggiunta»."
       },
       {
-        "action": "Mantieni il silenzio",
-        "ending": "Registi l'ombrello che gocciola sulle piastrelle. Il pubblico inizia a ridere alla terza goccia. Nel buio senti tua sorella sussurrare la frase che ha sempre immaginato avesse detto."
+        "action": "Lascia la scena senza battute",
+        "ending": "In studio registri l’acqua che gocciola da un ombrello rotto su una piastrella. Alla prima la sala ride alla terza goccia. Tua sorella si china verso di te. «Diceva, sono a casa.» Poco dopo, a film ancora in corso, ti prende la mano. «No. Quello lo dicevo io ogni volta che tornavo da scuola.» Quando compare il tuo nome lascia la presa e con due dita ti fa piovere sul ginocchio."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Recupera il suono sotto la battuta",
-      "action": "Quale traccia preserva la stanza dopo la fine del dialogo mancante?",
+      "goal": "Trova il rumore che ha fatto ridere Necla.",
+      "action": "Su quale registrazione potresti sentire le ciabatte?",
       "investigation": {
-        "clue": "L'ingegnere abbassa le voci finché rimane solo la cucina. Ricordi il modo in cui tuo fratello provava un nuovo paio di scarpe scivolando su un pavimento lucido.",
+        "clue": "Tuo fratello provava le scarpe nuove scivolando sul pavimento lucidato a cera. Durante le riprese un microfono era sotto il tavolo. Oggi alle prove erano tutti seduti.",
         "options": [
-          "La registrazione di sottofondo dalla cucina",
-          "La nuova audizione vocale"
+          "Sul nastro «Cucina, pavimento»",
+          "Sui sei provini di doppiaggio di oggi"
         ],
         "answer": 0
       },
-      "discovery": "Una suola di gomma scricchiola due volte sulle piastrelle. L'attrice comincia a ridere al secondo squittio, prima che tuo fratello avesse finito la frase.",
+      "discovery": "Una suola di gomma stride due volte sulle piastrelle. Al secondo stridio le spalle di Necla cominciano a sussultare. Tuo fratello ha ancora la bocca chiusa.",
       "consequences": [
-        "Lasci un po' di spazio prima di chiedere dei calzini. Alla prima la risata inizia al secondo squittio, proprio come in studio.",
-        "L'ombrello gocciola tra i due cigolii. L'attrice chiede una copia di quegli undici secondi da recitare per i suoi nipoti."
+        "Aspetti il secondo stridio prima di chiedere dei calzini. In prima fila una donna ride prima che tu apra bocca. Per l’occasione Necla ha rimesso le ciabatte a fiori.",
+        "Fra i due stridii cade una goccia. Necla vuole una copia di quegli undici secondi da far sentire ai nipoti. La settimana dopo il più piccolo ti manda un disegno. Due piedi con i talloni che sporgono dalle ciabatte."
       ]
     }
   },

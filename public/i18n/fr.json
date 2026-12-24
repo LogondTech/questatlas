@@ -7231,46 +7231,53 @@
     "genre": "Fiction",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Un comédien de doublage est engagé pour remplacer la voix de son défunt frère dans une comédie restaurée.",
-    "cast": "Acteur vocal",
+    "summary": "On restaure une vieille comédie. Il manque onze secondes de son et ton frère n’est plus là pour reprendre son rôle. On t’a demandé de le doubler.",
+    "cast": "Depuis des années, tu dis les répliques des autres dans les films des autres. Sur ta feuille, aujourd’hui, une seule indication. « Bruit de porte ».",
     "scenes": [
-      "La scène endommagée dure onze secondes. Votre frère entre dans une cuisine avec un parapluie cassé. L'actrice à table se met à rire avant d'ouvrir la bouche. Personne n'a conservé le scénario original.",
-      "Dans les cadres survivants, une goutte de pluie descend sur un rayon courbé du parapluie. L'ingénieur du son s'en sert comme d'un marqueur, arrêtant le film au moment même où il tombe. Dans cet instant figé, l’actrice regarde directement le sol de la cuisine.",
-      "Vous essayez six blagues différentes. Le réalisateur aime le troisième. Vous n'aimez pas la façon dont votre imitation fait se retourner l'ingénieur du son, s'attendant à ce que quelqu'un d'autre se tienne derrière lui.",
-      "L'ingénieur laisse le micro allumé pendant la pause. Une chaise gratte, une cuillère tombe dans une tasse et quelqu'un dans le couloir rit. Pour la première fois de la matinée, la cuisine à l'écran ressemble à un endroit où les gens pourraient réellement manger.",
-      "Pendant le déjeuner, l'actrice appelle depuis sa maison de retraite. Elle se souvient que votre frère lui a demandé de dire quelque chose d'ordinaire. Elle avait ri parce qu'il portait ses pantoufles."
+      "Ton frère entre dans la cuisine avec un parapluie cassé. La comédienne assise à table se met à rire avant même qu’il ouvre la bouche. Personne n’a gardé le scénario.",
+      "Sur les images qui restent, une goutte de pluie glisse le long d’une baleine tordue. L’ingénieur du son s’en sert de repère. Il arrête le film au moment où elle tombe. La comédienne a les yeux rivés au carrelage de la cuisine.",
+      "« Et chez vous, vous vous disiez quoi ? » demande le réalisateur. Ta moitié de la conversation, tu t’en souviens mot pour mot. La sienne t’échappe. Les jours de pluie vous étaliez du journal derrière la porte. Quand vous décolliez les feuilles, les résultats du foot s’imprimaient à l’envers sur le lino.",
+      "Tu essaies six répliques drôles. Le réalisateur aime la troisième. Toi, tu penses à l’ingénieur du son. Tu as si bien pris la voix de ton frère qu’il s’est retourné, persuadé un instant d’avoir quelqu’un dans son dos.",
+      "Tu t’interromps au milieu de la sixième prise. « Pardon, dit-il. L’habitude. Dès que quelqu’un passe cette porte, je me retourne. » Il y a une porte de chaque côté de la vitre. Celle qu’il a regardée est murée depuis des années.",
+      "À la pause, il laisse le micro ouvert. Une chaise racle le sol, une cuillère tombe dans une tasse, quelqu’un rit dans le couloir. Pour la première fois de la matinée, la cuisine à l’écran donne envie de s’asseoir à table.",
+      "À midi, la comédienne appelle de sa maison de retraite. « Ton frère m’a dit de lui sortir une phrase tellement banale qu’on se croirait chez nous. Alors j’ai dit, enlève-moi ça de tes pieds. » Au dernier mot, elle rit encore. « Il chaussait du quarante-cinq. Il avait enfilé mes chaussons à fleurs. Les deux talons par terre. »",
+      "Tu retournes les photos des costumes. Au dos de l’une d’elles on a écrit au crayon « Rendre les chaussons à Necla après le tournage ». Tu la rappelles. Elle les a récupérés ? « Un seul. Le facteur m’a apporté l’autre un mois plus tard. Il y avait aussi un petit œil en verre bleu dans la boîte. Pour me porter bonheur. »",
+      "En fin d’après-midi, l’ingénieur rapporte une dernière boîte des archives. Le jour du tournage, un deuxième micro était fixé sous la table. Sur la bande, on lit « Cuisine, au sol ». Pour les onze secondes qui manquent à la prise de la perche, vous avez perdu espoir. Une ligne au générique est réservée à vos ajouts.",
+      "Ta sœur attend en bas pour te ramener. « Ça y est, dit-elle au téléphone. Je sais ce qu’il a dit. » Tu l’arrêtes juste à temps. « Garde-le pour la première. Quand on y sera, tu me le diras à l’oreille. »"
     ],
-    "mechanic": "Regardez la scène une fois sans le son.",
+    "mechanic": "Complète les onze secondes et précise au générique quels sons ont été ajoutés.",
     "tasks": [
-      "Choisissez si le public a besoin d'entendre la blague manquante."
+      "Suis le regard de la comédienne quand la goutte tombe.",
+      "Compare le souvenir de Necla à la note du service des costumes.",
+      "Repère la première image où elle rit."
     ],
-    "dialogue": "Qu'allez-vous enregistrer ?",
+    "dialogue": "Qu’est-ce que tu vas enregistrer ?",
     "choices": [
       {
-        "action": "Utilisez votre propre voix",
-        "ending": "Vous demandez où sont les chaussettes sèches. L'actrice rit encore en apprenant le résultat. Lors de la première, votre nom suit celui de votre frère sur la même ligne, en lettres également petites."
+        "action": "Ajouter une phrase de ta propre voix",
+        "ending": "« Elles sont où, les chaussettes sèches ? » Tu fais écouter la prise à Necla au téléphone. « Ah, ça, c’est bien toi. Même dans ton enfance, tu changeais de chaussettes à peine la porte franchie. » À la première, ta sœur te souffle « Je pensais qu’il allait demander où était le parapluie. » Ton nom suit celui de ton frère, sur la même ligne, en lettres tout aussi petites. Deux mots précèdent le tien. « Voix additionnelle »."
       },
       {
-        "action": "Gardez le silence",
-        "ending": "Vous enregistrez le parapluie qui coule sur les carreaux. Le public se met à rire dès le troisième drop. Dans le noir, vous entendez votre sœur murmurer la phrase qu'elle a toujours imaginé qu'il disait."
+        "action": "Se passer de réplique",
+        "ending": "En studio, tu enregistres l’eau qui tombe d’un parapluie cassé sur un carreau. À la première, la salle rit à la troisième goutte. Ta sœur se penche. « Il disait, c’est moi, je suis rentré. » Un peu plus tard, en plein film, elle te prend la main. « Non. Ça, c’est moi qui le disais en rentrant de l’école. » Quand ton nom paraît, elle te lâche la main et fait tomber la pluie sur ton genou du bout de deux doigts."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Récupérez le son sous la blague",
-      "action": "Quelle piste préserve la pièce après la fin du dialogue manquant ?",
+      "goal": "Retrouve le bruit qui a fait rire Necla.",
+      "action": "Sur quelle prise a-t-on pu capter le bruit des chaussons ?",
       "investigation": {
-        "clue": "L'ingénieur baisse les voix jusqu'à ce qu'il ne reste plus que la cuisine. Vous vous souvenez de la façon dont votre frère testait une nouvelle paire de chaussures en glissant sur un sol ciré.",
+        "clue": "Ton frère essayait ses chaussures neuves en glissant sur le sol ciré. Le jour du tournage, un micro était sous la table. Aujourd’hui, tout le monde est resté assis pour les essais.",
         "options": [
-          "L'enregistrement de fond depuis la cuisine",
-          "La nouvelle audition vocale"
+          "La bande « Cuisine, au sol »",
+          "Les six essais de doublage du jour"
         ],
         "answer": 0
       },
-      "discovery": "Une semelle en caoutchouc grince deux fois sur le carrelage. L'actrice se met à rire au deuxième couinement, avant que votre frère ait pu terminer une phrase.",
+      "discovery": "Une semelle de caoutchouc couine deux fois sur le carrelage. Au deuxième bruit, les épaules de Necla se mettent à trembler. Ton frère a encore la bouche fermée.",
       "consequences": [
-        "Vous laissez un peu d'espace avant de poser des questions sur les chaussettes. Lors de la première, le rire commence au deuxième couinement, comme en studio.",
-        "Le parapluie goutte entre les deux grincements. L'actrice demande une copie de ces onze secondes pour les jouer pour ses petits-enfants."
+        "Tu laisses passer les deux couinements avant de demander les chaussettes. Au premier rang, une femme rit avant ton premier mot. Pour l’occasion, Necla a remis ses chaussons à fleurs.",
+        "Une goutte tombe entre les deux couinements. Necla te demande une copie des onze secondes pour ses petits-enfants. La semaine suivante, le plus jeune t’envoie un dessin. Deux pieds dont les talons dépassent des chaussons."
       ]
     }
   },

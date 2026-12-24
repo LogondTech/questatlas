@@ -7231,46 +7231,53 @@
     "genre": "Fiction",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "A dubbing actor is hired to replace the voice of his late brother in a restored comedy.",
-    "cast": "Voice actor",
+    "summary": "Eleven seconds of sound are missing from an old comedy. Your brother died before the restoration began. They want you to speak for him.",
+    "cast": "You’ve spent years saying other people’s lines in other people’s films. Today your script just says “Sound of door”.",
     "scenes": [
       "The damaged scene lasts eleven seconds. Your brother walks into a kitchen carrying a broken umbrella. The actress at the table starts laughing before he opens his mouth. Nobody kept the original script.",
       "In the surviving frames a bead of rain travels down a bent spoke of the umbrella. The sound engineer uses it as a marker, stopping the film just as it drops. In that frozen instant the actress is looking straight down at the kitchen floor.",
+      "“What would the two of you say to each other at home?” the director asks. You can remember your half of the conversation perfectly. His is gone. On wet days you used to spread newspaper behind the door. When you peeled it up, the football scores would be printed backwards on the lino.",
       "You try six different jokes. The director likes the third. You dislike the way your imitation makes the sound engineer turn around, expecting someone else to be standing behind him.",
+      "You cut the sixth take short. “Sorry,” the engineer says. “Force of habit. Somebody comes through that door, I turn round.” There’s a door on either side of the glass. The one he looked at was bricked up years ago.",
       "The engineer leaves the microphone on during the break. A chair scrapes, a spoon drops into a mug and somebody in the corridor laughs. For the first time all morning the kitchen on the screen looks like a place where people might actually eat.",
-      "During lunch the actress calls from her retirement home. She remembers your brother asking her to say something ordinary. She had been laughing because he was wearing her slippers."
+      "At lunch the actress at the table rings from her retirement home. “Your brother said to me, say something so ordinary I’ll believe we live here. So I said, take those things off your feet.” She’s laughing again by the last word. “Great big feet he had. Size forty-five. He’d put on my flowered slippers. Both heels flat on the floor.”",
+      "You turn over the wardrobe stills. On the back of one, in pencil, “Return slippers to Necla after filming.” You ring her back. Did she get them? “One. A month later the postman brought the other one. There was a little blue glass eye in the box too. For luck.”",
+      "Late in the afternoon the engineer brings up one more box from the archive. They had a second microphone under the table that day. The tape is marked “Kitchen, floor”. You’ve given up hope of finding the eleven missing seconds from the overhead mic. They’ve left a line in the credits for you to identify whatever you add.",
+      "Your sister is downstairs to give you a lift home. “I’ve got it,” she says on the phone. “I know what he said.” You stop her just in time. “Save it for the premiere. Whisper it in my ear when we get to that bit.”"
     ],
-    "mechanic": "Watch the scene once without sound.",
+    "mechanic": "Fill the eleven seconds and credit the new sounds.",
     "tasks": [
-      "Choose whether the audience needs to hear the missing joke."
+      "Follow the actress’s gaze as the drop falls.",
+      "Check Necla’s memory against the wardrobe notes.",
+      "Mark the frame where she starts to laugh."
     ],
     "dialogue": "What will you record?",
     "choices": [
       {
-        "action": "Use your own voice",
-        "ending": "You ask where the dry socks are. The actress laughs again when she hears the result. At the premiere your name follows your brother’s on the same line, in equally small letters."
+        "action": "Add a line in your own voice",
+        "ending": "“Where are the dry socks?” You play it down the phone to Necla. “Now that’s you. Even as a little kid you’d change your socks the minute you got home.” At the premiere your sister whispers, “I thought he was going to ask about the umbrella.” Your name follows your brother’s on the same line, in the same tiny letters. Two words introduce yours. “Additional voice.”"
       },
       {
-        "action": "Keep the silence",
-        "ending": "You record the umbrella dripping onto the tiles. The audience starts laughing at the third drop. In the dark you hear your sister whisper the line she has always imagined he said."
+        "action": "Leave out the dialogue",
+        "ending": "In the studio you record the drip of a broken umbrella onto a tile. At the premiere the audience laughs on the third drop. Your sister leans in. “He said, I’m home.” A little later, while the film’s still running, she takes your hand. “No. That’s what I used to say every day after school.” When your name comes up she lets go and makes it rain on your knee with two fingers."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Recover the sound beneath the joke",
-      "action": "Which track preserves the room after the missing dialogue ends?",
+      "goal": "Find the sound that started the laugh",
+      "action": "Which recording might have picked up the slippers?",
       "investigation": {
-        "clue": "The engineer turns down the voices until only the kitchen remains. You remember the way your brother used to test a new pair of shoes by sliding across a polished floor.",
+        "clue": "Your brother used to test new shoes by sliding across a polished floor. One microphone was under the table on the day of the shoot. Everyone sat down for today’s takes.",
         "options": [
-          "The background recording from the kitchen",
-          "The new voice audition"
+          "The tape marked “Kitchen, floor”",
+          "Today’s six voice tests"
         ],
         "answer": 0
       },
-      "discovery": "A rubber sole squeaks twice on the tiles. The actress begins to laugh on the second squeak, before your brother could have finished a sentence.",
+      "discovery": "A rubber sole squeaks twice on the tiles. On the second squeak Necla’s shoulders begin to shake. Your brother’s mouth is still closed.",
       "consequences": [
-        "You leave a little space before asking about the socks. At the premiere the laugh starts on the second squeak, just as it did in the studio.",
-        "The umbrella drips between the two squeaks. The actress asks for a copy of those eleven seconds to play for her grandchildren."
+        "You leave room for both squeaks before asking about the socks. In the front row a woman laughs before you get a word out. Necla has worn her flowered slippers for the occasion.",
+        "A drop falls between the squeaks. Necla asks for a copy of those eleven seconds to play for her grandchildren. The following week an envelope arrives from the youngest. Inside is a drawing of two feet with the heels sticking out."
       ]
     }
   },

@@ -7231,46 +7231,53 @@
     "genre": "Kurgu",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Kardeşinin ölümünden sonra eski bir komedi filmini onarıyorlar. Kayıp on bir saniyede onun yerine sen konuşacaksın.",
-    "cast": "Seslendirme sanatçısı",
+    "summary": "Kardeşinin ölümünden sonra eski bir komedi filmini onarıyorlar. On bir saniyelik bir ses kaybı var. Mikrofonun başına kardeşinin yerine seni çağırdılar.",
+    "cast": "Yıllardır başkalarının filmlerinde başkalarının sözlerini söylüyorsun. Bugün önündeki kâğıtta yalnızca bir kapı sesi yazıyor.",
     "scenes": [
       "Kardeşin elinde kırık bir şemsiyeyle mutfağa giriyor. Daha ağzını açmadan masadaki oyuncu gülmeye başlıyor. Filmin senaryosunu kimse saklamamış.",
       "Kalan karelerde bir yağmur damlası şemsiyenin eğri teli boyunca ilerliyor. Ses teknisyeni damlayı işaret alıp tam düştüğü anda filmi durduruyor. O donmuş anda kadın gözlerini mutfağın zeminine dikmiş.",
+      "Yönetmen «Sen evde ona ne derdin?» diye soruyor. Evde senin ne dediğini hatırlıyorsun da onun ne dediğini bir türlü çıkaramıyorsun. Yağmurlu günlerde kapının arkasına gazete sererdiniz. Islanan sayfaları kaldırınca maç sonuçları muşambaya ters çıkardı.",
       "Altı ayrı espri deniyorsun. Yönetmen üçüncüyü beğeniyor. Senin aklınsa ses teknisyeninde. Kardeşinin sesini öyle iyi taklit etmişsin ki adam bir an arkasında biri var sanıp döndü.",
+      "Altıncı denemeyi yarıda kesiyorsun. «Kusura bakma» diyor teknisyen. «Kaç yıldır şu kapıdan biri girse başımı çeviririm zaten.» Camın iki tarafında da birer kapı var. Onun baktığı kapıyı yıllar önce tuğlayla örmüşler.",
       "Molada teknisyen mikrofonu açık bırakıyor. Sandalye sürtünüyor, fincana kaşık düşüyor, koridorda biri gülüyor. Sabahtan beri ilk kez perdedeki mutfak insanın oturup yemek yiyebileceği bir yere benziyor.",
-      "Öğle arasında masadaki oyuncu kaldığı huzurevinden arıyor. Kardeşin o gün ondan sıradan bir şey söylemesini istemiş. Onu güldüren, kardeşinin ayağında kendi terliklerini görmesiymiş."
+      "Öğle arasında masadaki oyuncu huzurevinden arıyor. «Kardeşin bana ‘Öyle gündelik bir şey söyle ki evimizde olduğumuza inanayım’ dedi. Ben de ‘Çıkar şu ayağındakileri’ dedim.» Son kelimeyi söylerken yine gülüyor. «Ayakları kırk beş numaraydı. Benim çiçekli terliklerimi giymiş. İki topuğu da yerde.»",
+      "Kostüm fotoğraflarının arkasına bakıyorsun. Birinde kurşun kalemle «Terlikler çekimden sonra Necla Hanım’a geri verilecek» yazıyor. Kadını bir kere daha arayıp o gün terliklerini geri alıp almadığını soruyorsun. «Birini aldım. Ötekini bir ay sonra postacı getirdi. Kutuda bir de nazar boncuğu vardı.»",
+      "Akşamüstü teknisyen arşivden bir kutu daha getiriyor. Çekim günü masanın altına bir mikrofon koymuşlar. Kutunun üstünde «Mutfak, yer» yazıyor. Tavandaki mikrofonun kaydından o on bir saniyeyi kurtarmaktan çoktan vazgeçmişsiniz. Son jenerikte size bir satır ayırmışlar. Hangi sesleri eklediğinizi oraya yazacaksınız.",
+      "Kız kardeşin seni eve bırakmak için aşağıda bekliyor. Telefonda «Sonunda hatırladım, o sahnede ne dediğini biliyorum» diyor. Cümleyi söylemeden durduruyorsun. «Galaya sakla. Filmde tam oraya gelince kulağıma söylersin.»"
     ],
-    "mechanic": "Sahneyi önce sessiz izle.",
+    "mechanic": "On bir saniyeyi, eklediğin seslerin kaynağını belirterek tamamla.",
     "tasks": [
-      "Seyircinin gülebilmesi için o espriyi duyması gerekip gerekmediğine karar ver."
+      "Damla düşerken oyuncunun nereye baktığını bul.",
+      "Necla’nın anlattıklarını kostüm notuyla karşılaştır.",
+      "Görüntüdeki kahkahanın hangi anda başladığını işaretle."
     ],
     "dialogue": "Neyi kaydedeceksin?",
     "choices": [
       {
-        "action": "Kendi sesini kullan",
-        "ending": "Kuru çorapların nerede olduğunu soruyorsun. Oyuncu kaydı duyunca yine gülüyor. İlk gösterimde kardeşinin adıyla seninki aynı satırda, aynı küçüklükte harflerle geçiyor."
+        "action": "Kendi sesinle bir cümle ekle",
+        "ending": "«Kuru çoraplar nerede?» diye soruyorsun. Necla’ya telefonda dinletiyorsun. «Bak, bunu söyleyen sensin işte. Sen daha küçükken de eve gelir gelmez çoraplarını değiştirirdin.» Galada kız kardeşin kulağına «Ben şemsiyeyi soracak sanıyordum» diyor. Jenerikte adınız aynı satırda, aynı küçüklükte harflerle geçiyor. Senin adının önünde iki kelime var. «Ek seslendirme.»"
       },
       {
-        "action": "Sessizliği koru",
-        "ending": "Şemsiyeden fayanslara düşen suyu kaydediyorsun. Üçüncü damlada salondan kahkaha yükseliyor. Karanlıkta kız kardeşin yıllardır o sahnede duyduğunu sandığı cümleyi kulağına fısıldıyor."
+        "action": "Replik ekleme",
+        "ending": "Stüdyoda kırık bir şemsiyenin ucundan karoya düşen suyu kaydediyorsun. Galada üçüncü damlada salondan kahkaha yükseliyor. Kız kardeşin kulağına eğiliyor. «‘Ben geldim’ demişti.» Biraz sonra, film hâlâ oynarken elini tutuyor. «Yok. Onu ben her akşam okuldan dönünce söylerdim.» Jenerikte adını görünce elini bırakıp iki parmağıyla dizine yağmur yağdırıyor."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Esprinin altındaki sesi bul",
-      "action": "Eksik repliğin ardından odada kalan sesler hangi kayıttadır?",
+      "goal": "Kahkahayı başlatan sesi bul",
+      "action": "Kardeşinin ayağındaki terliklerin sesini duyabilmek için hangi kaydı açacaksın?",
       "investigation": {
-        "clue": "Ses teknisyeni konuşmaları kısıyor. Geriye mutfağın sesi kalıyor. Kardeşinin her yeni ayakkabıyı cilalı zeminde kayarak denediğini hatırlıyorsun.",
+        "clue": "Kardeşin yeni bir ayakkabıyı denemek için cilalı zeminde kayardı. Mikrofonlardan biri çekim günü masanın altındaydı. Bugünkü denemelerde herkes oturuyordu.",
         "options": [
-          "Mutfağın ortam kaydında",
-          "Yeni seslendirme denemesinde"
+          "Kutusunda «Mutfak, yer» yazan bandı",
+          "Bugünkü altı seslendirme denemesini"
         ],
         "answer": 0
       },
-      "discovery": "Lastik bir taban fayanslarda iki kez gıcırdıyor. Oyuncu ikinci gıcırtıda gülmeye başlıyor. Kardeşinin o kadar kısa sürede cümleyi bitirmesi imkânsız.",
+      "discovery": "Lastik taban fayanslarda iki kez gıcırdıyor. İkinci gıcırtıda Necla’nın omuzları sarsılmaya başlıyor. Kardeşinin ağzı hâlâ kapalı.",
       "consequences": [
-        "Çorapları sormadan önce biraz bekliyorsun. Galada kahkaha tıpkı stüdyodaki gibi ikinci gıcırtıda kopuyor.",
-        "İki gıcırtı arasında şemsiyeden su damlıyor. Oyuncu torunlarına dinletmek için o on bir saniyenin bir kopyasını istiyor."
+        "Çorapları sormadan önce iki gıcırtıya yer açıyorsun. İlk sırada bir kadın daha sen konuşmadan gülüyor. Necla, o gece için çiçekli terliklerini yeniden giymiş.",
+        "İki gıcırtının arasına bir damla düşüyor. Necla torunları için o on bir saniyenin bir kopyasını istiyor. Ertesi hafta küçük torunundan bir zarf geliyor. İçinde, topukları açıkta kalmış iki ayağın resmi var."
       ]
     }
   },
