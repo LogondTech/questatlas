@@ -7346,46 +7346,51 @@
     "genre": "Estrategia",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "El puerto tiene un único atracadero profundo y dos barcos que navegan con la marea baja.",
-    "cast": "Capitán de puerto",
+    "summary": "Dos barcos esperan el único atraque del puerto. Uno trae el trigo de la ciudad en la bodega. El otro lleva en cubierta el motor de repuesto de la bomba de agua.",
+    "cast": "Esta tarde estás al mando del puerto. A las cuatro has puesto en hora el reloj del despacho. Los dos capitanes ajustan el suyo por él.",
     "scenes": [
-      "Un barco de cereales necesita dos horas para descargarse. Un ferry más pequeño necesita treinta minutos para desembarcar un equipo de reparación. En noventa minutos el agua será demasiado poco profunda para que el barco de granos pueda zarpar.",
-      "Un trozo de cuerda mojada en el muelle marca el espacio que necesita el ferry para bajar su rampa. El extremo de la cuerda llega al centro del barco de grano. Incluso si ambos capitanes están dispuestos a compartir el atracadero, un barco debe moverse antes de que el otro pueda comenzar a trabajar.",
-      "La tripulación del ferry puede desembarcar mediante lancha auxiliar si el mar permanece en calma. El equipo de reparación lleva un motor pesado para la bomba de la ciudad. El comerciante de cereales cobra un día completo por cada marea perdida.",
-      "El empleado del almacén traza una línea en el último compartimento vacío de su plano. El motor de la bomba podría permanecer allí hasta que el equipo de reparación encuentre un carro. El capataz de grano ya ha enviado a un hombre a barrer ese mismo almacén para la siguiente carga de sacos.",
-      "Aprende que descargar la mitad de la carga reducirá el calado del barco lo suficiente como para ampliar su ventana de salida. En el almacén hay espacio precisamente para esa cantidad. El comerciante quiere una garantía por escrito por el resto."
+      "El encargado del almacén coge el salero y el vaso de té de tu mesa y los coloca en el alféizar. «¿Y si los ponemos popa con popa?». Le señalas el cabo mojado que han tendido en el muelle. Hasta ahí llega la rampa del transbordador. El encargado no ve cómo hacer pasar el salero a través del cristal.",
+      "Son las cuatro. Los dos barcos esperan en la dársena. A plena carga, el buque del trigo tiene que haber rebasado el bajo a las cinco y media como muy tarde. El práctico pone la uña sobre la carta náutica. «Veinte minutos del muelle hasta aquí. No se te ocurra darme la salida contando solo hasta que soltemos amarras».",
+      "Llevar el barco de la dársena al atraque cuesta diez minutos. En la bodega hay doscientos cuarenta sacos. Entre las dos grúas descargan dos sacos por minuto. El encargado abre su libro. En el último hueco del almacén caben ciento veinte. Los carros del molino no llegarán hasta las ocho.",
+      "Con ciento veinte sacos menos, el barco calará menos. El práctico calcula que a media carga puede pasar el bajo hasta las 17.45. Si sale esta tarde, traerá el resto del trigo en su próximo viaje. El comerciante quiere que conste por escrito quién pagará ese transporte adicional.",
+      "El capitán del transbordador se toma el té de pie. Podría mandar ahora mismo a los mecánicos a tierra en un bote. Para que cupiera el motor habría que serrar un extremo. «¿Del bote?», pregunta el encargado. «De lo que salga más barato». Atracar, bajar el motor por la rampa y dejar libre el muelle lleva media hora en total.",
+      "El jefe de los mecánicos ha conseguido un carro para llevar el motor directamente a la plaza. Si lo recibe a las cinco como muy tarde, esta noche volverá a salir agua de los grifos. Si llega después, el ayuntamiento tendrá que alquilar dos carros cisterna para repartir agua toda la noche.",
+      "Bajo el reloj, el encargado anota dos filas de cifras. Con el trigo primero, las grúas empiezan a las 16.10. Con el transbordador primero, a las 16.40. Suma una hora en la segunda fila y deja el lápiz. «Hasta nos sobran cinco minutos».",
+      "El práctico posa su vaso vacío sobre el bajo en la carta. Sin mover el vaso, el encargado suma otros veinte minutos. Te entrega la tarifa del comerciante por una noche de espera. Dos presupuestos en la mesa y una sola llave de la verja del muelle en tu bolsillo."
     ],
-    "mechanic": "Compara los turnos del muelle con la tabla de mareas.",
+    "mechanic": "Calcula los dos horarios hasta que el barco haya dejado atrás el bajo.",
     "tasks": [
-      "Decida quién corre con el costo de un retraso nocturno."
+      "Averigua cuánto se tarda en descargar ciento veinte sacos.",
+      "Añade el tiempo de navegación desde que se paran las grúas.",
+      "Decide quién pagará las cisternas o la noche en el muelle."
     ],
-    "dialogue": "¿Qué barco atraca primero?",
+    "dialogue": "¿A qué barco das paso primero?",
     "choices": [
       {
-        "action": "Descargar la mitad del grano.",
-        "ending": "El barco más ligero parte con el resto de la carga. El ferry aterriza el motor justo antes de que oscurezca. La ciudad compra una segunda entrega con el dinero ahorrado en carros de agua de emergencia."
+        "action": "Al barco del trigo",
+        "ending": "El saco número ciento veinte toca tierra a las 17.10. A las 17.30 el barco ha rebasado el bajo. El transbordador ocupa el atraque en cuanto queda libre y a las 17.40 el motor ya está en tierra. El ayuntamiento alquila las cisternas. El encargado deja por escrito que el molino y el comerciante compartirán el coste del viaje adicional. A medianoche te toca llenar el cubo. Reconoces al hombre del segundo carro. El capitán del transbordador se ha remangado."
       },
       {
-        "action": "Aterriza el equipo de reparación",
-        "ending": "La bomba se pone en marcha antes de la hora punta de la tarde. El barco de cereales pasa la noche junto al muelle. El comerciante se compromete a renunciar a la mitad de la tarifa cuando la tripulación reciba agua dulce para el viaje de regreso."
+        "action": "Al transbordador con el motor",
+        "ending": "El transbordador deja libre el muelle a las 16.30. El motor llega a tiempo a la plaza. A las 17.40 la mitad del trigo está en el almacén. El barco no podría rebasar el bajo hasta las seis y pasa la noche amarrado. A partir de las ocho los carros llevan el resto del trigo directamente al molino. Cuando la tripulación recibe agua dulce para la vuelta, el comerciante rebaja la tarifa a la mitad. El puerto paga el resto. Por la mañana el encargado encuentra en tu mesa el vaso y el salero separados por un palmo."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Estimar el cambio en profundidad.",
-      "action": "¿Qué marca mostrará si la descarga ha elevado el casco lo suficiente como para dejar libre el fondo del puerto?",
+      "goal": "Comprueba cuánto ha subido el barco.",
+      "action": "¿Cómo puedes saber si el calado ha disminuido al descargar los sacos?",
       "investigation": {
-        "clue": "La figura más baja del barco está casi oculta por la hierba. Un marinero se inclina con un cepillo largo y limpia una línea blanca mientras el primer carro se aleja.",
+        "clue": "Un marinero retira con un cepillo de mango largo las algas que cubren unas cifras blancas. El nivel del agua en la pared del muelle también desciende con la marea.",
         "options": [
-          "La escala de calado pintada en el casco.",
-          "La altura de la bandera en el muelle."
+          "Leer las marcas de calado del casco a la altura del agua",
+          "Fijarse solo en la huella de humedad del muro del muelle"
         ],
         "answer": 0
       },
-      "discovery": "El agua cae más allá de un número pintado mientras los sacos llegan a tierra. El piloto compara la nueva lectura con el punto menos profundo del gráfico.",
+      "discovery": "Tomas las lecturas a proa y a popa antes y después de descargar. Al medir la parte del casco que queda sumergida evitas que te engañe la marea.",
       "consequences": [
-        "El piloto firma el boletín de salida junto a la nueva lectura. La última carga de grano puede quedarse a bordo hasta el próximo puerto.",
-        "El equipo de reparación toma prestada la báscula del piloto para marcar la marea en un poste. Por la noche, el capitán que espera puede ver exactamente cuándo el atracadero será lo suficientemente profundo."
+        "El práctico anota ambas lecturas y autoriza el paso a media carga. El encargado se ahorra traer de vuelta el último saco para volver a pesarlo. Grapa el recibo de la báscula a los papeles de salida.",
+        "Puedes demostrarle al capitán que incluso con menos calado llegaría quince minutos tarde. Abrís dos columnas en el registro de la guardia nocturna. Una para la altura de la marea y otra para el calado del barco."
       ]
     }
   },

@@ -7346,46 +7346,51 @@
     "genre": "Strategia",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Il porto ha un unico ormeggio profondo e due navi che regatano con la marea calante.",
-    "cast": "Capitano del porto",
+    "summary": "Due navi aspettano l’unico posto in banchina. Una ha in stiva il grano per la città. L’altra porta sul ponte il motore di ricambio per la pompa dell’acqua.",
+    "cast": "Stasera il porto è affidato a te. Alle quattro hai regolato l’orologio dell’ufficio. Ora entrambi i comandanti lo prendono a riferimento per i loro orologi.",
     "scenes": [
-      "Una nave che trasporta cereali impiega due ore per scaricare. Un traghetto più piccolo impiega trenta minuti per far sbarcare una squadra di riparazione. Tra novanta minuti l'acqua sarà troppo bassa perché la nave del grano possa partire.",
-      "Un pezzo di corda bagnata sulla banchina segna lo spazio di cui il traghetto ha bisogno per abbassare la rampa. L'estremità della corda raggiunge il centro della nave del grano. Anche se entrambi i capitani sono disposti a condividere l’ormeggio, una nave deve muoversi prima che l’altra possa iniziare a lavorare.",
-      "L'equipaggio del traghetto può sbarcare con il tender se il mare rimane calmo. La squadra di riparazione trasporta un motore pesante per la pompa cittadina. Il commerciante di grano addebita un giorno intero per ogni marea mancata.",
-      "L'impiegato del magazzino traccia una linea attraverso l'ultimo spazio vuoto della sua planimetria. Il motore della pompa potrebbe restare lì finché la squadra di riparazione non trova un carrello. Il caposquadra del grano ha già mandato un uomo a spazzare quella stessa baia per il prossimo carico di sacchi.",
-      "Impari che scaricare metà del carico ridurrà il pescaggio della nave abbastanza da estenderne la finestra di partenza. Il magazzino ha spazio proprio per quella cifra. Il commerciante vuole una garanzia scritta per il resto."
+      "Il magazziniere prende la saliera e il bicchiere del tè dalla tua scrivania e li appoggia sul davanzale. «E se le mettessimo poppa contro poppa?» Gli indichi la cima bagnata stesa sulla banchina. La rampa del traghetto arriva fin lì. Il magazziniere non trova il modo di far passare la saliera attraverso il vetro.",
+      "Sono le quattro. Entrambe le navi aspettano nel bacino. A pieno carico la nave del grano deve aver superato la secca entro le cinque e mezza. Il pilota punta l’unghia sulla carta nautica. «Venti minuti dalla banchina a qui. Non mandarmi fuori facendo i conti con l’ora in cui molliamo gli ormeggi.»",
+      "Per portare la nave dal bacino all’ormeggio servono dieci minuti. Nella stiva ci sono duecentoquaranta sacchi. Le due gru insieme ne sbarcano due al minuto. Il magazziniere apre il registro. Nell’ultima campata libera entrano centoventi sacchi. I carri del mulino arriveranno solo alle otto.",
+      "Sbarcati centoventi sacchi, il pescaggio diminuisce. Il pilota calcola che a mezzo carico la nave possa superare la secca fino alle 17.45. Se parte stasera porterà il resto del grano al prossimo viaggio. Il mercante vuole sapere per iscritto chi pagherà il trasporto in più.",
+      "Il comandante del traghetto beve il tè in piedi. Potrebbe mandare a terra i meccanici in barca anche subito. Per farci stare il motore dovrebbe segarne via un pezzo. «Della barca?» chiede il magazziniere. «Di quel che costa meno.» Accostare, far scendere il motore dalla rampa e liberare la banchina richiede mezz’ora in tutto.",
+      "Il caposquadra ha trovato un carro che porterà il motore direttamente in piazza. Se lo riceve entro le cinque, stasera tornerà l’acqua ai rubinetti. Altrimenti il comune dovrà noleggiare due carri cisterna per la notte.",
+      "Sotto l’orologio il magazziniere scrive due file di cifre. Se passa prima il grano le gru cominciano alle 16.10. Se passa prima il traghetto, alle 16.40. Aggiunge un’ora alla seconda riga e posa la matita. «Ci avanzano perfino cinque minuti.»",
+      "Il pilota appoggia il bicchiere vuoto sulla secca disegnata sulla carta. Senza spostare il bicchiere, il magazziniere aggiunge altri venti minuti. Ti porge il conto del mercante per una notte di attesa. Due preventivi sulla scrivania e in tasca una sola chiave del cancello della banchina."
     ],
-    "mechanic": "Confronta gli orari di attracco con la tabella delle maree.",
+    "mechanic": "Calcola entrambi gli orari fino al superamento della secca.",
     "tasks": [
-      "Decidi chi sostiene il costo di un ritardo notturno."
+      "Trova il tempo necessario per sbarcare centoventi sacchi.",
+      "Aggiungi i minuti di navigazione dopo l’arresto delle gru.",
+      "Decidi chi pagherà i carri cisterna o la notte all’ormeggio."
     ],
-    "dialogue": "Quale nave attraccherà per prima?",
+    "dialogue": "A chi dai la precedenza?",
     "choices": [
       {
-        "action": "Scarica metà del grano",
-        "ending": "La nave più leggera parte con il carico rimanente. Il traghetto fa atterrare il motore poco prima che faccia buio. La città acquista una seconda consegna con i soldi risparmiati sui carri d'acqua di emergenza."
+        "action": "Alla nave del grano",
+        "ending": "Il centoventesimo sacco è a terra alle 17.10. Alle 17.30 la nave ha superato la secca. Il traghetto ha preso il suo posto appena libero e alle 17.40 il motore è a terra. Il comune noleggia le cisterne. Il magazziniere mette per iscritto che il mulino e il mercante si divideranno la spesa del viaggio in più. A mezzanotte tocca a te riempire il secchio. Riconosci l’uomo al secondo carro. Il comandante del traghetto si è rimboccato le maniche."
       },
       {
-        "action": "Fai atterrare la squadra di riparazione",
-        "ending": "La pompa parte prima dell'ora di punta serale. La nave del grano trascorre la notte lungo la banchina. Il commerciante si impegna a rinunciare alla metà del compenso quando l'equipaggio riceve acqua dolce per il viaggio di ritorno."
+        "action": "Al traghetto con il motore",
+        "ending": "Il traghetto libera la banchina alle 16.30. Il motore arriva in tempo in piazza. Alle 17.40 metà del grano è in magazzino. La nave supererebbe la secca solo alle sei, così resta all’ormeggio per la notte. Dalle otto i carri portano il resto direttamente al mulino. Quando l’equipaggio riceve l’acqua dolce per il ritorno, il mercante dimezza il conto. Il porto paga la differenza. Al mattino il magazziniere trova sulla scrivania il bicchiere e la saliera. Li separa una spanna."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Stimare il cambiamento in profondità",
-      "action": "Quale segno mostrerà se lo scarico ha sollevato lo scafo abbastanza da liberare il fondo del porto?",
+      "goal": "Verifica di quanto è risalita la nave.",
+      "action": "Come puoi accertarti che il pescaggio diminuisca man mano che sbarcano i sacchi?",
       "investigation": {
-        "clue": "La figura più bassa della nave è quasi nascosta dalle erbacce. Un marinaio si sporge con una lunga spazzola e cancella una linea bianca mentre il primo carrello si allontana.",
+        "clue": "Con una spazzola dal manico lungo un marinaio toglie le alghe da una fila di cifre bianche. Anche il livello dell’acqua lungo la banchina si abbassa con la marea.",
         "options": [
-          "La scala di pescaggio dipinta sullo scafo",
-          "L'altezza della bandiera sulla banchina"
+          "Leggi le marche di pescaggio sullo scafo a pelo d’acqua",
+          "Guarda solo la striscia bagnata sul muro della banchina"
         ],
         "answer": 0
       },
-      "discovery": "L'acqua cade oltre un numero dipinto mentre i sacchi vengono a riva. Il pilota confronta la nuova lettura con il punto più superficiale sulla carta.",
+      "discovery": "Leggi le marche a prua e a poppa prima e dopo lo scarico. Misurando la parte immersa dello scafo eviti di farti ingannare dalla marea calante.",
       "consequences": [
-        "Il pilota firma il bollettino di partenza accanto alla nuova lettura. L'ultima fionda di grano può rimanere a bordo per il prossimo porto.",
-        "La squadra di riparazione prende in prestito la scala del pilota per segnare la marea su un palo. Entro sera il capitano in attesa può vedere esattamente quando l'ormeggio sarà abbastanza profondo."
+        "Il pilota annota entrambe le letture e dà il via libera al passaggio a mezzo carico. Il magazziniere evita di far riportare indietro l’ultimo sacco per pesarlo di nuovo. Spilla la ricevuta della pesa ai documenti di partenza.",
+        "Mostri al comandante che anche con il pescaggio ridotto arriverebbe con un quarto d’ora di ritardo. Tracciate due colonne nel registro del turno di notte. Una per il livello della marea e una per il pescaggio."
       ]
     }
   },

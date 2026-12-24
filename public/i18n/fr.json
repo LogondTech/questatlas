@@ -7346,46 +7346,51 @@
     "genre": "Stratégie",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Le port dispose d'un seul poste d'amarrage profond et de deux navires qui courent à marée descendante.",
-    "cast": "Capitaine du port",
+    "summary": "Deux navires attendent l’unique place à quai. L’un transporte le blé de la ville, l’autre a sur le pont le moteur de rechange de la pompe à eau.",
+    "cast": "Ce soir tu as la responsabilité du port. Tu as mis la pendule du bureau à l’heure à quatre heures. Les deux capitaines règlent leur montre dessus.",
     "scenes": [
-      "Un navire céréalier a besoin de deux heures pour être déchargé. Un ferry plus petit a besoin de trente minutes pour débarquer une équipe de réparation. Dans quatre-vingt-dix minutes, l’eau sera trop peu profonde pour que le navire céréalier puisse partir.",
-      "Une longueur de corde mouillée sur le quai marque l'espace dont le ferry a besoin pour abaisser sa rampe. L’extrémité de la corde atteint le milieu du navire céréalier. Même si les deux capitaines sont disposés à partager le poste d'amarrage, un navire doit bouger avant que l'autre puisse commencer à travailler.",
-      "L'équipage du ferry peut débarquer en annexe si la mer reste calme. L'équipe de réparation transporte un moteur lourd pour la pompe de la ville. Le marchand de grains facture une journée complète pour chaque marée manquée.",
-      "Le commis de l'entrepôt trace une ligne passant par la dernière baie vide sur son plan. Le moteur de la pompe pourrait rester là jusqu'à ce que l'équipe de réparation trouve un chariot. Le contremaître des céréales a déjà envoyé un homme balayer cette même baie pour le prochain chargement de sacs.",
-      "Vous apprenez que décharger la moitié de la cargaison réduira suffisamment le tirant d’eau du navire pour prolonger sa fenêtre de départ. L’entrepôt a de la place précisément pour ce montant. Le commerçant souhaite une garantie écrite pour le reste."
+      "Le magasinier prend la salière et le verre à thé sur ton bureau et les pose sur le rebord de la fenêtre. « Et si on les mettait poupe contre poupe ? » Tu lui montres le cordage mouillé tendu sur le quai. La rampe du bac descend jusque-là. Le magasinier cherche en vain comment faire passer la salière à travers le verre.",
+      "Il est seize heures. Les deux bateaux attendent dans le bassin. À pleine charge, le céréalier doit avoir franchi le haut-fond à dix-sept heures trente au plus tard. Le pilote pose l’ongle sur la carte marine. « Vingt minutes du quai jusqu’ici. Ne va pas me donner le feu vert en comptant juste l’heure où on largue les amarres. »",
+      "Il faut dix minutes pour amener le navire à quai. Dans la cale, deux cent quarante sacs. À elles deux, les grues en débarquent deux par minute. Le magasinier ouvre son registre. Il reste de la place pour cent vingt sacs dans la dernière travée. Les charrettes du moulin n’arriveront qu’à vingt heures.",
+      "Avec cent vingt sacs de moins, le navire aura moins de tirant d’eau. Le pilote estime qu’à mi-charge il peut franchir le haut-fond jusqu’à 17 h 45. S’il repart ce soir, il rapportera le reste du blé au prochain voyage. Le négociant veut un engagement écrit pour les frais de ce trajet supplémentaire.",
+      "Le patron du bac boit son thé debout. Les mécaniciens pourraient gagner la terre tout de suite en canot. Pour faire entrer le moteur, il faudrait en scier un bout. « Du canot ? » demande le magasinier. « De ce qui coûte le moins cher. » Accoster, descendre le moteur par la rampe et dégager le quai prend une demi-heure en tout.",
+      "Le chef mécanicien a trouvé une charrette pour emmener le moteur directement sur la place. S’il le reçoit à cinq heures au plus tard, l’eau coulera aux robinets ce soir. Sinon la ville devra louer deux voitures-citernes pour la nuit.",
+      "Sous la pendule, le magasinier aligne deux rangées de chiffres. Le blé d’abord, les grues démarrent à 16 h 10. Le bac d’abord, à 16 h 40. Il ajoute une heure sur la deuxième ligne et pose son crayon. « Il nous reste même cinq minutes. »",
+      "Le pilote pose son verre à thé vide sur le haut-fond de la carte. Sans déplacer le verre, le magasinier ajoute vingt minutes. Il te tend la note du négociant pour une nuit d’attente. Deux devis sur le bureau, une seule clé du portail du quai dans ta poche."
     ],
-    "mechanic": "Compare les créneaux à quai aux horaires des marées.",
+    "mechanic": "Calcule les deux horaires jusqu’au franchissement du haut-fond.",
     "tasks": [
-      "Décidez qui supporte le coût d’un retard d’une nuit."
+      "Calcule le temps de déchargement de cent vingt sacs.",
+      "Ajoute le temps de navigation une fois les grues arrêtées.",
+      "Décide qui paiera la distribution d’eau ou la nuit à quai."
     ],
     "dialogue": "Quel navire accoste en premier ?",
     "choices": [
       {
-        "action": "Décharger la moitié du grain",
-        "ending": "Le navire le plus léger repart avec la cargaison restante. Le ferry fait atterrir le moteur juste avant la tombée de la nuit. La ville achète une deuxième livraison avec l'argent économisé sur les chariots d'eau d'urgence."
+        "action": "Faire entrer le céréalier",
+        "ending": "À 17 h 10 le cent vingtième sac touche le quai. À 17 h 30 le navire a franchi le haut-fond. Le bac a pris sa place dès son départ. À 17 h 40 le moteur est à terre. La ville loue les deux citernes. Le magasinier consigne l’accord entre le moulin et le négociant, qui partageront le supplément de transport. À minuit, ton tour vient de remplir ton seau. Tu reconnais l’homme à la seconde citerne. Le patron du bac a retroussé ses manches."
       },
       {
-        "action": "Débarquez l'équipe de réparation",
-        "ending": "La pompe démarre avant le rush du soir. Le céréalier passe la nuit à quai. Le commerçant s'engage à renoncer à la moitié des frais lorsque l'équipage reçoit de l'eau douce pour le voyage de retour."
+        "action": "Débarquer le moteur d’abord",
+        "ending": "À 16 h 30 le bac dégage le quai. Le moteur arrive à temps sur la place. À 17 h 40 la moitié du blé est rentrée. Le navire ne pourrait franchir le haut-fond qu’à dix-huit heures. Il passe la nuit à quai. Dès vingt heures les charrettes emmènent le reste directement au moulin. Le négociant réduit sa facture de moitié quand l’équipage reçoit l’eau douce du retour. Le port paie le solde. Le matin le magasinier retrouve le verre et la salière sur ton bureau. Une main d’écart entre les deux."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Estimer le changement en profondeur",
-      "action": "Quelle marque indiquera si le déchargement a suffisamment soulevé la coque pour dégager le fond du port ?",
+      "goal": "Vérifie de combien le navire est remonté.",
+      "action": "Comment vérifier que le tirant d’eau diminue à mesure que les sacs sortent de la cale ?",
       "investigation": {
-        "clue": "Le chiffre le plus bas du navire est presque caché par les mauvaises herbes. Un matelot se penche avec une longue brosse et franchit une ligne blanche alors que le premier chariot s'éloigne.",
+        "clue": "Un matelot dégage des chiffres blancs sous les algues avec une brosse à long manche. Le niveau de l’eau le long du quai baisse aussi avec la marée.",
         "options": [
-          "L'échelle de tirant d'eau peinte sur la coque",
-          "La hauteur du drapeau sur le quai"
+          "Lire les marques de tirant d’eau sur la coque au ras de l’eau",
+          "Se fier seulement à la trace humide sur le mur du quai"
         ],
         "answer": 0
       },
-      "discovery": "L'eau tombe au-delà d'un numéro peint tandis que les sacs débarquent. Le pilote compare la nouvelle lecture avec le point le moins profond de la carte.",
+      "discovery": "Tu relèves les marques à l’avant et à l’arrière avant et après le déchargement. En mesurant la partie immergée de la coque, tu évites de te laisser tromper par la marée descendante.",
       "consequences": [
-        "Le pilote signe le bordereau de départ à côté du nouveau relevé. La dernière fronde de céréales peut rester à bord pour le prochain port.",
-        "L’équipe de réparation emprunte la balance du pilote pour marquer la marée sur un poteau. Le soir, le capitaine en attente peut voir exactement quand le poste d'amarrage sera suffisamment profond."
+        "Le pilote inscrit les deux valeurs et autorise le passage à mi-charge. Le magasinier se dispense de faire revenir le dernier sac sur la balance. Il agrafe le ticket de pesée aux papiers de sortie.",
+        "Tu montres au capitaine que même avec un tirant d’eau réduit il aurait un quart d’heure de retard. Vous tracez deux colonnes dans le registre de nuit. L’une pour la hauteur de la marée, l’autre pour le tirant d’eau."
       ]
     }
   },

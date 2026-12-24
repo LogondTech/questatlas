@@ -7346,46 +7346,51 @@
     "genre": "Strateji",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Limanın derin suya açılan tek bir rıhtımı var. Sular çekilmeden iki geminin işini bitirmelisin.",
-    "cast": "Liman müdürü",
+    "summary": "Tek rıhtımda iki gemi sıra bekliyor. Birinin ambarında kasabanın buğdayı, ötekinin güvertesinde su pompasının yedek motoru var.",
+    "cast": "Bu akşam liman senden soruluyor. Duvardaki saat dördü vuruyor. İki kaptan da kol saatini ona göre ayarlıyor.",
     "scenes": [
-      "Tahılı boşaltmak iki saat sürecek. Küçük vapur onarım ekibini yarım saatte indirir. Doksan dakika sonra su seviyesi tahıl gemisinin rıhtımdan ayrılamayacağı kadar düşecek.",
-      "Rıhtımda ıslak bir halat vapurun rampasına gereken yeri gösteriyor. Ucu tahıl gemisinin ortasına kadar geliyor. İki kaptan da yanaşma yerini paylaşmayı kabul etse bile biri işe başlamadan öteki çekilmeli.",
-      "Deniz durgun kalırsa vapurdakiler filikayla karaya çıkabilir. Fakat onarım ekibinin yanında kasabanın pompası için ağır bir motor var. Tahıl tüccarı kaçırdığı her gelgit için tam günlük ücret istiyor.",
-      "Depocu planda son boş bölmenin üstüne çizgi çekiyor. Ekip araba bulana kadar pompa motorunu oraya koyabilir. Tahıl ustabaşıysa sıradaki çuvallar için aynı bölmeyi süpürmeye çoktan adam göndermiş.",
-      "Yükün yarısını indirirsen gemi hafifleyip yükselecek. Böylece kıyıdan ayrılmak için biraz daha vaktin olacak. Depoda tam yarı yük kadar yer var. Tüccar geri kalanı için yazılı güvence istiyor."
+      "Depocu, masandaki tuzluğu ve bardağı alıp pencerenin önüne yerleştiriyor. «Şöyle kıç kıça dursalar?» Rıhtımın üstündeki ıslak halatı gösteriyorsun. Vapurun rampası açılınca o halatın ucuna kadar uzanıyor. Depocu tuzluğu bardağın içinden geçirmenin bir yolunu bulamıyor.",
+      "İki gemi de liman havuzunda bekliyor. Tam yüklü tahıl gemisinin en geç beş buçukta sığlığı geçmiş olması gerek. Kılavuz kaptan sığlığı haritada tırnağıyla gösteriyor. «Rıhtımdan buraya yirmi dakika. Halatı çözdüğümüz saati yazıp beni yollamaya kalkma.»",
+      "Gemiyi havuzdan rıhtıma almak on dakika sürüyor. Ambarda iki yüz kırk çuval var. İki vinç birlikte dakikada iki çuval indiriyor. Depocu defterini açıyor. Son boş bölmeye yüz yirmi çuval sığıyor. Değirmenin arabaları ancak akşam sekizde gelecek.",
+      "Yüz yirmi çuval inince geminin su çekimi azalacak. Kılavuz kaptanın hesabına göre yarı yüklü gemi sığlığı en geç 17.45’te geçebilir. Bu akşam rıhtımdan vaktinde ayrılırsa kalan buğdayı bir sonraki seferinde getirecek. Tüccar ek seferin ücretini kimin ödeyeceğine dair yazılı güvence istiyor.",
+      "Vapurun kaptanı çayını ayakta içiyor. Ekibi sandalla hemen indirebilir. Motorun sandala sığması içinse bir ucunu kesmek gerek. «Sandalın mı?» diyor depocu. «Hangisi ucuzsa.» Vapurun yanaşması, rampadan motoru indirmesi ve rıhtımı boşaltması toplam yarım saat.",
+      "Pompa ustası depoya değil doğrudan meydana gidecek bir araba bulmuş. Motoru saat beşe kadar teslim alırsa akşam çeşmeler açılacak. Daha geç kalırsa belediye gece boyunca mahallelere su taşıyacak iki araba kiralayacak.",
+      "Depocu saatin altına iki sıra rakam yazıyor. Tahıl önce gelirse vinçler 16.10’da çalışmaya başlar. Vapur önce gelirse 16.40’ta. İkinci satıra bir saat ekleyip kalemi bırakıyor. «Beş dakikamız bile artıyor.»",
+      "Kılavuz kaptan haritadaki sığlığın üstüne boş çay bardağını koyuyor. Depocu bardağı oradan kaldırmadan önündeki hesaba bir de yirmi dakika ekliyor. Tüccarın bekleme ücretini yazdığı kâğıdı sana uzatıyor. Masada iki masraf pusulası, cebinde iskele kapısının tek anahtarı var."
     ],
-    "mechanic": "Gemilerin rıhtımda kalacağı süreleri gelgit cetveliyle karşılaştır.",
+    "mechanic": "İki sırayı da geminin sığlığı geçtiği saate kadar hesapla.",
     "tasks": [
-      "Bir gecelik gecikmenin bedelini kimin üstleneceğine karar ver."
+      "Yüz yirmi çuvalın kaç dakikada ineceğini bul.",
+      "Vinçler durduktan sonra sığlığa kadar geçecek süreyi ekle.",
+      "Gece su taşımanın ya da gemiyi bekletmenin masrafını kimin karşılayacağını belirle."
     ],
-    "dialogue": "Hangi gemi ilk önce yanaşıyor?",
+    "dialogue": "Önce kime yer açacaksın?",
     "choices": [
       {
-        "action": "Tahılın yarısını boşalt",
-        "ending": "Yükü hafifleyen gemi kalan tahılla yola çıkıyor. Vapur hava kararmadan motoru indiriyor. Kasaba su taşımak zorunda kalmayınca ayırdığı parayla ikinci sevkiyatın yol ücretini karşılıyor."
+        "action": "Tahıl gemisine",
+        "ending": "Saat 17.10’da yüz yirminci çuval iniyor. Gemi sığlığı 17.30’da geçiyor. Rıhtım boşalır boşalmaz yanaşan vapurdan motor 17.40’a kadar indiriliyor. O gece belediye su arabalarını tutuyor. Depocu fazladan buğday seferinin parasını değirmenle tüccarın bölüşeceğini kâğıda geçiriyor. Gece yarısı evinin önünde sıra sana gelince kovayı dolduran adamı tanıyorsun. Vapurun kaptanı kollarını sıvamış, ikinci arabada çalışıyor."
       },
       {
-        "action": "Onarım ekibini karaya çıkar",
-        "ending": "Pompa akşama kalmadan çalışıyor. Tahıl gemisi geceyi rıhtımda geçiriyor. Tüccar dönüş yolunda mürettebata yetecek kadar tatlı su verilirse bekleme ücretinin yarısından vazgeçmeyi kabul ediyor."
+        "action": "Motoru getiren vapura",
+        "ending": "Vapur 16.30’da çekiliyor. Motor meydana yetişiyor. İlk yüz yirmi çuval 17.40’ta depoda. Sığlığı ancak altıda geçebilecek gemi geceyi rıhtımda geçiriyor. Sekizde gelen arabalar kalan çuvalları doğrudan değirmene götürüyor. Mürettebat dönüş yolculuğu için tatlı su depolarını doldurunca tüccar bekleme ücretini yarıya indiriyor. Kalanını liman ödüyor. Depocu sabah bardağı ve tuzluğu masanda yan yana buluyor. Aralarında bir karış boşluk var."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Geminin ne kadar yükseldiğini ölç",
-      "action": "Yük boşalınca geminin dibinin sığlıktan kurtulup kurtulmayacağını nereden anlarsın?",
+      "goal": "Gemi hafifledi mi?",
+      "action": "İlk çuvallar indikten sonra geminin su çekiminin gerçekten azaldığını nasıl kontrol edersin?",
       "investigation": {
-        "clue": "Geminin en altındaki rakamı yosun bürümüş. İlk araba uzaklaşırken bir tayfa uzun saplı fırçayla aşağı uzanıp beyaz çizgiyi ortaya çıkarıyor.",
+        "clue": "Bir tayfa uzun saplı fırçayla yosunları sıyırıyor. Beyaz rakamlar ortaya çıkıyor. Rıhtımın duvarındaki su izi de deniz çekildikçe aşağı iniyor.",
         "options": [
-          "Gövdedeki su çekimi işaretlerinden",
-          "Rıhtımdaki bayrağın yüksekliğinden"
+          "Geminin gövdesindeki rakamları su hizasında oku",
+          "Sadece rıhtım duvarındaki ıslak izin yüksekliğine bak"
         ],
         "answer": 0
       },
-      "discovery": "Çuvallar karaya çıktıkça su çizgisi bir rakam aşağı iniyor. Kılavuz kaptan yeni değeri haritadaki en sığ yerle karşılaştırıyor.",
+      "discovery": "Baş ve kıçtaki rakamları çuvallar inmeden önce ve indikten sonra okuyorsun. Geminin ne kadarının suyun altında kaldığını ölçünce gelgitin seni yanıltmadığını anlıyorsun.",
       "consequences": [
-        "Kılavuz kaptan yeni ölçümün yanına imzasını atıyor. Son askıdaki tahıl bir sonraki limana kadar gemide kalabilir.",
-        "Onarım ekibi kaptanın cetveliyle bir direğe gelgit çizgileri çekiyor. Akşama doğru sıradaki kaptan rıhtıma ne zaman yanaşabileceğini görebiliyor."
+        "Kılavuz kaptan iki ölçüyü de kayda geçirip yarı yükle geçişe onay veriyor. Depocu son çuvalı yeniden tarttırmaktan vazgeçip kantar fişini çıkış belgesine iliştiriyor.",
+        "Yük hafiflese bile geminin on beş dakika geç kalacağını kaptana ölçümlerle gösteriyorsun. Gece vardiyası için iki ayrı sütun açıyorsunuz. Birinde denizin yüksekliği, ötekinde geminin su çekimi."
       ]
     }
   },

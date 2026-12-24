@@ -7346,46 +7346,51 @@
     "genre": "Strategy",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "The harbour has a single deep berth and two ships racing a falling tide.",
-    "cast": "Harbour master",
+    "summary": "Two vessels are waiting for one berth. One carries the town’s wheat. The other has a replacement motor for the water pump on deck.",
+    "cast": "You’re in charge of the harbour tonight. You set the office clock at four. Both captains are setting their watches by it.",
     "scenes": [
-      "A grain ship needs two hours to unload. A smaller ferry needs thirty minutes to land a repair team. In ninety minutes the water will be too shallow for the grain ship to leave.",
-      "A length of wet rope on the quay marks the space the ferry needs to lower its ramp. The end of the rope reaches the middle of the grain ship. Even with both captains willing to share the berth, one vessel must move before the other can begin work.",
-      "The ferry crew can land by tender if the sea stays calm. The repair team carries a heavy motor for the town pump. The grain merchant charges a full day for every missed tide.",
-      "The warehouse clerk draws a line through the last empty bay on his plan. The pump motor could stand there until the repair crew finds a cart. The grain foreman has already sent a man to sweep that same bay for the next load of sacks.",
-      "You learn that unloading half the cargo will reduce the ship’s draft enough to extend its departure window. The warehouse has room for precisely that amount. The merchant wants a written guarantee for the rest."
+      "The warehouse clerk takes the salt shaker and the tea glass off your desk and sets them on the sill. “What if they went stern to stern?” You point to the wet rope laid out on the quay. That’s how far the ferry ramp comes down. The clerk can’t quite work out how to pass the salt shaker through the glass.",
+      "It’s four o’clock. Both vessels are waiting in the basin. Fully laden, the grain ship has to be clear of the bar by half past five. The pilot puts a fingernail on the chart. “Twenty minutes from the quay to here. Don’t write down the time we cast off and send me out on that.”",
+      "It takes ten minutes to bring the ship alongside. There are two hundred and forty sacks in the hold. Between them the cranes can land two sacks a minute. The clerk opens his book. The last empty bay takes a hundred and twenty. The mill carts won’t be here till eight.",
+      "Once a hundred and twenty sacks come off, the ship will draw less water. The pilot puts the last safe crossing at 5.45 with half a load. If the ship gets away this evening she’ll bring the rest of the wheat on her next run. The merchant wants it in writing who’ll pay for the extra trip.",
+      "The ferry captain drinks his tea standing up. He could send the repair crew ashore in a boat right now. To fit the motor in he’d have to saw one end off. “Off the boat?” says the clerk. “Whichever’s cheaper.” Bringing the ferry in, rolling the motor down the ramp and clearing the berth takes half an hour all told.",
+      "The fitter has found a cart to take the motor straight to the square. If he has it by five the taps will run this evening. Any later and the town will have to hire two carts to haul water through the night.",
+      "Under the clock the clerk writes two rows of figures. Grain first, the cranes start at 4.10. Ferry first, they start at 4.40. He adds an hour to the second row and puts his pencil down. “Five minutes to spare.”",
+      "The pilot sets his empty tea glass on the bar on the chart. Without lifting the glass the clerk adds another twenty minutes. He hands you the merchant’s bill for a night’s delay. Two estimates on the desk, one key to the quay gate in your pocket."
     ],
-    "mechanic": "Compare berth occupancy with the tide table.",
+    "mechanic": "Work out both schedules all the way to the far side of the bar.",
     "tasks": [
-      "Decide who carries the cost of an overnight delay."
+      "Calculate how long it takes to land a hundred and twenty sacks.",
+      "Allow for the passage after the cranes stop.",
+      "Decide who pays for water carts or a night alongside."
     ],
-    "dialogue": "Which vessel takes the berth first?",
+    "dialogue": "Which vessel gets the berth first?",
     "choices": [
       {
-        "action": "Unload half the grain",
-        "ending": "The lighter ship leaves with the remaining cargo. The ferry lands the motor just before dark. The town buys a second delivery with the money saved on emergency water carts."
+        "action": "Bring the grain ship in",
+        "ending": "Sack number one hundred and twenty lands at 5.10. The ship clears the bar at 5.30. The ferry comes in as soon as the berth is free and the motor is ashore by 5.40. The town hires the water carts. The clerk puts the deal in writing. The mill and the merchant will split the extra freight. At midnight it’s your turn to fill a bucket. You know the man working the second cart. The ferry captain has rolled up his sleeves."
       },
       {
-        "action": "Land the repair team",
-        "ending": "The pump starts before the evening rush. The grain ship spends the night alongside the quay. The merchant agrees to waive half the fee when the crew receives fresh water for the return voyage."
+        "action": "Land the motor first",
+        "ending": "The ferry is clear by 4.30. The motor reaches the square on time. At 5.40 half the wheat is in the warehouse. The ship couldn’t clear the bar until six, so she stays alongside overnight. At eight the carts start taking the rest straight to the mill. The merchant halves his charge once the crew have fresh water for the voyage home. The harbour pays the balance. Next morning the clerk finds the glass and the salt shaker side by side on your desk. A handspan of air between them."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Estimate the change in depth",
-      "action": "What mark will show whether unloading has raised the hull enough to clear the harbour bottom?",
+      "goal": "Check how much the ship has risen",
+      "action": "How can you tell whether the ship is drawing less water as the sacks come off?",
       "investigation": {
-        "clue": "The lowest figure on the ship is almost hidden by weed. A deckhand leans over with a long brush and clears a white line as the first trolley rolls away.",
+        "clue": "A deckhand brushes weed off a row of white figures with a long-handled brush. The waterline on the quay wall is dropping with the tide too.",
         "options": [
-          "The draft scale painted on the hull",
-          "The height of the flag on the quay"
+          "Read the draught marks on the hull at water level",
+          "Go by the wet mark on the quay wall alone"
         ],
         "answer": 0
       },
-      "discovery": "The water falls past one painted number while the sacks come ashore. The pilot compares the new reading with the shallowest point on the chart.",
+      "discovery": "You take readings at the bow and stern before and after unloading. Measuring how much of the hull is underwater keeps the falling tide from fooling you.",
       "consequences": [
-        "The pilot signs the departure slip beside the new reading. The last sling of grain can stay aboard for the next port.",
-        "The repair crew borrows the pilot’s scale to mark the tide on a post. By evening the waiting captain can see exactly when the berth will be deep enough."
+        "The pilot enters both readings and signs off on the crossing at half load. Instead of calling the last sack back for another weighing, the clerk clips the weighbridge ticket to the clearance papers.",
+        "You can show the captain that even at the lighter draught the ship would be fifteen minutes too late. You rule two columns in the night log, one for the height of the tide and one for the draught of the ship."
       ]
     }
   },

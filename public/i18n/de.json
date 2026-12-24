@@ -7346,46 +7346,51 @@
     "genre": "Strategie",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Der Hafen verfügt über einen einzigen tiefen Liegeplatz und zwei Schiffe, die gegen die Ebbe antreten.",
-    "cast": "Hafenmeister",
+    "summary": "Zwei Schiffe warten auf den einzigen Liegeplatz. Eines hat den Weizen für die Stadt im Laderaum, das andere den Ersatzmotor für die Wasserpumpe an Deck.",
+    "cast": "Heute Abend hast du die Hafenaufsicht. Um vier hast du die Bürouhr gestellt. Jetzt richten beide Kapitäne ihre Armbanduhren danach.",
     "scenes": [
-      "Das Entladen eines Getreideschiffs dauert zwei Stunden. Eine kleinere Fähre braucht dreißig Minuten, um ein Reparaturteam an Land zu bringen. In neunzig Minuten wird das Wasser zu flach sein, als dass das Getreideschiff abfahren könnte.",
-      "Ein Stück nasses Seil am Kai markiert den Platz, den die Fähre zum Absenken ihrer Rampe benötigt. Das Ende des Seils erreicht die Mitte des Getreideschiffs. Auch wenn beide Kapitäne bereit sind, sich den Liegeplatz zu teilen, muss ein Schiff umziehen, bevor das andere mit der Arbeit beginnen kann.",
-      "Bei ruhiger See kann die Fährmannschaft per Tender anlanden. Das Reparaturteam trägt einen schweren Motor für die Stadtpumpe. Der Getreidehändler berechnet für jede verpasste Flut einen ganzen Tag.",
-      "Der Lagerist zieht auf seinem Plan einen Strich durch die letzte leere Bucht. Der Pumpenmotor könnte dort stehen bleiben, bis die Reparaturmannschaft einen Wagen findet. Der Getreidevorarbeiter hat bereits einen Mann losgeschickt, um dieselbe Bucht nach der nächsten Ladung Säcke zu fegen.",
-      "Sie erfahren, dass das Entladen der Hälfte der Ladung den Tiefgang des Schiffes so weit verringert, dass sich das Abfahrtsfenster verlängert. Genau für diese Menge ist im Lager Platz. Für den Rest möchte der Händler eine schriftliche Garantie."
+      "Der Lagerverwalter nimmt den Salzstreuer und das Teeglas von deinem Schreibtisch und stellt sie aufs Fensterbrett. „Wie wär’s mit Heck an Heck?“ Du zeigst auf das nasse Tau am Kai. Bis dorthin reicht die Rampe der Fähre. Wie er den Salzstreuer durchs Glas schieben soll, weiß er auch nicht.",
+      "Es ist vier. Beide Schiffe warten im Hafenbecken. Voll beladen muss der Getreidefrachter die Untiefe spätestens um halb sechs hinter sich haben. Der Lotse setzt den Fingernagel auf die Seekarte. „Zwanzig Minuten vom Kai bis hierher. Schreib mir bloß nicht die Zeit auf, zu der wir die Leinen loswerfen.“",
+      "Zehn Minuten braucht der Frachter aus dem Becken bis an den Kai. Im Laderaum liegen zweihundertvierzig Säcke. Beide Kräne zusammen schaffen zwei Säcke pro Minute. Der Verwalter schlägt sein Buch auf. Auf den letzten freien Lagerplatz passen hundertzwanzig. Die Fuhrwerke der Mühle kommen erst um acht.",
+      "Mit hundertzwanzig Säcken weniger hat das Schiff weniger Tiefgang. Der Lotse rechnet vor, dass es mit halber Ladung bis 17.45 Uhr über die Untiefe kommt. Läuft es heute aus, bringt es den restlichen Weizen bei der nächsten Fahrt. Der Händler will schriftlich haben, wer die Extrafahrt bezahlt.",
+      "Der Fährkapitän trinkt seinen Tee im Stehen. Die Monteure könnte er sofort im Beiboot an Land bringen. Damit der Motor hineinpasst, müsste er an einem Ende ein Stück absägen. „Vom Boot?“, fragt der Verwalter. „Je nachdem, was billiger ist.“ Anlegen, Motor über die Rampe rollen und den Platz räumen dauert zusammen eine halbe Stunde.",
+      "Der Meister hat einen Wagen aufgetrieben, der den Motor direkt zum Marktplatz bringt. Hat er ihn bis fünf, läuft heute Abend wieder Wasser aus den Hähnen. Sonst muss die Stadt für die Nacht zwei Wasserwagen mieten.",
+      "Unter die Uhr schreibt der Verwalter zwei Zahlenreihen. Erst der Frachter, dann laufen die Kräne um 16.10 Uhr an. Erst die Fähre, dann um 16.40 Uhr. In der zweiten Zeile zählt er eine Stunde dazu und legt den Stift hin. „Sogar noch fünf Minuten übrig.“",
+      "Der Lotse stellt sein leeres Teeglas auf die Untiefe in der Karte. Ohne das Glas wegzunehmen, zählt der Verwalter weitere zwanzig Minuten dazu. Er reicht dir die Forderung des Händlers für eine Nacht Wartezeit. Zwei Kostenvoranschläge auf dem Tisch, ein einziger Schlüssel zum Kaitor in deiner Tasche."
     ],
-    "mechanic": "Vergleiche die Liegezeiten am Kai mit der Gezeitentabelle.",
+    "mechanic": "Rechne beide Zeitpläne bis hinter die Untiefe durch.",
     "tasks": [
-      "Entscheiden Sie, wer die Kosten einer Verspätung über Nacht trägt."
+      "Berechne die Löschzeit für hundertzwanzig Säcke.",
+      "Addiere die Fahrzeit ab dem letzten Kranhub.",
+      "Kläre, wer für die Wasserwagen oder die Nacht am Kai aufkommt."
     ],
-    "dialogue": "Welches Schiff nimmt zuerst den Liegeplatz ein?",
+    "dialogue": "Welches Schiff darf zuerst anlegen?",
     "choices": [
       {
-        "action": "Entladen Sie die Hälfte des Getreides",
-        "ending": "Das leichtere Schiff fährt mit der restlichen Ladung ab. Kurz vor Einbruch der Dunkelheit landet der Motor der Fähre. Mit dem gesparten Geld für Notwasserwagen kauft die Stadt eine zweite Lieferung."
+        "action": "Den Frachter hereinholen",
+        "ending": "Um 17.10 Uhr ist Sack Nummer hundertzwanzig an Land. Um 17.30 Uhr liegt die Untiefe hinter dem Frachter. Die Fähre legt gleich nach dem Ablegen des Frachters an. Bis 17.40 Uhr ist der Motor an Land. Die Stadt mietet die Wasserwagen. Der Verwalter hält fest, dass Mühle und Händler die Zusatzfracht teilen. Um Mitternacht bist du mit deinem Eimer an der Reihe. Den Mann am zweiten Wagen kennst du. Der Fährkapitän hat die Ärmel hochgekrempelt."
       },
       {
-        "action": "Landen Sie das Reparaturteam",
-        "ending": "Die Pumpe startet vor dem abendlichen Ansturm. Das Getreideschiff übernachtet am Kai. Der Händler verpflichtet sich, auf die Hälfte der Gebühr zu verzichten, wenn die Besatzung für die Rückreise frisches Wasser erhält."
+        "action": "Zuerst den Motor an Land bringen",
+        "ending": "Um 16.30 Uhr ist der Kai frei. Der Motor erreicht rechtzeitig den Markt. Um 17.40 Uhr ist die Hälfte des Weizens im Lager. Der Frachter käme erst um sechs über die Untiefe und bleibt über Nacht. Ab acht fahren die Fuhrwerke den Rest direkt zur Mühle. Sobald die Mannschaft Frischwasser für die Rückfahrt hat, halbiert der Händler die Gebühr. Den Rest zahlt der Hafen. Am Morgen findet der Verwalter Glas und Salzstreuer nebeneinander auf deinem Tisch. Eine Handbreit Platz dazwischen."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Schätzen Sie die Änderung in der Tiefe ab",
-      "action": "Welche Markierung zeigt an, ob der Rumpf beim Entladen ausreichend angehoben wurde, um den Hafenboden freizumachen?",
+      "goal": "Prüfe, wie sich der Tiefgang verändert hat.",
+      "action": "Wie stellst du fest, ob der Tiefgang beim Entladen tatsächlich abnimmt?",
       "investigation": {
-        "clue": "Die unterste Figur auf dem Schiff ist fast von Unkraut verdeckt. Ein Decksmann beugt sich mit einem langen Besen vor und räumt eine weiße Linie ab, während der erste Wagen davonrollt.",
+        "clue": "Ein Matrose schrubbt mit einer langstieligen Bürste Algen von einer Reihe weißer Zahlen. Auch an der Kaimauer sinkt der Wasserspiegel mit der Ebbe.",
         "options": [
-          "Die auf den Rumpf gemalte Tiefgangsskala",
-          "Die Höhe der Flagge am Kai"
+          "Die Tiefgangsmarken am Rumpf auf Höhe des Wassers ablesen",
+          "Nur den nassen Rand an der Kaimauer beobachten"
         ],
         "answer": 0
       },
-      "discovery": "Das Wasser fällt an einer aufgemalten Zahl vorbei, während die Säcke an Land kommen. Der Pilot vergleicht den neuen Messwert mit dem flachsten Punkt auf der Karte.",
+      "discovery": "Du liest die Marken an Bug und Heck vor und nach dem Entladen ab. So misst du, wie tief der Rumpf im Wasser liegt, ohne dich von der Ebbe täuschen zu lassen.",
       "consequences": [
-        "Der Pilot unterschreibt den Abflugschein neben dem neuen Messwert. Die letzte Getreideschleuder kann für den nächsten Hafen an Bord bleiben.",
-        "Die Reparaturmannschaft leiht sich die Waage des Piloten aus, um die Gezeiten an einem Pfosten zu markieren. Am Abend kann der wartende Kapitän genau erkennen, wann der Liegeplatz tief genug sein wird."
+        "Der Lotse trägt beide Werte ein und gibt die Fahrt mit halber Ladung frei. Der Verwalter lässt den letzten Sack nicht noch einmal wiegen. Er heftet den Wiegeschein an die Auslaufpapiere.",
+        "Du zeigst dem Kapitän, dass er auch mit geringerem Tiefgang eine Viertelstunde zu spät käme. Für die Nachtschicht zieht ihr zwei Spalten im Wachbuch. Eine für den Wasserstand, eine für den Tiefgang."
       ]
     }
   },
