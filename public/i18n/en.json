@@ -7175,45 +7175,51 @@
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
     "summary": "A hilltop turbine powers a dairy cooler and a village cinema. The evening forecast promises only ninety minutes of wind.",
-    "cast": "Grid coordinator",
+    "cast": "You run the village grid. At six the dairy manager and the projectionist are waiting for you, each with a padlock.",
     "scenes": [
-      "Milk arrives at six and must be chilled before the night truck leaves. The cinema has sold tickets to a silent film with a live pianist. The final performance pays for her journey home.",
+      "They’ve both come to lock the same cabinet. One look at the size of the dairy manager’s lock and the projectionist pockets his own. “Just tell me whose name to put up on the screen. Who called off tonight’s show?”",
       "A cable from the turbine ends in a locked cabinet between the two buildings. Inside, a single brass handle turns towards a drawing of a milk churn or a strip of film. The caretaker has rubbed a bright arc in the paint moving it back and forth during rehearsals.",
-      "The cooler needs an uninterrupted hour. The projector needs seventy minutes. A battery can run either device for twenty minutes. The wind begins just as the pianist sits down.",
-      "The projectionist counts the reels and marks the running time of each on a cigarette packet. In the dairy a thermometer floats in the first tank. A boy carries the reading across the square and waits at the piano for a message to take back.",
-      "She offers to play a long introduction by candlelight. The dairy manager can delay the truck, but the driver charges for every extra quarter of an hour."
+      "The milk comes in at six. The cooler needs an uninterrupted hour. The driver leaves at seven and every extra quarter of an hour would cost a whole night’s box office receipts. You turn the handle to the churn. The dairy manager quietly sets his padlock down.",
+      "The woman accompanying tonight’s silent film is playing the piano standing up. She’s lent her stool to the boy selling tickets so he can set the clock above the door by the one in the square. The tickets say 6.40 to 7.50. Tonight’s fee will buy the pianist her bus fare home.",
+      "The projectionist has written the running times of the three reels on his palm. Twenty, thirty, twenty. In the first reel two passengers get their violin cases mixed up at a station. The second opens in a restaurant. A man walks between the tables, opens his case and takes out twelve sausages, one at a time.",
+      "The wind came up at six. It’ll drop at half past seven. Until then the turbine can supply one building at a time. Once the dairy’s finished, the cinema gets thirty minutes. You tested the spare battery yesterday. It ran the projector for exactly twenty. With his thumb the projectionist rubs out the first twenty on his palm.",
+      "“Then how will they know why the sausages are funny?” the boy asks. The pianist sits down. With one hand she sends the train off and with the other she has a man running the length of the platform. At the instant the cases change hands the boy claps. “He’s got the wrong one!”",
+      "A bicycle bell rings at the door. The travelling showman has brought the pedal projector he takes round the villages in summer. A small generator sits in place of the front wheel. The projectionist threads a strip of clear film through it. Three minutes in, the boy’s legs begin to tire and the white rectangle on the screen turns yellow.",
+      "You need four adults to pedal for five minutes each. Two hands go straight up. Find two more or leave the station scene in the pianist’s hands. It’s 6.35. Back from checking the thermometer in the dairy window, the boy catches his breath at the ticket booth. “They’re fine over there. What shall I put on our board?”"
     ],
-    "mechanic": "Mark each minute of available power on a timeline.",
+    "mechanic": "Get through the first twenty minutes without drawing power from the grid.",
     "tasks": [
-      "Identify the shortfall even after using the battery."
+      "Block out a full hour for the cooler.",
+      "Assign a power source to each of the last two reels.",
+      "Decide how to involve the audience in the station scene."
     ],
-    "dialogue": "What will you ask the audience to accept?",
+    "dialogue": "What should the boy chalk up on the board?",
     "choices": [
       {
-        "action": "Shorten the programme",
-        "ending": "The pianist performs the opening scenes as a musical story. The audience sees the last fifty minutes on screen. Cold milk leaves on time. The pianist receives a second invitation to perform the missing scenes."
+        "action": "Listen to the first reel",
+        "ending": "At 6.40 the boy sets two empty violin cases on the stage. As the pianist brings the passengers together he swaps the cases in plain sight. At seven the cooler falls silent. The film runs for thirty minutes on wind and the last twenty on the battery. The audience starts laughing the moment the man in the restaurant touches the catch. An envelope at the box office holds the pianist’s fare home and an invitation for next Sunday. Just the station scene, please."
       },
       {
-        "action": "Move the screening",
-        "ending": "The dairy uses the wind first. The village hall lends its hand-operated projector for the film. Volunteers take turns at the handle. The picture occasionally races ahead of the music, to the delight of the children."
+        "action": "Two more cyclists wanted",
+        "ending": "Two hands go up in the back row. Four volunteers pedal for five minutes apiece. The last rider hits his stride just as the train pulls out. At seven the milk truck leaves and the projectionist starts reel two on wind power. At half past he switches to the battery for the last reel. Later the pianist buys her ticket and boards the bus. The boy runs after it. The bus stops. “Did you look inside your suitcase?”"
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Keep the projector quiet during the solo",
-      "action": "Which part of the performance can continue while all the electricity goes to the cooler?",
+      "goal": "Save enough light for the last reel",
+      "action": "The boy wants five minutes on the battery to test the projector with clear film. What’s the earliest you can connect the battery without losing the end of the film?",
       "investigation": {
-        "clue": "The cinema clock and the dairy clock are visible from opposite ends of the square. The pianist stands between them with a pencil and a folded programme.",
+        "clue": "The turbine stops at 7.30. The film ends at 7.50. The battery lasts twenty minutes and there’s no way to recharge it tonight.",
         "options": [
-          "The powered film projection",
-          "The acoustic piano introduction"
+          "At 6.35 for the test",
+          "At 7.30 as the last reel starts"
         ],
         "answer": 1
       },
-      "discovery": "The pianist times the opening scene on an unlit keyboard. She can hold the room until the dairy gives a signal from the hill.",
+      "discovery": "You tie the red tag from the last reel to the battery lead. In the space where he rubbed out the twenty, the projectionist draws a tiny violin to remind him of the last shot.",
       "consequences": [
-        "The audience recognises the first image from the music alone. The manager rings the milk bell just as the screen comes to life.",
-        "At the village hall the pianist begins in darkness. The children carry the last chairs inside in time with her left hand."
+        "In those last five minutes the other traveller finds a violin in a butcher’s shop. As he tucks it under his chin the pianist lifts both hands. Alone on the stage, the boy lowers the lid of the empty case in a little bow.",
+        "In the last five minutes the butcher tries to play the violin. All four cyclists are back in their seats. The boy turns to see which of them will be first to spot that the butcher’s holding the bow backwards."
       ]
     }
   },

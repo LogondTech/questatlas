@@ -7174,46 +7174,52 @@
     "genre": "Estrategia",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Una turbina en la cima de una colina alimenta un refrigerador de productos lácteos y un cine de pueblo. El pronóstico de la tarde promete sólo noventa minutos de viento.",
-    "cast": "Coordinador de red",
+    "summary": "El aerogenerador de la colina abastece a la lechería y al cine del pueblo. Esta tarde solo se esperan noventa minutos de viento.",
+    "cast": "Te encargas de la red eléctrica del pueblo. A las seis te esperan el encargado de la lechería y el proyeccionista, cada uno con un candado.",
     "scenes": [
-      "La leche llega a las seis y hay que enfriarla antes de que salga el camión nocturno. El cine ha vendido entradas para una película muda con un pianista en directo. La actuación final paga su viaje a casa.",
-      "Un cable de la turbina termina en un armario cerrado entre los dos edificios. En el interior, un único mango de latón gira hacia el dibujo de una lechera o una tira de película. El cuidador ha frotado un arco brillante en la pintura, moviéndola de un lado a otro durante los ensayos.",
-      "La nevera necesita una hora ininterrumpida. El proyector necesita setenta minutos. Una batería puede hacer funcionar cualquiera de los dispositivos durante veinte minutos. El viento comienza justo cuando el pianista se sienta.",
-      "El proyeccionista cuenta las bobinas y marca el tiempo de ejecución de cada una en un paquete de cigarrillos. En la lechería, un termómetro flota en el primer tanque. Un niño lleva la lectura por la plaza y espera junto al piano a que le devuelvan un mensaje.",
-      "Se ofrece a tocar una larga introducción a la luz de las velas. El encargado de la lechería puede retrasar el camión, pero el conductor cobra por cada cuarto de hora extra."
+      "Los dos han venido a cerrar el mismo armario. Al ver el tamaño del candado del encargado, el proyeccionista se guarda el suyo en el bolsillo. «Dime al menos de quién pongo el nombre en la pantalla. ¿Quién ha suspendido la sesión de esta tarde?»",
+      "El cable del aerogenerador termina en un armario a medio camino entre los dos edificios. Dentro hay una palanca de latón. A un lado apunta al dibujo de una cántara de leche y al otro a una tira de película. De tanto moverla en los ensayos, el conserje ha dejado un arco de metal reluciente bajo la pintura.",
+      "La leche llega a las seis. El equipo de frío tiene que funcionar una hora seguida. El camión sale a las siete. Por cada cuarto de hora de espera el conductor pide lo que recauda el cine en toda una sesión. Mueves la palanca hacia la cántara. El encargado deja el candado en el suelo sin hacer ruido.",
+      "La pianista que acompañará la película muda de esta tarde toca de pie. Le ha prestado la banqueta al chico de la taquilla para que ponga el reloj de la puerta en hora con el de la plaza. En las entradas pone «De 18.40 a 19.50». Con lo que cobre hoy la pianista se pagará el autobús de vuelta a casa.",
+      "El proyeccionista lleva apuntada en la palma de la mano la duración de las tres bobinas. Veinte, treinta, veinte. En la primera dos viajeros confunden los estuches de sus violines en una estación. La segunda empieza en un restaurante. Entre las mesas, un hombre abre su estuche y saca doce salchichas, una a una.",
+      "El viento se ha levantado a las seis y amainará a las siete y media. Solo hay corriente para un edificio a la vez. Cuando la leche esté fría, al cine le quedarán treinta minutos. Ayer probaste la batería de reserva. El proyector aguantó veinte minutos justos. Con el pulgar, el proyeccionista borra el primer veinte.",
+      "«Entonces, ¿cómo van a entender la gracia de las salchichas?», pregunta el chico. La pianista se sienta. Con una mano pone en marcha el tren y con la otra hace correr a un hombre por el andén. En cuanto los estuches cambian de manos, el chico da una palmada. «¡Se ha llevado el que no era!»",
+      "Suena un timbre de bicicleta en la puerta. El dueño del cine ambulante ha traído el proyector de pedales con el que recorre los pueblos en verano. En lugar de rueda delantera lleva un pequeño generador. El proyeccionista enhebra un trozo de película transparente. Al tercer minuto al chico le fallan las piernas y el rectángulo blanco se vuelve amarillo.",
+      "Hacen falta cuatro adultos que pedaleen cinco minutos cada uno. Se levantan dos manos. Puedes buscar a dos más o dejar la estación en manos de la pianista. Son las 18.35. El chico vuelve corriendo de mirar el termómetro en la ventana de la lechería. Toma aliento en la taquilla. «Allí todo va bien. ¿Qué pongo aquí en la pizarra?»"
     ],
-    "mechanic": "Marque cada minuto de energía disponible en una línea de tiempo.",
+    "mechanic": "Resuelve los primeros veinte minutos sin usar la corriente de la red.",
     "tasks": [
-      "Identifique el déficit incluso después de usar la batería."
+      "Reserva una hora entera para enfriar la leche.",
+      "Asigna una fuente de energía a cada una de las dos últimas bobinas.",
+      "Decide cómo participará el público en la escena de la estación."
     ],
-    "dialogue": "¿Qué le pedirás al público que acepte?",
+    "dialogue": "¿Qué va a escribir el chico?",
     "choices": [
       {
-        "action": "Acortar el programa",
-        "ending": "El pianista interpreta las escenas iniciales a modo de historia musical. El público ve los últimos cincuenta minutos en pantalla. La leche fría sale a tiempo. El pianista recibe una segunda invitación para interpretar las escenas que faltan."
+        "action": "La primera bobina se escucha",
+        "ending": "A las 18.40 el chico deja dos estuches vacíos en el escenario. Cuando la pianista hace que se crucen los viajeros, los intercambia a la vista de todos. A las siete se apaga el equipo de frío. La película avanza media hora con el viento y los últimos veinte minutos con la batería. Al hombre del restaurante le basta rozar el cierre para que la sala se eche a reír. En la taquilla espera a la pianista un sobre con el dinero del viaje y una invitación para el domingo siguiente. Solo la escena de la estación, por favor."
       },
       {
-        "action": "Mover la proyección",
-        "ending": "La lechería utiliza primero el viento. El ayuntamiento presta su proyector manual para la película. Los voluntarios se turnan en el mango. A veces, la imagen se adelanta a la música, para deleite de los niños."
+        "action": "Se buscan dos ciclistas más",
+        "ending": "Dos manos se alzan en la última fila. Cuatro voluntarios pedalean cinco minutos cada uno. El último coge velocidad justo cuando arranca el tren. A las siete sale el camión de la leche y empieza la segunda bobina con energía del viento. A las siete y media entra la batería para la tercera. La pianista compra el billete y sube al autobús. El chico corre detrás hasta que el autobús se detiene. «¿Ha mirado lo que lleva en la maleta?»"
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Mantenga el proyector en silencio durante el solo",
-      "action": "¿Qué parte de la actuación puede continuar mientras toda la electricidad va al refrigerador?",
+      "goal": "Reserva luz para el final.",
+      "action": "El chico quiere usar la batería cinco minutos para probar el proyector con la película transparente. ¿A qué hora puedes conectarla como muy pronto sin perder el final?",
       "investigation": {
-        "clue": "El reloj del cine y el reloj de la lechería son visibles desde extremos opuestos de la plaza. El pianista se interpone entre ellos con un lápiz y un programa doblado.",
+        "clue": "El aerogenerador se para a las 19.30. La película termina a las 19.50. La batería dura veinte minutos y esta noche no hay forma de recargarla.",
         "options": [
-          "La proyección cinematográfica motorizada",
-          "La introducción al piano acústico."
+          "A las 18.35 para la prueba",
+          "A las 19.30 al empezar la última bobina"
         ],
         "answer": 1
       },
-      "discovery": "El pianista cronometra la escena inicial en un teclado apagado. Puede mantener la habitación hasta que la lechería dé una señal desde la colina.",
+      "discovery": "Atas la etiqueta roja de la última bobina al cable de la batería. Donde borró el veinte, el proyeccionista dibuja un violín diminuto para acordarse del último plano.",
       "consequences": [
-        "El público reconoce la primera imagen sólo por la música. El gerente toca la campana de la leche justo cuando la pantalla cobra vida.",
-        "En el ayuntamiento, el pianista comienza a oscuras. Los niños llevan las últimas sillas al interior al mismo tiempo con la mano izquierda."
+        "En los últimos cinco minutos el otro viajero encuentra un violín en una carnicería. Cuando se lo coloca bajo la barbilla, la pianista levanta ambas manos. Solo en el escenario, el chico baja la tapa del estuche vacío a modo de reverencia.",
+        "En los últimos cinco minutos el carnicero intenta tocar el violín. Los cuatro ciclistas ya han vuelto a sus butacas. El chico se gira para ver cuál de los cuatro se da cuenta primero de que el carnicero sostiene el arco al revés."
       ]
     }
   },

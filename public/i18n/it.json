@@ -7174,46 +7174,52 @@
     "genre": "Strategia",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Una turbina in cima alla collina alimenta un frigorifero per latticini e un cinema del villaggio. Le previsioni serali promettono solo novanta minuti di vento.",
-    "cast": "Coordinatore di rete",
+    "summary": "La pala eolica sulla collina dà corrente al caseificio e al cinema del paese. Per stasera sono previsti appena novanta minuti di vento.",
+    "cast": "Gestisci la rete elettrica del paese. Alle sei ti aspettano il direttore del caseificio e il proiezionista, ciascuno con un lucchetto.",
     "scenes": [
-      "Il latte arriva alle sei e deve essere raffreddato prima che parta il camion notturno. Il cinema ha venduto i biglietti per un film muto con un pianista dal vivo. La performance finale ripaga il suo viaggio verso casa.",
-      "Un cavo della turbina termina in un armadio chiuso a chiave tra i due edifici. All'interno, un'unica maniglia in ottone si gira verso il disegno di un bidone del latte o di una striscia di pellicola. Il custode ha tracciato un arco luminoso sulla vernice muovendolo avanti e indietro durante le prove.",
-      "Il frigorifero ha bisogno di un'ora ininterrotta. Il proiettore necessita di settanta minuti. Una batteria può far funzionare entrambi i dispositivi per venti minuti. Il vento inizia proprio mentre il pianista si siede.",
-      "Il proiezionista conta le bobine e segna la durata di ciascuna di esse su un pacchetto di sigarette. Nel caseificio nella prima vasca galleggia un termometro. Un ragazzo porta la lettura attraverso la piazza e aspetta al pianoforte un messaggio da riportare.",
-      "Si offre di suonare una lunga introduzione a lume di candela. Il direttore del caseificio può ritardare il camion, ma l'autista addebita un costo per ogni quarto d'ora in più."
+      "Sono venuti a chiudere lo stesso armadietto. Appena vede il lucchetto del direttore, grosso il doppio del suo, il proiezionista rimette il proprio in tasca. «Dimmi solo di chi devo mettere il nome sullo schermo. Chi ha fatto saltare lo spettacolo di stasera?»",
+      "Il cavo della turbina arriva a un armadio elettrico a metà strada fra i due edifici. Dentro, una leva d’ottone punta da una parte verso un bidone del latte, dall’altra verso un pezzo di pellicola. A furia di spostarla durante le prove il custode ha consumato la vernice, lasciando un arco lucido.",
+      "Il latte arriva alle sei. L’impianto di raffreddamento deve funzionare per un’ora di fila. Il camion parte alle sette. Per ogni quarto d’ora di attesa l’autista chiede l’intero incasso di una serata al cinema. Sposti la leva verso il bidone. Il direttore posa piano il lucchetto per terra.",
+      "La pianista che stasera accompagnerà il film muto suona in piedi. Ha prestato lo sgabello al ragazzo della biglietteria che sta regolando l’orologio sopra la porta su quello della piazza. Sui biglietti c’è scritto «18.40 – 19.50». Con il compenso della serata la pianista si pagherà il viaggio di ritorno in corriera.",
+      "Il proiezionista si è scritto sul palmo la durata delle tre bobine. Venti, trenta, venti. Nella prima due viaggiatori si scambiano per sbaglio le custodie dei violini in stazione. La seconda si apre in un ristorante. Fra i tavoli un uomo apre la custodia e ne tira fuori dodici salsicce, una alla volta.",
+      "Il vento si è alzato alle sei e calerà alle sette e mezza. La turbina può servire un solo edificio alla volta. Raffreddato il latte, al cinema rimangono trenta minuti. Ieri hai provato la batteria di riserva. Ha fatto girare il proiettore per venti minuti esatti. Col pollice il proiezionista cancella il primo venti.",
+      "«E come faranno a capire cosa c’è da ridere quando saltano fuori le salsicce?» chiede il ragazzo. La pianista si siede. Con una mano fa partire il treno e con l’altra fa correre un uomo lungo il binario. Quando le custodie si scambiano il ragazzo batte le mani. «Ha preso quella sbagliata!»",
+      "All’ingresso suona un campanello di bicicletta. È arrivato il cinema ambulante col proiettore a pedali che d’estate gira i paesi. Al posto della ruota davanti c’è un piccolo generatore. Il proiezionista infila uno spezzone di pellicola trasparente. Al terzo minuto al ragazzo cedono le gambe e il rettangolo bianco sullo schermo ingiallisce.",
+      "Ci vogliono quattro adulti disposti a pedalare cinque minuti a testa. Si alzano subito due mani. Puoi cercarne altri due o affidare la stazione alle mani della pianista. Sono le 18.35. Il ragazzo torna di corsa dalla finestra del caseificio dove ha controllato il termometro. Riprende fiato alla cassa. «Là è tutto a posto. Qui cosa scrivo sulla lavagna?»"
     ],
-    "mechanic": "Segna ogni minuto di potenza disponibile su una sequenza temporale.",
+    "mechanic": "Copri i primi venti minuti senza usare la corrente della rete.",
     "tasks": [
-      "Identificare il deficit anche dopo aver utilizzato la batteria."
+      "Riserva un’ora intera al caseificio.",
+      "Scegli una fonte di energia per ciascuna delle ultime due bobine.",
+      "Decidi come coinvolgere il pubblico nella scena della stazione."
     ],
-    "dialogue": "Cosa chiederai al pubblico di accettare?",
+    "dialogue": "Cosa deve scrivere il ragazzo?",
     "choices": [
       {
-        "action": "Accorciare il programma",
-        "ending": "Il pianista esegue le scene di apertura come una storia musicale. Il pubblico vede sullo schermo gli ultimi cinquanta minuti. Il latte freddo esce in tempo. Il pianista riceve un secondo invito per eseguire le scene mancanti."
+        "action": "La prima bobina si ascolta",
+        "ending": "Alle 18.40 il ragazzo posa due custodie vuote sul palco. Quando la pianista fa incontrare i viaggiatori, le scambia sotto gli occhi di tutti. Alle sette il frigo del caseificio tace. Il film va avanti mezz’ora col vento e gli ultimi venti minuti a batteria. Al ristorante l’uomo sfiora appena la chiusura e la sala scoppia a ridere. Alla cassa la pianista trova una busta con i soldi per il viaggio e un invito per domenica prossima. Solo la scena della stazione, per favore."
       },
       {
-        "action": "Sposta la proiezione",
-        "ending": "Il caseificio sfrutta innanzitutto il vento. Per il film il municipio mette a disposizione il suo proiettore manuale. I volontari si alternano alla maniglia. Ogni tanto l'immagine supera la musica, per la gioia dei bambini."
+        "action": "Cerchiamo altri due ciclisti",
+        "ending": "Si alzano due mani in ultima fila. Quattro volontari pedalano cinque minuti ciascuno. L’ultimo prende velocità proprio mentre parte il treno. Alle sette parte anche il camion del latte. La seconda bobina gira grazie al vento. Alle sette e mezza il proiezionista passa alla batteria per la terza. La pianista compra il biglietto e sale in corriera. Il ragazzo le corre dietro finché la corriera si ferma. «Ha controllato cosa c’è nella valigia?»"
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Mantieni il proiettore silenzioso durante l'assolo",
-      "action": "Quale parte della prestazione può continuare mentre tutta l'elettricità va al frigorifero?",
+      "goal": "Tieni da parte la corrente per il finale.",
+      "action": "Il ragazzo vorrebbe usare la batteria per cinque minuti di prova con la pellicola trasparente. Quando puoi collegarla al più presto senza perdere il finale?",
       "investigation": {
-        "clue": "L'orologio del cinema e l'orologio del caseificio sono visibili dalle estremità opposte della piazza. Il pianista sta in mezzo a loro con una matita e un programma piegato.",
+        "clue": "La turbina si ferma alle 19.30. Il film finisce alle 19.50. La batteria dura venti minuti e stasera non puoi ricaricarla.",
         "options": [
-          "La proiezione cinematografica motorizzata",
-          "L'introduzione del pianoforte acustico"
+          "Alle 18.35 per la prova",
+          "Alle 19.30 all’inizio dell’ultima bobina"
         ],
         "answer": 1
       },
-      "discovery": "Il pianista cronometra la scena di apertura su una tastiera spenta. Può tenere la stanza finché la latteria non dà un segnale dalla collina.",
+      "discovery": "Leghi il cartellino rosso dell’ultima bobina al cavo della batteria. Dove ha cancellato il venti, il proiezionista disegna un minuscolo violino per ricordarsi dell’ultima inquadratura.",
       "consequences": [
-        "Il pubblico riconosce la prima immagine solo dalla musica. Il direttore suona il campanello del latte proprio mentre lo schermo prende vita.",
-        "Nel municipio il pianista comincia nell'oscurità. I bambini portano dentro a tempo le ultime sedie con la sua mano sinistra."
+        "Negli ultimi cinque minuti l’altro viaggiatore trova un violino in macelleria. Appena lo mette sotto il mento, la pianista solleva le mani dai tasti. Rimasto solo sul palco, il ragazzo abbassa il coperchio della custodia vuota come per fare un inchino.",
+        "Negli ultimi cinque minuti il macellaio prova a suonare il violino. I quattro ciclisti sono già tornati al loro posto. Il ragazzo si volta per vedere chi dei quattro si accorgerà per primo che il macellaio tiene l’archetto al contrario."
       ]
     }
   },

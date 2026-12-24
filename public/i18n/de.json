@@ -7168,52 +7168,58 @@
   },
   {
     "id": "shared-wind",
-    "title": "Ein Teil des Windes",
+    "title": "Unser Anteil am Wind",
     "category": "strategy",
     "genres": [],
     "genre": "Strategie",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Eine Turbine auf einem Hügel treibt einen Milchkühler und ein Dorfkino an. Die Abendvorhersage verspricht nur neunzig Minuten Wind.",
-    "cast": "Netzkoordinator",
+    "summary": "Das Windrad auf dem Hügel versorgt die Molkerei und das Dorfkino. Für heute Abend sind gerade einmal neunzig Minuten Wind angesagt.",
+    "cast": "Du betreust das Stromnetz im Dorf. Um sechs erwarten dich der Molkereileiter und der Filmvorführer, jeder mit einem Vorhängeschloss.",
     "scenes": [
-      "Die Milch kommt um sechs Uhr an und muss gekühlt werden, bevor der Nachtwagen abfährt. Das Kino hat Karten für einen Stummfilm mit Live-Pianist verkauft. Die letzte Aufführung bezahlt ihre Heimreise.",
-      "Ein Kabel von der Turbine endet in einem verschlossenen Schrank zwischen den beiden Gebäuden. Im Inneren dreht sich ein einzelner Messinggriff in Richtung einer Zeichnung einer Milchkanne oder eines Folienstreifens. Der Hausmeister hat während der Proben einen hellen Bogen in die Farbe gerieben und ihn hin und her bewegt.",
-      "Der Kühler benötigt eine ununterbrochene Stunde. Der Projektor benötigt siebzig Minuten. Ein Akku kann jedes Gerät zwanzig Minuten lang betreiben. Der Wind setzt gerade ein, als sich der Pianist setzt.",
-      "Der Filmvorführer zählt die Rollen und markiert die jeweilige Laufzeit auf einer Zigarettenschachtel. In der Molkerei schwimmt im ersten Tank ein Thermometer. Ein Junge trägt die Lesung über den Platz und wartet am Klavier auf eine Nachricht, die er zurücknehmen kann.",
-      "Sie bietet an, bei Kerzenlicht eine lange Einleitung zu spielen. Der Molkereimanager kann den LKW verzögern, aber der Fahrer berechnet für jede weitere Viertelstunde eine Gebühr."
+      "Beide wollen denselben Schrank abschließen. Als der Vorführer das riesige Schloss des Molkereileiters sieht, steckt er seines wieder ein. „Sag mir bloß, wessen Namen ich auf die Leinwand werfen soll. Wer hat die Vorstellung heute Abend abgesagt?“",
+      "Das Kabel vom Windrad endet auf halbem Weg zwischen den Gebäuden in einem Schaltkasten. Der Messinghebel zeigt entweder auf eine Milchkanne oder auf einen Filmstreifen. Wo der Hausmeister bei den Proben den Hebel hin und her geschoben hat, glänzt ein blanker Bogen im Lack.",
+      "Um sechs kommt die Milch. Die Kühlung muss eine volle Stunde durchlaufen. Um sieben fährt der Laster ab. Für jede Viertelstunde Wartezeit verlangt der Fahrer so viel, wie das Kino an einem ganzen Abend einnimmt. Du legst den Hebel zur Milchkanne um. Der Molkereileiter stellt sein Schloss leise ab.",
+      "Die Pianistin, die heute den Stummfilm begleitet, spielt im Stehen. Der Junge von der Kasse steht auf ihrem Hocker und stellt die Uhr über der Tür nach der Uhr auf dem Platz. Auf den Karten steht „18.40 bis 19.50 Uhr“. Von ihrer Gage kauft sich die Pianistin die Busfahrkarte für die Heimreise.",
+      "Die Laufzeiten der drei Rollen hat der Vorführer auf die Handfläche geschrieben. Zwanzig, dreißig, zwanzig. Auf der ersten Rolle vertauschen zwei Reisende am Bahnhof ihre Geigenkästen. Die zweite beginnt in einem Restaurant. Zwischen den Tischen öffnet ein Mann seinen Kasten und holt zwölf Würstchen heraus, eins nach dem anderen.",
+      "Seit sechs weht der Wind. Um halb acht flaut er ab. Das Windrad schafft immer nur ein Gebäude. Wenn die Milch kalt ist, bleiben dem Kino dreißig Minuten. Gestern hast du den Reserveakku getestet. Der Projektor lief damit genau zwanzig Minuten. Der Vorführer reibt die erste Zwanzig mit dem Daumen weg.",
+      "„Woher sollen die Leute dann wissen, was an den Würstchen komisch ist?“ Die Pianistin setzt sich. Mit einer Hand lässt sie den Zug abfahren, mit der anderen einen Mann über den Bahnsteig rennen. Als die Kästen den Besitzer wechseln, klatscht der Junge in die Hände. „Der hat den falschen erwischt!“",
+      "An der Tür klingelt eine Fahrradglocke. Der Wanderkinobesitzer hat seinen Tretprojektor mitgebracht. Statt des Vorderrads hat das Gefährt einen kleinen Generator. Der Vorführer legt ein Stück klaren Film ein. Nach drei Minuten werden dem Jungen die Beine schwer. Das weiße Rechteck auf der Leinwand wird gelb.",
+      "Vier Erwachsene müssten je fünf Minuten treten. Zwei melden sich sofort. Du kannst zwei weitere suchen oder die Bahnhofsszene ganz der Pianistin überlassen. Es ist 18.35 Uhr. Der Junge kommt vom Thermometer am Molkereifenster zurück und schnappt am Kassenhäuschen nach Luft. „Drüben läuft alles. Was schreib ich hier auf die Tafel?“"
     ],
-    "mechanic": "Markieren Sie jede Minute verfügbarer Leistung auf einer Zeitleiste.",
+    "mechanic": "Überbrücke die ersten zwanzig Minuten ohne Strom aus dem Netz.",
     "tasks": [
-      "Identifizieren Sie den Mangel auch nach der Verwendung des Akkus."
+      "Halte eine volle Stunde für die Kühlung frei.",
+      "Teile den letzten beiden Rollen je eine Stromquelle zu.",
+      "Entscheide, wie das Publikum bei der Bahnhofsszene mitwirken soll."
     ],
-    "dialogue": "Was werden Sie vom Publikum verlangen?",
+    "dialogue": "Was soll der Junge auf die Tafel schreiben?",
     "choices": [
       {
-        "action": "Verkürzen Sie das Programm",
-        "ending": "Der Pianist spielt die Eröffnungsszenen als musikalische Geschichte. Das Publikum sieht die letzten fünfzig Minuten auf dem Bildschirm. Kalte Milch kommt pünktlich. Der Pianist erhält eine zweite Einladung, die fehlenden Szenen aufzuführen."
+        "action": "Die erste Rolle nur zum Hören",
+        "ending": "Um 18.40 Uhr stellt der Junge zwei leere Geigenkästen auf die Bühne. Als die Pianistin die Reisenden zusammenführt, vertauscht er die Kästen vor aller Augen. Um sieben verstummt die Kühlung. Dreißig Minuten läuft der Film mit Windstrom, die letzten zwanzig mit dem Akku. Im Restaurant greift der Mann kaum nach dem Verschluss, da lacht schon der ganze Saal. An der Kasse wartet ein Umschlag mit dem Fahrgeld und einer Einladung für nächsten Sonntag. Diesmal bitte nur die Bahnhofsszene."
       },
       {
-        "action": "Verschieben Sie die Abschirmung",
-        "ending": "Die Molkerei nutzt zunächst den Wind. Für den Film stellt das Gemeindehaus seinen handbetriebenen Projektor zur Verfügung. Am Griff wechseln sich Freiwillige ab. Gelegentlich rast das Bild der Musik voraus, zur Freude der Kinder."
+        "action": "Noch zwei Radler gesucht",
+        "ending": "In der letzten Reihe gehen zwei Hände hoch. Vier Leute treten je fünf Minuten in die Pedale. Als der Letzte richtig in Fahrt kommt, rollt der Zug aus dem Bahnhof. Um sieben fährt der Milchwagen ab. Die zweite Rolle läuft mit Windstrom, ab halb acht die dritte mit dem Akku. Später kauft die Pianistin ihre Fahrkarte und steigt ein. Der Junge rennt dem Bus nach, bis er hält. „Hast du nachgesehen, was in deinem Koffer ist?“"
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Halten Sie den Projektor während des Solos ruhig",
-      "action": "Welcher Teil der Leistung kann fortgesetzt werden, während der gesamte Strom in den Kühler fließt?",
+      "goal": "Sichere die letzten fünf Minuten des Films.",
+      "action": "Der Junge will den Akku fünf Minuten lang für den Probelauf mit klarem Film nutzen. Wann darfst du ihn frühestens anschließen, damit am Ende das Bild nicht ausfällt?",
       "investigation": {
-        "clue": "Die Kinouhr und die Molkereiuhr sind von gegenüberliegenden Enden des Platzes aus sichtbar. Zwischen ihnen steht der Pianist mit einem Bleistift und einem gefalteten Programm.",
+        "clue": "Das Windrad steht ab 19.30 Uhr still. Filmende ist um 19.50 Uhr. Der Akku hält zwanzig Minuten und lässt sich heute Abend nicht mehr aufladen.",
         "options": [
-          "Die angetriebene Filmprojektion",
-          "Die Einführung in das akustische Klavier"
+          "Um 18.35 Uhr für die Probe",
+          "Um 19.30 Uhr zum Beginn der letzten Rolle"
         ],
         "answer": 1
       },
-      "discovery": "Der Pianist spielt die Eröffnungsszene auf einer unbeleuchteten Tastatur. Sie kann den Raum halten, bis die Molkerei ein Signal vom Hügel gibt.",
+      "discovery": "Du bindest das rote Schild der letzten Rolle ans Akkukabel. Wo die Zwanzig stand, zeichnet der Vorführer eine winzige Geige auf seine Hand. Eine Erinnerung an die letzte Einstellung.",
       "consequences": [
-        "Das erste Bild erkennt der Zuschauer allein schon an der Musik. Der Manager läutet die Milchglocke, gerade als der Bildschirm zum Leben erwacht.",
-        "Im Gemeindehaus beginnt der Pianist in der Dunkelheit. Mit der linken Hand tragen die Kinder rechtzeitig die letzten Stühle hinein."
+        "In den letzten fünf Minuten findet der andere Reisende in einer Metzgerei eine Geige. Als er sie unters Kinn klemmt, hebt die Pianistin beide Hände von den Tasten. Der Junge steht allein auf der Bühne. Er senkt den Deckel des leeren Kastens wie zu einer Verbeugung.",
+        "In den letzten fünf Minuten versucht der Metzger, Geige zu spielen. Alle vier Radler sitzen wieder im Saal. Der Junge dreht sich um. Wer von ihnen merkt wohl zuerst, dass der Metzger den Bogen verkehrt herum hält?"
       ]
     }
   },

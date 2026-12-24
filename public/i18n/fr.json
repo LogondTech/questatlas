@@ -7174,46 +7174,52 @@
     "genre": "Stratégie",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Une turbine au sommet d'une colline alimente une glacière laitière et un cinéma de village. Les prévisions du soir ne promettent que quatre-vingt-dix minutes de vent.",
-    "cast": "Coordinateur du réseau",
+    "summary": "L’éolienne de la colline alimente la laiterie et le cinéma du village. Ce soir, la météo annonce à peine une heure et demie de vent.",
+    "cast": "Tu gères le réseau électrique du village. À six heures, le directeur de la laiterie et le projectionniste t’attendent, un cadenas à la main.",
     "scenes": [
-      "Le lait arrive à six heures et doit être réfrigéré avant le départ du camion de nuit. Le cinéma a vendu des billets pour un film muet avec un pianiste live. La représentation finale paie son voyage de retour.",
-      "Un câble venant de la turbine se termine dans une armoire verrouillée entre les deux bâtiments. À l’intérieur, une unique poignée en laiton se tourne vers le dessin d’une baratte à lait ou d’une bande de film. Le gardien a frotté un arc lumineux dans la peinture en la déplaçant d'avant en arrière pendant les répétitions.",
-      "La glacière a besoin d'une heure ininterrompue. Le projecteur a besoin de soixante-dix minutes. Une batterie peut faire fonctionner l’un ou l’autre appareil pendant vingt minutes. Le vent commence au moment où le pianiste s'assoit.",
-      "Le projectionniste compte les bobines et note la durée de fonctionnement de chacune sur un paquet de cigarettes. Dans la laiterie, un thermomètre flotte dans la première cuve. Un garçon porte la lecture à travers la place et attend au piano un message à retenir.",
-      "Elle propose de jouer une longue introduction aux chandelles. Le directeur de la laiterie peut retarder le camion, mais le chauffeur facture tout quart d'heure supplémentaire."
+      "Ils sont venus fermer la même armoire. À la vue de l’énorme cadenas du directeur, le projectionniste remet le sien dans sa poche. « Dis-moi juste quel nom je dois mettre à l’écran. Qui a fait annuler la séance de ce soir ? »",
+      "Le câble de l’éolienne aboutit dans une armoire à mi-chemin entre les deux bâtiments. Un levier en laiton pointe au choix vers un bidon de lait ou une bande de pellicule. À force de le manœuvrer pendant les répétitions, le gardien a fait apparaître un arc brillant sous la peinture.",
+      "Le lait arrive à dix-huit heures. Il faut une heure de froid sans interruption. Le camion part à dix-neuf heures. Pour chaque quart d’heure d’attente, le chauffeur demande l’équivalent de la recette d’une soirée. Tu pousses le levier vers le bidon. Le directeur pose doucement son cadenas par terre.",
+      "La pianiste qui accompagne le film muet ce soir joue debout. Elle a prêté son tabouret au garçon du guichet qui règle l’horloge au-dessus de la porte sur celle de la place. Sur les billets on lit « 18 h 40 – 19 h 50 ». Avec son cachet la pianiste paiera son retour en car.",
+      "Le projectionniste a noté dans le creux de sa main la durée des trois bobines. Vingt, trente, vingt. Sur la première, deux voyageurs échangent par mégarde leurs étuis à violon dans une gare. La deuxième commence dans un restaurant. Entre les tables, un homme ouvre son étui et en sort douze saucisses, une à une.",
+      "Le vent s’est levé à dix-huit heures. Il tombera à dix-neuf heures trente. L’éolienne alimente un seul bâtiment à la fois. Une fois le lait refroidi, il reste trente minutes pour la séance. Hier, à l’essai, la batterie de secours a fait tourner le projecteur vingt minutes tout juste. Le projectionniste efface du pouce le premier vingt.",
+      "« Comment ils vont comprendre ce qu’elles ont de drôle, les saucisses ? » demande le garçon. La pianiste s’assoit. D’une main elle fait partir le train, de l’autre elle lance un homme au pas de course sur le quai. Au moment où les étuis changent de mains, le garçon applaudit. « Il s’est trompé ! »",
+      "Un coup de sonnette à l’entrée. Le forain a amené son projecteur à pédales, celui avec lequel il fait la tournée des villages l’été. Une petite génératrice tient lieu de roue avant. Le projectionniste engage une bande transparente. Au bout de trois minutes, les jambes du garçon fatiguent et le rectangle blanc vire au jaune.",
+      "Il faudrait quatre adultes pour pédaler cinq minutes chacun. Deux mains se lèvent. À toi de trouver les deux autres ou de confier la gare aux mains de la pianiste. Il est 18 h 35. De retour de la laiterie où il a vérifié le thermomètre à la fenêtre, le garçon reprend son souffle au guichet. « Là-bas, ça va. J’écris quoi sur l’ardoise ? »"
     ],
-    "mechanic": "Marquez chaque minute de puissance disponible sur une chronologie.",
+    "mechanic": "Assure les vingt premières minutes du spectacle sans tirer de courant sur le réseau.",
     "tasks": [
-      "Identifiez le manque même après avoir utilisé la batterie."
+      "Réserve une heure entière à la laiterie.",
+      "Attribue une source d’électricité à chacune des deux dernières bobines.",
+      "Décide du rôle du public dans la scène de la gare."
     ],
-    "dialogue": "Que demanderez-vous au public d’accepter ?",
+    "dialogue": "Que doit annoncer le garçon ?",
     "choices": [
       {
-        "action": "Raccourcir le programme",
-        "ending": "Le pianiste interprète les scènes d'ouverture comme une histoire musicale. Le public voit les cinquante dernières minutes à l'écran. Le lait froid part à l'heure. Le pianiste reçoit une seconde invitation pour interpréter les scènes manquantes."
+        "action": "La première bobine se joue à l’oreille",
+        "ending": "À 18 h 40, le garçon pose deux étuis vides sur scène. Quand la pianiste fait se croiser les voyageurs, il échange les étuis à la vue de tous. À dix-neuf heures le groupe froid se tait. Trente minutes de film grâce au vent, les vingt dernières sur batterie. Au restaurant, l’homme touche à peine le fermoir que la salle éclate de rire. Une enveloppe attend la pianiste au guichet. De quoi payer le car et une invitation pour dimanche prochain. Juste la scène de la gare, s’il vous plaît."
       },
       {
-        "action": "Déplacer la projection",
-        "ending": "La laiterie utilise le vent en premier. La salle des fêtes prête son projecteur manuel pour le film. Les bénévoles se relaient à la poignée. L'image devance parfois la musique, pour le plus grand plaisir des enfants."
+        "action": "On cherche encore deux cyclistes",
+        "ending": "Deux mains se lèvent au dernier rang. Quatre volontaires pédalent cinq minutes chacun. Le dernier prend de la vitesse au moment où le train quitte la gare. À dix-neuf heures le camion part, la deuxième bobine tourne grâce au vent. À dix-neuf heures trente, la batterie prend le relais pour la dernière. La pianiste achète son billet et monte dans le car. Le garçon court derrière. Le car s’arrête. « Vous avez regardé dans votre valise ? »"
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Gardez le projecteur silencieux pendant le solo",
-      "action": "Quelle partie de la performance peut continuer pendant que toute l’électricité va à la glacière ?",
+      "goal": "Garde de la lumière pour la fin.",
+      "action": "Le garçon voudrait cinq minutes sur batterie pour l’essai à vide. Au plus tôt, quand peux-tu la brancher sans priver la salle de la fin du film ?",
       "investigation": {
-        "clue": "L'horloge du cinéma et l'horloge de la laiterie sont visibles depuis les extrémités opposées de la place. Le pianiste se tient entre eux avec un crayon et un programme plié.",
+        "clue": "L’éolienne s’arrête à 19 h 30. Le film se termine à 19 h 50. La batterie tient vingt minutes. Impossible de la recharger ce soir.",
         "options": [
-          "La projection de film motorisée",
-          "L'introduction au piano acoustique"
+          "À 18 h 35 pour l’essai",
+          "À 19 h 30 au début de la dernière bobine"
         ],
         "answer": 1
       },
-      "discovery": "Le pianiste chronomètre la scène d'ouverture sur un clavier éteint. Elle peut garder la pièce jusqu'à ce que la laiterie donne un signal depuis la colline.",
+      "discovery": "Tu attaches l’étiquette rouge de la dernière bobine au câble de la batterie. À la place du vingt effacé, le projectionniste dessine un tout petit violon pour se rappeler le dernier plan.",
       "consequences": [
-        "Le public reconnaît la première image uniquement grâce à la musique. Le gérant sonne la cloche à lait au moment où l'écran prend vie.",
-        "A la salle des fêtes, le pianiste commence dans l'obscurité. Les enfants portent les dernières chaises à l'intérieur au rythme de la main gauche."
+        "Dans les cinq dernières minutes, l’autre voyageur trouve un violon chez le boucher. Quand il le cale sous son menton, la pianiste lève les mains. Seul en scène, le garçon incline le couvercle de l’étui vide pour saluer.",
+        "Dans les cinq dernières minutes, le boucher essaie de jouer du violon. Les quatre cyclistes ont regagné leur place. Le garçon se retourne pour voir qui des quatre remarquera le premier que le boucher tient l’archet à l’envers."
       ]
     }
   },

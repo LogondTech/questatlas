@@ -7175,45 +7175,51 @@
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
     "summary": "Tepedeki türbin hem mandırayı hem köy sinemasını besliyor. Bu akşam rüzgâr yalnızca doksan dakika esecek.",
-    "cast": "Şebeke sorumlusu",
+    "cast": "Köyün elektriğini sen dağıtıyorsun. Akşam altıda mandıranın müdürüyle sinemanın makinisti seni bekliyor. İkisinin de elinde birer asma kilit var.",
     "scenes": [
-      "Süt saat altıda geliyor. Gece kamyonu kalkmadan soğutulması gerek. Sinemada bu akşam sessiz filme bir piyanist eşlik edecek. Dönüş biletini gösterimden alacağı ücretle ödeyecek.",
+      "İkisi de aynı dolabı kilitlemeye gelmiş. Makinist, müdürün elindeki koca kilidi görünce kendisininkini cebine atıyor. «Perdeye kimin adını yazacağımı bileyim de» diyor. «Bu akşamki gösteriyi iptal ettiren kim?»",
       "Türbinden gelen kablo iki bina arasında kilitli bir dolapta bitiyor. İçinde pirinç bir kol var. Bir yana dönünce süt güğümünü, öte yana dönünce film şeridini gösteriyor. Provalarda görevli kolu çevirip durdukça boyada parlak bir yay açılmış.",
-      "Soğutucu bir saat hiç durmadan çalışmalı. Film yetmiş dakika. Akü bu iki aygıttan birine yirmi dakika daha elektrik verebilir. Piyanist tabureye oturduğu anda rüzgâr başlıyor.",
-      "Makinist makaraları sayıp sürelerini sigara paketinin üstüne yazıyor. Mandırada ilk tankın içinde bir termometre yüzüyor. Bir çocuk sıcaklığı bildirmek için meydanı geçiyor, sonra götürecek haber beklemek üzere piyanonun başında duruyor.",
-      "Piyanist mum ışığında uzun bir giriş çalmayı öneriyor. Mandıranın müdürü kamyonu bekletebilir ama şoför her fazladan çeyrek saat için para istiyor."
+      "Saat altıda süt geliyor. Soğutucunun aralıksız bir saat çalışması gerek. Şoför yedide yola çıkacak. Her çeyrek saatlik bekleyiş için istediği para, sinemanın bir gecelik gişe hasılatına denk. Kolu güğüme çeviriyorsun. Müdür kilidini usulca yere bırakıyor.",
+      "Sinemada bu akşamki sessiz filme eşlik edecek kadın ayakta piyano çalıyor. Taburesini bilet kesen çocuğa vermiş. Çocuk, kapının üstüne asılan saatin yelkovanını meydan saatine göre ayarlıyor. Biletlerde başlangıç 18.40, bitiş 19.50. Piyanistin dönüş bileti bu geceki ücretine bağlı.",
+      "Makinist üç makaranın süresini avucuna yazmış. Yirmi, otuz, yirmi. İlkinde istasyonda iki yolcunun keman kutuları karışıyor. İkincisi bir lokanta sahnesiyle açılıyor. Bir adam masaların arasında kutuyu açıp içinden tek tek on iki sosis çıkarıyor.",
+      "Rüzgâr saat altıda başladı, yedi buçukta dinecek. O zamana kadar türbin ancak tek bir binayı besleyebilir. Mandıra işi bitirince sinemaya otuz dakika kalıyor. Dün yedek aküyü denedin. Projektörü tam yirmi dakika çalıştırdı. Makinist avucundaki ilk yirmiyi başparmağıyla siliyor.",
+      "«O zaman lokantada niye gülecekler?» diye soruyor çocuk. Piyanist taburesine oturuyor. Bir eliyle trenin kalkışını, ötekiyle peronda koşan adamın telaşını anlatıyor. İki kutunun yer değiştirdiği anda çocuk ellerini birbirine çarpıyor. «Başka kutuyu aldı!»",
+      "Kapıda bir bisiklet zili çalıyor. Gezici sinemacı, yazın köyleri dolaştığı pedallı projektörü getirmiş. Ön tekerin yerinde küçük bir dinamo var. Makinist boş bir film şeridi takıyor. Çocuk pedala asılıyor. Üçüncü dakikada bacakları yorulunca perdedeki beyaz dörtgen sararıyor.",
+      "İlk makara için beşer dakika pedal çevirecek dört yetişkin bulman gerek. İki kişi hemen el kaldırıyor. Ya diğer ikisini arayacaksın ya da istasyonda ne olduğunu piyanistin ellerine bırakacaksın. Saat 18.35. Mandıranın camındaki termometreye bakıp koşarak dönen çocuk gişenin önünde nefesleniyor. «Orası yolunda. Buraya ne yazayım?»"
     ],
-    "mechanic": "Rüzgârın ve akünün sağladığı süreleri dakika dakika işaretle.",
+    "mechanic": "İlk makaranın yirmi dakikasını şebekeden elektrik çekmeden geçir.",
     "tasks": [
-      "Aküyü de kullandığında kaç dakika açık kaldığını hesapla."
+      "Mandıranın kesintisiz çalışacağı saati ayır.",
+      "İkinci ve üçüncü makaralara birer güç kaynağı seç.",
+      "İstasyon sahnesinde seyircinin rolünü belirle."
     ],
-    "dialogue": "Seyirciden ne isteyeceksin?",
+    "dialogue": "Biletçi duyuru tahtasına ne yazsın?",
     "choices": [
       {
-        "action": "Programı kısalt",
-        "ending": "Piyanist ilk sahneleri tuşlarla anlatıyor. Seyirciler son elli dakikayı perdede izliyor. Süt soğutulup vaktinde yola çıkıyor. Piyaniste bir davet daha geliyor. Bu kez yalnızca perdede görülmeyen bölümü çalması için."
+        "action": "İlk sahneyi dinliyoruz",
+        "ending": "Saat 18.40’ta çocuk iki boş keman kutusunu sahneye koyuyor. Piyanist iki yolcuyu istasyonda buluşturunca çocuk kutuları seyircilerin gözü önünde değiştiriyor. Yedide soğutucu susuyor. Otuz dakika türbinle, son yirmi dakika aküyle film oynuyor. Lokantadaki adam kutunun mandalına dokunur dokunmaz salon gülmeye başlıyor. Gişede piyanisti bir zarf bekliyor. İçinde dönüş parasıyla bir de gelecek pazar için davet var. Bu sefer yalnızca istasyon sahnesini istiyorlar."
       },
       {
-        "action": "Gösterimi başka salona taşı",
-        "ending": "Rüzgâr önce mandıranın payına düşüyor. Köy salonundan elle çevrilen bir projektör ödünç alıyorsun. Gönüllüler sırayla kolu çeviriyor. Görüntü müziği her solladığında çocuklar gülüşüyor."
+        "action": "İki bisikletçi daha aranıyor",
+        "ending": "Arka sıradan iki el kalkıyor. Dört gönüllü beşer dakika pedal çeviriyor. Sonuncusu tam hızını almışken tren perondan çıkıyor. Yedide süt kamyonu kalkıyor, makinist ikinci makarayı türbine bağlı projektörde başlatıyor. Yedi buçukta son makara için aküye geçiyor. Piyanist dönüş biletini alıp otobüse bindiğinde gişedeki çocuk arkasından koşuyor. Otobüs duruyor. «Bavulunu açıp baktın mı?»"
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Solo boyunca projektörü kapalı tut",
-      "action": "Bütün elektrik soğutucuya giderken gösterinin hangi bölümü sürebilir?",
+      "goal": "Son makaranın ışığını koru",
+      "action": "Biletçi boş şeridi denerken aküyü beş dakika kullanmak istiyor. Filmin sonunun karanlıkta kalmaması için aküyü en erken ne zaman devreye alabilirsin?",
       "investigation": {
-        "clue": "Meydanın iki ucunda sinemanın ve mandıranın saatleri görünüyor. Piyanist tam ortalarında durmuş, elinde bir kalemle katlanmış bir program var.",
+        "clue": "Türbin 19.30’da duruyor. Son makara 19.50’de bitiyor. Akü yirmi dakika dayanıyor ve o akşam yeniden şarj edilemiyor.",
         "options": [
-          "Elektrikli projektörle film gösterimi",
-          "Akustik piyano girişi"
+          "18.35’te deneme sırasında",
+          "19.30’da son makara başlarken"
         ],
         "answer": 1
       },
-      "discovery": "Piyanist karanlıkta tuşları yoklayarak açılışın süresini ölçüyor. Tepedeki mandıradan işaret gelene kadar seyirciyi salonda tutabilir.",
+      "discovery": "Akünün fişine son makaranın kırmızı etiketini bağlıyorsun. Makinist de son kareyi unutmamak için avucunda yirminin durduğu yere küçücük bir keman çiziyor.",
       "consequences": [
-        "Seyirciler daha perde aydınlanmadan müzikten ilk sahneyi tanıyor. Görüntü belirirken müdür süt çanını çalıyor.",
-        "Köy salonunda piyanist karanlıkta başlıyor. Çocuklar son sandalyeleri onun sol elinin ritmine uyarak içeri taşıyor."
+        "Son beş dakikada öteki yolcu kasap dükkânında bir keman buluyor. Onu omzuna dayadığında piyanist ellerini kaldırıyor. Sahnede tek başına kalan çocuk, boş kutunun kapağını selam verir gibi indiriyor.",
+        "Son beş dakikada kasap kemanı çalmaya kalkışıyor. Dört bisikletçi de çoktan yerlerine dönmüş. Çocuk, kasabın yayı ters tuttuğunu fark eden ilk kişinin kim olduğunu görmek için dönüp onlara bakıyor."
       ]
     }
   },
