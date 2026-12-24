@@ -3670,13 +3670,13 @@
     "addedAt": "2026-12-24T01:27:00+03:00",
     "minutes": 15,
     "summary": "You took on the debt of a knight who lost a duel. His creditor demands seven years of your memories.",
-    "cast": "Traveler gunsmith",
+    "cast": "Travelling swordsmith",
     "scenes": [
       "The Knight worked for you when you were a child. The sword you forged him had seven notches on its hilt. Each notch held the memory of a winter you spent together.",
       "The apprentice forgot to stand at the anvil when the creditor filed the first notch. He couldn't recognize his own writing on the second notch. Five more notches and you wouldn't know who sent him to the duel.",
       "The judge on the battlefield recalled an old rule. A master could give his own years of mastery instead of his apprentice. The apprentice objected to you for the first time."
     ],
-    "mechanic": "For Çırak, tell me about a memory you don't want to lose.",
+    "mechanic": "Speak as the apprentice. Describe a memory you cannot bear to lose.",
     "tasks": [
       "As the master, set the bail limit."
     ],
@@ -4505,26 +4505,26 @@
     "genre": "Thriller",
     "addedAt": "2026-12-24T01:27:00+03:00",
     "minutes": 15,
-    "summary": "The whale skeleton hanging in an exhibition hall is lowering itself lower by the minute. There is a choir of a hundred people underneath.",
+    "summary": "A whale skeleton hangs from the ceiling of the exhibition hall. Every minute it sinks a little closer to the hundred singers beneath it.",
     "cast": "Stage manager",
     "scenes": [
-      "The first sign was the soloist's feather caught in the whale's rib. During the rehearsal, there was a meter between the two of them. You called the control room upstairs. The phone rang at an empty table.",
-      "The conductor moved on to the quietest part of the concert. A metal scraping sound came from the back of the hall. The audience thought it was part of the music and looked up. The choir did not leave its place.",
-      "There were four minutes left for the walking part written for the scene change. The rib touched the soloist's shoulder. The chef looked at you. Two officers were waiting backstage with the side doors open."
+      "The first warning was a feather from the soloist’s headdress snagging on a rib. At rehearsal there had been a metre of clear air between them. You called the control room upstairs. A phone rang on an empty desk.",
+      "The conductor had reached the quietest passage of the evening when metal scraped against metal at the back of the hall. The audience looked up, taking it for part of the score. The choir stood still.",
+      "Four minutes to the march that would take the singers offstage. A rib brushed the soloist’s shoulder. The conductor caught your eye. In the wings, two ushers held the side doors open."
     ],
     "mechanic": "Identify the difference between rehearsal and concert.",
     "tasks": [
-      "Choose the exit direction of the chorus."
+      "Find a way to get the choir off the stage."
     ],
-    "dialogue": "What signal will you give to the chief?",
+    "dialogue": "What signal do you give the conductor?",
     "choices": [
       {
-        "action": "Take your walk early",
-        "ending": "The chef quickly turned the pages. At the first drum beat, the chorus parted. The soloist was still singing when the skeleton sat on the empty stage. When you listened to the recording, only you noticed the tremor in your voice."
+        "action": "Cue the march early",
+        "ending": "The conductor flipped ahead in the score. On the first drumbeat the choir parted. The soloist was still singing when the skeleton settled onto the empty stage. Later, listening to the recording, only you could hear the tremor in your voice."
       },
       {
-        "action": "Cut the concert",
-        "ending": "You turned on the lights and made the audience wait in their seats. The chorus went up to the last person. The museum's technical team found the loose hanger. The following week the concert was completed in the garden, under the sky."
+        "action": "Stop the concert",
+        "ending": "You brought up the house lights and asked the audience to stay seated. Every last singer made it out. The museum crew found a loose fitting in the rigging. A week later the choir finished the concert in the garden, under an open sky."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
@@ -5382,26 +5382,26 @@
     "genre": "Role-playing (RPG)",
     "addedAt": "2026-12-24T01:27:00+03:00",
     "minutes": 15,
-    "summary": "You are a living stained glass window protecting a princess. You must get him out before the walls of the palace collapse.",
+    "summary": "You are a living stained-glass window sworn to protect a princess. Get her out before the palace walls come down.",
     "cast": "Glass guard",
     "scenes": [
-      "When the princess was little, she used to play in the colorful shadow. Now the palace is under siege. Stonemasons are removing the mortar around the window. They will put you in the ballot box within an hour.",
-      "The light passing through the red glass reveals hidden doors. Blue glass carries sounds far away. The princess found two injured maids in the courtyard and refused to let them go.",
-      "As the sun sets, the light only falls on one part of you. The princess took a stone in her hand. If he removes the glass, the rest of the spell will fade."
+      "As a child, the princess played in the patches of colour you cast across the floor. Now the palace is under siege. Masons chip away at the mortar around your frame. In an hour they will pack you into a crate.",
+      "Light through your red glass reveals hidden doors. Your blue glass carries voices over great distances. In the courtyard the princess has found two wounded maids. She refuses to leave them behind.",
+      "The setting sun can reach just one pane. The princess picks up a stone. Once she takes a piece of glass, the magic in the rest of the window will die."
     ],
     "mechanic": "When the princess asks for help, respond with colors only.",
     "tasks": [
       "Determine an escape route before sunset."
     ],
-    "dialogue": "What color will you give it?",
+    "dialogue": "Which colour will you give her?",
     "choices": [
       {
-        "action": "Give me red",
-        "ending": "The princess held the red piece in front of the torch. All three emerged from the tunnel inside the wall. Years later, you stood by a school window and saw children teaching you the same game."
+        "action": "Give her the red pane",
+        "ending": "The princess held the red shard up to a torch. All three escaped through a tunnel inside the wall. Years later, set in a schoolhouse window, you watched children teach you the very game she used to play."
       },
       {
-        "action": "Give me the blue",
-        "ending": "The princess's voice broke through the siege line. Her sister, who was in the opposing army, stopped the fire. When the two brothers met in the courtyard, they listened to each other for the first time in front of the broken window."
+        "action": "Give her the blue pane",
+        "ending": "The princess’s voice carried across the siege lines. Her older sister heard her and ordered the besieging army to cease fire. In the courtyard, standing beneath the broken window, the sisters listened to each other for the first time."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
