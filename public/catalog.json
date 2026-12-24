@@ -6606,45 +6606,51 @@
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
     "summary": "Dağ yolunun son virajından sarkan ip merdivenin ucu sisin içinde kayboluyor.",
-    "cast": "Orman mühendisi",
+    "cast": "Yol genişletilmeden önce ağaçların yerini haritaya işleyen orman mühendisisin.",
     "scenes": [
-      "Yol işçileri merdivenin eski kahve çiftliğinden kaldığını söyledi. Yarı yolda açık renkli ağaçtan yeni yontulmuş bir basamağa rastladın. Üstünde henüz kurumamış bir ayak izi var.",
+      "Ustabaşı çizimin sol köşesine iki sıra kırmızı çarpı koymuş. «Dönüşte otobüsün arkası kayaya sürtüyor. Şu altı gövdeyi alırsak bir metre kazanırız.» Ağaçların numarasını sorunca belindeki boya kutusunu sallıyor. Boyada henüz fırça izi yok. Öğle molasına kadar vaktin var.",
+      "Yol işçilerine göre son virajdaki ip merdiven eski kahve çiftliğinden kalma. Yarı yolda açık renkli ağaçtan yeni yontulmuş bir basamak görüyorsun. Ortasında çamurlu bir ayak izi. Çamur hâlâ ıslak.",
       "Bir sonraki basamak yeşil ve kaygan. Yalnızca çocuk ayakkabısı genişliğinde iki yer temiz kalmış. Bir çivide küçük bir tahta kepçe asılı. Yağmur dineli çok olmuş ama yaprakların altından kepçeye hâlâ damla düşüyor.",
       "Sisin üstündeki platformda bir yağış ölçer ve sıra sıra fide tepsileri duruyor. Her tepside ağaçlarını kaybetmiş bir vadinin adı yazılı. İnce bir tel karşı sırta uzanıyor.",
-      "Her tepsinin altında köklerin derinliğini gösteren kurşunkalem çizgileri var. Yanlarındaki tarihler birer hafta arayla atılmış. Dikime hazır fidelerle dolu bir tepsiyi tam telin başladığı yerde korkuluğun aralığına itmişler.",
-      "Telin üzerinde bir sepet kaydı. Karşıdaki kadın sarı eşarbıyla sana işaret ediyor. Aşağıda işçiler kesilecek ağaçları boyamaya başladı."
+      "Yağış ölçerin ağzı kuru. Hemen yanında, iki dal arasına gerilmiş ince bir ağ var. Altındaki oluğun ucundan bir şişeye su damlıyor. Şişede üç çizik, her çiziğin yanında bir saat. Bir damla alıp elinin üstüne koyuyorsun. Kırmızı boya suya dağılıyor. Aşağıda elini dayadığın ilk ağaç çoktan işaretlenmiş.",
+      "Fidan kasalarının saydam yanlarında köklerin ulaştığı derinliği gösteren kurşunkalem çizgileri var. Tarihlerin arası birer hafta. En uzun kökler kasanın dibinde dönmeye başlamış. O kasayı tam telin başladığı yerde korkuluğun aralığına itmişler.",
+      "Karşı sırttan sarı eşarplı bir kadın el ediyor. Bir sepet kayıp önünde duruyor. Dibinde üç boş şişe, bir de okul defterinden koparılmış kareli sayfa var. Sayfanın köşesinde senin virajın çizili. Altı ağacın üçü çizimde yok.",
+      "İlk ağaca geri dönünce anlıyorsun. Yoldan üç ayrı ağaç gibi görünen gövdeler, iki metre yukarıda aynı devrik kütükten dirsek verip uzamış. Platformun iki ayağı o kütüğe oturuyor. Ustabaşı telsizden soruyor. «Hangilerine çarpı koyayım?»",
+      "Mola düdüğü çalmadan ya sepetin altındaki patikayı izleyip eksik kalan son ağacı bulabilirsin ya da boş şişeleri oluğun altında sırayla doldurup ne kadar su toplandığını ölçebilirsin. Ustabaşı otobüsün öğle seferinde virajı seninle birlikte dönecek."
     ],
-    "mechanic": "Platformlar arasındaki bağlantıları çiz.",
+    "mechanic": "İşaretli gövdeleri platformun ayaklarıyla çizim üzerinde eşleştir.",
     "tasks": [
-      "Fidanlığı taşıyan ağaçları belirle."
+      "Yoldan saydığın gövdelerle kökleri karşılaştır.",
+      "Ağın oluğundaki suyun nereden geldiğini bul.",
+      "Otobüse binmeden önce eksik ağacı ara ya da suyu ölç."
     ],
-    "dialogue": "İşçilere ne göstereceksin?",
+    "dialogue": "Ustabaşına ne götüreceksin?",
     "choices": [
       {
-        "action": "Kabloyu izle",
-        "ending": "Teli izleyince sırtın ardında bir okula ulaştın. Öğrenciler yol boyunca binlerce fidan dikmiş. Öğretmenleri ölçüme katıldı ve ustabaşı virajı aşağıya taşıdı."
+        "action": "Okulun tamamlanmış krokisini",
+        "ending": "Sepetin altındaki patika okulun avlusuna çıkıyor. Öğretmen, çocukların binlerce fidanı nerelere diktiğini sınıfın camına çizmiş. Pencereyi açınca eksik ağacı görüyorsun. Kökleri alt yoldaki eski taş duvarı tutuyor. Öğle otobüsünde krokiyi ön cama dayayıp şoföre duvarın bittiği yeri gösteriyorsun. Ertesi gün virajı oradan genişletiyorlar. Ustabaşı boyayı kazırken çocuklar otobüsün arka koltuğundan yolu seyrediyor."
       },
       {
-        "action": "Suyu ölç",
-        "ending": "Ölçer, köye yağmurla düşenden fazla suyu sisten topluyor. Rakamları gören ustabaşı en uzun ağaçlara dokunmadı. Platformlar artık kalıcı bir gözlem istasyonu."
+        "action": "Üç şişeyle tuttuğun su kaydını",
+        "ending": "Yağış ölçer kuru kaldığı hâlde sis ağı üç şişeyi de dolduruyor. Son şişeyi ustabaşı tutuyor. Platformun altına eğilip hortumu izliyor, hortum yolun aşağısındaki okul bahçesine kadar gidiyor. «Şu vanayı kim kapatıyor?» Tam o anda teneffüs zili çalıyor, su kesiliyor. Ekip en yüksek ağaçları yerinde bırakıp kayaya yakın bir geçiş ölçüyor. Sonraki yaz yağmurla sisin ayrı çizelgeleri gözlem kulübesinin kapısına asılıyor."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Sarı bezin izini sür",
-      "action": "Kimse aşağı inmeden iki platform arasında ne gidip gelebilir?",
+      "goal": "Sarı bezin ne anlama geldiğini çöz",
+      "action": "Boş şişelerle ölçüm çizelgesini kimse aşağı inmeden karşı yamaca nasıl geri gönderirsin?",
       "investigation": {
-        "clue": "Tırmandıkça yol yaprakların ardında kayboluyor. Daha ilk platformu görmeden iki kez başının üstünden gergin bir telde dönen küçük bir tekerleğin sesi geçiyor.",
+        "clue": "Sarı eşarp önce kadının elinde, sonra hareket eden küçük bir tekerleğin altında görünüyor. Tekerlek dönmeye başlayınca kadın iki elini de kaldırıyor.",
         "options": [
-          "Yol kenarındaki ağaç",
-          "Tele asılı sepet"
+          "Merdivenin ucuna bağla",
+          "Teldeki sepete koy"
         ],
         "answer": 1
       },
-      "discovery": "Sepet katlanmış sarı bir bezle dönüyor. İçindeki kâğıda üç çocuk sırayla sis ölçerden okudukları değerleri yazmış.",
+      "discovery": "Sepet bu kez sarı beze sarılmış bir defterle dönüyor. Üç çocuk her gün sırayla suyu ölçmüş. Bez bağlı olduğu günlerde saatlerin yanına rakam yerine küçük bir İngiliz anahtarı çizmişler.",
       "consequences": [
-        "Çocuklar çizimini okulda ölçümlerin yanına asıyor. İçlerinden biri yoldan göremediğin ağaçları ekliyor.",
-        "En küçük gözlemci kayıtlarında bir günün eksik olduğunu fark ediyor. O sabah sınıf ölçeri onarırken sarı bezini cihaza bağlamış."
+        "Kroki defterin yanına asılıyor. Bir çocuk senin yoldan göremediğin genç ağaçları ekliyor. Çizdiği her anahtarın yanına da o gün hangi bağlantıyı onardığını yazıyor.",
+        "En küçük gözlemci çizelgendeki sıfırın üstünü çiziyor. «O gün oluk söküktü.» Sarı bezi düğümlüyor. Ertesi sabah ilk işin ölçüm yapılmayan günler için ayrı bir sütun açmak oluyor."
       ]
     }
   },
@@ -6657,45 +6663,51 @@
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
     "summary": "Seçim gecesi iki rakip gazetenin de gözü matbaanda kalan son kutu mavi mürekkepte.",
-    "cast": "Matbaa sahibi",
+    "cast": "Matbaanın sahibisin. Çırağın Lale, haritacı ve iki gazetenin gece müdürleri prova masasının başında.",
     "scenes": [
-      "Bir gazete peşin ödeme yaptı. Diğeri ise ilçe haritasını basabilecek kadar geniş tek baskı makinesinin sahibi. Çıraklarınız her oy verme yerine ücretsiz bir sonuç sayfası sözü verdi.",
+      "Saat on birde Lale merdaneye sürdüğü mürekkebi bir spatulayla sıyırıp yeniden kutuya koyuyor. Parmakları masmavi. «Bundan iki yüz başlık çıkar. Haritaya sürersek yüzü bulmayız.» Kapıdaki iki adam da hesabı duydu.",
+      "Bir gazete adını mavi basman için peşin ödeme yaptı. Öteki, bütün ilçeleri tek yaprağa sığdıracak genişlikteki tek makinenin sahibi. Çırakların da her sandık kuruluna ücretsiz bir sonuç cetveli sözü vermiş. Sipariş defterinde bu sonuncusu yazmıyor.",
       "Matbaanın pencereleri açık. Haberciler kapıdaki kalabalığı yarmadan sayıları içeri uzatabiliyor. Duvarda her ilçe için bir kanca var. Daha gece yarısı olmadan en büyük ilçenin kancasında iki ayrı yetkilinin imzaladığı iki pusula asılı.",
-      "İlk sonuçlar en büyük bölgede bir eşitlik olduğunu gösteriyor. Yeniden sayım, haritanın son halini iki saat geciktirecektir. Son tren o saatten önce kalkıyor. Bir kurye ilk baskının hazır olup olmadığını soruyor.",
-      "Kurye tren tarifesini nemli prova baskılarının üstüne yayıyor. Son seferin yanına bir satır yazı tersinden çıkıyor. Mürekkep kurumadan penceredeki haberci sayım odasına götüreceği nüshaları istiyor.",
-      "Kırmızı ve siyah mürekkep bol. Haritacı bölgeleri renk yerine farklı tarama desenleriyle ayırabilir. Ama yeni kalıpları hazırlamak için bütün ekibin ücretli baskıyı bırakması gerekiyor."
+      "Biri 806’ya 806 yazmış. Öteki 860’a 860. İkisinde de oylar eşit ama aradaki fark bir sandık dolusu oy pusulası eder. İmzaların altındaki küçük yazıları okuyorsun. İlkinde «okul», ikincisinde «okul ve ek bina» yazıyor. Ek binanın mührünü taşıyan zarf hâlâ yolda.",
+      "Yeniden sayım iki saat sürecek. Son tren gece yarısını yirmi geçe kalkıyor. Kurye tarifeyi ıslak provaların üstüne yayıyor. Kâğıdı kaldırınca kalkış saatinin yanında tersinden «KESİN SONUÇLAR» yazıyor. Lale dizgideki ilk kelimeyi cımbızla söküyor.",
+      "İki müdür aynı anda itiraz ediyor. Biri peşin ödediği ilanların trenle gitmesini istiyor. Öteki, haritayı rakibinin rengiyle basarsan makinenin anahtarını alıp gidecek. Haritacı siyah kalemiyle bir ilçeyi eğik çizgilerle, yanındakini noktalarla dolduruyor. «Bu ikisini mum ışığında ayırabilir misin?»",
+      "Lale provayı katlayıp en uzaktaki lambanın altına götürüyor. Noktalar kayboluyor. Çizgilerin yönünü değiştirip yeniden deniyorsun. Bu kez doğru ilçeyi eliyle kapatıyor. Yeni kalıplar için bütün ekibin sabaha kadar çalışması gerek.",
+      "Telgrafçı, trenin uğradığı her istasyona aynı haberi geçebileceğini söylüyor. Ama bir önceki seçimde başına geleni unutmamış. «Boş bıraktığınız yere biri sıfır koymuştu. Düzeltme öğleyi buldu.» Lale kırmızı mürekkebe uzanıyor.",
+      "Kurye merdivenin ilk basamağında çantasının ağzını açmış bekliyor. Masada iki yüz yaprak var. Bunları şimdi cetvel için kullanırsan sabaha harita basacak kâğıdın kalmayacak."
     ],
-    "mechanic": "Her baskı kalıbı için kime ne söz verdiğini not et.",
+    "mechanic": "İki yüz yaprağı tek baskıya ayır. Kesinleşmemiş sayılarla doğrulanmış olanları ayrı tut.",
     "tasks": [
-      "Yeniden sayım bitmeden hangi sonuçları yayımlayabileceğine karar ver."
+      "İki tutanağın hangi binaları kapsadığını karşılaştır.",
+      "Harita işaretlerini en uzaktaki lambada sına.",
+      "Çırakların ücretini ve ücretsiz dağıtımın masrafını kimin ödeyeceğine karar ver."
     ],
-    "dialogue": "Son trenle hangi baskıyı göndereceksin?",
+    "dialogue": "Tren kalkmadan hangi işe başlayacaksın?",
     "choices": [
       {
-        "action": "Geçici sonuçları gönder",
-        "ending": "Peşin ödeyen gazetenin künyesini mavi basıyorsun. Tren, yeniden sayım için boş alanla birlikte bölge toplamlarını taşıyor. Güneş doğarken çıraklar istasyonlarda bekleyen kopyaların üzerine son numarayı damgalıyorlar."
+        "action": "Geçici cetveli trene yetiştir",
+        "ending": "Gazetenin adı mavi, ilçe satırı kırmızı çıkıyor. «Sayım sürüyor. Bu satırı boş bırakın.» İlan geliri çırakların ücretini karşılıyor. Tren her istasyonda bir deste bırakıyor. Şafakta ek binanın zarfı açılınca iki tarafa da elli dörder oy ekleniyor. Lale telgrafı yollamadan önce eliyle camı siliyor. Karşı binanın penceresinde ilk cetvel asılı. Kimse kırmızı satıra dokunmamış."
       },
       {
-        "action": "Tarafsız bir harita bas",
-        "ending": "Ekip gece boyunca her iki gazetenin de kullanabileceği çizgili bir harita üzerinde çalışıyor. Tren boş gidiyor. Avansı iade edersiniz ancak harita bir sonraki seçim için standart plaka olur."
+        "action": "İki gazeteye ortak harita bas",
+        "ending": "Kurye eli boş dönüyor. Avansı iade ediyorsun. Öteki müdür geniş makinenin anahtarını masaya bırakıyor. Sayım bitince iki adayın da 860 oy aldığı ilçeyi çapraz çizgilerle basıyorsunuz. Gazeteler sabah baskısının masrafını bölüşüyor. Çıraklar haritaları bisikletle götürüyor. Uzak köylere varana kadar öğle oluyor. Ertesi seçimde iki gazete de aynı kalıbı istiyor. Bu defa ücretsiz dağıtımı sözleşmenin ilk satırına Lale yazıyor."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Yeniden sayım için baskıda yer bırak",
-      "action": "Oylar eşitken sonuç cetvelinde nereyi boş bırakırsın?",
+      "goal": "Düzeltme için yer ayır",
+      "action": "Hangi alanı küçük, sökülebilir bir kalıba ayırırsın?",
       "investigation": {
-        "clue": "Prova masasında bir başparmak tartışmalı bölgeyi örtüyor. O tek kare görünmeyince iki editör de önlerindeki bütün sayılarda anlaşıyor.",
+        "clue": "Lale başparmağıyla tartışmalı ilçenin satırını kapatıyor. Geriye kalan bütün sayılarda iki müdür de anlaşıyor.",
         "options": [
           "Seçim tarihini",
-          "İtiraz edilen bölgenin toplamını"
+          "Yeniden sayılan ilçenin sonucunu"
         ],
         "answer": 1
       },
-      "discovery": "Çırak baskı kalıbında küçük bir pencere açıyor. Sonuç kesinleşince sayfanın geri kalanına dokunmadan oraya yeni bir kalıp oturtabilecek.",
+      "discovery": "Lale dizginin içine iki kenarı çentikli küçük bir çerçeve oturtuyor. İçindeki parça yalnızca tek yönde takılabiliyor. Böylece sabah rakamlar baş aşağı basılmayacak.",
       "consequences": [
-        "Şafakta istasyondaki düzeltme için tek kalıp yetiyor. Çırak boş bıraktığı provayı imzalı sonucun yanında saklıyor.",
-        "Haritacı pencereye taralı bölgelerin açıklamasını yerleştiriyor. Küçük kalıp gelecek yılın haritasına da uyacak."
+        "İstasyondaki baskıcıya yedek parça da yolluyorsun. Telgraf gelince iki kez 860 dizip cetvelleri dağıtıma yetiştiriyor. Lale ilk boş provayı imzalı tutanağa iğneliyor.",
+        "Haritacı çerçevenin içine çapraz çizgilerin eşitlik anlamına geldiğini gösteren küçük bir örnek basıyor. Parça ertesi seçimde başka bir ilçenin köşesine taşınıyor."
       ]
     }
   },
@@ -6708,45 +6720,51 @@
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
     "summary": "Kız kardeşin gittiği her şehirden bir kart atıyor. Yazdıklarında tek bir sesli harf yok.",
-    "cast": "Bulmaca editörü",
+    "cast": "Gazetenin bulmacalarını hazırlıyorsun. Kız kardeşin otuz yıldır kartlarına ünlüleri senin koymanı bekliyor.",
     "scenes": [
-      "Çocukken telgraf parasından kısmak için kendinize bir yazı uydurmuştunuz. Telgrafın devri geçti, kız kardeşin o yazıdan vazgeçmedi. Her ay eksik harfleri doldurup mutfak masasının üstündeki duvara bir kart daha asıyorsun.",
-      "Her kartın arkasına küçük bir kutu çizer, yazmayarak cebinde tuttuğu kelimelerin ücretini oraya yazardı. Otuz yılda o hayalî birikimle bir bisiklet, bir kışlık palto ve neredeyse bir tren bileti aldı. Son kutuda kalan para sıfır.",
-      "Bugün kartın ön yüzünde kendi sokağın var. Arkasındaki tek sözcük çocukken konuştuğunuz dilde hem ev hem utanç diye okunabilir. Posta damgası dün vurulmuş.",
-      "Fotoğrafı eski müzik okulunun basamaklarından çekmiş olmalı. Alt köşede burnu aşınmış kahverengi bir ayakkabının yanında pirinç bir emanet fişi duruyor. Su bardağının dibinden bakınca numara güçlükle okunuyor.",
-      "Bavulunu istasyonun emanet odasında buluyorsun. Görevli aynı cümleyi yüksek sesle prova eden bir kadın hatırlıyor. Bavulun sapına okul konseri için iki bilet sıkıştırılmış."
+      "İlk telgrafınızı postanedeki adam cebinden ödemişti. Siz tezgâha bir avuç bozukluk dökmüş, ünlüleri çıkarılmış beş kelime uzatmıştınız. Adam gözlüğünü kaldırıp «Harf başına almıyoruz ki çocuklar» dedi. Kız kardeşin eve kadar seninle konuşmadı. Fikir senindi.",
+      "Ertesi sabah yastığının altında bir kart buldun. Üstünde «HSP BZDN» yazıyordu. Altına küçük bir kutu çizmiş, kullanmadığı dört ünlünün parasını oraya koymuştu. Sen kurşun kalemle «HESAP BİZDEN» yazdın. O, kırmızıyla üstünden geçti.",
+      "O gün bugündür gittiği her şehirden bir kart yolluyor. Sen eksikleri tamamlayıp kartı mutfak penceresinin yanına asıyorsun. Gazeteye her hafta iki bulmaca hazırlıyorsun ama bazen bir kartın tek satırı aylarca boş kalıyor.",
+      "Otuz yılda kutularda biriken hayalî parayla bir bisiklet, bir kışlık palto ve neredeyse bir tren bileti aldı. Bu sabah gelen kartta ilk kez kutunun içi boş. Köşede kondüktörün bilet zımbasından kalma bir delik var.",
+      "Ön yüzde senin sokağın var. Arkada iki harf, G ve L. Aralarına E koyarsan «gel», Ü koyarsan «gül». Son okul konserinizde ikisini birbirine karıştırmıştın. O sana kulisten «gel» işareti yaparken sen sahnede tek başına gülümseyip durdun.",
+      "Kartı çeviriyorsun. Fotoğrafı müzik okulunun basamaklarından çekmiş. Alt köşede burnu aşınmış kahverengi ayakkabısının yanında pirinç bir emanet fişi duruyor. Su bardağının kalın dibinden bakınca numarayı okuyorsun. Kırk bir.",
+      "İstasyonun emanet odasında görevli, kırk bir numaralı bavulu camın arkasından gösteriyor. Sapına iki konser bileti sıkıştırılmış. «Gişe kapanana kadar gelemezsem birini kardeşime verin dedi. Şu cümleyi kurmak için burada üç kere gidip geldi.»",
+      "Biletlerin arasındaki kâğıtta iki koltuk numarası var. Birinin üstünü çizmiş, senin evin kapı numarasını yazmış. Yıllar önce anahtarını ona verdiğin gün mutfakta hangi çekmecenin takıldığını da göstermiştin. Kırmızı kalemi orada duruyor.",
+      "Okulun kapısına kadar birlikte yürüdüğünüz o son geceyi hatırlıyorsun. Kulis kapısı ağırdı. Sen açıp beklemedikçe kız kardeşin iki eliyle tuttuğu nota sehpasını içeri sokamıyordu. O akşam kapıyı tutmayı unutmuştun."
     ],
-    "mechanic": "Eksik sesli harfi değiştirip kartı iki türlü oku.",
+    "mechanic": "Aynı iki harften iki davet çıkar. Hangisini kabul edeceğini sen seç.",
     "tasks": [
-      "Birlikte gittiğiniz son konseri hatırla."
+      "İlk kartta kaç ünlüden tasarruf ettiğinizi say.",
+      "Emanet fişini okuyup konser biletini al.",
+      "Okuldaki işaretle evin kapı numarasını karşılaştır."
     ],
     "dialogue": "Onu nerede bekleyeceksin?",
     "choices": [
       {
-        "action": "Boş koltuğa otur",
-        "ending": "Kız kardeşin ikinci şarkıda geliyor. Çocukken söylediğiniz sözleri unutmuş. O sessiz harfleri çıkarıyor, sen aralarını seslilerle dolduruyorsun. Son nakaratta ikiniz de gülmekten söyleyemiyorsunuz."
+        "action": "Kulis kapısını açık tut",
+        "ending": "İlk parça başlıyor. Kapının yayı kolunu sızlatıyor. Sahne görevlisi sana bir takoz uzatıyor. İkinci parçaya geçerlerken merdivenlerden iki kahverengi ayakkabı, ardından koca bir sehpa çıkıyor. «Öbür taraftan tutsana.» Yükü birlikte bırakıp en arkadaki boş yerlere kayıyorsunuz. Bu sefer ne demek istediğini anlamak için yüzüne bakıyorsun. Gülüyor."
       },
       {
         "action": "Mutfağa dön",
-        "ending": "Kartpostalların altında elinde kırmızı kalemle oturuyor. Gece boyu birbirinizin çevirilerini düzeltiyorsunuz. Son karttaki sözcük annenizin doğduğu sokağın adıymış."
+        "ending": "Çekmece yarıya kadar açık. Kız kardeşin masanın altında sıkışmış bir kartı cetvelle kurtarmaya çalışıyor. «Bir kelimeyi otuz yıldır yanlış yazıyorsun» diyor. Masaya oturup en eski kartları indiriyorsunuz. Son kartı bir sokak tabelasının yarısı görünecek kadar büyütmüş. Annenizin doğduğu sokağın adı Gül. Bu kez ikiniz de kaleme uzanmıyorsunuz. Sabaha kadar annenizin o sokakta kimlerle oturduğunu hatırlamaya çalışıyorsunuz."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Kartpostaldaki eksik sözcüğü tamamla",
-      "action": "Yazıda eksik kalan ünlüyü nerede duyabilirsin?",
+      "goal": "Kız kardeşinin hatırladığı ünlüyü bul",
+      "action": "Eski konserde hangi ünlüyü uzattığını nereden anlayabilirsin?",
       "investigation": {
-        "clue": "Kartlar mutfak penceresinin önünde geliş sırasına göre dizili. Rüzgârda köşeleri cama vuruyor. İkinizin de okuldan bildiği bir şarkının ritmi bu.",
+        "clue": "Rüzgârda kartların köşeleri üç kez cama vuruyor. Gişedeki görevli aynı aralıklarla parmaklarını tezgâha vururken okul rozetini fark etmiştin.",
         "options": [
-          "Pulun renginde",
-          "Şarkıda sözcüğün söylendiği yerde"
+          "Kartın üzerindeki pulun renginden",
+          "Görevlinin hatırladığı okul şarkısından"
         ],
         "answer": 1
       },
-      "discovery": "İstasyon görevlisi ilk dizeyi ağır ağır söylüyor. Eksik ünlü üç vuruş sürüyor. Kız kardeşin o sesi sen gülmekten soluksuz kalana kadar uzatırdı.",
+      "discovery": "Görevli eskiden arka sırada söylermiş. İlk dizede E sesini üç vuruş boyunca uzatıyor. Sonra gülüyor. «Kardeşin hep bir nefes fazla tutardı. Sen kapıdan başını uzatana kadar.»",
       "consequences": [
-        "İkinci şarkıda o sesi sen uzatıyorsun. Kız kardeşin unuttuğun ikinci sesi söyleyerek koridordan geliyor.",
-        "Kırmızı kalemi sana uzatıyor. Bu kez yazıyı düzeltmeden boşluğa bir nota çiziyorsun."
+        "Seyirciler nakarata katılınca E’yi bir nefes daha tutuyorsun. Kız kardeşin omzuna dokunup yıllar önce kaçırdığın girişi tam vaktinde veriyor.",
+        "Kırmızı kalemle kartın arkasına «Gel» yazıyorsun. Kız kardeşin kartı ters çevirip fotoğraftaki tabelanın eksik yarısını tamamlıyor. İki yüzünü de görebilmek için kartı bu defa bir iple asıyorsunuz."
       ]
     }
   },

@@ -6605,46 +6605,52 @@
     "genre": "Exploración",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Una escalera de cuerda desaparece entre un dosel muy por encima de la última curva de una carretera de montaña.",
-    "cast": "Topógrafo de árboles",
+    "summary": "En la última curva de la carretera de montaña, una escalera de cuerda se pierde en la niebla entre las copas de los árboles.",
+    "cast": "Te toca situar los árboles en el plano antes de que ensanchen la carretera.",
     "scenes": [
-      "El personal de la carretera considera que la escalera es una reliquia de la antigua finca cafetera. A mitad de camino encontrarás un nuevo peldaño tallado en madera pálida. Una huella húmeda todavía marca su centro.",
-      "El siguiente peldaño está resbaladizo y lleno de vegetación, excepto por dos zonas limpias del ancho de los zapatos de un niño. Una pequeña pala de madera cuelga de un clavo. Las gotas se acumulan en la parte inferior de cada hoja y caen en ella mucho después de que ha cesado la lluvia.",
-      "Por encima de la niebla, una plataforma de madera sostiene un pluviómetro y una hilera de bandejas de semillas. Cada bandeja lleva el nombre de un valle que ha perdido sus árboles. Un cable delgado corre hacia la siguiente cresta.",
-      "En la parte inferior de cada bandeja, una línea con lápiz marca la profundidad de las raíces. Las fechas al lado de las líneas tienen una semana de diferencia. Se ha empujado una bandeja llena de plántulas listas para plantar hasta un hueco en la barandilla donde comienza el cable.",
-      "Ves una canasta moviéndose a lo largo del cable. Una mujer en el andén opuesto hace señales con un pañuelo amarillo. Abajo, el equipo comienza a marcar los árboles para su eliminación."
+      "El capataz ha pintado dos filas de cruces rojas en una esquina de tu plano. «La trasera del autobús roza la roca al girar. Si quitamos esos seis troncos ganamos un metro». Le preguntas por los números de los árboles. Agita el bote de pintura que lleva al cinto. La brocha aún está limpia. Tienes hasta mediodía.",
+      "Según los obreros, la escalera de cuerda es de la antigua finca de café. A media subida encuentras un peldaño recién tallado en madera clara. En el centro hay una huella de zapato. El barro sigue húmedo.",
+      "El siguiente peldaño está verde y resbaladizo salvo en dos puntos del ancho de un zapato de niño. De un clavo cuelga un cucharón de madera. Hace rato que dejó de llover y aún caen gotas del envés de las hojas en el cucharón.",
+      "Por encima de la niebla, una plataforma de madera sostiene un pluviómetro y varias hileras de semilleros. Cada uno lleva el nombre de un valle que perdió su bosque. Un cable fino va hasta la loma de enfrente.",
+      "La boca del pluviómetro está seca. Al lado, entre dos ramas, hay una red de malla fina. De un canalón bajo la red cae agua gota a gota en una botella. Tres marcas en el vidrio, una hora junto a cada una. Recoges una gota en el dorso de la mano. Se tiñe de rojo. Ya han marcado el primer árbol en el que te apoyaste abajo.",
+      "Unas rayas a lápiz en las paredes transparentes de los semilleros indican hasta dónde llegan las raíces cada semana. Las más largas empiezan a doblarse en el fondo. Esa bandeja está encajada en un hueco de la barandilla, justo donde empieza el cable.",
+      "En la otra loma te saluda una mujer con un pañuelo amarillo. Una cesta se desliza hasta tus pies. Dentro hay tres botellas vacías y una hoja cuadriculada arrancada de un cuaderno escolar. En una esquina reconoces la curva. Faltan tres de los seis árboles.",
+      "Al volver al primer árbol entiendes por qué. Dos metros ladera arriba, tres troncos que desde la carretera parecían independientes nacen en ángulo de un mismo árbol caído. Dos patas de la plataforma descansan sobre él. El capataz te llama por radio. «¿En cuáles pongo las cruces?»",
+      "Antes de que suene el silbato puedes seguir el sendero bajo el cable y buscar el último árbol que falta o llenar las tres botellas en el canalón para medir el caudal. El capataz tomará contigo el autobús de mediodía para ver la curva desde dentro."
     ],
-    "mechanic": "Dibuja los enlaces entre plataformas.",
+    "mechanic": "Relaciona en el plano los troncos marcados con los apoyos de la plataforma.",
     "tasks": [
-      "Identificar qué árboles sostienen el vivero."
+      "Compara el número de troncos visibles desde la carretera con el de las cepas.",
+      "Averigua de dónde viene el agua del canalón.",
+      "Busca el árbol que falta o mide el agua antes de que llegue el autobús."
     ],
-    "dialogue": "¿Qué pruebas le traerás a la tripulación?",
+    "dialogue": "¿Qué le llevarás al capataz?",
     "choices": [
       {
-        "action": "rastrear el cable",
-        "ending": "Sigues las plataformas hasta una escuela escondida detrás de la cresta. Sus alumnos han plantado miles de plántulas a lo largo del camino. Su profesor se une a la encuesta y el equipo avanza la curva cuesta abajo."
+        "action": "El plano de la escuela ya completo",
+        "ending": "El sendero sale al patio de una escuela. En el cristal del aula la maestra ha dibujado los lugares donde los niños han plantado miles de arbolitos. Abre la ventana y ahí está el árbol que faltaba. Sus raíces sujetan un viejo muro de piedra en la carretera de abajo. Apoyas el plano en el parabrisas del autobús para enseñarle al conductor dónde acaba el muro. Al día siguiente ensanchan la curva en ese punto. Desde los asientos de atrás los niños ven al capataz raspar la pintura."
       },
       {
-        "action": "medir el agua",
-        "ending": "El medidor recoge más agua de la niebla que la que recibe el pueblo cuando llueve. Le muestras las figuras al capataz. Los árboles más altos permanecen en pie y los andenes se convierten en una estación meteorológica permanente."
+        "action": "Las mediciones de las tres botellas",
+        "ending": "El pluviómetro sigue seco mientras el atrapanieblas llena las tres botellas. La última la sostiene el capataz. Se agacha bajo la plataforma y sigue una manguera hasta el huerto de la escuela, carretera abajo. «¿Quién cierra el grifo?» Suena el timbre del recreo y se corta el agua. La cuadrilla deja en pie los árboles más altos y estudia un trazado más cerca de la roca. El verano siguiente, de la puerta de la caseta meteorológica cuelgan dos tablas, una para la lluvia y otra para la niebla."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Traza la ruta de la tela amarilla",
-      "action": "¿Qué objeto puede viajar entre las plataformas sin que nadie baje?",
+      "goal": "Descifra la señal del pañuelo amarillo",
+      "action": "¿Cómo devuelves las botellas vacías y la hoja a la otra loma sin bajar?",
       "investigation": {
-        "clue": "Mientras subes, el camino desaparece detrás de hojas superpuestas. El sonido de una pequeña rueda corriendo a lo largo de un cable tenso pasa dos veces por encima antes de que veas la primera plataforma.",
+        "clue": "Primero ves el pañuelo en la mano de la mujer, luego bajo una pequeña polea. En cuanto gira la rueda, la mujer levanta las dos manos.",
         "options": [
-          "El árbol enraizado al lado del camino.",
-          "La cesta en el cable."
+          "Átalas al pie de la escalera",
+          "Mételas en la cesta del cable"
         ],
         "answer": 1
       },
-      "discovery": "Un trozo de tela amarilla doblado regresa a la canasta. En el interior hay una página de medidas escritas por tres niños que se turnan para leer el indicador de niebla.",
+      "discovery": "La cesta vuelve con un cuaderno envuelto en el pañuelo amarillo. Tres niños se turnan para medir el agua. Los días en que el pañuelo está atado, junto a la hora dibujan una llave inglesa en vez de escribir una cifra.",
       "consequences": [
-        "En la escuela los niños cuelgan tu dibujo al lado de sus figuras. Un niño añade los árboles que no se veían desde el camino.",
-        "El observador más joven descubre que falta un día en sus cifras. Su tela amarilla estuvo atada al medidor esa mañana mientras la clase lo reparaba."
+        "En la escuela cuelgan tu plano junto al cuaderno. Una niña añade los arbolitos que no se veían desde la carretera. Junto a cada llave anota qué empalme reparó aquel día.",
+        "La observadora más pequeña tacha un cero de tu tabla. «Ese día habíamos quitado el canalón». Anuda el pañuelo amarillo. A primera hora de la mañana añades una columna para los días sin medición."
       ]
     }
   },
@@ -6656,46 +6662,52 @@
     "genre": "Estrategia",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Dos impresores de periódicos rivales necesitan tu último barril de tinta azul la noche de las elecciones.",
-    "cast": "Dueño de imprenta",
+    "summary": "La noche de las elecciones dos periódicos se disputan tu último bote de tinta azul. Hay un tercer encargo que no figura en el libro.",
+    "cast": "Diriges la imprenta. Tu aprendiza Lale y el cartógrafo comparten la mesa de pruebas con dos jefes de cierre.",
     "scenes": [
-      "Un periódico ha pagado por adelantado. El otro posee la única imprenta con capacidad suficiente para imprimir el mapa del distrito. Sus aprendices han prometido una hoja de resultados gratuita en cada colegio electoral.",
-      "Los escaparates de la imprenta están abiertos para que los corredores puedan entregar sus figuras sin tener que abrirse paso entre la multitud que se encuentra en la puerta principal. Cada distrito tiene un gancho en la pared. Antes de medianoche, el gancho del distrito más grande lleva dos hojas, cada una firmada por un funcionario diferente.",
-      "Los primeros resultados muestran un empate en el distrito más grande. Un recuento retrasará el mapa final dos horas. El último tren sale antes de esa hora. Un mensajero pregunta si la primera edición está lista.",
-      "El mensajero despliega el horario del tren sobre un montón de pruebas húmedas. Una línea de tipografía nueva se transfiere al papel al lado de la última salida. La tinta apenas se ha secado cuando un corredor junto a la ventana pide suficientes copias para llevarlas a la sala de conteo.",
-      "La tinta roja y negra sigue siendo abundante. El cartógrafo puede reemplazar el color con sombreado, pero preparar las nuevas placas aleja a todo el personal de la edición paga."
+      "A las once Lale raspa la tinta del rodillo con una espátula y la devuelve al bote. Tiene los dedos azules. «De aquí salen doscientas cabeceras. Si entintamos el mapa no llegamos a cien». Los dos hombres de la puerta lo han oído.",
+      "Un periódico ha pagado por adelantado para que su nombre salga en azul. El otro tiene la única prensa lo bastante ancha para meter todos los distritos en una sola hoja. Tus aprendices han prometido una copia gratuita de los resultados a cada mesa electoral. Ese encargo no está en el libro.",
+      "Las ventanas están abiertas para que los mensajeros pasen las cifras sin abrirse camino entre la gente de la puerta. En la pared hay un gancho por distrito. Antes de medianoche, del gancho del distrito más grande cuelgan dos papeletas con firmas de dos funcionarios distintos.",
+      "En una figuran 806 votos para cada candidato. En la otra, 860 para cada uno. Dos empates, pero la diferencia llenaría una urna. Lees la letra pequeña bajo las firmas. «Escuela» en la primera, «Escuela y anexo» en la segunda. El sobre con el sello del anexo aún está en camino.",
+      "Volver a contar llevará dos horas. El último tren sale a las doce y veinte de la noche. El mensajero despliega el horario sobre las pruebas aún húmedas. Cuando lo levanta, junto a la hora de salida se lee al revés RESULTADOS DEFINITIVOS. Con unas pinzas Lale saca la segunda palabra de la composición.",
+      "Los dos jefes protestan a la vez. Uno quiere los anuncios que ha pagado en ese tren. El otro se irá con la llave de la prensa si imprimes el mapa en el color del rival. El cartógrafo cubre un distrito de rayas oblicuas y el de al lado de puntos negros. «¿Los distinguís a la luz de una vela?»",
+      "Lale dobla la prueba y la lleva a la lámpara del fondo. Los puntos desaparecen. Pruebas con rayas inclinadas en sentidos opuestos. Esta vez tapa con la mano el distrito correcto. Preparar las planchas nuevas ocupará a todo el taller hasta el amanecer.",
+      "El telegrafista puede avisar a todas las estaciones de la línea. Todavía se acuerda de las últimas elecciones. «Alguien puso un cero en el hueco que dejasteis. Hasta mediodía no conseguimos sacar la rectificación». Lale alarga la mano hacia la tinta roja.",
+      "En el primer escalón espera el mensajero con la cartera abierta. Quedan doscientas hojas sobre la mesa. Si las gastas ahora en las cifras, por la mañana no habrá papel para el mapa."
     ],
-    "mechanic": "Enumere las obligaciones adjuntas a cada placa.",
+    "mechanic": "Destina las doscientas hojas a una sola tirada. Separa las cifras en disputa de las confirmadas.",
     "tasks": [
-      "Elige qué información puede viajar de forma segura antes del recuento."
+      "Compara los edificios incluidos en cada recuento.",
+      "Prueba los símbolos del mapa bajo la lámpara del fondo.",
+      "Decide quién pagará los jornales y las copias gratuitas."
     ],
-    "dialogue": "¿Qué debería dejar en el tren?",
+    "dialogue": "¿Qué trabajo pondrás en marcha antes de que salga el tren?",
     "choices": [
       {
-        "action": "Enviar una tabla provisional",
-        "ending": "El periódico prepago recibe su cabecera azul. El tren lleva los totales del distrito con un espacio en blanco para el recuento. Al amanecer los aprendices estampan el número definitivo en los ejemplares que esperan en las estaciones."
+        "action": "Envía los resultados provisionales en tren",
+        "ending": "La cabecera sale en azul y la línea del distrito en rojo. «Recuento en curso. Dejen esta línea en blanco». Los anuncios pagan los jornales de los aprendices. El tren deja un paquete en cada estación. Al amanecer el sobre del anexo suma cincuenta y cuatro votos a cada candidato. Antes de enviar el telegrama Lale limpia el cristal con la mano. En la ventana de enfrente cuelga la primera hoja. Nadie ha tocado la línea roja."
       },
       {
-        "action": "Imprime un mapa neutral",
-        "ending": "El equipo trabaja toda la noche en un mapa rayado que ambos periódicos pueden utilizar. El tren sale vacío. Te devuelven el anticipo, pero el mapa se convierte en la placa estándar para las próximas elecciones."
+        "action": "Imprime un mapa para los dos periódicos",
+        "ending": "El mensajero se va de vacío. Devuelves el anticipo. El otro jefe deja la llave de la prensa sobre la mesa. Tras el recuento marcáis con rayas cruzadas el distrito donde ambos candidatos han obtenido 860 votos. Los periódicos se reparten la factura. Los aprendices llevan los mapas en bicicleta. Llegan a los pueblos más lejanos a mediodía. En las elecciones siguientes ambos diarios piden la misma plancha. Esta vez Lale pone el reparto gratuito en la primera línea del contrato."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Mantener abierta una corrección para el recuento",
-      "action": "¿Qué parte de la hoja de resultados debe permanecer en blanco mientras un distrito esté empatado?",
+      "goal": "Reserva espacio para la corrección",
+      "action": "¿Para qué casilla reservas un pequeño bloque extraíble?",
       "investigation": {
-        "clue": "En la mesa de pruebas, un pulgar cubre el distrito en disputa. Con ese cuadrado oculto, ambos editores pueden ponerse de acuerdo sobre cada número que ven.",
+        "clue": "Lale tapa con el pulgar la línea en disputa. Los dos jefes coinciden en todas las cifras visibles.",
         "options": [
-          "La fecha de la elección.",
-          "El total del distrito en disputa"
+          "Para la fecha de las elecciones",
+          "Para el resultado del distrito donde se repite el recuento"
         ],
         "answer": 1
       },
-      "discovery": "El aprendiz corta una pequeña ventana en la plancha de impresión. Un bloque de reemplazo puede llenar ese espacio más adelante sin cambiar el resto de la hoja.",
+      "discovery": "Lale encaja un pequeño marco en la composición. Dos muescas en los bordes permiten insertar el bloque en una sola posición. Por la mañana nadie podrá imprimir las cifras cabeza abajo.",
       "consequences": [
-        "Al amanecer un solo bloque abastece la corrección de la estación. El aprendiz guarda la prueba en blanco junto al resultado firmado.",
-        "El cartógrafo usa la ventana para una leyenda que explica las franjas. El mismo bloque pequeño encajará en el mapa del próximo año."
+        "Has enviado un bloque de repuesto al impresor de la estación. Al recibir el telegrama compone dos veces 860 y entrega las hojas a tiempo. Lale prende con un alfiler la prueba con la casilla vacía al acta firmada.",
+        "El cartógrafo imprime en el marco una muestra para indicar que las rayas cruzadas significan empate. En las elecciones siguientes el bloque pasa a la esquina de otro distrito."
       ]
     }
   },
@@ -6707,46 +6719,52 @@
     "genre": "Ficción",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Tu hermana envía postales de cada ciudad que visita, omitiendo siempre las vocales.",
-    "cast": "editor de crucigramas",
+    "summary": "Tu hermana te envía una postal de cada ciudad que visita. Nunca escribe las vocales. Hoy en la foto sale tu calle.",
+    "cast": "Preparas los crucigramas del periódico. Hace treinta años que tu hermana te deja a ti las vocales de sus postales.",
     "scenes": [
-      "De niños inventaste un sistema de ortografía privado para ahorrar dinero en telegramas. Tu hermana lo conservó mucho después de que desaparecieran los telegramas. Cada mes, completa las letras que faltan y coloca otra postal encima de la mesa de la cocina.",
-      "En el reverso de cada tarjeta, dibuja un pequeño cuadro que indica el costo de las palabras que ha guardado. En treinta años, los ahorros imaginarios han permitido pagar una bicicleta, un abrigo de invierno y la mayor parte de un billete de tren. La última casilla tiene un saldo de cero.",
-      "Te llega una tarjeta con una fotografía de tu propia calle. En la parte de atrás hay una palabra que podría significar hogar o vergüenza en el lenguaje de tu infancia. El matasellos es de la fecha de ayer.",
-      "El fotógrafo debía de estar en las escaleras de la antigua escuela de música. En la esquina inferior de la imagen hay una ficha de equipaje de latón sobre la piedra junto a un zapato marrón desgastado. El número de la ficha es apenas legible a través del fondo de un vaso.",
-      "Encuentras su maleta en el guardarropa de la estación. El asistente recuerda a una mujer practicando una frase en voz alta. Dejó dos entradas para el concierto de la escuela debajo del asa."
+      "El primer telegrama os lo pagó de su bolsillo el señor de Correos. Vaciasteis un puñado de monedas sobre el mostrador y le tendisteis cinco palabras sin vocales. Se subió las gafas. «Pero si no cobramos por letra, criaturas». Tu hermana no te dirigió la palabra en todo el camino de vuelta. Había sido idea tuya.",
+      "A la mañana siguiente encontraste una postal bajo la almohada. HSP BZDN. Debajo había dibujado una casilla para el importe de las cuatro vocales ahorradas. Completaste a lápiz las palabras turcas HESAP BİZDEN. Invitamos nosotros. Ella repasó las letras en rojo.",
+      "Desde entonces te manda una postal de cada ciudad. Tú pones las letras y la cuelgas junto a la ventana de la cocina. Preparas dos crucigramas semanales para el periódico, pero a veces una sola línea de una postal se te resiste meses.",
+      "En treinta años los ahorros imaginarios han dado para una bicicleta, un abrigo de invierno y casi un billete de tren. Esta mañana, por primera vez, la casilla está vacía. En la esquina se ve la marca de la tenaza de un revisor.",
+      "Por delante, tu calle. Por detrás, una G y una L. Si pones una E en medio, gel significa «ven». Con la Ü, gül significa «sonríe». Confundiste las dos palabras en el último concierto del colegio. Ella te hacía señas desde bastidores para que fueras y tú sonreías en mitad del escenario vacío.",
+      "Le das la vuelta a la postal. Hizo la foto desde los escalones de la escuela de música. Abajo, junto a la puntera gastada de su zapato marrón, hay una ficha de latón de la consigna. A través del grueso fondo de un vaso distingues el número. Cuarenta y uno.",
+      "En la estación el encargado te señala la maleta cuarenta y uno detrás del cristal. Hay dos entradas de concierto bajo el asa. «Me dijo que te diera una si no volvía antes de que cerrara la taquilla. Tres veces se acercó al mostrador hasta que le salió la frase».",
+      "En el papel hay dos números de butaca. Ha tachado uno y ha puesto el número de tu casa. Cuando le diste la llave hace años le enseñaste qué cajón se atasca en la cocina. Su lápiz rojo sigue allí.",
+      "Recuerdas el camino que hicisteis hasta el colegio aquella noche. La puerta de bastidores pesaba mucho. Ella necesitaba las dos manos para cargar con el atril. Si no le sujetabas la puerta no podía entrar. Aquella noche se te olvidó."
     ],
-    "mechanic": "Lea la tarjeta en ambos sentidos.",
+    "mechanic": "Dos letras y dos invitaciones. Decide cuál aceptas.",
     "tasks": [
-      "Recuerda el último concierto al que asistieron juntos."
+      "Cuenta las vocales que ahorrasteis en la primera postal.",
+      "Lee la ficha y recoge tu entrada.",
+      "Compara la seña entre bastidores con el número de tu casa."
     ],
     "dialogue": "¿Dónde la esperarás?",
     "choices": [
       {
-        "action": "Toma el asiento vacío",
-        "ending": "Tu hermana llega durante la segunda canción. Ha olvidado las palabras de tu lenguaje infantil. Cantas las vocales mientras ella articula las consonantes. En el último estribillo ambos os estáis riendo."
+        "action": "Sujeta la puerta de bastidores",
+        "ending": "Empieza la primera pieza. Te duele el brazo de tanto resistir el empuje del muelle. Un tramoyista te ofrece una cuña. Al empezar la segunda asoman por la escalera dos zapatos marrones y detrás un atril enorme. «¿Me coges la otra punta?» Lo dejáis en el suelo y os coláis en dos butacas libres al fondo. Esta vez la miras a la cara para entender qué quiere decir. Sonríe."
       },
       {
-        "action": "volver a la cocina",
-        "ending": "Está sentada debajo de las postales con un lápiz rojo. Pasan la noche corrigiendo las traducciones de los demás. La palabra de la última tarjeta era el nombre de la calle donde nació tu madre."
+        "action": "Vuelve a la cocina",
+        "ending": "El cajón está a medio abrir. Debajo de la mesa tu hermana intenta sacar con una regla una postal atascada. «Llevas treinta años escribiendo mal una palabra». Descolgáis las postales más antiguas. Ha ampliado la última foto justo lo suficiente para leer media placa de la calle. La calle donde nació vuestra madre se llamaba Gül. Nadie echa mano del lápiz. Pasáis la noche en vela tratando de recordar quién vivía allí con ella."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Recupera la palabra que falta en la postal",
-      "action": "¿Qué puede aportar una vocal que la escritura omite?",
+      "goal": "Recupera la vocal que recuerda tu hermana",
+      "action": "¿Cómo averiguas qué vocal alargaba en el concierto?",
       "investigation": {
-        "clue": "Las tarjetas están dispuestas junto a la ventana de la cocina en el orden en que llegaron. En los días de viento, sus esquinas golpean el cristal al ritmo de una canción que ambos conocían en la escuela.",
+        "clue": "El viento hace que las esquinas de las postales golpeen tres veces el cristal. Cuando el encargado marcó ese ritmo en el mostrador te fijaste en su insignia del colegio.",
         "options": [
-          "El color del sello postal.",
-          "El sonido de la palabra en la canción."
+          "Por el color del sello",
+          "Por la canción del colegio que el encargado aún recuerda"
         ],
         "answer": 1
       },
-      "discovery": "El encargado de la estación canta la primera línea muy lentamente. La vocal que falta dura tres tiempos. Tu hermana solía sostenerlo hasta que te quedabas sin aliento de risa.",
+      "discovery": "Cantaba en la última fila. Sostiene la E del primer verso tres tiempos y se ríe. «Tu hermana siempre la alargaba un poco más, hasta que asomabas la cabeza por la puerta».",
       "consequences": [
-        "Durante la segunda canción, le sostienes la nota. Ella recorre el pasillo cantando la armonía que habías olvidado.",
-        "Ella te entrega el lápiz rojo. Por una vez, pones una nota musical en el espacio vacío y dejas la ortografía en paz."
+        "Cuando el público se suma al canto alargas la E un poco más. Con un toque en el hombro tu hermana te da a tiempo la entrada que se te pasó hace tantos años.",
+        "Escribes gel en rojo por detrás. Ella vuelve la postal y completa la placa de la calle. Esta vez la colgáis de un hilo para ver las dos caras."
       ]
     }
   },

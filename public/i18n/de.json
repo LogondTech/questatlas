@@ -6605,46 +6605,52 @@
     "genre": "Entdeckungen",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Eine Strickleiter verschwindet in einem Blätterdach hoch über der letzten Kurve einer Bergstraße.",
-    "cast": "Baumvermesser",
+    "summary": "Über der letzten Kurve der Bergstraße verschwindet eine Strickleiter im Nebel zwischen den Baumkronen.",
+    "cast": "Du kartierst den Baumbestand vor dem Ausbau der Straße.",
     "scenes": [
-      "Die Straßencrew nennt die Leiter ein Relikt der alten Kaffeeplantage. Auf halber Höhe finden Sie eine neue, aus hellem Holz geschnitzte Sprosse. Ein nasser Fußabdruck markiert noch immer seine Mitte.",
-      "Die nächste Sprosse ist glatt und grün bewachsen, bis auf zwei saubere Stellen in der Breite von Kinderschuhen. An einem Nagel hängt eine kleine Holzschaufel. Tropfen sammeln sich an der Unterseite jedes Blattes über dem Kopf und fallen hinein, lange nachdem der Regen aufgehört hat.",
-      "Über dem Nebel stehen auf einer Holzplattform ein Regenmesser und eine Reihe Saatschalen. Jedes Tablett trägt den Namen eines Tals, das seine Bäume verloren hat. Ein dünnes Kabel verläuft zum nächsten Grat.",
-      "Auf der Unterseite jedes Tabletts markiert eine Bleistiftlinie die Tiefe der Wurzeln. Die Daten neben den Zeilen liegen eine Woche auseinander. Eine mit pflanzfertigen Setzlingen gefüllte Schale wurde bis zu einer Lücke im Geländer geschoben, wo das Kabel beginnt.",
-      "Sie sehen einen Korb, der sich entlang des Kabels bewegt. Eine Frau auf dem gegenüberliegenden Bahnsteig signalisiert mit einem gelben Schal. Unten beginnt die Crew damit, Bäume zum Entfernen zu markieren."
+      "Der Vorarbeiter hat zwei Reihen roter Kreuze in die Ecke deines Plans gesetzt. »Der Bus schrammt mit dem Heck am Fels entlang. Nehmen wir die sechs Stämme weg, gewinnen wir einen Meter.« Du fragst nach den Baumnummern. Er schüttelt die Farbdose am Gürtel. Noch ist der Pinsel sauber. Bis zur Mittagspause hast du Zeit.",
+      "Die Straßenarbeiter halten die Strickleiter für ein Überbleibsel der alten Kaffeeplantage. Auf halber Höhe entdeckst du eine frisch geschnitzte Sprosse aus hellem Holz. Mitten darauf ein Fußabdruck. Der Schlamm ist noch feucht.",
+      "Die nächste Sprosse ist grün und glitschig bis auf zwei blanke Stellen, jede so breit wie ein Kinderschuh. An einem Nagel hängt eine kleine Holzkelle. Der Regen hat längst aufgehört, doch von den Blattunterseiten tropft es noch immer in die Kelle.",
+      "Über dem Nebel stehen auf einer Holzplattform ein Regenmesser und Reihen von Pflanzschalen. Jede trägt den Namen eines abgeholzten Tals. Ein dünnes Drahtseil führt zum nächsten Bergrücken.",
+      "Die Öffnung des Regenmessers ist trocken. Daneben ist ein feines Netz zwischen zwei Ästen gespannt. Aus einer Rinne darunter tropft Wasser in eine Flasche. Drei Kerben im Glas, daneben jeweils eine Uhrzeit. Du fängst einen Tropfen auf dem Handrücken auf. Rote Farbe zerläuft darin. Den ersten Baum, an dem du dich unten abgestützt hast, haben sie bereits markiert.",
+      "Bleistiftstriche auf den durchsichtigen Seitenwänden der Schalen zeigen, wie tief die Wurzeln jede Woche reichen. Die längsten biegen sich schon am Boden um. Diese Schale steckt in einer Lücke im Geländer, genau am Anfang des Seils.",
+      "Drüben winkt eine Frau mit gelbem Halstuch. Ein Korb rollt am Seil heran. Darin liegen drei leere Flaschen und ein Blatt Karopapier aus einem Schulheft. In einer Ecke erkennst du deine Kurve. Drei der sechs Bäume fehlen.",
+      "Am ersten Baum verstehst du, warum. Zwei Meter weiter oben am Hang wachsen drei scheinbar einzelne Stämme im Bogen aus demselben umgestürzten Baum. Auf ihm stehen zwei Stützen der Plattform. Der Vorarbeiter meldet sich über Funk. »Welche soll ich ankreuzen?«",
+      "Bis zur Mittagspause kannst du dem Pfad unter dem Seil folgen und den letzten fehlenden Baum suchen oder an der Rinne nacheinander die drei Flaschen füllen. Der Vorarbeiter wird mit dir im Mittagsbus durch die Kurve fahren."
     ],
-    "mechanic": "Skizzieren Sie die Verbindungen zwischen Plattformen.",
+    "mechanic": "Ordne die markierten Stämme den Stützen im Plan zu.",
     "tasks": [
-      "Identifizieren Sie, welche Bäume die Baumschule unterstützen."
+      "Vergleiche die Anzahl der Stämme mit der Zahl der Wurzelstöcke.",
+      "Finde heraus, woher das Wasser in der Rinne kommt.",
+      "Suche den fehlenden Baum oder miss die Wassermenge, bevor der Bus kommt."
     ],
-    "dialogue": "Welche Beweise werden Sie der Besatzung vorlegen?",
+    "dialogue": "Was bringst du dem Vorarbeiter mit?",
     "choices": [
       {
-        "action": "Verfolgen Sie das Kabel",
-        "ending": "Sie folgen den Plattformen zu einer Schule, die hinter dem Bergrücken versteckt ist. Seine Schüler haben Tausende von Setzlingen entlang der Straße gepflanzt. Ihr Lehrer nimmt an der Befragung teil und die Crew fährt die Kurve bergab."
+        "action": "Den ergänzten Plan der Schule",
+        "ending": "Der Pfad führt auf einen Schulhof. Am Klassenzimmerfenster hat die Lehrerin eingezeichnet, wo die Kinder Tausende von Setzlingen gepflanzt haben. Sie öffnet das Fenster. Da ist der fehlende Baum. Seine Wurzeln halten eine alte Steinmauer an der unteren Straße. Im Bus hältst du die Skizze an die Frontscheibe und zeigst dem Fahrer, wo die Mauer endet. Dort verbreitern die Arbeiter am nächsten Tag die Kurve. Während der Vorarbeiter die Farbe abkratzt, schauen die Kinder von der Rückbank aus zu."
       },
       {
-        "action": "Messen Sie das Wasser",
-        "ending": "Der Pegel sammelt mehr Wasser aus Nebel, als das Dorf durch Regen erhält. Sie zeigen dem Vorarbeiter die Figuren. Die höchsten Bäume bleiben stehen und die Bahnsteige werden zu einer permanenten Wetterstation."
+        "action": "Die Messwerte der drei Flaschen",
+        "ending": "Der Regenmesser bleibt trocken, während das Nebelnetz alle drei Flaschen füllt. Die letzte hält der Vorarbeiter. Er bückt sich unter der Plattform und folgt einem Schlauch bis zum Schulgarten unten an der Straße. »Wer dreht den Hahn zu?« Es klingelt zur Pause und das Wasser versiegt. Die höchsten Bäume bleiben stehen. Der Bautrupp vermisst eine Trasse näher am Fels. Im nächsten Sommer hängen an der Tür der Messhütte getrennte Tabellen für Regen und Nebel."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Verfolgen Sie den Weg des gelben Tuchs",
-      "action": "Welches Objekt kann zwischen den Plattformen hin- und herfahren, ohne dass jemand herunterklettert?",
+      "goal": "Finde heraus, was das gelbe Tuch bedeutet",
+      "action": "Wie schickst du Flaschen und Messblatt zurück, ohne hinunterzusteigen?",
       "investigation": {
-        "clue": "Beim Aufstieg verschwindet die Straße hinter überlappenden Blättern. Das Geräusch eines kleinen Rades, das an einem gespannten Draht entlangläuft, passiert zweimal die Höhe, bevor Sie die erste Plattform sehen.",
+        "clue": "Erst hält die Frau das Tuch in der Hand, dann hängt es unter einer kleinen Rolle. Als sie sich dreht, hebt die Frau beide Hände.",
         "options": [
-          "Der verwurzelte Baum neben der Straße",
-          "Der Korb am Kabel"
+          "An die unterste Sprosse binden",
+          "In den Korb am Seil legen"
         ],
         "answer": 1
       },
-      "discovery": "Ein gefaltetes Stück gelben Stoff kommt im Korb zurück. Darin befindet sich eine Seite mit Messungen, die von drei Kindern geschrieben wurden, die abwechselnd den Nebelmesser ablesen.",
+      "discovery": "Der Korb kommt mit einem Heft im gelben Tuch zurück. Drei Kinder haben abwechselnd die Wassermenge gemessen. An Tagen mit gelbem Tuch steht neben der Uhrzeit statt einer Zahl ein kleiner gezeichneter Schraubenschlüssel.",
       "consequences": [
-        "In der Schule hängen die Kinder Ihre Zeichnung neben ihre Figuren. Ein Kind fügt die Bäume hinzu, die man von der Straße aus nicht sehen konnte.",
-        "Der jüngste Beobachter findet in Ihren Zahlen einen fehlenden Tag. Ihr gelbes Tuch wurde an diesem Morgen an das Messgerät gebunden, während die Klasse es reparierte."
+        "In der Schule hängt dein Plan neben dem Heft. Ein Kind ergänzt die Jungbäume, die du von der Straße aus nicht sehen konntest. Neben jeden Schraubenschlüssel schreibt es, welche Verbindung es repariert hat.",
+        "Die jüngste Beobachterin streicht eine Null in deiner Tabelle durch. »Da war die Rinne abgebaut.« Sie knotet das gelbe Tuch fest. Am nächsten Morgen legst du eine eigene Spalte für Tage ohne Messung an."
       ]
     }
   },
@@ -6656,46 +6662,52 @@
     "genre": "Strategie",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Zwei rivalisierende Zeitungsdruckereien benötigen am Wahlabend Ihr letztes Fass blauer Tinte.",
-    "cast": "Inhaber einer Druckerei",
+    "summary": "Am Wahlabend streiten zwei Zeitungen um deine letzte Dose blaue Druckfarbe. Ein dritter Auftrag steht in keinem Buch.",
+    "cast": "Dir gehört die Druckerei. Am Tisch mit den Korrekturabzügen stehen dein Lehrling Lale, der Kartograf und zwei Nachtredakteure.",
     "scenes": [
-      "Ein Papier wurde im Voraus bezahlt. Der andere besitzt die einzige Druckmaschine, die breit genug ist, um die Bezirkskarte zu drucken. Ihre Auszubildenden haben jedem Wahllokal einen kostenlosen Ergebnisbogen versprochen.",
-      "Die Schaufenster der Druckerei sind geöffnet, so dass Läufer Figuren abgeben können, ohne sich durch die Menge an der Eingangstür drängen zu müssen. Jeder Bezirk hat einen Haken an der Wand. Vor Mitternacht trägt der Haken für den größten Bezirk zwei Zettel, jeder unterschrieben von einem anderen Beamten.",
-      "Die frühen Ergebnisse zeigen einen Gleichstand im größten Bezirk. Eine Nachzählung wird die endgültige Karte um zwei Stunden verzögern. Der letzte Zug fährt vorher ab. Ein Kurier fragt, ob die Erstausgabe fertig sei.",
-      "Der Kurier entfaltet den Bahnfahrplan über einem Stapel Feuchtigkeitsabzüge. Neben dem letzten Abgang wird eine Zeile frischer Schrift auf das Papier übertragen. Die Tinte ist kaum trocken, als ein Läufer am Fenster um genügend Kopien bittet, um sie in den Zählraum zurückzubringen.",
-      "Rote und schwarze Tinte sind weiterhin reichlich vorhanden. Der Kartenersteller kann die Farbe durch Schraffur ersetzen, aber durch die Vorbereitung der neuen Platten wird das gesamte Personal von der kostenpflichtigen Ausgabe abgezogen."
+      "Um elf schabt Lale die Farbe mit einem Spachtel von der Walze zurück in die Dose. Ihre Finger sind knallblau. »Das reicht für zweihundert Zeitungsköpfe. Färben wir die Karte ein, schaffen wir keine hundert.« Beide Männer in der Tür hören es.",
+      "Eine Zeitung hat für ihren Namen in Blau vorab bezahlt. Der anderen gehört die einzige Presse, die alle Bezirke auf einen Bogen bringt. Deine Lehrlinge haben jedem Wahllokal ein kostenloses Ergebnisblatt versprochen. Dieser Auftrag steht nicht im Buch.",
+      "Die Fenster der Druckerei stehen offen. So reichen die Boten die Zahlen herein, ohne sich durch die Menge vor der Tür zu drängen. Für jeden Bezirk hängt ein Haken an der Wand. Noch vor Mitternacht hängen am Haken des größten Bezirks zwei Zettel mit verschiedenen Unterschriften.",
+      "Auf einem steht zweimal 806, auf dem anderen zweimal 860. Beide Male Gleichstand, aber die Differenz würde eine Wahlurne füllen. Du liest das Kleingedruckte unter den Unterschriften. »Schule« auf dem ersten, »Schule mit Anbau« auf dem zweiten. Der Umschlag mit dem Siegel des Anbaus ist noch unterwegs.",
+      "Die Nachzählung dauert zwei Stunden. Der letzte Zug fährt um zwanzig nach zwölf. Der Kurier breitet den Fahrplan auf den feuchten Abzügen aus. Als er ihn abhebt, steht neben der Abfahrtszeit spiegelverkehrt ENDGÜLTIGE ERGEBNISSE. Lale zieht das erste Wort mit der Pinzette aus dem Satz.",
+      "Beide Redakteure protestieren. Der eine will die bezahlten Anzeigen im Zug haben. Der andere nimmt seinen Schlüssel und geht, wenn du die Karte in der Farbe des Rivalen druckst. Der Kartograf schraffiert einen Bezirk schräg und setzt schwarze Punkte in den nächsten. »Erkennt ihr den Unterschied bei Kerzenlicht?«",
+      "Lale faltet den Abzug und trägt ihn zur hintersten Lampe. Die Punkte verschwinden. Du versuchst es mit entgegengesetzt geneigten Linien. Jetzt legt sie die Hand auf den richtigen Bezirk. Für die neuen Platten braucht ihr die ganze Belegschaft bis zum Morgengrauen.",
+      "Der Telegrafist kann alle Bahnhöfe an der Strecke erreichen. Die letzte Wahl hat er noch gut im Gedächtnis. »Einer hat in eure Lücke eine Null gesetzt. Die Berichtigung hatten wir erst mittags draußen.« Lale greift nach der roten Farbe.",
+      "Auf der ersten Treppenstufe wartet der Kurier mit offener Tasche. Zweihundert Bogen liegen auf dem Tisch. Druckst du jetzt die Zahlen, fehlt dir morgens das Papier für die Karte."
     ],
-    "mechanic": "Listen Sie die mit jedem Schild verbundenen Verpflichtungen auf.",
+    "mechanic": "Zweihundert Bogen reichen für eine Auflage. Trenne strittige Zahlen von bestätigten.",
     "tasks": [
-      "Wählen Sie vor der Nachzählung aus, welche Informationen sicher übertragen werden können."
+      "Prüfe, welche Gebäude die beiden Meldungen erfassen.",
+      "Teste die Kartenzeichen unter der hintersten Lampe.",
+      "Entscheide, wer den Lohn und die Freiexemplare bezahlt."
     ],
-    "dialogue": "Was soll im Zug bleiben?",
+    "dialogue": "Womit fängst du vor Abfahrt des Zuges an?",
     "choices": [
       {
-        "action": "Senden Sie einen vorläufigen Tisch",
-        "ending": "Das Prepaid-Papier erhält sein blaues Impressum. Der Zug trägt Bezirkssummen mit einem Leerzeichen für die Nachzählung. Bei Sonnenaufgang stempeln die Lehrlinge die Endnummer auf die an den Bahnhöfen bereitstehenden Exemplare."
+        "action": "Die vorläufige Tabelle zum Zug bringen",
+        "ending": "Der Zeitungskopf ist blau, die Bezirkszeile rot. »Nachzählung läuft. Zeile frei lassen.« Die Anzeigen bezahlen den Lohn der Lehrlinge. An jedem Bahnhof bleibt ein Bündel zurück. Bei Tagesanbruch kommen aus dem Anbau je vierundfünfzig Stimmen hinzu. Vor dem Telegramm wischt Lale mit der Hand über die Fensterscheibe. Gegenüber hängt das erste Blatt im Fenster. Keiner hat die rote Zeile angerührt."
       },
       {
-        "action": "Drucken Sie eine neutrale Karte",
-        "ending": "Das Team arbeitet die ganze Nacht über an einer gestreiften Karte, die beide Zeitungen verwenden können. Der Zug fährt leer ab. Sie erstatten den Vorschuss zurück, aber die Karte wird zum Standardschild für die nächste Wahl."
+        "action": "Eine Karte für beide Zeitungen drucken",
+        "ending": "Der Kurier geht mit leerer Tasche. Du zahlst den Vorschuss zurück. Der zweite Redakteur legt den Schlüssel auf den Tisch. Den Bezirk mit je 860 Stimmen kennzeichnet ihr nach der Nachzählung durch eine Kreuzschraffur. Die Zeitungen teilen sich die Druckkosten. Deine Lehrlinge verteilen die Karten per Rad. Die letzten Dörfer erreichen sie erst mittags. Zur nächsten Wahl wollen beide dieselbe Platte. Lale schreibt diesmal die kostenlose Verteilung in die erste Vertragszeile."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Halten Sie eine Korrektur für die Nachzählung offen",
-      "action": "Welcher Teil des Ergebnisblatts muss leer bleiben, wenn ein Bezirk unentschieden ist?",
+      "goal": "Halte Platz für die Berichtigung frei",
+      "action": "Welches Feld bekommt einen kleinen auswechselbaren Druckstock?",
       "investigation": {
-        "clue": "Auf dem Beweistisch bedeckt ein Daumen den umstrittenen Bezirk. Wenn dieses eine Quadrat ausgeblendet ist, können sich beide Redakteure auf jede Zahl einigen, die sie sehen.",
+        "clue": "Lale deckt die strittige Zeile mit dem Daumen ab. Bei allen sichtbaren Zahlen sind sich die beiden Redakteure einig.",
         "options": [
-          "Das Datum der Wahl",
-          "Die umstrittene Bezirkssumme"
+          "Das Wahldatum",
+          "Das Ergebnis des nachgezählten Bezirks"
         ],
         "answer": 1
       },
-      "discovery": "Der Lehrling schneidet ein kleines Fenster in die Druckplatte. Ein Ersatzblock kann diesen Raum später füllen, ohne den Rest des Blattes zu verändern.",
+      "discovery": "Lale setzt einen kleinen Rahmen in den Satz. Kerben an zwei Seiten lassen den Einsatz nur in einer Richtung einrasten. So stehen die Zahlen morgen nicht auf dem Kopf.",
       "consequences": [
-        "Im Morgengrauen liefert ein einzelner Block die Korrektur an der Station. Der Auszubildende bewahrt den Blankobeleg neben dem unterschriebenen Ergebnis auf.",
-        "Der Kartenersteller verwendet das Fenster für eine Legende, die die Streifen erklärt. Derselbe kleine Block passt auf die Karte des nächsten Jahres."
+        "Du hast dem Drucker am Bahnhof einen zweiten Einsatz mitgeschickt. Als das Telegramm kommt, setzt er zweimal 860 und liefert die Blätter pünktlich aus. Lale heftet den ersten Abzug mit der Lücke an die unterschriebene Meldung.",
+        "Der Kartograf zeigt im Rahmen an einem kleinen Muster, dass gekreuzte Linien Gleichstand bedeuten. Bei der nächsten Wahl wandert der Druckstock in die Ecke eines anderen Bezirks."
       ]
     }
   },
@@ -6707,46 +6719,52 @@
     "genre": "Fiktion",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Deine Schwester schickt von jeder Stadt, die sie besucht, Postkarten und lässt dabei immer die Vokale weg.",
-    "cast": "Kreuzworträtsel-Editor",
+    "summary": "Deine Schwester schickt aus jeder Stadt eine Karte und lässt alle Vokale weg. Heute ist auf dem Bild deine eigene Straße.",
+    "cast": "Du entwirfst Kreuzworträtsel für die Zeitung. Seit dreißig Jahren überlässt deine Schwester dir die Vokale auf ihren Karten.",
     "scenes": [
-      "Als Kinder haben Sie ein privates Rechtschreibsystem erfunden, um bei Telegrammen Geld zu sparen. Deine Schwester hat es behalten, lange nachdem die Telegramme verschwunden waren. Jeden Monat ergänzen Sie die fehlenden Buchstaben und heften eine weitere Postkarte über den Küchentisch.",
-      "Auf der Rückseite jeder Karte zeichnet sie ein kleines Kästchen mit den Kosten für die Wörter, die sie gespeichert hat. In dreißig Jahren konnten mit den imaginären Ersparnissen ein Fahrrad, ein Wintermantel und der größte Teil einer Bahnfahrkarte bezahlt werden. Das letzte Feld hat einen Saldo von Null.",
-      "Es kommt eine Karte mit einem Foto Ihrer eigenen Straße. Auf der Rückseite steht ein Wort, das in der Sprache Ihrer Kindheit entweder Heimat oder Schande bedeuten könnte. Der Poststempel ist vom gestrigen Datum.",
-      "Der Fotograf muss auf den Stufen der alten Musikschule gestanden haben. In der unteren Ecke des Bildes liegt auf dem Stein ein Gepäckchip aus Messing neben einem abgewetzten braunen Schuh. Die Nummer auf dem Token ist gerade noch durch den Boden eines Trinkglases lesbar.",
-      "Sie finden ihren Koffer in der Garderobe des Bahnhofs. Der Wärter erinnert sich an eine Frau, die laut einen Satz geübt hat. Unter dem Griff hinterließ sie zwei Karten für das Schulkonzert."
+      "Euer erstes Telegramm hat der Mann bei der Post aus eigener Tasche bezahlt. Ihr hattet eine Handvoll Kleingeld auf den Schalter gekippt und ihm fünf Wörter ohne Vokale hingeschoben. Er schob die Brille hoch. »Kinder, wir rechnen doch nicht nach Buchstaben ab.« Deine Schwester sprach auf dem Heimweg kein Wort mit dir. Es war deine Idee gewesen.",
+      "Am nächsten Morgen lag eine Karte unter deinem Kissen. HSP BZDN. Darunter hatte sie ein Kästchen für den Wert der vier eingesparten Vokale gezeichnet. Du ergänztest mit Bleistift die türkischen Wörter HESAP BİZDEN. Geht auf uns. Sie zog die Buchstaben rot nach.",
+      "Seither kommt aus jeder Stadt eine Karte. Du ergänzt die Buchstaben und hängst die Karte ans Küchenfenster. Für die Zeitung schaffst du zwei Kreuzworträtsel pro Woche. An einer einzigen Zeile auf einer Karte sitzt du manchmal Monate.",
+      "In dreißig Jahren hat das erfundene Guthaben für ein Fahrrad, einen Wintermantel und fast eine ganze Fahrkarte gereicht. Heute früh ist das Kästchen zum ersten Mal leer. In der Ecke siehst du den Abdruck einer Schaffnerzange.",
+      "Vorn deine Straße. Hinten ein G und ein L. Mit E wird daraus gel, »komm«. Mit Ü heißt es gül, »lächle«. Beim letzten Schulkonzert hast du die beiden verwechselt. Sie winkte dich aus der Kulisse zu sich und du standest ganz allein auf der Bühne und lächeltest.",
+      "Du drehst die Karte um. Das Foto hat sie von den Stufen der Musikschule aus gemacht. Unten neben ihrer abgeschabten braunen Schuhspitze liegt eine Messingmarke der Gepäckaufbewahrung. Durch den dicken Boden eines Wasserglases entzifferst du die Nummer. Einundvierzig.",
+      "Am Bahnhof zeigt dir der Mann hinter der Scheibe Koffer Nummer einundvierzig. Unter dem Griff stecken zwei Konzertkarten. »Eine soll ich dir geben, falls sie es vor Kassenschluss nicht zurückschafft. Für den Satz hat sie dreimal Anlauf genommen.«",
+      "Auf dem Zettel stehen zwei Sitznummern. Eine hat sie durchgestrichen und deine Hausnummer darübergeschrieben. Als du ihr vor Jahren den Schlüssel gegeben hast, hast du ihr gezeigt, welche Küchenschublade klemmt. Ihr Rotstift liegt noch darin.",
+      "Du erinnerst dich an den gemeinsamen Weg zur Schule an jenem Abend. Die Bühnentür war schwer. Für den Notenständer brauchte sie beide Hände. Ohne dich kam sie damit nicht durch. Ausgerechnet an dem Abend hattest du vergessen, ihr die Tür aufzuhalten."
     ],
-    "mechanic": "Lesen Sie die Karte in beide Richtungen.",
+    "mechanic": "Zwei Buchstaben, zwei Einladungen. Welche nimmst du an?",
     "tasks": [
-      "Erinnern Sie sich an das letzte Konzert, das Sie gemeinsam besucht haben."
+      "Zähl die eingesparten Vokale auf der ersten Karte.",
+      "Entziffere die Marke und hol deine Eintrittskarte ab.",
+      "Vergleiche das alte Zeichen aus der Kulisse mit der Hausnummer."
     ],
-    "dialogue": "Wo wirst du auf sie warten?",
+    "dialogue": "Wo wartest du auf sie?",
     "choices": [
       {
-        "action": "Nehmen Sie den freien Platz ein",
-        "ending": "Deine Schwester kommt während des zweiten Liedes. Sie hat die Worte Ihrer Kindheitssprache vergessen. Sie singen die Vokale, während sie die Konsonanten ausspricht. Beim letzten Refrain lachen Sie beide."
+        "action": "Die Bühnentür aufhalten",
+        "ending": "Das erste Stück beginnt. Dir tut der Arm von der Türfeder weh. Ein Bühnenarbeiter bietet dir einen Keil an. Beim zweiten Stück kommen zwei braune Schuhe die Treppe hoch, dahinter ein riesiger Notenständer. »Fass doch mal am anderen Ende an.« Ihr stellt ihn ab und schlüpft auf zwei freie Plätze ganz hinten. Diesmal schaust du in ihr Gesicht, um zu verstehen, was sie meint. Sie lächelt."
       },
       {
-        "action": "Kehre in die Küche zurück",
-        "ending": "Sie sitzt mit einem Rotstift unter den Postkarten. Sie verbringen die Nacht damit, die Übersetzungen des anderen zu korrigieren. Das Wort auf der letzten Karte war der Name der Straße, in der deine Mutter geboren wurde."
+        "action": "Zurück in die Küche gehen",
+        "ending": "Die Schublade steht halb offen. Unter dem Tisch angelt deine Schwester mit einem Lineal nach einer eingeklemmten Karte. »Ein Wort schreibst du seit dreißig Jahren falsch.« Ihr nehmt die ältesten Karten ab. Das letzte Foto hat sie so weit vergrößert, dass ein halbes Straßenschild zu lesen ist. Die Straße, in der eure Mutter geboren wurde, hieß Gül. Niemand greift zum Stift. Bis zum Morgengrauen versucht ihr, euch zu erinnern, wer dort mit ihr wohnte."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Stellen Sie das fehlende Wort in der Postkarte wieder her",
-      "action": "Was kann einen Vokal liefern, der in der Schrift weggelassen wird?",
+      "goal": "Finde den Vokal aus der Erinnerung deiner Schwester",
+      "action": "Woher weißt du, welchen Vokal sie beim Schulkonzert ausgehalten hat?",
       "investigation": {
-        "clue": "Die Karten werden in der Reihenfolge, in der sie angekommen sind, am Küchenfenster angeordnet. An windigen Tagen klopfen ihre Ecken im Rhythmus eines Liedes, das ihr beide aus der Schule kannt, gegen das Glas.",
+        "clue": "Im Wind schlagen die Kartenecken dreimal gegen die Scheibe. Als der Mann am Schalter denselben Rhythmus klopfte, fiel dir sein Schulabzeichen auf.",
         "options": [
-          "Die Farbe der Briefmarke",
-          "Der Klang des Wortes im Lied"
+          "An der Farbe der Briefmarke",
+          "Aus dem Schullied, das der Mann noch kennt"
         ],
         "answer": 1
       },
-      "discovery": "Der Bahnhofswärter singt die erste Zeile sehr langsam. Der fehlende Vokal dauert drei Schläge. Deine Schwester hielt es immer so lange, bis dir vor Lachen die Puste ausging.",
+      "discovery": "Er sang früher in der hinteren Reihe. Das E der ersten Zeile hält er drei Schläge lang und lacht. »Deine Schwester hat immer noch einen Atemzug drangehängt. Bis du den Kopf zur Tür hereingesteckt hast.«",
       "consequences": [
-        "Beim zweiten Lied halten Sie ihr den Ton vor. Sie kommt den Gang entlang und singt die Harmonie, die Sie vergessen haben.",
-        "Sie gibt dir den Rotstift. Geben Sie ausnahmsweise einmal eine Musiknote in das leere Feld ein und lassen Sie die Schreibweise in Ruhe."
+        "Als das Publikum einstimmt, hältst du das E einen Atemzug länger. Ihre Hand auf deiner Schulter gibt dir pünktlich den Einsatz, den du damals verpasst hast.",
+        "Du schreibst mit Rotstift gel auf die Rückseite. Sie dreht die Karte um und ergänzt die fehlende Hälfte des Straßenschilds. Diesmal hängt ihr die Karte an eine Schnur, damit beide Seiten zu sehen sind."
       ]
     }
   },

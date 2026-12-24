@@ -6599,52 +6599,58 @@
   },
   {
     "id": "cloud-forest",
-    "title": "Une forêt au dessus des nuages",
+    "title": "La forêt au-dessus des nuages",
     "category": "exploration",
     "genres": [],
     "genre": "Exploration",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Une échelle de corde disparaît dans un auvent au-dessus du dernier virage d'une route de montagne.",
-    "cast": "Arpenteur d'arbres",
+    "summary": "Au dernier virage de la route de montagne, une échelle de corde se perd dans la brume entre les cimes.",
+    "cast": "Tu dois relever la position des arbres avant l’élargissement de la route.",
     "scenes": [
-      "L'équipe routière considère l'échelle comme une relique de l'ancienne plantation de café. A mi-hauteur, vous trouvez un nouvel échelon sculpté dans du bois clair. Une empreinte humide marque encore son centre.",
-      "L'échelon suivant est recouvert de végétation verte, à l'exception de deux zones propres de la largeur des chaussures d'un enfant. Une petite cuillère en bois est suspendue à un clou. Les gouttes s'accumulent sous chaque feuille au-dessus de la tête et y tombent longtemps après la fin de la pluie.",
-      "Au-dessus de la brume, une plate-forme en bois contient un pluviomètre et une rangée de plateaux à graines. Chaque plateau porte le nom d'une vallée qui a perdu ses arbres. Un mince câble court vers la crête suivante.",
-      "Sous chaque plateau, un trait de crayon marque la profondeur des racines. Les dates à côté des lignes sont espacées d’une semaine. Un bac rempli de plants prêts à être plantés a été poussé jusqu'à un interstice de la balustrade où commence le câble.",
-      "Vous voyez un panier se déplacer le long du câble. Une femme sur le quai d’en face fait signe avec un foulard jaune. Ci-dessous, l'équipe commence à marquer les arbres à abattre."
+      "Le chef de chantier a tracé deux rangées de croix rouges dans un coin de ton plan. « L’arrière du car frotte contre la roche dans le virage. On gagne un mètre si on enlève ces six troncs. » Tu lui demandes les numéros des arbres. Il secoue le pot de peinture à sa ceinture. Le pinceau est encore propre. Tu as jusqu’à la pause de midi.",
+      "Pour les ouvriers, l’échelle de corde date de l’ancienne plantation de café. À mi-hauteur, tu découvres un barreau de bois clair fraîchement taillé. Au centre, une empreinte de chaussure encore humide.",
+      "Le barreau suivant est vert et glissant, sauf à deux endroits de la largeur d’un soulier d’enfant. Une louche en bois pend à un clou. La pluie a cessé depuis longtemps mais des gouttes tombent encore du dessous des feuilles dans la louche.",
+      "Au-dessus de la brume, un pluviomètre et des rangées de bacs à semis occupent une plateforme en bois. Chaque bac porte le nom d’une vallée déboisée. Un fin câble rejoint la crête voisine.",
+      "L’ouverture du pluviomètre est sèche. À côté, un filet à mailles fines est tendu entre deux branches. Une gouttière recueille l’eau qui en tombe et la verse dans une bouteille. Trois traits sur le verre, une heure à côté de chacun. Tu reçois une goutte sur le dos de la main. De la peinture rouge s’y dilue. Ils ont déjà marqué le premier arbre auquel tu as pris appui.",
+      "Sur les parois transparentes des bacs, des traits de crayon suivent la progression des racines de semaine en semaine. Les plus longues se recourbent déjà au fond. Ce bac est calé dans une ouverture de la rambarde, au départ du câble.",
+      "Sur l’autre crête, une femme au foulard jaune te fait signe. Un panier glisse jusqu’à toi. À l’intérieur, trois bouteilles vides et une feuille quadrillée arrachée à un cahier d’écolier. Dans un coin tu reconnais ton virage. Il manque trois arbres sur six.",
+      "De retour au premier arbre, tu comprends. Deux mètres plus haut sur la pente, trois troncs qui semblaient bien distincts depuis la route partent en coude du même arbre couché. Deux pieds de la plateforme reposent dessus. Le chef de chantier t’appelle à la radio. « Je mets les croix sur lesquels ? »",
+      "Avant la sirène de midi, tu peux suivre le sentier sous le câble pour retrouver le dernier arbre manquant ou remplir les trois bouteilles à la gouttière pour mesurer le débit. Le chef de chantier prendra le car de midi avec toi pour passer le virage."
     ],
-    "mechanic": "Esquissez les liens entre les plateformes.",
+    "mechanic": "Relie les troncs marqués aux appuis de la plateforme sur le plan.",
     "tasks": [
-      "Identifiez quels arbres soutiennent la pépinière."
+      "Compare le nombre de troncs visibles de la route au nombre de souches.",
+      "Cherche d’où vient l’eau de la gouttière.",
+      "Retrouve l’arbre manquant ou mesure l’eau avant le passage du car."
     ],
-    "dialogue": "Quelles preuves apporterez-vous à l’équipage ?",
+    "dialogue": "Que rapporteras-tu au chef de chantier ?",
     "choices": [
       {
-        "action": "Tracez le câble",
-        "ending": "Vous suivez les quais jusqu'à une école cachée derrière la crête. Ses élèves ont planté des milliers de plants le long de la route. Leur professeur se joint à l'enquête et l'équipage descend le virage."
+        "action": "Le croquis de l’école complété",
+        "ending": "Le sentier débouche dans une cour d’école. Sur la vitre de la classe, l’institutrice a dessiné les endroits où les enfants ont repiqué des milliers de jeunes arbres. Elle ouvre la fenêtre. Voilà ton arbre. Ses racines retiennent un vieux mur de pierre sur la route du bas. Dans le car, tu appliques le croquis sur le pare-brise pour montrer au chauffeur où finit le mur. Dès le lendemain les ouvriers élargissent le virage à cet endroit. Du fond du car, les enfants regardent le chef de chantier gratter la peinture."
       },
       {
-        "action": "Mesurer l'eau",
-        "ending": "La jauge collecte plus d’eau du brouillard que le village n’en reçoit sous la pluie. Vous montrez les chiffres au contremaître. Les arbres les plus hauts restent debout et les plates-formes deviennent une station météo permanente."
+        "action": "Les relevés des trois bouteilles",
+        "ending": "Le filet à brouillard remplit les trois bouteilles sans que le pluviomètre reçoive une goutte. Le chef de chantier tient la dernière. Il se penche sous la plateforme et suit un tuyau jusqu’au jardin de l’école en contrebas. « Qui ferme le robinet ? » La récréation sonne et l’eau s’arrête. L’équipe épargne les plus grands arbres et étudie un tracé plus près de la roche. L’été suivant, deux tableaux sont accrochés à la porte de l’abri météo, un pour la pluie et un pour le brouillard."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Tracez le parcours du tissu jaune",
-      "action": "Quel objet peut voyager entre les plates-formes sans que personne n’en descende ?",
+      "goal": "Déchiffre le signal du foulard jaune",
+      "action": "Comment renvoyer les bouteilles vides et le relevé sans descendre ?",
       "investigation": {
-        "clue": "Au fur et à mesure que vous montez, la route disparaît derrière des feuilles superposées. Le bruit d'une petite roue courant sur un fil tendu passe deux fois au-dessus de votre tête avant que vous aperceviez la première plate-forme.",
+        "clue": "Le foulard passe de la main de la femme au crochet d’une petite poulie. Dès qu’elle tourne, la femme lève les deux mains.",
         "options": [
-          "L'arbre enraciné au bord de la route",
-          "Le panier sur le câble"
+          "Attache-les au bas de l’échelle",
+          "Glisse-les dans le panier suspendu au câble"
         ],
         "answer": 1
       },
-      "discovery": "Un morceau de tissu jaune plié revient dans le panier. À l’intérieur se trouve une page de mesures écrites par trois enfants qui lisent à tour de rôle la jauge de brouillard.",
+      "discovery": "Le panier revient avec un cahier enveloppé dans le foulard jaune. Trois enfants se relaient pour mesurer l’eau. Les jours où le foulard est noué, ils dessinent une petite clé plate à côté de l’heure à la place du chiffre.",
       "consequences": [
-        "A l'école, les enfants accrochent votre dessin à côté de leurs personnages. Un enfant ajoute les arbres qu’on ne pouvait pas voir depuis la route.",
-        "Le plus jeune observateur trouve un jour manquant dans vos chiffres. Son tissu jaune était attaché à la jauge ce matin-là pendant que la classe la réparait."
+        "Ton plan est accroché à côté du cahier. Une élève ajoute les jeunes arbres invisibles de la route. À côté de chaque clé, elle précise quel raccord elle a réparé ce jour-là.",
+        "La plus jeune observatrice barre un zéro sur ton relevé. « Ce jour-là, on avait démonté la gouttière. » Elle noue le foulard jaune. Dès le lendemain matin tu ajoutes une colonne pour les jours sans mesure."
       ]
     }
   },
@@ -6656,46 +6662,52 @@
     "genre": "Stratégie",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Deux imprimeurs de journaux rivaux ont besoin de votre dernier baril d'encre bleue le soir des élections.",
-    "cast": "Propriétaire d'une imprimerie",
+    "summary": "Le soir du scrutin, deux journaux se disputent ton dernier pot d’encre bleue. Une troisième commande ne figure pas dans ton registre.",
+    "cast": "Tu diriges l’imprimerie. Ton apprentie Lale et le cartographe font face à deux chefs d’édition de nuit.",
     "scenes": [
-      "Un journal a payé d'avance. L'autre possède la seule presse suffisamment grande pour imprimer la carte du quartier. Vos apprentis ont promis une feuille de résultats gratuite à chaque bureau de vote.",
-      "Les vitrines de l'imprimerie sont ouvertes afin que les coureurs puissent remettre leurs figurines sans se frayer un chemin à travers la foule à la porte d'entrée. Chaque quartier possède un crochet au mur. Avant minuit, le crochet du plus grand district est muni de deux bordereaux, chacun signé par un fonctionnaire différent.",
-      "Les premiers résultats montrent une égalité dans le plus grand district. Un recomptage retardera la carte finale de deux heures. Le dernier train part avant cette date. Un coursier demande si la première édition est prête.",
-      "Le coursier déplie l'horaire ferroviaire sur une pile d'épreuves humides. Une ligne de caractères frais est transférée sur le papier à côté du dernier départ. L'encre est à peine sèche qu'un coureur à la fenêtre demande suffisamment d'exemplaires à rapporter à la salle de comptage.",
-      "L'encre rouge et noire reste abondante. Le cartographe peut remplacer la couleur par des hachures, mais la préparation des nouvelles planches éloigne tout le personnel de l'édition payante."
+      "À onze heures, Lale racle l’encre du rouleau avec une spatule et la remet dans le pot. Elle a les doigts tout bleus. « De quoi tirer deux cents manchettes. Si on encre la carte, on n’en fera même pas cent. » Les deux hommes sur le seuil l’ont entendue.",
+      "Un journal a payé d’avance pour son titre en bleu. L’autre possède la seule presse assez large pour faire tenir toutes les circonscriptions sur une feuille. Tes apprentis ont promis un exemplaire gratuit des résultats à chaque bureau de vote. De cette dernière commande, aucune trace dans ton registre.",
+      "Les fenêtres sont ouvertes pour que les messagers puissent passer les chiffres sans fendre la foule devant la porte. Au mur, un crochet par circonscription. Avant minuit, deux bulletins pendent déjà au crochet de la plus grande. Ils portent deux signatures différentes.",
+      "Sur le premier, 806 voix de chaque côté. Sur l’autre, 860 partout. Deux égalités, mais l’écart remplirait une urne. Tu déchiffres les petits caractères sous les signatures. « École » sur le premier, « École et annexe » sur le second. L’enveloppe au cachet de l’annexe est encore en route.",
+      "Le nouveau décompte prendra deux heures. Le dernier train part à minuit vingt. Le coursier étale les horaires sur les épreuves encore humides. Quand il soulève le papier, RÉSULTATS DÉFINITIFS apparaît à l’envers à côté du départ. Lale retire le second mot de la composition avec une pince.",
+      "Les deux hommes protestent en même temps. L’un veut ses annonces payées dans le train. L’autre repartira avec la clé de la presse si tu tires la carte dans la couleur de son rival. Le cartographe hachure une circonscription en biais et couvre la suivante de points noirs. « À la bougie, vous voyez la différence ? »",
+      "Lale plie l’épreuve et l’emporte sous la lampe du fond. Les points disparaissent. Tu essaies deux sens de hachures opposés. Cette fois, elle pose la main sur la bonne circonscription. Il faudra toute l’équipe jusqu’à l’aube pour préparer les nouvelles plaques.",
+      "Le télégraphiste peut prévenir chaque gare de la ligne. Il se souvient du dernier scrutin. « Quelqu’un avait mis un zéro dans votre case vide. Il nous a fallu jusqu’à midi pour faire passer le rectificatif. » Lale tend la main vers l’encre rouge.",
+      "Sur la première marche, le coursier attend, sacoche ouverte. Il reste deux cents feuilles sur la table. Si tu y imprimes les chiffres maintenant, tu n’auras plus de papier pour la carte au matin."
     ],
-    "mechanic": "Lister les obligations attachées à chaque plaque.",
+    "mechanic": "Réserve les deux cents feuilles à un seul tirage. Sépare les chiffres contestés des résultats confirmés.",
     "tasks": [
-      "Choisissez quelles informations peuvent voyager en toute sécurité avant le recomptage."
+      "Compare les bâtiments pris en compte dans les deux relevés.",
+      "Teste les signes de la carte sous la lampe du fond.",
+      "Décide qui paiera les salaires et les exemplaires gratuits."
     ],
-    "dialogue": "Que faut-il laisser dans le train ?",
+    "dialogue": "Quel travail lances-tu avant le départ du train ?",
     "choices": [
       {
-        "action": "Envoyer un tableau provisoire",
-        "ending": "Le papier prépayé obtient son en-tête bleu. Le train transporte les totaux des districts avec un espace vide pour le recomptage. Au lever du soleil, les apprentis tamponnent le numéro définitif sur les exemplaires en attente dans les gares."
+        "action": "Expédier les résultats provisoires par le train",
+        "ending": "Le titre sort en bleu, la ligne de la circonscription en rouge. « Décompte en cours. Laisser cette ligne vide. » Les annonces paient les apprentis. Le train dépose une liasse à chaque gare. À l’aube, l’annexe apporte cinquante-quatre voix de chaque côté. Avant d’envoyer le télégramme, Lale essuie la vitre de la main. En face, la première feuille est à la fenêtre. Personne n’a touché à la ligne rouge."
       },
       {
-        "action": "Imprimer une carte neutre",
-        "ending": "L'équipe travaille toute la nuit sur une carte rayée que les deux journaux peuvent utiliser. Le train repart vide. Vous remboursez l'avance, mais la carte devient la plaque étalon pour la prochaine élection."
+        "action": "Imprimer une carte commune aux deux journaux",
+        "ending": "Le coursier repart les mains vides. Tu rembourses l’avance. L’autre rédacteur pose la clé sur la table. Après vérification, vous croisez les hachures dans la circonscription où chacun a obtenu 860 voix. Les journaux se partagent la facture. Tes apprentis livrent les cartes à vélo. Il est midi lorsqu’ils atteignent les derniers villages. Au scrutin suivant, les deux journaux réclament la même plaque. Cette fois, Lale inscrit la distribution gratuite à la première ligne du contrat."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Garder une correction ouverte pour le recomptage",
-      "action": "Quelle partie de la feuille de résultats doit rester vierge lorsqu'un district est à égalité ?",
+      "goal": "Prévois la correction",
+      "action": "Pour quelle case faut-il réserver un petit bloc amovible ?",
       "investigation": {
-        "clue": "Sur la table d'épreuves, un pouce couvre la circonscription litigieuse. Avec ce carré caché, les deux éditeurs peuvent se mettre d’accord sur chaque chiffre qu’ils voient.",
+        "clue": "Lale pose le pouce sur la ligne litigieuse. Les deux hommes s’accordent sur tous les chiffres encore visibles.",
         "options": [
-          "La date de l'élection",
-          "Le total contesté du district"
+          "La date du scrutin",
+          "Le résultat de la circonscription où l’on recompte les voix"
         ],
         "answer": 1
       },
-      "discovery": "L'apprenti découpe une petite fenêtre dans la plaque d'impression. Un bloc de remplacement peut remplir cet espace ultérieurement sans modifier le reste de la feuille.",
+      "discovery": "Lale insère un petit cadre dans la composition. Deux encoches empêchent de monter le bloc à l’envers. Demain matin, aucun risque de retrouver les chiffres la tête en bas.",
       "consequences": [
-        "A l'aube, un seul bloc assure la correction à la gare. L'apprenti conserve l'épreuve vierge à côté du résultat signé.",
-        "Le cartographe utilise la fenêtre pour une légende expliquant les rayures. Le même petit bloc s’adaptera à la carte de l’année prochaine."
+        "Tu as fait passer un second bloc à l’imprimeur de la gare. Au télégramme, il compose deux fois 860 et livre les feuilles à temps. Lale épingle l’épreuve à la case vide au relevé signé.",
+        "Dans le cadre, le cartographe imprime un échantillon pour indiquer que les hachures croisées signalent une égalité. Au scrutin suivant, le bloc passe dans le coin d’une autre circonscription."
       ]
     }
   },
@@ -6707,46 +6719,52 @@
     "genre": "Fiction",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Votre sœur envoie des cartes postales de chaque ville qu'elle visite, en omettant toujours les voyelles.",
-    "cast": "Éditeur de mots croisés",
+    "summary": "Ta sœur t’envoie une carte de chaque ville qu’elle visite. Jamais une voyelle. Ce matin, sur la photo, c’est ta rue.",
+    "cast": "Tu composes les mots croisés du journal. Depuis trente ans, ta sœur te laisse le soin d’ajouter les voyelles sur ses cartes.",
     "scenes": [
-      "Lorsque vous étiez enfants, vous avez inventé un système d'orthographe privé pour économiser de l'argent sur les télégrammes. Votre sœur l'a gardé longtemps après la disparition des télégrammes. Chaque mois, vous remplissez les lettres manquantes et épinglez une autre carte postale au-dessus de la table de la cuisine.",
-      "Au dos de chaque carte, elle dessine une petite case pour le prix des mots qu'elle a sauvegardés. En trente ans, les économies imaginaires ont permis de payer un vélo, un manteau d'hiver et la majeure partie d'un billet de train. La dernière case a un solde nul.",
-      "Une carte arrive avec une photo de votre propre rue. Au dos se trouve un mot qui pourrait signifier « maison » ou « honte » dans la langue de votre enfance. Le cachet de la poste est la date d’hier.",
-      "Le photographe devait se tenir sur les marches de l'ancienne école de musique. Dans le coin inférieur de l'image, un jeton de bagage en laiton repose sur la pierre à côté d'une chaussure marron éraflée. Le numéro sur le jeton est tout juste lisible au fond d’un verre.",
-      "Vous trouvez sa valise au vestiaire de la gare. Le préposé se souvient d’une femme répétant une phrase à voix haute. Elle a laissé deux billets pour le concert de l'école sous la poignée."
+      "Votre premier télégramme, c’est le monsieur de la poste qui l’a payé de sa poche. Vous aviez vidé une poignée de pièces sur le comptoir et présenté cinq mots privés de voyelles. Il a remonté ses lunettes. « On ne fait pas payer à la lettre, les enfants. » Au retour, ta sœur ne t’a pas adressé la parole. L’idée venait de toi.",
+      "Le lendemain, sous ton oreiller, une carte. HSP BZDN. En dessous, une petite case pour le prix des quatre voyelles économisées. Au crayon, tu as reconstitué les deux mots turcs HESAP BİZDEN. C’est nous qui payons. Elle a repassé les lettres en rouge.",
+      "Depuis, elle t’envoie une carte de chaque ville. Tu complètes les mots et tu l’épingles près de la fenêtre de la cuisine. Tu composes deux grilles par semaine pour le journal, mais parfois une ligne sur une carte te résiste des mois.",
+      "En trente ans, ces économies imaginaires ont payé un vélo, un manteau d’hiver et presque tout un billet de train. Ce matin, pour la première fois, la case est vide. Le coin porte la marque d’une pince de contrôleur.",
+      "Au recto, ta rue. Au verso, un G et un L. Glisse un E entre les deux, gel veut dire « viens ». Avec un Ü, gül veut dire « souris ». Au dernier concert de l’école, tu as confondu les deux. Des coulisses elle te faisait signe de venir et toi, au milieu de la scène déserte, tu souriais.",
+      "Tu retournes la carte. Elle a pris la photo du perron de l’école de musique. En bas, près du bout éraflé de sa chaussure marron, il y a un jeton de consigne en laiton. À travers le fond épais d’un verre à eau, tu déchiffres le numéro. Quarante et un.",
+      "À la gare, le préposé te montre la valise quarante et un derrière la vitre. Deux billets de concert sont glissés sous la poignée. « Elle m’a dit de t’en donner un si elle ne revenait pas avant la fermeture de la billetterie. Elle s’y est reprise à trois fois pour me sortir cette phrase. »",
+      "Sur le papier figurent deux numéros de place. Elle en a rayé un pour inscrire ton numéro de maison. Le jour où tu lui as donné la clé, il y a des années, tu lui as montré quel tiroir coinçait dans la cuisine. Son crayon rouge est encore dedans.",
+      "Tu revois le chemin que vous avez fait jusqu’à l’école ce soir-là. La porte des coulisses était lourde. Elle avait besoin des deux mains pour porter son pupitre. Impossible de passer si tu ne lui tenais pas la porte. Ce soir-là, tu avais oublié."
     ],
-    "mechanic": "Lisez la carte dans les deux sens.",
+    "mechanic": "Deux lettres, deux invitations. Choisis celle que tu acceptes.",
     "tasks": [
-      "Souvenez-vous du dernier concert auquel vous avez assisté ensemble."
+      "Compte les voyelles économisées sur la première carte.",
+      "Déchiffre le numéro du jeton et récupère ton billet.",
+      "Rapproche le geste en coulisses du numéro de ta maison."
     ],
-    "dialogue": "Où l'attendras-tu ?",
+    "dialogue": "Où l’attendras-tu ?",
     "choices": [
       {
-        "action": "Prenez le siège vide",
-        "ending": "Votre sœur arrive pendant la deuxième chanson. Elle a oublié les mots de la langue de votre enfance. Vous chantez les voyelles pendant qu'elle prononce les consonnes. Au dernier refrain, vous riez tous les deux."
+        "action": "Tenir la porte des coulisses",
+        "ending": "Le premier morceau commence. À force de résister au ressort, tu as mal au bras. Un machiniste te propose une cale. Au deuxième morceau, deux chaussures marron montent l’escalier, suivies d’un énorme pupitre. « Tu me prends l’autre bout ? » Vous le posez et vous glissez au dernier rang sur deux places libres. Cette fois, tu regardes son visage pour savoir ce qu’elle veut dire. Elle sourit."
       },
       {
-        "action": "Retour à la cuisine",
-        "ending": "Elle est assise sous les cartes postales avec un crayon rouge. Vous passez la nuit à corriger les traductions de chacun. Le mot sur la dernière carte était le nom de la rue où est née votre mère."
+        "action": "Rentrer à la cuisine",
+        "ending": "Le tiroir est à moitié ouvert. Sous la table ta sœur essaie de dégager une carte coincée avec une règle. « Il y a un mot que tu écris mal depuis trente ans. » Vous décrochez les cartes les plus anciennes. Elle a agrandi la dernière photo juste assez pour qu’on distingue la moitié d’une plaque de rue. La rue où votre mère est née s’appelait Gül. Aucun de vous ne prend le crayon. Jusqu’à l’aube, vous cherchez à vous rappeler qui vivait là avec elle."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Récupérez le mot manquant dans la carte postale",
-      "action": "Qu'est-ce qui peut fournir une voyelle que l'écriture laisse de côté ?",
+      "goal": "Retrouve la voyelle dont ta sœur se souvient",
+      "action": "Comment savoir quelle voyelle elle tenait au concert ?",
       "investigation": {
-        "clue": "Les cartes sont disposées près de la fenêtre de la cuisine dans l’ordre de leur arrivée. Les jours de vent, leurs coins frappent le verre au rythme d'une chanson que vous connaissiez tous les deux à l'école.",
+        "clue": "Dans le vent, les coins des cartes frappent trois coups à la vitre. C’est en voyant le préposé battre ce rythme sur le comptoir que tu as remarqué son insigne de l’école.",
         "options": [
-          "La couleur du timbre-poste",
-          "Le son du mot dans la chanson"
+          "À la couleur du timbre",
+          "En écoutant le chant de l’école que le préposé connaît encore"
         ],
         "answer": 1
       },
-      "discovery": "Le chef de gare chante le premier vers très lentement. La voyelle manquante dure trois temps. Ta sœur le tenait jusqu'à ce que tu sois à bout de souffle en riant.",
+      "discovery": "Il chantait au dernier rang. Il tient le E du premier vers pendant trois temps et se met à rire. « Ta sœur le tenait toujours un souffle de plus. Jusqu’à ce que tu passes la tête par la porte. »",
       "consequences": [
-        "Pendant la deuxième chanson, vous tenez la note pour elle. Elle descend l'allée en chantant l'harmonie que vous aviez oubliée.",
-        "Elle vous tend le crayon rouge. Pour une fois, vous mettez une note de musique dans l’espace vide et laissez l’orthographe tranquille."
+        "Quand le public reprend en chœur, tu tiens le E un souffle de plus. De la main sur ton épaule, elle te donne juste à temps le départ que tu avais manqué autrefois.",
+        "Tu écris gel en rouge au verso. Elle retourne la carte et complète la plaque de rue. Cette fois, vous suspendez la carte à un fil pour pouvoir en voir les deux faces."
       ]
     }
   },

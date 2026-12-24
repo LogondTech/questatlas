@@ -83,12 +83,15 @@ Her senaryoda en az beş sahne, ana görevler, bir yan görev ve iki sonuç vard
 
 ### Uzun senaryoların dil incelemesi
 
-Aşağıdaki öykülerde Türkçe, İngilizce, Almanca, Fransızca, İtalyanca, İspanyolca ve Arapça metinler sahne sahne karşılaştırıldı. Her öykünün üç ana görevi, yan görevin sonucu ve iki finali birlikte ele alındı. Kalan 140 öykünün uzun sürümleri ve dil incelemeleri henüz tamamlanmadı. Bağımsız ana dil editörü onayı alınmadı.
+Aşağıdaki öykülerde Türkçe, İngilizce, Almanca, Fransızca, İtalyanca, İspanyolca ve Arapça metinler sahne sahne karşılaştırıldı. Her öykünün üç ana görevi, yan görevin sonucu ve iki finali birlikte ele alındı. Kalan 137 öykünün uzun sürümleri ve dil incelemeleri henüz tamamlanmadı. Bağımsız ana dil editörü onayı alınmadı.
 
 | Öykü | İncelemede izlenen ayrıntı |
 | --- | --- |
 | [Kayalıkların şarkısı](https://questatlas.pages.dev/tr/stories/singing-chalk/) | Gelgit ile tren saatleri, iki mikrofon ve kaşıkla iletilen işaret |
 | [İki yaka](https://questatlas.pages.dev/tr/stories/harvest-banks/) | Üç sabah için iş bölümü, yirmi dört çuval tohumluk ve otuz sepet armudun iki plandaki dağılımı |
+| [Bulutların üstündeki orman](https://questatlas.pages.dev/tr/stories/cloud-forest/) | Ortak kökten çıkan gövdeler, sis ağı, ölçüm yapılmayan gün ile sıfır değerinin farkı |
+| [Üçüncü renk](https://questatlas.pages.dev/tr/stories/third-colour/) | İki binanın oyları, dizgiden çıkarılan sözcük ve ikili tarama işaretleri |
+| [Kayıp ünlüler](https://questatlas.pages.dev/tr/stories/lost-vowels/) | Türkçedeki “gel” ve “gül” ayrımı, bavul ve konser biletleri |
 | [Pazar tabakları](https://questatlas.pages.dev/tr/stories/sunday-plates/) | On ikinci dersin saati, tabağın arkasındaki çizgiler ve kaşığın sırda bıraktığı iz |
 | [Yüzen bahçe](https://questatlas.pages.dev/tr/stories/orchard-sea/) | Akıntı, çıkrık ve elmanın yerel adındaki ilk harf |
 | [Ekmeğin yolu](https://questatlas.pages.dev/tr/stories/bread-route/) | İki teslim planında elli dakikalık yol ve her yükleme ile boşaltma için beşer dakika |

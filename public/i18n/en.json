@@ -6606,45 +6606,51 @@
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
     "summary": "A rope ladder disappears into a canopy high above the last bend of a mountain road.",
-    "cast": "Tree surveyor",
+    "cast": "You’re mapping the trees before the road is widened.",
     "scenes": [
+      "The foreman has put two rows of red crosses in the corner of your drawing. “Back of the bus scrapes the rock on that bend. Take those six trunks out and we gain a metre.” You ask for the tree numbers. He shakes the paint tin at his belt. No brush has touched the paint yet. You have until lunch.",
       "The road crew calls the ladder a relic of the old coffee estate. Halfway up you find a new rung carved from pale wood. A wet footprint still marks its centre.",
       "The next rung is slick with green growth except for two clean patches the width of a child's shoes. A small wooden scoop hangs from a nail. Drops collect on the underside of each leaf overhead and fall into it long after the rain has stopped.",
       "Above the mist a wooden platform holds a rain gauge and a row of seed trays. Each tray bears the name of a valley that has lost its trees. A thin cable runs towards the next ridge.",
-      "On the underside of each tray a pencil line marks the depth of the roots. The dates beside the lines are a week apart. A tray filled with seedlings ready for planting has been pushed right up to a gap in the railing where the cable begins.",
-      "You see a basket moving along the cable. A woman on the opposite platform signals with a yellow scarf. Below, the crew starts marking trees for removal."
+      "The mouth of the rain gauge is dry. Beside it a fine mesh stretches between two branches. Water drips off a gutter below it into a bottle. Three scratches on the glass, a time beside each. You catch a drop on the back of your hand. Red paint spreads through it. They’ve already marked the first tree you leaned on below.",
+      "Pencil lines on the clear sides of the trays follow the roots down, a week between dates. The longest roots have begun to curl along the bottom. That tray is wedged in a gap in the railing where the cable begins.",
+      "Across the ridge a woman in a yellow scarf waves. A basket slides to a stop at your feet. Inside are three empty bottles and a sheet of squared paper torn from a school exercise book. In the corner is your bend. Three of the six trees are missing.",
+      "You see why when you return to the first tree. Two metres up the slope, three trunks that looked quite separate from the road bend out of a single fallen log. Two legs of the platform rest on it. The foreman calls over the radio. “Which ones do I cross off?”",
+      "Before the lunch whistle you can follow the path under the basket and find the last missing tree, or fill the bottles one by one at the gutter to measure the catch. The foreman will ride the noon bus round the bend with you."
     ],
-    "mechanic": "Sketch the links between platforms.",
+    "mechanic": "Match the marked trunks to the supports on your drawing.",
     "tasks": [
-      "Identify which trees support the nursery."
+      "Compare the number of trunks by the road with the number of root systems.",
+      "Find out where the water in the gutter comes from.",
+      "Look for the missing tree or measure the water before the bus comes."
     ],
-    "dialogue": "What evidence will you bring to the crew?",
+    "dialogue": "What will you take to the foreman?",
     "choices": [
       {
-        "action": "Trace the cable",
-        "ending": "You follow the platforms to a school hidden behind the ridge. Its pupils have planted thousands of seedlings along the road. Their teacher joins the survey and the crew moves the bend downhill."
+        "action": "The completed school map",
+        "ending": "The path under the basket leads to a schoolyard. The teacher has drawn on the classroom window the sites where the children planted thousands of seedlings. She opens it and there’s your missing tree. Its roots hold up an old stone wall on the lower road. On the noon bus you hold the map to the windscreen and show the driver where the wall ends. Next day the crew widens the bend there. While the foreman scrapes off the paint the children watch from the back seat."
       },
       {
-        "action": "Measure the water",
-        "ending": "The gauge collects more water from fog than the village receives in rain. You show the figures to the foreman. The tallest trees remain standing and the platforms become a permanent weather station."
+        "action": "Your record of three bottles of water",
+        "ending": "The rain gauge stays dry as the fog net fills all three bottles. The foreman holds the last one. He ducks under the platform to follow a hose all the way to the school garden down the road. “Who shuts off that tap?” The bell goes for break and the water stops. The crew leaves the tallest trees standing and surveys a line closer to the rock. Next summer separate charts for rain and fog hang on the door of the observation hut."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Trace the route of the yellow cloth",
-      "action": "Which object can travel between the platforms without anyone climbing down?",
+      "goal": "Work out what the yellow cloth means",
+      "action": "How can you send the empty bottles and chart back across without climbing down?",
       "investigation": {
-        "clue": "While you climb, the road disappears behind overlapping leaves. The sound of a small wheel running along a taut wire passes overhead twice before you see the first platform.",
+        "clue": "The scarf appears first in the woman’s hand, then beneath a little moving wheel. When the wheel starts turning she raises both hands.",
         "options": [
-          "The rooted tree beside the road",
-          "The basket on the cable"
+          "Tie them to the foot of the ladder",
+          "Put them in the basket on the cable"
         ],
         "answer": 1
       },
-      "discovery": "A folded piece of yellow cloth returns in the basket. Inside is a page of measurements written by three children who take turns reading the fog gauge.",
+      "discovery": "This time the basket brings a notebook wrapped in the yellow cloth. Three children took turns measuring the water. On days the cloth was tied on, they drew a little spanner beside the time instead of a number.",
       "consequences": [
-        "At the school the children hang your drawing beside their figures. One child adds the trees you could not see from the road.",
-        "The youngest observer finds a day missing from your figures. Her yellow cloth was tied to the gauge that morning while the class repaired it."
+        "Your map goes up beside the notebook. A child adds saplings hidden from the road. Beside each spanner she writes which joint she repaired that day.",
+        "The youngest observer crosses out a zero on your chart. “The gutter was off that day.” She knots the yellow cloth. First thing next morning you add a column for days without a reading."
       ]
     }
   },
@@ -6656,46 +6662,52 @@
     "genre": "Strategy",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Two rival newspaper printers need your last barrel of blue ink on election night.",
-    "cast": "Print shop owner",
+    "summary": "Two rival newspapers want your last tin of blue ink on election night. A third order never made it into the book.",
+    "cast": "You run the print shop. Your apprentice Lale and the mapmaker face two night editors across the proof table.",
     "scenes": [
-      "One paper has paid in advance. The other owns the only press wide enough to print the district map. Your apprentices have promised a free results sheet to every polling station.",
+      "At eleven Lale scrapes the ink off the roller with a palette knife and eases it back into the tin. Her fingers are bright blue. “Two hundred mastheads in there. If we ink the map we won’t get a hundred.” Both men in the doorway hear her.",
+      "One paper has paid in advance for its name in blue. The other owns the only press wide enough to fit all the districts on a single sheet. Your apprentices promised a free sheet of results to every polling station. That last order isn’t in your book.",
       "The print shop windows are open so that runners can hand in figures without pushing through the crowd at the front door. Each district has a hook on the wall. Before midnight the hook for the largest district is carrying two slips, each signed by a different official.",
-      "The early returns show a tie in the largest district. A recount will delay the final map by two hours. The last train leaves before then. A courier asks whether the first edition is ready.",
-      "The courier unfolds the railway timetable over a stack of damp proofs. One line of fresh type transfers onto the paper beside the last departure. The ink is barely dry when a runner at the window asks for enough copies to take back to the counting room.",
-      "Red and black ink remain plentiful. The mapmaker can replace colour with hatching, but preparing the new plates takes the entire staff away from the paid edition."
+      "One slip reads 806 apiece. The other, 860 apiece. Both are ties, but the difference would fill a ballot box. You read the small print below the signatures. “School” on the first, “School and annexe” on the second. The envelope bearing the annexe seal is still on its way.",
+      "The recount will take two hours. The last train leaves at twenty past midnight. The courier spreads his timetable over the wet proofs. When he lifts it, FINAL RESULTS reads backwards beside the departure time. Lale plucks the first word out of the type with tweezers.",
+      "Both editors protest at once. One wants the ads he paid for on that train. The other will take his press key and go if you print the map in his rival’s colour. The mapmaker shades one district with diagonal lines and stipples the next in black. “Can you tell those apart by candlelight?”",
+      "Lale folds the proof and carries it to the furthest lamp. The dots disappear. You try again, reversing the slant of the lines instead. This time she covers the right district with her hand. New plates will take the whole crew until dawn.",
+      "The telegraph operator offers to wire every stop on the line. He remembers the last election. “Somebody put a zero in the gap you left. Took us till noon to get the correction out.” Lale reaches for the red ink.",
+      "On the first stair the courier waits, his bag open. Two hundred sheets lie on the table. Use them for the figures now and there’ll be no paper for a map in the morning."
     ],
-    "mechanic": "List the obligations attached to each plate.",
+    "mechanic": "Commit two hundred sheets to one print run. Keep disputed figures apart from confirmed ones.",
     "tasks": [
-      "Choose which information can safely travel before the recount."
+      "Compare the buildings covered by the two returns.",
+      "Test the map symbols under the furthest lamp.",
+      "Decide who will cover wages and the promised free copies."
     ],
-    "dialogue": "What should leave on the train?",
+    "dialogue": "Which job do you start before the train leaves?",
     "choices": [
       {
-        "action": "Send a provisional table",
-        "ending": "The prepaid paper gets its blue masthead. The train carries district totals with a blank space for the recount. At sunrise the apprentices stamp the final number on copies waiting at the stations."
+        "action": "Get provisional results on the train",
+        "ending": "The masthead comes out blue, the district line red. “Counting in progress. Leave this line blank.” The ads pay the apprentices’ wages. The train drops a bundle at each stop. At dawn the annexe envelope adds fifty-four votes to each side. Before sending the telegram Lale wipes the glass with her hand. Across the street the first sheet hangs in a window. Nobody has touched the red line."
       },
       {
-        "action": "Print a neutral map",
-        "ending": "The team works through the night on a striped map that both papers can use. The train leaves empty. You refund the advance, but the map becomes the standard plate for the next election."
+        "action": "Print a map for both papers",
+        "ending": "The courier goes back empty-handed. You refund the advance. The other editor lays the press key on the table. After the recount you crosshatch the district where both candidates polled 860. The papers split the morning printing bill. Your apprentices deliver the maps by bicycle. It’s noon before they reach the outlying villages. Next election both papers ask for the same plate. This time Lale writes free distribution into the first line of the contract."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Keep a correction open for the recount",
-      "action": "Which part of the results sheet must remain blank while a district is tied?",
+      "goal": "Reserve space for a correction",
+      "action": "Which field gets a small removable block?",
       "investigation": {
-        "clue": "On the proof table a thumb covers the disputed district. With that one square hidden, both editors can agree on every number they see.",
+        "clue": "Lale puts her thumb over the disputed row. Both editors agree on every number still visible.",
         "options": [
-          "The date of the election",
-          "The disputed district total"
+          "The election date",
+          "The result for the district being recounted"
         ],
         "answer": 1
       },
-      "discovery": "The apprentice cuts a small window in the printing plate. A replacement block can fill that space later without changing the rest of the sheet.",
+      "discovery": "Lale sets a small frame into the type. Notches on two edges let the insert slot in only one way. In the morning nobody can print the numbers upside down.",
       "consequences": [
-        "At dawn a single block supplies the correction at the station. The apprentice keeps the blank proof beside the signed result.",
-        "The mapmaker uses the window for a legend explaining the stripes. The same small block will fit next year’s map."
+        "You sent a spare insert to the printer at the station. When the wire comes, he sets 860 twice and gets the sheets out on time. Lale pins the blank proof to the signed return.",
+        "The mapmaker puts a little sample in the frame to show that crossed lines mean a tie. At the next election the block moves to the corner of a different district."
       ]
     }
   },
@@ -6707,46 +6719,52 @@
     "genre": "Fiction",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Your sister sends postcards from every city she visits, always leaving out the vowels.",
-    "cast": "Crossword editor",
+    "summary": "Your sister sends a postcard from every city she visits. She never puts in the vowels. Today the picture is of your own street.",
+    "cast": "You set crosswords for a newspaper. For thirty years your sister has left the vowels on her cards to you.",
     "scenes": [
-      "As children you invented a private spelling system to save money on telegrams. Your sister kept it long after telegrams disappeared. Each month you fill in the missing letters and pin another postcard above the kitchen table.",
-      "On the back of each card she draws a small box for the cost of the words she has saved. In thirty years the imaginary savings have paid for a bicycle, a winter coat and most of a railway ticket. The last box has a balance of zero.",
-      "A card arrives with a photograph of your own street. On the back is a word that could mean either home or shame in your childhood language. The postmark is yesterday’s date.",
-      "The photographer must have stood on the steps of the old music school. In the bottom corner of the picture a brass luggage token lies on the stone beside a scuffed brown shoe. The number on the token is just legible through the bottom of a drinking glass.",
-      "You find her suitcase in the station cloakroom. The attendant remembers a woman practising a sentence aloud. She left two tickets to the school concert under the handle."
+      "The man at the post office paid for your first telegram himself. You’d tipped a handful of change onto the counter and handed him five words stripped of vowels. He pushed up his glasses. “We don’t charge by the letter, kids.” Your sister didn’t speak to you all the way home. It had been your idea.",
+      "Next morning there was a card under your pillow. HSP BZDN. She’d drawn a box below it for the price of the four vowels she’d saved. You pencilled in the Turkish words HESAP BİZDEN. Our treat. She went over them in red.",
+      "Ever since, she’s sent a card from every city. You supply the letters and pin it beside the kitchen window. You set two crosswords a week for the paper, but sometimes a single line on a card stays blank for months.",
+      "In thirty years the imaginary savings have paid for a bicycle, a winter coat and most of a train ticket. This morning, for the first time, the box is empty. A conductor’s punch has clipped the corner.",
+      "On the front is your street. On the back, G and L. Put an E between them and you get gel, “come”. With Ü it’s gül, “smile”. You mixed them up at your last school concert. She beckoned from the wings while you stood smiling on stage all by yourself.",
+      "You turn the card over. She took the picture from the music school steps. In one corner a brass luggage token lies beside the scuffed toe of her brown shoe. Through the thick base of a tumbler you make out the number. Forty-one.",
+      "At the station the attendant points through the glass at suitcase forty-one. Two concert tickets are tucked under the handle. “She said to let you have one if she didn’t make it back before the box office closed. Walked up to this counter three times to get that sentence out.”",
+      "The slip lists two seat numbers. She’s crossed one out and put your house number in its place. Years ago, when you gave her a key, you showed her which kitchen drawer sticks. Her red pencil is still there.",
+      "You remember walking to school together that last night. The backstage door was heavy. She needed both hands for the music stand and couldn’t get it inside unless you held the door. That evening you forgot."
     ],
-    "mechanic": "Read the card both ways.",
+    "mechanic": "Two letters, two invitations. Decide which one to accept.",
     "tasks": [
-      "Remember the last concert you attended together."
+      "Count the vowels you saved on the first card.",
+      "Read the token and collect your ticket.",
+      "Weigh the old stage cue against the house number."
     ],
     "dialogue": "Where will you wait for her?",
     "choices": [
       {
-        "action": "Take the empty seat",
-        "ending": "Your sister arrives during the second song. She has forgotten the words of your childhood language. You sing the vowels while she mouths the consonants. By the last chorus both of you are laughing."
+        "action": "Hold the backstage door open",
+        "ending": "The first piece starts. Your arm aches against the spring. A stagehand offers you a wedge. As the second piece begins, two brown shoes come up the stairs followed by an enormous music stand. “Give us a hand with that end.” You put it down together and slip into empty seats at the back. This time you look at her face to see what she means. She’s smiling."
       },
       {
-        "action": "Return to the kitchen",
-        "ending": "She is sitting beneath the postcards with a red pencil. You spend the night correcting each other’s translations. The word on the last card was the name of the street where your mother was born."
+        "action": "Go home to the kitchen",
+        "ending": "The drawer is halfway open. Under the table your sister is fishing out a trapped card with a ruler. “You’ve been spelling one word wrong for thirty years.” You take down the oldest cards. She’s enlarged the latest photograph just enough to show half a street sign. The street where your mother was born was called Gül. Neither of you reaches for a pencil. You sit up till dawn trying to remember who lived there with her."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Recover the missing word in the postcard",
-      "action": "What can supply a vowel that the writing leaves out?",
+      "goal": "Find the vowel your sister remembers",
+      "action": "How could you tell which vowel she held at the old concert?",
       "investigation": {
-        "clue": "The cards are arranged by the kitchen window in the order they arrived. On windy days their corners tap the glass in the rhythm of a song you both knew at school.",
+        "clue": "The wind taps the corners of the cards against the glass three times. You noticed a school badge as the attendant tapped the same rhythm on the counter.",
         "options": [
-          "The colour of the postage stamp",
-          "The sound of the word in the song"
+          "From the colour of the stamp",
+          "From the school song the attendant remembers"
         ],
         "answer": 1
       },
-      "discovery": "The station attendant sings the first line very slowly. The missing vowel lasts three beats. Your sister used to hold it until you ran out of breath laughing.",
+      "discovery": "The attendant used to sing in the back row. He holds the E in the first line for three beats and laughs. “Your sister always held it one breath longer. Till you poked your head round the door.”",
       "consequences": [
-        "During the second song you hold the note for her. She comes down the aisle singing the harmony you had forgotten.",
-        "She hands you the red pencil. For once you put a musical note in the empty space and leave the spelling alone."
+        "When the audience joins in you hold the E one extra breath. A touch on your shoulder gives you the cue you missed all those years ago, right on time.",
+        "You write gel on the back in red. She turns the card over and fills in the missing half of the street sign. This time you hang it on a string so you can see both sides."
       ]
     }
   },
