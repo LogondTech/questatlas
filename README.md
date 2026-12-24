@@ -83,10 +83,11 @@ Her senaryoda en az beş sahne, ana görevler, bir yan görev ve iki sonuç vard
 
 ### Uzun senaryoların dil incelemesi
 
-Aşağıdaki öykülerde Türkçe, İngilizce, Almanca, Fransızca, İtalyanca, İspanyolca ve Arapça metinler sahne sahne karşılaştırıldı. Her öykünün üç ana görevi, yan görevin sonucu ve iki finali birlikte ele alındı. Kalan 124 öykünün uzun sürümleri ve dil incelemeleri henüz tamamlanmadı. Bağımsız ana dil editörü onayı alınmadı.
+Aşağıdaki öykülerde Türkçe, İngilizce, Almanca, Fransızca, İtalyanca, İspanyolca ve Arapça metinler sahne sahne karşılaştırıldı. Her öykünün üç ana görevi, yan görevin sonucu ve iki finali birlikte ele alındı. Kalan 123 öykünün uzun sürümleri ve dil incelemeleri henüz tamamlanmadı. Bağımsız ana dil editörü onayı alınmadı.
 
 | Öykü | İncelemede izlenen ayrıntı |
 | --- | --- |
+| [Sera anlaşması](https://questatlas.pages.dev/tr/stories/garden-pact/) | Dört haftalık nöbet planı, 16 ziyaret, 12 domates fidesi ve tarihli sulama kartları |
 | [Meydanın altındaki liman](https://questatlas.pages.dev/tr/stories/harbour-below/) | İki tezgâh sesi, Seher ve Seher II, halat oyukları, sepet başına ücret ve seramik kayıtlar |
 | [Bir cep dolusu bozuk para](https://questatlas.pages.dev/tr/stories/small-change/) | 06.15 seferi, 06.45 buluşması, 27 fidanın yeni yerleri ve yeşil kalemle uzatılan hat |
 | [Dar rıhtım](https://questatlas.pages.dev/tr/stories/narrow-quay/) | 120 çuval, 20 dakikalık geçiş, yarı yükle 17.45 sınırı ve geminin su çekimi |

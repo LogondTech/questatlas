@@ -7510,52 +7510,58 @@
   },
   {
     "id": "garden-pact",
-    "title": "Le pacte du jardin",
+    "title": "Le pacte de la serre",
     "category": "strategy",
     "genres": [],
     "genre": "Stratégie",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Trois jardins de quartier se disputent une seule serre lors d'un printemps inhabituellement froid.",
-    "cast": "Coordinateur des semences",
+    "summary": "Un coup de froid tardif, trois groupes de jardiniers et une seule serre. Quels plants auront la table chauffante en premier ?",
+    "cast": "Tu t’occupes de la réserve de graines du quartier. À la réunion de printemps tu apportes trois clés, une liste de classe et un thermomètre à minima.",
     "scenes": [
-      "L'école a des haricots prêts à être transplantés. La clinique cultive des herbes pour sa cuisine. Une association de réfugiés a ramené de chez elle les dernières graines d’une variété de tomate. Chaque groupe demande le banc le plus chaud.",
-      "Le cuisinier de la clinique apporte une marmite de soupe à la réunion. Un enfant récupère un haricot blanc et le dépose sur le tableau de plantation. À la fin du déjeuner, une rangée de haricots marque chaque jour l'école qui a besoin du banc avant que les plants puissent sortir.",
-      "Les haricots n'ont besoin que d'une semaine à l'intérieur. Les tomates ont besoin d'un mois. Les herbes tolèrent le froid si quelqu'un les couvre tous les soirs. Votre liste de bénévoles ne comporte aucun nom à part les quarts de travail du week-end.",
-      "La dernière personne partie vendredi a dessiné un soleil en marge du roster. Lundi, le thermomètre indique encore à quel point la serre est devenue froide pendant la nuit. Une couverture pliée se trouve à portée des pots d’herbes aromatiques, exactement là où le cuisinier l’a laissée.",
-      "Le gardien de l'école propose une aide le week-end si les enfants peuvent utiliser la serre en semaine. L'association peut leur apprendre à conserver les semences, mais ses membres travaillent jusqu'en fin d'après-midi."
+      "À la réunion du lundi, le cuisinier de la clinique apporte une soupe et un bouquet de persil. Il le soulève par les tiges. Les feuilles pendent comme si on les avait ébouillantées. « Qui a fermé la serre vendredi soir ? »",
+      "Personne ne lève la main. Dans la case du vendredi, quelqu’un a dessiné un soleil. Les cases du samedi et du dimanche sont vides. Ce week-end, la température est descendue sous zéro. Le voile de protection des aromates est toujours là où le cuisinier l’avait laissé, plié en quatre.",
+      "Les haricots de l’école ont fait de nouvelles feuilles. Encore une semaine à l’abri et ils pourront rejoindre le potager. Un garçon pêche sept haricots blancs dans sa soupe, les sèche dans sa serviette et les aligne sur le calendrier. Un par jour.",
+      "Leyla, de l’association de réfugiés, te tend une enveloppe. Il reste un peu de terre au fond. Les douze dernières graines de la variété de tomate qu’elle a rapportée de chez elle ont toutes germé. Il faudra garder les plants au chaud la nuit pendant quatre semaines. Leyla se demande tout haut ce qu’elle pourrait poser vingt-huit fois sur le calendrier. Le garçon rapproche son bol.",
+      "La table chauffante peut accueillir une seule cagette. Les haricots en remplissent une, les tomates une autre. Le persil et la menthe tiendront sur l’étagère de côté si on les couvre tous les soirs. Le cuisinier te tend un coin du voile. « Trouvez-moi quelqu’un pour le mettre le soir. Le matin je l’enlève. »",
+      "Du lundi au vendredi, le cuisinier découvre les aromates en allant au travail. À midi les enfants viennent vérifier la terre avec leur institutrice. Leyla et ses amis remettent le voile après le travail. « Si je n’ai pas à ouvrir en semaine, je peux passer deux fois par jour le samedi et le dimanche », propose le gardien de l’école.",
+      "Tu dessines quatre cases par week-end. Deux matins, deux soirs. Seize passages en quatre semaines. Le gardien met ses initiales dans chaque case. Pour la première fois il y a un nom à côté du soleil.",
+      "Il peut aussi ouvrir pour une semaine une salle de classe où passe un tuyau de chauffage sous la fenêtre. Il y a place sur le rebord pour douze petits pots de tomates. Les tuteurs des haricots empêcheraient d’ouvrir la fenêtre. Si les haricots restent du côté froid de la serre, on a de quoi les ressemer. L’enveloppe des tomates est toujours sur la table.",
+      "Le garçon dessine une tomate à chaque coin de sa serviette. « Si je les fais pousser, Leyla me montrera comment garder les graines ? » Quand Leyla arrive, la classe est finie depuis longtemps. En débarrassant les bols, le cuisinier laisse une pile de fiches de recettes sur la table."
     ],
-    "mechanic": "Préparez une rotation de quatre semaines.",
+    "mechanic": "Organise les soins sur quatre semaines et choisis le risque à prendre la première semaine.",
     "tasks": [
-      "Trouvez un moyen de transmettre des connaissances entre des groupes qui ne se rencontrent jamais."
+      "Place les sept haricots sur la première semaine du calendrier.",
+      "Répartis les seize passages des quatre week-ends pour poser et retirer le voile.",
+      "Vérifie ce qui tient sur le rebord et ce qu’on peut ressemer."
     ],
-    "dialogue": "Qui aura le banc le plus chaud en premier ?",
+    "dialogue": "Quelle cagette ira sur la table chauffante en premier ?",
     "choices": [
       {
-        "action": "Commencez par les tomates",
-        "ending": "Les enfants déposent des questions illustrées à côté des plants. Chaque matin, ils trouvent les réponses au dos des cartes. Un gel tardif emporte les premiers haricots, mais la deuxième plantation remplit la cuisine de l'école."
+        "action": "Réserver quatre semaines aux tomates",
+        "ending": "La première nuit le gel noircit les feuilles des haricots. Les enfants attendent une semaine pour ressemer. Chaque midi ils laissent une question en dessin à côté des tomates. Le soir Leyla dessine la réponse au dos de la fiche. Sur la dernière fiche de la quatrième semaine, une tomate pleine de pépins et l’adresse de l’école. À l’automne le cuisinier fait une soupe avec les haricots du second semis. Il garde le premier bol au chaud jusqu’à la fin du service de Leyla."
       },
       {
-        "action": "Commencez par les haricots",
-        "ending": "Le gardien transforme une salle de classe ensoleillée en crèche temporaire. La plupart des tomates survivent au déménagement. En automne, les trois groupes partagent un repas et se partagent une petite enveloppe de graines conservées."
+        "action": "Donner la première semaine aux haricots",
+        "ending": "Le gardien emporte les tomates en classe. Un pot bascule. La tige cassée ne se redresse plus. Le huitième matin, les haricots gagnent le jardin et les onze tomates prennent la table pour trois semaines. À l’automne vous étalez trois enveloppes vides sur la même table. Pendant que Leyla répartit les pépins de la plus grosse tomate, le garçon va chercher le douzième pot. Il y glisse les trois enveloppes et le range dans la réserve."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Gardez le record du week-end en vie",
-      "action": "Quel message peut parvenir aux enfants qui partent le vendredi et à un accompagnateur qui arrive le samedi ?",
+      "goal": "Garde une trace des arrosages du week-end.",
+      "action": "Samedi matin, comment le gardien saura-t-il quelle cagette les enfants ont arrosée vendredi ?",
       "investigation": {
-        "clue": "La clé passe entre trois mains entre le vendredi après-midi et le lundi matin. Personne qui le porte n'a rencontré tous les autres, mais chacun d'eux s'arrête pour regarder le même pot.",
+        "clue": "Un bocal d’eau se trouve près de chaque cagette. Le vendredi, le cuisinier les remplit après le départ des enfants. À l’arrivée du gardien, les deux sont pleins à ras bord.",
         "options": [
-          "Une conversation lors d'une réunion à laquelle aucun des deux ne peut assister",
-          "Un dessin laissé à côté des plants"
+          "Il compare les niveaux dans les bocaux.",
+          "Les enfants dessinent la cagette arrosée sur une fiche datée."
         ],
         "answer": 1
       },
-      "discovery": "Un enfant dessine le niveau d’eau dans un pot à côté d’un plant de tomate. Le dimanche, le gardien ajoute une deuxième ligne et une petite photo de la météo.",
+      "discovery": "Au recto, les enfants dessinent la cagette et une horloge indiquant l’heure de l’arrosage. Dimanche soir, le gardien retourne la fiche et marque les pots qu’il a arrosés.",
       "consequences": [
-        "Les enfants remarquent que l'eau tombe plus vite près de la fenêtre ensoleillée. Ils déplacent les bocaux avant le premier week-end chaud.",
-        "Le gardien accroche les dessins dans la classe. Chaque pot de haricots a une ligne qui indique à la personne suivante combien d'eau il reste."
+        "Le deuxième lundi à midi, le garçon lit la fiche et repose son arrosoir. Les tomates ont eu de l’eau dimanche soir. Il rejoint la cagette sèche où l’on sème de nouveau les haricots.",
+        "Lundi matin, le gardien rapporte la fiche de la classe. Une goutte à côté de chaque pot sauf celui qui a basculé. Le garçon dessine la tige cassée dans la case vide pour qu’on ne croie pas à un oubli."
       ]
     }
   },

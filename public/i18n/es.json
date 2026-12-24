@@ -7510,52 +7510,58 @@
   },
   {
     "id": "garden-pact",
-    "title": "El pacto del jardín",
+    "title": "El pacto del invernadero",
     "category": "strategy",
     "genres": [],
     "genre": "Estrategia",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Tres jardines vecinales compiten por un único invernadero durante una primavera inusualmente fría.",
-    "cast": "Coordinador de semillas",
+    "summary": "Una helada tardía, tres grupos de hortelanos y un solo invernadero. ¿Qué plantas ocuparán primero la mesa de cultivo con calefacción?",
+    "cast": "Cuidas la reserva de semillas del barrio. A la reunión de primavera llevas tres llaves, la lista de la clase y un termómetro de mínimas.",
     "scenes": [
-      "La escuela tiene frijoles listos para trasplantar. La clínica cultiva hierbas para su cocina. Una asociación de refugiados ha traído de casa las últimas semillas de una variedad de tomate. Cada grupo solicita el banco más cálido.",
-      "El cocinero de la clínica trae una olla de sopa a la reunión. Un niño saca un frijol blanco y lo coloca en el cuadro de siembra. Al final del almuerzo, una hilera de frijoles marca cada día que la escuela necesita el banco antes de que las plántulas puedan salir al exterior.",
-      "Los frijoles sólo necesitan una semana en el interior. Los tomates necesitan un mes. Las hierbas toleran el frío si alguien las cubre todas las noches. Su lista de voluntarios no tiene nombres aparte de los turnos de fin de semana.",
-      "El último que se marchó el viernes ha sacado un sol al margen de la plantilla. El lunes el termómetro todavía muestra el frío que hizo el invernadero durante la noche. Al alcance de las ollas de hierbas hay una manta doblada, exactamente donde la dejó el cocinero.",
-      "El conserje de la escuela ofrece ayuda los fines de semana si los niños pueden utilizar el invernadero entre semana. La asociación puede enseñarles cómo conservar semillas, pero sus miembros trabajan hasta última hora de la tarde."
+      "El cocinero de la clínica trae a la reunión del lunes una olla de sopa y un manojo de perejil. Lo levanta por los tallos. Las hojas cuelgan como si las hubiera escaldado. «¿Quién cerró el invernadero el viernes por la tarde?»",
+      "Nadie levanta la mano. En la casilla del viernes alguien ha dibujado un sol. El sábado y el domingo están en blanco. El fin de semana la temperatura bajó de cero. La manta para las aromáticas sigue doblada en cuatro, justo donde la dejó el cocinero.",
+      "A las judías de la escuela les han salido hojas nuevas. Una semana más a cubierto y podrán ir al huerto. Un niño pesca siete judías blancas en su plato de sopa, las seca con la servilleta y las coloca en el calendario, una por día.",
+      "Leyla, de la asociación de refugiados, te pasa un sobre en el que solo queda un poco de tierra. Han germinado las últimas doce semillas de la variedad de tomate que trajo de su país. Las plantas necesitarán calor por la noche durante cuatro semanas. Leyla se pregunta en voz alta qué podría colocar veintiocho veces en el calendario. El niño se acerca el plato.",
+      "Solo cabe una bandeja en la mesa con calefacción. Las judías llenan una, las tomateras otra. El perejil y la menta aguantarán en el estante lateral si alguien los tapa todas las noches. El cocinero te tiende una punta de la manta. «Buscad a alguien que la ponga por la tarde. Por la mañana la quito yo».",
+      "De lunes a viernes el cocinero destapará las aromáticas de camino al trabajo. A mediodía los niños comprobarán la tierra con su maestra. Leyla y sus compañeros pondrán la manta al salir del trabajo. «Si entre semana no tengo que venir a abrir, los sábados y domingos puedo pasar dos veces al día», dice el conserje de la escuela.",
+      "Dibujas cuatro casillas por fin de semana. Dos mañanas y dos tardes. Dieciséis visitas en cuatro semanas. El conserje escribe sus iniciales en cada casilla. Por primera vez hay un nombre al lado del sol.",
+      "También puede abrir durante una semana un aula con una tubería de calefacción bajo la ventana. En el alféizar caben doce macetas pequeñas de tomate. Con las cañas de las judías no se podría abrir la ventana. Si las judías se quedan en la parte fría del invernadero hay semilla para volver a sembrar. El sobre de los tomates sigue en la mesa.",
+      "El niño dibuja un tomate en cada esquina de la servilleta. «Si los cultivo yo, ¿me enseñará Leyla a guardar las semillas?» Para cuando llega Leyla hace rato que han acabado las clases. El cocinero recoge los platos y deja sobre la mesa un montón de fichas de recetas."
     ],
-    "mechanic": "Prepare una rotación de cuatro semanas.",
+    "mechanic": "Organiza los turnos de cuatro semanas y elige qué riesgo asumir la primera.",
     "tasks": [
-      "Encuentre una manera de transmitir conocimientos entre grupos que nunca se reúnen."
+      "Reparte las siete judías en la primera semana del calendario.",
+      "Asigna las dieciséis visitas de los fines de semana para poner y quitar la manta.",
+      "Comprueba qué cabe en la ventana y qué se puede volver a sembrar."
     ],
-    "dialogue": "¿Quién consigue primero el banco más cálido?",
+    "dialogue": "¿Qué bandeja ocupará primero la mesa con calefacción?",
     "choices": [
       {
-        "action": "Empieza con los tomates.",
-        "ending": "Los niños dejan preguntas ilustradas al lado de las plántulas. Cada mañana encuentran respuestas en el reverso de las tarjetas. Una helada tardía se lleva los primeros frijoles, pero la segunda siembra llena la cocina de la escuela."
+        "action": "Dar las cuatro semanas a las tomateras",
+        "ending": "La helada de la primera noche ennegrece las hojas de las judías. Los niños esperan una semana para volver a sembrar. Cada mediodía dejan una pregunta dibujada junto a las tomateras. Por la tarde Leyla dibuja la respuesta al dorso. En la última ficha de la cuarta semana hay un tomate lleno de semillas junto a la dirección de la escuela. En otoño el cocinero prepara sopa con las judías de la segunda siembra. Mantiene caliente el primer plato hasta que Leyla acaba su turno."
       },
       {
-        "action": "Empieza con los frijoles",
-        "ending": "El cuidador convierte un aula soleada en una guardería temporal. La mayoría de los tomates sobreviven a la mudanza. En otoño, los tres grupos comparten una comida y se reparten un pequeño sobre de semillas guardadas."
+        "action": "Dar la primera semana a las judías",
+        "ending": "El conserje lleva las tomateras al aula. Vuelca una maceta. El tallo roto no se recupera. Al octavo día las judías salen al huerto y las once tomateras ocupan la mesa las tres semanas restantes. En otoño abrís tres sobres vacíos en la misma mesa. Mientras Leyla reparte las semillas del tomate más grande, el niño trae la duodécima maceta. Mete dentro los tres sobres y la guarda en el armario de las semillas."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Mantenga vivo el récord del fin de semana",
-      "action": "¿Qué mensaje puede llegar a los niños que salen el viernes y a un cuidador que llega el sábado?",
+      "goal": "Lleva la cuenta del riego del fin de semana.",
+      "action": "¿Cómo sabrá el conserje el sábado por la mañana qué bandeja regaron los niños el viernes?",
       "investigation": {
-        "clue": "La clave pasa por tres manos entre el viernes por la tarde y el lunes por la mañana. Ninguno de los que lo llevaba se ha topado con todos los demás, pero cada uno se detiene a mirar el mismo frasco.",
+        "clue": "Al lado de cada bandeja hay un tarro de agua. El viernes, cuando se van los niños, el cocinero rellena los dos. Al llegar el conserje ambos están llenos hasta el borde.",
         "options": [
-          "Una conversación en una reunión a la que ninguno de los dos puede asistir.",
-          "Un dibujo dejado al lado de las plántulas."
+          "Comparando el nivel del agua de los dos tarros",
+          "Con un dibujo de la bandeja regada en una ficha con fecha"
         ],
         "answer": 1
       },
-      "discovery": "Un niño dibuja el nivel de agua en una jarra junto a una planta de tomate. El domingo el cuidador añade una segunda línea y una pequeña imagen del tiempo.",
+      "discovery": "En el anverso de la ficha los niños dibujan la bandeja y un reloj con la hora del riego. El domingo por la tarde el conserje marca al dorso las macetas que ha regado.",
       "consequences": [
-        "Los niños notan que el agua cae más rápido junto a la ventana soleada. Mueven los frascos antes del primer fin de semana cálido.",
-        "El cuidador cuelga los dibujos en el aula. Cada bote de frijoles tiene una línea que le dice a la siguiente persona cuánta agua queda."
+        "El segundo lunes a mediodía el niño lee la ficha y baja la regadera. Las tomateras recibieron agua el domingo por la tarde. Se dirige a la bandeja seca donde hoy volverán a sembrar las judías.",
+        "El lunes por la mañana el conserje trae la ficha del aula. Hay una gota junto a cada maceta salvo la que volcó. El niño dibuja el tallo roto en el hueco para que nadie crea que se han olvidado de regar una planta."
       ]
     }
   },

@@ -7510,52 +7510,58 @@
   },
   {
     "id": "garden-pact",
-    "title": "Der Gartenpakt",
+    "title": "Die Abmachung im Gewächshaus",
     "category": "strategy",
     "genres": [],
     "genre": "Strategie",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Drei Nachbarschaftsgärten konkurrieren während eines ungewöhnlich kalten Frühlings um ein einziges Gewächshaus.",
-    "cast": "Saatkoordinator",
+    "summary": "Ein später Kälteeinbruch, drei Gartengruppen und nur ein Gewächshaus. Welche Jungpflanzen kommen zuerst auf den beheizten Tisch?",
+    "cast": "Du verwaltest den Saatgutschrank im Viertel. Zum Frühjahrstreffen bringst du drei Schlüssel, eine Klassenliste und ein Minimumthermometer mit.",
     "scenes": [
-      "Die Schule hat Bohnen zum Umpflanzen bereit. Die Klinik baut Kräuter für ihre Küche an. Ein Flüchtlingsverein hat die letzten Samen einer Tomatensorte aus der Heimat mitgebracht. Jede Gruppe verlangt die wärmste Bank.",
-      "Der Klinikkoch bringt einen Topf Suppe zum Treffen mit. Ein Kind fischt eine weiße Bohne heraus und legt sie auf die Pflanzkarte. Am Ende des Mittagessens markiert eine Reihe Bohnen jeden Tag die Schule, die die Bank braucht, bevor die Setzlinge nach draußen gehen können.",
-      "Im Innenbereich brauchen die Bohnen nur eine Woche. Die Tomaten brauchen einen Monat. Kräuter vertragen die Kälte, wenn sie jeden Abend abgedeckt werden. Ihr Freiwilligendienstplan enthält außer den Wochenendschichten keine Namen.",
-      "Die letzte Person, die am Freitag abreist, hat eine Sonne an den Rand des Kaders gezeichnet. Am Montag zeigt das Thermometer noch an, wie kalt es im Gewächshaus über Nacht geworden ist. Eine zusammengefaltete Decke liegt in Reichweite der Kräutertöpfe, genau dort, wo der Koch sie zurückgelassen hat.",
-      "Der Schulwart bietet Wochenendhilfe an, wenn die Kinder das Gewächshaus wochentags nutzen können. Der Verein kann ihnen beibringen, wie man Saatgut rettet, aber seine Mitglieder arbeiten bis zum späten Nachmittag."
+      "Zum Treffen am Montag bringt der Koch der Klinik Suppe mit und ein Bund Petersilie. Er hält es an den Stielen hoch. Die Blätter hängen schlaff herunter wie nach dem Kochen. „Wer hat am Freitag als Letzter das Gewächshaus verlassen?“",
+      "Niemand meldet sich. Im Feld für Freitag hat jemand eine Sonne gemalt. Samstag und Sonntag sind leer. Am Wochenende fiel die Temperatur unter den Gefrierpunkt. Das Vlies für die Kräuter liegt noch genauso da, wie der Koch es hingelegt hat. Zweimal gefaltet.",
+      "Die Bohnen der Schule treiben neue Blätter. Noch eine Woche drinnen, dann können sie ins Beet. Ein Junge fischt sieben weiße Bohnen aus der Suppe. Er trocknet sie mit einer Serviette ab und legt sie auf den Kalender. Eine für jeden Tag.",
+      "Leyla vom Flüchtlingsverein reicht dir einen Umschlag. Nur ein Krümel Erde ist noch drin. Die letzten zwölf Samen ihrer Tomatensorte aus der Heimat sind alle aufgegangen. Vier Wochen lang brauchen die Pflanzen warme Nächte. Leyla überlegt laut, was sie wohl achtundzwanzigmal auf den Kalender legen könnte. Der Junge zieht seine Schüssel näher zu sich.",
+      "Auf den beheizten Tisch passt eine Kiste. Die Bohnen füllen eine, die Tomaten eine zweite. Petersilie und Minze kommen auf dem Seitenregal zurecht, wenn sie nachts zugedeckt werden. Der Koch reicht dir einen Zipfel vom Vlies. „Findet mir jemanden, der es abends drauflegt. Morgens nehm ich es runter.“",
+      "Montags bis freitags deckt der Koch die Kräuter auf dem Weg zur Arbeit auf. Mittags prüft die Klasse mit ihrer Lehrerin die Erde. Leyla und ihre Freunde legen nach Schichtende das Vlies auf. „Wenn ich unter der Woche nicht aufschließen muss, komme ich samstags und sonntags je zweimal“, sagt der Hausmeister.",
+      "Du zeichnest für jedes Wochenende vier Kästchen ein. Zwei Morgen, zwei Abende. Sechzehn Besuche in vier Wochen. Der Hausmeister setzt sein Kürzel in jedes Feld. Zum ersten Mal steht neben der Sonne ein Name.",
+      "Für eine Woche kann er ein Klassenzimmer mit einem warmen Heizungsrohr unter dem Fenster öffnen. Auf die Fensterbank passen zwölf kleine Tomatentöpfe. Mit den langen Bohnenstangen ginge das Fenster nicht mehr auf. Falls die Bohnen auf der kalten Seite des Gewächshauses bleiben, reicht das Saatgut für eine zweite Aussaat. Der leere Tomatenumschlag liegt noch auf dem Tisch.",
+      "Der Junge zeichnet in jede Ecke seiner Serviette eine Tomate. „Wenn ich die großziehe, zeigt mir Leyla dann, wie man die Samen aufhebt?“ Wenn Leyla kommt, ist die Schule längst aus. Der Koch räumt die Schüsseln ab und lässt einen Stapel Rezeptkarten liegen."
     ],
-    "mechanic": "Bereiten Sie eine vierwöchige Rotation vor.",
+    "mechanic": "Plane vier Wochen Gewächshausdienst und entscheide, was du in der ersten Woche riskierst.",
     "tasks": [
-      "Finden Sie einen Weg, Wissen zwischen Gruppen weiterzugeben, die sich nie treffen."
+      "Verteile die sieben Bohnen auf die erste Kalenderwoche.",
+      "Besetze alle sechzehn Wochenenddienste für das Auf- und Zudecken.",
+      "Prüfe, was auf die Fensterbank passt und was ihr nachsäen könnt."
     ],
-    "dialogue": "Wer bekommt zuerst die wärmste Bank?",
+    "dialogue": "Welche Kiste kommt zuerst auf den beheizten Tisch?",
     "choices": [
       {
-        "action": "Beginnen Sie mit den Tomaten",
-        "ending": "Die Kinder legen illustrierte Fragen neben die Setzlinge. Jeden Morgen finden sie Antworten auf der Rückseite der Karten. Ein Spätfrost vernichtet die ersten Bohnen, aber die zweite Aussaat füllt die Schulküche."
+        "action": "Vier Wochen für die Tomaten",
+        "ending": "In der ersten Frostnacht werden die Bohnenblätter schwarz. Die Kinder warten eine Woche mit der zweiten Aussaat. Jeden Mittag hinterlassen sie bei den Tomaten eine gezeichnete Frage. Leyla malt abends die Antwort auf die Rückseite. Auf der letzten Karte der vierten Woche prangt eine Tomate voller Kerne neben der Schuladresse. Im Herbst kocht der Koch aus den nachgesäten Bohnen Suppe. Die erste Schüssel hält er warm, bis Leyla Feierabend hat."
       },
       {
-        "action": "Beginnen Sie mit den Bohnen",
-        "ending": "Der Hausmeister verwandelt ein sonniges Klassenzimmer in einen provisorischen Kindergarten. Die meisten Tomaten überleben den Umzug. Im Herbst nehmen die drei Gruppen an einer gemeinsamen Mahlzeit teil und teilen sich einen kleinen Umschlag mit geretteten Samen."
+        "action": "Die erste Woche für die Bohnen",
+        "ending": "Der Hausmeister bringt die Tomaten ins Klassenzimmer. Ein Topf kippt um. Der abgeknickte Stängel erholt sich nicht mehr. Am achten Morgen kommen die Bohnen ins Beet und elf Tomaten für die restlichen drei Wochen auf den Tisch. Im Herbst legt ihr drei leere Umschläge aus. Während Leyla die Kerne der größten Tomate verteilt, holt der Junge den zwölften Topf. Er steckt alle drei Umschläge hinein und stellt ihn in den Saatgutschrank."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Halten Sie den Wochenendrekord am Leben",
-      "action": "Welche Botschaft kann Kinder erreichen, die am Freitag abreisen, und einen Betreuer, der am Samstag ankommt?",
+      "goal": "Halte fest, was am Wochenende gegossen wird.",
+      "action": "Woran erkennt der Hausmeister am Samstagmorgen, welche Kiste die Kinder am Freitag gegossen haben?",
       "investigation": {
-        "clue": "Der Schlüssel durchläuft zwischen Freitagnachmittag und Montagmorgen drei Hände. Niemand, der es trägt, hat alle anderen getroffen, aber jeder von ihnen bleibt stehen, um das gleiche Glas zu betrachten.",
+        "clue": "Neben jeder Kiste steht ein Wasserglas. Freitags füllt der Koch beide Gläser nach, sobald die Kinder weg sind. Am Samstag sind beide randvoll.",
         "options": [
-          "An einem Gespräch bei einer Besprechung kann keiner teilnehmen",
-          "Eine Zeichnung neben den Sämlingen"
+          "Er vergleicht den Wasserstand der beiden Gläser.",
+          "Die Kinder zeichnen die gegossene Kiste auf eine Karte mit Datum."
         ],
         "answer": 1
       },
-      "discovery": "Ein Kind misst den Wasserstand in einem Gefäß neben einer Tomatenpflanze. Am Sonntag fügt der Hausmeister eine zweite Zeile und ein kleines Wetterbild hinzu.",
+      "discovery": "Die Kinder zeichnen vorne die Kiste und eine Uhr mit der Gießzeit. Am Sonntagabend dreht der Hausmeister die Karte um und markiert die Töpfe, die er gegossen hat.",
       "consequences": [
-        "Die Kinder bemerken, dass das Wasser neben dem sonnigen Fenster schneller fällt. Sie stellen die Gläser vor dem ersten warmen Wochenende um.",
-        "Der Hausmeister hängt die Zeichnungen im Klassenzimmer auf. An jedem Bohnentopf ist eine Linie angebracht, die der nächsten Person anzeigt, wie viel Wasser noch übrig ist."
+        "Am zweiten Montag um die Mittagszeit liest der Junge die Karte und setzt die Gießkanne ab. Die Tomaten haben am Sonntagabend Wasser bekommen. Er geht zur trockenen Kiste, in die heute die neuen Bohnen kommen.",
+        "Am Montagmorgen bringt der Hausmeister die Karte aus dem Klassenzimmer zurück. Neben jedem Topf bis auf den umgekippten steht ein Tropfen. Der Junge malt den geknickten Stängel in die Lücke, damit niemand denkt, die Pflanze sei vergessen worden."
       ]
     }
   },

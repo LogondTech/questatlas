@@ -7510,52 +7510,58 @@
   },
   {
     "id": "garden-pact",
-    "title": "Il patto del giardino",
+    "title": "Il patto della serra",
     "category": "strategy",
     "genres": [],
     "genre": "Strategia",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Tre giardini di quartiere competono per un'unica serra durante una primavera insolitamente fredda.",
-    "cast": "Coordinatore del seme",
+    "summary": "Un’ondata di freddo tardiva, tre gruppi di orticoltori e una sola serra. A quali piantine darai per prime il banco riscaldato?",
+    "cast": "Ti occupi della riserva di semi del quartiere. Alla riunione di primavera porti tre chiavi, l’elenco della classe e un termometro a minima.",
     "scenes": [
-      "La scuola ha i fagioli pronti per il trapianto. La clinica coltiva erbe per la sua cucina. Un'associazione di rifugiati ha portato da casa gli ultimi semi di una varietà di pomodoro. Ogni gruppo richiede la panchina più calda.",
-      "Il cuoco della clinica porta una pentola di zuppa alla riunione. Un bambino pesca un fagiolo bianco e lo mette sul diagramma della semina. Alla fine del pranzo una fila di fagioli segna ogni giorno la scuola ha bisogno del banco prima che le piantine possano uscire.",
-      "I fagioli necessitano solo di una settimana in casa. I pomodori hanno bisogno di un mese. Le erbe sopportano il freddo se qualcuno le copre ogni sera. Il tuo elenco di volontari non ha nomi oltre ai turni del fine settimana.",
-      "L'ultimo a partire venerdì ha disegnato un sole a margine del roster. Lunedì il termometro mostra ancora quanto è diventata fredda la serra durante la notte. A portata di mano dei vasi delle erbe aromatiche c'è una coperta piegata, esattamente dove l'ha lasciata il cuoco.",
-      "Il custode della scuola offre un aiuto nel fine settimana se i bambini possono utilizzare la serra nei giorni feriali. L'associazione può insegnare loro come conservare le sementi, ma i suoi membri lavorano fino al tardo pomeriggio."
+      "Alla riunione del lunedì il cuoco della clinica porta una pentola di minestra e un mazzetto di prezzemolo. Lo solleva per i gambi. Le foglie pendono come se fossero state scottate nell’acqua bollente. «Chi ha chiuso la serra venerdì sera?»",
+      "Nessuno alza la mano. Nella casella di venerdì c’è un sole disegnato. Sabato e domenica sono in bianco. Nel fine settimana la temperatura è scesa sotto zero. Il telo per le aromatiche è ancora piegato in quattro dove l’aveva lasciato il cuoco.",
+      "I fagioli della scuola hanno messo foglie nuove. Ancora una settimana al coperto e potranno andare nell’orto. Un bambino pesca sette fagioli bianchi dalla minestra. Li asciuga col tovagliolo e li dispone sul calendario, uno per giorno.",
+      "Leyla, dell’associazione dei rifugiati, ti passa una busta con un pizzico di terra sul fondo. È germogliato anche l’ultimo dei dodici semi di pomodoro che aveva portato dal suo paese. Le piantine dovranno stare al caldo di notte per quattro settimane. Leyla si chiede ad alta voce cosa potrebbe mettere ventotto volte sul calendario. Il bambino si tira la scodella più vicino.",
+      "Sul banco riscaldato c’è posto per una cassetta. I fagioli ne riempiono una, i pomodori un’altra. Prezzemolo e menta possono stare sul ripiano laterale se qualcuno li copre tutte le sere. Il cuoco ti porge un lembo del telo. «Trovatemi qualcuno che lo metta la sera. La mattina lo tolgo io.»",
+      "Dal lunedì al venerdì il cuoco scoprirà le aromatiche andando al lavoro. A mezzogiorno i bambini controlleranno la terra con la maestra. Leyla e i suoi amici rimetteranno il telo a fine turno. «Se durante la settimana non tocca a me aprire, il sabato e la domenica posso passare due volte al giorno» dice il custode della scuola.",
+      "Disegni quattro caselle per ogni fine settimana. Due mattine e due sere. Sedici visite in quattro settimane. Il custode mette le iniziali in ogni casella. Per la prima volta accanto al sole compare un nome.",
+      "Per una settimana può anche aprire un’aula dove sotto la finestra passa un tubo del riscaldamento. Sul davanzale ci stanno dodici vasetti di pomodori. Con le lunghe canne dei fagioli non si aprirebbe più la finestra. Se i fagioli restano nella parte fredda della serra ci sono semi per una seconda semina. La busta dei pomodori è ancora sul tavolo.",
+      "Il bambino disegna un pomodoro in ogni angolo del tovagliolo. «Se li faccio crescere io, Leyla mi insegna a conservare i semi?» Quando arriva Leyla, le lezioni sono finite da un pezzo. Il cuoco raccoglie le scodelle e lascia sul tavolo una pila di schede per le ricette."
     ],
-    "mechanic": "Preparare una rotazione di quattro settimane.",
+    "mechanic": "Organizza quattro settimane di turni e decidi che rischio correre nella prima.",
     "tasks": [
-      "Trovare un modo per trasmettere la conoscenza tra gruppi che non si incontrano mai."
+      "Sistema i sette fagioli sulla prima settimana del calendario.",
+      "Assegna le sedici visite del fine settimana per stendere e togliere il telo.",
+      "Verifica cosa entra sul davanzale e cosa si può riseminare."
     ],
-    "dialogue": "Chi ottiene per primo la panchina più calda?",
+    "dialogue": "Quale cassetta va per prima sul banco riscaldato?",
     "choices": [
       {
-        "action": "Iniziare con i pomodori",
-        "ending": "I bambini lasciano domande illustrate accanto alle piantine. Ogni mattina trovano le risposte sul retro delle carte. Una gelata tardiva porta via i primi fagioli, ma la seconda semina riempie la cucina della scuola."
+        "action": "Quattro settimane ai pomodori",
+        "ending": "La prima notte il gelo annerisce le foglie dei fagioli. I bambini aspettano una settimana per riseminare. Ogni giorno a mezzogiorno lasciano una domanda disegnata accanto ai pomodori. La sera Leyla disegna la risposta sul retro. Sull’ultima scheda della quarta settimana c’è un pomodoro pieno di semi con accanto l’indirizzo della scuola. In autunno il cuoco prepara una minestra con i fagioli della seconda semina. Tiene in caldo la prima scodella fino alla fine del turno di Leyla."
       },
       {
-        "action": "Inizia con i fagioli",
-        "ending": "Il custode trasforma un'aula soleggiata in un asilo nido temporaneo. La maggior parte dei pomodori sopravvive allo spostamento. In autunno i tre gruppi condividono un pasto e si dividono una piccola busta di semi messi da parte."
+        "action": "La prima settimana ai fagioli",
+        "ending": "Il custode porta i pomodori in aula. Un vaso si rovescia. Lo stelo spezzato non si riprende. L’ottavo giorno i fagioli vanno nell’orto e gli undici pomodori sul banco per le tre settimane restanti. In autunno aprite tre buste vuote sullo stesso tavolo. Mentre Leyla divide i semi del pomodoro più grosso, il bambino va a prendere il dodicesimo vaso. Ci infila le tre buste e lo ripone nell’armadio dei semi."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Mantieni vivo il record del fine settimana",
-      "action": "Quale messaggio può arrivare ai bambini che partono venerdì e ad un assistente che arriva sabato?",
+      "goal": "Tieni nota delle annaffiature del fine settimana.",
+      "action": "Come farà il custode sabato mattina a sapere quale cassetta hanno annaffiato i bambini venerdì?",
       "investigation": {
-        "clue": "La chiave passa attraverso tre mani tra venerdì pomeriggio e lunedì mattina. Nessuno che lo portasse ha incontrato tutti gli altri, ma ognuno di loro si ferma a guardare lo stesso barattolo.",
+        "clue": "Accanto a ogni cassetta c’è un barattolo d’acqua. Il venerdì il cuoco li riempie dopo che i bambini sono andati via. Quando arriva il custode sono pieni fino all’orlo.",
         "options": [
-          "Nessuno dei due può partecipare a una conversazione durante una riunione",
-          "Un disegno lasciato accanto alle piantine"
+          "Confronta i livelli dell’acqua nei due barattoli.",
+          "I bambini disegnano la cassetta annaffiata su una scheda con la data."
         ],
         "answer": 1
       },
-      "discovery": "Un bambino disegna il livello dell’acqua in un barattolo accanto ad una pianta di pomodoro. La domenica il custode aggiunge una seconda riga e una piccola immagine del tempo.",
+      "discovery": "Sul davanti i bambini disegnano la cassetta e un orologio con l’ora in cui hanno dato l’acqua. Domenica sera il custode gira la scheda e segna i vasi che ha annaffiato.",
       "consequences": [
-        "I bambini notano che l'acqua cade più velocemente accanto alla finestra soleggiata. Spostano i barattoli prima del primo fine settimana caldo.",
-        "Il custode appende i disegni in classe. Ogni vaso di fagioli ha una linea che dice alla persona successiva quanta acqua è rimasta."
+        "Il secondo lunedì a mezzogiorno il bambino legge la scheda e posa l’annaffiatoio. I pomodori hanno ricevuto l’acqua domenica sera. Si dirige verso la cassetta asciutta dove si seminano di nuovo i fagioli.",
+        "Lunedì mattina il custode riporta la scheda dall’aula. Una goccia accanto a ogni vaso tranne quello rovesciato. Il bambino disegna lo stelo spezzato nello spazio vuoto perché nessuno pensi che si siano dimenticati di quella pianta."
       ]
     }
   },

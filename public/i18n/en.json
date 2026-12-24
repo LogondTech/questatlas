@@ -7516,46 +7516,52 @@
     "genre": "Strategy",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Three neighbourhood gardens compete for a single greenhouse during an unusually cold spring.",
-    "cast": "Seed coordinator",
+    "summary": "A late cold snap has left three groups of gardeners with one greenhouse. Which seedlings get the heated bench first?",
+    "cast": "You look after the neighbourhood seed cupboard. You’ve brought three keys, a class list and a minimum thermometer to the spring meeting.",
     "scenes": [
-      "The school has beans ready to transplant. The clinic grows herbs for its kitchen. A refugee association has brought the last seeds of a tomato variety from home. Each group requests the warmest bench.",
-      "The clinic cook brings a pot of soup to the meeting. A child fishes out a white bean and lays it on the planting chart. By the end of lunch a row of beans marks every day the school needs the bench before the seedlings can go outside.",
-      "The beans need only a week indoors. The tomatoes need a month. Herbs tolerate the cold if somebody covers them every evening. Your volunteer roster has no names beside the weekend shifts.",
-      "The last person to leave on Friday has drawn a sun in the margin of the roster. On Monday the thermometer still shows how cold the greenhouse became overnight. A folded blanket lies within reach of the herb pots, exactly where the cook left it.",
-      "The school caretaker offers weekend help if the children can use the greenhouse on weekdays. The association can teach them how to save seed, but its members work until late afternoon."
+      "The clinic cook brings soup to Monday’s meeting and a bunch of parsley. He lifts it by the stalks. The leaves hang limp as if they’ve been boiled. “Who was last out of the greenhouse on Friday?”",
+      "Nobody puts a hand up. There’s a drawing of the sun in Friday’s box. Saturday and Sunday are blank. The temperature dipped below freezing at the weekend. The cover for the herbs is folded in quarters exactly where the cook left it.",
+      "The school beans have put out new leaves. One more week indoors and they can go out into the garden. A child fishes seven white beans out of his soup, dries them on a napkin and lays them on the calendar, one for each day.",
+      "Leyla from the refugee association passes you an envelope empty except for a pinch of soil. The last twelve seeds of the tomato she brought from home have all sprouted. They’ll need warm nights for four weeks. Leyla wonders aloud what she could put on the calendar twenty-eight times. The boy pulls his bowl closer.",
+      "There’s room for one tray on the heated bench. The beans fill one, the tomatoes another. Parsley and mint will manage on the side shelf under cover. The cook hands you one end of the cloth. “Find somebody to put it on at night and I’ll take it off in the morning.”",
+      "Monday to Friday the cook will uncover the herbs on his way to work. At noon the children will come with their teacher to check the soil. Leyla and her friends will cover the pots after their shifts. “If I’m off key duty on school days,” the caretaker says, “I can come twice a day on Saturdays and Sundays.”",
+      "You draw four little boxes for each weekend. Two mornings, two evenings. Sixteen visits in four weeks. The caretaker takes the pencil and initials every box. For the first time there’s a name beside the sun.",
+      "He can also unlock a classroom with a hot pipe under the window for one week. The sill will take twelve little tomato pots. The tall bean poles would stop the window opening. If the beans have to stay on the cold side of the greenhouse there’s enough seed for a second sowing. The tomato envelope is still on the table.",
+      "The boy draws a tomato in each corner of his napkin. “If I grow these, will Leyla show me how to save the seeds?” School is long over by the time Leyla gets here. As he clears the soup bowls the cook leaves a stack of recipe cards on the table."
     ],
-    "mechanic": "Prepare a four-week rotation.",
+    "mechanic": "Arrange four weeks of care and decide which risk to take in the first week.",
     "tasks": [
-      "Find a way to pass knowledge between groups that never meet."
+      "Set the seven beans on the first week of the calendar.",
+      "Cover all sixteen weekend visits to lift and replace the cloth.",
+      "Check what fits on the sill and what you can sow again."
     ],
-    "dialogue": "Who gets the warmest bench first?",
+    "dialogue": "Which tray gets the heated bench first?",
     "choices": [
       {
-        "action": "Start with the tomatoes",
-        "ending": "The children leave illustrated questions beside the seedlings. Each morning they find answers on the backs of the cards. A late frost takes the first beans, but the second planting fills the school kitchen."
+        "action": "Give the tomatoes all four weeks",
+        "ending": "Frost blackens the bean leaves the first night. The children wait a week to sow again. Every noon they leave a question in pictures beside the tomatoes. Leyla draws an answer on the back of the card after work. The last card of week four shows a tomato full of seeds and the school’s address. In autumn the cook makes soup from the second crop of beans. He keeps the first bowl hot until Leyla’s shift ends."
       },
       {
-        "action": "Start with the beans",
-        "ending": "The caretaker converts a sunny classroom into a temporary nursery. Most of the tomatoes survive the move. In autumn the three groups share a meal and divide a small envelope of saved seeds."
+        "action": "Give the beans the first week",
+        "ending": "The caretaker moves the tomatoes to the classroom. One pot tips over. The broken stem never recovers. On the eighth morning the beans go outside and eleven tomatoes take the bench for the remaining three weeks. In autumn you lay out three empty envelopes at the same table. As Leyla shares out the seeds of the biggest tomato, the boy fetches the twelfth pot. He puts all three envelopes inside and carries it to the seed cupboard."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Keep the weekend record alive",
-      "action": "Which message can reach children who leave on Friday and a caretaker who arrives on Saturday?",
+      "goal": "Keep a record of weekend watering",
+      "action": "On Saturday morning how will the caretaker know which tray the children watered on Friday?",
       "investigation": {
-        "clue": "The key passes through three hands between Friday afternoon and Monday morning. Nobody carrying it has met all the others, but every one of them stops to look at the same jar.",
+        "clue": "There’s a jar of water beside each tray. The cook tops up both jars after the children leave on Friday. Both will be full to the brim when the caretaker arrives.",
         "options": [
-          "A conversation at a meeting neither can attend",
-          "A drawing left beside the seedlings"
+          "Compare the water levels in the jars",
+          "Have the children draw the tray they watered on a dated card"
         ],
         "answer": 1
       },
-      "discovery": "A child draws the level of water in a jar beside a tomato plant. On Sunday the caretaker adds a second line and a little picture of the weather.",
+      "discovery": "On the front of the card the children sketch the tray and a clock face. On Sunday evening the caretaker turns it over and marks the pots he’s watered.",
       "consequences": [
-        "The children notice the water falls faster beside the sunny window. They move the jars before the first warm weekend.",
-        "The caretaker hangs the drawings in the classroom. Each bean pot has a line that tells the next person how much water is left."
+        "At noon on the second Monday the boy reads the card and lowers his watering can. The tomatoes had a drink on Sunday evening. He heads over to the dry tray where the new beans are going in.",
+        "On Monday morning the caretaker brings the card back from the classroom. It shows a drop of water beside every pot but the one that fell. The boy draws the broken stem in the gap so nobody mistakes it for a plant that’s been missed."
       ]
     }
   },

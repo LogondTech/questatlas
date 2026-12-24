@@ -7517,45 +7517,51 @@
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
     "summary": "Geç gelen soğukta üç grubun fidelerini tek serada yaşatman gerek. En sıcak tezgâha önce hangi saksıları taşıyacaksın?",
-    "cast": "Tohum sorumlusu",
+    "cast": "Mahallenin tohum dolabı sende. Bahar toplantısına üç anahtar, bir sınıf listesi ve gece en düşük sıcaklığı gösteren termometreyle geldin.",
     "scenes": [
-      "Okulun fasulyeleri şaşırtılmaya hazır. Klinik kendi mutfağı için ot yetiştiriyor. Mülteci derneği üyeleri memleketlerinde yetişen bir domates çeşidinin son tohumlarını getirmiş. Hepsi aynı sıcak tezgâhı istiyor.",
-      "Klinik aşçısı toplantıya bir tencere çorba getiriyor. Bir çocuk kaşığıyla kuru fasulye ayıklayıp dikim çizelgesine koyuyor. Yemek bittiğinde okulun dışarı dikimden önce tezgâha ihtiyaç duyduğu her günün üstünde bir fasulye duruyor.",
-      "Fasulyeye içeride bir hafta yeter. Domates bir ay ister. Otların üstünü her akşam biri örterse soğuğa dayanırlar. Gönüllü çizelgesinde hafta sonları bomboş.",
-      "Cuma son çıkan kişi çizelgenin kenarına güneş çizmiş. Pazartesi termometre hâlâ seranın gece ne kadar soğuduğunu gösteriyor. Ot saksılarının dibinde bir battaniye katlı duruyor. Aşçının bıraktığı yerde.",
-      "Çocuklar hafta içi seraya gelebilirse okul görevlisi hafta sonu nöbetlerini alacak. Dernek üyeleri çocuklara tohum saklamayı öğretebilir. Onların da mesaisi ancak ikindi vakti bitiyor."
+      "Klinik aşçısı pazartesi toplantısına çorbayla birlikte bir demet maydanoz getiriyor. Demeti sapından tutup kaldırıyor. Yapraklar haşlanmış gibi sarkıyor. «Cuma günü seradan en son kim çıktı?»",
+      "Kimse elini kaldırmıyor. Çizelgenin cuma hanesinde bir güneş resmi var. Cumartesiyle pazar bomboş. Hafta sonu sıcaklık sıfırın altına inmiş. Ot saksılarının üstüne serilecek örtü, aşçının bıraktığı gibi dörde katlı duruyor.",
+      "Okulun fasulyeleri yeni yaprak vermiş. Bir hafta daha içeride kalırlarsa bahçeye dikilecekler. Yanında oturan çocuk çorbasından yedi beyaz fasulye ayıklıyor. Peçeteyle kuruladığı taneleri önündeki takvime, her güne bir tane gelecek şekilde diziyor.",
+      "Mülteci derneğinden Leyla, dibinde bir tutam toprak kalmış boş bir zarf uzatıyor. Memleketinden getirdiği domatesin son on iki çekirdeği de filizlenmiş. Dört hafta boyunca geceleri sıcak kalmaları gerek. Leyla takvimin üstüne yirmi sekiz tane ne koyabileceğini soruyor. Çocuk kâsesini kendine çekiyor.",
+      "Isıtmalı tezgâhta bir kasa yer var. Fasulyeler bir kasayı, domatesler ötekini dolduruyor. Maydanoz ve nane yan rafta örtüyle idare edebilir. Aşçı örtünün bir ucunu sana uzatıyor. «Bunu akşam kapatacak kişiyi bulursan ben de sabahları açarım.»",
+      "Pazartesiden cumaya çocuklar öğretmenleriyle öğlen gelip toprağı kontrol edecek. Aşçı işe giderken sabah örtüyü kaldıracak. Leyla ve arkadaşları vardiya çıkışında uğrayıp örtecekler. Okul görevlisi, «Hafta içi kapıyı ben açmayacaksam cumartesi ve pazar günde iki kez gelirim» diyor.",
+      "Takvimde her hafta sonu için dört küçük kare açıyorsun. İki sabah, iki akşam. Dört haftada on altı ziyaret. Görevli kalemi alıp her karenin içine adının baş harfini yazıyor. İlk kez çizelgede güneşin yanında birinin adı var.",
+      "Görevli, kalorifer borusu geçen sınıfı bir haftalığına açabilir. Penceresinin önüne on iki küçük domates saksısı sığıyor. Uzun fasulye sırıklarıysa pencerenin açılmasına engel. Fasulyeleri seranın soğuk tarafında bırakırsan don vurabilir. Yeniden ekmeye yetecek kadar tohumunuz var. Domateslerin zarfı hâlâ masada.",
+      "Çocuk peçetenin köşelerine dört küçük domates çiziyor. «Şimdi bunları ben büyütürsem Leyla abla bana çekirdeklerini nasıl saklayacağımı gösterir mi?» Leyla geldiğinde okul çoktan dağılmış oluyor. Aşçı boş çorba kâselerini toplarken bir deste tarif kartını masada bırakıyor."
     ],
-    "mechanic": "Dört haftalık bir nöbet çizelgesi hazırla.",
+    "mechanic": "Dört haftalık nöbet çizelgesini hazırla ve ilk hafta hangi riski alacağına karar ver.",
     "tasks": [
-      "Birbirini hiç görmeyen gruplar için haberleşme yolu bul."
+      "Yedi fasulyeyi takvimin ilk haftasına yerleştir.",
+      "Hafta sonu örtünün açılıp kapanacağı on altı ziyareti paylaştır.",
+      "Sınıfın penceresine sığan saksılarla yeniden ekilebilecek tohumları karşılaştır."
     ],
-    "dialogue": "İlk önce en sıcak sırayı kim alır?",
+    "dialogue": "Isıtmalı tezgâha önce hangi kasa çıkacak?",
     "choices": [
       {
-        "action": "Domatesle başla",
-        "ending": "Çocuklar fidelerin yanına resimli sorular bırakıyor. Her sabah kartların arkasında cevapları buluyorlar. Geç gelen don ilk fasulyeleri vuruyor ama ikinci ekimden okul mutfağına bol bol ürün çıkıyor."
+        "action": "Dört haftayı domateslere ayır",
+        "ending": "Ayaz ilk gece fasulyelerin yapraklarını karartıyor. Çocuklar ikinci ekimi bir hafta bekletiyor. Her öğlen domateslerin yanına resimli bir soru kartı bırakıyorlar. Leyla akşam arkasına cevabını çiziyor. Dördüncü haftanın son kartında içi çekirdek dolu bir domates, yanında da okulun adresi var. Sonbaharda aşçı ikinci ekimin fasulyeleriyle çorba yaptığında ilk kâseyi Leyla’nın vardiyası bitene kadar sıcak tutuyor."
       },
       {
-        "action": "Fasulyeyle başla",
-        "ending": "Görevli güneş alan bir sınıfı geçici fidehaneye çeviriyor. Domateslerin çoğu taşınmayı atlatıyor. Sonbaharda üç grup aynı sofraya oturup sakladıkları bir küçük zarf dolusu tohumu bölüşüyor."
+        "action": "İlk haftayı fasulyelere ver",
+        "ending": "Görevli domatesleri sınıfa taşıyor. Bir saksı devriliyor, kırılan gövde bir daha doğrulmuyor. Sekizinci sabah fasulyeler bahçeye, on bir domates kalan üç hafta için tezgâha geçiyor. Sonbaharda aynı masada üç boş zarf açıyorsunuz. Leyla en iri domatesin çekirdeklerini pay ederken çocuk on ikinci saksıyı getiriyor. İçine üç zarfı birden koyup tohum dolabına kaldırıyor."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
       "goal": "Hafta sonu sulamasını kayda geçir",
-      "action": "Cuma çıkan çocuklarla cumartesi gelen görevli nasıl haberleşebilir?",
+      "action": "Cumartesi sabahı gelen görevli, cuma günü hangi kasanın sulandığını nasıl anlayacak?",
       "investigation": {
-        "clue": "Cuma öğleden sonrayla pazartesi sabahı arasında anahtar üç el değiştiriyor. Kimse ötekilerin hepsini tanımıyor. Yine de her biri aynı kavanozun önünde duruyor.",
+        "clue": "İki kasanın yanında da birer su kavanozu var. Cuma günü çocuklar gittikten sonra kavanozları aşçı yeniden dolduruyor. Görevli geldiğinde ikisi de ağzına kadar dolu.",
         "options": [
-          "İkisinin de katılamayacağı toplantıda konuşabilirler",
-          "Fidelerin yanına bir çizim bırakabilirler"
+          "Kavanozlardaki suyun yüksekliğini karşılaştırsın",
+          "Çocuklar suladıkları kasanın resmini tarihli karta çizsin"
         ],
         "answer": 1
       },
-      "discovery": "Bir çocuk domates fidesinin yanındaki kavanozun su seviyesini çiziyor. Pazar günü görevli ikinci bir çizgi çekip yanına havayı resmediyor.",
+      "discovery": "Çocuklar kartın önüne suladıkları kasayı ve saati çiziyor. Görevli pazar akşamı kartı çevirip kendi suladığı saksıları işaretliyor.",
       "consequences": [
-        "Çocuklar güneş alan pencerenin yanında suyun daha hızlı eksildiğini fark ediyor. İlk sıcak hafta sonundan önce kavanozları taşıyorlar.",
-        "Görevli çizimleri sınıfa asıyor. Her fasulye saksısında sıradaki kişiye ne kadar su kaldığını gösteren bir çizgi var."
+        "İkinci pazartesi öğle vakti çocuk kartı okuyup elindeki ibriği indiriyor. Domateslere pazar akşamı su verilmiş. Bugün yeniden fasulye ekecekleri kuru kasaya yöneliyor.",
+        "Pazartesi sabahı görevli sınıftaki kartı geri getiriyor. Devrilen saksı dışında her birinin yanında bir damla var. Çocuk boşluğa kırılan gövdeyi çiziyor ki kimse o fideyi sulamayı unuttuklarını sanmasın."
       ]
     }
   },
