@@ -6,41 +6,48 @@
     "minutes": 35,
     "summary": "Hinter dem Mond funkt jemand einen Notruf. Das Datum ist von morgen, die Stimme deine. Zwischen zwei Atemzügen klopft es dreimal an Glas.",
     "cast": "Pilotin Ada und ihr Bordcomputer NAR",
-    "mechanic": "Jede Aufnahme dauert drei Minuten. In zwölf Minuten gerät die Station in den Schatten. Halte die letzten drei für deine Entscheidung frei.",
+    "mechanic": "Jede der drei Aufnahmen dauert drei Minuten. Von den zwölf Minuten bis zum Schatten brauchst du die letzten drei in der Kapsel.",
     "tasks": [
-      "Gleiche die Uhren ab.",
-      "Lege die drei Tonspuren übereinander.",
-      "Orte den Sender."
+      "Gleiche die drei Tonspuren mithilfe der Uhr deines Vaters sekundengenau ab.",
+      "Entschlüssle die Klicks ab dem Moment, in dem dein Name fällt.",
+      "Entscheide, was du in die Kapsel mitnimmst."
     ],
     "dialogue": "Ada — Wie oft hast du mich gerettet? NAR — Ich habe mitgezählt, bis du eines Nachts damit aufgehört hast.",
     "choices": [
       {
         "action": "Den Notruf senden",
-        "ending": "Dein gestriges Ich hört das Klopfen und ändert den Kurs. Ada rückt in der Rettungskapsel zur Seite. Hinter der Scheibe schrumpft die Station. NARs Leuchte zählt wieder von vorn. Ein Blinken."
+        "ending": "Du sprichst den Satz zu Ende. „Auf keinen Fall andocken.“ Noch vor der letzten Silbe leuchtet draußen ein Triebwerk auf. Die Ada von gestern fliegt längsseits. Als sie dir im Verbindungstunnel die Hand reicht, stehen auf ihrem Handschuh dieselben Zahlen. Du drehst dich nach dem Speicher um. Ein loses Kabel baumelt im Spalt. Aus dem Funkgerät der anderen Ada liest NAR den Kurs für einen einzigen Fluggast vor. Du musst euer gemeinsames Gewicht durchgeben. Als du den Mund öffnest, sagt die andere Ada die Zahl für dich."
       },
       {
         "action": "Den Sender ausbauen",
-        "ending": "Endlich ist Ruhe im Cockpit. Du steckst NAR in die Buchse unter dem Sitz. „Ich werde dich morgen wecken.“ Zum ersten Mal spricht NAR im Futur."
+        "ending": "Du lässt den Sender auf dem Sitz und steckst NAR ein. Als die Kapsel sich löst, erlöschen zwei Zifferblätter. Auf dem dritten wandert der Sekundenzeiger zum ersten Mal über die Zwölf. Der Schatten der Station verschmilzt mit dem Mond. NAR liest den Kurs vor und bittet dich, den Gurt auf dem leeren Sitz zu schließen. „Warum?“ Eine Weile hörst du nur den Lüfter. „Da saß sonst immer jemand.“ Du ziehst den Gurt herüber und lässt die Schnalle einrasten. Diesmal bleibt dir auf dem Heimweg Zeit zum Schlafen."
       }
     ],
     "scenes": [
-      "Beim Andocken bleibt die Uhr deines Vaters stehen. Meistens helfen drei Klopfer aufs Glas. Beim dritten verstummt die Stimme im Kopfhörer.",
-      "NAR fragt, wie spät es auf deiner Armbanduhr ist. Du liest die Zeit auf die Sekunde genau ab. Auf der Scheibe erscheinen drei Zifferblätter, jeweils einen Tag auseinander. Nur die mittlere Uhr tickt. Als du das Ohr ans Glas legst, verstummt auch sie.",
-      "Ein Atemzug auf der ersten Spur. Ein metallisches Klicken auf der zweiten. Dein Name auf der dritten. Zusammen ergeben die Abstände zwischen den Klicks Koordinaten. NAR markiert einen einzigen Punkt auf der Karte. Deinen Sitz.",
-      "Du löst den Gurt. Der Punkt auf der Karte steigt kurz mit dir auf und fällt dann aufs Sitzpolster zurück. Etwas hat sich im Futter deines Fluganzugs verfangen. Ein Kupferdraht führt von deiner Tasche zu einer Naht, die du selbst genäht hast.",
-      "Du reißt das Futter auf. Am Sender steckt ein Zettel in deiner Handschrift. „Nimm NAR diesmal mit.“ Der Schatten streift den Fensterrand. Die Kapsel hat nur einen Stromanschluss. Für den Sender oder für NAR."
+      "Am zweiten Atemzug erkennst du, wer da um Hilfe ruft. Den ersten holst du durch die Nase. Beim zweiten legst du die Zunge über den abgebrochenen Zahn links, damit die kalte Luft nicht daran kommt. Das machst du erst seit gestern Abend, seit dem Olivenkern.",
+      "„Ada, auf keinen Fall ando…“ Dreimal klopft Metall gegen Glas. Deine Stimme setzt von vorn ein. Noch während deine Zunge nach dem Kern sucht, rasten die beiden Kopplungsringe ein. Der Gurt schneidet dir in die Brust. Die Stationsuhr und die Uhr in deiner Tasche bleiben gleichzeitig stehen.",
+      "Vier rote Markierungen leuchten auf der Frontscheibe auf. NAR zeigt dir die Riegel, die sich nicht mehr lösen lassen. Das Wartungsschiff hängt fest. Hinten ist die Rettungskapsel für zwei Personen noch intakt. Du kannst sie fliegen. Aber bis der Relaissatellit hinter dem Horizont verschwindet, schaffst du auf dieser Seite des Mondes die Kursberechnung nicht mehr.",
+      "„Noch zwölf Minuten bis zum Schatten“, sagt NAR. „Ich öffne die Aufnahmen.“",
+      "Du holst die Uhr deines Vaters hervor. Wenn sie stehen blieb, klopfte er dreimal mit dem Fingernagel aufs Glas. Zweimal kräftig und einmal so sacht, dass er manchmal selbst das Ohr ans Handgelenk legte, um den dritten Schlag zu hören. Du machst es ihm nach. Der Sekundenzeiger rückt vor. Die Stimme im Kopfhörer verstummt.",
+      "NAR lässt sich die Uhrzeit auf die Sekunde genau vorlesen. Auf der Scheibe erscheinen drei Zifferblätter. Links das Datum von gestern, als du auf die Station eingeschwenkt bist. In der Mitte die Gegenwart. Rechts der morgige Tag, die Minute, in der der Notruf abgesetzt wurde. Alle drei Sekundenzeiger haken an derselben Stelle. Du schiebst die Zifferblätter übereinander.",
+      "Drei Minuten lang hörst du nur deinen Atem. Du schluckst. Im selben Augenblick schluckt die Frau auf der Aufnahme. Du versuchst es noch einmal. Diesmal ist sie schneller. „Nächste Spur“, sagst du. Sie läuft schon.",
+      "Auf dem Handschuhrücken notierst du die Abstände zwischen den Klicks auf der zweiten Spur. Lang, kurz, kurz. Jahrelang hast du die Positionssignale havarierter Schiffe nach Gehör entschlüsselt. Du setzt dort an, wo auf der dritten Spur dein Name fällt. Ein Punkt leuchtet auf der Karte auf. Für einen Moment siehst du die ganze Station. NAR vergrößert den Ausschnitt. Wartungsschiff. Cockpit. Dein Sitzpolster.",
+      "Neun Minuten sind um. Du löst den Gurt. Der Punkt hebt sich mit dir und fällt zurück. Ein Kupferdraht führt bis in die Tasche deines Fluganzugs. Das andere Ende ist ins Sitzfutter eingenäht. Du nimmst den Faden immer doppelt und rollst den letzten Knoten unter dem Daumen, wie deine Mutter es dir gezeigt hat. Einmal mit dem Nagel darüber, und du weißt, wer hier genäht hat.",
+      "Unter dem Futter liegen ein handtellergroßer Sender und ein gefalteter Zettel. Vorn die Speisekarte von gestern, hinten deine Handschrift. „Nimm NAR diesmal mit.“ Du hältst den Zettel vor die Kamera. Während du darauf wartest, dass NAR vorliest, fällt dir auf, dass NAR auch wartet.",
+      "Du steigst in die Kapsel. Der Hauptantrieb hat eine eigene Batterie. Die einzige Buchse unter dem Sitz reicht entweder für den Sender oder für NARs Speicher. Mit dem Sender erreichst du die Ada von gestern. Sie kann den Kurs ändern und dich mit einem heilen Schiff abholen. Mit NAR kannst du den Heimweg berechnen. Dann schickt diesmal niemand den Ruf, den du gestern gehört hast.",
+      "Ein dünner Schatten streift den Fensterrand. Du ziehst NAR aus der Halterung. Das Kabel reicht gerade bis auf deine Knie. Unter deinen Fingern regt sich etwas. Einmal, zweimal. Für den dritten Schlag hältst du das Gehäuse ans Ohr."
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "category": "science-fiction",
     "addedAt": "2026-12-23T21:55:51+03:00",
     "genres": [],
     "sideQuest": {
-      "goal": "Finde heraus, wer klopft",
-      "action": "Blende den Atem aus",
-      "discovery": "Nach dem dritten Klopfen hörst du den Startton von NAR.",
+      "goal": "Den dritten Schlag heraushören",
+      "action": "Den Atem ausblenden und am Speicher lauschen",
+      "discovery": "Nach zwei harten Schlägen zieht NARs Startrelais an. Da ist der leise dritte Schlag. Auf eurem ersten gemeinsamen Flug hat NAR deinen Vater über Funk gehört. Seitdem übt NAR den Rhythmus, um dich damit zu wecken.",
       "consequences": [
-        "Ada zieht eine zweite Uhr hervor. Beide blieben in derselben Sekunde stehen.",
-        "NAR weckt dich mit dreimaligem Klopfen. Die Uhr läuft ohne Aufziehen."
+        "Auch die andere Ada holt eine Uhr aus der Tasche. Sie klopft zweimal und wartet. Du schaltest den Funk ein und hältst das Mikrofon ans Uhrglas. Diesmal hört ihr beide den dritten Schlag.",
+        "Am Morgen klopft NAR zweimal und hält inne. Mit geschlossenen Augen klopfst du zum dritten Mal. „Ein bisschen leiser“, sagt NAR. Genau das hat dein Vater immer gesagt."
       ]
     }
   },
@@ -51,49 +58,55 @@
     "minutes": 25,
     "summary": "Mit jeder Drehung des Leuchtfeuers kommt ein Schiff den Klippen näher. Laut Hafenbuch ist es vor vierzig Jahren gesunken.",
     "cast": "Ekin vom Leuchtturm und der Junge Cem am Funkgerät",
-    "mechanic": "Im Licht rückt das Schiff vor, im Dunkeln kommen Schritte die Treppe herauf. Die Linse lässt sich nur einmal arretieren.",
+    "mechanic": "Im Licht rückt die Fähre näher. Im Dunkeln steigt jemand die Treppe herauf. Du kannst die Linse nur einmal feststellen.",
     "tasks": [
-      "Lies die Nummer am Bug.",
-      "Suche die Passagierliste.",
-      "Folge dem Glockenseil."
+      "Lies die Nummer am Bug ab, wenn das Licht darüberstreicht.",
+      "Finde anhand der Liste heraus, wem das vierzigste Glas gehört.",
+      "Geh dem Glockenseil nach und entscheide, wohin das Licht fallen soll."
     ],
     "dialogue": "Cem — Wartet Mama noch am Steg? Ekin — Den Steg gibt es nicht mehr, Cem. Die Glocke haben wir noch.",
     "choices": [
       {
         "action": "Die Glocke anstrahlen",
-        "ending": "Vierzig Schläge. Zwei Spuren nasser Füße führen nebeneinander zurück ins Meer. Morgens steht dein Name auf der ersten Seite des Wachbuchs. Dein Dienst begann am Tag des Untergangs."
+        "ending": "Du drückst den Stift hinein. Im weißen Lichtkreis an der Glocke steht eine Frau auf. Sie schlägt mit einem Teelöffel gegen die Glocke. Mit jedem Schlag erlischt auf der Fähre ein Licht. Beim neununddreißigsten geht deine Tür auf. Cem nimmt sein Glas vom Tisch und dreht die scharfe Kante von den Lippen weg. Den letzten Schlag tut er selbst. Zwei Paar nasse Fußspuren führen zum Meer. Morgens schlägst du zur Wachablösung die erste Seite des Buchs auf. Unter deinem Namen steht das Datum deines Dienstantritts. Die Nacht, in der die Fähre sank."
       },
       {
         "action": "Aufs Meer leuchten",
-        "ending": "Das Schiff folgt dem Licht von den Klippen fort. Cems Stimme wird zu einem dünnen Pfeifen. Am Morgen stehen trockene Kinderschuhe vor der Tür. Der Sand darin ist noch warm."
+        "ending": "Du richtest das Licht aufs Meer und lässt den Stift einrasten. Die Fähre beschreibt einen weiten Bogen. Als sie die Klippen passiert, winkt aus jedem Fenster gleichzeitig eine Hand. Cems Stimme geht in einen dünnen, hohen Pfeifton über. Der alte Wärter steigt aus dem Morgenbus. »Die Gläser?« Du hast beide gespült und ins Regal gestellt. Er schaut auf die trockenen Kinderschuhe vor der Tür, dann auf dich. Als du einen hochhebst, rieselt warmer Sand in deine Hand. Vorn im anderen rauscht noch das Meer."
       }
     ],
     "scenes": [
-      "Deine erste Nachtwache. Kaum rührst du den Zucker in den Tee, hört ein Kind über Funk den Löffel klirren. „Für mich auch ein Stück.“ Du wischst mit dem Ärmel über die Scheibe. Am Bug erscheint eine weiße 47.",
-      "Es knistert im Funkgerät, dann klirren lauter Teelöffel. Eine Frau zählt die Tassen beim Abräumen. Bei der vierzigsten fängt sie von vorn an. Der Junge flüstert, seine stehe unter der Bank. „Nicht verraten.“ Du holst das alte Fahrtenbuch aus der Schublade.",
-      "Auf der Liste der 47 hat eine Frau jedes Jahr am selben Tag einen Strich neben Cems Namen gesetzt. Neununddreißig Striche. Im Falz liegt der Bleistift, frisch gespitzt für den vierzigsten.",
-      "Auf halber Höhe wechseln die Striche die Farbe. Du streichst mit der flachen Seite der Mine über das nächste Blatt. In den Rillen kommt die Zeichnung einer Kinderhand zum Vorschein. Unter einer Bank mit vier Beinen steht eine sorgfältig schraffierte Tasse. Darauf ist dein Leuchtturm zu sehen.",
-      "Du hältst das Licht an. Nackte Füße klatschen auf die Stufen. Das Seil der alten Stegglocke läuft durchs Treppenauge nach oben. Am Ende ist deine Hand. Du weißt nicht mehr, wann du zugegriffen hast."
+      "Zur Wachablösung stellt dir der alte Wärter zwei Teegläser hin. Bei einem ist ein winziges Stück aus dem Rand gebrochen. Gleich darunter hat er mit Nagellack einen Punkt gemacht. »Dann trinkt der Kleine von der anderen Seite.« Er nimmt immer zwei Stufen auf einmal, sonst verpasst er den letzten Bus. Du kommst gar nicht dazu, ihn zu fragen, welchen Kleinen er meint.",
+      "Um Mitternacht drückt der Nebel gegen die Scheiben. Du gießt Tee ein und rührst ein einziges Mal um. Aus dem Funkgerät kommt eine Kinderstimme. »Für mich auch einen. Mit einem Stück Zucker.«",
+      "Bevor du die Sprechtaste drückst, trocknest du dir die Hand ab. Gleich bei der ersten Wache Tee übers Funkgerät kippen, das würdest du dir ein Leben lang anhören müssen. »Wie heißt du?« Die Antwort kommt so dicht hinter dir, dass du beim Umdrehen das zweite Glas mit dem Ellbogen umstößt. »Cem. Und du heißt Ekin. Steht auf deiner Schürze.«",
+      "Du wischst mit dem Ärmel über die Scheibe. Der Lichtkegel streicht durch den Nebel. Am Bug einer Fähre leuchtet eine weiße 47 auf. Beim nächsten Umlauf erkennst du die Rostspur unter der Zahl. Beim dritten ein Paar Kinderschuhe, die zwischen den Stäben der Reling klemmen. Zwischen Bug und Klippen liegt nur noch ein Streifen schwarzen Wassers.",
+      "Du hältst das Wachbuch vor die Linse. Der Bug kommt zum Stehen. Unten löst sich eine nasse Fußsohle von einer Eisenstufe. Dann die nächste. Du lässt das Buch sinken. Stille. Einer der Schuhe rutscht durch die Reling und verschwindet im Nebel, noch ehe er aufs Wasser trifft.",
+      "Aus dem Lautsprecher klingt das Löffelklirren eines ganzen Speisesaals. Eine Frau zählt beim Abräumen die Gläser. »Neununddreißig.« Sie stockt. »Eins fehlt.« Cem flüstert jetzt. »Meins steht unter der Bank. Wenn Mama fertig ist mit Zählen, denkt sie, wir sind da. Wir haben doch noch gar nicht angelegt.«",
+      "In der untersten Schublade findest du die Liste von damals. Heute Nacht vor vierzig Jahren, vierzig Fahrgäste und eine Frau, die Tee ausschenkte. Unter »Überlebende« steht nur ihr Name. Kaum war sie an Land, setzte sie sich unter die Glocke am Steg. Bei jedem Schiffspfiff, so steht es im Bericht, sei sie aufgestanden und habe die Gläser wieder von vorn gezählt.",
+      "Neben Cems Namen stehen neununddreißig Striche. Jedes Jahr in dieser Nacht ist einer dazugekommen. Nach dem neunzehnten hat jemand mit Bleistift weitergemacht. Im Falz des Wachbuchs liegt ein frisch gespitzter Stift. Auf der Rückseite des Blatts kannst du feine Druckspuren ertasten.",
+      "Du streichst mit der flachen Seite der Mine darüber. Eine Bank mit vier Beinen kommt zum Vorschein. Darunter ein Teeglas. Auf dem Glas dein Leuchtturm und dicht unter dem Rand ein Punkt. Du stellst das angeschlagene Glas auf die Zeichnung. Die Frau meldet sich über Funk. »So. Jetzt sind alle da.«",
+      "Diesmal kommen die Schritte auch im Licht näher. Du trittst auf den Absatz und schaust hinunter. Ein nasses Seil läuft durchs Treppenauge nach oben und gleitet durch deine Hand. Du weißt gar nicht mehr, wann du zugegriffen hast. Die Glocke vom Steg hängt auf der Landseite des Turms über der Tür. Ihr Klöppel fehlt seit Jahren.",
+      "Die Spitze des Arretierstifts ist abgebrochen. Drückst du ihn hinein, sitzt die Linse bis morgen früh fest. Zeigst du der Fähre den Weg aufs offene Meer, kann sie den Klippen ausweichen. Beleuchtest du die Glocke, bleibt noch Zeit, Cem zu rufen. Im Funkgerät scharrt ein Stuhl. Draußen vor deiner Tür warten zwei nackte Füße."
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "category": "horror",
     "addedAt": "2026-12-23T21:55:51+03:00",
     "genres": [],
     "sideQuest": {
-      "goal": "Finden Sie das zweite Glockenseil",
-      "action": "Bei jeder Drehung des Balkens gleitet ein nasser Knoten am Messinghaken vorbei. Wo kann man eine Spur hinterlassen, die bleiben wird?",
+      "goal": "Finde heraus, wer am Seil zieht",
+      "action": "Bei jedem Umlauf streift ein nasser Knoten den Messinghaken. Wo bringst du eine feste Markierung an, um zu sehen, ob derselbe Knoten wieder vorbeikommt?",
       "investigation": {
-        "clue": "Das Seil riecht nach dem Teer, der auf dem alten Pier verwendet wurde. Der Hafen hat vor Jahren jeden Holzpfosten ersetzt, und doch lösen sich immer noch kleine Flocken frischen Teers am Ärmel.",
+        "clue": "Das Seil riecht nach dem Teer vom alten Steg. Den letzten Pfahl haben sie vor Jahren gezogen. Der Teer an deinem Ärmel klebt noch.",
         "options": [
           "Auf dem beweglichen Knoten",
           "Am Haken"
         ],
         "answer": 1
       },
-      "discovery": "Eine Schlagschnur am Haken berührt bei jeder Drehung einen anderen Knoten. Das Seil ist eine Schlaufe. Ein zweites Paar Hände füttert es vom Pier aus.",
+      "discovery": "An deinem Kreidestrich am Haken gleitet erst ein einfacher Knoten vorbei, dann ein doppelter. Eine Runde später ist der einfache wieder da. Das Seil läuft im Kreis. Du lockerst den Griff. Unten wartet jemand darauf. So viel Seil du nachgibst, so viel zieht er ein.",
       "consequences": [
-        "Nach dem vierzigsten Schlag erscheint Kreide auf zwei Handflächen im Pflichtbuch. Ein Druck ist viel kleiner als Ihrer.",
-        "Im linken Schuh befindet sich ein kalkhaltiger Daumenabdruck. Lassen Sie den Haken so niedrig, dass ein Kind ihn erreichen kann."
+        "Beim Zuklappen siehst du auf zwei gegenüberliegenden Seiten je einen weißen Handabdruck. Der kleine Finger der kleineren Hand reicht genau bis ans Ende des Kreidestrichs auf deiner Handfläche.",
+        "Im linken Schuh ist ein Daumenabdruck aus Kreide. Vor der Wachablösung schraubst du den Messinghaken ab und setzt ihn so tief, dass auch ein Kind ihn erreichen kann."
       ]
     }
   },
@@ -106,48 +119,52 @@
     "cast": "Gärtnerlehrling Lale und ein alter Granatapfelbaum",
     "mechanic": "Übertrage den Frühling von einer Pflanze auf die andere. Beim vierten Zug wird es Winter. Bis zum Gießen kannst du jeden Zug zurücknehmen.",
     "tasks": [
-      "Lass die Rose blühen.",
-      "Lege die Rinne im Schatten frei.",
-      "Lenke den letzten Tropfen."
+      "Lass die Rose vor dem vierten Zahn aufblühen.",
+      "Folge dem Schatten zum Riemen und räume die Rinne frei.",
+      "Entscheide, welchen Weg du mit fünf Maß Wasser öffnest."
     ],
     "dialogue": "Lale — Wer kennt noch den Weg, wenn du verdorrst? Baum — Was meinst du, was in einem Samen steckt?",
     "choices": [
       {
         "action": "Den Baum gießen",
-        "ending": "Wurzeln brechen das alte Flussbett auf. Wasser sprudelt aus dem Dorfbrunnen. Im Garten steht nur noch ein Baum. Im Herbst schenkst du jedem Kind einen Granatapfelkern."
+        "ending": "Du verschließt die Rinne zur Saat mit der Sandale. Beim fünften Maß heben die Wurzeln den Stein an. Aus dem Dorf erst ein Schrei, dann das Scheppern von Blech. Deine Schwester füllt ihre Dosen an dem Brunnen, der seit Jahren trocken liegt. Sieben Familien laden ihr Gepäck wieder ab. Ihr begleitet die anderen noch ein gutes Stück, ehe ihr umkehrt. Im Herbst trägt der Baum seine erste Frucht auf Augenhöhe. Deine Schwester zählt die Kerne ab. Den Anteil der Kinder, die fortgezogen sind, legt sie in eine alte Dose."
       },
       {
         "action": "Die Saat gießen",
-        "ending": "Morgens schweigen die Zweige. Du gibst der Karawane die Setzlinge in kleinen Dosen mit. Ein Jahr später erzählt das erste heimkehrende Kind, es habe den Weg ohne die Sterne gefunden."
+        "ending": "Du klemmst die Sandale in die Rinne zum Baum und gießt eine Dose nach der anderen. Die letzten zwei Maß trägst du zu den Wurzeln. Bis zum nächsten Abend bleibst du beim Baum. Er gibt dir alle Geheimnisse deiner Kindheit zurück, eins nach dem anderen. An eins erinnert er sich falsch. Du lässt es dabei. Im nächsten Frühjahr pflanzt deine Schwester das erste Bäumchen an der Biegung des Karawanenwegs. Bis zum Platz für das dritte findet ihr ohne die Sterne. In den Pfahl daneben schnitzt du das spiegelverkehrte L von der Sandale."
       }
     ],
     "scenes": [
-      "Jeden Morgen zeichnete dein Meister eine Karte auf deine Handfläche. Die Linie, die an seinem Todestag unvollendet blieb, endet am trockenen Tor der Oase. Als du den Krug absetzt, schlingt sich eine Wurzel um deinen Knöchel.",
-      "Mit dem Krughenkel schiebst du die Wurzel beiseite. Unter ihrer Spitze dreht sich ein kleines Steinrad im Staub. Als Kind standest du hier bis zu den Knien im Wasser und hast die Umdrehungen gezählt, bis dein Lehrer dich zum Essen rief.",
-      "Du schenkst der Rose den Frühling der Minze. Die Minze vergilbt. Auf der Steinmauer ergänzt der Schatten der Rose die fehlende Linie. Mit den Fingernägeln legst du eine verzweigte Rinne frei.",
-      "Du legst die Handfläche auf den Schatten. Die Linie läuft über eine alte Narbe am Daumen bis zu einem losen Ziegel. Dahinter liegt eine vom Salz ganz steife Kindersandale. Der Lederriemen passt noch immer genau um dein Handgelenk.",
-      "Ein Arm führt zum Baum, der andere zur Saat, die morgen mit der Karawane weiterzieht. Das Wasser reicht nur für einen. Zum ersten Mal zeichnest du selbst auf der Karte deines Meisters weiter."
+      "Seit der Beerdigung hältst du die rechte Hand zur Faust geballt. Heute Morgen ist dein Meister mitten im Zeichnen gestorben. Auf deinem Handteller eine halbe Karte. Hebst du den Daumen, verwischst du den letzten Tintenstrich. Links trägst du einen Krug mit acht Maß Wasser. Am Tor klemmst du ihn gegen die Hüfte und hebst die Klinke mit den Zähnen an.",
+      "Eine Wurzel schlingt sich um deinen Knöchel. »Schon wieder nur ein Schuh, Lale?« Die ersten Worte, die der alte Granatapfelbaum je an dich gerichtet hat. Seit du klein bist, erzählst du ihm jeden Tag etwas. Hätte er dir auch nur einmal geantwortet, wärst du mit deinen Geheimnissen vorsichtiger gewesen.",
+      "Mit dem Krughenkel schiebst du die Wurzel beiseite. Darunter liegt ein kleines Steinrad. Früher ging dir hier das Wasser bis an die Knie. Einmal wolltest du das Rad mit dem Fuß anhalten. Da hat die Strömung dir eine Sandale mitgerissen. Als dein Meister dich herauszog, hast du dir in den Daumen geschnitten. Jetzt öffnest du die Hand. Genau an der Narbe hört der Strich auf.",
+      "Durch einen Sprung im Krug sind unterwegs drei Maß ausgelaufen. Fünf bleiben dir. Im Dorf packen alle für die Karawane, die im Morgengrauen aufbricht. Deine kleine Schwester hat schon drei leere Öldosen für die Setzlinge auf eine Schnur gefädelt. Sie will ganz hinten gehen und den ganzen Weg über mit den Dosen auf den Steinen Musik machen.",
+      "Vier Kerben am Rad, in jeder ein Sandkorn. Du drehst es einen Zahn weiter. Der Frühling wandert von der Minze zur Rose. Die Minze wird gelb. Der Schatten der Rose wächst an der Mauer um einen Fingerbreit. Du drehst zurück. Die Knospe schließt sich und es riecht nach zerdrückten Minzblättern. Unter dem Rad steht: »Beim vierten Zahn kommt der Frost.«",
+      "Diesmal wählst du beim ersten Zahn die Minze, beim zweiten die Weinrebe und beim dritten das Basilikum, das du selbst gepflanzt hast. Als das letzte Blatt vergilbt, geht die Rose auf. Ihr Schatten reicht bis zu einem losen Ziegel. Dahinter steckt eine vom Salz steife Sandale. In die Sohle hast du mit einem Nagel deinen Namen geritzt. Das erste L ist spiegelverkehrt.",
+      "Du löst den Riemen und fädelst ihn durch die Rinne. Mit einem Ruck ziehst du das alte Wurzelgeflecht in einem Stück heraus. Darunter teilt sich die Rinne. Ein Arm führt zum Baum. Mit fünf Maß erreichen seine Wurzeln das alte Flussbett. Der andere führt zur Saat für die Karawane. Ein Maß pro Dose reicht.",
+      "Du fragst den Baum, was er mit zwei Maß anfangen könnte. »Bis morgen Abend könnte ich mich noch mit dir unterhalten.« Und dann? Hoch über dir reibt ein Ast am anderen. Bei diesem Geräusch bist du früher immer eingeschlafen. Du legst eine Hand auf die Rinde und wartest noch ein wenig.",
+      "Hinter der Mauer stellt deine Schwester die erste Dose ab. Dann die zweite. Die dritte behält sie in der Hand. In der letzten Kerbe zittert ein Sandkorn. Mit dem Absatz der Sandale lässt sich jeder der beiden Arme genau verschließen."
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "category": "puzzles",
     "addedAt": "2026-12-23T21:55:51+03:00",
     "genres": [],
     "puzzle": {
-      "question": "Die Wurzeln brauchen fünf Maß Wasser, die Samen drei. Unterwegs verlierst du drei Maß. Wie viele Maß musst du mindestens mitnehmen?",
+      "question": "Die Wurzeln brauchen fünf Maß und die Saat drei. Unterwegs sind drei Maß ausgelaufen. Wie viele Maß hättest du mindestens mitnehmen müssen, um beides zu gießen?",
       "answer": 11,
       "solution": "5 + 3 + 3 = 11"
     },
     "sideQuest": {
-      "goal": "Rette das Wasser im Brunnen",
-      "action": "Zwei Schalen enthalten je drei Maß. Zwei Maß in einer Schale sind Sand. Wie viel Maß Wasser bleiben?",
+      "goal": "Entziffere die Schrift im Brunnen",
+      "action": "Am Grund des Brunnens stehen zwei randvolle Steinschalen. Jede fasst drei Maß. Insgesamt enthalten sie zwei Maß Sand, der Rest ist Salzwasser. Wie viele Maß Salzwasser bleiben nach dem Filtern?",
       "challenge": {
         "answer": 4,
         "solution": "2 × 3 − 2"
       },
-      "discovery": "Du filterst vier Maß in einen Krug.",
+      "discovery": "Du spritzt vier Maß Salzwasser an die Brunnenwand. Beim Trocknen bleibt Salz in den Vertiefungen zurück. Die Namen dreier Brunnen in der Handschrift deines Meisters. Du überträgst die kleinen Pfeile und die Gehzeiten von Brunnen zu Brunnen auf deine Handfläche.",
       "consequences": [
-        "Mit dem Krug bringt die Karawane drei Setzlinge durch.",
-        "Der Krug unter dem Granatapfelbaum springt im Winter. Im Frühling wächst ein Trieb durch den Riss."
+        "Ehe die Karawane außer Sicht ist, holst du den letzten Kameltreiber ein und zeichnest auch ihm die Brunnen auf die Hand. Im Winter erfährst du aus einem Brief, welche Familie am dritten Brunnen geblieben ist.",
+        "Der Pfeil zum zweiten Brunnen zeigt in die falsche Richtung. Du drückst deine Handfläche auf die deiner Schwester. Jetzt stimmt der Pfeil. Dein Meister hat auf diesem Wegstück jemanden an der Hand gehalten. Ihr macht es genauso."
       ]
     }
   },

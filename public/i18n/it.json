@@ -6,41 +6,48 @@
     "minutes": 35,
     "summary": "Da dietro la Luna arriva una richiesta di soccorso datata domani. La voce è la tua. Tra un respiro e l’altro, tre colpi sul vetro.",
     "cast": "Ada, pilota, e NAR, il computer di bordo",
-    "mechanic": "Ogni traccia dura tre minuti. Tra dodici la stazione entrerà in ombra. Tieni gli ultimi tre per decidere.",
+    "mechanic": "Le tre registrazioni durano tre minuti ciascuna. Dei dodici minuti che restano prima dell’ombra, tieni gli ultimi tre per la capsula.",
     "tasks": [
-      "Sincronizza gli orologi.",
-      "Sovrapponi le tre tracce.",
-      "Localizza il trasmettitore."
+      "Usa l’orologio di tuo padre per sincronizzare le tre tracce al secondo.",
+      "Decifra gli scatti a partire dal momento in cui senti il tuo nome.",
+      "Decidi cosa portare nella capsula."
     ],
     "dialogue": "Ada — Quante volte mi hai salvata? NAR — Ho tenuto il conto fino alla notte in cui hai smesso tu.",
     "choices": [
       {
         "action": "Ripeti la chiamata",
-        "ending": "L’Ada di ieri sente i colpi e cambia rotta. Ti fa posto nella capsula di salvataggio. Oltre il vetro la stazione si fa piccola. La spia di NAR ricomincia a contare. Un lampo."
+        "ending": "Finisci la frase. «Per nessun motivo devi attraccare.» Prima dell’ultima sillaba, fuori si accende un motore. L’Ada di ieri ti affianca. Quando ti tende la mano nel tunnel di passaggio, sul suo guanto vedi le stesse cifre. Ti giri per prendere la scatola. Un cavo penzola nel vuoto. Alla radio dell’altra Ada, NAR legge la rotta calcolata per una sola passeggera. Devi comunicargli il peso di tutte e due. Apri la bocca e l’altra Ada risponde al posto tuo."
       },
       {
         "action": "Scollega il trasmettitore",
-        "ending": "Finalmente in cabina cala il silenzio. Colleghi NAR alla presa sotto il sedile. «Domattina ti sveglierò io.» È la prima volta che usa il futuro."
+        "ending": "Lasci il trasmettitore sul sedile e colleghi NAR. Al distacco della capsula si spengono due quadranti. Sull’ultimo la lancetta dei secondi supera finalmente il dodici. L’ombra della stazione si confonde con la Luna. NAR legge la rotta, poi ti chiede di allacciare la cintura del sedile vuoto. «Perché?» Per un po’ senti solo la ventola. «Di solito lì c’era sempre qualcuno.» Tiri la cintura finché la fibbia scatta. Per una volta, al ritorno, avrai tempo di dormire."
       }
     ],
     "scenes": [
-      "All’attracco si ferma l’orologio di tuo padre. Di solito bastano tre colpetti sul vetro. Al terzo la voce in cuffia tace.",
-      "NAR ti chiede che ora segna l’orologio. Leggi anche i secondi. Sul vetro compaiono tre quadranti, a un giorno di distanza l’uno dall’altro. Solo quello in mezzo fa tic tac. Appoggi l’orecchio al vetro e anche quello tace.",
-      "Un respiro sulla prima traccia. Uno scatto metallico sulla seconda. Il tuo nome sulla terza. Ascoltandole insieme, ricavi dagli intervalli fra gli scatti una serie di coordinate. NAR illumina un punto sulla mappa. Il tuo sedile.",
-      "Slacci l’imbracatura. Il punto sulla mappa si alza con te per un istante, poi ricade sul sedile. Qualcosa si è impigliato nella fodera della tuta di volo. Un filo di rame va dalla tasca a una cucitura che hai fatto tu stessa.",
-      "Strappi la fodera. Sul trasmettitore c’è un biglietto scritto di tuo pugno. «Stavolta porta con te anche NAR.» L’ombra sfiora l’oblò. Nella capsula c’è una sola presa. O il trasmettitore o NAR."
+      "Al secondo respiro riconosci la persona che chiede aiuto. Il primo lo fai col naso. Al secondo ripieghi la lingua per riparare dall’aria fredda il dente rotto a sinistra. È un’abitudine che hai preso solo ieri sera a cena, dopo quel nocciolo d’oliva.",
+      "«Ada, per nessun motivo devi attrac…» Tre colpi metallici sul vetro. La tua voce ricomincia da capo. Stai ancora cercando il nocciolo con la lingua quando gli anelli d’attracco si agganciano. L’imbracatura ti stringe il petto. L’orologio della stazione e quello che hai in tasca si fermano insieme.",
+      "Sul parabrezza NAR segna in rosso i quattro fermi che non rispondono al comando di sgancio. La navetta di manutenzione è bloccata. A poppa la capsula di salvataggio a due posti è intatta. Sai pilotarla. Ma su questa faccia della Luna non farai in tempo a calcolare la rotta prima che il satellite ripetitore scenda sotto l’orizzonte.",
+      "«Dodici minuti all’ingresso in ombra», dice NAR. «Apro le registrazioni.»",
+      "Tiri fuori l’orologio di tuo padre. Quando si fermava lui batteva tre volte l’unghia sul vetro. Due colpi secchi e un terzo così lieve che a volte, per sentirlo, si portava il polso all’orecchio. Fai come lui. La lancetta dei secondi riparte. La voce in cuffia tace.",
+      "NAR ti chiede di leggere l’ora fino ai secondi. Sul vetro compaiono tre quadranti. A sinistra la data di ieri, nell’istante in cui hai virato verso la stazione. Al centro, adesso. A destra, domani, il minuto in cui è partita la richiesta di soccorso. Le tre lancette dei secondi si inceppano nello stesso punto. Con un dito fai scorrere i quadranti uno sull’altro.",
+      "Per i primi tre minuti ascolti soltanto il tuo respiro. Deglutisci. Nello stesso istante deglutisce la donna nella registrazione. Ci riprovi. Questa volta ti precede. «La prossima traccia», dici. NAR l’ha già avviata.",
+      "Sul dorso del guanto annoti gli intervalli fra gli scatti della seconda traccia. Lungo, breve, breve. Per anni hai decifrato a orecchio i segnali di posizione delle navette in avaria. Cominci a contare da dove senti il tuo nome sulla terza traccia. Un punto si accende sulla mappa. Per un istante vedi la stazione intera. NAR ingrandisce l’immagine. La navetta. La cabina. Il cuscino su cui sei seduta.",
+      "Sono passati nove minuti. Slacci l’imbracatura. Il punto si solleva con te e ricade. Un filo di rame arriva fino alla tasca della tuta di volo. L’altro capo è cucito nella fodera del sedile. Quando cuci usi sempre il filo doppio e arrotoli l’ultimo nodo sotto il pollice, come ti ha insegnato tua madre. Ti basta passarci sopra l’unghia per riconoscerlo.",
+      "Scuci la fodera. Dentro ci sono un trasmettitore grande quanto il palmo della mano e un foglietto piegato in due. Da un lato il menù di ieri, dall’altro una frase di tuo pugno. «Stavolta porta con te anche NAR.» Mostri il biglietto alla telecamera. Mentre aspetti che NAR lo legga ad alta voce, ti accorgi che anche NAR sta aspettando.",
+      "Passi nella capsula. Il motore principale ha una batteria propria. L’unica presa sotto il sedile può alimentare il trasmettitore oppure la memoria di NAR. Col trasmettitore la richiesta di soccorso arriverà all’Ada di ieri. Potrà cambiare rotta e venire a prenderti con la navetta intatta. Se colleghi NAR, calcolerà la rotta di ritorno. Stavolta nessuno invierà la chiamata che hai ricevuto ieri.",
+      "Un filo d’ombra sfiora l’oblò. Sfili NAR dal supporto. Il cavo è lungo appena quanto basta per appoggiare la scatola sulle ginocchia. Sotto le dita qualcosa si muove. Una volta, due volte. Per sentire il terzo colpo porti la scatola all’orecchio."
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "category": "science-fiction",
     "addedAt": "2026-12-23T21:55:51+03:00",
     "genres": [],
     "sideQuest": {
-      "goal": "Scopri chi bussa",
-      "action": "Escludi il respiro dalla traccia",
-      "discovery": "Al terzo colpo senti NAR avviarsi.",
+      "goal": "Distinguere il terzo colpo",
+      "action": "Escludi il respiro dalla traccia e ascolta il modulo di memoria",
+      "discovery": "Dopo due colpi secchi scatta il relè di avviamento di NAR. Eccolo, il terzo colpo. Durante il vostro primo volo insieme NAR ha sentito tuo padre alla radio. Da allora si esercita a riprodurre quel ritmo per svegliarti.",
       "consequences": [
-        "Ada estrae un altro orologio. Si sono fermati allo stesso secondo.",
-        "NAR ti sveglia con tre colpi. L’orologio va senza bisogno di caricarlo."
+        "Anche l’altra Ada tira fuori un orologio. Batte due colpi e aspetta. Accendi la radio e avvicini il microfono al vetro. Questa volta sentite entrambe il terzo colpo.",
+        "La mattina NAR batte due colpi e si ferma. Senza aprire gli occhi dai tu il terzo. «Un po’ più piano», dice NAR. Proprio come diceva tuo padre."
       ]
     }
   },
@@ -51,49 +58,55 @@
     "minutes": 25,
     "summary": "A ogni giro del faro una nave si avvicina agli scogli. Secondo il registro del porto è affondata quarant’anni fa.",
     "cast": "Ekin, di guardia al faro, e Cem, un bambino alla radio",
-    "mechanic": "Alla luce avanza la nave. Al buio salgono i passi. Puoi bloccare la lente una volta sola.",
+    "mechanic": "La luce fa avanzare il traghetto. Al buio qualcuno sale le scale. Puoi bloccare la lente una volta sola.",
     "tasks": [
-      "Leggi il numero a prua.",
-      "Cerca la lista dei passeggeri.",
-      "Segui la corda della campana."
+      "Leggi il numero del traghetto al passaggio della luce.",
+      "Scopri sull’elenco a chi appartiene il quarantesimo bicchiere.",
+      "Segui la corda della campana e scegli dove puntare la luce."
     ],
     "dialogue": "Cem — La mamma mi aspetta ancora sul pontile? Ekin — L’hanno smontato, Cem. Ci resta la campana.",
     "choices": [
       {
         "action": "Illumina la campana",
-        "ending": "Quaranta rintocchi. Due file di impronte bagnate tornano al mare fianco a fianco. Al mattino il tuo nome è sulla prima pagina del registro di guardia. Hai preso servizio il giorno del naufragio."
+        "ending": "Spingi il perno fino in fondo. Nel cerchio bianco che illumina la campana si alza una donna. Con un cucchiaino batte sulla campana. A ogni colpo si spegne una finestra del traghetto. Al trentanovesimo si apre la tua porta. Cem prende il bicchiere dal tavolo e lo gira per non tagliarsi le labbra. L’ultimo rintocco lo dà lui. Due file di impronte bagnate scendono verso il mare. Al mattino, per il cambio della guardia, apri il registro alla prima pagina. Sotto il tuo nome c’è la data della tua entrata in servizio. La notte del naufragio."
       },
       {
         "action": "Punta al largo",
-        "ending": "La nave segue la luce lontano dagli scogli. La voce di Cem si riduce a un fischio. All’alba trovi un paio di scarpe da bambino, asciutte, sulla soglia. Dentro, la sabbia è ancora calda."
+        "ending": "Punti la luce al largo e lasci scattare il perno. Il traghetto compie un’ampia virata. Mentre doppia gli scogli, a ogni finestra si leva una mano in segno di saluto. Tutte insieme. La voce di Cem si confonde con un fischio sottile. Il vecchio custode scende dall’autobus del mattino. «I bicchieri?» Gli dici che li hai lavati e messi via tutti e due. Lui guarda le scarpe asciutte sulla soglia, poi te. Ne sollevi una e ti scivola nel palmo un po’ di sabbia calda. In punta all’altra si sente ancora il mare."
       }
     ],
     "scenes": [
-      "Prima notte di guardia. Mescoli lo zucchero nel tè e un bambino alla radio sente tintinnare il cucchiaino. «Una zolletta anche per me.» Passi la manica sul vetro. A prua appare un 47 bianco.",
-      "La radio crepita. Stavolta senti decine di cucchiaini tintinnare. Una donna conta le tazze mentre sparecchia. Alla quarantesima ricomincia da capo. Il bambino ti sussurra che la sua è sotto la panca. «Non dirglielo». Dal cassetto tiri fuori il vecchio registro delle traversate.",
-      "Sulla lista della 47 una donna ha tracciato una tacca accanto al nome di Cem ogni anno nello stesso giorno. Trentanove tacche. Tra le pagine la matita è già temperata per la quarantesima.",
-      "A metà pagina i segni cambiano colore. Passi la matita di piatto sul foglio successivo per far risaltare i solchi. Una mano piccola ha disegnato una panca a quattro gambe. Sotto c’è una tazza ombreggiata con cura, con il tuo faro dipinto su un fianco.",
-      "Fermi il fascio di luce. Piedi nudi battono sui gradini. La corda della vecchia campana del pontile sale nella tromba delle scale. All’altro capo c’è la tua mano. Non ricordi di averla afferrata."
+      "Al cambio della guardia il vecchio custode ti lascia due bicchieri da tè. Uno ha una piccola sbeccatura sull’orlo. Appena sotto ci ha fatto un puntino con lo smalto per le unghie. «Così il bambino sa da che parte bere.» Scende i gradini a due a due per prendere l’ultimo autobus. Non fai in tempo a chiedergli di che bambino parli.",
+      "A mezzanotte la nebbia si appoggia ai vetri. Versi il tè nel primo bicchiere. Fai appena un giro di cucchiaino e dalla radio arriva la voce di un bambino. «Anche a me. Con una zolletta sola.»",
+      "Ti asciughi la mano prima di premere il tasto per parlare. Se rovesci il tè sulla radio al primo turno, te lo rinfacceranno a vita. «Come ti chiami?» La risposta ti arriva così vicina all’orecchio che, nel voltarti, urti col gomito il secondo bicchiere e lo fai cadere. «Cem. Tu invece ti chiami Ekin. C’è scritto sul grembiule.»",
+      "Strofini il vetro con la manica. Il fascio di luce taglia la nebbia e sulla prua di un traghetto spunta un 47 bianco. Al giro successivo distingui una striscia di ruggine sotto il numero. Al terzo, un paio di scarpe da bambino incastrate fra le sbarre della ringhiera. Tra la prua e gli scogli resta soltanto una striscia d’acqua nera.",
+      "Metti il registro di guardia davanti alla lente. La prua si ferma. Sotto di te la pianta di un piede bagnato si stacca da un gradino di ferro. Poi quella dell’altro. Abbassi il registro e il rumore cessa. Una delle scarpe scivola fra le sbarre e sparisce nella nebbia prima di toccare l’acqua.",
+      "Alla radio tintinnano i cucchiaini di un’intera sala. Una donna conta i bicchieri mentre sparecchia. «Trentanove.» Una pausa. «Ne manca uno.» Cem abbassa la voce. «Il mio è sotto la panca. Se la mamma finisce di contare, crede che siamo arrivati. Ma se non abbiamo ancora attraccato!»",
+      "Nell’ultimo cassetto trovi l’elenco di quella traversata. Quarant’anni fa, proprio stanotte, quaranta passeggeri e una donna che serviva il tè. Alla voce «Superstiti» c’è solo il suo nome. Appena a terra si è seduta sotto la campana del pontile. Stando al verbale, ogni volta che sentiva la sirena di una nave si alzava e ricominciava a contare i bicchieri.",
+      "Accanto al nome di Cem ci sono trentanove trattini. Qualcuno ne ha aggiunto uno ogni anno, sempre la stessa notte. Dopo il diciannovesimo, dall’inchiostro si passa alla matita. Nella piega del registro trovi una matita appena temperata. Sul retro del foglio le dita avvertono un lieve rilievo.",
+      "Passi sul foglio il fianco della mina. Compare una panca con le sue quattro gambe. Sotto, un bicchiere da tè. Sul bicchiere, il tuo faro e un puntino appena sotto l’orlo. Appoggi il bicchiere sbeccato sul disegno. Alla radio la donna dice: «Ecco. Ora ci sono tutti».",
+      "Stavolta i passi continuano a salire anche con la luce. Esci sul pianerottolo e guardi giù. Dal pozzo delle scale sale una corda bagnata che ti scorre nel palmo. Non ricordi di averla afferrata. La campana del vecchio pontile è appesa sopra la porta della torre, dalla parte della terraferma. Il batacchio è sparito da anni.",
+      "La punta del perno di blocco si è spezzata. Una volta inserito, terrà ferma la lente fino al mattino. Se punti al largo, il traghetto potrà evitare gli scogli. Se illumini la campana, qualcuno farà ancora in tempo a chiamare Cem. Alla radio senti strisciare una sedia. Due piedi scalzi aspettano appena fuori dalla porta."
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "category": "horror",
     "addedAt": "2026-12-23T21:55:51+03:00",
     "genres": [],
     "sideQuest": {
-      "goal": "Trova la seconda corda della campana",
-      "action": "Un nodo bagnato scivola oltre il gancio di ottone ogni volta che la trave gira. Dove puoi lasciare un segno che rimarrà fermo?",
+      "goal": "Scopri chi tira la corda",
+      "action": "A ogni giro un nodo bagnato sfiora il gancio di ottone. Dove metti un segno di riferimento fisso per capire se torna a passare lo stesso nodo?",
       "investigation": {
-        "clue": "La corda odora del catrame usato sul vecchio molo. Il porto ha sostituito tutti i pali di legno anni fa, eppure piccole scaglie di catrame fresco si staccano ancora dalle maniche.",
+        "clue": "La corda sa di catrame, come il vecchio pontile. L’ultimo palo l’hanno tolto anni fa. Il catrame sulla tua manica è ancora appiccicoso.",
         "options": [
           "Sul nodo in movimento",
           "Sul gancio"
         ],
         "answer": 1
       },
-      "discovery": "Una linea di gesso sull'amo tocca un nodo diverso ad ogni giro. La corda è un anello. Un secondo paio di mani lo alimenta dal molo.",
+      "discovery": "Davanti al segno di gesso sul gancio passa un nodo semplice, poi uno doppio. Un giro dopo, ecco di nuovo quello semplice. La corda è chiusa ad anello. Allenti la presa. Qualcuno laggiù aspettava proprio questo. Per ogni centimetro che lasci andare, ne tira giù uno.",
       "consequences": [
-        "Dopo il quarantesimo colpo, nel libro dei dazi appare il gesso su due palmi. Una stampa è molto più piccola della tua.",
-        "All'interno della scarpa sinistra trovi un'impronta digitale gessosa. Lasci il gancio abbastanza in basso da poter essere raggiunto da un bambino."
+        "Chiudendo il registro vedi due impronte bianche di mani sulle pagine affiancate. Il mignolo della più piccola arriva esattamente dove finisce la riga di gesso che hai sul palmo.",
+        "Dentro la scarpa sinistra c’è l’impronta di un pollice sporco di gesso. Prima di smontare dal turno sviti il gancio di ottone e lo rimonti a portata di bambino."
       ]
     }
   },
@@ -106,48 +119,52 @@
     "cast": "Lale, apprendista giardiniera, e un vecchio melograno",
     "mechanic": "Sposta la primavera da una pianta all’altra. Alla quarta mossa arriva l’inverno. Puoi annullare le mosse finché non versi l’acqua.",
     "tasks": [
-      "Fai sbocciare la rosa.",
-      "Libera il solco disegnato dall’ombra.",
-      "Scegli il percorso dell’ultima goccia."
+      "Fai sbocciare la rosa prima del quarto scatto.",
+      "Segui l’ombra fino al cinturino e libera la canaletta.",
+      "Decidi quale ramo aprire con cinque misure d’acqua."
     ],
     "dialogue": "Lale — Se secchi, chi ricorderà la strada? Melograno — Cosa credi che ci sia dentro un seme?",
     "choices": [
       {
         "action": "Innaffia il melograno",
-        "ending": "Le radici spaccano il vecchio letto del fiume. L’acqua zampilla dalla fontana del paese. Nel giardino resta un albero solo. In autunno regali un chicco di melagrana a ogni bambino."
+        "ending": "Chiudi il ramo dei semi con il sandalo. Alla quinta misura le radici sollevano la pietra. Dal paese arriva un grido, poi un gran baccano di ferraglia. Tua sorella sta riempiendo le latte alla fontana asciutta da anni. Sette famiglie scaricano i bagagli. Voi due accompagnate le altre per un bel pezzo prima di tornare indietro. In autunno la prima melagrana spunta su un ramo all’altezza dei tuoi occhi. Tua sorella conta i chicchi e mette da parte in una vecchia latta la porzione dei bambini che sono partiti."
       },
       {
         "action": "Innaffia i semi",
-        "ending": "Al mattino i rami tacciono. Affidi le piantine alla carovana in barattoli di latta. Un anno dopo la prima bambina che torna ti racconta di aver trovato la strada senza le stelle."
+        "ending": "Incastri il sandalo dalla parte del melograno e innaffi le latte una alla volta. Porti le ultime due misure ai piedi dell’albero. Rimani con lui fino alla sera seguente. Uno a uno ti restituisce tutti i segreti che gli hai confidato da piccola. Uno se lo ricorda male. Non lo correggi. La primavera dopo, tua sorella pianta il primo alberello alla curva della pista delle carovane. Arrivate al posto del terzo senza guardare le stelle. Sul paletto che lo sorregge incidi la L al contrario del sandalo."
       }
     ],
     "scenes": [
-      "Ogni mattina il maestro ti disegnava una mappa sul palmo. Il tratto rimasto a metà il giorno della sua morte si ferma alla porta riarsa dell’oasi. Posi la brocca e una radice ti avvolge la caviglia.",
-      "Scosti la radice con il manico della brocca. Sotto la punta gira una rotellina di pietra nella polvere. Da bambino restavi qui con l’acqua alle ginocchia a contare i giri finché il maestro non ti chiamava per cena.",
-      "Doni alla rosa la primavera della menta. La menta ingiallisce. Sul muro di pietra l’ombra della rosa completa la mappa. Scavi con le unghie e scopri un solco che si biforca.",
-      "Appoggi il palmo sull’ombra. La linea attraversa una vecchia cicatrice sul pollice e scende fino a un mattone allentato. Dietro c’è un sandalo da bambino indurito dal sale. Il cinturino di cuoio ti avvolge ancora il polso alla perfezione.",
-      "Un ramo porta al melograno, l’altro ai semi che partiranno domani con la carovana. L’acqua non basta per entrambi. Per la prima volta tocca a te tracciare una linea sulla mappa del maestro."
+      "Dal funerale tieni la mano destra chiusa a pugno. Stamattina il maestro è morto a metà della mappa che ti stava disegnando sul palmo. Se alzi il pollice sbavi l’inchiostro in fondo al tratto. Nella sinistra reggi una brocca con otto misure d’acqua. Al cancello te la punti contro il fianco e sollevi il chiavistello con i denti.",
+      "Una radice ti si avvolge alla caviglia. «Di nuovo con una scarpa sola, Lale?» Le prime parole che il vecchio melograno ti abbia mai rivolto. Da quando eri piccola gli racconti qualcosa ogni giorno. Ti avesse risposto anche una volta sola, ti saresti tenuta per te un bel po’ di segreti.",
+      "Scosti la radice con il manico della brocca. Sotto c’è una rotellina di pietra. Un tempo qui l’acqua ti arrivava alle ginocchia. Il giorno che hai provato a fermare la ruota con il piede, la corrente si è portata via un sandalo. Ti sei tagliata il pollice mentre il maestro ti tirava fuori dall’acqua. Apri la mano. Il tratto finisce proprio sulla cicatrice.",
+      "Lungo la strada, da una crepa nella brocca sono uscite tre misure d’acqua. Te ne restano cinque. In paese tutti caricano la carovana che partirà all’alba. La tua sorellina ha già infilato su uno spago tre latte d’olio vuote per le piantine. Vuole stare in coda e far musica per tutto il viaggio battendo le latte sui sassi.",
+      "Sul bordo della ruota ci sono quattro tacche, in ciascuna un granello di sabbia. Avanzi di uno scatto e la primavera passa dalla menta alla rosa. La menta ingiallisce. L’ombra della rosa sale di un dito sul muro. Torni indietro. Il bocciolo si richiude e senti odore di menta pestata. Sotto la ruota leggi una scritta. «Al quarto scatto, il gelo».",
+      "Questa volta scegli la menta al primo scatto, la vite al secondo e al terzo il basilico che hai piantato tu. Come ingiallisce l’ultima foglia, la rosa sboccia. L’ombra arriva a un mattone allentato. Dietro trovi un sandalo indurito dal sale. Sulla suola hai inciso il tuo nome con la punta di un chiodo. La prima L è al contrario.",
+      "Stacchi il cinturino e lo fai passare nella canaletta. Con uno strappo tiri fuori tutto insieme un groviglio di radici secche accumulato negli anni. Sotto, la canaletta si biforca. Un ramo porta al melograno. Con cinque misure le radici raggiungeranno il vecchio letto del fiume. L’altro porta ai semi che partiranno con la carovana. Per quelli basta una misura per latta.",
+      "Chiedi al melograno cosa se ne farebbe di due misure. «Potrei parlarti fino a domani sera». E poi? In alto un ramo sfrega contro l’altro. È il rumore che ti faceva addormentare da piccola. Appoggi la mano alla corteccia e aspetti ancora un po’.",
+      "Oltre il muro tua sorella posa a terra la prima latta. Poi la seconda. La terza la tiene in mano. Nell’ultima tacca trema un granello di sabbia. Il tacco del sandalo è della misura giusta per chiudere l’imbocco dell’uno o dell’altro ramo."
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "category": "puzzles",
     "addedAt": "2026-12-23T21:55:51+03:00",
     "genres": [],
     "puzzle": {
-      "question": "Servono 5 misure d’acqua per le radici e 3 per i semi. Ne perdi 3 lungo la strada. Quante ne devi portare come minimo?",
+      "question": "Servono cinque misure per le radici e tre per i semi. Se ne hai perse tre per strada, con quante misure saresti dovuta partire come minimo per innaffiare tutto?",
       "answer": 11,
       "solution": "5 + 3 + 3 = 11"
     },
     "sideQuest": {
-      "goal": "Recupera l’acqua del pozzo",
-      "action": "Due ciotole contengono tre misure ciascuna. In una ci sono due misure di sabbia. Quante misure d’acqua restano?",
+      "goal": "Decifra la scritta nel pozzo",
+      "action": "In fondo al pozzo ci sono due ciotole di pietra piene fino all’orlo. Ognuna contiene tre misure. In tutto ci sono due misure di sabbia. Il resto è acqua salata. Quante misure d’acqua salata ricavi filtrando il contenuto delle ciotole?",
       "challenge": {
         "answer": 4,
         "solution": "2 × 3 − 2"
       },
-      "discovery": "Filtri quattro misure in una brocca.",
+      "discovery": "Spruzzi quattro misure d’acqua salata sulla parete del pozzo. Asciugandosi, la pietra trattiene il sale nei solchi. Compaiono i nomi di tre pozzi nella grafia del maestro. Ti copi sul palmo le freccette e i tempi di cammino da un pozzo all’altro.",
       "consequences": [
-        "Con la tua brocca la carovana salva tre piantine.",
-        "La brocca sotto il melograno si spacca in inverno. In primavera dalla crepa spunta un germoglio."
+        "Prima di perdere di vista la carovana raggiungi l’ultimo cammelliere e disegni i pozzi anche sul suo palmo. D’inverno una lettera ti rivela quale famiglia si è stabilita presso il terzo pozzo.",
+        "La freccia del secondo pozzo punta dalla parte sbagliata. Premi il palmo contro quello di tua sorella. Sulla sua mano la freccia è nel verso giusto. Il maestro ha percorso questo tratto tenendo qualcuno per mano. Anche voi."
       ]
     }
   },

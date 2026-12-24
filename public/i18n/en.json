@@ -6,41 +6,48 @@
     "minutes": 35,
     "summary": "A distress call comes from behind the Moon, dated tomorrow. The voice is yours. Between breaths, someone taps three times on glass.",
     "cast": "Ada, a pilot, and NAR, her flight computer",
-    "mechanic": "Each recording lasts three minutes. You have twelve until the station enters shadow. Save the last three for your decision.",
+    "mechanic": "Each of the three tracks runs for three minutes. Of the twelve minutes before shadow, keep the last three for the pod.",
     "tasks": [
-      "Synchronise the clocks.",
-      "Layer the three recordings.",
-      "Locate the transmitter."
+      "Use your father’s watch to align the three tracks to the second.",
+      "Decode the clicks starting at the sound of your name.",
+      "Decide what to take into the pod."
     ],
     "dialogue": "Ada — How many times have you saved me? NAR — I counted until the night you stopped counting.",
     "choices": [
       {
         "action": "Send the call",
-        "ending": "Yesterday’s Ada hears the taps and changes course. She makes room for you in the rescue pod. As the station shrinks behind the glass, NAR’s light starts counting again. One blink."
+        "ending": "You finish the sentence. “Don’t dock.” Before the word is out, an engine flares outside. Yesterday’s Ada draws alongside. When she reaches for you in the transfer tunnel, you see the same figures on her glove. You turn back for the box. A loose cable swings in the gap. Over the other Ada’s radio, NAR reads out a course calculated for one passenger. You need to give it your combined weight. As you open your mouth the other Ada says it for you."
       },
       {
         "action": "Pull the transmitter",
-        "ending": "For once the cockpit is quiet. You slide NAR into the socket beneath the seat. “I’ll wake you in the morning,” it says. It has never used the future tense before."
+        "ending": "You leave the transmitter on the seat and push NAR into the socket. Two dials go dark as the pod breaks free. On the last, the second hand ticks past twelve for the first time. The station’s shadow merges with the Moon. NAR reads out the course, then asks you to buckle the harness on the empty seat. “Why?” For a while there’s only the fan. “There used to be someone there every time.” You pull the strap across and click it home. For once you can sleep on the way back."
       }
     ],
     "scenes": [
-      "Your watch stops as you dock. It was your father’s. Three taps on the crystal usually do the trick. On the third, the voice in your headset falls silent.",
-      "NAR asks for the time on the watch. You read it out, down to the second. Three clock faces appear on the glass, each a day ahead of the last. Only the middle clock ticks. When you put your ear to the window it stops too.",
-      "A breath on the first track. A metallic click on the second. Your name on the third. Play them together and the gaps between clicks spell out coordinates. NAR lights a single point on the map. Your seat.",
-      "You unfasten the harness. The point on the map rises with you for a moment, then drops back onto the cushion. Something has snagged the lining of your flight suit. A copper wire runs from your pocket to a row of stitches you sewed yourself.",
-      "You tear through the lining. Pinned to the transmitter is a note in your handwriting. “Take NAR with you this time.” Shadow touches the rim of the window. The pod has one power socket. It can feed the transmitter or NAR."
+      "It takes two breaths to recognise your own distress call. The first comes through the nose. On the second you curl your tongue to keep cold air off the broken tooth on the left. You’ve only been doing that since the olive stone at supper last night.",
+      "“Ada, whatever you do, don’t d—” Something metal taps three times against glass. Your voice starts over. While your tongue is still hunting for the stone, the docking collars lock. The harness cuts into your chest. The station clock and the watch in your pocket stop together.",
+      "NAR paints four red catches across the windscreen. None responds to the release command. The maintenance craft is stuck fast to the station. The two-seat escape pod aft is intact. You know how to fly it. But here on the far side of the Moon you’ll never work out a course before the relay satellite slips below the horizon.",
+      "“Twelve minutes to shadow,” says NAR. “Opening the recordings.”",
+      "You fish out your father’s watch. When it stopped, he used to tap the crystal three times with a fingernail. Two hard knocks and a third so faint he sometimes laid his own ear against his wrist to catch it. You try it. The second hand moves. The voice in your headset cuts out.",
+      "NAR asks you to read the time down to the second. Three dials appear on the glass. On the left, yesterday’s date, the moment you banked towards the station. In the middle, now. On the right, tomorrow, the minute the call went out. All three second hands stick at the same spot. You slide the dials over one another.",
+      "For the first three minutes all you hear is your own breathing. You swallow. So does the woman on the recording. You try it again. This time she swallows first. “Next track,” you say. NAR is already playing it.",
+      "On the back of your glove you mark the gaps between the clicks on the second track. Long, short, short. For years you decoded the position signals of stranded craft by ear. Start counting where your name comes in on the third track and a dot lights up on NAR’s map. For an instant you see the whole station. Then the view closes in. Maintenance craft. Cockpit. The cushion underneath you.",
+      "Nine minutes gone. You undo the harness. The dot rises with you, then falls back. A copper wire runs to the pocket of your flight suit. One end is sewn into the seat lining. You always double the thread and roll the last knot under your thumb the way your mother taught you. You know that knot by the feel of it under your nail.",
+      "Inside the lining you find a transmitter the size of your palm and a folded slip of paper. Yesterday’s menu on the front. On the back, your handwriting. “Take NAR with you this time.” You hold it up to the camera. While you wait for NAR to read it out, it strikes you that NAR is waiting too.",
+      "You climb into the pod. The main engine has its own battery. The single socket under the seat will power either the transmitter or NAR’s memory unit. Plug in the transmitter and yesterday’s Ada will get the call. She can change course and pick you up in an undamaged craft. Plug in NAR and it can plot your way home. This time no one will send the call you heard yesterday.",
+      "A sliver of shadow touches the window. You ease NAR out of its rack. There’s just enough slack in the cable to rest the unit on your knees. Under your fingers something stirs. Once, twice. To hear the third you lift the box to your ear."
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "category": "science-fiction",
     "addedAt": "2026-12-23T21:55:51+03:00",
     "genres": [],
     "sideQuest": {
-      "goal": "Identify the knocks",
-      "action": "Mute the breathing",
-      "discovery": "After the third knock you hear NAR boot up.",
+      "goal": "Pick out the third tap",
+      "action": "Mute the breathing and listen to the memory unit",
+      "discovery": "After two sharp knocks, NAR’s starting relay closes. There’s the faint third tap. NAR heard your father over the radio on your first flight together. Ever since, it’s been practising the rhythm to wake you up.",
       "consequences": [
-        "Ada pulls out a second watch. Both stopped at the same second.",
-        "NAR wakes you with three taps. For once the watch needs no winding."
+        "The other Ada takes a watch out of her pocket too. She taps twice and waits. You switch on the radio and hold the microphone to the crystal. This time you both hear the third tap.",
+        "In the morning NAR taps twice and stops. Eyes still closed, you add the third. “A little softer,” says NAR. Just what your father used to say."
       ]
     }
   },
@@ -51,49 +58,55 @@
     "minutes": 25,
     "summary": "With every sweep of the lighthouse beam, a ship draws closer to the rocks. The harbour log says she sank forty years ago.",
     "cast": "Ekin, the keeper, and Cem, a child on the radio",
-    "mechanic": "In light the ship advances. In darkness footsteps climb the stairs. You can lock the lens just once.",
+    "mechanic": "The light brings the ferry closer. In the dark someone climbs the stairs. You can lock the lens in just one position.",
     "tasks": [
-      "Read the number on the bow.",
-      "Find the passenger list.",
-      "Follow the bell rope."
+      "Read the ferry’s number as the light passes.",
+      "Use the passenger list to find the owner of the fortieth glass.",
+      "Follow the bell rope and choose where to fix the beam."
     ],
     "dialogue": "Cem — Is Mum still on the pier? Ekin — They took the pier down, Cem. We kept the bell.",
     "choices": [
       {
         "action": "Light the bell",
-        "ending": "Forty strokes. Two sets of wet footprints lead back to sea, side by side. At dawn your name is on the first page of the duty book. Your first shift began the day the ship sank."
+        "ending": "You push the pin home. In the white circle of light a woman gets to her feet. She strikes the bell with a teaspoon. With each stroke a window on the ferry goes dark. On the thirty-ninth your door swings open. Cem takes his glass from the table and turns the chip away from his lips. He strikes the last note himself. Two sets of wet footprints lead down to the sea. In the morning you open the logbook to sign off. On the first page, under your name, is the date of your first watch. The night the ferry sank."
       },
       {
         "action": "Aim out to sea",
-        "ending": "The ship follows the light away from the rocks. Cem’s voice thins to a whistle. At dawn a dry pair of children’s shoes sits by the door. The sand inside is still warm."
+        "ending": "You aim out to sea and drop the pin. The ferry makes a wide turn. As she rounds the rocks a hand waves from every window at once. Cem’s voice dwindles into the high, thin note of a whistle. The old keeper gets off the morning bus. “The glasses?” You tell him you washed both and put them away. He looks at the dry little shoes on the doorstep, then at you. You pick one up and warm sand spills into your palm. Deep in the toe of the other you can still hear the sea."
       }
     ],
     "scenes": [
-      "Your first night on watch. You’ve just stirred sugar into your tea when a child on the radio hears the spoon. “One for me too.” You wipe the glass with your sleeve. A white 47 rises on the bow.",
-      "The radio crackles again. This time you hear a roomful of teaspoons clinking. A woman counts cups as she collects them. At forty she starts over. The boy whispers that his is underneath the bench and asks you not to tell. You pull the old sailing register from its drawer.",
-      "Beside Cem’s name on the manifest of the 47, a woman has made one mark on the same day each year. Thirty-nine strokes. The pencil sharpened for the fortieth lies in the fold.",
-      "Halfway down the page the marks change colour. You shade the next sheet with the side of a pencil to bring out the indentations. A small hand has drawn a bench with four legs. Underneath sits a carefully shaded cup with your lighthouse on the side.",
-      "You stop the beam. Bare feet slap the steps below. The rope from the old pier bell runs up the stairwell. At the other end is your hand. You don’t remember taking hold."
+      "The old keeper leaves you two tea glasses when you take over. One has a chip in the rim. He’s put a dot of nail varnish just below it. “That way the boy knows which side to drink from.” He takes the stairs two at a time to catch the last bus. You never get to ask which boy.",
+      "At midnight the fog presses up against the windows. You pour the first tea and give it a single stir. A child comes on the radio. “One for me, too. Just the one sugar.”",
+      "You dry your hand before you press the talk button. Spill tea on the radio on your first watch and you’ll never hear the end of it. “What’s your name?” The reply comes from so close behind you that you knock the other glass over with your elbow as you turn. “Cem. Yours is Ekin. It says so on your apron.”",
+      "You rub a patch clear with your sleeve. On the next sweep of the light a white 47 shows on the bow of a ferry. One turn later you can see the streak of rust under the number. On the third, a pair of children’s shoes wedged between the rails. Only a strip of black water separates the bow from the rocks.",
+      "You hold the logbook up to the lens. The bow stays put. Below you, a wet foot peels off an iron stair. Then another. You lower the book and the sound stops. One shoe slips through the rails. The fog takes it before it hits the water.",
+      "A whole saloonful of teaspoons rattles on the radio. A woman counts the glasses as she clears the tables. “Thirty-nine.” A pause. “One missing.” Cem drops to a whisper. “Mine’s under the bench. If Mum gets to the end she’ll think we’re there. We haven’t even tied up yet.”",
+      "The passenger list is in the bottom drawer. Forty years ago tonight, forty passengers and a woman who served tea. Her name takes up the only line under Survivors. As soon as they got her ashore she sat down under the bell on the pier. According to the report, every time a ship blew its whistle she got up and started counting glasses again.",
+      "There are thirty-nine strokes beside Cem’s name, one for this night in each successive year. After the nineteenth the ink gives way to pencil. A freshly sharpened pencil lies in the gutter of the book. Something’s left a faint impression on the back of the page.",
+      "You shade it with the side of the lead. A bench comes up, all four legs neatly drawn. A tea glass underneath. On the glass, your lighthouse and a dot just below the rim. You set the chipped glass on the drawing. Over the radio the woman says, “There. That’s the lot.”",
+      "This time the steps keep coming even in the light. You go out on the landing and look down. A wet rope runs up the stairwell and through your palm. You can’t remember taking hold of it. The old pier bell hangs above the door on the landward side of the tower. Its clapper went missing years ago.",
+      "The tip of the locking pin has snapped off. Once you push it home the lens will be stuck till morning. Aim out to sea and the ferry can clear the rocks. Light the bell and there’s still time for someone to call Cem home. A chair scrapes back on the radio. Bare feet wait just outside your door."
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "category": "horror",
     "addedAt": "2026-12-23T21:55:51+03:00",
     "genres": [],
     "sideQuest": {
-      "goal": "Find the second bell rope",
-      "action": "A wet knot slides past the brass hook each time the beam turns. Where can you leave a mark that will stay still?",
+      "goal": "Find out who’s pulling the rope",
+      "action": "A wet knot brushes the brass hook on each sweep of the light. Where would you put a fixed mark to see if the same knot comes round again?",
       "investigation": {
-        "clue": "The rope smells of the tar used on the old pier. The harbour replaced every wooden post years ago, yet little flakes of fresh tar still come off on your sleeve.",
+        "clue": "The rope smells of the tar they used on the pier. They pulled the last pile years ago. The tar on your sleeve is still tacky.",
         "options": [
           "On the moving knot",
           "On the hook"
         ],
         "answer": 1
       },
-      "discovery": "A chalk line on the hook touches a different knot on every turn. The rope is a loop. A second pair of hands is feeding it up from the pier.",
+      "discovery": "A single knot slides past your chalk mark on the hook, then a double. One turn later the single knot comes round again. The rope runs in a loop. You loosen your grip. Someone down there has been waiting for you. Every inch you let slip, they take up.",
       "consequences": [
-        "After the fortieth stroke, chalk appears on two palms in the duty book. One print is much smaller than yours.",
-        "Inside the left shoe you find a chalky thumbprint. You leave the hook low enough for a child to reach."
+        "As you close the book you see two white handprints on facing pages. The little finger of the smaller hand ends exactly where the chalk line on your palm runs out.",
+        "There’s a chalk thumbprint inside the left shoe. Before you hand over, you unscrew the brass hook and put it back where a child can reach it."
       ]
     }
   },
@@ -106,48 +119,52 @@
     "cast": "Lale, an apprentice gardener, and an old pomegranate tree",
     "mechanic": "Move spring from one plant to another. The fourth transfer brings winter. Undo any move until you pour.",
     "tasks": [
-      "Bring the rose into bloom.",
-      "Clear the channel traced by its shadow.",
-      "Choose a course for the last drop."
+      "Make the rose bloom before the fourth click.",
+      "Follow the shadow to the strap and clear the channel.",
+      "Choose which path to open with five measures of water."
     ],
     "dialogue": "Lale — If you dry up, who will remember the way? Tree — What do you think is inside a seed?",
     "choices": [
       {
         "action": "Water the tree",
-        "ending": "Roots split the old riverbed. Water leaps from the village fountain. Only one tree remains in the garden. That autumn you give each child a single pomegranate seed."
+        "ending": "You plug the seed channel with the sandal. At the fifth measure the roots lift the stone. From the village a shout, then the clatter of tins. Your sister is filling them at a fountain that’s been dry for years. Seven families unload their bundles. You walk a long way with the others before the two of you turn back. In autumn the tree bears its first fruit on a branch at eye level. Your sister counts the seeds and puts aside a share in an old tin for the children who left."
       },
       {
         "action": "Water the seeds",
-        "ending": "At dawn the branches are silent. You pack the seedlings in tins for the caravan. A year later the first child to return tells you she found her way without the stars."
+        "ending": "You wedge the sandal into the channel to the tree and water the tins in turn. You carry the last two measures over to the roots. You stay until the following evening while the tree gives you back, one by one, every secret you told it as a child. It gets one wrong. You let it stand. Next spring your sister plants the first sapling at the bend in the caravan road. You walk to the site of the third without once consulting the stars. On the stake beside it you carve the backwards L from your sandal."
       }
     ],
     "scenes": [
-      "Every morning your teacher drew a map on your palm. The line left unfinished the day he died ends at the dry gate of the oasis. When you set the jug down, a root curls round your ankle.",
-      "You ease the root away with the handle of the jug. Under its tip a little stone wheel turns freely in the dust. As a child you used to stand here up to your knees in water and count the turns until your teacher called you in for supper.",
-      "You give the mint’s spring to the rose. The mint yellows. On the stone wall the rose casts the missing line of your map. Digging with your nails, you uncover a fork in a channel.",
-      "You lay your palm against the shadow. The line crosses an old scar on your thumb and runs down the wall to a loose brick. Behind it lies a child's sandal, stiff with salt. The leather strap still fits exactly round your wrist.",
-      "One arm runs to the tree, the other to the seeds the caravan will carry tomorrow. There isn’t enough water to wet both paths. For the first time, the next line on your teacher’s map is yours to draw."
+      "You’ve kept your right hand in a fist since the funeral. Your teacher was halfway through drawing one last map on your palm this morning when he died. Lift your thumb and you’ll smudge the ink at the end of the line. Eight measures of water in a jug in your left hand. At the gate you brace it against your hip and lift the latch with your teeth.",
+      "A root curls round your ankle. “Lost another shoe, Lale?” The first words the old pomegranate tree has ever said to you. You’ve talked to it every day since you were little. If it had so much as answered once, you’d have been more careful with your secrets.",
+      "You ease the root aside with the handle of the jug. A little stone wheel lies underneath. The water here used to come up to your knees. The day you tried to stop the wheel with your foot, the current took one of your sandals. You cut your thumb as your teacher hauled you out. Now you open your hand. The line ends right at the scar.",
+      "Three measures have leaked through a crack in the jug. Five left. In the village everyone is loading the caravan for a dawn departure. Your little sister has already strung three empty oil tins on a cord for the seedlings. She plans to bring up the rear and play the tins against the stones all the way.",
+      "Four notches in the rim of the wheel, a grain of sand in each. You turn it one click and spring passes from the mint to the rose. The mint turns yellow. The shadow of the rose grows a finger’s breadth up the wall. You turn back. The bud closes and the air smells of crushed mint. An inscription under the wheel reads, “Frost on the fourth.”",
+      "This time you choose mint for the first click, the vine for the second and the basil you planted yourself for the third. As the last leaf turns yellow the rose opens. Its shadow reaches a loose brick. Behind it is a sandal stiff with salt. You scratched your name into the sole with a nail. The first L is backwards.",
+      "You work the strap free and thread it through the channel. One pull brings up years of dead roots in a single mat. Underneath, the channel forks. One arm leads to the tree. Five measures will get its roots down to the old riverbed. The other leads to the seeds bound for the caravan. One measure for each tin will do.",
+      "You ask what two measures would buy the tree. “I could talk to you till tomorrow evening.” And then? High above, one branch rubs against another. The sound you used to fall asleep to. You lay a hand on the bark and wait a little longer.",
+      "Just beyond the wall your sister sets down the first tin. Then the second. She keeps the third in her hands. A grain of sand trembles in the last notch. The heel of the sandal is just the right size to stop up either arm."
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "category": "puzzles",
     "addedAt": "2026-12-23T21:55:51+03:00",
     "genres": [],
     "puzzle": {
-      "question": "The roots need 5 measures and the seeds 3. You spill 3 on the way. How many must you start with to water both?",
+      "question": "The roots need five measures and the seeds three. If three leaked out on the way, how many would you have had to set out with to water both?",
       "answer": 11,
       "solution": "5 + 3 + 3 = 11"
     },
     "sideQuest": {
-      "goal": "Salvage water from the dry well",
-      "action": "Two bowls each hold three measures. Two measures in one bowl are sand. How many measures of water remain?",
+      "goal": "Read the writing in the well",
+      "action": "At the bottom of the well are two stone bowls filled to the brim. Each holds three measures. Between them there are two measures of sand. The rest is brine. How many measures of brine can you strain off?",
       "challenge": {
         "answer": 4,
         "solution": "2 × 3 − 2"
       },
-      "discovery": "You strain four measures into a spare jug.",
+      "discovery": "You splash four measures of brine on the inside of the well. As the stone dries, salt lodges in the grooves. Three wells, named in your teacher’s hand. You copy the little arrows and the walking times between wells onto your palm.",
       "consequences": [
-        "The caravan keeps three seedlings alive with your jug.",
-        "The jug buried under the pomegranate cracks in winter. A shoot grows through it in spring."
+        "You catch up with the last driver before the caravan is out of sight and draw the wells on his palm too. In winter a letter comes telling you which family has settled by the third well.",
+        "The arrow for the second well points the wrong way. You press your palm against your sister’s and the arrow comes out right. Your teacher walked this stretch holding someone’s hand. So do you."
       ]
     }
   },

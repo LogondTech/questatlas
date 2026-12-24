@@ -15,7 +15,8 @@ test("All seven editions have complete, separately addressable stories", () => {
     assert.deepEqual(Object.keys(words[lang]), Object.keys(words.tr));
     for (const [i, s] of list.entries()) {
       const tr = editions.tr[i];
-      assert.equal(s.scenes.length, 5);
+      assert.ok(s.scenes.length >= 5, lang + s.id);
+      assert.equal(s.scenes.length, tr.scenes.length, lang + s.id);
       assert.equal(s.choices.length, 2);
       assert.equal(s.source, tr.source);
       assert.equal(s.minutes, tr.minutes);
@@ -51,7 +52,7 @@ test("Every historical subject has ten independent documented events in each edi
       for (const s of real) {
         assert.equal(new URL(s.source).protocol, "https:");
         assert.ok(s.scenes.join(" ").length > 340, s.id);
-        assert.equal(new Set(s.scenes).size, 5);
+        assert.equal(new Set(s.scenes).size, s.scenes.length);
       }
     }
   }
@@ -118,7 +119,7 @@ test("Individual covers and distinct story outcomes", async () => {
     covers.add(await readFile(`public/plates/${id}.svg`, "utf8"));
     for (const lang of langs) {
       const story = editions[lang].find((s) => s.id === id);
-      assert.equal(new Set(story.scenes).size, 5, lang + id);
+      assert.equal(new Set(story.scenes).size, story.scenes.length, lang + id);
       assert.notEqual(
         story.choices[0].ending,
         story.choices[1].ending,
@@ -161,7 +162,7 @@ test("Every category has a localized branching side quest and every story has a 
   }
 });
 
-test("Timeline fragments preserve German dates and distinguish all five scenes", async () => {
+test("Timeline fragments preserve German dates and distinguish all scenes", async () => {
   const { fragment, sequence } = await import("./src/sequence.ts");
   assert.equal(
     fragment("Am 12. April begann die Reise. Danach schlief er."),
@@ -169,10 +170,11 @@ test("Timeline fragments preserve German dates and distinguish all five scenes",
   );
   for (const lang of langs) {
     for (const s of editions[lang]) {
-      assert.equal(new Set(s.scenes.map(fragment)).size, 5, lang + s.id);
+      assert.equal(new Set(s.scenes.map(fragment)).size, s.scenes.length, lang + s.id);
       const order = sequence(s.id, s.scenes.length);
-      assert.notDeepEqual(order, [0, 1, 2, 3, 4]);
-      assert.deepEqual(order.slice().sort(), [0, 1, 2, 3, 4]);
+      const indices = s.scenes.map((_, i) => i);
+      assert.notDeepEqual(order, indices);
+      assert.deepEqual(order.slice().sort((a, b) => a - b), indices);
     }
   }
 });
@@ -246,7 +248,7 @@ test("Evidence changes both endings in every edition and survives export", async
   }
 });
 
-test("Five distinct scenes survive in reading order with the clue before the decision", async () => {
+test("All distinct scenes survive in reading order with the clue before the decision", async () => {
   const { markdown } = await import("./src/format.ts");
   for (const lang of langs) {
     const passages = new Set();

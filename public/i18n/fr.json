@@ -6,41 +6,48 @@
     "minutes": 35,
     "summary": "Un appel de détresse daté de demain vient de la face cachée de la Lune. C’est ta voix. Entre deux souffles, trois coups sur une vitre.",
     "cast": "Ada, pilote, et NAR, son ordinateur de bord",
-    "mechanic": "Chaque piste dure trois minutes. Dans douze minutes, la station passera dans l’ombre. Garde les trois dernières pour décider.",
+    "mechanic": "Chacune des trois pistes dure trois minutes. Sur les douze minutes avant le passage dans l’ombre, réserve les trois dernières à la capsule.",
     "tasks": [
-      "Synchronise les horloges.",
-      "Superpose les trois pistes.",
-      "Repère l’émetteur."
+      "À l’aide de la montre de ton père, cale les trois pistes à la seconde près.",
+      "Déchiffre les déclics à partir du moment où tu entends ton prénom.",
+      "Choisis ce que tu emporteras dans la capsule."
     ],
     "dialogue": "Ada — Combien de fois m’as-tu sauvée ? NAR — J’ai compté jusqu’à la nuit où tu as cessé de le faire.",
     "choices": [
       {
         "action": "Relancer l’appel",
-        "ending": "L’Ada d’hier entend les trois coups et change de cap. Elle te fait une place dans la capsule. Derrière la vitre, la station s’éloigne. Le voyant de NAR reprend le compte à zéro. Un éclat."
+        "ending": "Tu achèves la phrase. « Surtout, ne t’amarre pas. » Avant la dernière syllabe, un moteur s’allume dehors. L’Ada d’hier vient se ranger à tes côtés. Quand elle te tend la main dans le sas, tu vois les mêmes chiffres sur son gant. Tu te retournes pour prendre le boîtier. Un câble se balance dans le vide. À la radio de l’autre Ada, NAR lit une trajectoire calculée pour une seule passagère. Il faut lui donner votre poids à toutes les deux. Tu ouvres la bouche. L’autre Ada répond à ta place."
       },
       {
         "action": "Retirer l’émetteur",
-        "ending": "Enfin, le silence dans la cabine. Tu branches NAR sous le siège. « Je te réveillerai demain matin. » C’est la première fois qu’il emploie le futur."
+        "ending": "Tu laisses l’émetteur sur le siège et tu branches NAR. Deux cadrans s’éteignent quand la capsule se détache. Sur le dernier, la trotteuse franchit enfin le douze. L’ombre de la station se confond avec la Lune. NAR te lit la trajectoire, puis te demande de boucler la ceinture du siège vide. « Pourquoi ? » Pendant un moment, seul le ventilateur tourne. « D’habitude, il y avait toujours quelqu’un. » Tu tires la sangle jusqu’au déclic. Pour une fois tu auras le temps de dormir pendant le retour."
       }
     ],
     "scenes": [
-      "À l’amarrage, la montre de ton père s’arrête. D’habitude, il suffit de tapoter trois fois le verre. Au troisième coup, la voix se tait dans ton casque.",
-      "NAR te demande l’heure qu’indique la montre. Tu la lis à la seconde près. Trois cadrans apparaissent sur la vitre, à un jour d’intervalle. Seul celui du milieu fait tic-tac. Tu colles l’oreille à la vitre. Lui aussi se tait.",
-      "Un souffle sur la première piste. Un déclic métallique sur la deuxième. Ton prénom sur la troisième. À l’écoute simultanée, les intervalles entre les déclics donnent des coordonnées. NAR allume un point sur la carte. Ton siège.",
-      "Tu détaches ton harnais. Le point monte avec toi un instant, puis retombe sur le coussin. Quelque chose accroche la doublure de ta combinaison. Un fil de cuivre part de ta poche et disparaît sous une couture que tu as faite toi-même.",
-      "Tu déchires la doublure. Un mot de ta main est épinglé à l’émetteur. « Cette fois, emmène NAR. » L’ombre effleure le hublot. Une seule prise dans la capsule. Pour l’émetteur ou pour NAR."
+      "Il te faut deux respirations pour reconnaître la personne qui appelle au secours. La première, tu la prends par le nez. À la seconde, tu replies la langue pour protéger de l’air froid ta dent cassée, à gauche. Tu n’as ce réflexe que depuis le dîner d’hier, depuis le noyau d’olive.",
+      "« Ada, surtout, ne t’amarre… » Trois petits chocs métalliques contre une vitre. Ta voix reprend depuis le début. Ta langue cherche encore le noyau quand les deux colliers d’amarrage se verrouillent. Le harnais te scie la poitrine. L’horloge de la station et la montre dans ta poche s’arrêtent ensemble.",
+      "Sur le pare-brise, NAR fait apparaître en rouge les quatre verrous qui refusent de s’ouvrir. Le vaisseau de maintenance est coincé. À l’arrière, la capsule de secours à deux places est intacte. Tu sais la piloter. Mais sur cette face de la Lune, tu n’auras jamais fini de calculer ta trajectoire avant que le satellite relais passe sous l’horizon.",
+      "« Passage dans l’ombre dans douze minutes, dit NAR. J’ouvre les enregistrements. »",
+      "Tu sors la montre de ton père. Quand elle s’arrêtait, il donnait trois coups d’ongle sur le verre. Deux coups secs, puis un dernier si léger que parfois il collait lui-même l’oreille à son poignet pour l’entendre. Tu fais comme lui. La trotteuse repart. Dans ton casque, la voix se tait.",
+      "NAR te demande de lire l’heure à la seconde près. Trois cadrans se dessinent sur la vitre. À gauche, la date d’hier, à l’instant où tu as viré vers la station. Au milieu, le présent. À droite, demain, à la minute où l’appel a été lancé. Les trois trotteuses accrochent au même endroit. Du bout du doigt, tu superposes les cadrans.",
+      "Pendant trois minutes tu n’entends que ta respiration. Tu déglutis. Au même instant, la femme de l’enregistrement déglutit aussi. Tu recommences. Cette fois, elle te devance. « La piste suivante », dis-tu. NAR l’a déjà lancée.",
+      "Sur le dos de ton gant, tu notes les intervalles entre les déclics de la deuxième piste. Long, court, court. Pendant des années tu as déchiffré à l’oreille les signaux de position des appareils en panne. Tu prends pour point de départ ton prénom sur la troisième piste. Un point s’allume sur la carte. Un instant, la station apparaît tout entière. NAR agrandit l’image. Le vaisseau de maintenance. La cabine. Le coussin sur lequel tu es assise.",
+      "Neuf minutes ont passé. Tu détaches le harnais. Le point se soulève avec toi et retombe. Un fil de cuivre court jusqu’à la poche de ta combinaison. L’autre bout est cousu dans la doublure du siège. Pour coudre, tu doubles toujours le fil et tu roules le dernier nœud sous le pouce, comme te l’a appris ta mère. Ce nœud, tu le reconnais au passage de l’ongle.",
+      "Tu défais la couture. Un émetteur grand comme ta paume, un papier plié en deux. Au recto, le menu d’hier. Au verso, de ta main, « Cette fois, emmène NAR. » Tu tends le papier à la caméra. Tu attends que NAR lise le mot à haute voix et tout à coup tu comprends que NAR attend aussi.",
+      "Tu passes dans la capsule. Le moteur principal a sa propre batterie. L’unique prise sous le siège peut alimenter l’émetteur ou le boîtier mémoire de NAR. Avec l’émetteur, l’Ada d’hier recevra l’appel. Elle pourra dévier de sa route et venir te chercher à bord d’un vaisseau intact. Avec NAR, tu auras ta trajectoire de retour. Cette fois, personne ne lancera l’appel que tu as entendu hier.",
+      "Un filet d’ombre effleure le hublot. Tu dégages NAR de son support. Le câble est juste assez long pour que tu puisses poser le boîtier sur tes genoux. Sous tes doigts, une pièce bouge. Une fois, deux fois. Pour entendre le troisième coup, tu portes le boîtier à ton oreille."
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "category": "science-fiction",
     "addedAt": "2026-12-23T21:55:51+03:00",
     "genres": [],
     "sideQuest": {
-      "goal": "Identifier les coups",
-      "action": "Couper le souffle sur la piste audio",
-      "discovery": "Après le troisième coup, tu entends NAR démarrer.",
+      "goal": "Distinguer le troisième coup",
+      "action": "Couper le souffle sur la piste et écouter le boîtier",
+      "discovery": "Après deux coups secs, le relais de démarrage de NAR s’enclenche. Le voilà, le troisième coup. À votre premier vol ensemble, NAR a entendu ton père à la radio. Depuis, il répète ce rythme pour te réveiller.",
       "consequences": [
-        "Ada sort une deuxième montre. Toutes deux se sont arrêtées à la même seconde.",
-        "NAR te réveille en frappant trois coups. Ta montre marche sans remontage."
+        "L’autre Ada sort elle aussi une montre de sa poche. Elle frappe deux coups et attend. Tu allumes la radio et tu approches le micro du verre. Cette fois, vous entendez toutes les deux le troisième coup.",
+        "Le matin, NAR frappe deux coups et s’arrête. Sans ouvrir les yeux, tu donnes le troisième. « Un peu plus doucement », dit NAR. C’était exactement ce que disait ton père."
       ]
     }
   },
@@ -51,49 +58,55 @@
     "minutes": 25,
     "summary": "À chaque tour du phare, un bateau se rapproche des récifs. D’après le registre du port, il a sombré il y a quarante ans.",
     "cast": "Ekin, de garde au phare, et Cem, un enfant à la radio",
-    "mechanic": "Le bateau avance dans la lumière. Dans le noir, des pas montent l’escalier. Tu ne peux bloquer la lentille qu’une fois.",
+    "mechanic": "La lumière fait avancer le ferry. Dans le noir, quelqu’un monte les marches. Tu ne peux bloquer la lentille qu’une fois.",
     "tasks": [
-      "Lis le numéro à la proue.",
-      "Retrouve la liste des passagers.",
-      "Suis la corde de la cloche."
+      "Lis le numéro du ferry au passage du faisceau.",
+      "Retrouve sur la liste le nom du propriétaire du quarantième verre.",
+      "Suis la corde de la cloche et choisis où diriger le faisceau."
     ],
     "dialogue": "Cem — Maman m’attend toujours sur le ponton ? Ekin — On l’a démonté, Cem. On a gardé la cloche.",
     "choices": [
       {
         "action": "Éclairer la cloche",
-        "ending": "Quarante coups. Deux pistes de pas mouillés repartent côte à côte vers la mer. Au matin, ton nom figure à la première page du registre de garde. Ton service a commencé le jour du naufrage."
+        "ending": "Tu enfonces la goupille. Dans le rond blanc qui éclaire la cloche, une femme se lève. Elle frappe la cloche avec une petite cuillère. À chaque coup, une fenêtre du ferry s’éteint. Au trente-neuvième, ta porte s’ouvre. Cem prend son verre sur la table et le tourne pour éviter de se couper les lèvres. C’est lui qui sonne le dernier coup. Deux pistes de pas mouillés descendent vers la mer. Le matin, à la relève, tu ouvres le cahier à la première page. Sous ton nom figure la date de ta prise de fonctions. La nuit du naufrage."
       },
       {
         "action": "Viser le large",
-        "ending": "Le bateau suit la lumière et évite les récifs. La voix de Cem s’amenuise en un sifflement. À l’aube, des chaussures d’enfant bien sèches attendent à la porte. Dedans, le sable est encore chaud."
+        "ending": "Tu diriges le faisceau vers le large et tu engages la goupille. Le ferry vire en décrivant un grand arc de cercle. À hauteur des récifs, une main s’agite à chaque fenêtre, toutes à la fois. La voix de Cem se fond dans un sifflement aigu. Le vieux gardien descend du bus du matin. « Les verres ? » Tu lui dis que tu les as lavés et rangés tous les deux. Il regarde les souliers secs sur le seuil, puis il te regarde. Tu en ramasses un. Du sable chaud te coule dans la paume. Tout au fond de l’autre, on entend encore la mer."
       }
     ],
     "scenes": [
-      "Première nuit de garde. Tu remues le sucre dans ton thé. À la radio, un enfant entend tinter la cuillère. « Un morceau pour moi aussi. » Tu essuies la vitre du coude. Un 47 blanc se dessine à la proue.",
-      "La radio grésille. Toute une salle de petites cuillères se met à tinter. Une femme compte les tasses en les ramassant. À la quarantième, elle reprend à zéro. Le garçon te souffle que la sienne est sous le banc. « Tu ne lui dis rien, hein ? » Tu sors du tiroir le vieux registre des traversées.",
-      "Sur la liste du 47, une femme a tracé un trait à côté du nom de Cem, chaque année à la même date. Trente-neuf traits. Dans la pliure, le crayon taillé pour le quarantième.",
-      "À mi-page, les traits changent de couleur. Tu passes le plat de la mine sur la feuille suivante pour faire ressortir les creux. Une petite main a dessiné un banc à quatre pieds. Dessous, une tasse aux ombres soignées porte l’image de ton phare.",
-      "Tu arrêtes le faisceau. Des pieds nus claquent sur les marches. La corde de l’ancienne cloche du ponton monte dans la cage d’escalier. À l’autre bout, ta main. Tu ne te souviens pas d’avoir saisi la corde."
+      "À la relève, le vieux gardien te laisse deux verres à thé. L’un d’eux a un tout petit éclat sur le bord. Juste en dessous, il a fait un point avec du vernis à ongles. « Comme ça, le petit sait de quel côté boire. » Il dévale les marches deux par deux pour attraper le dernier bus. Pas le temps de lui demander de quel petit il parle.",
+      "À minuit, la brume se plaque aux vitres. Tu verses le thé dans le premier verre. À peine as-tu donné un tour de cuillère qu’une voix d’enfant sort de la radio. « Moi aussi, j’en veux bien. Avec un seul sucre. »",
+      "Tu t’essuies la main avant d’appuyer sur le bouton du micro. Du thé renversé sur la radio dès ta première nuit de garde, on t’en reparlerait toute ta vie. « Comment tu t’appelles ? » La réponse te vient de si près que tu renverses le deuxième verre d’un coup de coude en te retournant. « Cem. Et toi, c’est Ekin. C’est écrit sur ton tablier. »",
+      "Tu passes la manche sur la vitre. Le faisceau balaie la brume et un 47 blanc apparaît à l’avant d’un ferry. Au tour suivant, tu distingues une coulure de rouille sous le numéro. Au troisième, une paire de souliers d’enfant coincés entre les barreaux du bastingage. Il ne reste qu’une bande d’eau noire entre l’étrave et les récifs.",
+      "Tu places le cahier de garde devant la lentille. L’étrave s’immobilise. En bas, la plante d’un pied mouillé se décolle d’une marche en fer. Puis une autre. Tu baisses le cahier. Le bruit cesse. Un soulier glisse entre les barreaux et disparaît dans la brume avant de toucher l’eau.",
+      "À la radio, on entend tinter les cuillères de toute une salle. Une femme compte les verres en débarrassant. « Trente-neuf. » Un silence. « Il m’en manque un. » Cem te souffle à l’oreille que le sien est sous la banquette. « Si maman finit de compter, elle va croire qu’on est arrivés. On n’a même pas accosté. »",
+      "Dans le tiroir du bas, tu trouves la liste de cette traversée. Il y a quarante ans cette nuit, quarante passagers et une femme qui servait le thé. À la rubrique des rescapés, son nom à elle, tout seul. À peine à terre, elle s’est assise sous la cloche du ponton. D’après le rapport, à chaque coup de sirène elle se levait pour recompter les verres.",
+      "À côté du nom de Cem, trente-neuf traits. Chaque année, la même nuit, quelqu’un en a ajouté un. Après le dix-neuvième, le crayon a pris le relais de l’encre. Dans la pliure du cahier, tu trouves un crayon fraîchement taillé. Au dos de la feuille, le papier a gardé une légère empreinte.",
+      "Tu frottes la page avec le plat de la mine. Une banquette se dessine, avec ses quatre pieds. Dessous, un verre à thé. Sur le verre, ton phare et, juste sous le bord, un petit point. Tu poses le verre ébréché sur le dessin. La femme reprend la parole à la radio. « Ça y est. Le compte est bon. »",
+      "Cette fois, même dans la lumière, les pas continuent de monter. Tu sors sur le palier et tu te penches. Une corde mouillée monte dans la cage d’escalier et te glisse dans la main. Tu n’as aucun souvenir de l’avoir saisie. La cloche du ponton est suspendue au-dessus de la porte du phare, côté terre. Voilà des années qu’elle a perdu son battant.",
+      "La pointe de la goupille est cassée. Une fois la goupille enfoncée, la lentille restera bloquée jusqu’au matin. Si tu éclaires le large, le ferry pourra éviter les récifs. Si tu éclaires la cloche, il est encore temps d’appeler Cem. À la radio, une chaise racle le sol. Deux pieds nus attendent juste derrière ta porte."
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "category": "horror",
     "addedAt": "2026-12-23T21:55:51+03:00",
     "genres": [],
     "sideQuest": {
-      "goal": "Trouvez la deuxième corde de cloche",
-      "action": "Un nœud mouillé glisse devant le crochet en laiton à chaque fois que la poutre tourne. Où laisser une marque qui restera immobile ?",
+      "goal": "Découvre qui tire sur la corde",
+      "action": "À chaque tour, un nœud mouillé frôle le crochet en laiton. Où placer un repère fixe pour savoir si c’est toujours le même nœud qui revient ?",
       "investigation": {
-        "clue": "La corde sent le goudron utilisé sur la vieille jetée. Le port a remplacé tous les poteaux en bois il y a des années, mais de petits flocons de goudron frais se détachent encore de votre manche.",
+        "clue": "La corde sent le goudron du vieux ponton. On en a arraché le dernier pieu il y a des années. Le goudron sur ta manche colle encore.",
         "options": [
           "Sur le nœud en mouvement",
-          "Au crochet"
+          "Sur le crochet"
         ],
         "answer": 1
       },
-      "discovery": "Une ligne de craie sur le crochet touche un nœud différent à chaque tour. La corde est une boucle. Une deuxième paire de mains le nourrit depuis la jetée.",
+      "discovery": "Devant ton trait de craie sur le crochet passent un nœud simple, puis un nœud double. Un tour plus tard, revoilà le nœud simple. La corde forme une boucle. Tu desserres les doigts. En bas, quelqu’un n’attendait que ça. À mesure que tu donnes du mou, on tire.",
       "consequences": [
-        "Après le quarantième coup, la craie apparaît sur deux paumes dans le carnet de service. Une impression est beaucoup plus petite que la vôtre.",
-        "À l’intérieur de la chaussure gauche, vous trouvez une empreinte crayeuse du pouce. Vous laissez le crochet suffisamment bas pour qu'un enfant puisse l'atteindre."
+        "En refermant le cahier, tu vois deux empreintes de mains blanches sur les pages qui se font face. L’auriculaire de la petite main arrive tout juste au bout du trait de craie qui te barre la paume.",
+        "À l’intérieur du soulier gauche, un pouce a laissé une trace de craie. Avant la relève, tu dévisses le crochet en laiton pour le remettre à hauteur d’enfant."
       ]
     }
   },
@@ -106,48 +119,52 @@
     "cast": "Lale, apprentie jardinière, et un vieux grenadier",
     "mechanic": "Transfère le printemps d’une plante à l’autre. Au quatrième tour, l’hiver arrive. Tu peux revenir en arrière tant que tu n’as pas versé l’eau.",
     "tasks": [
-      "Fais éclore la rose.",
-      "Dégage la rigole que dessine son ombre.",
-      "Guide la dernière goutte."
+      "Fais éclore la rose avant le quatrième cran.",
+      "Suis l’ombre pour retrouver la lanière et dégager la rigole.",
+      "Choisis quelle voie ouvrir avec cinq mesures d’eau."
     ],
     "dialogue": "Lale — Si tu te dessèches, qui se souviendra du chemin ? Le grenadier — À ton avis, que contient une graine ?",
     "choices": [
       {
         "action": "Arroser le grenadier",
-        "ending": "Les racines éventrent l’ancien lit de la rivière. L’eau jaillit de la fontaine du village. Il ne reste qu’un arbre au jardin. À l’automne, tu offres un grain de grenade à chaque enfant."
+        "ending": "Tu bouches la rigole des semis avec la sandale. À la cinquième mesure, les racines soulèvent la pierre. Au village, un cri, puis un fracas de tôle. Ta sœur remplit ses bidons à la fontaine à sec depuis des années. Sept familles déchargent leurs ballots. Vous accompagnez les autres un bon bout de chemin avant de rentrer toutes les deux. À l’automne, la première grenade pousse à hauteur de tes yeux. Ta sœur compte les grains et réserve dans un vieux bidon la part des enfants qui sont partis."
       },
       {
         "action": "Arroser les graines",
-        "ending": "Au matin, les branches se taisent. Tu confies les pousses à la caravane dans de petites boîtes. Un an après, la première fillette qui revient te dit qu’elle a trouvé son chemin sans les étoiles."
+        "ending": "Tu coinces la sandale du côté du grenadier et tu arroses les semis un à un. Tu apportes les deux dernières mesures au pied de l’arbre. Tu restes là jusqu’au lendemain soir. Un par un, il te rend tous les secrets de ton enfance. Il en raconte un de travers. Tu le laisses dire. Au printemps suivant, ta sœur plante le premier grenadier au tournant de la piste. Vous trouvez l’emplacement du troisième sans consulter les étoiles. Sur le tuteur, tu graves le L à l’envers de ta sandale."
       }
     ],
     "scenes": [
-      "Chaque matin, ton maître traçait une carte au creux de ta main. La ligne restée en suspens le jour de sa mort s’arrête au seuil desséché de l’oasis. Tu poses la cruche. Une racine s’enroule autour de ta cheville.",
-      "Tu dégages la racine avec l’anse de la cruche. Sous la pointe, une petite roue de pierre tourne dans la poussière. Enfant, tu restais là, de l’eau jusqu’aux genoux, à compter les tours jusqu’à ce que ton maître t’appelle pour le dîner.",
-      "Tu offres à la rose le printemps de la menthe. La menthe jaunit. Sur le mur de pierre, l’ombre de la rose complète le tracé. En grattant le sable de tes ongles, tu découvres une rigole qui se divise en deux.",
-      "Tu poses la paume sur l’ombre. Le trait traverse une vieille cicatrice sur ton pouce et descend jusqu’à une brique descellée. Derrière, tu trouves une sandale d’enfant raidie par le sel. La lanière de cuir fait toujours exactement le tour de ton poignet.",
-      "Un bras mène au grenadier, l’autre aux graines que la caravane emportera demain. Trop peu d’eau pour les deux. Pour la première fois, c’est à toi de tracer la suite de la carte."
+      "Depuis l’enterrement, tu gardes le poing droit fermé. Ce matin, ton maître est mort au beau milieu de la carte qu’il te dessinait dans la main. Si tu lèves le pouce, l’encre va baver au bout du trait. De la main gauche tu portes une cruche de huit mesures d’eau. À l’entrée du jardin, tu la cales contre ta hanche pour soulever le loquet avec les dents.",
+      "Une racine s’enroule autour de ta cheville. « Tu as encore perdu une chaussure, Lale ? » Les premiers mots que le vieux grenadier t’adresse. Depuis toute petite, tu lui parles tous les jours. S’il avait répondu ne serait-ce qu’une fois, tu lui aurais confié moins de secrets.",
+      "Tu écartes la racine avec l’anse de la cruche. Dessous, une petite roue de pierre. Autrefois, ici, tu avais de l’eau jusqu’aux genoux. Le jour où tu as essayé de bloquer la roue avec le pied, le courant a emporté une de tes sandales. Tu t’es coupé le pouce quand ton maître t’a tirée de l’eau. Tu ouvres la main. Le trait s’arrête pile sur la cicatrice.",
+      "En chemin, trois mesures ont fui par une fêlure de la cruche. Il t’en reste cinq. Au village on charge la caravane qui partira à l’aube. Pour les semis, ta petite sœur a déjà enfilé trois bidons d’huile vides sur une ficelle. Elle compte fermer la marche et faire de la musique tout le long du trajet en les faisant rebondir sur les cailloux.",
+      "Quatre encoches au bord de la roue. Dans chacune, un grain de sable. Tu avances d’un cran. Le printemps passe de la menthe au rosier. La menthe jaunit. L’ombre du rosier gagne un travers de doigt sur le mur. Tu reviens en arrière. Le bouton se referme et l’air sent la menthe froissée. Sous la roue, tu lis ces mots gravés dans la pierre. « Au quatrième cran, le gel. »",
+      "Cette fois, au premier cran tu choisis la menthe, au deuxième la vigne, au troisième le basilic que tu as planté toi-même. À la dernière feuille jaune, la rose s’ouvre. Son ombre atteint une brique descellée. Derrière, une sandale raidie par le sel. Tu as gravé ton nom dans la semelle avec un clou. Le premier L est à l’envers.",
+      "Tu détaches la lanière et tu la glisses dans la rigole. En tirant d’un coup sec, tu sors d’un seul tenant un tapis de racines mortes accumulées au fil des ans. Dessous, la rigole se divise en deux. D’un côté, le grenadier. Avec cinq mesures, ses racines atteindront l’ancien lit de la rivière. De l’autre, les graines qui partiront avec la caravane. Une mesure par bidon suffira.",
+      "Tu demandes au grenadier ce qu’il ferait de deux mesures. « Je pourrais te parler jusqu’à demain soir. » Et après ? Là-haut, une branche frotte contre une autre. Le bruit qui t’endormait quand tu étais petite. Tu poses la main sur l’écorce et tu attends encore un peu.",
+      "De l’autre côté du mur, ta sœur pose le premier bidon. Puis le deuxième. Elle garde le troisième à la main. Un grain de sable tremble dans la dernière encoche. Le talon de la sandale a juste la taille qu’il faut pour boucher l’une ou l’autre rigole."
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "category": "puzzles",
     "addedAt": "2026-12-23T21:55:51+03:00",
     "genres": [],
     "puzzle": {
-      "question": "Il faut cinq mesures d’eau pour les racines et trois pour les graines. Tu en perds trois en route. Combien dois-tu en emporter au minimum ?",
+      "question": "Il faut cinq mesures d’eau pour les racines et trois pour les graines. Sachant que tu en as perdu trois en chemin, combien aurais-tu dû en emporter au minimum pour tout arroser ?",
       "answer": 11,
       "solution": "5 + 3 + 3 = 11"
     },
     "sideQuest": {
-      "goal": "Récupérer l’eau du puits",
-      "action": "Deux bols contiennent chacun trois mesures. Dans l’un, deux mesures sont du sable. Combien de mesures d’eau reste-t-il ?",
+      "goal": "Déchiffre l’inscription dans le puits",
+      "action": "Au fond du puits, deux bols de pierre sont pleins à ras bord. Chacun contient trois mesures. À eux deux, ils renferment deux mesures de sable. Le reste, c’est de l’eau salée. Combien de mesures d’eau salée obtiendras-tu après filtration ?",
       "challenge": {
         "answer": 4,
         "solution": "2 × 3 − 2"
       },
-      "discovery": "Tu filtres quatre mesures dans une cruche.",
+      "discovery": "Tu projettes quatre mesures d’eau salée contre la paroi du puits. En séchant, le sel reste dans les creux. Trois noms de puits, de la main de ton maître. Tu recopies dans ta paume les petites flèches et les temps de marche d’un puits à l’autre.",
       "consequences": [
-        "Grâce à ta cruche, trois plants survivent au voyage.",
-        "La cruche enterrée sous le grenadier se fend en hiver. Au printemps une pousse traverse la fente."
+        "Avant que la caravane disparaisse, tu rattrapes le dernier chamelier et tu lui dessines les puits dans la main. En hiver, une lettre t’apprend quelle famille s’est installée près du troisième.",
+        "La flèche du deuxième puits pointe du mauvais côté. Tu poses ta paume contre celle de ta sœur. Sur sa main, la flèche est dans le bon sens. Ton maître a fait ce bout de chemin en tenant la main de quelqu’un. Vous faites pareil."
       ]
     }
   },

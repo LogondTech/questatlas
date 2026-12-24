@@ -6,41 +6,48 @@
     "minutes": 35,
     "summary": "Ay’ın arkasından yarın tarihli bir imdat çağrısı geliyor. Ses senin. Nefeslerin arasında biri üç kere cama vuruyor.",
     "cast": "Pilot Ada ve uçuş bilgisayarı NAR",
-    "mechanic": "Her kayıt üç dakika sürer. İstasyonda gölgeye kadar on iki dakikan var. Son üç dakikayı kararına ayır.",
+    "mechanic": "Üç kaydın her biri üç dakika sürüyor. Gölgeye kadar kalan on iki dakikanın son üçünü kapsülde kullan.",
     "tasks": [
-      "Saatleri eşleştir.",
-      "Üç kaydı üst üste bindir.",
-      "Vericinin yerini bul."
+      "Babanın saatini kullanarak üç kaydı aynı saniyede başlat.",
+      "Tıkırtıları, kayıtta adının duyulduğu andan başlayarak çöz.",
+      "Kapsüle neyi götüreceğine karar ver."
     ],
     "dialogue": "Ada — Beni kaç kez kurtardın? NAR — Saymayı bıraktığın geceye kadar saydım.",
     "choices": [
       {
         "action": "Çağrıyı gönder",
-        "ending": "Dünkü Ada üç vuruşu duyup rotasını değiştiriyor. Kurtarma kapsülünde sana yer açıyor. Camın ardından istasyon küçülürken NAR’ın ışığı yine birden yanıp sönmeye başlıyor."
+        "ending": "İmdat cümlesini tamamlıyorsun. «Sakın kenetlenme.» Son hece daha ağzındayken dışarıda bir motor parlıyor. Dünkü Ada iki aracı yan yana getiriyor. Geçiş körüğünde sana elini uzatınca eldiveninde aynı sayıların yazılı olduğunu görüyorsun. Kutuyu almak için dönüyorsun. Kablo boşlukta sallanıyor. Öteki Ada’nın telsizinden NAR, tek yolcu için hazırladığı dönüş hesabını okuyor. İkinizin ağırlığını söylemen gerekiyor. Ağzını açınca öteki Ada senin yerine söylüyor."
       },
       {
         "action": "Vericiyi sök",
-        "ending": "Kabloyu çekince kokpit ilk kez sessiz. NAR’ı koltuğun altındaki yuvaya takıyorsun. «Sabah seni ben uyandıracağım» diyor. İlk kez gelecek zaman kullanıyor."
+        "ending": "Vericiyi koltuğa geri bırakıp NAR’ı yuvaya itiyorsun. Kapsül ayrıldığında üç kadrandan ikisi sönüyor. Kalanın saniye kolu ilk kez on ikiyi geçiyor. Arkanda istasyonun gölgesi Ay’a karışırken NAR rotayı okuyor. Sonra boş koltuğun kemerini bağlamanı istiyor. «Neden?» Bir süre yalnızca fanı duyuyorsun. «Hep orada biri oturuyordu.» Kemeri çekip tokayı takıyorsun. Dönüş boyunca ilk kez uyuyacak kadar vaktin var."
       }
     ],
     "scenes": [
-      "İstasyona kenetlendiğinde cebindeki kurmalı saat duruyor. Babandan kalan saati çalıştırmak için cama üç kez vuruyorsun. Kulaklığındaki ses de aynı anda susuyor.",
-      "NAR saatin kaçı gösterdiğini soruyor. Saniyesine kadar okuyorsun. Önündeki camda birer gün arayla üç kadran beliriyor. Yalnızca ortadakinin tik takları duyuluyor. Kulağını cama dayayınca o da susuyor.",
-      "İlk kayıtta bir nefes, ikincisinde bir metal tıkırtısı, üçüncüsünde senin adın. Üst üste çalınca tıkırtıların arasından bir koordinat dizisi çıkıyor. NAR haritada tek bir nokta yakıyor. Pilot koltuğun.",
-      "Kemeri açıyorsun. Haritadaki nokta seninle birlikte biraz yükselip mindere geri düşüyor. Tulumunun astarı bir yere takılmış. Cebinden çıkan bakır tel, kendi elinle attığın bir sıra dikişin altında kayboluyor.",
-      "Koltuğun astarını yırtıyorsun. Vericiye kendi el yazınla bir not iliştirmişsin. «Bu sefer onu da götür.» Gölge camın kenarına değiyor. Kapsülün tek güç yuvası var. Ya verici ya NAR."
+      "İmdat çağrısının sana ait olduğunu ikinci nefeste anlıyorsun. İlkini burnundan almışsın. İkincisini, sol taraftaki kırık dişe soğuk hava değmesin diye dilini kıvırarak. Dün akşam yemekte bir zeytin çekirdeğine denk gelene kadar böyle bir huyun yoktu.",
+      "«Ada, sakın kenet…» Metal bir şey cama üç kez vuruyor. Sonra kendi sesinin bir daha başladığını duyuyorsun. Bu kez ağzının içinde zeytin çekirdeğini ararken iki araç birbirine kilitleniyor. Kemer göğsünü kesiyor. İstasyonun saatiyle cebindeki kurmalı saat aynı anda duruyor.",
+      "NAR, ayrılma komutuna cevap vermeyen dört mandalı ön camda kırmızıyla gösteriyor. Bakım aracın istasyona çakılı kaldı. Arkadaki iki kişilik kurtarma kapsülü sağlam. Kapsülü uçuracak kadar eğitimin var. Ay’ın bu yüzünde, röle uydusu ufkun altına inmeden önce rotayı hesaplayacak kadar vaktin yok.",
+      "«Gölgeye on iki dakika» diyor NAR. «Kayıtları açıyorum.»",
+      "Babanın saatini çıkarıyorsun. Çocukken durduğunda camına tırnağıyla üç kere vururdu. İlk iki vuruş sert, sonuncusu öyle hafif olurdu ki baban bazen kulağını bileğine dayayıp kendisi de dinlerdi. Sen de öyle yapıyorsun. Saniye kolu ilerliyor. Kulaklığındaki ses kesiliyor.",
+      "NAR saati saniyesine kadar okutuyor sana. Cama üç kadran yansıtıyor. Solda dünün tarihi var, istasyona yaklaşmak için dönüşe başladığın an. Ortada şimdi. Sağda yarın, imdat çağrısının gönderildiği dakika. Üçünde de saniye kolu aynı yerde takılıyor. Elini uzatıp kadranları üst üste getiriyorsun.",
+      "İlk üç dakikayı yalnızca nefesini dinleyerek geçiriyorsun. Bir yerde yutkunuyorsun. Tam o sırada kayıtta da bir yutkunma var. Bir daha deniyorsun. Bu kez kayıttaki kadın senden önce yutkunuyor. «Sıradakini aç» diyorsun. NAR çoktan açmış.",
+      "İkinci kanaldaki tıkırtının aralıklarını eldiveninin üstüne yazıyorsun. Uzun, kısa, kısa. Yıllarca arızalı araçların yerini bildiren darbeleri kulaktan çözdün. Sayıları üçüncü kanalda adının söylendiği yerden başlayarak okuyunca NAR haritada bir nokta yakıyor. Bir an istasyonun tamamını görüyorsun. Harita büyüyor. Bakım aracı. Kokpit. Oturduğun minder.",
+      "Dokuz dakika dolmuş. Kemeri çözünce nokta seninle yükselip geri düşüyor. Tulumunun cebine uzanan bakır bir tel buluyorsun. Ucu koltuk astarına dikilmiş. İğneye ipliği hep iki kat geçirirsin. Son düğümü de annenin öğrettiği gibi başparmağında yuvarlarsın. Düğümü tırnağınla tanıyorsun.",
+      "Astarı sökünce avucun kadar bir vericiyle katlanmış bir kâğıt çıkıyor. Kâğıdın ön yüzünde dünkü yemek listesi, arka yüzünde kendi yazın var. «Bu sefer onu da götür.» NAR’a kâğıdı gösteriyorsun. Yazıyı okumasını beklerken ilk kez onun da beklediğini fark ediyorsun.",
+      "Kapsüle geçiyorsun. Ana motorun kendi pili var. Koltuğun altındaki tek yuva ise ya vericiyi ya NAR’ın bellek kutusunu besleyebilir. Vericiyi takarsan çağrı dünkü sana ulaşacak. O, rotasını düzeltip sağlam bir araçla seni almaya gelebilir. NAR’ı takarsan dönüşü o hesaplayacak. Dün duyduğun çağrıyı bu kez kimse göndermeyecek.",
+      "Gölgenin ince ucu cama değiyor. NAR’ın kutusunu yerinden çekiyorsun. Kablo boyu, onu dizlerinde tutmana ancak yetiyor. Parmaklarının altında küçük bir parça kıpırdıyor. Bir, iki. Üçüncüyü duymak için kutuyu kulağına götürüyorsun."
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "category": "science-fiction",
     "addedAt": "2026-12-23T21:55:51+03:00",
     "genres": [],
     "sideQuest": {
-      "goal": "Vuruşları kimin yaptığını bul",
-      "action": "Nefesi kayıttan çıkar",
-      "discovery": "Üçüncü vuruştan sonra NAR’ın açılış sesi geliyor.",
+      "goal": "Üçüncü vuruşu ayırt et",
+      "action": "Nefes sesini kıs ve bellek kutusunu dinle",
+      "discovery": "İki sert vuruştan sonra NAR’ın açılış rölesi çekiyor. Son hafif vuruşu yapan o. İlk uçuşunuzda babanı telsizden duymuştu. O geceden beri seni uyandırmak için aynı ritmi çalışmış.",
       "consequences": [
-        "Kapsüldeki Ada cebinden ikinci bir saat çıkarıyor. İkisi de aynı saniyede durmuş.",
-        "NAR sabah seni üç vuruşla uyandırıyor. Saati ilk kez kurman gerekmiyor."
+        "Yanındaki Ada da cebinden bir saat çıkarıyor. İki kez vurup bekliyor. Telsizi açıp mikrofonu saate yaklaştırıyorsun. Bu kez üçüncü vuruşu ikiniz de duyuyorsunuz.",
+        "Sabah NAR ilk iki vuruşu yapıp duruyor. Gözlerini açmadan üçüncüyü sen vuruyorsun. «Biraz daha hafif» diyor. Baban da hep öyle derdi."
       ]
     }
   },
@@ -51,49 +58,55 @@
     "minutes": 25,
     "summary": "Fener her döndüğünde bir gemi kayalıklara yaklaşıyor. Liman defterine göre kırk yıl önce batmış.",
     "cast": "Bekçi Ekin ve telsizdeki çocuk Cem",
-    "mechanic": "Işıkta gemi ilerler. Karanlıkta merdivendeki ayak sesleri yaklaşır. Merceği yalnız bir kez kilitleyebilirsin.",
+    "mechanic": "Işık vapuru ilerletiyor. Karanlıkta birisi merdivenleri çıkıyor. Merceği tek bir yöne kilitleyebilirsin.",
     "tasks": [
-      "Pruvadaki numarayı oku.",
-      "Yolcu listesini aç.",
-      "Çanın ipini izle."
+      "Vapurun numarasını ışık geçerken oku.",
+      "Yolcu listesinde kırkıncı bardağın kime ait olduğunu bul.",
+      "Çanın ipini izle ve ışığı nereye sabitleyeceğini seç."
     ],
     "dialogue": "Cem — Annem hâlâ iskelede mi? Ekin — İskele söküldü, Cem. Çanı burada.",
     "choices": [
       {
         "action": "Çanı aydınlat",
-        "ending": "Çan kırk kez çalıyor. Aşağıda iki çift ıslak ayak izi yan yana denize dönüyor. Sabah nöbet defterinin ilk sayfasında adın var. Göreve başladığın tarih geminin battığı gün."
+        "ending": "Pime basıyorsun. Çanın üstüne düşen beyaz dairede bir kadın ayağa kalkıyor. Elindeki çay kaşığını bakıra vuruyor. Her vuruşta vapurun bir penceresi sönüyor. Otuz dokuzuncuda kapın açılıyor. Cem masadan bardağını alıyor, kırığı dudaklarına değmesin diye çeviriyor. Son vuruşu o yapıyor. Aşağıda iki çift ıslak ayak izi kıyıya iniyor. Sabah nöbeti devretmek için defterin ilk sayfasını açıyorsun. Adının altında göreve başladığın tarih yazılı. Vapurun battığı gece."
       },
       {
         "action": "Işığı açığa çevir",
-        "ending": "Gemi ışığın peşinden kayalıklardan uzaklaşıyor. Cem’in sesi giderek inceliyor. Gün ağarınca kapının dibinde kuru bir çift çocuk ayakkabısı buluyorsun. İçlerinde hâlâ sıcak kum var."
+        "ending": "Işığı açığa çevirip pimi indiriyorsun. Vapur geniş bir yay çiziyor. Kayalıkları dönerken bütün pencerelerden aynı anda birer el sallanıyor. Cem’in sesi ince bir düdük sesine karışıyor. Sabah otobüsünden yaşlı bekçi iniyor. «Bardaklar?» diye soruyor. İkisini de yıkayıp rafa koyduğunu söylüyorsun. Adam önce kapının önündeki kuru çocuk ayakkabılarına, sonra sana bakıyor. Birini eline alınca avucuna sıcak kum dökülüyor. Ötekinin ucundan hâlâ deniz sesi geliyor."
       }
     ],
     "scenes": [
-      "İlk gece nöbetinde çayına şekeri yeni atmışsın. Telsizden bir çocuk kaşığın sesini duyup «Bir tane de bana» diyor. Camı kolunla silince pruvada 47’yi görüyorsun.",
-      "Telsiz yeniden cızırdıyor. Bu kez bir salon dolusu kaşığın şıngırtısını duyuyorsun. Bir kadın topladığı bardakları sayıyor. Kırka gelince başa dönüyor. Çocuk kendi bardağının sıranın altında olduğunu fısıldıyor. «Sakın söyleme.» Çekmeceden eski sefer defterini çıkarıyorsun.",
-      "47’nin yolcu listesinde Cem’in adının yanına bir kadın her yıl aynı gün bir çizgi çekmiş. Otuz dokuz çizgi var. Kırkıncı için açılmış kalem hâlâ defterin arasında.",
-      "Sayfanın ortasında çizgilerin rengi değişiyor. Alttaki kâğıdı çevirip kalemin yanıyla hafifçe tarıyorsun. Ufak bir el dört ayaklı bir sıra çizmiş. Altında özenle gölgelendirilmiş bir çay bardağı, bardağın üstünde senin fenerin.",
-      "Işığı durdurunca aşağıdan çıplak ayak sesleri geliyor. Eski iskele çanının ipi merdiven boşluğundan yukarı uzanıyor. Ucunda senin elin var. İpi ne zaman tuttuğunu hatırlamıyorsun."
+      "Görevi devralırken yaşlı bekçi sana iki bardak bırakıyor. Birinin ağzında küçücük bir kırık var. Dudağını kesmesin diye kırığın altına ojeyle bir nokta koymuş. «Çocuk o taraftan içmez» diyor. Son otobüse yetişmek için merdivenleri ikişer ikişer iniyor. Hangi çocuk diye soramıyorsun.",
+      "Gece yarısı sis camlara yaslanıyor. Çaydanlıktan ilk bardağı doldurup kaşığı içinde bir kez çeviriyorsun. Telsizden bir çocuk sesi geliyor. «Bana da bir tane. Benimki tek şekerli.»",
+      "Konuşma düğmesine basmadan önce elini kuruluyorsun. İlk nöbetinde telsize çay döktüğünü bir ömür dinlemek istemezsin. «Adın ne?» Çocuk öyle yakından cevap veriyor ki dönerken dirseğinle ikinci bardağı deviriyorsun. «Cem. Seninki de Ekin. Önlüğünde yazıyor.»",
+      "Camı kolunla siliyorsun. Işık sisi tararken bir vapurun pruvasında beyaz bir 47 beliriyor. Bir sonraki turda numaranın altındaki pas çizgisini de görüyorsun. Üçüncüde, parmaklığın arasına sıkıştırılmış bir çift çocuk ayakkabısını. Vapurun burnuyla kayalıkların arasında artık yalnızca siyah bir su şeridi var.",
+      "Merceğin önüne nöbet defterini tutuyorsun. Pruva yerinde kalıyor. Aşağıda ıslak bir ayak tabanı demir basamaktan ayrılıyor. Sonra bir tane daha. Defteri indirince ses kesiliyor. Ayakkabılardan biri parmaklıktan düşüp suya değmeden sisin içinde kayboluyor.",
+      "Telsizden bir salon dolusu kaşık sesi geliyor. Bir kadın bardakları toplarken sayıyor. «Otuz dokuz» deyip duruyor. «Bir eksik.» Cem’in sesi iyice alçalıyor. «Benimki sıranın altında. Annem saymayı bitirirse vardık sanacak. Daha yanaşmadık ki.»",
+      "Alt çekmecede eski sefer listesini buluyorsun. Kırk yıl önce bu gece vapura kırk yolcu binmiş. Çay ocağında da bir kadın çalışıyormuş. Kurtulanların tek satırlık hanesinde kadının adı var. Kıyıya çıkar çıkmaz iskele çanının altına oturmuş. Tutanakta, her düdük sesinde ayağa kalkıp bardakları baştan saymaya koyulduğu yazıyor.",
+      "Cem’in adının yanında otuz dokuz çizgi var. Her yıl bu gece bir çizgi daha atılmış. On dokuzuncudan sonra mürekkep yerini kurşunkaleme bırakıyor. Defterin kıvrımında ucu yeni açılmış bir kalem var. Kâğıdın arkasında silik kabartılar görüyorsun.",
+      "Kalemin yanıyla tarayınca dört ayaklı bir sıra çıkıyor ortaya. Altında bir çay bardağı. Üstünde senin fenerin, ağzının hemen altında da küçük bir nokta. Masadaki kırık bardağı çizimin üstüne koyuyorsun. Telsizden kadının sesi geliyor. «İşte şimdi tamam.»",
+      "Bu kez ayak sesleri ışıkta da durmuyor. Sahanlığa çıkıp aşağı bakıyorsun. Merdiven boşluğundan uzanan ıslak bir ip avucunun içinde kayıyor. İpi ne zaman tuttuğunu bilmiyorsun. Eski iskelenin çanı, kulenin kara tarafındaki kapının üstünde. Yıllardır içindeki tokmak kayıp.",
+      "Merceği kilitleyen pimin ucu kırılmış. Bir kere bastın mı sabaha kadar çıkaramazsın. Işığı açığa tutarsan vapur kayalıklardan uzaklaşabilecek. Çana tutarsan Cem’i çağıracak birine hâlâ vakit var. Telsizde bir sandalye geri çekiliyor. Çıplak ayaklar kapının hemen dışında bekliyor."
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "category": "horror",
     "addedAt": "2026-12-23T21:55:51+03:00",
     "genres": [],
     "sideQuest": {
-      "goal": "Çan ipinin öteki ucunu bul",
-      "action": "Islak düğüm her dönüşte pirinç kancayı sıyırıyor. Yerinden oynamayacak bir işareti nereye koyarsın?",
+      "goal": "İpi kimin çektiğini bul",
+      "action": "Her turda ıslak bir düğüm pirinç kancaya sürtüyor. Aynı düğümün geri gelip gelmediğini anlamak için sabit bir işareti nereye koyarsın?",
       "investigation": {
-        "clue": "İp eski iskelenin katranını kokuyor. Limandaki ahşap kazıklar yıllar önce değiştirildi ama koluna hâlâ taze katran bulaşıyor.",
+        "clue": "İp eski iskelenin katranı kokuyor. İskelenin son kazığını yıllar önce söktüler. Oysa şimdi koluna bulaşan katran daha kurumamış.",
         "options": [
           "Hareket eden düğüme",
           "Kancaya"
         ],
         "answer": 1
       },
-      "discovery": "Kancaya çektiğin tebeşir çizgisine her seferinde başka bir düğüm değiyor. İp halka yapılmış. İskelede bir çift el daha aynı ipi çekiyor.",
+      "discovery": "Kancaya çizdiğin tebeşir izinden önce tek, sonra çift düğüm geçiyor. Bir tur sonra tek düğüm yine karşında. İp halka yapılmış. Parmaklarını gevşetince aşağıda birinin seni beklediğini anlıyorsun. Sen bıraktıkça o çekiyor.",
       "consequences": [
-        "Kırkıncı vuruşta nöbet defterine iki beyaz el izi çıkıyor. Biri seninkinden çok küçük.",
-        "Sol ayakkabının içinde tebeşirli bir başparmak izi var. Kancayı bir çocuğun erişebileceği yüksekliğe indiriyorsun."
+        "Defteri kapatırken karşılıklı iki sayfada birer beyaz el izi görüyorsun. Küçüğünün serçe parmağı, senin avucundaki tebeşir çizgisinin bittiği yere denk geliyor.",
+        "Sol ayakkabının içinde tebeşirli bir başparmak izi var. Nöbeti devretmeden pirinç kancayı söküp bir çocuğun erişeceği yüksekliğe takıyorsun."
       ]
     }
   },
@@ -106,48 +119,52 @@
     "cast": "Bahçıvan çırağı Lale ve yaşlı nar ağacı",
     "mechanic": "Bir bitkinin baharını ötekine aktar. Dördüncü aktarımda kış gelir. Suyu dökene kadar hamleleri geri alabilirsin.",
     "tasks": [
-      "Gülü açtır.",
-      "Gölgenin çizdiği kanalı temizle.",
-      "Son damlanın yolunu seç."
+      "Dördüncü dişe gelmeden gülü açtır.",
+      "Gölgenin gösterdiği yerden kayışı alıp oluğu temizle.",
+      "Beş ölçekle hangi yolu açacağına karar ver."
     ],
     "dialogue": "Lale — Sen kurursan yolu kim hatırlayacak? Nar — Sence tohumun içinde ne var?",
     "choices": [
       {
         "action": "Narı sula",
-        "ending": "Kökler eski yatağı yarıyor. Su köyün taş çeşmesinden fışkırıyor. Bahçede tek bir ağaç kalıyor. O sonbahar her çocuğa bir nar tanesi dağıtıyorsun."
+        "ending": "Tohumlara giden kolu sandaletle tıkıyorsun. Beşinci ölçekte narın kökleri taşı kaldırıyor. Köyden önce bir çığlık, sonra teneke sesi geliyor. Kardeşin, yıllardır kuru duran çeşmenin altında kaplarını dolduruyor. Yedi aile yükünü indiriyor. Geri kalanların ardından ikiniz uzun süre yürüyor, sonra geri dönüyorsunuz. Sonbaharda nar ilk meyvesini senin boyunda bir dala veriyor. Kardeşin taneleri sayıp giden çocukların payını eski tenekeye ayırıyor."
       },
       {
         "action": "Tohumları sula",
-        "ending": "Sabah narın dalları sessiz. Fideleri küçük tenekelere koyup kervana veriyorsun. Bir yıl sonra köye dönen ilk çocuk, yolu artık yıldızlara bakmadan bulduğunu söylüyor."
+        "ending": "Sandaleti narın önüne sıkıştırıyor, üç tenekeyi sırayla suluyorsun. Kalan iki ölçeği ağacın dibine götürüyorsun. Ertesi akşama kadar yanında kalıyorsun. Nar, çocukken ona anlattığın bütün sırları birer birer sana geri veriyor. Bir tanesini yanlış hatırlıyor. Düzeltmiyorsun. Ertesi bahar kardeşin ilk fidanı kervan yolunun kıvrımına dikiyor. Üçüncüyü dikeceğiniz yere kadar yıldızlara bakmadan yürüyorsunuz. Sandaletteki ters L’yi bıçağınla yeni ağacın yanındaki kazığa oyuyorsun."
       }
     ],
     "scenes": [
-      "Ustan her sabah avucuna bir harita çizerdi. Öldüğü gün yarım kalan çizgi, vahanın kurumuş kapısında bitiyor. Testiyi bırakınca kumun altından bir kök bileğine dolanıyor.",
-      "Testinin kulpuyla kökü usulca kaldırıyorsun. Ucunun altında küçük bir taş çark var. Tozun içinde hâlâ rahatça dönüyor. Çocukken burada dizlerine kadar suya girer, ustan yemeğe çağırana dek çarkın dönüşlerini sayardın.",
-      "Nanenin baharını güle veriyorsun. Nane sararıyor. Gülün taş duvara düşen gölgesi haritandaki eksik çizgiyi tamamlıyor. Tırnaklarınla kumu kazınca iki kola ayrılan bir oluk buluyorsun.",
-      "Avucunu gölgeye dayıyorsun. Çizgi başparmağındaki eski yarayı aşıp gevşek bir tuğlaya iniyor. Arkasında tuzdan kaskatı kesilmiş tek bir çocuk sandaleti var. Kayışını bileğine sarıyorsun. Hâlâ tam geliyor.",
-      "Bir kol narın köklerine, öteki kervanın yarın götüreceği tohumlara uzanıyor. İki oluğu da ıslatacak kadar su yok. Ustanın haritasında ilk kez bir yeri sen çizeceksin."
+      "Ustanın cenazesinden beri sağ elini yumruk gibi sıkıyorsun. Sabah son haritayı avucuna çizerken yarıda kalmıştı. Başparmağını kaldırırsan çizginin ucundaki mürekkep dağılacak. Sol elinde bir testi, sekiz ölçek su. Kapıdan geçerken testiyi kalçana dayayıp mandalı dişlerinle çekiyorsun.",
+      "Eşikte bir kök ayak bileğine dolanıyor. «Yine tek ayakkabıyla mı geldin, Lale?» Yaşlı narın sana söylediği ilk söz bu. Çocukluğundan beri ona her gün bir şeyler anlatırdın. Bir kere olsun karşılık verseydi o kadar sırrı ağzından kaçırmazdın.",
+      "Kökü testinin kulpuyla kaldırıyorsun. Altında küçük bir taş çark var. Çocukken su burada dizine gelirdi. Çarkı ayağınla durdurmaya kalktığın gün sandaletinin teki oluğa kapılmıştı. Ustan seni sudan çıkarırken başparmağını kesmiştin. Şimdi avucunu açınca çizginin tam o yarada bittiğini görüyorsun.",
+      "Yol boyunca testinin çatlağından üç ölçek sızmış. Beşin kaldı. Köyde herkes sabaha karşı yola çıkacak kervana yük taşıyor. Kız kardeşin, fidan dikeceği üç yağ tenekesini şimdiden bir ipe dizmiş. Kuyruğun en sonunda gidip bütün yol boyunca tenekeleri taşa vura vura çalacak.",
+      "Çarkın kenarında dört oyuk, her oyukta bir kum tanesi var. Bir diş çevirince nanenin baharı güle geçiyor. Nane sararıyor. Gülün gölgesi duvarda bir parmak uzuyor. Çarkı geri alınca gonca kapanıyor ve burnuna ezilmiş nane kokusu geliyor. Çarkın altındaki yazıyı okuyorsun. «Dördüncüde don tutar.»",
+      "Bu kez ilk dişte naneyi, ikincide asmayı, üçüncüde kendi diktiğin fesleğeni seçiyorsun. Son yaprağı sararırken gül açıyor. Gölgesi duvardaki gevşek bir tuğlaya kadar uzanıyor. Tuğlanın arkasında tuzdan kaskatı kesilmiş bir sandalet buluyorsun. Tabanına çivi ucuyla adını yazmışsın. İlk L ters.",
+      "Kayışı söküp oluğun içinden geçiriyorsun. Çekince yılların biriktirdiği kuru kökler tek parça hâlinde çıkıyor. Altında iki yol var. Biri narın dibine varıyor. Kökleri eski su yatağına ulaştırmak için beş ölçek gerek. Öteki, kervanın götüreceği tohumlara gidiyor. Üç tenekeye birer ölçek yetecek.",
+      "«Sana iki ölçek versem?» diye soruyorsun. «Yarın akşama kadar seninle konuşurum» diyor. «Sonra?» Yukarıda bir dal ötekine sürtünüyor. Sen küçükken uykuya dalmadan önce hep duyduğun ses. Elini kabuğuna dayayıp biraz daha bekliyorsun.",
+      "Kardeşin duvarın öteki yanında ilk tenekeyi yere bırakıyor. Sonra ikincisini. Üçüncüyü elinde tutuyor. Çarkın son oyuğundaki kum tanesi titriyor. Sandaletin topuğu, kapatacağın oluğun ağzına tam oturacak büyüklükte."
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "category": "puzzles",
     "addedAt": "2026-12-23T21:55:51+03:00",
     "genres": [],
     "puzzle": {
-      "question": "Kökler 5, tohumlar 3 ölçek su ister. Yolda 3 ölçek dökülüyor. İki kolu da sulamak için yola en az kaç ölçekle çıkmalısın?",
+      "question": "Kökler için beş, tohumlar için üç ölçek gerekli. Yolda üç ölçek sızdığına göre iki yolu da sulayabilmek için yola en az kaç ölçekle çıkman gerekirdi?",
       "answer": 11,
       "solution": "5 + 3 + 3 = 11"
     },
     "sideQuest": {
-      "goal": "Kuru kuyudan pay çıkar",
-      "action": "Kuyunun dibinde iki taş çanak buldun. Her biri üç ölçek dolu. Birinden iki ölçek kum çıktı. Kaç ölçek temiz suyun var?",
+      "goal": "Kuyudaki yazıyı ortaya çıkar",
+      "action": "Kuyunun dibinde içleri ağzına kadar dolu iki taş çanak var. Her biri üç ölçek alıyor. İki çanakta toplam iki ölçek kum var. Geri kalanı tuzlu su. Kumu süzersen kaç ölçek tuzlu suyun olur?",
       "challenge": {
         "answer": 4,
         "solution": "2 × 3 − 2"
       },
-      "discovery": "Dört ölçeği süzüp ayrı bir testiye doldurdun.",
+      "discovery": "Dört ölçek tuzlu suyu kuyunun iç duvarına serpiyorsun. Taş kururken oyuklarda tuz kalıyor. Ustanın el yazısıyla üç kuyu adı beliriyor. Adların yanındaki küçük okları ve aralarındaki yürüyüş sürelerini avucuna geçiriyorsun.",
       "consequences": [
-        "Kervana verdiğin küçük testiyle yol boyu üç fidanı yaşattılar.",
-        "Narın dibine gömdüğün testi kışın çatladı. İlkbaharda çatlağın içinden bir sürgün çıktı."
+        "Kervan gözden kaybolmadan en arkadaki sürücüye yetişiyorsun. Kuyuların yerini onun da avucuna çiziyorsun. Kışın gelen mektupta üçüncü kuyunun başına hangi ailenin yerleştiği yazıyor.",
+        "İkinci kuyunun oku ters yöne bakıyor. Avucunu kardeşininkine bastırınca ok düzeliyor. Ustan yolun bu kısmını birinin elini tutarak yürümüş. Siz de öyle yapıyorsunuz."
       ]
     }
   },
