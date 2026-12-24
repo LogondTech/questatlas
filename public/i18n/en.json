@@ -7054,52 +7054,58 @@
   },
   {
     "id": "laundry-list",
-    "title": "The laundry list",
+    "title": "The addresses on the shirts",
     "category": "fiction",
     "genres": [],
     "genre": "Fiction",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "A son learns the history of his parents’ marriage from the labels on a bundle of returned shirts.",
-    "cast": "Laundry clerk",
+    "summary": "You find three shirts your father paid for years ago. Of the three addresses inked on their collars you recognise only one.",
+    "cast": "You’re taking the final inventory at the laundry. Your mother is bringing the spare key.",
     "scenes": [
-      "Your father collected his shirts every Thursday until the shop closed. During the final inventory you discover a bundle he paid for but never took home. Each collar carries a different address.",
+      "As you drag the ironing table to the door a slim parcel slips out from behind it. The string goes round twice. You tug at the knot before reaching for scissors. When your father couldn’t undo a knot he bit through the string and spent the evening picking cotton out of his teeth.",
+      "His name on the ticket, PAID beside it. In your ten years behind this counter he came for his shirts every Thursday five minutes before closing. To remember the phone number on the wrapper you have to picture the orange phone in the kitchen when you were small.",
+      "You spread out three shirts. One collar has been turned twice, the old tide mark hidden inside. One shirt has mother-of-pearl buttons. The third has a split in the breast pocket big enough for your thumb. Each collar bears a street name in blue ink, as if the shirts were going out on three different delivery rounds.",
       "The clerk once kept a street directory under the counter for deliveries. The spine has come away, so the three relevant pages can be spread out beside the shirts. Each address has a tiny cross in the margin in the same blue ink as the marks on the collars.",
-      "The first belongs to the room where your parents met. The second is a hotel across town. The third is the apartment where you grew up. You had always believed they lived there together from the beginning.",
-      "The hotel charged extra for a room with a bath. In the bundle a bill for the cheapest room has been folded around a little square of soap. The paper smells faintly of the lavender water that always stood on the bathroom shelf at home.",
-      "Your mother recognises the hotel label. She tells you they spent a year apart, meeting once a week to exchange laundry and news about you. A fourth label remains folded inside a pocket."
+      "Your mother is about to leave the key and go when she sees the oldest collar. “That’s where we met. Typing classes upstairs.” The torn pocket goes with your flat. Between them the shirt with the pearl buttons names a hotel across town.",
+      "A little square of soap falls out, wrapped in a hotel bill. Someone has struck out the surcharge for a private bath. The paper smells of the lavender water that stood on your bathroom shelf for years.",
+      "“Your father and I lived apart that year,” she says. “We met here on Thursdays to talk about how to tell you.” His slippers were always by the door after school. “We bought two pairs. The hotel ones gave him blisters.”",
+      "You ask which Thursday she remembers best. She eases a folded label from the lining of the torn pocket. “The day you learnt to swim. You told us separately when you got back. In my version you made it to the bank. In his you crossed the river.”",
+      "An old-style tag. Delivery address on the front, return address on the back. She smooths it with both hands but doesn’t unfold it. You remember your father being at home the day you learnt to swim. She says you came to the laundry that day."
     ],
-    "mechanic": "Order the addresses by the age of the fabric.",
+    "mechanic": "Put the shirts in order and compare your memories with hers.",
     "tasks": [
-      "Ask your mother which Thursday she remembers best."
+      "Find the turned collar and the old phone number.",
+      "Match the three crosses in the street directory with your mother’s help.",
+      "Choose which side of the tag to read first."
     ],
-    "dialogue": "Who should open the last label?",
+    "dialogue": "How will you read the last label?",
     "choices": [
       {
-        "action": "Give it to your mother",
-        "ending": "She reads the address of a house they almost bought by the sea. You take her there in spring. She stands at the gate for a minute and then asks to go home by the long road."
+        "action": "Give it to her first",
+        "ending": "She reads the delivery address. They came within a signature of buying the last house on a street leading down to the sea. “No morning bus. Your father walked to school and back three times to see how long it would take you.” In spring she takes you there. A minute at the gate, then she takes your arm. You walk the long way to school. Twenty-seven minutes. “Downhill, mind you,” she adds."
       },
       {
-        "action": "Read it together",
-        "ending": "The label bears the address of the laundry itself. Your father paid the clerk to keep one bundle ready in case he ever needed an excuse to see her again. Your mother takes the shirts home."
+        "action": "Turn it over together",
+        "ending": "The return address is the shop you’re standing in. Below it a note in your father’s hand. “Always keep one shirt back. I’ll pay for storage.” Your mother folds the shirts again. Even after that year apart they kept coming here for tea on Thursdays. You take the last cups down from the cupboard. The third has a broken handle. “I broke that,” you tell her. “Dad asked me to show him how I swam, right here at the table.”"
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Read the date under the seam",
-      "action": "Where would a laundry mark survive repeated washing?",
+      "goal": "Date two of their meetings",
+      "action": "Where could a laundry date stamp survive so many washes?",
       "investigation": {
-        "clue": "The shirts smell faintly of hot cotton. One collar has been pressed so often that the cloth is almost transparent where two sets of stitches cross.",
+        "clue": "Hold the collar with the pearl buttons to the light and faint digits show through where two rows of stitches cross.",
         "options": [
-          "On a loose paper wrapper in the rain",
-          "Inside the folded collar"
+          "In the rain stain on the wrapper",
+          "Inside the fold of the collar"
         ],
         "answer": 1
       },
-      "discovery": "A second date sits beneath the first. Both are Thursdays exactly one week apart. The laundry gave your parents a reason to meet even when neither had a clean shirt to collect.",
+      "discovery": "6 and 13 June 1996. Both Thursdays. The cashbook shows no charge for pressing either day. They met even when there were no shirts.",
       "consequences": [
-        "Your mother circles the earlier Thursday. That was the day they walked past the house for the first time and chose a room for you.",
-        "At the laundry the owner still keeps a bench for two beside the counter. You sit with your mother while the last shirt is folded."
+        "Your mother circles the first date. That was the day they saw the house from outside and chose the room looking into the branches of the fig tree for you.",
+        "The second date is pencilled under the bench for two beside the counter. You sit side by side to fold the shirts one last time."
       ]
     }
   },

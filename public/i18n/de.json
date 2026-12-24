@@ -7054,52 +7054,58 @@
   },
   {
     "id": "laundry-list",
-    "title": "Die Wäscheliste",
+    "title": "Die Adressen in den Hemdkragen",
     "category": "fiction",
     "genres": [],
     "genre": "Fiktion",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Ein Sohn erfährt anhand der Etiketten auf einem Bündel zurückgegebener Hemden die Geschichte der Ehe seiner Eltern.",
-    "cast": "Wäschereiangestellter",
+    "summary": "Du findest drei Hemden, die dein Vater vor Jahren bezahlt hat. Von den drei Adressen in den Kragen kennst du nur eine.",
+    "cast": "Du machst die letzte Inventur in der Wäscherei. Deine Mutter bringt den Ersatzschlüssel.",
     "scenes": [
-      "Dein Vater hat jeden Donnerstag seine Hemden abgeholt, bis der Laden geschlossen hat. Bei der letzten Inventur entdecken Sie ein Bündel, das er bezahlt, aber nie mit nach Hause genommen hat. Jedes Halsband trägt eine andere Adresse.",
-      "Der Angestellte hatte einst ein Straßenverzeichnis unter der Theke für Lieferungen. Der Rücken ist entfernt, sodass die drei relevanten Seiten neben den Hemden ausgebreitet werden können. Jede Adresse hat am Rand ein kleines Kreuz in der gleichen blauen Tinte wie die Markierungen auf den Halsbändern.",
-      "Der erste gehört zu dem Raum, in dem sich deine Eltern kennengelernt haben. Das zweite ist ein Hotel am anderen Ende der Stadt. Die dritte ist die Wohnung, in der Sie aufgewachsen sind. Sie hatten von Anfang an immer geglaubt, dass sie dort zusammenlebten.",
-      "Für ein Zimmer mit Bad berechnete das Hotel einen Aufpreis. In dem Bündel ist eine Rechnung für das günstigste Zimmer um ein kleines Stück Seife gefaltet. Das Papier riecht leicht nach dem Lavendelwasser, das zu Hause immer auf dem Badezimmerregal stand.",
-      "Deine Mutter kennt das Hotellabel. Sie erzählt Ihnen, dass sie ein Jahr getrennt verbracht haben und sich einmal pro Woche getroffen haben, um Wäsche und Neuigkeiten über Sie auszutauschen. Ein viertes Etikett bleibt gefaltet in einer Tasche."
+      "Als du den Bügeltisch zur Tür ziehst, rutscht dahinter ein flaches Päckchen hervor. Zweimal mit Schnur umwickelt. Du zerrst am Knoten, bevor du nach der Schere greifst. Wenn dein Vater einen Knoten nicht aufbekam, biss er die Schnur durch und zupfte sich abends die Baumwollfasern aus den Zähnen.",
+      "Auf dem Abholschein sein Name, daneben der Stempel »Bezahlt«. In deinen zehn Jahren hier hat er die Hemden jeden Donnerstag fünf Minuten vor Ladenschluss abgeholt. Um dich an die Telefonnummer auf dem Papier zu erinnern, musst du dir das orange Telefon von früher in eurer Küche vorstellen.",
+      "Du breitest die Hemden auf dem Tresen aus. Ein Kragen wurde zweimal gewendet, der alte Schmutzrand liegt innen. Ein Hemd hat Perlmuttknöpfe. Durch die offene Naht der Brusttasche des dritten Hemds passt dein Daumen. In jedem Kragen steht in blauer Tinte eine andere Straße.",
+      "Unter dem Tresen liegt noch das Straßenverzeichnis für die Auslieferungen. Der Buchrücken hat sich gelöst. Du kannst alle drei Seiten nebeneinanderlegen. Bei jeder Adresse steht ein Kreuzchen in demselben Blau wie im Kragen.",
+      "Deine Mutter legt den Schlüssel hin und will gerade gehen, da sieht sie den ältesten Kragen. »Da haben wir uns kennengelernt. Oben war der Schreibmaschinenkurs.« Die kaputte Tasche gehört zu eurer Wohnung. Dazwischen steht im Hemd mit den Perlmuttknöpfen der Name eines Hotels am anderen Ende der Stadt.",
+      "Ein Stück Seife fällt heraus, eingewickelt in eine Hotelrechnung. Den Aufpreis fürs eigene Bad hat jemand durchgestrichen. Das Papier riecht nach dem Lavendelwasser, das jahrelang bei euch im Bad stand.",
+      "»In dem Jahr haben wir getrennt gewohnt«, sagt sie. »Donnerstags trafen wir uns hier, um zu besprechen, wie wir es dir sagen.« Nach der Schule standen seine Hausschuhe doch immer an der Tür. »Wir hatten zwei Paar gekauft. Von denen im Hotel bekam er Blasen.«",
+      "Du fragst, an welchen Donnerstag sie sich am besten erinnert. Sie zieht ein gefaltetes Etikett aus dem Futter der Brusttasche. »Als du schwimmen gelernt hast. Du hast es uns hinterher einzeln erzählt. Bei mir bist du bis ans Ufer geschwommen. Bei ihm über den ganzen Fluss.«",
+      "Ein alter Anhänger. Lieferadresse vorn, Rücksendeadresse hinten. Sie streicht die Falte glatt, ohne ihn zu öffnen. In deiner Erinnerung war dein Vater an dem Tag zu Hause. Deine Mutter sagt, ihr seid hier in der Wäscherei gewesen."
     ],
-    "mechanic": "Ordnen Sie die Adressen nach dem Alter des Stoffes.",
+    "mechanic": "Ordne die Hemden zeitlich ein und vergleiche eure Erinnerungen.",
     "tasks": [
-      "Fragen Sie Ihre Mutter, an welchen Donnerstag sie sich am besten erinnert."
+      "Finde den gewendeten Kragen und die alte Telefonnummer.",
+      "Ordne mit deiner Mutter die drei Kreuze im Verzeichnis zu.",
+      "Wähle die Seite des Anhängers, die du zuerst lesen willst."
     ],
-    "dialogue": "Wer soll das letzte Etikett öffnen?",
+    "dialogue": "Wie lest ihr das letzte Etikett?",
     "choices": [
       {
         "action": "Gib es deiner Mutter",
-        "ending": "Sie liest die Adresse eines Hauses vor, das sie fast am Meer gekauft hätten. Du bringst sie im Frühling dorthin. Sie steht eine Minute am Tor und bittet dann darum, auf dem langen Weg nach Hause zu gehen."
+        "ending": "Sie liest die Lieferadresse vor. Zum Kauf des letzten Hauses in einer Straße zum Meer fehlte nur eine Unterschrift. »Morgens fuhr kein Bus. Dein Vater ist dreimal zur Schule und zurück gelaufen, um zu sehen, wie lange du brauchst.« Im Frühjahr führt sie dich hin. Eine Minute am Gartentor, dann hakt sie sich bei dir ein. Ihr nehmt den langen Weg zur Schule. Siebenundzwanzig Minuten. »Bergab, wohlgemerkt«, sagt sie."
       },
       {
-        "action": "Lesen Sie es gemeinsam",
-        "ending": "Auf dem Etikett ist die Adresse der Wäscherei selbst angegeben. Dein Vater hat den Angestellten dafür bezahlt, ein Bündel bereitzuhalten, für den Fall, dass er jemals einen Vorwand brauchte, sie wiederzusehen. Deine Mutter nimmt die Hemden mit nach Hause."
+        "action": "Dreht es zusammen um",
+        "ending": "Die Rücksendeadresse ist dieser Laden. Darunter steht in der Handschrift deines Vaters »Immer ein Hemd zurückbehalten. Lagergebühr übernehme ich.« Sie faltet die Hemden. Auch nach dem Jahr der Trennung kamen sie donnerstags hierher zum Tee. Du holst die letzten Tassen aus dem Schrank. Der dritten fehlt der Henkel. »Das war ich. Papa wollte, dass ich ihm hier am Tisch zeige, wie ich schwimme.«"
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Lesen Sie das Datum unter der Naht ab",
-      "action": "Wo würde ein Wäschefleck mehrmaliges Waschen überstehen?",
+      "goal": "Datiere zwei ihrer Treffen",
+      "action": "Wo könnte ein Datumsstempel so viele Wäschen überstanden haben?",
       "investigation": {
-        "clue": "Die Hemden riechen leicht nach heißer Baumwolle. Ein Kragen wurde so oft gebügelt, dass der Stoff an der Stelle, an der sich zwei Stichreihen kreuzen, fast durchsichtig ist.",
+        "clue": "Hältst du den Kragen mit den Perlmuttknöpfen ans Licht, schimmern an der Kreuzung zweier Nähte Ziffern durch.",
         "options": [
-          "Auf einer losen Papierhülle im Regen",
-          "Im umgeschlagenen Kragen"
+          "Im Regenfleck auf dem Packpapier",
+          "Innen in der Kragenfalte"
         ],
         "answer": 1
       },
-      "discovery": "Ein zweites Datum befindet sich unter dem ersten. Beide liegen donnerstags im Abstand von genau einer Woche. Die Wäscherei gab deinen Eltern einen Grund, sich zu treffen, auch wenn keiner von ihnen ein sauberes Hemd hatte, das er abholen konnte.",
+      "discovery": "Der 6. und der 13. Juni 1996. Zwei Donnerstage. Für keinen der beiden Tage steht Bügelgeld im Kassenbuch. Sie trafen sich auch ohne Hemden.",
       "consequences": [
-        "Deine Mutter umkreist den früheren Donnerstag. An dem Tag gingen sie zum ersten Mal am Haus vorbei und suchten sich ein Zimmer für dich aus.",
-        "In der Wäscherei stellt der Besitzer neben der Theke noch eine Bank für zwei Personen bereit. Du sitzt bei deiner Mutter, während das letzte Hemd gefaltet wird."
+        "Deine Mutter kreist das frühere Datum ein. An dem Tag sahen sie das Haus zum ersten Mal von außen und suchten für dich das Zimmer mit Blick in die Zweige des Feigenbaums aus.",
+        "Unter der kleinen Bank am Tresen steht mit Bleistift das zweite Datum. Ihr setzt euch nebeneinander und faltet die Hemden ein letztes Mal."
       ]
     }
   },

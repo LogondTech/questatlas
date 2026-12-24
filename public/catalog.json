@@ -7060,46 +7060,52 @@
     "genre": "Kurgu",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Babanın çamaşırhanede unuttuğu gömleklerin yakalarında, ailenin hiç sözünü etmediği adresler yazıyor.",
-    "cast": "Çamaşırhane görevlisi",
+    "summary": "Babanın yıllar önce parasını ödediği üç gömleği buldun. Yakalardaki üç adresten yalnızca birini tanıyorsun.",
+    "cast": "Kapanan çamaşırhanenin son sayımını yapıyorsun. Annen, dükkânın yedek anahtarını getirecek.",
     "scenes": [
-      "Dükkân kapanana kadar baban her perşembe gömleklerini alırdı. Son sayımda parasını ödediği hâlde hiç almadığı bir paket buluyorsun. Her yakada başka bir adres var.",
+      "Ütü masasını kapıya kadar sürükleyince duvarla masa arasından ince bir paket düşüyor. İpi iki kere dolanmış. Makası almadan düğüme asılıyorsun. Baban düğümü çözemediğinde ipi dişiyle koparır, akşam dişlerinin arasından pamuk lifleri ayıklardı.",
+      "Teslim fişinde onun adı, yanında «ödendi» damgası. Burada çalıştığın on yıl boyunca her perşembe kapanıştan beş dakika önce gelip gömleklerini aldı. Paketin üstündeki eski telefon numarasını hatırlamak içinse çocukluğunda mutfakta duran turuncu telefonu düşünmen gerekiyor.",
+      "Gömlekleri tezgâha yayıyorsun. Birinin yakası iki kere çevrilmiş, eskinin kirli çizgisi içeride kalmış. Birinin düğmeleri sedef. Üçüncünün göğüs cebinde başparmağının gireceği kadar bir sökük var. Üç ayrı adrese gönderileceklermiş gibi her yakaya mavi kalemle bir sokak adı yazılmış.",
       "Çamaşırhanede dağıtım için tezgâh altında bir sokak rehberi tutulurmuş. Sırtı koptuğu için üç sayfayı gömleklerin yanına serebiliyorsun. Her adresin kenarında yakalardaki mavi mürekkeple konmuş küçük bir çarpı var.",
-      "İlki annenle babanın tanıştığı oda. İkincisi şehrin öbür ucunda bir otel. Üçüncüsü büyüdüğün daire. Sen başından beri o evde birlikte yaşadıklarını sanmıştın.",
-      "Otelde banyolu oda daha pahalıymış. Pakette en ucuz odanın faturası bir parça sabuna sarılı. Kâğıttan evde hep banyo rafında duran lavanta suyunun kokusu geliyor.",
-      "Annen otelin etiketini tanıyor. Bir yıl ayrı yaşamışlar. Haftada bir gömlekleri değiş tokuş edip senden konuşmak için buluşurlarmış. Ceplerden birinde katlanmış dördüncü bir etiket duruyor."
+      "Annen anahtarı bırakıp gidecekken en eski yakayı görüyor. «Burada tanıştık. Üst katta daktilo kursu vardı.» Cebi sökük olan sizinki. İkisinin arasındaki sedef düğmeli gömleğin yakasında şehrin öbür ucunda bir otelin adı var.",
+      "Paketten küçük bir kalıp sabun çıkıyor. Bir otel faturasına sarılı. Banyolu oda farkı kalemle çizilip iptal edilmiş. Kâğıt, evdeki banyo rafında yıllarca duran lavanta suyu gibi kokuyor.",
+      "«O sene babanla ayrı oturduk» diyor annen. «Sana nasıl söyleyeceğimizi konuşmak için perşembeleri burada buluşuyorduk.» Sen okuldan döndüğünde babanın terlikleri hep kapıdaydı. «İki çift almıştık. Otelinkiler ayağını vuruyordu.»",
+      "En iyi hangi perşembeyi hatırladığını soruyorsun. Annen sökük cebin astarından katlı bir etiket çıkarıyor. «Senin yüzme öğrendiğin gün. Dersten dönüp ikimize ayrı ayrı anlatmıştın. Bana göre kıyıya kadar yüzdün. Babana göre karşıya geçtin.»",
+      "Etiket eski usul. Önüne teslim yeri, arkasına iade adresi yazılırdı. Annen başparmağıyla kat izini düzeltiyor ama henüz açmıyor. Sen yüzmeyi öğrendiğin gün babanın evde olduğunu hatırlıyorsun. Annen o gün çamaşırhaneye geldiğinizi söylüyor."
     ],
-    "mechanic": "Gömleklerin yıpranma payına bakarak adresleri sırala.",
+    "mechanic": "Gömlekleri tarih sırasına diz. Annenin anlattıklarıyla hatırladıklarını karşılaştır.",
     "tasks": [
-      "Annene en iyi hangi perşembeyi hatırladığını sor."
+      "Çevrilmiş yakayı ve eski telefon numarasını bul.",
+      "Sokak rehberindeki üç çarpıyı annenle eşleştir.",
+      "Etiketin hangi yüzünden başlayacağını seç."
     ],
-    "dialogue": "Son etiketi kim açmalı?",
+    "dialogue": "Son etiketi nasıl okuyacaksın?",
     "choices": [
       {
-        "action": "Etiketi annene ver",
-        "ending": "Annen bir zamanlar satın almaya çok yaklaştıkları sahil evinin adresini okuyor. Baharda onu oraya götürüyorsun. Kapıda bir dakika duruyor. Sonra eve uzun yoldan dönmenizi istiyor."
+        "action": "Önce annene ver",
+        "ending": "Annen teslim adresini okuyor. Denize inen sokağın sonundaki evi almalarına bir imza kalmış. «Sabahları otobüs yokmuş. Baban okula yürüyerek kaç dakikada varırsın diye üç kere gidip geldi.» Baharda seni oraya götürüyor. Bahçe kapısında bir dakika bekledikten sonra koluna giriyor. Okula kadar uzun yoldan yürüyorsunuz. Yirmi yedi dakika. Annen «Yokuş aşağı tabii» diye ekliyor."
       },
       {
-        "action": "Birlikte oku",
-        "ending": "Etikette çamaşırhanenin kendi adresi yazıyor. Baban, anneni yeniden görmek için bahanesi olsun diye görevliye hep bir paketi hazır tutması için para vermiş. Annen gömlekleri eve götürüyor."
+        "action": "Birlikte arkasını çevir",
+        "ending": "İade adresi ayağını bastığın dükkân. Altında babanın yazısıyla küçük bir not var. «Hep bir gömlek kalsın. Saklama ücretini öderim.» Annen gömlekleri yeniden katlıyor. Ayrı kaldıkları yıl bittikten sonra da burada perşembeleri çay içtiklerini anlatıyor. Son fincanları dolaptan sen indiriyorsun. Üçüncüsünün kulpu kırık. «Şunu da ben kırdım» diyorsun. «Babam masada nasıl yüzdüğümü göstermemi istemişti.»"
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Dikişin altındaki tarihi oku",
-      "action": "Çamaşırhanenin işareti onca yıkamadan sonra nerede kalmış olabilir?",
+      "goal": "İki buluşmanın tarihini bul",
+      "action": "Onca yıkamadan sonra çamaşırhanenin tarih damgası nerede okunabilir?",
       "investigation": {
-        "clue": "Gömleklerden hafif bir sıcak pamuk kokusu geliyor. Yakalardan biri o kadar çok ütülenmiş ki iki dikişin kesiştiği yerde kumaş neredeyse saydam.",
+        "clue": "Sedef düğmeli gömleğin yakasını ışığa kaldırınca iki dikişin üst üste geldiği yerde kumaşın altından rakamlar seçiliyor.",
         "options": [
-          "Yağmurda kalmış ambalaj kâğıdında",
+          "Dış ambalajın yağmur lekesinde",
           "Yakanın iç kıvrımında"
         ],
         "answer": 1
       },
-      "discovery": "İlk tarihin altında bir tarih daha var. Aralarında tam bir hafta olan iki perşembe. Teslim alacak gömlekleri olmadığında bile annenle baban çamaşırhaneyi bahane edip buluşmuş.",
+      "discovery": "6 ve 13 Haziran 1996. İkisi de perşembe. Kasa defterinde o iki gün için tek kuruş ütü parası yok. Gömlek getirmeden de buluşmuşlar.",
       "consequences": [
-        "Annen ilk perşembeyi daire içine alıyor. O gün evin önünden ilk kez geçmiş, sana bir oda seçmişler.",
-        "Çamaşırhanenin sahibi tezgâhın yanında hâlâ iki kişilik bir sıra tutuyor. Son gömlek katlanırken annenle yan yana oturuyorsun."
+        "Annen ilk tarihin çevresine bir daire çiziyor. O gün evi dışarıdan görmüş, sana incir ağacının dallarına açılan odayı seçmişler.",
+        "Tezgâhın yanındaki iki kişilik sıranın altında kurşun kalemle ikinci tarih yazılı. Annenle yan yana oturup gömlekleri son kez katlıyorsunuz."
       ]
     }
   },

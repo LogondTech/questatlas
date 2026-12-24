@@ -7054,52 +7054,58 @@
   },
   {
     "id": "laundry-list",
-    "title": "La lista della biancheria",
+    "title": "Gli indirizzi sui colletti",
     "category": "fiction",
     "genres": [],
     "genre": "Narrativa",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Un figlio apprende la storia del matrimonio dei suoi genitori dalle etichette su un pacco di camicie restituite.",
-    "cast": "Impiegato di lavanderia",
+    "summary": "Ritrovi tre camicie che tuo padre ha pagato anni fa. Dei tre indirizzi scritti sui colletti ne riconosci solo uno.",
+    "cast": "Stai facendo l’ultimo inventario della lavanderia. Tua madre sta per portarti la chiave di riserva.",
     "scenes": [
-      "Tuo padre ritirava le sue camicie ogni giovedì fino alla chiusura del negozio. Durante l'inventario finale scopri un pacco che ha pagato ma non ha mai portato a casa. Ogni collare porta un indirizzo diverso.",
-      "L'impiegato una volta teneva un elenco stradale sotto il bancone per le consegne. Il dorso è stato staccato, quindi le tre pagine relative possono essere disposte accanto alle magliette. Ogni indirizzo ha una piccola croce sul margine nello stesso inchiostro blu dei segni sui colletti.",
-      "Il primo appartiene alla stanza in cui si sono incontrati i tuoi genitori. Il secondo è un hotel dall'altra parte della città. Il terzo è l'appartamento dove sei cresciuto. Hai sempre creduto che vivessero lì insieme fin dall'inizio.",
-      "L'hotel ha addebitato un supplemento per una camera con bagno. Nel fagotto è stata ripiegata attorno ad un quadratino di sapone la fattura della camera più economica. La carta profuma leggermente dell'acqua di lavanda che si trova sempre sullo scaffale del bagno di casa.",
-      "Tua madre riconosce l'etichetta dell'hotel. Ti dice che hanno trascorso un anno separati, incontrandosi una volta alla settimana per scambiarsi biancheria e notizie su di te. Una quarta etichetta rimane piegata all'interno di una tasca."
+      "Trascini il tavolo da stiro verso la porta e da dietro scivola un pacco sottile. Due giri di spago. Tiri il nodo prima di cercare le forbici. Quando tuo padre non riusciva a scioglierlo, strappava lo spago con i denti e passava la sera a togliersi i fili di cotone di bocca.",
+      "Sulla ricevuta il suo nome e il timbro «Pagato». Nei tuoi dieci anni dietro questo banco ha ritirato le camicie ogni giovedì cinque minuti prima della chiusura. Per ricordare il numero stampato sulla carta devi figurarti il telefono arancione che avevate in cucina tanti anni fa.",
+      "Stendi le camicie. Un colletto è stato rivoltato due volte, l’alone di sporco nascosto all’interno. Una camicia ha i bottoni di madreperla. Nella scucitura del taschino della terza entra il pollice. Su ogni colletto è scritto a inchiostro blu il nome di una via diversa.",
+      "Sotto il banco c’è ancora lo stradario per le consegne. Il dorso si è staccato e puoi disporre le tre pagine una accanto all’altra. A fianco di ogni indirizzo c’è una crocetta dello stesso blu dei colletti.",
+      "Tua madre posa la chiave. Sta per andarsene quando vede il colletto più vecchio. «Ci siamo conosciuti lì. Al piano di sopra c’era un corso di dattilografia». Il taschino scucito corrisponde al vostro appartamento. In mezzo, sulla camicia con i bottoni di madreperla, c’è il nome di un albergo dall’altra parte della città.",
+      "Cade dal pacco una saponetta avvolta in un conto dell’albergo. Qualcuno ha cancellato il supplemento per il bagno in camera. La carta profuma dell’acqua di lavanda rimasta per anni sulla mensola del vostro bagno.",
+      "«Quell’anno tuo padre e io vivevamo separati. Ci trovavamo qui il giovedì per decidere come dirtelo». Eppure al ritorno da scuola le sue pantofole erano sempre vicino alla porta. «Ne avevamo comprate due paia. Quelle dell’albergo gli facevano venire le vesciche».",
+      "Le chiedi quale giovedì ricorda meglio. Dalla fodera del taschino scucito sfila un’etichetta piegata. «Il giorno che hai imparato a nuotare. Ce l’hai raccontato separatamente. A me hai detto che avevi raggiunto la riva. A lui che avevi attraversato il fiume».",
+      "Un’etichetta vecchio stile. Davanti l’indirizzo di consegna, dietro quello del mittente. Spiana la piega senza aprirla. Tu ricordi tuo padre a casa quel giorno. Lei dice che eravate in lavanderia."
     ],
-    "mechanic": "Ordina gli indirizzi in base all'età del tessuto.",
+    "mechanic": "Metti le camicie in ordine di tempo e confronta i vostri ricordi.",
     "tasks": [
-      "Chiedi a tua madre quale giovedì ricorda meglio."
+      "Trova il colletto rivoltato e il vecchio numero di telefono.",
+      "Con tua madre identifica le tre croci sullo stradario.",
+      "Decidi da quale lato leggere l’etichetta."
     ],
-    "dialogue": "Chi dovrebbe aprire l'ultima etichetta?",
+    "dialogue": "Come leggerete l’ultima etichetta?",
     "choices": [
       {
-        "action": "Datelo a tua madre",
-        "ending": "Legge l'indirizzo di una casa che hanno quasi comprato in riva al mare. La porti lì in primavera. Resta un minuto davanti al cancello e poi chiede di tornare a casa lungo la strada."
+        "action": "Passa l’etichetta prima a tua madre",
+        "ending": "Legge l’indirizzo di consegna. Per comprare l’ultima casa di una strada che scende al mare mancava solo una firma. «La mattina non passava l’autobus. Tuo padre è andato e tornato tre volte a piedi per vedere quanto ci avresti messo ad arrivare a scuola». In primavera ti ci porta. Un minuto al cancello, poi ti prende sottobraccio. Andate a scuola per la strada più lunga. Ventisette minuti. «In discesa, però», aggiunge."
       },
       {
-        "action": "Leggetelo insieme",
-        "ending": "L'etichetta riporta l'indirizzo della lavanderia stessa. Tuo padre ha pagato l'impiegato perché tenesse un fagotto pronto nel caso avesse mai avuto bisogno di una scusa per rivederla. Tua madre porta le magliette a casa."
+        "action": "Giratela insieme",
+        "ending": "L’indirizzo del mittente è quello della lavanderia. Sotto, scritto da tuo padre, «Tenete sempre una camicia da parte. Pago io il deposito». Tua madre ripiega le camicie. Anche dopo quell’anno di separazione venivano qui il giovedì a bere il tè. Prendi le ultime tazze dalla credenza. Alla terza manca il manico. «Quello l’ho rotto io. Papà voleva che gli facessi vedere come nuotavo, qui a tavola»."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Leggi la data sotto la cucitura",
-      "action": "Dove sopravviverebbe un segno di bucato a lavaggi ripetuti?",
+      "goal": "Ritrova le date di due incontri",
+      "action": "Dove potrebbe essere ancora leggibile il timbro dopo tanti lavaggi?",
       "investigation": {
-        "clue": "Le camicie odorano leggermente di cotone caldo. Un colletto è stato stirato così spesso che il tessuto è quasi trasparente nel punto in cui si incrociano due serie di punti.",
+        "clue": "In controluce sul colletto con i bottoni di madreperla, dove si incrociano due cuciture, si intravedono delle cifre.",
         "options": [
-          "Su un involucro di carta sciolto sotto la pioggia",
-          "All'interno del colletto ripiegato"
+          "Nella macchia di pioggia sulla carta",
+          "Dentro la piega del colletto"
         ],
         "answer": 1
       },
-      "discovery": "Un secondo appuntamento si trova sotto il primo. Entrambi sono giovedì esattamente a una settimana di distanza. La lavanderia ha dato ai tuoi genitori un motivo per incontrarsi anche quando nessuno dei due aveva una camicia pulita da ritirare.",
+      "discovery": "6 e 13 giugno 1996. Due giovedì. Nel libro di cassa non figura nessuna spesa di stiratura per quei giorni. Si vedevano anche senza camicie da portare.",
       "consequences": [
-        "Tua madre è andata in giro giovedì scorso. Quello è stato il giorno in cui sono passati davanti a casa per la prima volta e hanno scelto una stanza per te.",
-        "Nella lavanderia il proprietario tiene ancora una panca per due accanto al bancone. Ti siedi con tua madre mentre viene piegata l'ultima maglietta."
+        "Tua madre cerchia la prima data. Quel giorno avevano visto la casa da fuori e scelto per te la stanza che si affacciava sui rami del fico.",
+        "La seconda data è scritta a matita sotto la panca a due posti accanto al banco. Vi sedete fianco a fianco per piegare le camicie un’ultima volta."
       ]
     }
   },

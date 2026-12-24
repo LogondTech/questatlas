@@ -7054,52 +7054,58 @@
   },
   {
     "id": "laundry-list",
-    "title": "La liste de lessive",
+    "title": "Les adresses dans les cols",
     "category": "fiction",
     "genres": [],
     "genre": "Fiction",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Un fils apprend l’histoire du mariage de ses parents grâce aux étiquettes apposées sur un paquet de chemises retournées.",
-    "cast": "Commis de blanchisserie",
+    "summary": "Tu retrouves trois chemises payées par ton père il y a des années. Des trois adresses inscrites dans les cols, une seule te dit quelque chose.",
+    "cast": "Tu fais le dernier inventaire de la blanchisserie. Ta mère doit rapporter le double des clés.",
     "scenes": [
-      "Votre père récupérait ses chemises tous les jeudis jusqu'à la fermeture du magasin. Lors de l'inventaire final, vous découvrez un paquet qu'il a payé mais qu'il n'a jamais ramené chez lui. Chaque collier porte une adresse différente.",
-      "Le commis tenait autrefois un répertoire des rues sous le comptoir pour les livraisons. Le dos s'est détaché, de sorte que les trois pages pertinentes peuvent être étalées à côté des chemises. Chaque adresse comporte une petite croix dans la marge de la même encre bleue que les marques sur les cols.",
-      "Le premier appartient à la pièce où vos parents se sont rencontrés. Le second est un hôtel à l’autre bout de la ville. Le troisième est l’appartement où vous avez grandi. Depuis le début, vous aviez toujours cru qu'ils vivaient ensemble.",
-      "L'hôtel facturait un supplément pour une chambre avec baignoire. Dans le paquet, une facture de la chambre la moins chère a été pliée autour d'un petit carré de savon. Le papier sent légèrement l’eau de lavande qui se trouvait toujours sur l’étagère de la salle de bain à la maison.",
-      "Votre mère reconnaît le label de l'hôtel. Elle vous raconte qu'ils ont passé un an séparés, se réunissant une fois par semaine pour échanger du linge et des nouvelles de vous. Une quatrième étiquette reste pliée à l'intérieur d'une pochette."
+      "En tirant la table à repasser vers la porte, tu déloges un paquet plat coincé contre le mur. Deux tours de ficelle. Tu tires sur le nœud avant de chercher les ciseaux. Quand ton père n’arrivait pas à défaire un nœud, il coupait la ficelle avec les dents et passait la soirée à en retirer les fibres de coton.",
+      "Sur le reçu, son nom et le tampon « Payé ». Pendant tes dix ans derrière ce comptoir, il est venu chercher ses chemises tous les jeudis cinq minutes avant la fermeture. Pour te rappeler le numéro imprimé sur l’emballage, il faut remonter jusqu’au téléphone orange de la cuisine de ton enfance.",
+      "Tu étales les chemises. Un col a été retourné deux fois, le cerne de crasse caché à l’intérieur. Une chemise a des boutons de nacre. Tu peux passer le pouce dans la couture défaite de la poche de la troisième. Dans chaque col, un nom de rue différent à l’encre bleue.",
+      "Sous le comptoir, il reste le répertoire des rues qui servait aux livraisons. Le dos s’est détaché. Tu poses les trois pages côte à côte. Chaque adresse est marquée d’une petite croix du même bleu que l’écriture des cols.",
+      "Ta mère pose la clé et s’apprête à partir quand elle voit le col le plus usé. « On s’est rencontrés là. Il y avait un cours de dactylo à l’étage. » La poche décousue correspond à votre appartement. Entre les deux, la chemise aux boutons de nacre porte le nom d’un hôtel à l’autre bout de la ville.",
+      "Un petit savon tombe du paquet, enveloppé dans une facture d’hôtel. Le supplément pour une salle de bains privée est rayé. Le papier sent l’eau de lavande qui a trôné des années sur l’étagère de votre salle de bains.",
+      "« Cette année-là, ton père et moi vivions séparés. Le jeudi, on se voyait ici pour chercher comment te le dire. » Au retour de l’école, ses chaussons étaient toujours près de la porte. « On en avait acheté deux paires. Ceux de l’hôtel lui donnaient des ampoules. »",
+      "Tu lui demandes de quel jeudi elle se souvient le mieux. Elle dégage une étiquette pliée de la doublure de la poche. « Le jour où tu as appris à nager. Tu nous l’as raconté séparément. Avec moi, tu avais rejoint la berge. Avec lui, tu avais traversé toute la rivière. »",
+      "Une étiquette à l’ancienne. Adresse de livraison au recto, adresse de retour au verso. Elle lisse le pli sans l’ouvrir. Dans ton souvenir, ton père était à la maison ce jour-là. Ta mère dit que vous étiez à la blanchisserie."
     ],
-    "mechanic": "Classez les adresses par âge du tissu.",
+    "mechanic": "Classe les chemises par époque et compare vos souvenirs.",
     "tasks": [
-      "Demandez à votre mère de quel jeudi elle se souvient le mieux."
+      "Retrouve le col retourné et l’ancien numéro de téléphone.",
+      "Avec ta mère, identifie les trois croix dans le répertoire.",
+      "Choisis la face de l’étiquette à lire en premier."
     ],
-    "dialogue": "Qui doit ouvrir la dernière étiquette ?",
+    "dialogue": "Comment lirez-vous la dernière étiquette ?",
     "choices": [
       {
-        "action": "Donne-le à ta mère",
-        "ending": "Elle lit l'adresse d'une maison qu'ils ont failli acheter en bord de mer. Vous l'y emmenez au printemps. Elle reste une minute devant le portail puis demande à rentrer chez elle par le long chemin."
+        "action": "Donne-la d’abord à ta mère",
+        "ending": "Elle lit l’adresse de livraison. À une signature près, ils achetaient la dernière maison d’une rue qui descend à la mer. « Pas de bus le matin. Ton père a fait trois fois l’aller-retour à pied pour chronométrer ton trajet jusqu’à l’école. » Au printemps elle t’y emmène. Une minute devant le portail, puis elle te prend le bras. Vous allez à l’école par le chemin le plus long. Vingt-sept minutes. « En descente, quand même », précise-t-elle."
       },
       {
-        "action": "Lisez-le ensemble",
-        "ending": "L'étiquette porte l'adresse de la blanchisserie elle-même. Votre père a payé le vendeur pour qu'il garde un paquet prêt au cas où il aurait besoin d'une excuse pour la revoir. Ta mère ramène les chemises à la maison."
+        "action": "Retournez-la ensemble",
+        "ending": "L’adresse de retour est celle de cette boutique. En dessous, de la main de ton père, « Toujours garder une chemise. Je paierai la garde. » Elle replie les chemises. Même après cette année de séparation, ils venaient ici prendre le thé le jeudi. Tu sors les dernières tasses du placard. La troisième a perdu son anse. « Ça, c’était moi. Papa voulait que je lui montre comment je nageais, ici, à table. »"
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Lire la date sous la couture",
-      "action": "Où une marque de linge pourrait-elle survivre à des lavages répétés ?",
+      "goal": "Retrouve les dates de deux rendez-vous",
+      "action": "Où le tampon de la blanchisserie a-t-il pu résister à tant de lavages ?",
       "investigation": {
-        "clue": "Les chemises sentent légèrement le coton chaud. Un col a été repassé si souvent que le tissu est presque transparent là où deux séries de points se croisent.",
+        "clue": "À contre-jour, des chiffres apparaissent par transparence au croisement de deux coutures du col aux boutons de nacre.",
         "options": [
-          "Sur un papier d'emballage sous la pluie",
-          "À l'intérieur du col plié"
+          "Dans la tache de pluie sur l’emballage",
+          "Dans le repli du col"
         ],
         "answer": 1
       },
-      "discovery": "Une deuxième date se trouve sous la première. Les deux ont lieu le jeudi à exactement une semaine d’intervalle. La lessive a donné à vos parents une raison de se rencontrer même si aucun des deux n'avait de chemise propre à récupérer.",
+      "discovery": "Les 6 et 13 juin 1996. Deux jeudis. Le livre de caisse ne mentionne aucun frais de repassage ces jours-là. Ils se retrouvaient même sans chemise à apporter.",
       "consequences": [
-        "Votre mère tourne le jeudi plus tôt. C’est le jour où ils sont passés devant la maison pour la première fois et ont choisi une chambre pour vous.",
-        "A la laverie, le propriétaire garde encore un banc pour deux personnes à côté du comptoir. Vous êtes assis avec votre mère pendant que la dernière chemise est pliée."
+        "Ta mère entoure la première date. Ce jour-là ils avaient vu la maison de l’extérieur et choisi pour toi la chambre qui donnait sur les branches du figuier.",
+        "La seconde date est inscrite au crayon sous le banc à deux places près du comptoir. Vous vous asseyez côte à côte pour plier les chemises une dernière fois."
       ]
     }
   },

@@ -7054,52 +7054,58 @@
   },
   {
     "id": "laundry-list",
-    "title": "La lista de lavandería",
+    "title": "Las direcciones en los cuellos",
     "category": "fiction",
     "genres": [],
     "genre": "Ficción",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Un hijo aprende la historia del matrimonio de sus padres a través de las etiquetas de un paquete de camisetas devueltas.",
-    "cast": "empleado de lavandería",
+    "summary": "Encuentras tres camisas que tu padre pagó hace años. De las tres direcciones escritas en los cuellos solo reconoces una.",
+    "cast": "Haces el último inventario de la lavandería. Tu madre viene a traer la llave de repuesto.",
     "scenes": [
-      "Tu padre recogía sus camisetas todos los jueves hasta que cerraba la tienda. Durante el inventario final, descubres un paquete que pagó pero que nunca se llevó a casa. Cada collar lleva una dirección diferente.",
-      "Una vez, el empleado mantuvo un directorio de calles debajo del mostrador para las entregas. El lomo se ha desprendido, por lo que las tres páginas relevantes se pueden extender junto a las camisetas. Cada dirección tiene una pequeña cruz en el margen escrita con la misma tinta azul que las marcas en los collares.",
-      "El primero pertenece a la habitación donde se conocieron tus padres. El segundo es un hotel al otro lado de la ciudad. El tercero es el apartamento donde creciste. Siempre habías creído que vivían allí juntos desde el principio.",
-      "El hotel cobró extra por una habitación con baño. En el paquete hay un billete de la habitación más barata doblado alrededor de un pequeño trozo de jabón. El papel huele levemente al agua de lavanda que siempre estuvo en el estante del baño de casa.",
-      "Tu madre reconoce la etiqueta del hotel. Ella te cuenta que pasaron un año separados y se reunieron una vez a la semana para intercambiar ropa y noticias sobre ti. Una cuarta etiqueta permanece doblada dentro de un bolsillo."
+      "Al arrastrar la mesa de planchar hacia la puerta cae un paquete fino que había quedado encajado contra la pared. Dos vueltas de cordel. Tiras del nudo antes de buscar las tijeras. Cuando tu padre no conseguía desatar uno, rompía el cordel de un mordisco y se pasaba la noche sacándose hebras de algodón de los dientes.",
+      "En el recibo, su nombre y el sello de «Pagado». En tus diez años detrás de este mostrador vino a por las camisas cada jueves cinco minutos antes del cierre. Para recordar el número impreso en el envoltorio tienes que imaginar el teléfono naranja que había en la cocina cuando eras pequeño.",
+      "Extiendes las camisas. A un cuello le han dado la vuelta dos veces. El cerco de suciedad queda por dentro. Una camisa tiene botones de nácar. En el descosido del bolsillo de la tercera cabe el pulgar. En cada cuello hay escrito en tinta azul el nombre de una calle distinta.",
+      "Bajo el mostrador sigue el callejero de los repartos. Se le ha despegado el lomo y puedes extender las tres páginas juntas. Al margen de cada dirección hay una crucecita del mismo azul que las letras de los cuellos.",
+      "Tu madre deja la llave y ya se va cuando ve el cuello más gastado. «Ahí nos conocimos. Arriba daban clases de mecanografía». El bolsillo descosido corresponde a vuestro piso. En medio, la camisa de botones de nácar lleva el nombre de un hotel al otro extremo de la ciudad.",
+      "Del paquete cae una pastilla de jabón envuelta en una factura del hotel. Alguien ha tachado el suplemento de la habitación con baño. El papel huele al agua de lavanda que estuvo tantos años en la repisa de vuestro cuarto de baño.",
+      "«Aquel año tu padre y yo vivimos separados. Nos veíamos aquí los jueves para hablar de cómo decírtelo». Pero al volver del colegio sus zapatillas siempre estaban junto a la puerta. «Compramos dos pares. Las del hotel le hacían rozaduras».",
+      "Le preguntas qué jueves recuerda mejor. Del forro del bolsillo descosido saca una etiqueta doblada. «El día que aprendiste a nadar. Nos lo contaste por separado. A mí me dijiste que habías llegado a la orilla. A tu padre, que habías cruzado el río».",
+      "Una etiqueta de las de antes. Delante, la dirección de entrega. Detrás, la del remitente. Alisa el pliegue sin abrirla. Tú recuerdas a tu padre en casa aquel día. Ella dice que estabais en la lavandería."
     ],
-    "mechanic": "Ordena las direcciones por edad de la tela.",
+    "mechanic": "Ordena las camisas por antigüedad y compara vuestros recuerdos.",
     "tasks": [
-      "Pregúntale a tu madre qué jueves recuerda mejor."
+      "Busca el cuello al que dieron la vuelta y el antiguo número de teléfono.",
+      "Identifica con tu madre las tres cruces del callejero.",
+      "Elige qué cara de la etiqueta leer primero."
     ],
-    "dialogue": "¿Quién debería abrir la última etiqueta?",
+    "dialogue": "¿Cómo leeréis la última etiqueta?",
     "choices": [
       {
-        "action": "Dáselo a tu madre",
-        "ending": "Lee la dirección de una casa que casi compraron junto al mar. La llevas allí en primavera. Se queda un minuto en la puerta y luego pide volver a casa por el largo camino."
+        "action": "Dásela primero a tu madre",
+        "ending": "Lee la dirección de entrega. Les faltó una firma para comprar la última casa de una calle que baja al mar. «No había autobús por la mañana. Tu padre hizo tres veces el camino de ida y vuelta al colegio para calcular cuánto tardarías». En primavera te lleva allí. Un minuto ante la verja y te coge del brazo. Vais andando al colegio por el camino largo. Veintisiete minutos. «Cuesta abajo, eso sí», añade."
       },
       {
-        "action": "Léelo juntos",
-        "ending": "La etiqueta lleva la dirección de la propia lavandería. Tu padre le pagó al empleado para que tuviera un paquete listo en caso de que alguna vez necesitara una excusa para volver a verla. Tu madre lleva las camisetas a casa."
+        "action": "Dadle la vuelta juntos",
+        "ending": "La dirección del remitente es la de la lavandería. Debajo, de puño y letra de tu padre, «Guardad siempre una camisa. Yo pago el depósito». Tu madre vuelve a doblar las camisas. Incluso después de aquel año separados siguieron viniendo a tomar el té los jueves. Bajas las últimas tazas del armario. A la tercera le falta el asa. «Esa la rompí yo. Papá quería que le enseñara cómo nadaba, aquí mismo, en la mesa»."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Lea la fecha debajo de la costura.",
-      "action": "¿Dónde sobreviviría una marca de ropa a varios lavados?",
+      "goal": "Averigua las fechas de dos encuentros",
+      "action": "¿Dónde podría conservarse el sello de la lavandería tras tantos lavados?",
       "investigation": {
-        "clue": "Las camisas huelen ligeramente a algodón caliente. Un cuello ha sido planchado con tanta frecuencia que la tela es casi transparente donde se cruzan dos series de puntadas.",
+        "clue": "Al poner a contraluz el cuello de los botones de nácar se distinguen unas cifras donde se cruzan dos costuras.",
         "options": [
-          "En un envoltorio de papel suelto bajo la lluvia",
-          "Dentro del cuello doblado"
+          "En la mancha de lluvia del envoltorio",
+          "Dentro del doblez del cuello"
         ],
         "answer": 1
       },
-      "discovery": "Una segunda cita se encuentra debajo de la primera. Ambos son jueves con exactamente una semana de diferencia. La lavandería les dio a tus padres una razón para reunirse incluso cuando ninguno tenía una camisa limpia para recoger.",
+      "discovery": "6 y 13 de junio de 1996. Dos jueves. En el libro de caja no figura ningún cobro por planchado esos días. Se veían aunque no hubiera camisas que llevar.",
       "consequences": [
-        "Tu madre da vueltas el jueves más temprano. Ese fue el día que pasaron por delante de la casa por primera vez y eligieron una habitación para ti.",
-        "En la lavandería, el propietario todavía conserva un banco para dos personas al lado del mostrador. Te sientas con tu madre mientras se dobla la última camisa."
+        "Tu madre rodea la primera fecha con un círculo. Ese día vieron la casa por fuera y eligieron para ti el cuarto que daba a las ramas de la higuera.",
+        "La segunda fecha está escrita a lápiz debajo del banco de dos plazas junto al mostrador. Os sentáis uno al lado del otro para doblar las camisas por última vez."
       ]
     }
   },
