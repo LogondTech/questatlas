@@ -16,6 +16,7 @@ export interface Story {
   sideQuest?: {
     goal: string;
     action: string;
+    challenge?: { answer: number; solution: string };
     discovery: string;
     consequences: string[];
   };

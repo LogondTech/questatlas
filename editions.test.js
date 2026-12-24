@@ -173,3 +173,28 @@ test("Timeline fragments preserve German dates and distinguish all three scenes"
     }
   }
 });
+
+test("Optional puzzle branches have complete, independent solutions in every edition", () => {
+  const expected = {
+    bahce: 4,
+    "paired-lamps": 6,
+    "spice-scale": 8,
+    "greenhouse-keys": 3,
+    "ink-calendar": 19,
+    "coal-cart": 12,
+    "tile-courtyard": 4,
+    "museum-code": 41,
+    "lock-tender": 24,
+    "empty-shelves": 18,
+  };
+  for (const [lang, list] of Object.entries(editions)) {
+    for (const [id, answer] of Object.entries(expected)) {
+      const story = list.find((s) => s.id === id);
+      const side = story.sideQuest;
+      assert.equal(side.challenge.answer, answer, lang + id);
+      assert.notEqual(story.puzzle.question, side.action);
+      assert.notEqual(story.puzzle.question, story.dialogue);
+      assert.ok(side.challenge.solution && side.discovery);
+    }
+  }
+});

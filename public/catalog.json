@@ -113,6 +113,19 @@
       "question": "Kökler 5, tohumlar 3 ölçek su ister. Yolda 3 ölçek dökülüyor. İki kolu da sulamak için yola en az kaç ölçekle çıkmalısın?",
       "answer": 11,
       "solution": "5 + 3 + 3 = 11"
+    },
+    "sideQuest": {
+      "goal": "Kuru kuyudan pay çıkar",
+      "action": "Kuyunun dibinde iki taş çanak buldun. Her biri üç ölçek dolu. Birinden iki ölçek kum çıktı. Kaç ölçek temiz suyun var?",
+      "challenge": {
+        "answer": 4,
+        "solution": "2 × 3 − 2"
+      },
+      "discovery": "Dört ölçeği süzüp ayrı bir testiye doldurdun.",
+      "consequences": [
+        "Kervana verdiğin küçük testiyle yol boyu üç fidanı yaşattılar.",
+        "Narın dibine gömdüğün testi kışın çatladı. İlkbaharda çatlağın içinden bir sürgün çıktı."
+      ]
     }
   },
   {
@@ -2430,12 +2443,16 @@
     },
     "sideQuest": {
       "goal": "Kürekçiye sessiz bir işaret öğret",
-      "action": "Küreğin sapına iki kez dokun",
-      "discovery": "İki vuruşta küreği sudan çıkarıyor.",
+      "action": "Kürekçinin kayalara varmadan önce otuz saniyesi var. Işıklar yeniden kesiştiğinde manevra için kaç saniye kalacak?",
+      "discovery": "Altı saniye. Saymaya vakit yok. Küreğin sapına iki kez dokunuyorsun. Kürekçi palayı sudan kaldırıyor.",
       "consequences": [
         "Dönüşte kürek kayaya bir karış kala havalanıyor.",
         "Sabah kayadaki adam da iki kez vuruyor. Küreği ona uzatıyorsun."
-      ]
+      ],
+      "challenge": {
+        "answer": 6,
+        "solution": "30 − 24"
+      }
     }
   },
   {
@@ -2674,6 +2691,19 @@
       "question": "İlk tartımdan sonra kaç şüpheli kutu kalır?",
       "answer": 3,
       "solution": "9 ÷ 3"
+    },
+    "sideQuest": {
+      "goal": "Kalfanın hesabını denetle",
+      "action": "Dokuz kutunun yalnız biri hafif. Sahte kutuyu bulunca kaç sağlam mührü açmadan teslim edebilirsin?",
+      "challenge": {
+        "answer": 8,
+        "solution": "9 − 1"
+      },
+      "discovery": "Sekiz mührün numarasını müşterinin fişine geçirdin.",
+      "consequences": [
+        "Numaralar sayesinde kervancı öteki kutuları yeniden tartmadan kabul etti.",
+        "Müşteri sekiz kutuyu emanete aldı. Kayıp parayı kimse safran diye satamayacaktı."
+      ]
     }
   },
   {
@@ -2887,7 +2917,7 @@
     "tasks": [
       "Yanlış etiket kuralını kalan iki kapıya uygula."
     ],
-    "dialogue": "İncir serasına hangi anahtarı götüreceksin?",
+    "dialogue": "«Sen bana numarayı söyle», dedi çırak. «Anahtarı bir daha elimden bırakmam.»",
     "choices": [
       {
         "action": "Anahtarları paylaştır",
@@ -2903,6 +2933,19 @@
       "question": "İncir serasına hangi anahtarı götüreceksin?",
       "answer": 2,
       "solution": "1 → 🍋, 3 → 🌹"
+    },
+    "sideQuest": {
+      "goal": "Güller için yedek anahtar yaptır",
+      "action": "Çilingir kapanmadan gül serasını açan anahtarın numarasını söyle. Hangisini kopyalamalı?",
+      "challenge": {
+        "answer": 3,
+        "solution": "1 → 🍋, 2 → 🌿, 3 → 🌹"
+      },
+      "discovery": "Çilingir üçüncü anahtarın kopyasına küçük bir diken işledi.",
+      "consequences": [
+        "Çırak ertesi gece ışık yakmadan doğru anahtarı buldu.",
+        "İlk tomurcuğu kopardığı sabah çırağa yedek anahtarı verdin."
+      ]
     }
   },
   {
@@ -3116,7 +3159,7 @@
     "tasks": [
       "Otuz günü geçmeden yedişer gün ilerle."
     ],
-    "dialogue": "Son cuma hangi güne denk geliyor?",
+    "dialogue": "«Mürekkebi karıştırayım mı usta? Bekledikçe dibine çöküyor.»",
     "choices": [
       {
         "action": "İlanı yeniden bas",
@@ -3132,6 +3175,19 @@
       "question": "Son cuma hangi güne denk geliyor?",
       "answer": 26,
       "solution": "5 + 3 × 7"
+    },
+    "sideQuest": {
+      "goal": "Habercinin gününü belirle",
+      "action": "Haberci pazardan tam bir hafta önce yola çıkacak. Ayın kaçında kapıyı çalmalı?",
+      "challenge": {
+        "answer": 19,
+        "solution": "26 − 7"
+      },
+      "discovery": "Takvimin on dokuzuncu gününe küçük bir at çizdin.",
+      "consequences": [
+        "Haberci ilanın bir kopyasını komşu kasabaya zamanında götürdü.",
+        "At çizimini gören çocuklar artık haberciye hangi gün su hazırlayacaklarını biliyor."
+      ]
     }
   },
   {
@@ -3313,7 +3369,7 @@
     "tasks": [
       "Son itişte fren kuralını değiştir."
     ],
-    "dialogue": "Toplam kaç itiş gerekiyor?",
+    "dialogue": "«Bana son itişi önceden söyle», dedi çırak. «O zaman elimdeki tebeşiri bırakırım.»",
     "choices": [
       {
         "action": "Beraber it",
@@ -3329,6 +3385,19 @@
       "question": "Toplam kaç itiş gerekiyor?",
       "answer": 5,
       "solution": "4 × (5 − 2) + 5 = 17"
+    },
+    "sideQuest": {
+      "goal": "Yedek takozu yerleştir",
+      "action": "Kapıya varmadan önceki son molada vagon geri kayıp duruyor. Başlangıçtan kaç metre uzağa takoz koyacaksın?",
+      "challenge": {
+        "answer": 12,
+        "solution": "4 × (5 − 2)"
+      },
+      "discovery": "On ikinci metredeki çizgi tekerleğin tam altına geliyor.",
+      "consequences": [
+        "Ertesi sabah çırak tek başına durup ellerini ısıtabildi.",
+        "İkinci yükü getirirken takozu ölçü alıp ilk sabit freni oraya taktınız."
+      ]
     }
   },
   {
@@ -3487,7 +3556,7 @@
     "tasks": [
       "Ortadaki beyaz dikdörtgeni çıkar."
     ],
-    "dialogue": "Dış sıra için kaç çini gerekli?",
+    "dialogue": "Çırak bir köşeyi ayağıyla örttü. «Şimdi hangi kenar eksik, usta?»",
     "choices": [
       {
         "action": "Hesabı göster",
@@ -3503,6 +3572,19 @@
       "question": "Dış sıra için kaç çini gerekli?",
       "answer": 20,
       "solution": "7 × 5 − 5 × 3"
+    },
+    "sideQuest": {
+      "goal": "Çeşmeye pay ayır",
+      "action": "Usta dört kenarı ayrı ayrı sipariş etti. Avluyu tamamlayınca çeşmeye kaç çini kalır?",
+      "challenge": {
+        "answer": 4,
+        "solution": "2 × (7 + 5) − 20"
+      },
+      "discovery": "Dört köşeyi iki kez saymış. Fazla çinilerin arkasında aynı ustanın damgası var.",
+      "consequences": [
+        "Damgayı çeşmenin eski taşında da buldun. Ustanın babası yapmış.",
+        "Çırak ilk ücretini almadan önce damganın bir kopyasını defterine çizdi."
+      ]
     }
   },
   {
@@ -3652,7 +3734,7 @@
     "tasks": [
       "Beşinci paketin sayısını hesapla."
     ],
-    "dialogue": "Hangi numaralı salonu açacaksın?",
+    "dialogue": "Bekçi anahtarlığı kapattı. «Birini alabilirsin. Öteki bende kalacak.»",
     "choices": [
       {
         "action": "Numarayı izleyerek git",
@@ -3668,6 +3750,19 @@
       "question": "Hangi numaralı salonu açacaksın?",
       "answer": 47,
       "solution": "23 × 2 + 1"
+    },
+    "sideQuest": {
+      "goal": "İlk dört paketi sigortala",
+      "action": "Sigortacı yalnız mührü sağlam paketleri kabul ediyor. Kesik ipli son paketi dışarıda tutarsan kaç parçayı kayda geçireceksin?",
+      "challenge": {
+        "answer": 41,
+        "solution": "2 + 5 + 11 + 23"
+      },
+      "discovery": "Kırk bir parçalık listenin altına eski görevli de imza atıyor.",
+      "consequences": [
+        "İmzalı listeyle kayıp paketi ayrı bir vitrine aldırdın.",
+        "Tamirci listenin kenarına hangi camın hangi pencereden çıktığını çizdi."
+      ]
     }
   },
   {
@@ -3817,7 +3912,7 @@
     "tasks": [
       "Yalnızca iki grup arasındaki beklemeleri say."
     ],
-    "dialogue": "Son tekne kaç dakika sonra karşıya geçer?",
+    "dialogue": "Köprü görevlisi saatini kulağına götürdü. «Benimki durmuş. Sen kapıyı açınca haber ver.»",
     "choices": [
       {
         "action": "Küçük tekneleri birleştir",
@@ -3833,6 +3928,19 @@
       "question": "Son tekne kaç dakika sonra karşıya geçer?",
       "answer": 38,
       "solution": "30 + 4 × 2"
+    },
+    "sideQuest": {
+      "goal": "İstasyona haber ver",
+      "action": "İkinci kaptan ikinci grupta geçerse saat dokuzu kaç dakika geçe kıyıya çıkar?",
+      "challenge": {
+        "answer": 24,
+        "solution": "10 + 4 + 10"
+      },
+      "discovery": "İstasyona 09.24 diye telgraf çektin. Gişedeki görevli bir bisiklet ayırdı.",
+      "consequences": [
+        "Biletteki yanlışı düzelttirmeye vakti kaldı.",
+        "Kaptan bisikleti akşam geri getirdi. Sepetinde köprü görevlisine bir ekmek vardı."
+      ]
     }
   },
   {
@@ -3982,7 +4090,7 @@
     "tasks": [
       "Başlangıçtaki iki rafın toplamını bul."
     ],
-    "dialogue": "İki rafta toplam kaç kitap vardı?",
+    "dialogue": "«O altı kitabı ben taşıdım», dedi ortaklardan biri. «Hâlâ hangi kolumun ağrıdığını hatırlıyorum.»",
     "choices": [
       {
         "action": "Rafları yeniden kur",
@@ -3998,6 +4106,19 @@
       "question": "İki rafta toplam kaç kitap vardı?",
       "answer": 36,
       "solution": "12 + 24"
+    },
+    "sideQuest": {
+      "goal": "Perdenin arkasını doğrula",
+      "action": "Altı kitap taşındıktan sonra her rafta kaç kitap olmalı?",
+      "challenge": {
+        "answer": 18,
+        "solution": "(12 + 24) ÷ 2"
+      },
+      "discovery": "On sekizinci kitabın sırtında soluk bir kurşun kalem çizgisi var. Aynısı perdenin kenarında da görünüyor.",
+      "consequences": [
+        "Çizginin hizasına ilk kitabını koydun. Ortaklar bu kez senden imza istedi.",
+        "Fotoğrafçı perdeyi aynı noktaya asıp yıllar sonra dükkânın ikinci açılışını çekti."
+      ]
     }
   },
   {

@@ -55,7 +55,21 @@ export function markdown(s: Story, lang: Lang = "tr") {
       s.tasks.includes(s.dialogue) ? null : s.dialogue,
       "## " + (s.sideQuest ? t.sideQuest : t.sequence),
       ...(s.sideQuest
-        ? [s.sideQuest.goal, s.sideQuest.action, s.sideQuest.discovery]
+        ? [
+            s.sideQuest.goal,
+            s.sideQuest.action,
+            ...(s.sideQuest.challenge
+              ? [
+                  t.solution +
+                    " · " +
+                    s.sideQuest.challenge.solution +
+                    " (" +
+                    s.sideQuest.challenge.answer +
+                    ")",
+                ]
+              : []),
+            s.sideQuest.discovery,
+          ]
         : [
             t.instructions,
             ...sequence(s.id).map((i) => fragment(s.scenes[i])),

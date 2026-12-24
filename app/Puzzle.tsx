@@ -5,8 +5,10 @@ import type { Story } from "../src/story";
 
 export default function Puzzle({
   puzzle,
+  onSolved,
   lang,
 }: {
+  onSolved?: () => void;
   puzzle: NonNullable<Story["puzzle"]>;
   lang: Lang;
 }) {
@@ -14,7 +16,7 @@ export default function Puzzle({
   const [result, setResult] = useState<boolean | null>(null);
   return (
     <section className="puzzle">
-      <h2>{t.categories.puzzles}</h2>
+      {!onSolved && <h2>{t.categories.puzzles}</h2>}
       <p>{puzzle.question}</p>
       <form
         onSubmit={(event) => {
@@ -22,7 +24,9 @@ export default function Puzzle({
           const value = String(new FormData(event.currentTarget).get("answer"))
             .trim()
             .replace(/[٠-٩۰-۹]/g, (c) => String(c.charCodeAt(0) & 15));
-          setResult(/^\d+$/.test(value) && Number(value) === puzzle.answer);
+          const solved = /^\d+$/.test(value) && Number(value) === puzzle.answer;
+          setResult(solved);
+          if (solved) onSolved?.();
         }}
       >
         <input

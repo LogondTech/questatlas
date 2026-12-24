@@ -1,4 +1,5 @@
 "use client";
+import Puzzle from "./Puzzle";
 import { fragment, sequence } from "../src/sequence";
 import { useState } from "react";
 import type { Story } from "../src/story";
@@ -33,6 +34,12 @@ export default function EndingPreview({
         {sideQuest ? (
           investigated ? (
             <p role="status">{sideQuest.discovery}</p>
+          ) : sideQuest.challenge ? (
+            <Puzzle
+              lang={lang}
+              puzzle={{ ...sideQuest.challenge, question: sideQuest.action }}
+              onSolved={() => setInvestigated(true)}
+            />
           ) : (
             <button onClick={() => setInvestigated(true)}>
               {sideQuest.action}

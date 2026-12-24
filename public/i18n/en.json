@@ -113,6 +113,19 @@
       "question": "The roots need 5 measures and the seeds 3. You spill 3 on the way. How many must you start with to water both?",
       "answer": 11,
       "solution": "5 + 3 + 3 = 11"
+    },
+    "sideQuest": {
+      "goal": "Salvage water from the dry well",
+      "action": "Two bowls each hold three measures. Two measures in one bowl are sand. How many measures of water remain?",
+      "challenge": {
+        "answer": 4,
+        "solution": "2 × 3 − 2"
+      },
+      "discovery": "You strain four measures into a spare jug.",
+      "consequences": [
+        "The caravan keeps three seedlings alive with your jug.",
+        "The jug buried under the pomegranate cracks in winter. A shoot grows through it in spring."
+      ]
     }
   },
   {
@@ -2430,12 +2443,16 @@
     },
     "sideQuest": {
       "goal": "Teach the rower a silent signal",
-      "action": "Tap the oar twice",
-      "discovery": "Two taps mean lift the blade.",
+      "action": "The rower has thirty seconds before the rocks. How many seconds will be left to turn when both lights flash again?",
+      "discovery": "Six seconds. No time to count. You tap twice on the oar. The rower lifts the blade.",
       "consequences": [
         "On the turn the blade clears the rock by a hand’s breadth.",
         "At dawn the stranded man taps twice. You reach out with the oar."
-      ]
+      ],
+      "challenge": {
+        "answer": 6,
+        "solution": "30 − 24"
+      }
     }
   },
   {
@@ -2674,6 +2691,19 @@
       "question": "How many suspect boxes remain after the first weighing?",
       "answer": 3,
       "solution": "9 ÷ 3"
+    },
+    "sideQuest": {
+      "goal": "Audit the apprentice’s stock",
+      "action": "Only one of nine tins is light. Once you identify it, how many genuine tins can you deliver unopened?",
+      "challenge": {
+        "answer": 8,
+        "solution": "9 − 1"
+      },
+      "discovery": "You copy eight seal numbers onto the receipt.",
+      "consequences": [
+        "The caravan leader accepts the other tins without another weighing.",
+        "The customer takes custody of eight tins. Nobody can sell the missing money as saffron again."
+      ]
     }
   },
   {
@@ -2887,7 +2917,7 @@
     "tasks": [
       "Apply the false tag rule to the remaining two doors."
     ],
-    "dialogue": "Which key will you take to the fig greenhouse?",
+    "dialogue": "“Just tell me the number,” the apprentice said. “I won’t let go of the key this time.”",
     "choices": [
       {
         "action": "Share keys",
@@ -2903,6 +2933,19 @@
       "question": "Which key will you take to the fig greenhouse?",
       "answer": 2,
       "solution": "1 → 🍋, 3 → 🌹"
+    },
+    "sideQuest": {
+      "goal": "Order a spare for the roses",
+      "action": "Which key number must the locksmith copy for the rose house before closing?",
+      "challenge": {
+        "answer": 3,
+        "solution": "1 → 🍋, 2 → 🌿, 3 → 🌹"
+      },
+      "discovery": "The locksmith engraves a thorn on the copy of key three.",
+      "consequences": [
+        "The next night the apprentice finds the key in the dark.",
+        "You give the apprentice the spare on the morning he picks the first bud."
+      ]
     }
   },
   {
@@ -3116,7 +3159,7 @@
     "tasks": [
       "Move forward seven days at a time, without exceeding thirty days."
     ],
-    "dialogue": "What day does the last Friday fall on?",
+    "dialogue": "“Shall I stir the ink? The red’s settling at the bottom.”",
     "choices": [
       {
         "action": "Reprint ad",
@@ -3132,6 +3175,19 @@
       "question": "What day does the last Friday fall on?",
       "answer": 26,
       "solution": "5 + 3 × 7"
+    },
+    "sideQuest": {
+      "goal": "Schedule the messenger",
+      "action": "The messenger leaves exactly one week before market day. On what day of the month should he knock?",
+      "challenge": {
+        "answer": 19,
+        "solution": "26 − 7"
+      },
+      "discovery": "You draw a horse on the nineteenth.",
+      "consequences": [
+        "The messenger gets a copy to the next town in time.",
+        "The children use the horse to remember when to set out water for him."
+      ]
     }
   },
   {
@@ -3313,7 +3369,7 @@
     "tasks": [
       "Change brake rule on last push."
     ],
-    "dialogue": "How many total thrusts are required?",
+    "dialogue": "“Tell me before the last push,” said the apprentice. “I’ll put the chalk down for that one.”",
     "choices": [
       {
         "action": "Dog together",
@@ -3329,6 +3385,19 @@
       "question": "How many total thrusts are required?",
       "answer": 5,
       "solution": "4 × (5 − 2) + 5 = 17"
+    },
+    "sideQuest": {
+      "goal": "Place the spare chock",
+      "action": "At the last rest before the gate the cart rolls back and stops. How many metres from the start should you set the chock?",
+      "challenge": {
+        "answer": 12,
+        "solution": "4 × (5 − 2)"
+      },
+      "discovery": "The twelve-metre mark sits directly under the wheel.",
+      "consequences": [
+        "Next morning the apprentice can stop alone to warm his hands.",
+        "On the second trip you use the chock to position the first permanent brake."
+      ]
     }
   },
   {
@@ -3487,7 +3556,7 @@
     "tasks": [
       "Remove the white rectangle in the middle."
     ],
-    "dialogue": "How many tiles are needed for the outer row?",
+    "dialogue": "The apprentice covered a corner with one foot. “Which side is short now?”",
     "choices": [
       {
         "action": "Show account",
@@ -3503,6 +3572,19 @@
       "question": "How many tiles are needed for the outer row?",
       "answer": 20,
       "solution": "7 × 5 − 5 × 3"
+    },
+    "sideQuest": {
+      "goal": "Reserve tiles for the fountain",
+      "action": "The master ordered each edge separately. How many tiles will be left for the fountain?",
+      "challenge": {
+        "answer": 4,
+        "solution": "2 × (7 + 5) − 20"
+      },
+      "discovery": "He counted four corners twice. The spare tiles all bear the same maker’s stamp.",
+      "consequences": [
+        "You find it on the old fountain too. His father built it.",
+        "Before collecting her first pay the apprentice sketches the stamp."
+      ]
     }
   },
   {
@@ -3652,7 +3734,7 @@
     "tasks": [
       "Calculate the number of the fifth packet."
     ],
-    "dialogue": "Which hall number will you open?",
+    "dialogue": "The guard closed a fist around the keys. “You take one. I keep the other.”",
     "choices": [
       {
         "action": "Go by following the number",
@@ -3668,6 +3750,19 @@
       "question": "Which hall number will you open?",
       "answer": 47,
       "solution": "23 × 2 + 1"
+    },
+    "sideQuest": {
+      "goal": "Insure the first four parcels",
+      "action": "The insurer accepts sealed parcels only. Excluding the last one with the cut string, how many objects can you register?",
+      "challenge": {
+        "answer": 41,
+        "solution": "2 + 5 + 11 + 23"
+      },
+      "discovery": "The former attendant countersigns your list of forty-one pieces.",
+      "consequences": [
+        "The signed list earns the recovered parcel its own display case.",
+        "The glazier sketches the source window for each shard in the margin."
+      ]
     }
   },
   {
@@ -3817,7 +3912,7 @@
     "tasks": [
       "Only count waits between two groups."
     ],
-    "dialogue": "How many minutes will it take for the last boat to cross?",
+    "dialogue": "The bridge keeper held his watch to his ear. “Mine’s stopped. Give me a shout when you open the gate.”",
     "choices": [
       {
         "action": "Combine small boats",
@@ -3833,6 +3928,19 @@
       "question": "How many minutes will it take for the last boat to cross?",
       "answer": 38,
       "solution": "30 + 4 × 2"
+    },
+    "sideQuest": {
+      "goal": "Notify the station",
+      "action": "If the captain travels in the second group, how many minutes past nine will he reach the bank?",
+      "challenge": {
+        "answer": 24,
+        "solution": "10 + 4 + 10"
+      },
+      "discovery": "Your telegram says 09:24. The clerk sets aside a bicycle.",
+      "consequences": [
+        "He has time to straighten out the ticket mix-up.",
+        "He returns the bike that evening with bread for the bridge keeper in the basket."
+      ]
     }
   },
   {
@@ -3982,7 +4090,7 @@
     "tasks": [
       "Find the sum of the two initial shelves."
     ],
-    "dialogue": "How many books in total were on the two shelves?",
+    "dialogue": "“I moved those six books,” one partner said. “I still remember which arm ached.”",
     "choices": [
       {
         "action": "Reinstall shelves",
@@ -3998,6 +4106,19 @@
       "question": "How many books in total were on the two shelves?",
       "answer": 36,
       "solution": "12 + 24"
+    },
+    "sideQuest": {
+      "goal": "Check the curtain line",
+      "action": "After moving six books, how many should be on each shelf?",
+      "challenge": {
+        "answer": 18,
+        "solution": "(12 + 24) ÷ 2"
+      },
+      "discovery": "The eighteenth spine has a pencil mark that matches one on the curtain hem.",
+      "consequences": [
+        "You place your first book on the mark. This time the partners ask for your autograph.",
+        "The photographer hangs the curtain on the mark and photographs the second opening years later."
+      ]
     }
   },
   {

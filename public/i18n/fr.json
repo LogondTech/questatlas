@@ -113,6 +113,19 @@
       "question": "Les racines ont besoin de 5 mesures d’eau et les graines de 3. Vous en perdez 3 en route. Combien faut-il emporter au minimum ?",
       "answer": 11,
       "solution": "5 + 3 + 3 = 11"
+    },
+    "sideQuest": {
+      "goal": "Récupérer l’eau du puits",
+      "action": "Deux bols contiennent chacun trois mesures. Dans l’un, deux mesures sont du sable. Combien de mesures d’eau reste-t-il ?",
+      "challenge": {
+        "answer": 4,
+        "solution": "2 × 3 − 2"
+      },
+      "discovery": "Tu filtres quatre mesures dans une cruche.",
+      "consequences": [
+        "Grâce à ta cruche, trois plants survivent au voyage.",
+        "La cruche enterrée sous le grenadier se fend en hiver. Au printemps une pousse traverse la fente."
+      ]
     }
   },
   {
@@ -2430,12 +2443,16 @@
     },
     "sideQuest": {
       "goal": "Convenir d’un signal discret",
-      "action": "Taper deux fois sur la rame",
-      "discovery": "Deux coups pour lever la pelle.",
+      "action": "Les rochers sont à trente secondes. Combien de secondes restera-t-il pour virer quand les deux feux brilleront à nouveau ensemble ?",
+      "discovery": "Six secondes. Pas le temps de compter. Tu frappes deux coups sur la rame. Le rameur lève la pelle.",
       "consequences": [
         "Dans le virage, la rame passe à une main du rocher.",
         "Au matin, le naufragé frappe deux coups. Tu lui tends la rame."
-      ]
+      ],
+      "challenge": {
+        "answer": 6,
+        "solution": "30 − 24"
+      }
     }
   },
   {
@@ -2674,6 +2691,19 @@
       "question": "Combien de boîtes suspectes reste-t-il après la première pesée ?",
       "answer": 3,
       "solution": "9 ÷ 3"
+    },
+    "sideQuest": {
+      "goal": "Vérifier le stock",
+      "action": "Une seule des neuf boîtes est trop légère. Une fois repérée, combien de boîtes authentiques peux-tu livrer intactes ?",
+      "challenge": {
+        "answer": 8,
+        "solution": "9 − 1"
+      },
+      "discovery": "Tu notes huit numéros de scellés sur le reçu.",
+      "consequences": [
+        "Le chef de la caravane accepte les autres boîtes sans les repeser.",
+        "Le client garde les huit boîtes. Plus personne ne vendra l’argent disparu en guise de safran."
+      ]
     }
   },
   {
@@ -2887,7 +2917,7 @@
     "tasks": [
       "Appliquez la règle des fausses balises aux deux portes restantes."
     ],
-    "dialogue": "Quelle clé apporterez-vous à la serre à figuiers ?",
+    "dialogue": "« Dis-moi juste le numéro, souffle l’apprenti. Cette fois, je garde la clé en main. »",
     "choices": [
       {
         "action": "Partager les clés",
@@ -2903,6 +2933,19 @@
       "question": "Quelle clé apporterez-vous à la serre à figuiers ?",
       "answer": 2,
       "solution": "1 → 🍋, 3 → 🌹"
+    },
+    "sideQuest": {
+      "goal": "Commander un double",
+      "action": "Quel numéro faut-il donner au serrurier pour la serre des roses avant la fermeture ?",
+      "challenge": {
+        "answer": 3,
+        "solution": "1 → 🍋, 2 → 🌿, 3 → 🌹"
+      },
+      "discovery": "Le serrurier grave une épine sur le double de la troisième clé.",
+      "consequences": [
+        "La nuit suivante, l’apprenti trouve la clé dans le noir.",
+        "Le matin où il cueille le premier bouton, tu lui confies le double."
+      ]
     }
   },
   {
@@ -3116,7 +3159,7 @@
     "tasks": [
       "Avancez de sept jours à la fois, sans dépasser trente jours."
     ],
-    "dialogue": "Quel jour tombe le dernier vendredi ?",
+    "dialogue": "« Je remue l’encre, patron ? Le rouge se dépose au fond. »",
     "choices": [
       {
         "action": "Annonce réimprimée",
@@ -3132,6 +3175,19 @@
       "question": "Quel jour tombe le dernier vendredi ?",
       "answer": 26,
       "solution": "5 + 3 × 7"
+    },
+    "sideQuest": {
+      "goal": "Fixer le départ du messager",
+      "action": "Le messager part une semaine avant le marché. Quel jour du mois doit-il frapper à ta porte ?",
+      "challenge": {
+        "answer": 19,
+        "solution": "26 − 7"
+      },
+      "discovery": "Tu dessines un cheval sur le dix-neuf.",
+      "consequences": [
+        "Le messager livre à temps un exemplaire à la ville voisine.",
+        "Le cheval rappelle aux enfants quand préparer de l’eau pour le messager."
+      ]
     }
   },
   {
@@ -3313,7 +3369,7 @@
     "tasks": [
       "Changez la règle de freinage lors de la dernière poussée."
     ],
-    "dialogue": "Combien de poussées totales sont nécessaires ?",
+    "dialogue": "« Préviens-moi avant la dernière poussée, dit l’apprenti. Je poserai ma craie. »",
     "choices": [
       {
         "action": "Chien ensemble",
@@ -3329,6 +3385,19 @@
       "question": "Combien de poussées totales sont nécessaires ?",
       "answer": 5,
       "solution": "4 × (5 − 2) + 5 = 17"
+    },
+    "sideQuest": {
+      "goal": "Poser la cale",
+      "action": "À la dernière pause avant la porte, le wagon recule puis s’arrête. À combien de mètres du départ faut-il poser la cale ?",
+      "challenge": {
+        "answer": 12,
+        "solution": "4 × (5 − 2)"
+      },
+      "discovery": "Le repère des douze mètres tombe sous la roue.",
+      "consequences": [
+        "Le lendemain, l’apprenti peut s’arrêter seul pour se réchauffer les mains.",
+        "Au second voyage, la cale indique où poser le premier frein fixe."
+      ]
     }
   },
   {
@@ -3487,7 +3556,7 @@
     "tasks": [
       "Retirez le rectangle blanc au milieu."
     ],
-    "dialogue": "Combien de tuiles faut-il pour la rangée extérieure ?",
+    "dialogue": "L’apprenti pose le pied sur un angle. « De quel côté manque-t-il un carreau, maintenant ? »",
     "choices": [
       {
         "action": "Afficher le compte",
@@ -3503,6 +3572,19 @@
       "question": "Combien de tuiles faut-il pour la rangée extérieure ?",
       "answer": 20,
       "solution": "7 × 5 − 5 × 3"
+    },
+    "sideQuest": {
+      "goal": "Réserver des carreaux pour la fontaine",
+      "action": "Le maître a commandé chaque côté séparément. Combien restera-t-il de carreaux ?",
+      "challenge": {
+        "answer": 4,
+        "solution": "2 × (7 + 5) − 20"
+      },
+      "discovery": "Les quatre angles comptaient double. Les carreaux en trop portent la même marque.",
+      "consequences": [
+        "Tu retrouves cette marque sur la fontaine. Son père l’a construite.",
+        "Avant de toucher sa première paie, l’apprenti dessine la marque."
+      ]
     }
   },
   {
@@ -3652,7 +3734,7 @@
     "tasks": [
       "Calculez le numéro du cinquième paquet."
     ],
-    "dialogue": "Quel numéro de salle allez-vous ouvrir ?",
+    "dialogue": "Le gardien referme la main sur les clés. « Tu en prends une. Je garde l’autre. »",
     "choices": [
       {
         "action": "Allez en suivant le numéro",
@@ -3668,6 +3750,19 @@
       "question": "Quel numéro de salle allez-vous ouvrir ?",
       "answer": 47,
       "solution": "23 × 2 + 1"
+    },
+    "sideQuest": {
+      "goal": "Assurer les quatre premiers paquets",
+      "action": "Seuls les paquets scellés sont assurables. Sans celui à la ficelle coupée, combien d’objets peux-tu déclarer ?",
+      "challenge": {
+        "answer": 41,
+        "solution": "2 + 5 + 11 + 23"
+      },
+      "discovery": "L’ancien gardien signe la liste de quarante et une pièces.",
+      "consequences": [
+        "La liste signée permet de réserver une vitrine au paquet retrouvé.",
+        "Le vitrier dessine en marge la fenêtre d’origine de chaque éclat."
+      ]
     }
   },
   {
@@ -3817,7 +3912,7 @@
     "tasks": [
       "Ne comptez que les attentes entre deux groupes."
     ],
-    "dialogue": "Combien de minutes faudra-t-il pour que le dernier bateau traverse ?",
+    "dialogue": "Le gardien du pont porte sa montre à l’oreille. « Elle s’est arrêtée. Fais-moi signe quand tu ouvriras la porte. »",
     "choices": [
       {
         "action": "Combinez des petits bateaux",
@@ -3833,6 +3928,19 @@
       "question": "Combien de minutes faudra-t-il pour que le dernier bateau traverse ?",
       "answer": 38,
       "solution": "30 + 4 × 2"
+    },
+    "sideQuest": {
+      "goal": "Prévenir la gare",
+      "action": "Si le capitaine passe dans le deuxième groupe, combien de minutes après neuf heures débarquera-t-il ?",
+      "challenge": {
+        "answer": 24,
+        "solution": "10 + 4 + 10"
+      },
+      "discovery": "Ton télégramme annonce 9 h 24. Le guichetier réserve un vélo.",
+      "consequences": [
+        "Il a le temps de régler le problème du billet.",
+        "Le soir il rend le vélo avec du pain pour le gardien du pont dans le panier."
+      ]
     }
   },
   {
@@ -3982,7 +4090,7 @@
     "tasks": [
       "Trouvez la somme des deux étagères initiales."
     ],
-    "dialogue": "Combien de livres au total y avait-il sur les deux étagères ?",
+    "dialogue": "« Ces six livres, c’est moi qui les ai portés, dit l’un des associés. Je me souviens encore du bras qui me faisait mal. »",
     "choices": [
       {
         "action": "Réinstaller les étagères",
@@ -3998,6 +4106,19 @@
       "question": "Combien de livres au total y avait-il sur les deux étagères ?",
       "answer": 36,
       "solution": "12 + 24"
+    },
+    "sideQuest": {
+      "goal": "Vérifier le repère du rideau",
+      "action": "Après le déplacement de six livres, combien doit-il y en avoir sur chaque étagère ?",
+      "challenge": {
+        "answer": 18,
+        "solution": "(12 + 24) ÷ 2"
+      },
+      "discovery": "Le dos du dix-huitième porte le même trait de crayon que l’ourlet du rideau.",
+      "consequences": [
+        "Tu poses ton premier livre sur le repère. Les associés te demandent une dédicace.",
+        "Des années plus tard, le photographe raccroche le rideau au repère pour immortaliser la réouverture."
+      ]
     }
   },
   {
