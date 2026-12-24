@@ -83,10 +83,11 @@ Her senaryoda en az beş sahne, ana görevler, bir yan görev ve iki sonuç vard
 
 ### Uzun senaryoların dil incelemesi
 
-Aşağıdaki öykülerde Türkçe, İngilizce, Almanca, Fransızca, İtalyanca, İspanyolca ve Arapça metinler sahne sahne karşılaştırıldı. Her öykünün üç ana görevi, yan görevin sonucu ve iki finali birlikte ele alındı. Kalan 126 öykünün uzun sürümleri ve dil incelemeleri henüz tamamlanmadı. Bağımsız ana dil editörü onayı alınmadı.
+Aşağıdaki öykülerde Türkçe, İngilizce, Almanca, Fransızca, İtalyanca, İspanyolca ve Arapça metinler sahne sahne karşılaştırıldı. Her öykünün üç ana görevi, yan görevin sonucu ve iki finali birlikte ele alındı. Kalan 125 öykünün uzun sürümleri ve dil incelemeleri henüz tamamlanmadı. Bağımsız ana dil editörü onayı alınmadı.
 
 | Öykü | İncelemede izlenen ayrıntı |
 | --- | --- |
+| [Bir cep dolusu bozuk para](https://questatlas.pages.dev/tr/stories/small-change/) | 06.15 seferi, 06.45 buluşması, 27 fidanın yeni yerleri ve yeşil kalemle uzatılan hat |
 | [Dar rıhtım](https://questatlas.pages.dev/tr/stories/narrow-quay/) | 120 çuval, 20 dakikalık geçiş, yarı yükle 17.45 sınırı ve geminin su çekimi |
 | [Turuncu yol](https://questatlas.pages.dev/tr/stories/lichen-road/) | Sabit baca, bir haftada 1,40 metre kayan ölçüm çubuğu, kırık liken halkası ve kartpostalın tarihi |
 | [Odadaki son ses](https://questatlas.pages.dev/tr/stories/last-dub/) | Masa altındaki ikinci mikrofon, Necla’nın terlikleri, on bir saniyelik ses boşluğu ve jenerik |

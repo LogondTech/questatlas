@@ -7396,52 +7396,58 @@
   },
   {
     "id": "small-change",
-    "title": "Une poche de monnaie",
+    "title": "Des pièces plein les poches",
     "category": "fiction",
     "genres": [],
     "genre": "Fiction",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Un chauffeur de bus conserve les pièces que les passagers laissent derrière eux pour acheter un cadeau d'adieu au dernier passager régulier.",
-    "cast": "Chauffeur d'autobus",
+    "summary": "Ta ligne de bus s’arrête vendredi. Avec les pièces laissées par les voyageurs dans la boîte à thé, tu veux offrir un cadeau d’adieu à ta dernière habituée.",
+    "cast": "Tu fais la navette entre le cimetière et la piscine municipale depuis vingt ans. Tu as appris hier le prénom de la femme au manteau jaune.",
     "scenes": [
-      "La route ferme vendredi. Depuis vingt ans, une femme en manteau jaune va du cimetière à la piscine. Elle paie toujours au prix exact et porte un sac en papier rempli de poires.",
-      "Les matins pluvieux, un petit ticket jaune colle au sac. Au moment où le bus atteint la piscine, l’encre a déjà imprégné le papier. Un jour, lorsqu'une poire roulait dans l'allée, elle portait sur sa peau la moitié de la datte en petits chiffres violets.",
-      "Vous demandez au gardien de la piscine ce qui pourrait lui plaire. Il ne l'a jamais vue nager. Chaque matin, elle traverse le hall et sort par la porte arrière en direction d'une rangée de jardins familiaux.",
-      "Le portail des jardins a un nouveau cadenas et un avis de vente du terrain. Au-delà, une rangée de trous vides longe la clôture. Près du dernier trou, un carré de sac a été coupé à la taille d'une motte.",
-      "Le vendredi, elle embarque avec un jeune poirier. Le sac en papier est vide. Elle vous demande de parcourir le long chemin qui passe devant le dépôt avant de vous rendre les clés."
+      "Elle s’appelle İnci. Sur la pétition pour sauver la ligne, tu as vu sa signature juste au-dessus de la tienne. Entre les deux, elle a glissé une rectification. « Premier départ à 6 h 15. Jamais vu ce bus partir à la demie. »",
+      "Chaque automne, elle monte à l’arrêt du cimetière. Elle te compte la monnaie exacte dans la main, pose un sac en papier kraft sur ses genoux et ne bouge plus jusqu’à la piscine. Les premières années, il y avait des poires pour tout le bus. Cet automne, vous avez droit à une demi-poire chacun.",
+      "Les matins de pluie, un ticket jaune se colle au sac. Le temps d’arriver à la piscine, l’encre a traversé le papier. Un jour, une poire a roulé dans l’allée centrale. Sur sa peau on lisait la moitié de la date en petits chiffres violets.",
+      "Au terminus, tu vides la boîte. Qui a écrit « Pour le thé du chauffeur » sur le couvercle ? Avec la pièce la plus ancienne, tu ne paierais même plus une tasse. Une fois le compte fait, tu penses à la carte de dix entrées en vente à la piscine.",
+      "« Si quelqu’un a déjà vu cette dame en maillot, je veux bien le rencontrer, dit le gardien. Votre passagère entre par devant, traverse ce couloir et ressort derrière, côté jardins ouvriers. L’hiver dernier on a fermé deux jours pour travaux. Elle savait que j’avais la clé. Elle est venue me chercher chez moi à sept heures moins le quart. »",
+      "Au portail des jardins, un cadenas neuf et un avis de vente du terrain. Derrière le grillage s’alignent des trous vides. Près du dernier, on a découpé un carré de toile de jute juste assez grand pour envelopper une motte.",
+      "Jeudi soir, tu retrouves İnci de l’autre côté du grillage. Un homme déterre le dernier plant. « On a prélevé des greffons sur vingt-sept arbres. On a trouvé un jardin pour vingt-six petits poiriers. Si celui-ci n’a pas de maison demain soir, il monte sur mon balcon. Quatrième sans ascenseur. »",
+      "Elle ôte son gant et secoue la main comme pour en détacher un bout de papier. « Mon premier ticket était collé à une poire. Mon mari m’a dit que si le numéro sortait, je gagnerais un lot. Une semaine qu’on l’a gardée sans la manger. Quand je lui ai réclamé mon lot, il m’en a rapporté un kilo. »",
+      "Vendredi matin, elle monte avec le poirier, les racines dans la toile de jute. Le sac en papier est vide. « On peut faire le détour par le dépôt ? Je voudrais voir s’il reste un carré de terre près de l’aire de lavage. » Tu as lu le mot du gardien sur la porte de derrière de la piscine. « Si vous le plantez, je l’arrose. »"
     ],
-    "mechanic": "Suivez son voyage au-delà du dernier arrêt.",
+    "mechanic": "Trouve une place au dernier poirier avec l’argent du thé.",
     "tasks": [
-      "Trouvez une utilisation pour les pièces qui dureront plus longtemps que le parcours."
+      "Découvre où va İnci après la piscine.",
+      "Renseigne-toi sur les trous le long du grillage.",
+      "Cherche qui pourra s’occuper de l’arbre tous les jours."
     ],
-    "dialogue": "Où l’arbre doit-il pousser ?",
+    "dialogue": "Où le poirier va-t-il grandir ?",
     "choices": [
       {
-        "action": "Plantez-le au dépôt",
-        "ending": "Vous achetez un chat avec les pièces. La femme explique que son mari a conduit votre itinéraire avant vous. Les nouveaux conducteurs y mangent leurs premières poires cinq ans plus tard."
+        "action": "Dans la cour du dépôt",
+        "ending": "Les pièces suffisent pour acheter une bêche. En tassant la terre du talon, İnci te raconte que son mari conduisait le bus avant toi. « Il réglait le réveil sur cinq heures et se levait à quatre pour vérifier qu’il marchait. » Chaque matin, la personne qui lave le premier bus laisse le tuyau deux minutes au pied de l’arbre. Au cinquième automne un nouveau chauffeur frappe à ta porte. Il a partagé la première poire en deux. Il s’est gardé la moitié avec les pépins."
       },
       {
-        "action": "Emmène-le à la piscine",
-        "ending": "Le préposé accepte de l'arroser. Vous dépensez les pièces sur un banc à côté de l'arbre. Le lundi, la femme arrive à pied avec deux sacs en papier et vous apprend le raccourci à travers les jardins."
+        "action": "À la sortie de la piscine",
+        "ending": "Le gardien se charge de l’arrosage. Avec l’argent du thé tu achètes deux planches au menuisier pour refaire l’assise d’un vieux banc. Lundi matin, İnci arrive à pied avec deux sacs en papier. L’un est pour toi. Elle t’entraîne dans une ruelle qui contourne les jardins vendus. Au premier portail elle appelle « Alors, ces poires ? » Il reste vingt-cinq portes où frapper."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Identifier le propriétaire du siège de secours",
-      "action": "Quel enregistrement peut indiquer qui a parcouru l'itinéraire avant que vous ne le repreniez ?",
+      "goal": "Retrouve la personne qui a prolongé la ligne au crayon vert.",
+      "action": "Où vérifier qui assurait le premier départ avant toi ?",
       "investigation": {
-        "clue": "Un horaire plié est coincé sous le siège du conducteur depuis des années. Le parcours imprimé se termine à la piscine, mais un trait au crayon vert continue tout au long des jardins.",
+        "clue": "Sous ton siège, un vieil horaire plié en quatre. La ligne imprimée s’arrête à la piscine. Un trait vert va jusqu’au bout des jardins. Dans la marge, un numéro de matricule à peine lisible.",
         "options": [
-          "L'ancienne liste de service au dépôt",
-          "Total des billets du jour"
+          "Sur l’ancien tableau de service du dépôt",
+          "Sur le relevé des recettes du dernier jour"
         ],
         "answer": 0
       },
-      "discovery": "Le chauffeur avant vous avait écrit une petite poire à côté du dernier arrêt sur chaque feuille du vendredi. La femme se souvient avoir dessiné le premier pendant qu'elle l'attendait.",
+      "discovery": "Face au matricule tu retrouves le nom de famille d’İnci. Sur chaque feuille du vendredi, une petite poire à côté du terminus. İnci se souvient d’avoir dessiné la première. « Mon mari me prêtait son crayon pour que je ne m’ennuie pas en l’attendant. »",
       "consequences": [
-        "Vous copiez la poire sur le manche de la pelle. Chaque nouveau conducteur apprend pourquoi un arbre se trouve entre deux places de stationnement vides.",
-        "Le vieux drap passe sous verre au dessus du banc. Le lundi, la femme apporte un crayon et ajoute les noms des personnes qui parcourent encore le parcours."
+        "Tu recopies la poire sur le manche de la bêche. İnci te prend le crayon vert et en dessine une deuxième à côté. « Celle-là, c’est pour ton service. »",
+        "Vous encadrez une copie de l’horaire au-dessus du banc. İnci prolonge le trait vert le long de la ruelle que vous avez prise. Devant la vingt-sixième maison, elle dessine le petit rond du terminus."
       ]
     }
   },

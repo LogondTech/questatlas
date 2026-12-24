@@ -7396,52 +7396,58 @@
   },
   {
     "id": "small-change",
-    "title": "Una manciata di spiccioli",
+    "title": "Una tasca piena di spiccioli",
     "category": "fiction",
     "genres": [],
     "genre": "Narrativa",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Un autista di autobus conserva le monete lasciate dai passeggeri per comprare un regalo d'addio per l'ultimo passeggero regolare.",
-    "cast": "Autista di autobus",
+    "summary": "Venerdì sopprimono la tua linea. Con gli spiccioli che i passeggeri hanno lasciato nella scatola del tè vuoi fare un regalo d’addio all’ultima cliente abituale.",
+    "cast": "Da vent’anni guidi l’autobus tra il cimitero e la piscina comunale. Solo ieri hai scoperto come si chiama la donna col cappotto giallo.",
     "scenes": [
-      "Il percorso chiude venerdì. Per vent'anni una donna con un cappotto giallo ha cavalcato dal cimitero alla piscina. Paga sempre con la tariffa esatta e porta con sé un sacchetto di carta pieno di pere.",
-      "Nelle mattine piovose un piccolo biglietto giallo si attacca alla borsa. Quando l'autobus raggiunge la piscina, l'inchiostro ha impregnato la carta. Una volta, quando una pera rotolava lungo il corridoio, portava sulla buccia metà del dattero in piccole figure viola.",
-      "Chiedi all'addetto alla piscina cosa potrebbe piacerle. Non l'ha mai vista nuotare. Ogni mattina attraversa l'atrio ed esce dalla porta sul retro verso una fila di orti.",
-      "Il cancello dei giardini ha un nuovo lucchetto e un avviso di vendita del terreno. Al di là di esso una fila di buchi vuoti corre accanto al recinto. Vicino all'ultimo foro è stato tagliato un quadrato di sacco delle dimensioni di una zolla.",
-      "Venerdì sale a bordo portando un giovane pero. Il sacchetto di carta è vuoto. Ti chiede di fare il lungo percorso oltre il deposito prima di restituire le chiavi."
+      "Si chiama İnci. Sulla petizione per salvare la linea hai visto la sua firma appena sopra la tua. Fra le due è riuscita a infilare una rettifica. «Prima corsa alle 6.15. Mai visto partire l’autobus alle sei e mezza.»",
+      "Ogni autunno sale alla fermata del cimitero. Ti conta in mano i soldi giusti, posa sulle ginocchia un sacchetto di carta marrone e non si alza più fino alla piscina. I primi anni dal sacchetto uscivano pere per tutto l’autobus. Quest’anno ve ne tocca mezza a testa.",
+      "Le mattine di pioggia un biglietto giallo resta appiccicato al sacchetto. All’arrivo in piscina l’inchiostro ha già attraversato la carta. Una volta una pera è rotolata lungo il corridoio. Sulla buccia si leggeva metà della data in piccole cifre viola.",
+      "Al capolinea rovesci la scatola. Non sai chi abbia scritto «Per il tè di chi guida» sul coperchio. Con la moneta più vecchia oggi non compreresti nemmeno una tazza. Quando finisci di contare ti viene in mente la tessera da dieci ingressi esposta alla cassa della piscina.",
+      "«Vorrei proprio sapere se qualcuno ha mai visto quella signora in costume» dice il custode. «La sua passeggera entra davanti, attraversa questo corridoio ed esce sul retro verso gli orti. L’inverno scorso abbiamo chiuso due giorni per lavori. Sapeva che avevo la chiave. È venuta a prendermi a casa alle sette meno un quarto.»",
+      "Al cancello degli orti ci sono un lucchetto nuovo e un cartello di vendita del terreno. Oltre la rete c’è una fila di buche vuote. Accanto all’ultima, un quadrato di tela di iuta tagliato a misura di una zolla.",
+      "Giovedì sera trovi İnci al di là della rete. Un uomo sta dissotterrando l’ultimo alberello. «Abbiamo preso le marze da ventisette alberi» dice. «Per ventisei nuovi peri abbiamo trovato un giardino. Se domani sera questo è ancora senza casa, viene sul mio balcone. Quarto piano senza ascensore.»",
+      "Si sfila il guanto e scuote la mano come per staccarsi dal palmo un pezzetto di carta. «Il mio primo biglietto si era incollato a una pera. Mio marito disse che se usciva il numero vincevo un premio. Una settimana senza mangiarla. Quando gli ho chiesto del premio, me ne ha portato a casa un altro chilo.»",
+      "Venerdì mattina sale con il pero, le radici avvolte nella iuta. Il sacchetto è vuoto. «Possiamo allungare il giro e passare dal deposito? Vorrei vedere se accanto al lavaggio c’è ancora un po’ di terra.» Hai letto anche il biglietto del custode sulla porta posteriore della piscina. «Se lo piantate, lo annaffio io.»"
     ],
-    "mechanic": "Segui il suo viaggio oltre l'ultima tappa.",
+    "mechanic": "Usa i soldi del tè per dare una casa all’ultimo pero.",
     "tasks": [
-      "Trova un uso per le monete che sopravvivranno al percorso."
+      "Scopri dove va İnci dopo la piscina.",
+      "Chiedi delle buche lungo la rete.",
+      "Pensa a chi potrà occuparsi del pero ogni giorno."
     ],
-    "dialogue": "Dove dovrebbe crescere l'albero?",
+    "dialogue": "Dove crescerà il pero?",
     "choices": [
       {
-        "action": "Piantalo nel deposito",
-        "ending": "Compri una vanga con le monete. La donna spiega che suo marito ha percorso il tuo percorso prima di te. I nuovi autisti mangiano lì le loro prime pere cinque anni dopo."
+        "action": "Nel cortile del deposito",
+        "ending": "Gli spiccioli bastano per una vanga. Mentre preme la terra col tacco, İnci ti racconta che prima di te su quella linea guidava suo marito. «Puntava la sveglia alle cinque e si alzava alle quattro per vedere se funzionava.» Ogni mattina chi lava il primo autobus lascia il tubo dell’acqua due minuti ai piedi del pero. Il quinto autunno un nuovo autista bussa alla tua porta. Ha tagliato in due la prima pera. Si è tenuto la metà con i semi."
       },
       {
-        "action": "Portalo in piscina",
-        "ending": "L'addetto accetta di annaffiarlo. Spendi le monete su una panchina accanto all'albero. Lunedì la donna arriva a piedi con due sacchetti di carta e ti insegna la scorciatoia per i giardini."
+        "action": "Alla porta sul retro della piscina",
+        "ending": "Il custode pensa all’acqua. Con i soldi del tè compri due assi dal falegname e rifai la seduta di una vecchia panchina. Lunedì mattina İnci arriva a piedi con due sacchetti. Uno è per te. Ti porta in un vicolo che gira intorno agli orti venduti. Al primo cancello chiama «Come vanno le pere?». Restano altre venticinque porte a cui bussare."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Identificare il proprietario del posto di riserva",
-      "action": "Quale documento può mostrare chi ha percorso il percorso prima che tu lo prendessi in carico?",
+      "goal": "Scopri chi ha prolungato la linea con la matita verde.",
+      "action": "Dove puoi verificare chi faceva la prima corsa prima di te?",
       "investigation": {
-        "clue": "Da anni un orario piegato è rimasto incastrato sotto il sedile del conducente. Il percorso stampato termina alla piscina, ma una linea a matita verde continua attraverso i giardini.",
+        "clue": "Sotto il sedile di guida è incastrato un vecchio orario ripiegato. La linea stampata si ferma alla piscina. Un tratto verde prosegue fino in fondo agli orti. Sul margine c’è un numero di matricola sbiadito.",
         "options": [
-          "Il vecchio elenco di servizio nel deposito",
-          "Totale del biglietto di oggi"
+          "Sul vecchio registro dei turni del deposito",
+          "Sul totale dei biglietti venduti l’ultimo giorno"
         ],
         "answer": 0
       },
-      "discovery": "L'autista prima di te aveva scritto una piccola pera accanto all'ultima fermata su ogni foglio del venerdì. La donna ricorda di aver disegnato il primo mentre lo aspettava.",
+      "discovery": "Accanto alla matricola trovi il cognome di İnci. Su ogni foglio del venerdì c’è una piccola pera accanto al capolinea. İnci ricorda di aver disegnato la prima. «Mio marito mi prestava la matita per non farmi annoiare mentre lo aspettavo.»",
       "consequences": [
-        "Copi la pera sul manico della vanga. Ogni nuovo guidatore impara perché un albero si trova tra due parcheggi vuoti.",
-        "Il vecchio lenzuolo va sotto vetro sopra la panca. Il lunedì la donna porta una matita e aggiunge i nomi delle persone che ancora percorrono il cammino."
+        "Ricopi la pera sul manico della vanga. İnci ti prende la matita verde e ne disegna accanto un’altra. «Questa è per il tuo turno.»",
+        "Appendete sopra la panchina una copia incorniciata dell’orario. İnci prolunga il tratto verde lungo il vicolo che avete percorso. Davanti alla ventiseiesima casa disegna il cerchietto del capolinea."
       ]
     }
   },

@@ -7402,46 +7402,52 @@
     "genre": "Kurgu",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Bir otobüs şoförü, son düzenli yolcuya veda hediyesi almak için yolcuların geride bıraktığı paraları biriktiriyor.",
-    "cast": "Otobüs şoförü",
+    "summary": "Cuma günü otobüs hattın kapanıyor. Yolcuların çay kutusunda bıraktığı bozuk parayla son müdavimine bir veda hediyesi alacaksın.",
+    "cast": "Yirmi yıldır mezarlıkla belediye havuzu arasında direksiyon sallıyorsun. Sarı paltolu yolcunun adını daha dün öğrendin.",
     "scenes": [
-      "Cuma günü hat kapanıyor. Sarı paltolu kadın yirmi yıldır mezarlık durağında otobüsüne binip yüzme havuzunda iniyor. Hep tam para veriyor. Elinde de bir kese kâğıdı dolusu armut.",
+      "Kadının adı İnci. Hat kapatılmasın diye verilen dilekçede senin imzanın hemen üstünde onunkini gördün. İki imzanın arasına da bir düzeltme sıkıştırmış. «Sabah ilk sefer 6.15. Altı buçukta kalktığı daha görülmedi.»",
+      "Her sonbahar mezarlık durağında biner. Bilet parasını avucuna sayar, kahverengi kese kâğıdını kucağına alır, havuza kadar koltuğundan kalkmaz. İlk yıllar paketinden bütün otobüse armut çıkardı. Bu sene ikinize de yarımşar armut düşüyor.",
       "Yağmurlu sabahlarda torbaya sarı bir bilet yapışıyor. Havuza varana kadar mürekkep kâğıdın arkasına geçiyor. Bir keresinde koridora bir armut yuvarlandı. Kabuğunda küçük mor rakamlarla tarihin yarısı yazıyordu.",
-      "Havuz görevlisine kadının ne tür bir hediyeden hoşlanacağını soruyorsun. Meğer onu bir kez olsun yüzerken görmemiş. Kadın her sabah lobiden geçip arka kapıdan bostanlara çıkıyormuş.",
+      "Son durakta çay kutusunu ters çeviriyorsun. Üstündeki «Şoföre çay» yazısını kimin yazdığını bilmiyorsun. İçinden çıkan en eski parayla bugün bir çay alamazsın. Hepsini sayınca aklına havuzun gişesindeki on girişlik kart geliyor.",
+      "«O hanımı mayoyla gören varsa bana da söylesin» diyor görevli. «Sizin yolcu sabah ön kapıdan girer, bu koridordan geçer, arka kapıdan bostanlara çıkar. Geçen kış iki gün tadilat yaptık. Anahtar bende diye yediye çeyrek kala gelip beni evden aldı.»",
       "Bostan kapısında yeni bir asma kilitle arazinin satış ilanı duruyor. Ötede çit boyunca bir sıra boş çukur var. Son çukurun yanında kök topunu saracak büyüklükte kesilmiş kare bir çuval bezi.",
-      "Cuma sabahı kadın otobüse bir armut fidanıyla biniyor. Kese kâğıdı boş. Anahtarları teslim etmeden önce son bir kez yolu uzatıp garajın önünden geçmeni istiyor."
+      "Perşembe akşamı İnci’yi çitin öbür tarafında buluyorsun. Bir adam son fidanı söküyor. «Yirmi yedi ağaçtan aşı kalemi aldık» diyor İnci. «Fidanların yirmi altısına bahçe bulduk. Şunun da cuma akşamına kadar evi olmazsa benim balkona çıkacak. Dördüncü kat. Asansör de yok.»",
+      "Eldivenini çıkarıp avucundan küçük bir kâğıt parçası silkeler gibi yapıyor. «İlk biletim bir armuda yapışmıştı. Kocam ‘Numarası tutarsa ikramiye çıkar’ dedi. Bir hafta yemeden bekledik. İkramiye var mı yok mu diye sorunca bir kilo daha getirdi.»",
+      "Cuma sabahı fidanıyla biniyor. Köklerini çuvala sarmış. Kese kâğıdı bu kez boş. «Garajın oradan dolanabilir miyiz? Şu yıkama yerinin yanında hâlâ toprak var mı, bir bakacağım.» Havuz görevlisinin arka kapıya astığı notu da görmüşsün. «Dikerseniz ben sularım.»"
     ],
-    "mechanic": "Yolcunun son duraktan sonra nereye gittiğini öğren.",
+    "mechanic": "Çay kutusundaki parayla son fidana bir yer hazırla.",
     "tasks": [
-      "Bozuk paralarla bu hattı hatırlatacak kalıcı bir şey yap."
+      "İnci’nin havuzdan sonra nereye gittiğini öğren.",
+      "Çitin yanındaki çukurların neden boş olduğunu sor.",
+      "Fidana her gün kimin bakabileceğini düşün."
     ],
     "dialogue": "Ağaç nerede büyümeli?",
     "choices": [
       {
-        "action": "Fidanı garaja dik",
-        "ending": "Bozuk paralar bir küreğe yetiyor. Toprağı kazarken kadın, senden önce bu hattın şoförünün kocası olduğunu anlatıyor. Beş yıl sonra yeni şoförler ilk armutlarını burada yiyor."
+        "action": "Garajın avlusuna dik",
+        "ending": "Bozuk parayla bir kürek alıyorsun. İnci, toprağı ayağıyla bastırırken kocasının bu hatta senden önce şoförlük ettiğini anlatıyor. «Saati beşe kurardı. Çalışıyor mu diye bakmak için dörtte kalkardı.» Her sabah ilk arabayı yıkayan, hortumu iki dakika ağacın dibinde bırakıyor. Beşinci yılın sonbaharında yeni şoförlerden biri kapını çalıyor. İkiye böldüğü ilk armudun çekirdekli tarafını kendine ayırmış."
       },
       {
-        "action": "Fidanı havuza götür",
-        "ending": "Görevli fidanı sulamayı üstleniyor. Parayla ağacın yanına bir bank alıyorsun. Pazartesi kadın elinde iki kese kâğıdıyla yürüyerek geliyor. Seni bostanların arasındaki kestirme yoldan eve götürüyor."
+        "action": "Havuzun arka kapısına dik",
+        "ending": "Görevli sulamayı üstleniyor. Çay parasıyla marangozdan iki tahta alıp eski bankın eksik oturağını tamamlıyorsun. Pazartesi sabahı İnci elinde iki kese kâğıdıyla yürüyerek geliyor. Biri sende kalacak. Seni satılan bahçelerin çevresinden dolaşan dar yola sokuyor. İlk kapıda durup sesleniyor. «Armutlar nasıl?» Önünüzde çalacak yirmi beş kapı daha var."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Boş koltuğun sahibini bul",
-      "action": "Hattı senden önce kimin kullandığını hangi kayıt gösterir?",
+      "goal": "Yeşil kalemle çizilen yolun sahibini bul",
+      "action": "Senden önce sabah seferini kimin yaptığını nereden öğrenebilirsin?",
       "investigation": {
-        "clue": "Yıllardır sürücü koltuğunun altında katlanmış bir tarife duruyor. Basılı hat havuzda bitiyor. Yeşil kalemle çizilmiş bir çizgi bahçelerin öbür ucuna kadar uzanıyor.",
+        "clue": "Şoför koltuğunun altına katlanmış eski bir tarife sıkışmış. Basılı hat havuzda bitiyor. Yeşil bir çizgi bostanların öbür ucuna gidiyor. Kenarda da silik bir sicil numarası var.",
         "options": [
-          "Garajdaki eski nöbet çizelgesi",
-          "Bugün kesilen biletlerin toplamı"
+          "Garajdaki eski nöbet çizelgesinden",
+          "Son günün bilet hasılatından"
         ],
         "answer": 0
       },
-      "discovery": "Önceki şoför her cuma son durağın yanına küçük bir armut çizmiş. Kadın ilkini onu beklerken kendisinin çizdiğini hatırlıyor.",
+      "discovery": "Sicil numarasının karşısında İnci’nin soyadını buluyorsun. Her cuma son durağın yanına küçük bir armut çizilmiş. İnci ilkini kendisinin çizdiğini söylüyor. «Kocam kalemini bana bırakırdı. Onu beklerken canım sıkılmasın diye.»",
       "consequences": [
-        "Armudu küreğin sapına kopyalıyorsun. Artık her yeni şoför iki boş park yerinin arasında neden bir ağaç olduğunu öğreniyor.",
-        "Eski çizelgeyi bankın üstüne camlatıp asıyorsun. Kadın pazartesileri elinde kalemle geliyor, yolu hâlâ yürüyenlerin adlarını ekliyor."
+        "Çizdiği armudu küreğin sapına kopyalıyorsun. İnci yeşil kalemi senden alıp yanına bir armut daha çiziyor. «Bu da senin seferin.»",
+        "Tarifenin kopyasını camın altına yerleştirip bankın üstüne asıyorsunuz. İnci yürüdüğünüz yolu yeşille uzatıyor. Yirmi altıncı evin önüne son durağın küçük dairesini çiziyor."
       ]
     }
   },

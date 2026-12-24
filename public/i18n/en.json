@@ -7402,46 +7402,52 @@
     "genre": "Fiction",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "A bus driver saves the coins passengers leave behind to buy a farewell gift for the last regular passenger.",
-    "cast": "Bus driver",
+    "summary": "Your bus route closes on Friday. The coins passengers left in the tea tin will buy a parting gift for your last regular.",
+    "cast": "You’ve driven between the cemetery and the municipal pool for twenty years. Only yesterday did you learn the name of the woman in the yellow coat.",
     "scenes": [
-      "The route closes on Friday. For twenty years a woman in a yellow coat has ridden from the cemetery to the swimming pool. She always pays with the exact fare and carries a paper bag of pears.",
+      "Her name is İnci. On the petition to save the route you found her signature just above yours. She’d squeezed a correction into the gap. “First bus 6.15. Never known it to leave at half past.”",
+      "Every autumn she gets on at the cemetery. She counts the exact fare into your palm, settles a brown paper bag on her lap and stays put all the way to the pool. In the early years there were enough pears in that bag for the whole bus. This year you get half a pear apiece.",
       "On rainy mornings a small yellow ticket sticks to the bag. By the time the bus reaches the pool the ink has soaked through the paper. Once, when a pear rolled down the aisle, it carried half the date on its skin in little purple figures.",
-      "You ask the pool attendant what she might like. He has never seen her swim. Each morning she crosses the lobby and walks out through the back door towards a row of allotments.",
+      "At the terminus you turn the tin upside down. You don’t know who wrote “Tea for the driver” on the lid. The oldest coin in it wouldn’t buy you a cup these days. By the time you’ve counted the lot you’re thinking of the ten-swim pass in the ticket window at the pool.",
+      "“If anyone’s ever seen that lady in a swimsuit I’d like to meet them,” says the attendant. “Your passenger comes in the front, walks down here and goes out the back to the allotments. We closed for repairs for two days last winter. She knew I had the key. Came to fetch me from my house at a quarter to seven.”",
       "The gate to the gardens has a new padlock and a notice about the sale of the land. Beyond it a row of empty holes runs beside the fence. Near the last hole a square of sacking has been cut to the size of a root ball.",
-      "On Friday she boards carrying a young pear tree. The paper bag is empty. She asks you to take the long route past the depot before you return the keys."
+      "On Thursday evening you find İnci on the far side of the fence. A man is digging up the last sapling. “We took grafts from twenty-seven trees,” she says. “Found gardens for twenty-six. If this one hasn’t got a home by tomorrow night, it’s coming up to my balcony. Four flights. No lift.”",
+      "She takes her glove off and flicks her fingers as though shaking a scrap of paper from her palm. “My first ticket stuck to a pear. My husband said if the number came up I’d win a prize. We kept it a week without eating it. When I asked about the prize he brought home another kilo.”",
+      "On Friday she boards with the little tree, its roots wrapped in sacking. The paper bag is empty. “Could we go round by the depot? I want to see if there’s still a patch of earth beside the wash bay.” You’ve seen the note the attendant pinned to the back door of the pool. “You plant it, I’ll water it.”"
     ],
-    "mechanic": "Follow her journey beyond the last stop.",
+    "mechanic": "Use the tea money to give the last tree a home.",
     "tasks": [
-      "Find a use for the coins that will outlast the route."
+      "Find out where İnci goes after the pool.",
+      "Ask about the empty holes along the fence.",
+      "Work out who could look after the tree every day."
     ],
     "dialogue": "Where should the tree grow?",
     "choices": [
       {
-        "action": "Plant it at the depot",
-        "ending": "You buy a spade with the coins. The woman explains that her husband drove your route before you did. The new drivers eat their first pears there five years later."
+        "action": "Plant it in the depot yard",
+        "ending": "The coins buy a spade. As İnci firms the soil with her heel she tells you her husband drove this route before you did. “He’d set the alarm for five and wake up at four to see if it was working.” Whoever washes the first bus each morning leaves the hose under the tree for two minutes. In the fifth autumn a new driver knocks at your door. He’s cut the first pear in two and kept the half with the pips for himself."
       },
       {
-        "action": "Take it to the pool",
-        "ending": "The attendant agrees to water it. You spend the coins on a bench beside the tree. On Monday the woman arrives on foot with two paper bags and teaches you the shortcut through the gardens."
+        "action": "Plant it by the back door of the pool",
+        "ending": "The attendant takes on the watering. With the tea money you buy two planks from the carpenter and replace the missing seat of an old bench. On Monday İnci arrives on foot with two paper bags. One’s for you. She leads you along a narrow lane skirting the allotments that were sold. At the first gate she calls out, “How are the pears doing?” Twenty-five more doors to knock on."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Identify the owner of the spare seat",
-      "action": "Which record can show who drove the route before you took it over?",
+      "goal": "Find out who drew the route in green",
+      "action": "Where can you find out who drove the early bus before you?",
       "investigation": {
-        "clue": "A folded timetable has been wedged beneath the driver’s seat for years. The printed route ends at the pool, but a line in green pencil continues all the way across the gardens.",
+        "clue": "An old timetable is wedged beneath the driver’s seat. The printed route ends at the pool. A green pencil line runs on to the far side of the allotments. A faded staff number sits in the margin.",
         "options": [
-          "The old duty roster in the depot",
-          "Today’s ticket total"
+          "The old duty roster at the depot",
+          "The last day’s ticket receipts"
         ],
         "answer": 0
       },
-      "discovery": "The driver before you had written a small pear beside the last stop on every Friday sheet. The woman remembers drawing the first one while she waited for him.",
+      "discovery": "Beside the number you find İnci’s surname. There’s a little pear next to the last stop on every Friday sheet. She remembers drawing the first. “My husband used to lend me his pencil so I wouldn’t get bored waiting for him.”",
       "consequences": [
-        "You copy the pear onto the handle of the spade. Every new driver learns why a tree stands between two empty parking spaces.",
-        "The old sheet goes under glass above the bench. On Mondays the woman brings a pencil and adds the names of people who still walk the route."
+        "You copy her pear onto the handle of the spade. İnci takes the green pencil and draws another beside it. “That one’s for your shift.”",
+        "You frame a copy of the timetable under glass above the bench. İnci extends the route in green along the lane you walked. At the twenty-sixth house she draws the little circle that means the end of the line."
       ]
     }
   },

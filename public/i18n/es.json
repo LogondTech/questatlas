@@ -7402,46 +7402,52 @@
     "genre": "Ficción",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Un conductor de autobús guarda las monedas que dejan los pasajeros para comprar un regalo de despedida para el último pasajero habitual.",
-    "cast": "conductor de autobús",
+    "summary": "El viernes suprimen tu línea de autobús. Con las monedas que los pasajeros han dejado en la lata de té quieres hacerle un regalo de despedida a tu última pasajera habitual.",
+    "cast": "Llevas veinte años al volante entre el cementerio y la piscina municipal. Hasta ayer no supiste cómo se llamaba la mujer del abrigo amarillo.",
     "scenes": [
-      "La ruta cierra el viernes. Desde hace veinte años una mujer con un abrigo amarillo cabalga desde el cementerio hasta la piscina. Ella siempre paga con la tarifa exacta y lleva una bolsa de papel con peras.",
-      "En las mañanas lluviosas se pega un pequeño billete amarillo a la bolsa. Cuando el autobús llega a la piscina, la tinta ha empapado el papel. Una vez, cuando una pera rodó por el pasillo, llevaba la mitad del dátil en su piel en pequeñas figuras de color púrpura.",
-      "Le preguntas al encargado de la piscina qué le gustaría. Nunca la ha visto nadar. Cada mañana cruza el vestíbulo y sale por la puerta trasera hacia una hilera de huertos.",
-      "El portón de acceso a los jardines tiene un candado nuevo y un aviso sobre la venta del terreno. Más allá, junto a la valla, hay una hilera de agujeros vacíos. Cerca del último hoyo se ha cortado un cuadrado de arpillera del tamaño de un cepellón.",
-      "El viernes embarca con un peral joven. La bolsa de papel está vacía. Ella te pide que tomes el camino largo más allá del depósito antes de devolver las llaves."
+      "Se llama İnci. En la petición para salvar la línea viste su firma justo encima de la tuya. Entre las dos hizo sitio para una corrección. «Primera salida a las 6.15. En la vida he visto salir este autobús a las seis y media».",
+      "Cada otoño sube en la parada del cementerio. Te cuenta el importe exacto en la palma de la mano, se acomoda una bolsa de papel de estraza en el regazo y no se levanta hasta la piscina. Los primeros años de aquella bolsa salían peras para todo el autobús. Este año os toca media pera a cada uno.",
+      "Las mañanas de lluvia se pega un billete amarillo a la bolsa. Para cuando llegáis a la piscina la tinta ha traspasado el papel. Una vez rodó una pera por el pasillo. En la piel se leía media fecha en numeritos morados.",
+      "En la última parada vuelcas la lata. No sabes quién escribió «Para el té del chófer» en la tapa. Con la moneda más antigua ya no pagarías ni una taza. Al terminar de contar te acuerdas del bono de diez baños que anuncian en la taquilla de la piscina.",
+      "«Si alguien ha visto a esa señora en bañador, que me lo presente», dice el conserje. «Su pasajera entra por delante, cruza el vestíbulo y sale por la puerta de atrás hacia los huertos. El invierno pasado cerramos dos días por obras. Sabía que yo tenía la llave. A las siete menos cuarto vino a buscarme a casa».",
+      "En la verja de los huertos hay un candado nuevo y un cartel de venta del terreno. Al otro lado de la valla se extiende una hilera de hoyos vacíos. Junto al último, un cuadrado de arpillera cortado a la medida de un cepellón.",
+      "El jueves por la tarde encuentras a İnci al otro lado de la valla. Un hombre está sacando de la tierra el último arbolito. «Hicimos injertos de veintisiete árboles. Hemos encontrado jardín para veintiséis perales. Si mañana por la tarde este sigue sin casa, me lo subo al balcón. Un cuarto sin ascensor».",
+      "Se quita el guante y sacude la mano como si quisiera despegarse un trocito de papel. «Mi primer billete se quedó pegado a una pera. Mi marido dijo que si salía el número me tocaba un premio. Una semana la guardamos sin comérnosla. Cuando le pregunté por el premio me trajo otro kilo».",
+      "El viernes por la mañana sube con el peral. Lleva las raíces envueltas en arpillera y la bolsa de papel vacía. «¿Podemos dar un rodeo por las cocheras? Quiero ver si queda un trozo de tierra junto al lavadero». También has visto la nota del conserje en la puerta trasera de la piscina. «Si lo plantáis, lo riego yo»."
     ],
-    "mechanic": "Sigue su viaje más allá de la última parada.",
+    "mechanic": "Con el dinero del té, busca un hogar para el último peral.",
     "tasks": [
-      "Encuentra un uso para las monedas que dure más que la ruta."
+      "Averigua adónde va İnci después de la piscina.",
+      "Pregunta por los hoyos de la valla.",
+      "Piensa quién podrá cuidar del árbol a diario."
     ],
-    "dialogue": "¿Dónde debería crecer el árbol?",
+    "dialogue": "¿Dónde va a crecer el peral?",
     "choices": [
       {
-        "action": "Plántalo en el depósito.",
-        "ending": "Compras una pala con las monedas. La mujer explica que su marido condujo su ruta antes que usted. Los nuevos conductores comen allí sus primeras peras cinco años después."
+        "action": "En el patio de las cocheras",
+        "ending": "Las monedas dan para una pala. Mientras apisona la tierra con el talón, İnci te cuenta que antes de ti era su marido quien conducía este autobús. «Ponía el despertador a las cinco y se levantaba a las cuatro para ver si funcionaba». Cada mañana, quien lava el primer autobús deja dos minutos la manguera al pie del árbol. Al quinto otoño llama a tu puerta un conductor nuevo. Ha partido la primera pera en dos y se ha quedado la mitad con las pepitas."
       },
       {
-        "action": "Llévalo a la piscina",
-        "ending": "El asistente accede a regarlo. Gastas las monedas en un banco al lado del árbol. El lunes la mujer llega a pie con dos bolsas de papel y te enseña el atajo por los jardines."
+        "action": "Junto a la puerta trasera de la piscina",
+        "ending": "El conserje se ocupa del riego. Con el dinero del té compras dos tablas al carpintero y repones el asiento de un banco viejo. El lunes por la mañana İnci llega a pie con dos bolsas de papel. Una es para ti. Te lleva por una calleja que bordea los huertos vendidos. En la primera verja llama en voz alta. «¿Qué tal van las peras?» Aún os quedan veinticinco puertas a las que llamar."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Identificar al propietario del asiento de repuesto",
-      "action": "¿Qué registro puede mostrar quién condujo la ruta antes de que usted la tomara?",
+      "goal": "Descubre quién alargó la línea con el lápiz verde.",
+      "action": "¿Dónde puedes comprobar quién hacía el primer servicio antes de que llegaras tú?",
       "investigation": {
-        "clue": "Durante años se ha guardado un horario plegado debajo del asiento del conductor. La ruta impresa termina en la piscina, pero una línea con lápiz verde continúa a lo largo de los jardines.",
+        "clue": "Bajo el asiento del conductor hay un horario viejo doblado. La línea impresa acaba en la piscina. Un trazo verde sigue hasta el otro extremo de los huertos. En el margen apenas se distingue un número de empleado.",
         "options": [
-          "La antigua lista de turnos en el depósito.",
-          "Total de entradas de hoy"
+          "En el antiguo cuadrante de turnos de las cocheras",
+          "En la recaudación del último día"
         ],
         "answer": 0
       },
-      "discovery": "El conductor anterior a usted había escrito una pequeña pera al lado de la última parada en cada hoja de los viernes. La mujer recuerda haber dibujado el primero mientras lo esperaba.",
+      "discovery": "Junto al número encuentras el apellido de İnci. En cada hoja de los viernes hay una pera pequeña al lado de la última parada. İnci recuerda haber dibujado la primera. «Mi marido me dejaba el lápiz para que no me aburriera mientras lo esperaba».",
       "consequences": [
-        "Copias la pera en el mango de la pala. Cada nuevo conductor aprende por qué hay un árbol entre dos plazas de aparcamiento vacías.",
-        "La sábana vieja se esconde debajo del cristal encima del banco. Los lunes la mujer trae un lápiz y agrega los nombres de las personas que aún recorren la ruta."
+        "Copias la pera en el mango de la pala. İnci te quita el lápiz verde y dibuja otra al lado. «Esta es por tu turno».",
+        "Colgáis encima del banco una copia enmarcada del horario. İnci prolonga la línea verde por la calleja que habéis recorrido. Delante de la vigesimosexta casa dibuja el círculo de fin de trayecto."
       ]
     }
   },

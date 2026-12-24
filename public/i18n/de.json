@@ -7402,46 +7402,52 @@
     "genre": "Fiktion",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Ein Busfahrer spart die zurückgelassenen Münzen der Fahrgäste, um ein Abschiedsgeschenk für den letzten regulären Fahrgast zu kaufen.",
-    "cast": "Busfahrer",
+    "summary": "Am Freitag wird deine Buslinie eingestellt. Vom Kleingeld in der Teedose willst du deinem letzten Stammgast ein Abschiedsgeschenk kaufen.",
+    "cast": "Seit zwanzig Jahren fährst du den Bus vom Friedhof zum Hallenbad. Erst gestern hast du erfahren, wie die Frau im gelben Mantel heißt.",
     "scenes": [
-      "Die Route endet am Freitag. Seit zwanzig Jahren reitet eine Frau im gelben Mantel vom Friedhof zum Schwimmbad. Sie bezahlt immer mit dem genauen Fahrpreis und hat eine Papiertüte mit Birnen dabei.",
-      "An regnerischen Morgen klebt ein kleines gelbes Ticket an der Tasche. Als der Bus das Becken erreicht, ist die Tinte durch das Papier getränkt. Als einmal eine Birne durch den Gang rollte, trug sie in kleinen violetten Figuren die Hälfte der Dattel auf ihrer Schale.",
-      "Sie fragen die Bademeisterin, was ihr gefallen könnte. Er hat sie noch nie schwimmen sehen. Jeden Morgen durchquert sie die Lobby und geht durch die Hintertür hinaus zu einer Reihe von Schrebergärten.",
-      "Am Gartentor gibt es ein neues Vorhängeschloss und einen Hinweis auf den Verkauf des Grundstücks. Dahinter verläuft neben dem Zaun eine Reihe leerer Löcher. In der Nähe des letzten Lochs wurde ein Quadrat aus Sackleinen auf die Größe eines Wurzelballens zugeschnitten.",
-      "Am Freitag geht sie mit einem jungen Birnbaum an Bord. Die Papiertüte ist leer. Sie bittet Sie, den langen Weg am Depot vorbei zu nehmen, bevor Sie die Schlüssel zurückgeben."
+      "Sie heißt İnci. Auf der Unterschriftenliste für den Erhalt der Linie stand ihr Name direkt über deinem. In die Lücke dazwischen hat sie noch eine Berichtigung gequetscht. „Erste Fahrt um 6.15 Uhr. Dass der Bus erst um halb sieben fährt, habe ich noch nie erlebt.“",
+      "Jeden Herbst steigt sie am Friedhof ein. Sie zählt dir das Fahrgeld passend in die Hand, stellt eine braune Papiertüte auf den Schoß und bleibt bis zum Hallenbad sitzen. In den ersten Jahren waren genug Birnen für den ganzen Bus in der Tüte. Dieses Jahr bekommt ihr beide je eine halbe.",
+      "An regnerischen Morgen klebt ein gelber Fahrschein an der Tüte. Bis ihr am Bad seid, ist die Stempelfarbe durch das Papier gedrungen. Einmal rollte eine Birne durch den Mittelgang. Auf der Schale stand in kleinen violetten Ziffern das halbe Datum.",
+      "An der Endhaltestelle kippst du die Dose aus. Wer „Teegeld fürs Fahrpersonal“ auf den Deckel geschrieben hat, weißt du nicht. Für die älteste Münze bekommst du heute keine Tasse Tee mehr. Als du alles zusammengezählt hast, fällt dir die Zehnerkarte an der Schwimmbadkasse ein.",
+      "„Die Dame würde ich auch gern mal im Badeanzug sehen“, sagt der Bademeister. „Die kommt vorne rein, geht hier durch und hinten wieder raus zu den Schrebergärten. Letzten Winter hatten wir wegen der Bauarbeiten zwei Tage zu. Sie wusste, dass ich den Schlüssel habe. Um Viertel vor sieben hat sie mich zu Hause abgeholt.“",
+      "Am Gartentor hängen ein neues Vorhängeschloss und eine Verkaufsanzeige für das Gelände. Hinter dem Zaun zieht sich eine Reihe leerer Löcher entlang. Beim letzten liegt ein Stück Jute, gerade groß genug für einen Wurzelballen.",
+      "Am Donnerstagabend triffst du İnci auf der anderen Seite des Zauns. Ein Mann gräbt den letzten jungen Baum aus. „Wir haben Reiser von siebenundzwanzig Bäumen auf junge Stämmchen gepfropft. Für sechsundzwanzig haben wir einen Garten gefunden. Wenn bis morgen Abend keiner den hier nimmt, muss er zu mir auf den Balkon. Vierter Stock. Kein Aufzug.“",
+      "Sie zieht den Handschuh aus und schüttelt die Hand, als klebte ein Papierfetzen daran. „Mein erster Fahrschein klebte an einer Birne. Mein Mann meinte, wenn die Nummer gezogen wird, gewinne ich was. Eine Woche haben wir die Birne liegen lassen. Als ich nach dem Gewinn fragte, brachte er noch ein Kilo mit.“",
+      "Am Freitag steigt sie mit dem Bäumchen ein. Die Wurzeln stecken in Jute. Die Tüte ist leer. „Können wir am Betriebshof vorbeifahren? Ich will sehen, ob neben der Waschhalle noch ein Fleckchen Erde frei ist.“ Du kennst auch den Zettel des Bademeisters an der Hintertür. „Wenn ihr pflanzt, gieße ich.“"
     ],
-    "mechanic": "Verfolgen Sie ihre Reise über die letzte Station hinaus.",
+    "mechanic": "Gib dem letzten Baum mit dem Teegeld ein Zuhause.",
     "tasks": [
-      "Finden Sie eine Verwendung für die Münzen, die die Route überdauert."
+      "Finde heraus, wohin İnci vom Hallenbad aus geht.",
+      "Frag nach den Löchern am Zaun.",
+      "Überlege, wer sich täglich um den Baum kümmern könnte."
     ],
-    "dialogue": "Wo soll der Baum wachsen?",
+    "dialogue": "Wo soll der Birnbaum wachsen?",
     "choices": [
       {
-        "action": "Pflanzen Sie es im Depot",
-        "ending": "Mit den Münzen kauft man einen Spaten. Die Frau erklärt, dass ihr Mann Ihre Route vor Ihnen gefahren ist. Fünf Jahre später essen die neuen Fahrer dort ihre ersten Birnen."
+        "action": "Auf dem Betriebshof",
+        "ending": "Das Geld reicht für einen Spaten. Während İnci die Erde mit dem Absatz festtritt, erzählt sie, dass ihr Mann vor dir die Linie gefahren ist. „Den Wecker stellte er auf fünf. Um vier war er wach und sah nach, ob er auch ging.“ Wer morgens den ersten Bus wäscht, legt den Schlauch zwei Minuten unter den Baum. Im fünften Herbst klopft ein neuer Fahrer an deine Tür. Die erste Birne hat er halbiert. Die Hälfte mit den Kernen hat er für sich behalten."
       },
       {
-        "action": "Bring es zum Pool",
-        "ending": "Der Wärter erklärt sich bereit, es zu gießen. Die Münzen gibst du auf einer Bank neben dem Baum aus. Am Montag kommt die Frau zu Fuß mit zwei Papiertüten und zeigt Ihnen die Abkürzung durch die Gärten."
+        "action": "An der Hintertür des Hallenbads",
+        "ending": "Der Bademeister übernimmt das Gießen. Vom Teegeld kaufst du beim Schreiner zwei Bretter für die fehlende Sitzfläche der alten Bank. Am Montag kommt İnci zu Fuß mit zwei Papiertüten. Eine ist für dich. Sie führt dich auf einem schmalen Weg um die verkauften Gärten herum. Am ersten Tor ruft sie „Was machen die Birnen?“ An fünfundzwanzig Türen müsst ihr noch klopfen."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Identifizieren Sie den Besitzer des Ersatzsitzes",
-      "action": "Aus welcher Aufzeichnung geht hervor, wer die Strecke gefahren ist, bevor Sie sie übernommen haben?",
+      "goal": "Wer hat die grüne Strecke eingezeichnet?",
+      "action": "Wo steht, wer vor dir die Frühfahrt übernommen hat?",
       "investigation": {
-        "clue": "Unter dem Fahrersitz klemmt seit Jahren ein zusammengefalteter Fahrplan. Die gedruckte Route endet am Pool, aber eine Linie mit grünem Stift führt durch die Gärten.",
+        "clue": "Unter dem Fahrersitz klemmt ein alter Fahrplan. Die gedruckte Linie endet am Hallenbad. Ein grüner Bleistiftstrich führt bis ans andere Ende der Gärten. Am Rand steht eine verblasste Personalnummer.",
         "options": [
-          "Der alte Dienstplan im Depot",
-          "Die heutige Ticketsumme"
+          "Im alten Dienstplan auf dem Betriebshof",
+          "In der Abrechnung vom letzten Fahrtag"
         ],
         "answer": 0
       },
-      "discovery": "Der Fahrer vor Ihnen hatte auf jedes Freitagsblatt eine kleine Birne neben die Endhaltestelle geschrieben. Die Frau erinnert sich, dass sie das erste Bild gezeichnet hat, während sie auf ihn wartete.",
+      "discovery": "Neben der Nummer findest du İncis Nachnamen. Auf jedem Freitagsblatt steht neben der Endhaltestelle eine kleine Birne. Die erste hat İnci gezeichnet. „Mein Mann lieh mir immer seinen Stift, damit ich mich beim Warten nicht langweilte.“",
       "consequences": [
-        "Sie kopieren die Birne auf den Stiel des Spatens. Jeder Fahranfänger erfährt, warum zwischen zwei leeren Parkplätzen ein Baum steht.",
-        "Das alte Blech kommt unter Glas über der Bank. Montags bringt die Frau einen Bleistift mit und trägt die Namen der Menschen ein, die die Strecke noch gehen."
+        "Du zeichnest ihre Birne auf den Spatenstiel. İnci nimmt dir den grünen Stift ab und malt eine zweite daneben. „Die ist für deine Schicht.“",
+        "Über der Bank hängt eine Kopie des Fahrplans hinter Glas. İnci verlängert die grüne Linie um euren Fußweg. Vor dem sechsundzwanzigsten Haus zeichnet sie den kleinen Kreis für die Endhaltestelle."
       ]
     }
   },
