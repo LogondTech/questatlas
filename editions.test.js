@@ -131,6 +131,8 @@ test("Individual covers and distinct story outcomes", async () => {
 
 test("Every category has a localized branching side quest and every story has a goal", () => {
   const branches = editions.tr.filter((s) => s.sideQuest);
+  assert.equal(branches.length, editions.tr.length);
+  const originals = JSON.stringify(branches);
   assert.deepEqual(
     new Set(branches.map((s) => s.category)),
     new Set(Object.keys(words.tr.categories)),
@@ -143,7 +145,7 @@ test("Every category has a localized branching side quest and every story has a 
     for (const s of editions[lang]) {
       assert.ok(s.tasks.length && s.tasks.every((task) => task.trim()));
       const side = s.sideQuest;
-      if (!side) continue;
+      assert.ok(side, lang + s.id);
       assert.equal(side.consequences.length, s.choices.length);
       assert.equal(new Set(side.consequences).size, s.choices.length);
       for (const text of [
@@ -153,8 +155,7 @@ test("Every category has a localized branching side quest and every story has a 
         ...side.consequences,
       ]) {
         assert.ok(text.trim() && !s.scenes.includes(text));
-        if (lang !== "tr")
-          assert.ok(!JSON.stringify(branches).includes(text), lang + s.id);
+        if (lang !== "tr") assert.ok(!originals.includes(text), lang + s.id);
       }
     }
   }
@@ -167,7 +168,7 @@ test("Timeline fragments preserve German dates and distinguish all three scenes"
     "Am 12. April begann die Reise.",
   );
   for (const lang of langs) {
-    for (const s of editions[lang].filter((s) => !s.sideQuest)) {
+    for (const s of editions[lang]) {
       assert.equal(new Set(s.scenes.map(fragment)).size, 3, lang + s.id);
       assert.notDeepEqual(sequence(s.id), [0, 1, 2]);
     }
@@ -196,5 +197,49 @@ test("Optional puzzle branches have complete, independent solutions in every edi
       assert.notEqual(story.puzzle.question, story.dialogue);
       assert.ok(side.challenge.solution && side.discovery);
     }
+  }
+});
+
+test("Evidence changes both endings in every edition and survives export", async () => {
+  const { markdown } = await import("./src/format.ts");
+  for (const lang of langs) {
+    const seen = new Set();
+    const lines = new Set();
+    const investigations = editions[lang].filter(
+      (s) => s.sideQuest.investigation,
+    );
+    assert.ok(investigations.length >= 127);
+    for (const story of investigations) {
+      const side = story.sideQuest;
+      const { clue, options, answer } = side.investigation;
+      const source = editions.tr.find((s) => s.id === story.id).sideQuest;
+      assert.equal(answer, source.investigation.answer);
+      assert.ok([0, 1].includes(answer));
+      assert.equal(options.length, 2);
+      assert.notEqual(options[0], options[1]);
+      const md = markdown(story, lang);
+      for (const text of [
+        clue,
+        side.goal,
+        side.action,
+        side.discovery,
+        ...options,
+        ...side.consequences,
+      ]) {
+        assert.ok(text.trim() && md.includes(text), lang + story.id);
+      }
+      assert.ok(md.includes(words[lang].solution + " · " + options[answer]));
+      for (const text of [
+        clue,
+        side.action,
+        side.discovery,
+        ...side.consequences,
+      ]) {
+        assert.ok(!lines.has(text), lang + story.id);
+        lines.add(text);
+      }
+      seen.add(answer);
+    }
+    assert.equal(seen.size, 2);
   }
 });

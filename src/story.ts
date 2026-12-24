@@ -15,6 +15,11 @@ export interface Story {
   source?: string;
   sideQuest?: {
     goal: string;
+    investigation?: {
+      clue: string;
+      options: string[];
+      answer: number;
+    };
     action: string;
     challenge?: { answer: number; solution: string };
     discovery: string;

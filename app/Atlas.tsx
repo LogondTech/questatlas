@@ -1,3 +1,4 @@
+import { Fragment } from "react";
 import Link from "next/link";
 import Puzzle from "./Puzzle";
 import {
@@ -422,6 +423,7 @@ export function Reader({ lang, id }: { lang: Lang; id: string }) {
                     [
                       s.summary,
                       ...s.scenes,
+                      s.sideQuest?.investigation?.clue ?? "",
                       s.dialogue,
                       ...s.choices.map((c) => c.ending),
                     ]
@@ -471,7 +473,14 @@ export function Reader({ lang, id }: { lang: Lang; id: string }) {
               </section>
               <section className="prose" itemProp="articleBody">
                 {s.scenes.map((scene, i) => (
-                  <p key={i}>{scene}</p>
+                  <Fragment key={i}>
+                    <p>{scene}</p>
+                    {i === 1 && s.sideQuest?.investigation && (
+                      <p className="story-clue">
+                        {s.sideQuest.investigation.clue}
+                      </p>
+                    )}
+                  </Fragment>
                 ))}
                 {!s.tasks.includes(s.dialogue) && (
                   <blockquote>{s.dialogue}</blockquote>

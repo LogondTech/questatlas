@@ -19,10 +19,12 @@ export default function EndingPreview({
   scenes,
 }: Props) {
   const t = words[lang];
+  const [mistake, setMistake] = useState<number | null>(null);
   const [picks, setPicks] = useState<number[]>([]);
   const [investigated, setInvestigated] = useState(false);
   const complete = sideQuest ? investigated : picks.length === scenes.length;
-  const failed = picks.some((value, index) => value !== index);
+  const failed =
+    mistake !== null || picks.some((value, index) => value !== index);
   const order = sequence(id);
   return (
     <>
@@ -34,6 +36,27 @@ export default function EndingPreview({
         {sideQuest ? (
           investigated ? (
             <p role="status">{sideQuest.discovery}</p>
+          ) : sideQuest.investigation ? (
+            <>
+              <p>{sideQuest.action}</p>
+              {sideQuest.investigation.options.map((option, index) => (
+                <button
+                  type="button"
+                  key={index}
+                  className="evidence"
+                  disabled={mistake === index}
+                  onClick={() => {
+                    if (sideQuest.investigation?.answer === index) {
+                      setMistake(null);
+                      setInvestigated(true);
+                    } else setMistake(index);
+                  }}
+                >
+                  <b>{(index + 1).toLocaleString(lang)}</b>
+                  {option}
+                </button>
+              ))}
+            </>
           ) : sideQuest.challenge ? (
             <Puzzle
               lang={lang}
@@ -67,10 +90,11 @@ export default function EndingPreview({
         <output aria-live="polite">
           {failed ? t.retry : complete ? t.done : ""}
         </output>
-        {(investigated || picks.length > 0) && (
+        {(investigated || failed || picks.length > 0) && (
           <button
             className="restart"
             onClick={() => {
+              setMistake(null);
               setPicks([]);
               setInvestigated(false);
             }}

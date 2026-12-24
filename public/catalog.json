@@ -74,7 +74,24 @@
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "category": "horror",
     "addedAt": "2026-12-23T21:55:51+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Çan ipinin öteki ucunu bul",
+      "action": "Islak düğüm her dönüşte pirinç kancayı sıyırıyor. Yerinden oynamayacak bir işareti nereye koyarsın?",
+      "investigation": {
+        "clue": "İp eski iskelenin katranını kokuyor. Limandaki ahşap kazıklar yıllar önce değiştirildi ama koluna hâlâ taze katran bulaşıyor.",
+        "options": [
+          "Hareket eden düğüme",
+          "Kancaya"
+        ],
+        "answer": 1
+      },
+      "discovery": "Kancaya çektiğin tebeşir çizgisine her seferinde başka bir düğüm değiyor. İp halka yapılmış. İskelede bir çift el daha aynı ipi çekiyor.",
+      "consequences": [
+        "Kırkıncı vuruşta nöbet defterine iki beyaz el izi çıkıyor. Biri seninkinden çok küçük.",
+        "Sol ayakkabının içinde tebeşirli bir başparmak izi var. Kancayı bir çocuğun erişebileceği yüksekliğe indiriyorsun."
+      ]
+    }
   },
   {
     "id": "bahce",
@@ -247,7 +264,24 @@
     "source": "https://en.wikipedia.org/wiki/Vostok_1",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Gagarin’in indiği yeri bul",
+      "action": "Gagarin yere nasıl ulaştı?",
+      "investigation": {
+        "clue": "Yolcuyla aracın yolları dönüşte ayrıldı. Kapsülün yere ulaştığını duymak, evde bekleyenlerin en çok merak ettiği soruyu henüz yanıtlamıyordu.",
+        "options": [
+          "Kendi paraşütüyle",
+          "Kapsülün içindeki koltukta"
+        ],
+        "answer": 0
+      },
+      "discovery": "Kapsülün paraşütü açıldığında Gagarin çoktan dışarıdaydı. Kurtarma ekibinin boş bir kapsül bulması uçuşun başarısız olduğu anlamına gelmiyordu.",
+      "consequences": [
+        "Aramaya kapsülün yanından başlayan bir ekip, pilot için ayrı bir iniş noktası hesaplamak zorundaydı.",
+        "Müze haritasına iki iğne koydun. Biri Vostok’un, öteki yolcusunun toprağa değdiği yeri gösteriyor."
+      ]
+    }
   },
   {
     "id": "vostok-6",
@@ -281,7 +315,24 @@
     "source": "https://en.wikipedia.org/wiki/Vostok_6",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Yörüngedeki buluşmayı incele",
+      "action": "İki pilot birbirine yaklaştığında ne yapabildi?",
+      "investigation": {
+        "clue": "Yörüngeleri bir dünya küresinde izlemeyi dene. Araçların arasında kilometreler olsa bile o ölçekte tek parmağın ikisini birden örter.",
+        "options": [
+          "Telsizle konuşabildiler",
+          "Araçlarını kenetleyebildiler"
+        ],
+        "answer": 0
+      },
+      "discovery": "Sesleri aradaki boşluğu bir saniyeden kısa sürede aştı. Pilotlarınsa aradaki mesafeyi istedikleri gibi kapatacak bir kumandası yoktu.",
+      "consequences": [
+        "Uçuş defterinde konuşmanın yanına en yakın geçiş saatini yazdın. Kayıtta araçların birbirine dokunduğunu gösteren bir şey yok.",
+        "Sergideki iki koltuğu ayrı pencerelere çevirdin. Aralarındaki tek bağlantı, ziyaretçilerin birbirini duyduğu kulaklıklar."
+      ]
+    }
   },
   {
     "id": "apollo-11",
@@ -315,7 +366,24 @@
     "source": "https://en.wikipedia.org/wiki/Apollo_11",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "İnişin son saniyelerini dinle",
+      "action": "Armstrong düz bir yer ararken yüksekliği kim okudu?",
+      "investigation": {
+        "clue": "Göstergelerle yerdeki gölgeler aynı sorunun farklı yanlarını aydınlatıyordu. Düz görünen alan fazla uzakta kalabilir, yakındaki bir gölge de bir kayayı saklayabilirdi.",
+        "options": [
+          "Buzz Aldrin",
+          "Michael Collins"
+        ],
+        "answer": 0
+      },
+      "discovery": "Armstrong pencereden dışarı bakarken Aldrin göstergeleri izledi. Collins ise başka bir araçta Ay’ın çevresinde dönüyordu.",
+      "consequences": [
+        "İki sesi birlikte dinlediğinde son manevranın sınırlarını duyabiliyorsun. Aldrin’in okuduğu her değer, Armstrong’un ne kadar daha ilerleyebileceğini belirliyordu.",
+        "İniş yerinin üzerindeki yörüngeye Collins’in adını ekledin. Yerdeki iki astronotun eve dönebilmesi için onunla yeniden buluşmaları gerekiyordu."
+      ]
+    }
   },
   {
     "id": "voyager-2",
@@ -349,7 +417,24 @@
     "source": "https://en.wikipedia.org/wiki/Voyager_2",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Net bir kare yakala",
+      "action": "Kameranın hedefi izlemesini sağlayacak komutlar ne zaman gönderilmeliydi?",
+      "investigation": {
+        "clue": "Hızlı bir trenin camından dışarıdaki bir yüzü izlediğini düşün. Neptün yakınındaki cılız ışıkta kameranın o yüzü çok daha uzun süre aynı noktada tutması gerekiyordu.",
+        "options": [
+          "Deklanşöre basıldığı anda",
+          "Çekimden saatler önce"
+        ],
+        "answer": 1
+      },
+      "discovery": "Bulanık fotoğraf Dünya’ya ulaştığında araç o kareyi çektiği yerden çoktan uzaklaşmış olacaktı.",
+      "consequences": [
+        "Fotoğraftaki keskin ayrıntılar, ekibin kameranın hareketini ne kadar isabetli öngördüğünü de gösteriyor.",
+        "Fotoğrafın altına sinyalin yolculuk süresini ekledin. Böylece deneme çekiminden sonra gönderilecek bir düzeltmenin neden geç kalacağı anlaşılıyor."
+      ]
+    }
   },
   {
     "id": "hubble-repair",
@@ -383,7 +468,24 @@
     "source": "https://en.wikipedia.org/wiki/STS-61",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Hubble’dan çıkarılan cihazı bul",
+      "action": "COSTAR’a yer açmak için ne söküldü?",
+      "investigation": {
+        "clue": "Teleskopta boş bir dolap yoktu. Bölmenin ölçüleri ekibi zor bir seçimle baş başa bırakıyordu. Hangi araştırma bekleyebilirdi?",
+        "options": [
+          "Bir ölçüm cihazı",
+          "Ana ayna"
+        ],
+        "answer": 0
+      },
+      "discovery": "Astronotlar yüksek hızlı fotometreyi çıkardı. Kusurlu ana ayna yerinde kaldı. Yeni düzenek, diğer cihazlara giden ışığın yolunu düzeltti.",
+      "consequences": [
+        "Açık bölmenin fotoğrafında artık onarımın bedelini de görüyorsun. Birkaç cihaz daha iyi çalışsın diye bir ölçümden vazgeçildi.",
+        "Yeni görüntülerin yanına ışığın izlediği yolu çizdin. Ziyaretçiler dev aynaya dokunmadan görüntünün nasıl düzeldiğini izleyebiliyor."
+      ]
+    }
   },
   {
     "id": "mars-pathfinder",
@@ -417,7 +519,24 @@
     "source": "https://en.wikipedia.org/wiki/Mars_Pathfinder",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Sojourner’a çıkış yolu aç",
+      "action": "İlk sürüşten önce rampayı ne kapatıyordu?",
+      "investigation": {
+        "clue": "Tekerlekler hâlâ tertemizdi. Mars toprağında nasıl iz bırakacaklarını öğrenmek için önce altı küçük tekerleği bir kumaş kıvrımından geçirmek gerekiyordu.",
+        "options": [
+          "Hava yastığının gevşek kumaşı",
+          "Kırık bir tekerlek"
+        ],
+        "answer": 0
+      },
+      "discovery": "İnişi yumuşatan kumaş şimdi tekerleğe dolanabilirdi. Ekip paneli oynatarak aracın motorunu çalıştırmadan yolu açtı.",
+      "consequences": [
+        "Krokinde ilk engeli platforma işaretledin. Mars’ta yolu kesen ilk şey Dünya’dan gelmişti.",
+        "İniş fotoğrafı bir sonraki aracın tasarımcılarına da bir soru bırakıyor. Koruyucu parçalar görevini bitirince nereye gidecek?"
+      ]
+    }
   },
   {
     "id": "cassini-finale",
@@ -451,7 +570,24 @@
     "source": "https://en.wikipedia.org/wiki/Cassini%E2%80%93Huygens",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Cassini’nin son dönüşünü izle",
+      "action": "Son rotanın çizilmesine hangi uydunun çekimi yardım etti?",
+      "investigation": {
+        "clue": "Yakıtın tükenmesi yörüngedeki aracı durdurmaz. Ekibin elinden bir sonraki yakın geçişin nerede son bulacağını seçme olanağını alır.",
+        "options": [
+          "Dünya’nın uydusu Ay’ın",
+          "Titan’ın"
+        ],
+        "answer": 1
+      },
+      "discovery": "Titan’ın yakınından geçen Cassini yön değiştirdi. Normalde kıt yakıtı tüketecek manevrayı bu kez kütle çekimi sağladı.",
+      "consequences": [
+        "Son yaklaşmayı atmosferin kıyısından çok önce, Titan’ın yanından başlattın. Sinyal kesildiğinde kritik dönüş çoktan geride kalmıştı.",
+        "Titan öyküde iki kez karşına çıkıyor. Hem korunacak dünyalardan biri hem de aracı ondan uzaklaştırmanın yolu."
+      ]
+    }
   },
   {
     "id": "philae-landing",
@@ -485,7 +621,24 @@
     "source": "https://en.wikipedia.org/wiki/Philae_(spacecraft)",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Philae’nin gölgede kaldığı süreyi hesapla",
+      "action": "Piller neden beklendiği kadar dolmadı?",
+      "investigation": {
+        "clue": "Kuyruklu yıldızda gün doğması, aracın güneşi göreceği anlamına gelmiyordu. Hemen yanındaki yamacın kenarı artık onun ufkuydu.",
+        "options": [
+          "Bütün cihazlar bozuldu",
+          "Paneller bir yamacın gölgesinde kaldı"
+        ],
+        "answer": 1
+      },
+      "discovery": "İlk temas noktasıyla aracın sonunda durduğu yer birbirinden uzaktı. Kusursuz çalışan bir panel bile günün çoğunu gölgede geçirebilirdi.",
+      "consequences": [
+        "Ölçüm sırasının önemi ortaya çıkıyor. Kısa bir deneyin verisi hava kararmadan Dünya’ya ulaşabilirken uzun bir deney yarım kalabilirdi.",
+        "İniş haritana gölgenin gün içindeki hareketini de ekledin. Cihazların neden bu kadar az çalıştığını yalnızca mesafeyle açıklayamazdın."
+      ]
+    }
   },
   {
     "id": "dart-impact",
@@ -519,7 +672,24 @@
     "source": "https://en.wikipedia.org/wiki/Double_Asteroid_Redirection_Test",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Işıktaki değişimle yörüngeyi ölç",
+      "action": "Çarpışmanın yörüngeyi değiştirip değiştirmediğini nasıl sınarsın?",
+      "investigation": {
+        "clue": "Teleskoptaki tek ışık noktasının ardında birbirinin çevresinde dönen iki cisim saklanabilir. Görüşü toz kapladıktan sonra bile gözlem sürmeli.",
+        "options": [
+          "Tek bir fotoğrafın parlaklığına bakarak",
+          "Parlaklığın iki düşüşü arasındaki süreyi ölçerek"
+        ],
+        "answer": 1
+      },
+      "discovery": "Cisimlerden biri ötekinin önünden geçtikçe toplam ışık değişiyordu. Uzakta bile bu değişimi izleyerek dolanma süresini ölçmek mümkündü.",
+      "consequences": [
+        "Kameranın son karesi uçuşun bittiği anı kaydediyor. Defterindeki bir sonraki ölçümü Dünya’daki bir teleskop yaptı.",
+        "Başka bir gözlemci süreyi ertesi gece yeniden ölçebilir. Çarpışmada yükselen toz bulutu tek başına böyle bir karşılaştırmaya izin vermez."
+      ]
+    }
   },
   {
     "id": "titanic-rescue",
@@ -553,7 +723,24 @@
     "source": "https://en.wikipedia.org/wiki/Sinking_of_the_Titanic",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Filikadan sonraki yolculuğu izle",
+      "action": "Sabah kazazedeleri hangi gemi aldı?",
+      "investigation": {
+        "clue": "Sudan bir yolcu gemisinin küpeştesine kadar olan yüksekliği düşün. Parmaklarını hissedemeyen biri için o son birkaç metre, beklediği saatler kadar çetin olabilirdi.",
+        "options": [
+          "Titanic",
+          "Carpathia"
+        ],
+        "answer": 1
+      },
+      "discovery": "Filikaya binmek kurtuluşun ilk adımıydı. Soğuktan bitkin düşen insanlar alçak bir tekneden büyük bir geminin güvertesine çıkmak zorundaydı.",
+      "consequences": [
+        "İki güverte arasındaki yükseklik şimdi kayıtta. Elleri merdiveni kavrayamayacak kadar üşümüş biri için bir askı hayat kurtarabilirdi.",
+        "Kurtulanların yolculuğunu Carpathia’nın rotasında izledin. İlk yolcu listesi tek başına kimin karaya ulaştığını söylemiyor."
+      ]
+    }
   },
   {
     "id": "endurance-expedition",
@@ -587,7 +774,24 @@
     "source": "https://en.wikipedia.org/wiki/Imperial_Trans-Antarctic_Expedition",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "İkinci geçişi haritaya ekle",
+      "action": "Güney Georgia’ya vardıktan sonra ekiple balina avlama istasyonları arasında ne vardı?",
+      "investigation": {
+        "clue": "Okyanus haritasında yolculuk kıyıda bitiyor gibi görünür. Ada haritasında aynı nokta bir dağ geçişinin başlangıcıdır.",
+        "options": [
+          "İşleyen bir demiryolu hattı",
+          "Dağlar ve buzullar"
+        ],
+        "answer": 1
+      },
+      "discovery": "Tekne adanın yardım alabilecekleri kıyısına çıkamamıştı. Üç kişi adayı yürüyerek aşarken arkadaşları geride kaldı.",
+      "consequences": [
+        "İstasyona ilk ekip vardığında kıyıdakilerin bekleyişi sürüyordu. Onları almak için bir teknenin burnu dolanması gerekiyordu.",
+        "Fil Adası’na uzanan kurtarma rotasını istasyondan başlattın. Gemi bulmak yeni bir seferin ilk adımıydı."
+      ]
+    }
   },
   {
     "id": "andes-flight-571",
@@ -621,7 +825,24 @@
     "source": "https://en.wikipedia.org/wiki/Uruguayan_Air_Force_Flight_571",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Uyku tulumunun katlarını incele",
+      "action": "Dağda geceyi geçirmek için uçaktan hangi malzemeyi aldılar?",
+      "investigation": {
+        "clue": "Enkazın gölgesi karın üzerine uzanıyordu. O gölgeden çıkmak, gün battıktan sonra rüzgârdan korunabildikleri tek yeri arkada bırakmak demekti.",
+        "options": [
+          "Yalıtım malzemesini",
+          "Çıplak bir metal levhayı"
+        ],
+        "answer": 0
+      },
+      "discovery": "Gövdenin sağladığı korumanın bir kısmını yanlarında götürebildiler. Geceyi atlatamayacaklarsa gündüz ne kadar yol aldıklarının pek önemi yoktu.",
+      "consequences": [
+        "Dikişlere bakınca hazırlığın neden uzun sürdüğü anlaşılıyor. Enkazdan uzakta geçen her gece o dikişleri sınayacaktı.",
+        "Geride kalanların emeği de dağları aştı. Yola çıkanların sırtındaki malzemeyi onlar hazırlamıştı."
+      ]
+    }
   },
   {
     "id": "chile-mine-rescue",
@@ -655,7 +876,24 @@
     "source": "https://en.wikipedia.org/wiki/2010_Copiapo_mining_accident",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Sondaj deliğinin genişliğini kontrol et",
+      "action": "Yüzeye açılan ilk dar kanaldan ne geçebildi?",
+      "investigation": {
+        "clue": "Yukarıdakiler önce tek bir sayıya, matkabın indiği derinliğe bakıyordu. Madencilere ulaşılınca deliğin çapı da en az derinliği kadar önemli oldu.",
+        "options": [
+          "İçinde bir madenci bulunan kapsül",
+          "Madencilerin yazdığı bir not"
+        ],
+        "answer": 1
+      },
+      "discovery": "Matkap madencilere kadar ulaşmıştı ama açtığı delikten bir insan geçemezdi. Haberleşme sağlandıktan sonra kurtarma için ayrı bir yol açılması gerekiyordu.",
+      "consequences": [
+        "Not ailelere madencilerin yaşadığını söyledi. İlk kişinin ne zaman yukarı çıkacağını söyleyemedi.",
+        "Zaman çizelgesinde iki ayrı dönüm noktası var. Geniş geçit açılırken dar kanaldan gönderilen malzeme içeridekileri hayatta tuttu."
+      ]
+    }
   },
   {
     "id": "hudson-landing",
@@ -732,7 +970,24 @@
     "source": "https://en.wikipedia.org/wiki/Tham_Luang_cave_rescue",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Yürüyerek çıkışı kesen engeli bul",
+      "action": "Çocuklar neden kurtarıcıların peşinden yürüyüp çıkamadı?",
+      "investigation": {
+        "clue": "Fenerin ışığı kuru bir kaya çıkıntısına vuruyor. Biraz ileride tavan suya doğru alçalıyor. Sonunda nefes alacak boşluk kalmıyor.",
+        "options": [
+          "Geçitler su altındaydı",
+          "Giriş kapısı kilitliydi"
+        ],
+        "answer": 0
+      },
+      "discovery": "Bazı bölümlerde ayakta duran biri bile başını suyun üstüne çıkaramıyordu. Çıkışın yönünü bilmek yetmiyordu.",
+      "consequences": [
+        "Grubun bulunduğu an, yeraltındaki bekleyişin yeni bir evresini başlattı. Dalgıçlar haberi götürebiliyor, çocuklar orada kalıyordu.",
+        "Haritanda mesafeyle birlikte su seviyesi de var. Tek bir kaya yerinden oynamadan geçidin koşulları değişebilirdi."
+      ]
+    }
   },
   {
     "id": "great-fire-of-london",
@@ -766,7 +1021,24 @@
     "source": "https://en.wikipedia.org/wiki/Great_Fire_of_London",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Sokaktaki boşluğun nedenini bul",
+      "action": "Yangının önündeki sağlam bir ev niçin yıkılır?",
+      "investigation": {
+        "clue": "Yan sokaktaki bir evin kapısından baktığını düşün. Ellerinde aletlerle gelen işçileri dumandan çok önce görebilirdin.",
+        "options": [
+          "Yangının yanına daha fazla yakıt yığmak için",
+          "Alevlerin ilerleyişini kesmek için"
+        ],
+        "answer": 1
+      },
+      "discovery": "Bitişik ahşap evler alevlere kesintisiz bir yol sunuyordu. Boşluğun hem yeterince geniş olması hem de yangından önce açılması gerekiyordu.",
+      "consequences": [
+        "Sağlam evini boşaltan ailenin zararı kesindi. Alevler o sokağa hiç varmasa da evleri yıkılmış olacaktı.",
+        "Haritada yangın bölgesini boyarken işçilerin yıktığı evleri ayrı işaretledin. Her boş arsayı alevler açmamıştı."
+      ]
+    }
   },
   {
     "id": "lisbon-earthquake",
@@ -800,7 +1072,24 @@
     "source": "https://en.wikipedia.org/wiki/1755_Lisbon_earthquake",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Kıyıdaki tehlikeleri sırala",
+      "action": "Sarsıntıdan sonra nehir kıyısına sığınanları hangi tehlike bekliyordu?",
+      "investigation": {
+        "clue": "Yıkılan binaların listesinde insanların nereye koştuğu yazmaz. Kayıpları anlamak için ilk sarsıntıyla denizin yükselişi arasında izledikleri yolu da bulmak gerekir.",
+        "options": [
+          "Art arda gelen dalgalar",
+          "İkinci kez gün doğması"
+        ],
+        "answer": 0
+      },
+      "discovery": "Açık kıyı, yıkılan duvarlardan uzaktı. Dalgalar yaklaşınca güvenli görünen o yer de tehlikeye açıldı.",
+      "consequences": [
+        "Bir tanık binadan kurtulup kıyıda arkadaşını yitirmiş olabilirdi. Olayların sırası iki anlatıyı birbirine bağlıyor.",
+        "Kıyıdan ve iç kesimlerden gelen raporları karşılaştırarak sarsıntıyla dalgaların ulaştığı yerleri ayrı işaretledin."
+      ]
+    }
   },
   {
     "id": "boston-molasses-flood",
@@ -834,7 +1123,24 @@
     "source": "https://en.wikipedia.org/wiki/Great_Molasses_Flood",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "İlk uyarının tarihini belirle",
+      "action": "Tank parçalanmadan önce ne görülmüştü?",
+      "investigation": {
+        "clue": "Bükülmüş bir çelik kirişin yanında tanktan süzülen ince koyu iz önemsiz görünebilir. Görüntüleri tarihlerine göre sırala. Küçük izin önemi değişecek.",
+        "options": [
+          "Tanktan küçük sızıntılar",
+          "Yükseltilmiş demiryolunun yıkılması"
+        ],
+        "answer": 0
+      },
+      "discovery": "Mahallelinin her gün gördüğü sızıntılar, facianın ardından tankın önceki durumunu gösteren kanıtlara dönüştü.",
+      "consequences": [
+        "Damlaları gören komşunun ifadesi, dalgayı hiç görmemiş olsa da dosyada yerini aldı.",
+        "Soruşturma artık işletmecilerin kazadan önce ne bildiğine bakabilir. Sonradan çekilen bir fotoğraf buna tek başına yanıt veremez."
+      ]
+    }
   },
   {
     "id": "halifax-explosion",
@@ -868,7 +1174,24 @@
     "source": "https://en.wikipedia.org/wiki/Halifax_Explosion",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Uyarının raylar boyunca izlediği yolu bul",
+      "action": "Limandan uzaktaki bir trene haber nasıl ulaşabildi?",
+      "investigation": {
+        "clue": "Limana raylardan baktığını düşün. Binalar yanan gemiyi gözden saklarken ince bir tel istasyonu komşu kasabaya bağlı tutuyordu.",
+        "options": [
+          "İstasyonları bağlayan telgraf hattıyla",
+          "Trenden limandaki her gemi görülebildiği için"
+        ],
+        "answer": 0
+      },
+      "discovery": "Yolcular daha çarpışmanın izlerini görmeden haber istasyondan istasyona geçebiliyordu. Tel limanın görünmediği yerlere uzanıyordu.",
+      "consequences": [
+        "Demiryolu görevlisinin karar vermek için ancak birkaç sözcük yazacak kadar zamanı vardı. Bulunduğu istasyon da tehlikedeydi.",
+        "Zarar gören bölgenin dışındaki istasyonlar yerel bağlantılar koptuktan sonra bile haberi iletip yardımı örgütleyebildi."
+      ]
+    }
   },
   {
     "id": "rosetta-stone",
@@ -945,7 +1268,24 @@
     "source": "https://en.wikipedia.org/wiki/Discovery_of_the_tomb_of_Tutankhamun",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Sandığın yerini belirle",
+      "action": "Bir sandığın taşınmadan önce hangi nesnelerin yanında durduğunu nereden öğrenirsin?",
+      "investigation": {
+        "clue": "Sandığı kaldırmadan önce ağırlığının neleri sakladığını düşün. Tozun içinde kalan iz, aşınmış tahtanın kenarından daha belirgin olabilir.",
+        "options": [
+          "Kâşifin portresinden",
+          "Mezarda çekilen ilk fotoğraftan"
+        ],
+        "answer": 1
+      },
+      "discovery": "Bugün ayrı vitrinlerde duran nesneler o karede hâlâ yan yana. Yerdeki bir boşluk bile düzenin parçası.",
+      "consequences": [
+        "Sandığı kâğıt üzerinde eski yerine koydun. Bunun için tek bir kırılgan eşyayı bile yerinden oynatmadın.",
+        "İki müzenin ziyaretçileri ilk fotoğrafa bakarak parçaların bir zamanlar nasıl bir arada durduğunu görebilir."
+      ]
+    }
   },
   {
     "id": "lascaux-cave",
@@ -979,7 +1319,24 @@
     "source": "https://en.wikipedia.org/wiki/Lascaux",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Duvara çizilen sürüyü koru",
+      "action": "Ziyaretçiler resimleri asıl mağaranın havasını değiştirmeden nasıl görebildi?",
+      "investigation": {
+        "clue": "Duvara yaklaştığında kayanın kıvrımı bir hayvanın omzuna dönüşüyor. Boyanın rengini tutturmak bu etkiyi yeniden yaratmaya yetmez.",
+        "options": [
+          "Asıl girişi genişleterek",
+          "Yakında yapılan kopyayı gezerek"
+        ],
+        "answer": 1
+      },
+      "discovery": "Araştırmacılar mağaradaki değişimleri izlerken ziyaretçiler de resimli galerilerin kopyasında sürünün izini sürebildi.",
+      "consequences": [
+        "Duvarın kıvrımını da çizimine aldın. Düz bir fotoğrafta koşan hayvanın omzu başka türlü görünüyor.",
+        "Asıl mağarada acil bir müdahale gerekse bile sergi açık kalabiliyor."
+      ]
+    }
   },
   {
     "id": "sutton-hoo",
@@ -1013,7 +1370,24 @@
     "source": "https://en.wikipedia.org/wiki/Sutton_Hoo",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Çürüyüp giden geminin gövdesini çiz",
+      "action": "Tahtalar çürüdükten sonra bir kalasın yerini ne gösterebilir?",
+      "investigation": {
+        "clue": "Ortada güverte kalmasa da kumun içinde bir geminin izi durabilir. Tahtayı bulmak için koyu renkli kumu kazımak tam da o izi silebilirdi.",
+        "options": [
+          "Miğferin üzerindeki süsler",
+          "Sıra hâlinde demir perçinler"
+        ],
+        "answer": 1
+      },
+      "discovery": "Tahtaların yerinde bağlantı parçaları kalmıştı. Aralarındaki mesafe geminin kumdaki biçimini ortaya çıkardı.",
+      "consequences": [
+        "Kazı çizimine her perçinin yerini tek tek işledin. Küçük noktalar birleşince teknenin kavisi belirdi.",
+        "Geminin biçimini oldukça iyi biliyoruz. İçine kimin gömüldüğü ise hâlâ tartışmalı."
+      ]
+    }
   },
   {
     "id": "pompeii-casts",
@@ -1047,7 +1421,24 @@
     "source": "https://en.wikipedia.org/wiki/Pompeii",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Alçı kalıbın içini incele",
+      "action": "Alçıyı kesmeden içini görmeyi hangi yöntem sağlar?",
+      "investigation": {
+        "clue": "Külün içindeki boşluğun iki ayrı öyküsü var. İlki patlama anında, ikincisi yüzyıllar sonra bir kazı görevlisi boşluğa alçı döktüğünde başlıyor.",
+        "options": [
+          "Tıbbi görüntüleme",
+          "Yalnızca dış yüzeyi ölçmek"
+        ],
+        "answer": 0
+      },
+      "discovery": "Dış yüzey sertleşmiş külün içinde kalan boşluğu gösteriyor. Tarama ise kalıntıları, boşluğa sonradan dökülen alçıdan ayırıyor.",
+      "consequences": [
+        "Bir gömlek kolunun biçimiyle bir kemiğin yeri farklı yöntemlerle kayda geçmiş oldu.",
+        "Sergide neyi bilemeyeceğimizi de gösterdin. Yan yana bulunan iki kişinin duruşu aralarındaki ilişkiyi kanıtlamaz."
+      ]
+    }
   },
   {
     "id": "antikythera-mechanism",
@@ -1081,7 +1472,24 @@
     "source": "https://en.wikipedia.org/wiki/Antikythera_mechanism",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Dişli düzenini sına",
+      "action": "Yeni yapılan bir çarkı eski parçalara zarar vermeden nerede döndürebilirsin?",
+      "investigation": {
+        "clue": "Kâğıt üzerinde iki çark birbirine pekâlâ uyabilir. Kolu çevirdikçe küçük bir hatanın nasıl biriktiği ortaya çıkar.",
+        "options": [
+          "Aşınmış asıl düzeneğin içinde",
+          "Çalışan bir modelde"
+        ],
+        "answer": 1
+      },
+      "discovery": "Tek bir diş fazlası bile ibrenin başlangıca dönme süresini değiştirir. Modeli defalarca çevirdiğinde fark iyice belirginleşiyor.",
+      "consequences": [
+        "Kasaya sığan çarkların bir de ibreleri doğru anda doğru yere götürmesi gerekiyor.",
+        "İki model tutulma tarihlerinde uyuşup eksik parçaların düzeninde ayrılabilir. Serginde ikisine de yer verdin."
+      ]
+    }
   },
   {
     "id": "terracotta-army",
@@ -1115,7 +1523,24 @@
     "source": "https://en.wikipedia.org/wiki/Terracotta_Army",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Heykelin ilk renklerini bul",
+      "action": "Topraktan çıkan yüzey kurumadan neyi kaydetmelisin?",
+      "investigation": {
+        "clue": "Gri heykel sıralarına bakarak atölyenin renklerini hayal etmek zor. Bir yen kıvrımında toprağın henüz örttüğü yüzeye dikkat et.",
+        "options": [
+          "Hassas boya izlerinin yerini",
+          "Yeni bir kopyanın fiyatını"
+        ],
+        "answer": 0
+      },
+      "discovery": "Parlak boya havayla temas edince büzüşüp dökülebilir. Kazı sırasında çekilen bir fotoğrafta kalan ayrıntı daha sonra kaybolabilir.",
+      "consequences": [
+        "Vitrindeki yüzle kazı defterindeki yüz farklı görünse de aynı heykele ait olabilir.",
+        "Henüz açılmamış alanlarda boyalar daha iyi koruma yöntemleri geliştirecek ekipleri bekleyebilir."
+      ]
+    }
   },
   {
     "id": "ice-man",
@@ -1149,7 +1574,24 @@
     "source": "https://en.wikipedia.org/wiki/%C3%96tzi",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Ölüm nedenini yeniden değerlendir",
+      "action": "Hangi bulgu araştırmacıların bir saldırı ihtimalini düşünmesine yol açtı?",
+      "investigation": {
+        "clue": "Yolcunun yanındaki eşyalar nereye gitmek istediğine dair ipucu verebilir. Derisinin altında saklı küçük nesneyse yolda başına gelenleri anlatıyordu.",
+        "options": [
+          "Giysideki buz parçası",
+          "Omuzdaki ok ucu"
+        ],
+        "answer": 1
+      },
+      "discovery": "Görüntülemede vücudun içinde bir ok ucu görüldü. Son yolculukla ilgili sorular değişti ama oku kimin attığı bilinmiyor.",
+      "consequences": [
+        "Soğuk ve yüksekliğin yanına omuzdaki yarayı da ayrı bir bulgu olarak kaydettin.",
+        "Müze, şiddetin izlerini sergileyebilir. Saldırganın kimliği ya da amacı hakkında aynı kesinlikle konuşamaz."
+      ]
+    }
   },
   {
     "id": "richard-iii",
@@ -1183,7 +1625,24 @@
     "source": "https://en.wikipedia.org/wiki/Exhumation_and_reburial_of_Richard_III_of_England",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Soy ağacındaki bağlantıyı bul",
+      "action": "Mitokondriyal DNA karşılaştırması için kimlere ulaşmak gerekir?",
+      "investigation": {
+        "clue": "Yüzyıllar boyunca değişen soyadları arasında bir aileyi izliyorsun. En değerli bağlantı alfabetik bir dizinde hiç göze çarpmayabilir.",
+        "options": [
+          "Anne tarafından kesintisiz bağ kurulan akrabalara",
+          "Aynı soyadını taşıyan herkese"
+        ],
+        "answer": 0
+      },
+      "discovery": "Ailede soyadının aktarılmasıyla bu biyolojik bağın izlediği yol farklı olabilir. Karşılaştırma için kuşaklar arasındaki akrabalık belgelendi.",
+      "consequences": [
+        "Kazı planı tek başına kimliği kanıtlayamazdı. Soy kayıtları laboratuvara kiminle karşılaştırma yapacağını gösterdi.",
+        "Soy bağı, iskelet bulguları ve mezarın yeri birbirini tamamlıyor. Her birinin tek başına açıklayabileceği şeyler sınırlı."
+      ]
+    }
   },
   {
     "id": "mary-rose",
@@ -1217,7 +1676,24 @@
     "source": "https://en.wikipedia.org/wiki/Mary_Rose",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Geminin kalaslarını koru",
+      "action": "Sudan çıkarılan ahşap neden önce ıslak tutuldu?",
+      "investigation": {
+        "clue": "Suyun altında sağlam görünen bir kerestenin dokusu suyla dolu olabilir. Kıyıda kuru geçen tek bir öğleden sonra bile kalıcı iz bırakabilir.",
+        "options": [
+          "Kullanım izlerinin tümü yıkansın diye",
+          "Su, zayıflamış dokunun biçimini koruyordu"
+        ],
+        "answer": 1
+      },
+      "discovery": "Su uzaklaşırken zarar görmüş doku çökebilir. Gemiyi kuru bir salonda sergilemek için yıllar öncesinden önlem almak gerekiyordu.",
+      "consequences": [
+        "Vincin işi bittiğinde kalaslar için tehlike geçmemişti. Yıllar sonra bile biçimleri bozulabilirdi.",
+        "Serginin zaman çizelgesine püskürtme altında geçen yılları da ekledin. Gemiyi yüzeye çıkarmak işin ancak bir aşamasıydı."
+      ]
+    }
   },
   {
     "id": "berlin-wall",
@@ -1251,7 +1727,24 @@
     "source": "https://en.wikipedia.org/wiki/Fall_of_the_Berlin_Wall",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Duyurunun saatini kontrol et",
+      "action": "Görevlilere açık bir emir ulaşmadan kalabalık neden sınıra geldi?",
+      "investigation": {
+        "clue": "Mutfaktaki televizyonla nöbet kulübesindeki telefon aynı akşamı iki farklı biçimde anlatıyordu. O ana kadar yalnız biri bir cevap vermişti.",
+        "options": [
+          "Her nöbetçiye geçiş çizelgesi dağıtıldı",
+          "Seyahatin hemen başlayabileceği duyuruldu"
+        ],
+        "answer": 1
+      },
+      "discovery": "Televizyon izleyenler birkaç dakika içinde yola çıkabildi. Sınırdakilerse başka kanallardan gelecek talimatı bekliyordu.",
+      "consequences": [
+        "Bariyerin önündeki kalabalıkla kulübedeki nöbetçiler aynı anda farklı bilgilere sahipti.",
+        "Bir sınır kapısının açılmasıyla iki devletin birleşmesini ayrı tarihlere kaydettin. Arada aylar süren kararlar var."
+      ]
+    }
   },
   {
     "id": "salt-march",
@@ -1285,7 +1778,24 @@
     "source": "https://en.wikipedia.org/wiki/Salt_March",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Dandi’ye gitmeden yürüyüşe katıl",
+      "action": "Yolun tamamını yürüyemeyenler hangi eylemi tekrarlayabildi?",
+      "investigation": {
+        "clue": "Bir yasanın yükünü bazen en iyi mutfakta görürsün. Yemeğine tuz atan her aile yürüyüşçülerin neden söz ettiğini biliyordu.",
+        "options": [
+          "Başlangıçtaki yürüyüş listesine imza atmak",
+          "Yasağa rağmen tuz toplamak"
+        ],
+        "answer": 1
+      },
+      "discovery": "Birçok yerde tuz elde etmek mümkündü. Her evin ihtiyaç duyduğu tuz, uzaktaki topluluklara da aynı yasaya karşı çıkma olanağı verdi.",
+      "consequences": [
+        "Kıyıda toplanan bir avuç tuz, izleyenlere kendi başlarına ne yapabileceklerini gösterdi.",
+        "Eylem haritanda yürüyüş güzergâhının çok ötesine taşındı. Vergi sürdüğü için protestoyu tekrarlamanın da anlamı vardı."
+      ]
+    }
   },
   {
     "id": "montgomery-boycott",
@@ -1319,7 +1829,24 @@
     "source": "https://en.wikipedia.org/wiki/Montgomery_bus_boycott",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Sabah vardiyasına yetiş",
+      "action": "Evinden uzakta çalışan biri otobüse binmeden işine nasıl gidebildi?",
+      "investigation": {
+        "clue": "Kapıdan fabrikaya, oradan tekrar eve giden yolu çiz. Ertesi sabah ortada bir toplantı olmasa bile aynı yolun yeniden aşılması gerekiyor.",
+        "options": [
+          "Saatleri belli bir paylaşımlı araçla",
+          "İş çıkışında tek bir mitinge katılarak"
+        ],
+        "answer": 0
+      },
+      "discovery": "Vardiyadan önce gelen bir sürücü birkaç ailenin boykotu sürdürebilmesini sağlıyordu. Değişen çalışma saatleri yüzünden her gün yeni bir plan gerekiyordu.",
+      "consequences": [
+        "Otobüsteki tek bir boş koltuğun ardında birkaç telefon konuşması ve erkenden kalkmış bir komşu olabilirdi.",
+        "Dava sürerken ulaşım ağı aylar boyu insanları işlerine götürdü. Kararın çıkmasını beklemek de emek istiyordu."
+      ]
+    }
   },
   {
     "id": "new-zealand-vote",
@@ -1353,7 +1880,24 @@
     "source": "https://en.wikipedia.org/wiki/Women's_suffrage_in_New_Zealand",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Seçmen kütüğünde adını ara",
+      "action": "Oy hakkını yeni kazanan birinin sandığa gitmeden önce ne yapması gerekiyordu?",
+      "investigation": {
+        "clue": "Binlerce imza arasında adını bulup sonra çok daha kısa bir yerel listede yeniden aradığını düşün. Oy kullanıp kullanamayacağını yalnız ikinci liste belirliyor.",
+        "options": [
+          "Seçmen kütüğüne yazılmak",
+          "Parlamentoda bir sandalye kazanmak"
+        ],
+        "answer": 0
+      },
+      "discovery": "Dilekçeyi imzalamak seçmen kütüğüne kendiliğinden kaydolmak anlamına gelmiyordu. İki liste farklı işlere yarıyordu.",
+      "consequences": [
+        "Sandıkta aranan ad, parlamentoya götürülen uzun dilekçede değil yerel seçmen kütüğündeydi.",
+        "Oy kullanma ve aday olma hakkı farklı yıllarda tanındı. Aradaki süre yeni bir mücadeleyi anlatıyor."
+      ]
+    }
   },
   {
     "id": "haitian-revolution",
@@ -1387,7 +1931,24 @@
     "source": "https://en.wikipedia.org/wiki/Haitian_Revolution",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "İki kararın kapsamını karşılaştır",
+      "action": "Ülkeyi kimin yöneteceğini doğrudan hangi karar belirledi?",
+      "investigation": {
+        "clue": "Okyanusun ötesindeki yönetim yasayı yeniden değiştirirse buna kim engel olabilirdi? İki kararı bu soruyla oku.",
+        "options": [
+          "Fransa’nın daha önce köleliği kaldıran kararnamesi",
+          "Bağımsızlık ilanı"
+        ],
+        "answer": 1
+      },
+      "discovery": "Kişisel özgürlüğe ilişkin karar ülkeyi kimin yöneteceğini çözmemişti. Fransa’nın değişen politikası bu ayrımı hayati kıldı.",
+      "consequences": [
+        "Hukuken özgür olan biri, denizaşırı bir ordunun getireceklerinden hâlâ korkabilirdi.",
+        "Gonaïves’teki ilanı ayrı bir tarihe yazdın. Böylece egemenlik mücadelesi önceki kararnamenin gölgesinde kalmadı."
+      ]
+    }
   },
   {
     "id": "first-assembly",
@@ -1421,7 +1982,24 @@
     "source": "https://en.wikipedia.org/wiki/Grand_National_Assembly_of_Turkey",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Meclis sıralarını yeniden kur",
+      "action": "Ankara’da yeni seçilen vekillere kimler katıldı?",
+      "investigation": {
+        "clue": "Bir isim listesi salona ulaşmak için çıkılan yolculuğu anlatmaya yetmez. Her temsilcinin yetkisini nerede aldığını eklediğinde sıralar başka türlü görünür.",
+        "options": [
+          "İstanbul’daki son Meclis-i Mebusan’ın üyeleri",
+          "Yalnızca Ankara Belediye Meclisi üyeleri"
+        ],
+        "answer": 0
+      },
+      "discovery": "Bazı vekiller temsil yetkisini Ankara’daki toplantıdan önce almıştı. Aynı salona farklı siyasi yollardan gelmişlerdi.",
+      "consequences": [
+        "İstanbul’dan gelen bir vekil, çalışmaları kesintiye uğramış bir meclisin deneyimini de beraberinde getirdi.",
+        "İlk oturumda hem yeni bir başlangıç hem de temsil yetkisini kesintiye rağmen sürdürme çabası görülüyor."
+      ]
+    }
   },
   {
     "id": "south-africa-election",
@@ -1455,7 +2033,24 @@
     "source": "https://en.wikipedia.org/wiki/1994_South_African_general_election",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Pusuladaki son eklemeyi incele",
+      "action": "Seçime geç katılan parti basılmış pusulalara nasıl eklendi?",
+      "investigation": {
+        "clue": "Bir pusulaya bakınca aday listesinin çoktan kesinleştiğini düşünürsün. Burada küçük bir kâğıt şerit listenin hâlâ değiştiği anı saklıyor.",
+        "options": [
+          "Yapışkan bir etiketle",
+          "İkinci bir genel seçimle"
+        ],
+        "answer": 0
+      },
+      "discovery": "Inkatha Özgürlük Partisi oylamaya çok az kala katıldı. Etiket sayesinde önceden basılmış pusulalar kullanılabildi.",
+      "consequences": [
+        "Tek bir pusuladaki o ince şerit, anlaşmayla oy verme günü arasında ne kadar az zaman kaldığını gösteriyor.",
+        "Siyasi kararın milyonlarca kâğıda işlenmesi gerekiyordu. Matbaa çalışanlarıyla sandık görevlileri de bu tarihin parçası oldu."
+      ]
+    }
   },
   {
     "id": "panama-canal",
@@ -1489,7 +2084,24 @@
     "source": "https://en.wikipedia.org/wiki/Panama_Canal",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Gemiyi yukarı taşıyan suyu izle",
+      "action": "Gemiler kanalın yüksek kesimine nasıl çıktı?",
+      "investigation": {
+        "clue": "Kapılar kapalıyken havuzun kenarında yürü. Başta ayaklarının altında kalan güverte bir süre sonra göz hizana gelebilir.",
+        "options": [
+          "Kanalın tamamı deniz düzeyine kadar kazıldı",
+          "Havuzlarda aşama aşama yükseltildiler"
+        ],
+        "answer": 1
+      },
+      "discovery": "Havuzlara dolan su gemileri göle doğru kaldırıyordu. Böylece iki deniz arasında baştan sona aynı derinlikte bir yarık açmak gerekmedi.",
+      "consequences": [
+        "Kapalı kapının yanında bekleyen kaptan aslında yükseliyordu. Duvardaki bir çizgi hareketi görünür kılıyor.",
+        "Göl hem su kaynağı hem geçiş güzergâhıydı. Onu mühendislik planına da işledin."
+      ]
+    }
   },
   {
     "id": "transcontinental-railroad",
@@ -1523,7 +2135,24 @@
     "source": "https://en.wikipedia.org/wiki/First_transcontinental_railroad",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Tören fotoğrafının dışına bak",
+      "action": "Batı hattının Sierra Nevada’yı aşmasında kimlerin emeği vardı?",
+      "investigation": {
+        "clue": "Parlatılmış bir çivi vitrine sığar. Tek bir tünelden çıkan kaya o salonu defalarca doldururdu.",
+        "options": [
+          "Çinli demiryolu işçilerinin",
+          "Yalnızca son gün törene gelen konukların"
+        ],
+        "answer": 0
+      },
+      "discovery": "Son rayın fotoğrafında tünelleri açmak, karla ve kayalarla boğuşmak için harcanan yıllar görünmüyor.",
+      "consequences": [
+        "Son çivinin çevresindekilere yüzlerce kilometre ötede çalışan işçileri de ekledin.",
+        "Yolculuk süresinin kısalması, hattın geçtiği topraklarda yaşayanlar için farklı sonuçlar doğurdu. Onların yerleşimlerini de haritana aldın."
+      ]
+    }
   },
   {
     "id": "wright-flight",
@@ -1557,7 +2186,24 @@
     "source": "https://en.wikipedia.org/wiki/Wright_Flyer",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "İlk uçuşla son uçuşu karşılaştır",
+      "action": "On iki saniyeyle bir dakikaya yakın bir uçuşun farkını hangi araç kaydeder?",
+      "investigation": {
+        "clue": "Deklanşör bir anlığına açılır. Kanatla yer arasındaki boşluğu kaydedebilir. Uçağın havada kalıp kalmayacağını ise sonraki saniyeler belirler.",
+        "options": [
+          "Tek bir fotoğraf",
+          "Kronometre"
+        ],
+        "answer": 1
+      },
+      "discovery": "Fotoğraf uçağın yerden kesildiğini gösterdi. Art arda alınan sürelerse havada ne kadar daha uzun kalabildiğini ortaya koydu.",
+      "consequences": [
+        "Ünlü fotoğraf ilk uçuşu gösteriyor. Dördüncü uçuşa defterinde ayrı bir satır açtın.",
+        "O günkü hasar denemeleri bitirdi. Kaydedilen dört süre, ilk başarının tekrarlanabildiğini gösterdi."
+      ]
+    }
   },
   {
     "id": "four-minute-mile",
@@ -1591,7 +2237,24 @@
     "source": "https://en.wikipedia.org/wiki/Four-minute_mile",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Manşette adı geçmeyen koşucuları bul",
+      "action": "İlk iki öncü Bannister’a ne sağladı?",
+      "investigation": {
+        "clue": "Tribünden bakınca öndeki atlet kazanıyor gibi görünür. Hemen arkasındaki koşucuyu izlersen ilk turların amacı daha iyi anlaşılır.",
+        "options": [
+          "İzleyebileceği bir tempo",
+          "Daha kısa bir parkur"
+        ],
+        "answer": 0
+      },
+      "discovery": "Chris Brasher ve Chris Chataway sırayla öne geçti. Bannister son hızlanmadan önce gücünü öndeki koşucuya göre ayarlayabildi.",
+      "consequences": [
+        "Kronometre tek bir bitiriş süresini kaydediyor. Tur çizelgesi diğer iki koşucunun katkısını da ortaya çıkarıyor.",
+        "Bir sonraki rekor çok geçmeden geldi. Atletler arasındaki rekabetle aynı yarış içindeki dayanışma bir arada yürüyebiliyordu."
+      ]
+    }
   },
   {
     "id": "jesse-owens",
@@ -1625,7 +2288,24 @@
     "source": "https://en.wikipedia.org/wiki/Jesse_Owens",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Dördüncü madalyanın peşine düş",
+      "action": "Hangi zafer başarılı bir bayrak değişimine bağlıydı?",
+      "investigation": {
+        "clue": "Bayrak yarışında iki elin aynı hızda ilerlemesi gereken kısa bir an vardır. Madalya tablosunda o an için ayrı bir satır yoktur.",
+        "options": [
+          "Bayrak yarışı",
+          "Uzun atlama"
+        ],
+        "answer": 0
+      },
+      "discovery": "Dört atletin de kendi bölümünü tamamlaması gerekiyordu. Tek bir koşucunun derecesi bayrağın bitişe ulaşmasını garanti etmiyordu.",
+      "consequences": [
+        "Çoğu zaman tek fotoğrafla anlatılan öyküye üç takım arkadaşı daha katıldı.",
+        "Birlikte kazanılan madalyaya rağmen Owens ülkesinde ayrımcılıkla karşılaştı. Rekorlar yasaların değişmesinden daha hızlı değişiyordu."
+      ]
+    }
   },
   {
     "id": "rome-marathon",
@@ -1659,7 +2339,24 @@
     "source": "https://en.wikipedia.org/wiki/Abebe_Bikila",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Ayakkabı varsayımını sına",
+      "action": "Bikila Tokyo’da yeniden kazandığında hangi ayrıntı değişmişti?",
+      "investigation": {
+        "clue": "Çıplak ayakların fotoğrafı kolay kolay unutulmaz. Dört yıl sonraki maraton o çarpıcı ayrıntıyı sınama fırsatı veriyor.",
+        "options": [
+          "Ayakkabı giyiyordu",
+          "Yarı mesafede yarışmıştı"
+        ],
+        "answer": 0
+      },
+      "discovery": "İki ayrı koşulda kazanması, ilk sonucu yalnızca çıplak ayakla koşmasına bağlamayı zorlaştırıyor.",
+      "consequences": [
+        "Roma fotoğrafı o gece ne giydiğini gösterir. Dayanıklılığının nedenini tek başına açıklamaz.",
+        "Tokyo sonucu hazırlık ve toparlanma sürecini de hesaba katmayı gerektiriyor. İkinci yarıştan kısa süre önce ameliyat olmuştu."
+      ]
+    }
   },
   {
     "id": "perfect-ten",
@@ -1693,7 +2390,24 @@
     "source": "https://en.wikipedia.org/wiki/Nadia_Com%C4%83neci",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Tabelaya sığmayan rakamı bul",
+      "action": "Tam puan neden eksiksiz görünmedi?",
+      "investigation": {
+        "clue": "Seyirciler alkışlamak için ayağa kalkarken yalnızca tabelaya baktığını düşün. Bir anlığına sesle sayı iki farklı gösteriyi anlatıyor gibi gelir.",
+        "options": [
+          "Hakemler dokuz puan kesmişti",
+          "Tabelada yeterli basamak yoktu"
+        ],
+        "answer": 1
+      },
+      "discovery": "Gösterge ondan düşük puanlara göre yapılmıştı. Seyircilerin gördüğü sayı, cihazın tam yazamadığı bir sonucu temsil ediyordu.",
+      "consequences": [
+        "Yukarıdaki sayı sporcunun performansı kadar makinenin tasarımını da anlatıyor.",
+        "Tam puanlar tekrarlandıkça bunun tek seferlik bir hata olmadığı anlaşıldı. Gösterge de oyunların hafızasında kaldı."
+      ]
+    }
   },
   {
     "id": "wilma-rudolph",
@@ -1727,7 +2441,24 @@
     "source": "https://en.wikipedia.org/wiki/Wilma_Rudolph",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Son değişimde bayrağı izle",
+      "action": "Rudolph’un hızı sonucu belirlemeden önce eline ne geçmeliydi?",
+      "investigation": {
+        "clue": "Koşucunun arkaya uzanan elini izle. Bayrak ona ulaşana kadar pistin en hızlı atleti bile yarışı bitiremez.",
+        "options": [
+          "Önceki koşucunun taşıdığı bayrak",
+          "Görevlinin yazdığı ara derece"
+        ],
+        "answer": 0
+      },
+      "discovery": "Son koşucu bayrağı almadan hızlanmaya başlayabiliyordu. Bu yüzden iki atletin adımlarını birbirine uydurması gerekiyordu.",
+      "consequences": [
+        "Birkaç belirsiz adım, bireysel sprintlerde bulunmayan bir riski ortaya çıkarıyor.",
+        "Takım fotoğrafı bayrağı son düzlüğe taşıyan kadınları da gösteriyor. Madalya dört atlete ait."
+      ]
+    }
   },
   {
     "id": "boston-261",
@@ -1761,7 +2492,24 @@
     "source": "https://en.wikipedia.org/wiki/Kathrine_Switzer",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Bir yıl önce parkuru bitireni bul",
+      "action": "1966’da Boston parkurunu resmî numara almadan kim tamamlamıştı?",
+      "investigation": {
+        "clue": "Yarış yöneticisi bir adı listenin dışında bırakabilir. Yol ise sonuna kadar koşanları kayda geçirmez.",
+        "options": [
+          "Bobbi Gibb",
+          "Numarayı sökmeye çalışan görevli"
+        ],
+        "answer": 0
+      },
+      "discovery": "Gibb, Switzer kayıtlı bir numarayla koşmadan önce parkuru bitirmişti. İki başarı katılım hakkının farklı yönlerini gösteriyor.",
+      "consequences": [
+        "Fotoğraftaki numara kayıtlı bir koşucuyu gösterir. Aynı mesafeyi ilk kimin koştuğunu göstermez.",
+        "1972’de kadınların resmen kabulünden önce iki ayrı tarih kaydettin. Bu sayede iki koşucu da öyküde yerini korudu."
+      ]
+    }
   },
   {
     "id": "kinshasa-fight",
@@ -1795,7 +2543,24 @@
     "source": "https://en.wikipedia.org/wiki/The_Rumble_in_the_Jungle",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Sekizinci raunttaki fırsatı yakala",
+      "action": "Foreman savunmasında açık verdiğinde ne oldu?",
+      "investigation": {
+        "clue": "İplerde bir nokta seç. Her boksörün ayaklarını kaç kez yeniden konumlandırdığını izle. Aynı yerde kalabilmek ikisinden de farklı miktarda güç istiyor.",
+        "options": [
+          "Maç hakemlerin puan kararıyla bitti",
+          "Ali peş peşe yumruklarla karşılık verdi"
+        ],
+        "answer": 1
+      },
+      "discovery": "Bir yumruk serisi savunmayı hücuma çevirdi. Sadece Ali’nin iplere yaslandığı uzun anları izleyenler bitirici hamlenin zamanlamasını kaçırabilir.",
+      "consequences": [
+        "Son vuruşları gördükten sonra ilk rauntlara dönüp Ali’nin rakibinin atakları arasına sıkıştırdığı kısa yumrukları seçebiliyorsun.",
+        "Unvan puanlamaya kalmadan el değiştirdi. Hakemin son sayışı da taktiğe sonradan verilen ad kadar önemli."
+      ]
+    }
   },
   {
     "id": "lake-placid",
@@ -1829,7 +2594,24 @@
     "source": "https://en.wikipedia.org/wiki/Miracle_on_Ice",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Sürpriz galibiyetten sonraki maçı bul",
+      "action": "ABD’nin altın madalya yolunda önünde hangi rakip kalmıştı?",
+      "investigation": {
+        "clue": "Televizyon kaydı kutlamayla bitebilir. Salonun duvarındaki fikstürde ise oynanacak bir maç daha vardı.",
+        "options": [
+          "Sovyetler Birliği ile ikinci maç",
+          "Finlandiya"
+        ],
+        "answer": 1
+      },
+      "discovery": "Madalya turunda puanlar belirleyiciydi. Sovyetler Birliği’ni yenmek turnuvayı bitirmedi. Amerikalılar Finlandiya karşısında da geriden gelmek zorunda kaldı.",
+      "consequences": [
+        "Ünlü yayındaki son düdük tek bir maçı bitirdi. Soyunma odasında takımı bekleyen bir maç konuşması daha vardı.",
+        "Sonuç tablosunda Finlandiya’ya ayrı bir satır ayırdın. O satır olmadan altına giden yol eksik kalıyordu."
+      ]
+    }
   },
   {
     "id": "istanbul-final",
@@ -1906,7 +2688,24 @@
     "source": "https://en.wikipedia.org/wiki/Naim_S%C3%BCleymano%C4%9Flu",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Tartıdan önce yarışma hakkını doğrula",
+      "action": "Süleymanoğlu’nun Seul’de Türkiye adına yarışmasını ne sağladı?",
+      "investigation": {
+        "clue": "İki listeyi karşılaştır. Birinde yarış başlamadan sporcunun hangi ülkeyi temsil ettiği, ötekinde hakemin işaretinden sonra kaç kilo kaldırdığı yazılı.",
+        "options": [
+          "Bulgaristan ile yapılan anlaşma",
+          "Halterin ağırlığını değiştirme kararı"
+        ],
+        "answer": 0
+      },
+      "discovery": "Başka bir ülkeyi temsil edebilmek için önce izin gerekiyordu. Bu konu çözüldükten sonra sonuç podyumda belirlenebildi.",
+      "consequences": [
+        "İlk kaydı podyumdan önceye aldın. Görevlilerin önce kimin yarışmacı listesine yazılabileceğini belirlemesi gerekiyordu.",
+        "Sonraki olimpiyat madalyaları Seul için alınan kararın ne kadar uzun bir kariyere kapı açtığını gösteriyor."
+      ]
+    }
   },
   {
     "id": "negative-six",
@@ -1944,6 +2743,23 @@
       "question": "İkinci baskıdan sonra iki saatin arasında 12 dakika var. İlerideki saati takan kişi bir baskı daha tutarsa fark kaç dakika olur?",
       "answer": 18,
       "solution": "12 + 6 = 18"
+    },
+    "sideQuest": {
+      "goal": "Filmin kenarını banyo et",
+      "action": "Ada’nın ömründen altı dakika eksilmeden ıslak kâğıdı neyle tutabilirsin?",
+      "investigation": {
+        "clue": "Ada iki saatin arasına kuru bir havlu seriyor. Kâğıt henüz küvetteyken havluda beliren ıslak dikdörtgen hakkında ikiniz de konuşmuyorsunuz.",
+        "options": [
+          "Çelik maşayla",
+          "Ada’nın çıplak parmaklarıyla"
+        ],
+        "answer": 0
+      },
+      "discovery": "Kesilmemiş kenarda ters yazılmış bir sözcük beliriyor. Ada karanlık camdaki yansımadan okuyor. Kurtarma uçağının gövdesinde yazan ad bu.",
+      "consequences": [
+        "Pilota uçağın adıyla sesleniyorsun. İncecik kalan buza vurarak sana cevap veriyor.",
+        "Camın üstüne adı tersten yazıyorsun. Saniye ibresi yeniden kıpırdarken aşağıdaki kadın harfleri tek tek dudaklarıyla okuyor."
+      ]
     }
   },
   {
@@ -1982,6 +2798,23 @@
       "question": "Sayaç 3 yolcu gösteriyor. Her turda aynı 3 para yeniden sayılıyor. Üç tur daha sonra sayaç kaç gösterir?",
       "answer": 12,
       "solution": "3 + 3 × 3 = 12"
+    },
+    "sideQuest": {
+      "goal": "Dördüncü sesi izle",
+      "action": "Üç para tabağa düşüyor. Dördüncü tık alttan geldi. Kavanozu boşaltmadan nereye bakabilirsin?",
+      "investigation": {
+        "clue": "Haritada eski yüzme havuzunun önündeki durak hâlâ yerinde. Biri mavi kalemle duraktan tramvayın tavanına uzanan bir merdiven çizmiş.",
+        "options": [
+          "Kavanozun mühürlü iç kısmına",
+          "Para iade kanalına"
+        ],
+        "answer": 1
+      },
+      "discovery": "Kanala bir bilet delgeci sıkışmış. Çocuk sonraki durağı her sorduğunda delgeç yeninden bir parça koparıyor.",
+      "consequences": [
+        "Ertesi gece en genç vatman işe senin paltonla geliyor. Kolunda şimdiden üç düzgün delik var.",
+        "Sabah bileti koluna dayadığında delikler üst üste geliyor. Deliklerden su basmadan önceki son seferin saati okunuyor."
+      ]
     }
   },
   {
@@ -2020,6 +2853,23 @@
       "question": "Kafes altı kişilik. Her çıkışta operatör de içindeyse on iki işçiyi çıkarmak en az kaç sefer sürer?",
       "answer": 3,
       "solution": "5 + 5 + 2 = 12"
+    },
+    "sideQuest": {
+      "goal": "Yarım kalan dizeyi tamamla",
+      "action": "Baban adının ortasında susuyor. Eksik heceyi söylemeden kayanın cevabını nasıl duyarsın?",
+      "investigation": {
+        "clue": "Kafeste şarkıyı ayak tabanlarından duyuyorsun. İnce sesler kablo boyunca yükselirken tek bir kalın ses kulağının hizasında kalıyor.",
+        "options": [
+          "Adının kalanını bağır",
+          "Boş bareti duvara daya"
+        ],
+        "answer": 1
+      },
+      "discovery": "Baretin içinde bir bıçak kesme tahtasına vuruyor. Aralarda baban mutfak masasındaki yerleri sayıyor. Yedide duruyor.",
+      "consequences": [
+        "Yedinci sandalyede baret, önünde bir kâse tuz var. Yukarıdaki ekip baretin içinden sana sesleniyor.",
+        "Kapıdan son çıkan madenci bareti geri getiriyor. İçinde bulaşık suyundan hâlâ sıcak, küçük bir mutfak bıçağı tıkırdıyor."
+      ]
     }
   },
   {
@@ -2058,6 +2908,23 @@
       "question": "Kamera saniyede bir kare çekiyor. İlk kareyle karanlık kare arasında kaç saniye geçer?",
       "answer": 3,
       "solution": "0 → 1 → 2 → 3"
+    },
+    "sideQuest": {
+      "goal": "Fazladan sıranın yerini bul",
+      "action": "Yerden gelen ışığı sıraya ulaşmadan kesmek için kâğıdı nereye koyarsın?",
+      "investigation": {
+        "clue": "Öğrencilerden biri iki kişilik öğle yemeği getirmiş. Sandviçin birini sandalyesinin altına itiyor. Kendi yemeğine başlamak için ekmeğin kabuğunun geri gelmesini bekliyor.",
+        "options": [
+          "Dolabın üstüne",
+          "Sıranın altına"
+        ],
+        "answer": 1
+      },
+      "discovery": "Aşağıdan mavi bir el kâğıdın çevresini çiziyor. Kâğıdı kaldırınca arkasını başka bir alfabeyle yazılmış bir ödevin kapladığını görüyorsun.",
+      "consequences": [
+        "Gözlüklerdeki yüz kâğıdın ilk sözcüğünü sessizce okuyor. Çocuklar hep bir ağızdan yanıtlıyor.",
+        "Ödevi camın altına kaydırıyorsun. Aralıktan bir kalem uzanıyor ve adındaki yanlışı düzeltiyor."
+      ]
     }
   },
   {
@@ -2096,6 +2963,23 @@
       "question": "İlk cevap kayıttan 30 saniye sonra geliyor. İlk kez kaçıncı cevap kayıttan önce gelir?",
       "answer": 5,
       "solution": "30 → 20 → 10 → 0 → −10"
+    },
+    "sideQuest": {
+      "goal": "Sessiz şamandırayı bul",
+      "action": "Sesler baştan kıça doğru ilerliyor. Hangisini kaydedersen aradaki boşluğu fark edersin?",
+      "investigation": {
+        "clue": "Bir sürücü kalın sesin arabasının alarmını çalıştırdığından yakınıyor. Akünün bağlantısını kestiğinde bile direksiyon titriyor.",
+        "options": [
+          "Toplam yolcu sayısını",
+          "Her cevabın geldiği anı"
+        ],
+        "answer": 1
+      },
+      "discovery": "Bir aralık diğerlerinin iki katı sürüyor. Haritaya göre tam orada fırtınada kopan bir şamandıra varmış. Altından üçüncü bir çağrı geliyor.",
+      "consequences": [
+        "Dönüşte boşluğa yeni bir şamandıra bırakıyorsun. Akşam olunca ötekilerden önce o ötmeye başlıyor.",
+        "En küçük yavrunun çevresine dolanan halatın ucunda kayıp şamandıra var. Bir yolcu bagajından bıçak çıkarıyor."
+      ]
     }
   },
   {
@@ -2134,6 +3018,23 @@
       "question": "Bir nabız 4, öbürü 6 saniyede bir monitörü yakıyor. Şimdi birlikte yandılar. Kaç saniye sonra ilk kez tekrar çakışırlar?",
       "answer": 12,
       "solution": "4 × 3 = 6 × 2 = 12"
+    },
+    "sideQuest": {
+      "goal": "İkinci nabzı ayırt et",
+      "action": "Kız parmağıyla kalp atışına tempo tutuyor. Öbür elin ritmini nereden izlersin?",
+      "investigation": {
+        "clue": "Kız, kan alınırken annesinin mırıldandığı şarkıya başlıyor. Daha ilk dizenin ortasında manşetin içinden bir ses ona katılıyor.",
+        "options": [
+          "Altıncı parmağın gölgesinden",
+          "Perdenin renginden"
+        ],
+        "answer": 0
+      },
+      "discovery": "Altıncı parmak yalnızca robot iğneyi kaldırınca kıpırdıyor. Makine kendi motorunun nabzını alıyormuş.",
+      "consequences": [
+        "Bekleme odasında kırmızı ip gevşiyor. Kız ipi parmağına dolayınca motor yeniden çalışıyor.",
+        "El kısa sıçrayışlarla perdeye doğru gidiyor. Her sıçrayıştan hemen sonra iğne iniyor."
+      ]
     }
   },
   {
@@ -2172,6 +3073,23 @@
       "question": "Yedek saat 08.36’yı gösteriyor. Kule saatine ulaşması için kaç dakika geriye gitmeli?",
       "answer": 21,
       "solution": "8:36 − 8:15 = 21"
+    },
+    "sideQuest": {
+      "goal": "Vitrindeki saati karşılaştır",
+      "action": "Camdaki görüntünün seninle aynı zamanda olup olmadığını neyle sınarsın?",
+      "investigation": {
+        "clue": "Sular altındaki dükkânın tabelasında hâlâ «Beklerken tamir edilir» yazıyor. Kaldırıma vidalanmış sandalye yola değil vitrine dönük.",
+        "options": [
+          "Kendi kol saatinle",
+          "Yalnızca yansımadaki saatle"
+        ],
+        "answer": 0
+      },
+      "discovery": "Saatini bir dakika ileri alıyorsun. Camdaki dalgıç iki dakika geri alıyor. Yüzlerinizin arasında kıl kadar ince bir çatlak beliriyor.",
+      "consequences": [
+        "Dükkân sahibi önce çatlağı onarmanı istiyor. O ince aralıktan tepedeki tekne hâlâ görünüyor.",
+        "Yedek giysinin cebinde bir cam kırığı buluyorsun. İçinde beşinci bir yolcu sabırla sana kürek uzatıyor."
+      ]
     }
   },
   {
@@ -2210,6 +3128,23 @@
       "question": "İlk şeritteki kapı numarasının rakamları toplamı 8. Rakamları ters çevirince sayı 54 artıyor. İlk sayı neydi?",
       "answer": 17,
       "solution": "71 − 54 = 17"
+    },
+    "sideQuest": {
+      "goal": "Kâğıttaki filigranı oku",
+      "action": "Şeridi sıcak silindirlere geri vermeden filigranı nasıl görürsün?",
+      "investigation": {
+        "clue": "Kadın küller için makbuz istiyor. Tarih damgasını bastığında aynı mor rakamlar paltonun astarında beliriyor.",
+        "options": [
+          "Lambaya tut",
+          "Koyu renk masaya bastır"
+        ],
+        "answer": 0
+      },
+      "discovery": "Satırların arasında yangın merdiveninin planı beliriyor. Kadın taşındığından beri boş olan dairenin kapısına kurşun kalemle çarpı konmuş.",
+      "consequences": [
+        "İtfaiyeciler plandan arka merdiveni buluyor. Baskı makinesinin yanında kadının eski kütüphane mührü var.",
+        "Adam planı katlayıp anahtar yapıyor. İlk sayfalar yok olmadan kütüphanenin arka kapısını açıyor."
+      ]
     }
   },
   {
@@ -2248,6 +3183,23 @@
       "question": "Yedideki yolcu gece yarısı uyudu. Saat 08.15 olduğunda satın aldığı uykudan kaç dakika kalır?",
       "answer": 45,
       "solution": "09:00 − 08:15 = 45 min"
+    },
+    "sideQuest": {
+      "goal": "Kayıp saati bul",
+      "action": "Biletlerin birer kenarındaki delikler birbirini tamamlıyor. Yeni delik açmadan şekli nasıl çıkarırsın?",
+      "investigation": {
+        "clue": "Kondüktör çizelgeye tutulmanın başladığı yere bir çizgi çekmiş. Altında henüz doğmamış bir yolcunun kahvaltı siparişi duruyor.",
+        "options": [
+          "Delikli kenarları üst üste getir",
+          "İki bileti yeniden del"
+        ],
+        "answer": 0
+      },
+      "discovery": "Biletlerin arasından ince bir ışık sızıyor. İki yatağın arasındaki yastığa vuruyor. Biri yastığa bir dönüş adresi işlemiş.",
+      "consequences": [
+        "Yaşlı yolcu adresi tanıyor. Çocuğun yolculuktan sonraki ilk yazını geçireceği ev orası.",
+        "Çocuk biletleri o eve postalamanı istiyor. Cüzdanındaki pulun üstünde çocuğun resmi var."
+      ]
     }
   },
   {
@@ -2362,7 +3314,24 @@
         "ending": "Maden bir saat gölgede kalıyor ve Mina son bir mahsulün hasadını yapıyor. Torunu tohumları saksılara ekiyor. Aile kuzeye taşındığında meyve bahçesinin tamamı bir trene sığar."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "İlk hak sahibini bul",
+      "action": "İki yerleşim de kurulmadan önce nehri hangi harita gösterir?",
+      "investigation": {
+        "clue": "Defterde her alıcının imzası için bir sütun var. En eski kaydın yanındaki mürekkep, aşağıya yol arayan su gibi üç ince kola ayrılmış.",
+        "options": [
+          "Eski nehir yatağının ölçüm krokisi",
+          "Yeni maden bürolarının planı"
+        ],
+        "answer": 0
+      },
+      "discovery": "Kurumuş nehrin kıvrımları üçüncü talebin mührüne uyuyor. Sözleşmeye göre ilk yağmurun gömülü sınır taşlarına ulaşması gerekiyor.",
+      "consequences": [
+        "Kuyular dolduğunda Mina son taşı bir armut ağacının dibinde buluyor. Bir sonraki su ihalesinde nehre bir sandalye ayrılıyor.",
+        "Mina en küçük taşı kuzeye götürüyor. Taşa yağmurun değdiği ilk istasyonda borsa nehir adına yeni bir fatura kesiyor."
+      ]
+    }
   },
   {
     "id": "borrowed-crown",
@@ -2485,7 +3454,24 @@
         "ending": "Fotoğraf karşı taraftaki oluğu göstermektedir. Amcan stüdyo adresini gizlemek için portrenin fotoğrafını aynada çekmiş. Soruşturmacı olumsuzu görmek istediğinde iddiayı geri çekiyor."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Paketin gönderildiği tarihi bul",
+      "action": "Açık artırma etiketi yapıştırılmadan önce paketin üzerinde hangisi vardı?",
+      "investigation": {
+        "clue": "Müzayedeci sana pamuklu eldiven verip bir dakika tanıyor. Çerçevenin nemli bir duvara dayandığı yerde cilaya kahverengi ambalaj kâğıdı yapışmış.",
+        "options": [
+          "Etiketin altındaki bant",
+          "Etiketin üstündeki mühür"
+        ],
+        "answer": 0
+      },
+      "discovery": "Bandın altından çerçeveye taşmış eski bir posta damgası çıkıyor. Paket, sigorta başvurusundan çok önce kadının resim okuduğu kentten geçmiş.",
+      "consequences": [
+        "Kadın öğrenciyken yaptığı manzaranın arkasına tarihi yazıyor. Babasını kaybettiği yıldan kalma olduğunu bildiği ilk resmi bu.",
+        "Müfettiş damgayı fotoğrafla karşılaştırıyor. Aynada kentin adı bile ters okunuyor."
+      ]
+    }
   },
   {
     "id": "last-descent",
@@ -2558,7 +3544,24 @@
         "ending": "Babanın eli objektife kapandı. Fotoğraf basılınca onu ilk kez bütün aileyle aynı karede gördün. Gelin tek başına dikilmişti. Diğer herkesin ayakları yerden bir karış yukarıdaydı."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Yaşayan konukları say",
+      "action": "Flaş patladığında sandalye kıpırdıyor. Kimse arkasına dönemeden odayı hangi görüntü kaydeder?",
+      "investigation": {
+        "clue": "Boş sandalyenin önünde katlanmış bir peçeteyle kaşık var. Müzisyenler her parçayı bitirdiğinde kaşık masanın kenarına biraz daha yaklaşıyor.",
+        "options": [
+          "Seri çekimin ilk karesi",
+          "Konuklar gittikten sonra çekilen fotoğraf"
+        ],
+        "answer": 0
+      },
+      "discovery": "Cilalı tepside yalnız kız kardeşinin yansıması var. Masanın altından elini uzatmış, senin elini arıyor.",
+      "consequences": [
+        "Gün ağarırken tepsi ikinizin arasında, çimlerin üstünde. İçinden iki yüz bakıyor. İkisi de kız kardeşinin yüzü değil.",
+        "Baskıda gelin tepsiyi eğik tutuyor. Tepsinin kavisinde bütün aile masaya oturmuş sessizce yemek yiyor."
+      ]
+    }
   },
   {
     "id": "tin-compass",
@@ -2590,7 +3593,24 @@
         "ending": "Sular çekildiğinde üçüncü ada doğrudan önümüzde yüzeye çıkar. Remy kaptanı zamanında uyarır. Geceyi resifin yanında demirleyerek geçirirler ve sabahleyin tuz kaynağında fıçılarını doldururlar."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Bisküvi kutusunu sına",
+      "action": "Pusulayı geminin mi kutunun mu etkilediğini nasıl anlarsın?",
+      "investigation": {
+        "clue": "Her geçişte geminin mutfağında aynı tartışma başlıyor. Remy ibreye güveniyor, kaptan martılara. Kimse bir bisküvi kutusunun kapağının neden bu kadar ağır olduğunu sormamış.",
+        "options": [
+          "Pusulayı tahta bir zemine koy",
+          "Pusulayla kutuyu birlikte çevir"
+        ],
+        "answer": 0
+      },
+      "discovery": "Astarın altındaki mıknatıs katlanmış bir tarifi tutuyor. Tahtanın üzerinde ibre ilk kez kuzeyi gösteriyor.",
+      "consequences": [
+        "Balıkçılar oltalarını sudan çıkarmak için mıknatısı alıyor. Remy tarifi yeni kutunun kapağına geçiriyor.",
+        "Remy kaynakta mıknatısla fıçının dibinden demir bir tıpa çıkarıyor. Babası altındaki tahtaya üç adayı kazımış."
+      ]
+    }
   },
   {
     "id": "slow-post",
@@ -2622,7 +3642,24 @@
         "ending": "Anahtar, geliş salonundaki bir kutuyu açar. İçinde katlanmış kağıttan yapılmış otuz doğum günü pastası var. Baba ve oğul ilk akşamlarını buzun içinde saklı olan harfleri açarak geçirirler."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Mektubun alıcısını bul",
+      "action": "Mektup ulaştığında çocuğun yaşını hesaplamak için hangi tarihe bakarsın?",
+      "investigation": {
+        "clue": "Postanede her masanın iki damgası var. Birinde geminin tarihi yazıyor. Kıyıdan gelen haberlerle ayarlanan ötekinin pirinç çarkları neredeyse aşınmış.",
+        "options": [
+          "Kıyıdaki takvime",
+          "Yalnızca gemide geçen on bir güne"
+        ],
+        "answer": 0
+      },
+      "discovery": "Hastane tek zarfta otuz adres değişikliği göndermiş. Çocuk aynı sokakta büyümüş. Her yıl rıhtıma birkaç kapı daha yaklaşmış.",
+      "consequences": [
+        "Doktor yeşil köpeğin arkasına sokağı çiziyor. Babası bir pencereyi gösterip hangi odanın kendisine ait olduğunu soruyor.",
+        "Kâğıt pastalar açılınca ortaya bir sokak planı çıkıyor. Baba oğul ertesi sabah adresleri doğum günü sırasıyla geziyor."
+      ]
+    }
   },
   {
     "id": "iron-vow",
@@ -2654,7 +3691,24 @@
         "ending": "Çırak seni tanımadan şehirden ayrıldı. Yedi kış sonra kapına yeni bir usta geldi. Elinde yedi çentikli bir kılıç vardı. Onu yapan kişiyi bulmak için bütün ülkeyi dolaşmıştı."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Kılıcı döven ustayı bul",
+      "action": "Kabza takılmadan vurulan damga yıllarca nerede korunabilir?",
+      "investigation": {
+        "clue": "Yargıç soğuk su dolu bir tas istiyor. Bir yıllık hatıra dibe çökmeden önce bir an suyun yüzünde kalırmış. Çırağın tası sessizce kaldırıyor.",
+        "options": [
+          "Açıkta kalan keskin ağızda",
+          "Kabzanın altında"
+        ],
+        "answer": 1
+      },
+      "discovery": "Gezgin bir demircinin damgasını yedi çentik çevreliyor. Yargıç kılıcı isteyemeden çırağın kömürle bir kopya çıkarıyor.",
+      "consequences": [
+        "Yıllar sonra o kopyadan damgayı yeniden kazımayı öğreniyorsun. Sen yargıcı tanımadan o damgayı tanıyor.",
+        "Yeni usta kömürle alınmış izi yedi çentiğin yanına koyuyor. İlk günü ikiniz de hatırlamasanız da dersin iki yarısı elinizde."
+      ]
+    }
   },
   {
     "id": "spice-scale",
@@ -2736,7 +3790,24 @@
         "ending": "Bastonunun ucuyla servis kapağını açıyor. Kedi, içindeki sardalyayı dört yavru kediye taşıyor. Müfettiş işi erteliyor. Tarifedeki sığınma evinin adresini öğreniyorsunuz ve yolculuklarını ayarlıyorsunuz."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Balıkçının defterine bak",
+      "action": "Gişe altı yıldır kapalı. Sardalyanın parasını hâlâ kimin ödediğini nereden öğrenebilirsin?",
+      "investigation": {
+        "clue": "Balıkçı her sardalyayı dünkü gazeteden kestiği bir kareye sarar. Bu akşam paketi dört ayrı renkte yünle bağlamış.",
+        "options": [
+          "Balıkçının fişlerinden",
+          "Eski sefer tarifesinden"
+        ],
+        "answer": 0
+      },
+      "discovery": "Her fişin altında fiyatı örten küçük bir pati izi var. Son sipariş tek porsiyondan beşe çıkmış.",
+      "consequences": [
+        "Barınakta beş yer ayırttın. Dört yolcunun aynı sepete sığacağını duyunca hamalın kız kardeşi güldü.",
+        "Kadın tuğlalara beş kez vurdu. Daha saymayı bitirmeden kedinin yanında dört küçük burun belirdi."
+      ]
+    }
   },
   {
     "id": "stage-fright",
@@ -2768,7 +3839,24 @@
         "ending": "Başrol oyuncusu yardım çağrısını oyunun içine aldı. Adresi duyan gece bekçisi binaya koştu. Kadın dışarı çıktığında oyuncular doğaçlama yaptıkları sahnenin son cümlesini hâlâ bulamamıştı."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Yedek kanaldaki sesi doğrula",
+      "action": "Provalarda olmayan bir sesi hangi kayıt ele verir?",
+      "investigation": {
+        "clue": "Ses teknisyeni planlı kesintileri kırmızıyla işaretliyor. Bu gece kapının kapanışıyla ikinci perdenin ilk repliği arasında fazladan bir soluk duyuluyor.",
+        "options": [
+          "Dünkü provanın tam kaydı",
+          "Oyundan sonraki reklam"
+        ],
+        "answer": 0
+      },
+      "discovery": "Provada aynı yerde altı saniyelik sessizlik var. Canlı yayında kadın o arada bir kapı numarası okuyor.",
+      "consequences": [
+        "Kurtarma ekibi numarayı bir rafın arkasında buluyor. Arşivci, radyo açıldığından beri bütün provaları saklamış.",
+        "Oyuncular numarayı repliklerinin arasına katıyor. Evinde dinleyen emekli bir teknisyen servis girişini hatırlayıp radyoyu arıyor."
+      ]
+    }
   },
   {
     "id": "gutters",
@@ -2800,7 +3888,24 @@
         "ending": "Kadın kızını saçından tanıdı. Eğilip onu öptüğünde su alnına kadar yükseldi. Çocuklar sırayla çatıya çıktılar. Son çıkan kız, annesinin tokasını eline verip bir etiket istedi."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Tokayı sahibine ulaştır",
+      "action": "Kurdelelerden biri hâlâ kuru. Yağmur binanın neresine henüz ulaşmamıştır?",
+      "investigation": {
+        "clue": "İlk toka ızgaraya takılıyor. Arkadan gelen her toka bir öncekine geçirilmiş. Alt katta musluk açıldıkça zincir ürperiyor.",
+        "options": [
+          "Saçağın altına",
+          "Su dolu deponun dibine"
+        ],
+        "answer": 0
+      },
+      "discovery": "Kuru bir oyuğa bir çocuk baş aşağı bir isim listesi asmış. Sudaki yansımaya bakınca ilk sırada yanındaki kadının adını okuyorsun.",
+      "consequences": [
+        "Çatıdan bir kız son tokaya uzanıyor. Parmaklarında listedeki mürekkebin lekeleri var.",
+        "Kadın suda kendi adını okuyor. Ayakkabılarını çıkarıp dönene kadar kurdeleyi tutmanı istiyor."
+      ]
+    }
   },
   {
     "id": "rope-market",
@@ -2832,7 +3937,24 @@
         "ending": "Sepet uzaktaki platforma değene kadar aileler bir araya gelir. Tekerlek nehre düşüyor. Kız kardeşiniz kuleyi onarırken, çarşı küçük teknelerden oluşan bir alay halinde önünüze geliyor."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Saman yüklü mavnayı izle",
+      "action": "Sepet iki kez sallanana kadar mavnanın ne kadar yol aldığını hangi sabit noktadan ölçersin?",
+      "investigation": {
+        "clue": "Kız kardeşin her pazar sabahı iskeleden dönemecin başına kadar direkleri sayar. Boğa bugün haritanın mesafeleri yazdığı köşesini yemiş.",
+        "options": [
+          "Mavnadaki saman balyasından",
+          "Kıyıdaki direkten"
+        ],
+        "answer": 1
+      },
+      "discovery": "Sepet her sallandığında mavna bir direk ilerliyor. Kız kardeşin sıradaki direğe kırmızı bir bez bağlıyor. Kayıkçı işareti görüyor.",
+      "consequences": [
+        "Kayıkçı bezi kancasıyla yakalıyor. Yıllarca iskelenin üstündeki yeni çanda dalgalanıyor o bez.",
+        "Kayıkçı geçidin altındaki işaretli kıyıyı izliyor. Tekerlek sonunda kopunca samanların üstüne düşüyor."
+      ]
+    }
   },
   {
     "id": "spare-gravity",
@@ -2864,7 +3986,24 @@
         "ending": "Fırıncı, hamuru dönen kalıplara yerleştirir ve eksene yakın yuvarlak somunlar pişirir. Tramvay çalışmaya devam ediyor. Çocuklar ekmeğin her zaman ortasında bir delik olduğuna inanarak büyüyorlar."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Hastanenin gece yolunu açık tut",
+      "action": "Sedye en dar virajdan geçer mi? Neyi ölçersin?",
+      "investigation": {
+        "clue": "Son yolcu tramvayı hastane açılmadan yıllar önce kalkmış. Boyalı güzergâh çizgisi hâlâ nöbetçilerin ekmek beklediği fırında son buluyor.",
+        "options": [
+          "Tünel duvarları arasındaki açıklığı",
+          "Bir somun ekmeğin ağırlığını"
+        ],
+        "answer": 0
+      },
+      "discovery": "Tebeşirle çizdiğin tramvay koltuğunun yanında bir karış boşluk kalıyor. Hastane görevlisi deneme için iki eski tekerlek getiriyor.",
+      "consequences": [
+        "İlk sedye duvara sürtmeden dönüyor. Görevli tebeşir çizgisini öbür sedyeler için kalıp olarak saklıyor.",
+        "Raylar yerinde kalınca görevli küçük bir vagon yapıyor. Fırıncılar gece nöbetçilerine ilk sıcak kahvaltıyı onunla yolluyor."
+      ]
+    }
   },
   {
     "id": "reed-judge",
@@ -2896,7 +4035,24 @@
         "ending": "Kâtibin ağı bir kayığa gerdi. Balıkçı sizi göle götürdü. Yumurtalar yolculuk sırasında çatladı. Yeni kıyıda balıkçıya bir ağ örmek için mahkeme altı gün tatil edildi."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Yuvadaki su izini oku",
+      "action": "Kuraklıktan önce göletin ne kadar yükseldiğini nereden anlarsın?",
+      "investigation": {
+        "clue": "Kuş sazların arasına bir parça misina örmüş. Balıkçı ağını her çektiğinde yuvanın kenarı suya doğru eğiliyor.",
+        "options": [
+          "Yeni yumurtanın renginden",
+          "Sazlardaki kurumuş çamur halkasından"
+        ],
+        "answer": 1
+      },
+      "discovery": "Eski su çizgisi yuvanın tabanından geçiyor. Su birden yükselirse kuş yumurtalarını taşıyamadan yuva su altında kalabilir.",
+      "consequences": [
+        "Balıkçı kanalı azar azar açıyor. Sonra kapağın üzerine altı tüyle güvenli su seviyesini işaretliyor.",
+        "Yuvayı çamur izinin üstündeki bir çatala taşıyorsun. Sonraki taşkın hemen altına ince bir ot halkası bırakıyor."
+      ]
+    }
   },
   {
     "id": "greenhouse-keys",
@@ -2978,7 +4134,24 @@
         "ending": "Çocuk size ölen müzisyenin el yazısıyla yazılmış yazılı bir davetiye uzatıyor. Sürprizi ölmeden önce hazırladı. Dul kadın ikinci davayı açar ve kendileri için yazılmış bir düetin notalarını bulur."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Görünmeyen müzisyeni bul",
+      "action": "İlahiyi bölmeden boruyu nasıl sınarsın?",
+      "investigation": {
+        "clue": "Kazan soğuk. Yine de cemaat ilahi söylerken borulardan biri uğulduyor. Bir çocuğun omuz hizasında siyah bir kurdele bağlı.",
+        "options": [
+          "Avlunun öbür ucuna seslen",
+          "Kısa bir sessizlikte metale hafifçe vur"
+        ],
+        "answer": 1
+      },
+      "discovery": "Yukarıdan küçük bir el vuruşunu tekrarlıyor. Ardından keman aynı ritmi tek telde çalıyor. Ses sıralardan önce koro balkonuna ulaşıyor.",
+      "consequences": [
+        "Şarkıcı son kıtada kızına bir boşluk bırakıyor. Borudan usulca gelen cevabı duyuyorsun.",
+        "İşaretini duyan çocuk çalmayı bırakıyor. Sen kemanı aşağı taşırken o koro sıralarının arasındaki temiz yoldan geçiyor."
+      ]
+    }
   },
   {
     "id": "ferry-list",
@@ -3010,7 +4183,24 @@
         "ending": "Liman polisi çağrıların aslını karşılaştırdı. Bir belge o akşam yeniden basılmıştı. Sahte belgeyi getiren adam kardeşini uyarmaya geldiğini söyledi. Polis şoförün çantasında iki ayrı dönüş bileti buldu."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Fotoğrafın eksik yarısını bul",
+      "action": "Tanığın yanında birinin daha durduğunu ne kanıtlayabilir?",
+      "investigation": {
+        "clue": "Resim kesilmeden önce katlanmış. Arkasında sarı bir güneşin yarısı var. Işınları kâğıdın kenarında kesiliyor.",
+        "options": [
+          "Kırpılmış resmin başka bir kopyası",
+          "İlk baskının öteki yarısı"
+        ],
+        "answer": 1
+      },
+      "discovery": "Çocuk fotoğrafın arkasına bir el çizmiş. Yırtık kenarı diğer adamın cüzdanındaki parçaya dayayınca el bir gömlek koluyla birleşiyor.",
+      "consequences": [
+        "Araç uzaklaşmadan ikizler kaputun üstünde parçaları birleştiriyor. Çocuk her başın üstüne başka bir isim yazmış.",
+        "Motorlar susunca iki adam birbirlerine aynı çocukluk lakabıyla sesleniyor. Kaptan fotoğrafı kuru bir zarfa koyuyor."
+      ]
+    }
   },
   {
     "id": "second-serving",
@@ -3042,7 +4232,24 @@
         "ending": "Çocuk sapındaki harfleri okuyunca ağladı. Sabah kapatılmış katta boş bir yatak bulundu. O günden beri annen seni her aradığında telefona önce başka bir çocuk cevap veriyor."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Ödünç kaşığın izini sür",
+      "action": "Kapalı kata bir mesaj götürüp sonraki öğünde geri getirebilecek şey hangisi?",
+      "investigation": {
+        "clue": "Sipariş defterinde bu geceye kadar her sayfada yağlı bir başparmak izi var. Bu gece kâğıt sabun kokuyor. Yazı bile yeni yıkanmış gibi.",
+        "options": [
+          "Mutfağın zemini",
+          "Yıkanan yemek tepsisi"
+        ],
+        "answer": 1
+      },
+      "discovery": "Tepsinin altına unla adının ilk harflerini yazıyorsun. Tertemiz dönüyor. Yalnızca küçük bir el iziyle ilk nöbetinin tarihi kalmış.",
+      "consequences": [
+        "Küçük aşçı seninkinin yanına kendi el izini koyuyor. Yukarıda bir sayfa çevriliyor. Tarih bir yıl ilerliyor.",
+        "Cebine bir kaşık düşüyor. Kavisinde, aşağı katta kendinden büyük bir tepsi taşıyan bir çocuk görüyorsun."
+      ]
+    }
   },
   {
     "id": "orchid-ridge",
@@ -3074,7 +4281,24 @@
         "ending": "Cilalı pirinci demiryoluna doğru çeviriyorsun. Sürücü kılavuzun yanında durur. Akşama doğru bir kurtarma ekibi tepeye tırmanıyor. Siz tüm koloninin ilk çizimini bitirirken korucu eskiz defterinizi sabitliyor."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Kâğıt kayığın çıktığı yeri bul",
+      "action": "Korucunun bıraktığı kayığın suya indiği yere nasıl dönersin?",
+      "investigation": {
+        "clue": "Pirinç yüzey kâğıdının ucunu kıvıracak kadar sıcak. Kenara varana kadar çizik sandığın oluktan incecik soğuk su akıyor.",
+        "options": [
+          "Akıntıya karşı ilerleyerek",
+          "Kayıkla birlikte sürüklenerek"
+        ],
+        "answer": 0
+      },
+      "discovery": "İlk katın altında kırık bir korkuluğun karakalem çizimi var. Pirinç haritadan tanıyorsun. Kanalın bir kolu tam altından geçiyor.",
+      "consequences": [
+        "Korkuluk dumanın içinde yolunu gösteriyor. Islak kâğıttan bir şerit defterinde tek taç yaprağın yanında kuruyor.",
+        "Tren ekibi çizimdeki korkuluğu tanıyor. Yanında durup kanala bir lamba sarkıtıyorlar."
+      ]
+    }
   },
   {
     "id": "glass-tide",
@@ -3106,7 +4330,24 @@
         "ending": "Cama şekil veren makineyi izole ediyorsunuz. Kışın taş ocağı atıklarından bir duvar oluşturabilir. Arşiv gitti. Annen pazar günlerini eski mülk sınırlarını ezberden çizerek geçiriyor."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Eski kıyının geçidini belgele",
+      "action": "Yıkımdan önce halkın kullandığı basamakları hangi kayıtta bulursun?",
+      "investigation": {
+        "clue": "Büyütecin altında bir cam tanesinde çamurlu ayak izleri seçiliyor. Sonraki adım başka bir tanede. Bina bitmiş, güneş başlamış.",
+        "options": [
+          "Cam fiyatları listesinde",
+          "Kıyının ölçüm krokisinde"
+        ],
+        "answer": 1
+      },
+      "discovery": "Kroki atölyeden geçen dar bir yol gösteriyor. Annen musluklar donduğunda o basamaklardan kovalarla indiğini hatırlıyor.",
+      "consequences": [
+        "Aileler duvarı içeri çekerken geçidi açık tutuyor. Yeni plajın ilk yolu krokideki çizgiyi izliyor.",
+        "Atölye bir şartla yerinde kalıyor. Basamaklara inmek isteyenler için sahibi her sabah iki kapıyı da açacak."
+      ]
+    }
   },
   {
     "id": "paper-wolf",
@@ -3138,7 +4379,24 @@
         "ending": "Zil çaldığında nöbet defterinden adın silindi. Kurdu kucağına alıp köprünün altına indin. Çocuklar onu görünce sana da bir çift kâğıt kanat katladılar."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Gizli imzayı bul",
+      "action": "İlk sayfayı bozmadan ikinci çizimi nasıl görürsün?",
+      "investigation": {
+        "clue": "Kurt yüzünü mangaldan kaçırıyor. Alev her yükseldiğinde ensesindeki kâğıt tüylerin altında ince bir yazı beliriyor.",
+        "options": [
+          "Çan çalmadan sayfaları yak",
+          "İki sayfayı birlikte ışığa tut"
+        ],
+        "answer": 1
+      },
+      "discovery": "Daha küçük bir el arka yüze kurdun çevresini çizmiş. Kulaklar sınır haritasındaki iki adayla çakışıyor.",
+      "consequences": [
+        "Kayıkçı adaların arasından geçiyor. Gün doğduğunda ikisi de yeni sınırın aynı yanında kalmış.",
+        "Çizimi istifanın içine katlıyorsun. Kâğıt yanınca geriye bembeyaz külden iki küçük ada kalıyor."
+      ]
+    }
   },
   {
     "id": "ink-calendar",
@@ -3220,7 +4478,24 @@
         "ending": "Her aile çamaşır makinesini asıl depozito karşılığında değiştirir. Defter tam olarak dengelenir. Son zarfta nehrin yukarısındaki eski bir yaya köprüsünün haritasını bulacaksınız. Bir sonraki teslimattan önce yeniden açılır."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Paketlerin kime gittiğini kanıtla",
+      "action": "Çanın sesine güvenmeden belediye başkanıyla paket arasında nasıl bağ kurarsın?",
+      "investigation": {
+        "clue": "Eski köprünün altındaki taşlara iki ince iz oyulmuş. Son kalas söküldükten çok sonra bile bir el arabası kıyıya inmeyi sürdürmüş.",
+        "options": [
+          "Ambalajdaki imzalı makbuzla",
+          "Köprünün altındaki yankıyla"
+        ],
+        "answer": 0
+      },
+      "discovery": "Makbuzda ikinci bir paketin numarası var. Memurun defterinde sonraki satırda yalnızca karşı kıyıdaki köyün adı yazılı.",
+      "consequences": [
+        "Boş satır yeni seferin ilk kaydı oluyor. Karşıdan bir çocuk kurşun kalemle imzalanmış bir makbuz getiriyor.",
+        "Pullardan birinin kenarına aynı numara delinmiş. Bir aile hiç ulaşmayan paketi onunla geri alıyor."
+      ]
+    }
   },
   {
     "id": "lift-test",
@@ -3252,7 +4527,24 @@
         "ending": "Işıkları açtın ve seyircileri yerlerinde beklettin. Koro son kişiye kadar çıktı. Müzenin teknik ekibi gevşeyen askıyı buldu. Ertesi hafta konser bahçede, gökyüzünün altında tamamlandı."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Koronun üstündeki kör noktayı bul",
+      "action": "Kaburganın soliste ne kadar yaklaştığını nereden görürsün?",
+      "investigation": {
+        "clue": "Şef her şarkıcıyı görebiliyor ama ışıklar kabloları saklıyor. Kulisten bakınca perdenin önünde ağır ağır dönen metal bir kanca seçiyorsun.",
+        "options": [
+          "Yukarıdan çizilmiş oturma planından",
+          "Sahnenin yanından"
+        ],
+        "answer": 1
+      },
+      "discovery": "Sahne amiri kaburgayı perdedeki bir dikişle hizalıyor. Motor her tıkladığında aradaki boşluk biraz daha kapanıyor.",
+      "consequences": [
+        "Davulcu dikişi işaret alıyor. Kaburga nota sehpalarının hizasına inmeden son sıra da sahneden çıkıyor.",
+        "Amir inceleme ekibi için dikişe bir bant yapıştırıyor. Kaydın son saniyelerinde kaburga hâlâ o işaretin altına iniyor."
+      ]
+    }
   },
   {
     "id": "rehearsal",
@@ -3284,7 +4576,24 @@
         "ending": "Müşteri kâğıdı delip siparişi iptal etti. Paltoyu giyip senin evine yürüdü. Annen kapıyı açtı. Arkasından bağırmak istedin ama kumaş kaplı bir başın içinde sesin çıkmadı."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "İkinci ölçüyü kontrol et",
+      "action": "Terzi kumaşı kesmeden önce kol boyunu nereye işaretlerdi?",
+      "investigation": {
+        "clue": "Aynanın yanındaki çivide kâğıttan bir kol asılı. Öteki kalıplarda müşteri numarası var. Buna küçükken elinin çevresini çizmişler.",
+        "options": [
+          "Mezar taşı siparişine",
+          "Kâğıt kalıba"
+        ],
+        "answer": 1
+      },
+      "discovery": "Kalıbın kenarında hilal biçiminde bir oyuk var. Koluna tuttuğunda açıklıktan çocukken yanan bileğin görünüyor.",
+      "consequences": [
+        "Usta oyuğu bir yamayla örtüyor. Aynadaki çocukluğun cama vurmayı bırakıyor.",
+        "Müşteri iğneyi hilalin içinden geçiriyor. Bileğinde, eskiden yanık izinin olduğu yerde bir an soğuk bir uç hissediyorsun."
+      ]
+    }
   },
   {
     "id": "sand-organ",
@@ -3316,7 +4625,24 @@
         "ending": "Boruları oyuklara yerleştirirsiniz ve çocuğun ritmini çalarsınız. Amcan bu melodiyi kamptan tanıyor. Tam ilk gezginin taşı kenara ittiği sırada iplerle birlikte gelir."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "İkinci hava deliğini bul",
+      "action": "Çatlağın üstünde bir bez parçası titriyor. Havanın yönünü ses çıkarmadan neyle anlarsın?",
+      "investigation": {
+        "clue": "Kum bir tanesi dışında bütün oyukları doldurmuş. Açık kalan deliğin çevresindeki küçük halka, uyuyan birinin göğsü gibi inip kalkıyor.",
+        "options": [
+          "Deliği örten ağır bir taşla",
+          "Kumaştan sarkan bir iplikle"
+        ],
+        "answer": 1
+      },
+      "discovery": "Çocuk ritme her ara verdiğinde iplik içeri çekiliyor. En uzun borunun öte yanında odaya hava veren bir açıklık daha var.",
+      "consequences": [
+        "Son yolcunun saçında bezinden kopmuş bir iplik var. Su ulaşmadan önce o ulaşmış.",
+        "İkinci grup dar açıklıktan cevabı duyup ritme katılıyor. Kurtarıcılar sesi iki taraftan izliyor."
+      ]
+    }
   },
   {
     "id": "winter-inn",
@@ -3348,7 +4674,24 @@
         "ending": "Kardeşler ikinci anahtarı küçük olana verdiler. Baharda ikiniz hanı birlikte işlettiniz. Her akşam ormana üç tas çorba bıraktınız. Bir gece boş tasların yanında aile resmini buldun."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Dördüncü izi oku",
+      "action": "Ayının üç yolcudan önce geldiğini ne gösterir?",
+      "investigation": {
+        "clue": "Eşikteki kar kat kat ezilmiş. En altta kocaman bir pençe öyle derin iz bırakmış ki birisi orada karo eksik sanmış.",
+        "options": [
+          "Yeni ayak izlerinin üstündeki bir pençe izi",
+          "İlk çizme izinin altında kalmış bir pençe izi"
+        ],
+        "answer": 1
+      },
+      "discovery": "En eski iz sobanın önünde bitiyor. Aile resminin köşesinde, camın altında tek bir beyaz kıl var.",
+      "consequences": [
+        "Beyaz ayı pençesini eski izin üstüne bastırıyor. Döşeme açılıyor. Annenin kışlık battaniyeleri koyduğu odadasın.",
+        "Sakladığın anahtar sobanın altındaki kutuyu açıyor. İçinde çocukluk fotoğrafındaki kurdeleyle bağlanmış bir tutam beyaz kürk var."
+      ]
+    }
   },
   {
     "id": "coal-cart",
@@ -3471,7 +4814,24 @@
         "ending": "Taş ocağının girişindeki sabit hattan jandarmayı aradın. Ekip çocukları aldı. Şoför kaybolduğunu kabul etti. Defteri geri verdiğinde çocuk arka sayfaya köyün yolunu çizmişti."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Tabelanın eski yönünü doğrula",
+      "action": "Okun yol çalışmasından önce nereyi gösterdiğini hangi fotoğrafta görürsün?",
+      "investigation": {
+        "clue": "Çocuk defteri arka cama dayamış. Sisin içinde beyaz sayfa, ardında çok daha güneşli bir yol görünen ikinci bir ön cama benziyor.",
+        "options": [
+          "Defterdeki sabah fotoğrafında",
+          "Şoförün paltosunun yakın çekiminde"
+        ],
+        "answer": 0
+      },
+      "discovery": "Şoförün arkasındaki ok okulu gösteriyor. Aynı tabela şimdi taşocağına dönük. Çevrilirken direkte parlak bir çizik bırakmış.",
+      "consequences": [
+        "İşçi bir arkadaşını yol ayrımına gönderiyor. Sonraki servis siste durmadan okula varıyor.",
+        "Kontrol noktasında tartışmayı fotoğraf bitiriyor. Şoför dönüş yoluna çıkmadan tabelayı düzeltiyorlar."
+      ]
+    }
   },
   {
     "id": "mackerel-run",
@@ -3503,7 +4863,24 @@
         "ending": "Kanal, batık basamaklardan oluşan bir uçuşla sona eriyor. Herkes ayakkabı ve aletlerle kıyıya tırmanıyor. Tören dalgakıranda başlarken, geri dönen dalga karaya oturmuş tekneleri serbest bırakır."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Eski geçidi işaretle",
+      "action": "Dedenin söylediği türkünün eski olduğunu hangi ayrıntı gösteriyor?",
+      "investigation": {
+        "clue": "Gelin son kıtadan önce soluklanıyor. Ötedeki en yaşlı kürekçi onun hiç duymadığı bir dizeye çoktan başlamış.",
+        "options": [
+          "Son kıtada yeni mendirek yok",
+          "Düğün çiçeklerinin rengi"
+        ],
+        "answer": 0
+      },
+      "discovery": "Gelinin tekneleri döndürdüğü vuruşta deden eskiden bir sığlığın adını söylerdi. Yeni duvar güvenli rotayı değiştirmiş.",
+      "consequences": [
+        "En yaşlı kürekçi yeni sözleri eskilerinin yanına yazıyor. Düğünde ilk kıtayı gelinle birlikte söylüyor.",
+        "Eski sığlığa yüzen bir fener bırakıyorsun. Son tekne duvarı izleyip karaya oturmak yerine ışıkta dönüyor."
+      ]
+    }
   },
   {
     "id": "marble-debt",
@@ -3535,7 +4912,24 @@
         "ending": "Kızın yüzünü komutanın çizdiği miğferin altına yerleştirdin. Açılışta ikisi yan yana durdu. Kız maaşını köprüden geçen yolcular için bir aşevi kurmaya harcadı."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Kalkandaki isimleri geri getir",
+      "action": "Heykelin yüzünü değiştirmeden on dört ailenin adını nereye işlersin?",
+      "investigation": {
+        "clue": "Atölyenin önünde bir kadın elinde tencereden kesilmiş bir metal parçasıyla bekliyor. Kocası tamir ettiği her şeye adını kazırmış.",
+        "options": [
+          "Kalkanın çevresine",
+          "Boyalı tek bir göz kapağının altına"
+        ],
+        "answer": 0
+      },
+      "discovery": "Metalin kenarındaki perçinlerin arasına on dört ince levha sığıyor. Her aile bir ismi tanıdık bir el yazısıyla getiriyor.",
+      "consequences": [
+        "Aynaya bakan herkesin yüzünü adlar çevreliyor. Ödeme günü kâtip tek mirasçı çağırmak yerine isimleri tek tek okuyor.",
+        "Küçük bir kız kalkanın kenarını parmağıyla izleyip babasının adında duruyor. Komutan eldivenlerini çıkarıp onu yukarı kaldırıyor."
+      ]
+    }
   },
   {
     "id": "tile-courtyard",
@@ -3617,7 +5011,24 @@
         "ending": "Elektrikçi, fotoğrafçının bir modeli sığ bir tanka indirdiğini hatırlıyor. Anten arkasındaki eve aitti. Aile, orijinal negatifin yanında minyatür kiliseyi de müzeye bağışlıyor."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Köyün ölçeğini sınayacak bir iz bul",
+      "action": "Gerçek boyutlu bir sokakta evden eve değişmemesi gereken ölçü hangisi?",
+      "investigation": {
+        "clue": "Antenin gölgesi sokağa keskin bir çizgi düşürmüş. Yol uzakta daralması gerekirken gölgenin ucundaki taşlar birden genişliyor.",
+        "options": [
+          "Aynı boy kaldırım taşlarının aralığı",
+          "Farklı ağaçların boyu"
+        ],
+        "answer": 0
+      },
+      "discovery": "Sokağın ortasında taşların boyu değişiyor. İnce bir ek yeri, yolu atölye kapısından geçebilecek parçalara bölüyor.",
+      "consequences": [
+        "Kadın gösterime bir sokak parçası getiriyor. Babası altında o evlerde yaşayanların adlarını yazmış.",
+        "Kablo ekibi iki parçanın birleştiği yeri tanıyor. İşçilerden birinde büyüdüğü evin minik pirinç kapısı hâlâ duruyor."
+      ]
+    }
   },
   {
     "id": "dark-water",
@@ -3649,7 +5060,24 @@
         "ending": "Planda havuza çıkmayan ikinci bir geçit vardı. Ekip dekorcuya oradan ulaştı. Adam avucunu açtığında setteki kayıp çocuğun bilekliğini gösterdi. Çocuk geçidin öbür ucunda uyuyordu."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Su altı görüntüsünün canlı olduğunu doğrula",
+      "action": "Kameranın o anı gösterdiğini hangi ayrıntı kanıtlar?",
+      "investigation": {
+        "clue": "Kameraman kuru ekipmanı toplamış. Yalnızca su altı ekranı açık. Köşesinde kırmızı bir yansıma adım adım ilerliyor.",
+        "options": [
+          "Çalışan stüdyo saatinin sudaki yansıması",
+          "Eski dekor planına çizilmiş saat"
+        ],
+        "answer": 0
+      },
+      "discovery": "Yansıyan saniye ibresi havuzun üstündeki saatle birlikte ilerliyor. Her dakika dolmadan hemen önce suyun altında bir parmak eski bölmeyi gösteriyor.",
+      "consequences": [
+        "Ekip işareti kaydedip pompaları durduruyor. Dekorcu sonradan anlatıyor. Saat vurmadan az önce boru titriyormuş.",
+        "Teknisyen parmağın yönünü planla karşılaştırıp kayıp kontrol kapağını buluyor. Dekorcu elinde hâlâ kalemle oradan çıkıyor."
+      ]
+    }
   },
   {
     "id": "cedar-box",
@@ -3681,7 +5109,24 @@
         "ending": "Kar mükemmel durumda adaya ulaşıyor. Kadın bunu okul çocukları arasında paylaştırıyor. Dönüş yolculuğunda, onların kış çizimleriyle dolu bir sedir kutusu taşıyorsun."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "İlk kar tanesini sakla",
+      "action": "Kar kristalini erimeden çizebilmek için hangi yüzeye bırakırsın?",
+      "investigation": {
+        "clue": "Kadın siparişle birlikte bir soru listesi de yollamış. Sonuncusu şu. Yılbaşı kartlarındaki küçük yıldızlar gerçek mi, yoksa kuzeyli matbaacıların âdeti mi?",
+        "options": [
+          "Güneşte ısınmış kutu kapağına",
+          "Balıkçıların buzunda soğutulmuş tabağa"
+        ],
+        "answer": 1
+      },
+      "discovery": "Kadın soğuk tabakta tek kristalin altı kolunu seçebiliyor. Uçları erimeden dökülmüş unun üstüne şeklini çiziyor.",
+      "consequences": [
+        "Torunu gözlüğünü silerken undaki altı çizgiyi görüyor. Büyükannesinin çizimini bir pencere camına kazıtıyor.",
+        "Sedir kutusundaki her resimde altı kollu bir yıldız var. Çocuklar adanın ilk kış alfabesini hazırlamış."
+      ]
+    }
   },
   {
     "id": "lost-dialect",
@@ -3713,7 +5158,24 @@
         "ending": "Başkan iki çuval için makbuz aldı. Ejderha da depolama masrafını hesapladı. Kasaba borcunu ödemek için mağaranın önüne bir değirmen kurdu. İlk çırak sen oldun."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "İlk buğday kaydını bul",
+      "action": "Baban anlaşmayı imzalamadan önce kasabanın ödemeye ne dediğini nereden öğrenirsin?",
+      "investigation": {
+        "clue": "Ejderha tartışmalı kelimeyi iki kez söylüyor. İlkinde yaşlılar eğiliyor. İkincisinde çocuklar ellerini uzatıyor. Masadakilerden hiçbiri bunu garipsemiyor.",
+        "options": [
+          "Bu sabah gelen ödeme emrinden",
+          "Önceki hasadın defterinden"
+        ],
+        "answer": 1
+      },
+      "discovery": "Kurutulmuş bir başak, gönüllü armağanın ilk kez yazıldığı sayfayı ayırıyor. Zorunlu ödeme anlamına gelen sözü başka biri eklemiş.",
+      "consequences": [
+        "Soruşturma iki mürekkebin karşılaştırılmasıyla başlıyor. Babandan anlaşma günü kullandığı kalemi getirmesi isteniyor.",
+        "Değirmenci en eski çuvallara faiz işletmiyor. İlk armağanı unutmamak için başağı terazinin üzerine asıyor."
+      ]
+    }
   },
   {
     "id": "museum-code",
@@ -3795,7 +5257,24 @@
         "ending": "El yazısıyla yazılmış bir yasa tasarısı görüntüye giriyor. Ekstra kavanozlar personel kooperatifine aittir. Önceki yönetici, ödenmemiş siparişleri gizlemek için döner rafı kullanıyordu. Kahvaltıdan önce kavanozları geri verirsin ve hesabı kapatırsın."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Yerinden oynamayan kavanozu bul",
+      "action": "Raf döndüğünde hangi iz yerinde kalır?",
+      "investigation": {
+        "clue": "Aşçı, kimsenin oynatmaya cesaret edemediği çatlak bir kavanozu hatırlıyor. Sıvanın üstündeki hilal biçimli şeker lekesi hâlâ kavanozun dibine uyuyor.",
+        "options": [
+          "Duvardaki tebeşir çizgisi",
+          "Kavanozun üstündeki etiket"
+        ],
+        "answer": 0
+      },
+      "discovery": "Çizgi sığ bir oyuğu gösteriyor. İçinde ilk vişne partisi için çamaşırhane çalışanının adına kesilmiş bir makbuz var.",
+      "consequences": [
+        "Eksik ödemeyi bahçenin kasasına ekliyor. Seni ilk kavanozu dolduran ağaca götürüyor.",
+        "Kooperatif makbuzun kopyasını duvara çiviliyor. Yeni müdür dolabı her çevirişinde onu görecek."
+      ]
+    }
   },
   {
     "id": "sealed-cabin",
@@ -3827,7 +5306,24 @@
         "ending": "Kadın kaynağının kız kardeşiydi. Haberde eksik bıraktığın tanıklığı getirmişti. Tünelde üç kişi aynı kompartımanda buluştunuz. Tren çıktığında düzeltme yazın editörün masasına ulaşmıştı."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Trendeki anonsu doğrula",
+      "action": "Canlı bir bağlantıyı dünkü kayıttan hangi sesle ayırt edersin?",
+      "investigation": {
+        "clue": "Tekerlekler her makastan geçtiğinde kadın sesi kısıyor. Gürültü bir an kesilince aynı anonsu kısa arayla iki kez duyuyorsun.",
+        "options": [
+          "Bir sonraki durağın her gün okunan adıyla",
+          "Az önce duyurulan peron değişikliğiyle"
+        ],
+        "answer": 1
+      },
+      "discovery": "Tavandaki hoparlörden duyduğun peron değişikliği bir saniye sonra telefondan da geliyor. Karşıdaki kişi bu trende.",
+      "consequences": [
+        "Kondüktör görevlileri yeni perona gönderiyor. Tanık doğruca istasyon bürosunun aydınlığına çıkıyor.",
+        "Editörün iki kayıtta da yeni peron numarasını duyuyor. Düzeltme haberi görüşmenin saatiyle birlikte yayımlanıyor."
+      ]
+    }
   },
   {
     "id": "ladder-island",
@@ -3859,7 +5355,24 @@
         "ending": "Merdiveni beşik gibi yana doğru indiriyorsunuz. Kaptan paketi basamakların arasına bağlar. Öğretmeniniz küçük tekneden izliyor ve daha sonra buluşunuzun bir çizimini ada haritasına ekliyor."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Ustanın işaretini çöz",
+      "action": "Dalgalardan yansıyan ışıkla bilinçli bir işareti nasıl ayırırsın?",
+      "investigation": {
+        "clue": "Fenerin dolabında eski bir sınav kâğıdına sarılı kare bir ayna var. Yanlış yaptığın tek soru lambasız nasıl işaret verileceğiydi.",
+        "options": [
+          "Tek bir dalganın parlamasından",
+          "Düzenli aralıklarla üç kısa parlamadan"
+        ],
+        "answer": 1
+      },
+      "discovery": "Işıksız teknenin kenarından küçük bir ayna uzanıyor. Üç parlamanın ardından ustanın cevabını beklerken bıraktığı o uzun sessizlik geliyor.",
+      "consequences": [
+        "Mağaradan cevap veriyorsun. Ustan mercekle birlikte aynayı da yukarı uzatıp ikisini de saklamanı söylüyor.",
+        "Kayalıktan üç kısa ışıkla karşılık veriyorsun. Kaptan paketi çevirdikten sonra indiriyor. Cam artık kayalara bakmıyor."
+      ]
+    }
   },
   {
     "id": "glass-guard",
@@ -3891,7 +5404,24 @@
         "ending": "Prensesin sesi kuşatma hattını aştı. Karşı ordudaki ablası ateşi durdurdu. İki kardeş avluda buluştuklarında kırık pencerenin önünde ilk kez birbirlerini dinlediler."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Vitrayın ilk rengini bul",
+      "action": "Camın hangi bölümü yüzyıllar boyunca güneşten ve isten korunmuştur?",
+      "investigation": {
+        "clue": "Prenses ayakta durabildiğinden beri çerçevendeki harfleri parmağıyla izliyor. Bu akşam gevşeyen kurşun şeridin altından daha küçük harflerle ikinci bir satır çıkıyor.",
+        "options": [
+          "Açıkta kalan orta bölüm",
+          "Kurşun çerçevenin altındaki kenar"
+        ],
+        "answer": 1
+      },
+      "discovery": "Korunaklı kenar renksiz. İki çocuk bir yüze kırmızı, diğerine mavi boya sürüp kurumadan adlarını yazmış.",
+      "consequences": [
+        "Okulda bir kız imzalardan birini tanıyor. Camı çevirip büyükannesinin adını sınıfa okuyor.",
+        "İki kız kardeş de kendi yazısını tanıyor. Parçaları avludaki masada birleştirip güneş batmadan resmi tamamlıyorlar."
+      ]
+    }
   },
   {
     "id": "lock-tender",
@@ -3973,7 +5503,24 @@
         "ending": "Kör bir film eleştirmeni için haftalarca el yazısıyla yazılmış açıklamalar içeriyor. İki gönüllü programı aralarında paylaştırıyor. Mavi kenarlık ücretsiz bir koltuğu işaret eder. Yönetici asistanlar için ayrı bir sütun ekler."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "İki filmin birleştiği anı bul",
+      "action": "İki seyircinin de aynı anı işaretlemesi için hangi olayı seçersin?",
+      "investigation": {
+        "clue": "Yer gösterici koridorun yanına oturmana izin veriyor. Düdükle birlikte bölmenin iki yanında birer saat kadranı aydınlanıyor.",
+        "options": [
+          "Trenin perdeden kaybolduğu anı",
+          "Her seyircinin kendi biletini aldığı anı"
+        ],
+        "answer": 0
+      },
+      "discovery": "İki saat aynı karede duruyor. Makaralar arasındaki karanlıkta seyirciler yan yana oturmadan bir defteri el değiştiriyorlar.",
+      "consequences": [
+        "Makinist süre çizelgesini imzalıyor. Gişe görevlisi yeni eğitim koduyla bastığı ilk iki bileti çıraklara veriyor.",
+        "Eleştirmen gecenin kesintisiz anlatımını dinliyor. İkinci gönüllü, trenin perdeden taşan sesiyle başlıyor."
+      ]
+    }
   },
   {
     "id": "thin-ice",
@@ -4005,7 +5552,24 @@
         "ending": "Paten takımı güvenli hattı bayraklarla gösterdi. Kulaklıklar yeniden çalıştığında mikrofonu eline aldın. O gece gösterilen son film kıyıdaki küçük kafede, sessizce izlendi."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Kıyıya sırtını dönen seyirciye ulaş",
+      "action": "Kulaklık takmış, perdeye bakan biri hangi işareti fark edebilir?",
+      "investigation": {
+        "clue": "Altyazı görevlisinin önünde boş bir satır var. En gürültülü sahnelerde bile herkes akşam boyunca o ince beyaz şeridi izledi.",
+        "options": [
+          "Perdedeki parlak oku",
+          "Arka sıradan fısıldanan duyuruyu"
+        ],
+        "answer": 0
+      },
+      "discovery": "Bir çocuk iki koluyla oku taklit ediyor. Annesi arkasındakilere dönüp aynı hareketi yapıyor. İşaret son sıraya kadar ulaşıyor.",
+      "consequences": [
+        "Kamera sıra sıra kalkan kolları kaydediyor. Anne kıyıda buzdan çıkan grupları sayıyor.",
+        "Patenciler çocuğun hareketini bayraklarla tekrarlıyor. Çocuk kafede bütün biletlerin arkasına aynı oku çiziyor."
+      ]
+    }
   },
   {
     "id": "copper-saddle",
@@ -4037,7 +5601,24 @@
         "ending": "Mürettebat iki direk arasına brandadan bir sığınak geriyor. Dört sürücü, arkadaşlarını yokuş aşağı taşımak için yarışı terk eder. Deveniz, kurtarılan eyer sırtında dengelenmiş halde rahatça takip eder."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Eyerin altındaki işareti oku",
+      "action": "Dış yüzeyde silinen ahır numarasını nerede ararsın?",
+      "investigation": {
+        "clue": "Deriye küçük bir bakır pul gömülmüş. Yıllarca bir dize sürtünmekten öyle parlamış ki sayının yalnızca kenarı kalmış.",
+        "options": [
+          "Katlanmış deri kayışın altında",
+          "Uzaktaki kulenin duvarında"
+        ],
+        "answer": 0
+      },
+      "discovery": "Kayışın altındaki numara devenin katıldığı ilk yarışın numarası. Resmî parkur değiştiğinde binici eski eyeri saklamış.",
+      "consequences": [
+        "Binici numarayı tanıyınca devenin yavruyken çağrıldığı adı söylüyor. İki kulak birden ona dönüyor.",
+        "Bir gönüllü numarayı kurtarma formuna yazıyor. Eyer, eski parkurun haritasının yanına asılmak üzere ahıra dönüyor."
+      ]
+    }
   },
   {
     "id": "oath-boat",
@@ -4069,7 +5650,24 @@
         "ending": "Yolcuyu karşıya ücretsiz geçirdin. Parayı akıntıya bıraktın. Sabah kızın parayı yastığının altında bulup nehre geldi. İkiniz bir sonraki yolcuyu birlikte karşıladınız."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "İlk geçişteki imzayı incele",
+      "action": "Yolcunun görevi şahsen kabul ettiğini ne gösterir?",
+      "investigation": {
+        "clue": "Defterde ıslak parmakların neredeyse deldiği bir sayfa var. Tek bir imza dışında hepsi suya doğru eğiliyor. O imzayı atan kişi karşıdaki sırada oturmuş.",
+        "options": [
+          "Kendi el yazısıyla attığı imza",
+          "Yakınının onun adına verdiği söz"
+        ],
+        "answer": 0
+      },
+      "discovery": "İlk imzanın altında silik bir satır var. Anne baba çocuk adına imza atamaz. Kızının özenli yazısını tanıyorsun.",
+      "consequences": [
+        "Gün doğarken kızına adının altındaki boşluğu gösteriyorsun. İşe başlayacağı günü kendisi seçiyor ve seninle kıyıya yürüyor.",
+        "Parayı geri getirip sadece tanık olarak imzalıyor. İlk kez iki kişi birbirinin borcunu üstlenmeden bir yolcuyu karşılıyor."
+      ]
+    }
   },
   {
     "id": "empty-shelves",
@@ -4151,7 +5749,24 @@
         "ending": "Beyaz kristaller çözüldükçe küçük siyah harfler yüzeyde yüzer. Orijinal düğün çiftinden bir teşekkür mesajı görünür. Kızları aile tarifini tanıyor ve sizden bunu üç çocuğa da öğretmenizi istiyor."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Kayıp noktalama işaretini bul",
+      "action": "Koyu renk taneyi eritmeden şeklini nerede görebilirsin?",
+      "investigation": {
+        "clue": "Matbaacı sapı kırık bir büyüteç getirmiş. Altından bakınca taneler yanık şekerden çok minik bir dizgi çekmecesinden dökülmüş harflere benziyor.",
+        "options": [
+          "Kaynar şerbet dolu kaşıkta",
+          "Beyaz kâğıdın üstünde"
+        ],
+        "answer": 1
+      },
+      "discovery": "Tanelerden biri küçücük bir virgül. Davetiyedeki iki kelimenin arasına koyunca son satır bir ithafa dönüşüyor.",
+      "consequences": [
+        "Torunu virgülü tarif kitabının arasına saklıyor. Sattığı ilk pastanın üstünde siyah şekerle o ithaf yazıyor.",
+        "Üç çocuk harflerden önce noktalama işaretlerini yapmayı öğreniyor. Anneleri yıllar sonra başka bir düğün pastasında o virgülü tanıyor."
+      ]
+    }
   },
   {
     "id": "red-envelope",
@@ -4183,7 +5798,24 @@
         "ending": "Tanık lakabını duyunca avukatı tanıdı. Zarfı teslim etmeni ve ikinci bir ifade için kendisini beklemeni istedi. İtfaiyeciler seni aşağı indirdiğinde tanık merdivenlerde kızının elini tutuyordu."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "İfadenin teslimini belgele",
+      "action": "Kapalı zarfı kimin aldığını hangi kayıt gösterebilir?",
+      "investigation": {
+        "clue": "Asansörün tavan lambası söndü. Her saniye zarfın üzerinden küçük, yeşil bir ışık karesi geçiyor. Kapının öbür yanından yansıyor olmalı.",
+        "options": [
+          "Koridor kamerasının çektiği teslim anı",
+          "Asansörde bırakılmış imzasız not"
+        ],
+        "answer": 0
+      },
+      "discovery": "Kameranın saati parlak asansör kapısından yansıyor. Ekiplerin tam olarak ne zaman geldiğini kapılar açılmadan görüyorsun.",
+      "consequences": [
+        "Hâkim o dakikanın kaydını istiyor. Görüntüde zarf doğrudan senin elinden mahkemeye geçiyor.",
+        "Tanık ikinci ifadesine başlamadan saati gösteriyor. Kâtip iki anlatımı da verildikleri sırayla saklıyor."
+      ]
+    }
   },
   {
     "id": "river-stage",
@@ -4215,7 +5847,24 @@
         "ending": "Ejderhanın kafasını suya indirip sahnenin arkasına çekiyorsunuz. Rıhtımda oyuncuları kıyıya kovalıyor gibi görünüyor. Festival, şirketi bir sezon daha işe alır."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "En küçük kuklayı kurtar",
+      "action": "Tahta kuş sığlığa sürükleniyor. Kimseyi suya sokmadan hangi dekorla yakalarsın?",
+      "investigation": {
+        "clue": "Halatlar çözülmeden önce küçük bir kuşun ejderhanın burnuna konması gerekiyordu. Kuklacı dekorun ardında bir türlü gelmeyen işareti bekliyor.",
+        "options": [
+          "İlk sahnedeki balık ağıyla",
+          "Direğe sabitlenmiş ay maketiyle"
+        ],
+        "answer": 0
+      },
+      "discovery": "Tahta gagada katlanmış bir mektup var. Çocuk ejderhanın kuşu evine götürdüğü bir son yazmış.",
+      "consequences": [
+        "Kız kumlukta kendi finalini fener ışığında okuyor. Seyirciler ilk kez ejderhanın ardındaki sesi duyuyor.",
+        "Ejderha iskeleye varırken ağzından ipe bağlı bir kuş uçuyor. Yeni sezon çocuğun yazdığı sahneyle açılıyor."
+      ]
+    }
   },
   {
     "id": "empty-banner",
@@ -4247,7 +5896,24 @@
         "ending": "Birlik kışı kayıp mezarları işaretleyerek geçirdi. Genç asker babasını buldu. Yaşlı asker son kılıcı toprağa sapladı ve kimse ona emir vermeden nöbet tuttu."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Oylamayı kaybeden altı kişiyi dinle",
+      "action": "İlk deseni örtmeden ikinci deseni nereye işlersin?",
+      "investigation": {
+        "clue": "Kapıdaki nöbetçi sokağa bakan yüzde bir sancak görmek istiyor. Taşıyanlara dönük yüzde ne olacağı hakkında tek kelime etmiyor.",
+        "options": [
+          "İlk desenin üstüne boya sürerek",
+          "Kumaşın arka yüzüne"
+        ],
+        "answer": 1
+      },
+      "discovery": "Yaşlı asker kumaşı çeviriyor. Dikiş boyunca altı boş ilmek var. Karşı oy verenlerin her biri oraya farklı renkte bir şerit takabilir.",
+      "consequences": [
+        "İlk battaniyelerin arka yüzüne adlar işleniyor. Aileler kışın onları isimsiz mezarların üzerine örtüyor.",
+        "Mezar taşlarına diğer altı askerin dokuduğu şeritler sarılıyor. Bahar geldiğinde en gençleri kasabaya dokumayı okumayı öğretiyor."
+      ]
+    }
   },
   {
     "id": "missing-hour",
@@ -4279,7 +5945,24 @@
         "ending": "Unutulmuş bir kablo uluslararası bilet gişesine gidiyor. Kâtip kırk yıldır yabancı saati sadakatle kuruyor. Yüzünü penceresinin üzerine çıkarırsınız ve gereksiz onarımların parasını ödersiniz."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Silinen şehir adını bul",
+      "action": "Boyacının ulaşamadığı eski bir harf nerede kalmış olabilir?",
+      "investigation": {
+        "clue": "Girişin üstündeki olukta ince bir fırça var. Kılları iki renk boyayla sertleşmiş. Biri uluslararası biletlerle aynı yeşil.",
+        "options": [
+          "Kadranın yeni boyanmış ortasında",
+          "Metal bağlantı parçasının arkasında"
+        ],
+        "answer": 1
+      },
+      "discovery": "Bağlantı parçasının altında tek harf kalmış. Yuvadaki pirinç levhanın ilk harfiyle aynı. Eski boyanın izi ikinci kadrana uzanıyor.",
+      "consequences": [
+        "Boyacı kalan çizgiyi örnek alıyor. Bir sonraki tren gelmeden şehrin adı çiçek tezgâhından yeniden okunabiliyor.",
+        "Memur adı yeni tabelaya yazıyor. Kırk yıldır ilk kez bir yolcuya cevap verirken kendi saatini gösterebiliyor."
+      ]
+    }
   },
   {
     "id": "choir-vault",
@@ -4311,7 +5994,24 @@
         "ending": "Öksürüğün duvardaki hoparlörden geldiğini fark ettin. Görevliler sesi yan odaya kadar izledi. Kapı açıldığında çocuk dedesinin elini bırakmadı. Ertesi sabah banka iki oda için ayrı yoklama başlattı."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Öksürüğün hangi odadan geldiğini bul",
+      "action": "Hoparlörden gelen sesle odadaki sesi nasıl ayırırsın?",
+      "investigation": {
+        "clue": "Sayaç sesleri kaydediyor ama yerlerini göstermiyor. Kapanışın ardından sessizlikte öksürükten çok daha yakında ince bir metal sesi duyuluyor.",
+        "options": [
+          "Dahili hat susunca dinle",
+          "Ses sayacını yeniden oku"
+        ],
+        "answer": 0
+      },
+      "discovery": "Bağlantı kesilince hoparlör susuyor. Ama toplantı odasının duvarı arkasında bir çay kaşığı kalorifere vurmaya devam ediyor.",
+      "consequences": [
+        "Çocuk büyükbabasını uyanık tutmak için kaşığı nasıl kullandığını ekibe gösteriyor. Kaşığı bir bardak suyla geri getiriyorlar.",
+        "Hoparlör susunca görevli tıkırtıyı izliyor. Ertesi sabah banka kaloriferin yanına ayrı bir çağrı düğmesi koyuyor."
+      ]
+    }
   },
   {
     "id": "orchard-sea",
@@ -4466,7 +6166,24 @@
         "ending": "Kayıtta tren geçerken hava akımının yön değiştirdiği duyuluyor. İşçi, kayıp galerinin havalandırma deliklerini tanıdı. Belediye buruna inşaat izni vermeden önce galeriyi haritaya işledi."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Titreşimin kaynağını bul",
+      "action": "Gelgitin saati her gün değişiyor. Ses hep aynı dakikada duyuluyorsa hangi çizelgeye bakarsın?",
+      "investigation": {
+        "clue": "Gün ağarırken martılar beyaz kayalığa konuyor. Ses kıyıya varmadan hemen önce hepsi önce bir ayağını kaldırıyor, sonra ötekini.",
+        "options": [
+          "Yalnızca gelgit takvimine",
+          "Tren seferlerine"
+        ],
+        "answer": 1
+      },
+      "discovery": "Sabah yük treni yarmadan geçerken o akor duyuluyor. Kayalıktaki mikrofon tekerleklerin sesini kumsaldakinden önce alıyor.",
+      "consequences": [
+        "Makinist ses başladığında lokomotifin nerede olduğunu işaretliyor. Tam altında demir borunun ucunu buluyorsun.",
+        "İki kaydı üst üste koyunca tekerleklerin takırtısıyla hava uğultusu arasındaki gecikmeyi ölçüyorsun. Gizli geçidi haritaya işliyorsun."
+      ]
+    }
   },
   {
     "id": "harvest-banks",
@@ -4498,7 +6215,24 @@
         "ending": "Çiftçiler tohumun yarısını bir gecede taşırlar. Yol açık kalıyor ve meyveler iyi satılıyor. Gelecek yıl köy komşularından tohum satın alıyor ve en fakir tarlaları nadasa bırakıyor."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Bahara tohumluk ayır",
+      "action": "Onarım için ayrılan kalaslara dokunmadan tohumları nerede kuru tutabilirsin?",
+      "investigation": {
+        "clue": "Marangozlar kalasları suyun kıyısına dizmiş. Vadinin karşı yamacında, manastır kapısının üstündeki tahta makaranın hemen ardında bir kandil yanıyor.",
+        "options": [
+          "Manastırın çatı katında",
+          "Batı yolunun en alçak yerinde"
+        ],
+        "answer": 0
+      },
+      "discovery": "Tavan arasındaki eski kilenin üstünde iki köyün adı kazılı. Ambarcı, hasattan sonra borçlar ödenebilsin diye çuvalları ayrı ayrı kaydetmeyi öneriyor.",
+      "consequences": [
+        "Kayıkçılar ilk kuru tohumlarla birlikte eski kileyi de getiriyor. Suların kuşattığı köy ilk kez komşusuna tahıl verebiliyor.",
+        "Yol açılınca ambarcı çuvalları geliş sırasıyla dağıtıyor. Tüccarlar yük indirmeye başlamadan en yoksul çiftçi tohumunu alıyor."
+      ]
+    }
   },
   {
     "id": "sunday-plates",
@@ -4530,7 +6264,24 @@
         "ending": "On bir tabak satıyor ve birini mutfağı için saklıyor. Anneniz ilk halka açık performansını pazar meydanında veriyor. Daha sonra son mavi tabakta ona bir dilim portakallı kek ikram ediyor."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Annenin en sona sakladığı tabağı bul",
+      "action": "Birbirinin eşi on bir tabaktan hangisini her sabah kullandığını nasıl anlarsın?",
+      "investigation": {
+        "clue": "Annen çayını karıştırırken hep sekize kadar sayardı. Şimdi de yabancının kutuyu boşaltmasını beklerken parmakları havada küçük daireler çiziyor.",
+        "options": [
+          "Kutudaki tabakları yeniden say",
+          "Sırın aşındığı yeri ara"
+        ],
+        "answer": 1
+      },
+      "discovery": "Çay kaşığını dayadığı yerde ince bir hilal var. Adam o tabağı annenin tezgâh başında ilk kez dans ettiği gün aldığını hatırlıyor.",
+      "consequences": [
+        "Adam mercimeği o tabağa koyuyor. Akşamın sonunda annen en sevdiği dansın ritmini kaşıkla vurarak ona öğretiyor.",
+        "Mutfağındaki tek tabağın kenarında küçük bir hilal var. Her pazar annen bir kaşıkla geliyor, bir de tabağa koyacak sıcak bir şeyle."
+      ]
+    }
   },
   {
     "id": "cloud-forest",
@@ -4562,7 +6313,24 @@
         "ending": "Ölçer, köye yağmurla düşenden fazla suyu sisten topluyor. Rakamları gören ustabaşı en uzun ağaçlara dokunmadı. Platformlar artık kalıcı bir gözlem istasyonu."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Sarı bezin izini sür",
+      "action": "Kimse aşağı inmeden iki platform arasında ne gidip gelebilir?",
+      "investigation": {
+        "clue": "Tırmandıkça yol yaprakların ardında kayboluyor. Daha ilk platformu görmeden iki kez başının üstünden gergin bir telde dönen küçük bir tekerleğin sesi geçiyor.",
+        "options": [
+          "Yol kenarındaki ağaç",
+          "Tele asılı sepet"
+        ],
+        "answer": 1
+      },
+      "discovery": "Sepet katlanmış sarı bir bezle dönüyor. İçindeki kâğıda üç çocuk sırayla sis ölçerden okudukları değerleri yazmış.",
+      "consequences": [
+        "Çocuklar çizimini okulda ölçümlerin yanına asıyor. İçlerinden biri yoldan göremediğin ağaçları ekliyor.",
+        "En küçük gözlemci kayıtlarında bir günün eksik olduğunu fark ediyor. O sabah sınıf ölçeri onarırken sarı bezini cihaza bağlamış."
+      ]
+    }
   },
   {
     "id": "third-colour",
@@ -4594,7 +6362,24 @@
         "ending": "Ekip gece boyunca her iki gazetenin de kullanabileceği çizgili bir harita üzerinde çalışıyor. Tren boş gidiyor. Avansı iade edersiniz ancak harita bir sonraki seçim için standart plaka olur."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Yeniden sayım için baskıda yer bırak",
+      "action": "Oylar eşitken sonuç cetvelinde nereyi boş bırakırsın?",
+      "investigation": {
+        "clue": "Prova masasında bir başparmak tartışmalı bölgeyi örtüyor. O tek kare görünmeyince iki editör de önlerindeki bütün sayılarda anlaşıyor.",
+        "options": [
+          "Seçim tarihini",
+          "İtiraz edilen bölgenin toplamını"
+        ],
+        "answer": 1
+      },
+      "discovery": "Çırak baskı kalıbında küçük bir pencere açıyor. Sonuç kesinleşince sayfanın geri kalanına dokunmadan oraya yeni bir kalıp oturtabilecek.",
+      "consequences": [
+        "Şafakta istasyondaki düzeltme için tek kalıp yetiyor. Çırak boş bıraktığı provayı imzalı sonucun yanında saklıyor.",
+        "Haritacı pencereye taralı bölgelerin açıklamasını yerleştiriyor. Küçük kalıp gelecek yılın haritasına da uyacak."
+      ]
+    }
   },
   {
     "id": "lost-vowels",
@@ -4626,7 +6411,24 @@
         "ending": "Kartpostalların altında kırmızı kalemle oturuyor. Geceyi birbirinizin çevirilerini düzelterek geçirirsiniz. Son karttaki kelime annenizin doğduğu sokağın adıydı."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Kartpostaldaki eksik sözcüğü tamamla",
+      "action": "Yazıda eksik kalan ünlüyü nerede duyabilirsin?",
+      "investigation": {
+        "clue": "Kartlar mutfak penceresinin önünde geliş sırasına göre dizili. Rüzgârda köşeleri cama vuruyor. İkinizin de okuldan bildiği bir şarkının ritmi bu.",
+        "options": [
+          "Pulun renginde",
+          "Şarkıda sözcüğün söylendiği yerde"
+        ],
+        "answer": 1
+      },
+      "discovery": "İstasyon görevlisi ilk dizeyi ağır ağır söylüyor. Eksik ünlü üç vuruş sürüyor. Kız kardeşin o sesi sen gülmekten soluksuz kalana kadar uzatırdı.",
+      "consequences": [
+        "İkinci şarkıda o sesi sen uzatıyorsun. Kız kardeşin unuttuğun ikinci sesi söyleyerek koridordan geliyor.",
+        "Kırmızı kalemi sana uzatıyor. Bu kez yazıyı düzeltmeden boşluğa bir nota çiziyorsun."
+      ]
+    }
   },
   {
     "id": "sand-ink",
@@ -4658,7 +6460,24 @@
         "ending": "Direk, halatların aşındırdığı taş bir yuvaya oturuyor. Kilin altında eski bir gölden kalma kabuklar buldun. Yeni haritanda aynı çizgi, aralarında yüzyıllar olan iki yolculuğu anlatıyor."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Haritayı bozmadan mavi çizgiyi sına",
+      "action": "Güzergâhı ıslatmadan tek damlayı nereye bırakabilirsin?",
+      "investigation": {
+        "clue": "Çöl haritasının bir kenarı sertleşmiş. Işığa doğru bükünce ince bir tuz şeridi kopup beyaz toz hâlinde masaya dökülüyor.",
+        "options": [
+          "Kâğıdın boş kenarına",
+          "Yol ayrımının tek çiziminin üstüne"
+        ],
+        "answer": 0
+      },
+      "discovery": "Kenarda küçücük mavi bir yelken beliriyor. Marangoz doğu rüzgârında teknesinin ahşap direğini tam bu açıyla dikiyor.",
+      "consequences": [
+        "Marangoz yelkeni çizime göre ayarlıyor. Öğleye doğru tuz tüccarları ıslak düzlükte size doğru yaklaşan yelkeni seçiyor.",
+        "Yuvaya oturan direk küçük yelkenle aynı açıda duruyor. Çukura yağmur doldukça haritada ikinci bir çizgi beliriyor."
+      ]
+    }
   },
   {
     "id": "coalition-pier",
@@ -4690,7 +6509,24 @@
         "ending": "Balıkçı filosu ve bir yolcu bir deneme takvimini onaylıyor. Kaçırılan bir bağlantı, işe gidip gelen kişinin sabah vardiyasına mal olur. Bir dilekçeyle geri döner ve duruşma bitmeden kalıcı olarak erken ayrılma hakkını kazanır."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "En küçük teknenin de yanaşabilmesini sağla",
+      "action": "Gezici hemşirenin gelecek ay hangi saatlerde karaya çıkabileceğini nereden öğrenirsin?",
+      "investigation": {
+        "clue": "Hemşire teknesinin tahta ölçü çubuğunu getirmiş. Boyu liman duvarına boyayla çizilmiş ölçeğin ancak yarısına yetişiyor.",
+        "options": [
+          "Gelecek ayın gelgit cetvelinden",
+          "Meclisteki koltuk sayısından"
+        ],
+        "answer": 0
+      },
+      "discovery": "İnce tekne balıkçı teknelerinden daha sığ suda yanaşabiliyor. Meclis hâlâ oy sayarken hemşire iki çizelgede de kısa bir aralığı işaretliyor.",
+      "consequences": [
+        "İlk acil sefer o aralığa denk geliyor. Büyük tekneler tek bir yüksek su vaktini bile kaçırmadan yük boşaltıyor.",
+        "Deneme çizelgesinde acil seferler için ince bir boşluk var. Plana karşı oy veren kaptan bile bir kopyasını saklıyor."
+      ]
+    }
   },
   {
     "id": "one-chair",
@@ -4722,7 +6558,24 @@
         "ending": "Ön sırada fotoğrafı yeniden canlandırıyorlar. Fotoğrafı çimlerden çekiyorsunuz. Sopa onu orijinalinin yanına asınca yaşlı adam sonunda sandalyeyi katlamana izin veriyor."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Sandalyeyi tutan kişiyi bul",
+      "action": "Kadrajın dışında kalan biri nerede yansımış olabilir?",
+      "investigation": {
+        "clue": "Kaleci her cumartesi mendiliyle metalin hep aynı yerini siliyor. Sandalyenin geri kalanı yağmurdan grileşmiş.",
+        "options": [
+          "Oturma yerinin altındaki otlarda",
+          "Sandalyenin cilalı metal ayağında"
+        ],
+        "answer": 1
+      },
+      "discovery": "Eğri yüzeyde bir kadın görünüyor. Bir eliyle makineyi, ötekiyle sandalyeyi tutuyor. Kızı yüzüğü tanıyor.",
+      "consequences": [
+        "Kızı yukarı çıkmadan önce yüzüğü parmağına geçiriyor. Babası sandalyeyi bir zamanlar annesinin tuttuğu yerden kavrıyor.",
+        "Yeni fotoğrafta parlak ayağı kadrajda bırakıyorsun. Aradan yıllar geçse de kızı makinenin arkasında kimin durduğunu görebiliyor."
+      ]
+    }
   },
   {
     "id": "ceiling-garden",
@@ -4754,7 +6607,24 @@
         "ending": "Öğleden sonra her aynanın yakaladığı ışığı ayrı ayrı kaydettin. Müze bu ölçülerle çalışan bir maket yaptı. Artık çiçeklerin dönüşünü mağaraya girmeden izlemek mümkün."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Kış ışığını yeniden oluştur",
+      "action": "Aynı saatte kış güneşinin açısını yakalamak için lambayı nasıl oynatırsın?",
+      "investigation": {
+        "clue": "Aynalardan birinin eski pirinç menteşesi iki konumda kilitleniyor. En yakın yeşillikten hayli uzakta, alt çentiğe kuru bir ot sıkışmış.",
+        "options": [
+          "Ufka doğru indir",
+          "Tam tepeye kaldır"
+        ],
+        "answer": 0
+      },
+      "discovery": "Alçalan ışık yaz aynasını aşıp köklerin arkasındaki ince gümüş şeride vuruyor. Yansıma bir sıra solgun yaprağı aydınlatıyor.",
+      "consequences": [
+        "Mağaranın üstünde ikinci bir fide yastığı buluyorsun. Buraya yalnızca alttaki ayna kullanıldığında ışık düşüyor.",
+        "Kış ışığında iki ayrı çift baş harf okunuyor. İkinci çiftin sahibini demiryolunun ücret defterinde buluyorsun. O zamanlar çırakmış."
+      ]
+    }
   },
   {
     "id": "chess-factory",
@@ -4786,7 +6656,24 @@
         "ending": "Oymacı eksik parçaları eşleştirerek altı tahtayı daha tamamlar. Kuru salonda iki kişi ayrıldı. Tam yirmi dört oyun başlıyor. Pazartesi günü çırak yeni kurutma odasının sorumluluğunu üstlenir."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Her masaya iki ayrı renk ver",
+      "action": "Hangi değiş tokuştan sonra her masada yine bir beyaz, bir siyah takım kalır?",
+      "investigation": {
+        "clue": "Tezgâhın ucunda birbirinin eşi iki tahta şah boş bir tahtada karşı karşıya. Turnuva görevlisi sessizce birini ters çevirip tabanının rengine bakıyor.",
+        "options": [
+          "İki beyaz takımı aynı masaya koy",
+          "İki masanın siyah taşlarını takım hâlinde değiştir"
+        ],
+        "answer": 1
+      },
+      "discovery": "Çırak siyah taşların altına koyu bir örtü seriyor. Bir tahtada at, diğerinde fil eksik. İkisini de eksik takımların yanına ayırıyor.",
+      "consequences": [
+        "Çocuklar artan taşlarla okulda bir alıştırma masası kuruyor. En genç finalist orada öğrendiği ilk hamleyi ustaya gösteriyor.",
+        "Çırak örtüyü saklıyor. Yeni takımları üzerine dizdiğinde boşlukları bir bakışta görüyor, henüz cila kurumadan hatayı yakalıyor."
+      ]
+    }
   },
   {
     "id": "laundry-list",
@@ -4818,7 +6705,24 @@
         "ending": "Etikette çamaşırhanenin adresi yer almaktadır. Baban, onu tekrar görmek için bir bahaneye ihtiyacı olursa diye, bir paketi hazır tutması için katipe para ödedi. Annen gömlekleri eve götürür."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Dikişin altındaki tarihi oku",
+      "action": "Çamaşırhanenin işareti onca yıkamadan sonra nerede kalmış olabilir?",
+      "investigation": {
+        "clue": "Gömleklerden hafif bir sıcak pamuk kokusu geliyor. Yakalardan biri o kadar çok ütülenmiş ki iki dikişin kesiştiği yerde kumaş neredeyse saydam.",
+        "options": [
+          "Yağmurda kalmış ambalaj kâğıdında",
+          "Yakanın iç kıvrımında"
+        ],
+        "answer": 1
+      },
+      "discovery": "İlk tarihin altında bir tarih daha var. Aralarında tam bir hafta olan iki perşembe. Teslim alacak gömlekleri olmadığında bile annenle baban çamaşırhaneyi bahane edip buluşmuş.",
+      "consequences": [
+        "Annen ilk perşembeyi daire içine alıyor. O gün evin önünden ilk kez geçmiş, sana bir oda seçmişler.",
+        "Çamaşırhanenin sahibi tezgâhın yanında hâlâ iki kişilik bir sıra tutuyor. Son gömlek katlanırken annenle yan yana oturuyorsun."
+      ]
+    }
   },
   {
     "id": "cold-current",
@@ -4850,7 +6754,24 @@
         "ending": "Kemerin ardında su basmış bir kereste deposu var. Kirişlere kazınan tarihler gölün ne kadar yükseldiğini gösteriyor. Fotoğraflarından bordrolara hiç girmemiş işçilerin adları da okundu."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Soğuk suyun çıktığı yeri bul",
+      "action": "Kamera akıntıyla en soğuk noktadan uzaklaşıyor. Kaynağı aramak için hangi yöne gidersin?",
+      "investigation": {
+        "clue": "İskelede yüzücünün saçından bir tel kalmış. Buz önce iki uçtan eriyor. Tek bir talaş tanesinin çevresinde berrak bir damla asılı kalıyor.",
+        "options": [
+          "Akıntıyla birlikte ılık göle doğru",
+          "Akıntıya karşı, soğuk suya doğru"
+        ],
+        "answer": 1
+      },
+      "discovery": "İnce bir kabarcık dizisi çarka varmadan kemerin altında kıvrılıyor. Yüzücü saçına ilk buzun takıldığı dirseği gösteriyor.",
+      "consequences": [
+        "Değirmen duvarının ardındaki dar delikten aynı ritimle kabarcıklar çıkıyor. İzlerini sürerek gizli pınara ulaşıyorsun.",
+        "Kamera kerestenin yanında eski bir ölçü çubuğu buluyor. En soğuk mevsimi gösteren çizginin üstünde taze bir buz tabakası var."
+      ]
+    }
   },
   {
     "id": "shared-wind",
@@ -4882,7 +6803,24 @@
         "ending": "Mandıra ilk önce rüzgarı kullanıyor. Köy binası film için elle çalıştırılan projektörünü ödünç veriyor. Gönüllüler sırayla kola geçerler. Resim bazen çocukların hoşuna gidecek şekilde müziğin önüne geçiyor."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Solo boyunca projektörü kapalı tut",
+      "action": "Bütün elektrik soğutucuya giderken gösterinin hangi bölümü sürebilir?",
+      "investigation": {
+        "clue": "Meydanın iki ucunda sinemanın ve mandıranın saatleri görünüyor. Piyanist tam ortalarında durmuş, elinde bir kalemle katlanmış bir program var.",
+        "options": [
+          "Elektrikli projektörle film gösterimi",
+          "Akustik piyano girişi"
+        ],
+        "answer": 1
+      },
+      "discovery": "Piyanist karanlıkta tuşları yoklayarak açılışın süresini ölçüyor. Tepedeki mandıradan işaret gelene kadar seyirciyi salonda tutabilir.",
+      "consequences": [
+        "Seyirciler daha perde aydınlanmadan müzikten ilk sahneyi tanıyor. Görüntü belirirken müdür süt çanını çalıyor.",
+        "Köy salonunda piyanist karanlıkta başlıyor. Çocuklar son sandalyeleri onun sol elinin ritmine uyarak içeri taşıyor."
+      ]
+    }
   },
   {
     "id": "last-dub",
@@ -4914,7 +6852,24 @@
         "ending": "Şemsiyenin fayanslara damlamasını kaydediyorsunuz. Seyirci üçüncü düşüşte gülmeye başlıyor. Karanlıkta kız kardeşinin her zaman hayal ettiği cümleyi fısıldadığını duyuyorsun” dedi."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Esprinin altındaki sesi bul",
+      "action": "Eksik repliğin ardından odada kalan sesler hangi kayıttadır?",
+      "investigation": {
+        "clue": "Ses teknisyeni konuşmaları kısıyor. Geriye mutfağın sesi kalıyor. Kardeşinin her yeni ayakkabıyı cilalı zeminde kayarak denediğini hatırlıyorsun.",
+        "options": [
+          "Mutfağın ortam kaydında",
+          "Yeni seslendirme denemesinde"
+        ],
+        "answer": 0
+      },
+      "discovery": "Lastik bir taban fayanslarda iki kez gıcırdıyor. Oyuncu ikinci gıcırtıda gülmeye başlıyor. Kardeşinin o kadar kısa sürede cümleyi bitirmesi imkânsız.",
+      "consequences": [
+        "Çorapları sormadan önce biraz bekliyorsun. Galada kahkaha tıpkı stüdyodaki gibi ikinci gıcırtıda kopuyor.",
+        "İki gıcırtı arasında şemsiyeden su damlıyor. Oyuncu torunlarına dinletmek için o on bir saniyenin bir kopyasını istiyor."
+      ]
+    }
   },
   {
     "id": "lichen-road",
@@ -4946,7 +6901,24 @@
         "ending": "Buzulun eteğinde çimenlerin altında ikinci bir şerit buldun. İki çizgi, buzun eskiden nereye kadar indiğini gösterdi. Numaralı işaretin kalıcı ölçüm ağının ilk noktası oldu."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Likenin yaşını buzun yaşından ayır",
+      "action": "Yaşlı bir likeni genç buzun üstüne ne taşımış olabilir?",
+      "investigation": {
+        "clue": "İlk turuncu taşın üstü sıcak, altı buza yapışmış. Bir kenarındaki taze kırık likeni kâğıt gibi dümdüz kesmiş.",
+        "options": [
+          "Bulutun gölgesi",
+          "Yamaçtan kopan bir taş"
+        ],
+        "answer": 1
+      },
+      "discovery": "Taşın altı çıplak. Turuncu yüzü düşmeden çok önce güneş görmüş, sonra buzulun sırtında yoluna devam etmiş.",
+      "consequences": [
+        "Çıkıntıdaki oyuk taşa tam uyuyor. Başka bir kâşifin patika çizebileceği yere kaya düşmesi tehlikesini işaretliyorsun.",
+        "Buzulun eteğinde taşlar buzdan kurtuldukları sırayla dizilmiş. Turuncu şeride bakınca buzun nereden geçtiğini görüyorsun. Buradan yürünmez."
+      ]
+    }
   },
   {
     "id": "narrow-quay",
@@ -4978,7 +6950,24 @@
         "ending": "Pompa akşam saatlerinden önce çalışmaya başlıyor. Tahıl gemisi geceyi rıhtımın yanında geçirir. Tüccar, mürettebatın dönüş yolculuğu için tatlı su alması durumunda ücretin yarısından feragat etmeyi kabul eder."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Geminin ne kadar yükseldiğini ölç",
+      "action": "Yük boşalınca geminin dibinin sığlıktan kurtulup kurtulmayacağını nereden anlarsın?",
+      "investigation": {
+        "clue": "Geminin en altındaki rakamı yosun bürümüş. İlk araba uzaklaşırken bir tayfa uzun saplı fırçayla aşağı uzanıp beyaz çizgiyi ortaya çıkarıyor.",
+        "options": [
+          "Gövdedeki su çekimi işaretlerinden",
+          "Rıhtımdaki bayrağın yüksekliğinden"
+        ],
+        "answer": 0
+      },
+      "discovery": "Çuvallar karaya çıktıkça su çizgisi bir rakam aşağı iniyor. Kılavuz kaptan yeni değeri haritadaki en sığ yerle karşılaştırıyor.",
+      "consequences": [
+        "Kılavuz kaptan yeni ölçümün yanına imzasını atıyor. Son askıdaki tahıl bir sonraki limana kadar gemide kalabilir.",
+        "Onarım ekibi kaptanın cetveliyle bir direğe gelgit çizgileri çekiyor. Akşama doğru sıradaki kaptan rıhtıma ne zaman yanaşabileceğini görebiliyor."
+      ]
+    }
   },
   {
     "id": "small-change",
@@ -5010,7 +6999,24 @@
         "ending": "Görevli fidanı sulamayı üstleniyor. Parayla ağacın yanına bir bank alıyorsun. Pazartesi kadın elinde iki kese kâğıdıyla yürüyerek geliyor. Seni bostanların arasındaki kestirme yoldan eve götürüyor."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Boş koltuğun sahibini bul",
+      "action": "Hattı senden önce kimin kullandığını hangi kayıt gösterir?",
+      "investigation": {
+        "clue": "Yıllardır sürücü koltuğunun altında katlanmış bir tarife duruyor. Basılı hat havuzda bitiyor. Yeşil kalemle çizilmiş bir çizgi bahçelerin öbür ucuna kadar uzanıyor.",
+        "options": [
+          "Garajdaki eski nöbet çizelgesi",
+          "Bugün kesilen biletlerin toplamı"
+        ],
+        "answer": 0
+      },
+      "discovery": "Önceki şoför her cuma son durağın yanına küçük bir armut çizmiş. Kadın ilkini onu beklerken kendisinin çizdiğini hatırlıyor.",
+      "consequences": [
+        "Armudu küreğin sapına kopyalıyorsun. Artık her yeni şoför iki boş park yerinin arasında neden bir ağaç olduğunu öğreniyor.",
+        "Eski çizelgeyi bankın üstüne camlatıp asıyorsun. Kadın pazartesileri elinde kalemle geliyor, yolu hâlâ yürüyenlerin adlarını ekliyor."
+      ]
+    }
   },
   {
     "id": "harbour-below",
@@ -5042,7 +7048,24 @@
         "ending": "Tabletlerde tekneleri merdivenden çeken kadınların ücretleri yazıyor. İsimleri pazarın tabelalarına döndü. Müzisyen diyapazonunu yüz yıldır halatların sürtündüğü bir olukta buldu."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Eski su seviyesini belirle",
+      "action": "Yanaşan tekneler duvarda nasıl bir iz bırakmış olabilir?",
+      "investigation": {
+        "clue": "Diyapazon öyle bir yere düşmüş ki her nota ayak bileği hizasından geri dönüyor. Diz çökünce taşların arasından soğuk bir esinti geliyor.",
+        "options": [
+          "Bağlama halkalarının yanındaki aşınmış şerit",
+          "Pazar tezgâhlarının yeni boyası"
+        ],
+        "answer": 0
+      },
+      "discovery": "Duvar boyunca ahşap küpeşte yüksekliğinde koyu bir şerit uzanıyor. Diyapazon halkaya değince ses bütün şerit boyunca ilerliyor.",
+      "consequences": [
+        "Kesit çiziminde eski su çizgisi pazarın zemininin altında kalıyor. Balıkçılar rıhtımın eski kıvrımını hemen tanıyor.",
+        "Tabletlerdeki ödemeleri artık halkalarla eşleştirebiliyorsun. Duvarın en çok aşındığı yerlerde aynı isimler tekrar tekrar karşına çıkıyor."
+      ]
+    }
   },
   {
     "id": "garden-pact",
@@ -5074,7 +7097,24 @@
         "ending": "Görevli güneşli bir sınıfı geçici bir çocuk odasına dönüştürür. Domateslerin çoğu taşınmadan sağ kurtuldu. Sonbaharda üç grup bir yemeği paylaşıyor ve saklanan tohumlardan oluşan küçük bir zarfı bölüşüyorlar."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Hafta sonu sulamasını kayda geçir",
+      "action": "Cuma çıkan çocuklarla cumartesi gelen görevli nasıl haberleşebilir?",
+      "investigation": {
+        "clue": "Cuma öğleden sonrayla pazartesi sabahı arasında anahtar üç el değiştiriyor. Kimse ötekilerin hepsini tanımıyor. Yine de her biri aynı kavanozun önünde duruyor.",
+        "options": [
+          "İkisinin de katılamayacağı toplantıda konuşabilirler",
+          "Fidelerin yanına bir çizim bırakabilirler"
+        ],
+        "answer": 1
+      },
+      "discovery": "Bir çocuk domates fidesinin yanındaki kavanozun su seviyesini çiziyor. Pazar günü görevli ikinci bir çizgi çekip yanına havayı resmediyor.",
+      "consequences": [
+        "Çocuklar güneş alan pencerenin yanında suyun daha hızlı eksildiğini fark ediyor. İlk sıcak hafta sonundan önce kavanozları taşıyorlar.",
+        "Görevli çizimleri sınıfa asıyor. Her fasulye saksısında sıradaki kişiye ne kadar su kaldığını gösteren bir çizgi var."
+      ]
+    }
   },
   {
     "id": "apricot-stones",
@@ -5106,7 +7146,24 @@
         "ending": "Plakayı ters çeviriyorsun. Taşlar her yöne yuvarlanıyor. Noter geri döndüğünde seni her iki mülkün içinden geçen, çeşmenin yanında iki sandalyenin sığabileceği kadar geniş, dolambaçlı bir yol çizerken bulur."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Çocukken çaldığınız ıslığı hatırla",
+      "action": "Sınır taşlarını oynatmadan eski sözünüzün hangi kısmını sınayabilirsin?",
+      "investigation": {
+        "clue": "Kâğıt kuru meyve kokuyor. Arkasında farklı yüksekliklerde üç pürüzlü delik var. Aralarındaki mesafe mutfak duvarındaki kalem çizgilerinin aralığıyla aynı.",
+        "options": [
+          "Kâğıdın arkasındaki ezgiyi",
+          "Avlunun bugünkü fiyatını"
+        ],
+        "answer": 0
+      },
+      "discovery": "İlk üç notayı toplu iğneyle delmişler. Kâğıdı güneşe tutunca ezgi, ikinize de ıslık çalmayı öğrettiği duvarda beliriyor.",
+      "consequences": [
+        "Kuzenin ezginin ilk yarısını çalıp bekliyor. Her sabah kapıyı açmadan önce duvarın öbür yanından cevap veriyorsun.",
+        "Taşlar ışığın çizdiği desenin üstüne saçılıyor. İkinizden biri puanını sayamadan avlunun en küçük çocuğu ezginin iki yarısını da çalıyor."
+      ]
+    }
   },
   {
     "id": "star-well",
@@ -5138,7 +7195,24 @@
         "ending": "Gökbilimci kuyuyu çocuklara uzaklığın görünür konumu nasıl değiştirdiğini öğretmek için kullanmış. En küçük öğrencisi köyün haritacısı olmuştu. Yeni bir boncuk getirip aynı dersi bu kez o verdi."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Kayan boncuğun başlangıç noktasını bul",
+      "action": "Yedinci boncuk hareket ederken hangi işareti sabit kabul edebilirsin?",
+      "investigation": {
+        "clue": "Pirinçteki oluğun bir ucu parlamış. Boncuk elini çektiğin anda oraya yuvarlanıyor. Sanki kuşaklar boyunca küçük parmaklar ona nerede duracağını öğretmiş.",
+        "options": [
+          "Pirinç levhaya açılmış çentiği",
+          "Geçen bulutun yansımasını"
+        ],
+        "answer": 0
+      },
+      "discovery": "Boncuk çentiğin üstüne gelince karşı duvarda ikinci bir ışık noktası beliriyor. Kuyunun başındaki bir çocuk bile aşağı inmeden boncuğu oynatabilir.",
+      "consequences": [
+        "Gün doğarken bir çocuktan boncuğu geri çekmesini istiyorsun. Işık yeniden çentiğe geliyor. Şimdi bütün sınıf deneyi tekrarlayabilir.",
+        "Defterin kenarına küçük bir el iki noktayı ayrı ayrı çizmiş. İlk derste görüntüye güvenmeden önce aleti oynatmayı öğrenmişler."
+      ]
+    }
   },
   {
     "id": "two-casts",
@@ -5170,7 +7244,24 @@
         "ending": "Yazar tepede boşta kalan rolleri anlatıyor. Vadidekiler anlatıcı olmadan oynarken daha sessiz bir son keşfediyor. Oyunun basılı hâlinde iki son da yer alıyor. Yazar iki kasabaya da teşekkür ediyor."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "İki topluluğa ortak bir sahne işareti ver",
+      "action": "Kostümler hiç gelmese bile iki ekip de hangi işareti tanır?",
+      "investigation": {
+        "clue": "İki suflör defterinin son sayfasında aynı eski kahve lekesi var. Kostüm sorumlusu sayfaları yan yana tutunca leke, kimsenin tek başına prova etmediği bir repliği çevreliyor.",
+        "options": [
+          "Son girişten önce tekrarlanan repliği",
+          "Kayıp paltonun rengini"
+        ],
+        "answer": 0
+      },
+      "discovery": "Yazar iki ekibin de ezbere bildiği bir cümlenin altını çiziyor. Son kelimeden sonraki susuşta her kasabada başka bir oyuncu sahneye girebilir.",
+      "consequences": [
+        "Yeni oyuncular repliği birlikte söylüyor. İki salonda kahkaha farklı anlarda kopuyor ama fırtınadan önce iki perde de kapanıyor.",
+        "Tepede yazar repliği rüzgâra karşı söylüyor. Kulisten genç bir oyuncu, herkesin kesileceğini sandığı bölümle cevap veriyor."
+      ]
+    }
   },
   {
     "id": "weather-book",
@@ -5202,7 +7293,24 @@
         "ending": "Son okumayı annenin kusursuz sesiyle yapıyorsun. Komşu kanaryayı evine götürür. Her sabah saat yedide işe gitmek üzere yola çıkmadan önce açık pencereden melodiyi duyarsınız."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Banttaki sessizliği ölç",
+      "action": "Annenin sıcaklığı okuduktan sonra kuşu ne kadar beklediğini nereden öğrenebilirsin?",
+      "investigation": {
+        "clue": "Komşu kafesi annenin termometreyi koyduğu yere bırakıyor. Masadaki dar aşınma izi onu mikrofondan ne kadar uzaklaştırdığını gösteriyor.",
+        "options": [
+          "Kesilmemiş bir sabah yayınından",
+          "Basılı sıcaklık listesinden"
+        ],
+        "answer": 0
+      },
+      "discovery": "Bantta kuşa on bir saniye bırakıyor. Kuşun ötmediği sabahlarda günlüğün kenarında sıcaklığın yanında on bir kısa çizgi var.",
+      "consequences": [
+        "Mikrofona dokunmadan önce on bire kadar sayıyorsun. Komşu o susuşu tanıyor. Daha stüdyoda kimse konuşmadan yüzü gülüyor.",
+        "Sayıdan sonra yine on bir saniye bekliyorsun. Bir dinleyici telefon edip eskiden çayını bu sessizliğe göre demlediğini anlatıyor."
+      ]
+    }
   },
   {
     "id": "moss-letter",
@@ -5234,7 +7342,24 @@
         "ending": "Kasabanın kaynağına ikinci bir çerçeve kurdun. Çocuklar kendi haritalarını yosuna dokudu. İlk cevap kartı yaylaya bir çobanın cebinde ulaştı."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Desenin ilk ipliğini bul",
+      "action": "Yosun yayıldıktan sonra su altındaki battaniyenin hangi bölümü dokuma tezgâhındaki biçimini korur?",
+      "investigation": {
+        "clue": "Kartpostaldaki harfler parmağını bir yöne sürünce pürüzlü, öteki yöne sürünce düz. İnce bir yün lifi son harfi kesip köşeden dışarı uzanıyor.",
+        "options": [
+          "Sık dokunmuş kenarı",
+          "Akıntıda sürüklenen gevşek bir tutam"
+        ],
+        "answer": 0
+      },
+      "discovery": "Yeşilin altında çift kat iplik her köşede dönüyor. Dokumacı bütün battaniyeyi havuzdan çıkarmadan dönüşleri saymayı gösteriyor.",
+      "consequences": [
+        "Canlı kare kasaba bahçesinde büyüyor. Yeni yaprakların altında hâlâ görünen çift ipliği izleyerek deseni kimin dokuduğunu bulabiliyorsun.",
+        "Çocuklar dönüşleri iki renk yünle kopyalıyor. Bir ay sonra kaynak suyu tam bekledikleri yerde yeşil bir bordür çizmiş."
+      ]
+    }
   },
   {
     "id": "island-reserve",
@@ -5266,7 +7391,24 @@
         "ending": "Depozitoyu haftalık olarak küçük miktarlarda iade edersiniz. Çift, değirmenin yanında sessizce evlenir. Malzemeler geri geldiğinde, okul çocukları kırk küçük somun pişirip bunları bir alay halinde yeni evlilere teslim ediyorlar."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Son sabahın ekmeğini ayır",
+      "action": "Düğüne fazladan bir somun sözü vermeden önce neyi hesaba katmalısın?",
+      "investigation": {
+        "clue": "Dükkân sahibi her sabah kapının önüne örtülü bir sepet koyuyor. Açılışta sepet boş. Bu ekmeklerin unuysa kasa fişinde hiç görünmüyor.",
+        "options": [
+          "Düğün masasındaki mumları",
+          "Evlerin ayrılmış günlük payını"
+        ],
+        "answer": 1
+      },
+      "discovery": "Pay defterinin bir sayfası kapağa yapışmış. Tekneleri şafakta kalktığı için dükkân açılmadan ekmek alan aileler orada yazılı.",
+      "consequences": [
+        "Yeni evliler ilk sepeti limana ayırıyor. Sabahçılar dans bitmeden son tepsiye yetecek kestaneyle dönüyor.",
+        "Her haftanın ödemesi ayrı bir zarfa giriyor. Limandaki aileler boş zarfların üstüne gelecek vapurların tarihlerini yazıp geri getiriyor."
+      ]
+    }
   },
   {
     "id": "linen-screen",
@@ -5298,6 +7440,23 @@
         "ending": "Ödünç alınan bir slayt görüntüleyici duvardaki her kareyi büyütür. Gelin masanızdaki ritmi vuruyor. Oğulları, babalarının resmin hemen dışında küçük bir çocuğa doğru dans ettiğini keşfederler."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Dansın ritmini yeniden kur",
+      "action": "Eldeki iki kare arasında gelinin ne zaman yön değiştirdiğini nasıl anlarsın?",
+      "investigation": {
+        "clue": "Ketenin eteğinde eski sahneden ince bir toz çizgisi kalmış. Gelin bir tahtadan tanıdık bir gıcırtı duyana kadar ayağını ileri geri sürterek zemini yokluyor.",
+        "options": [
+          "Boş koltukları say",
+          "Hatırladığı adımları ona yeniden attır"
+        ],
+        "answer": 1
+      },
+      "discovery": "Topuğunu iki kez vurup üçüncü vuruşta bekliyor. İki fotoğraf arasındaki boşlukta eşinin ona yol vermek için dönmüş olması gerek.",
+      "consequences": [
+        "Aile perdenin arkasında dansa katılıyor. Bir dönüş boyunca torunlardan birinin gölgesi dansın eksik parçasına tam oturuyor.",
+        "İkinci kareyi bir vuruş daha tutuyorsun. Gelin görüntünün önüne geçiyor, gözlerini kapatıp dönüşü tamamlıyor."
+      ]
+    }
   }
 ]

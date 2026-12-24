@@ -1430,3 +1430,11 @@ body > .browse {
 .quest.side .puzzle input {
   min-width: 0;
 }
+.quest > .evidence:disabled {
+  color: var(--muted);
+  text-decoration: line-through;
+  cursor: default;
+}
+.quest > .evidence {
+  overflow-wrap: anywhere;
+}

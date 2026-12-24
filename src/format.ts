@@ -29,6 +29,8 @@ export function search(stories: Story[], q = "", lang: Lang = "tr") {
         ...(s.scenes ?? []),
         ...s.tasks,
         s.sideQuest?.goal,
+        s.sideQuest?.investigation?.clue,
+        ...(s.sideQuest?.investigation?.options ?? []),
         s.sideQuest?.action,
         s.sideQuest?.discovery,
         ...(s.sideQuest?.consequences ?? []),
@@ -45,7 +47,11 @@ export function markdown(s: Story, lang: Lang = "tr") {
       "# " + s.title,
       s.genre + " · " + s.minutes + " " + t.minutes,
       s.summary,
-      ...(s.scenes ?? []),
+      ...(s.scenes ?? []).flatMap((scene, i) =>
+        i === 1 && s.sideQuest?.investigation
+          ? [scene, s.sideQuest.investigation.clue]
+          : [scene],
+      ),
       "## " + t.cast,
       s.cast,
       "## " + t.rules,
@@ -58,6 +64,18 @@ export function markdown(s: Story, lang: Lang = "tr") {
         ? [
             s.sideQuest.goal,
             s.sideQuest.action,
+            ...(s.sideQuest.investigation
+              ? [
+                  ...s.sideQuest.investigation.options.map(
+                    (option, i) => i + 1 + ". " + option,
+                  ),
+                  t.solution +
+                    " · " +
+                    s.sideQuest.investigation.options[
+                      s.sideQuest.investigation.answer
+                    ],
+                ]
+              : []),
             ...(s.sideQuest.challenge
               ? [
                   t.solution +

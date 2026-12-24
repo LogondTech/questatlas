@@ -74,7 +74,24 @@
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "category": "horror",
     "addedAt": "2026-12-23T21:55:51+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Trova la seconda corda della campana",
+      "action": "Un nodo bagnato scivola oltre il gancio di ottone ogni volta che la trave gira. Dove puoi lasciare un segno che rimarrà fermo?",
+      "investigation": {
+        "clue": "La corda odora del catrame usato sul vecchio molo. Il porto ha sostituito tutti i pali di legno anni fa, eppure piccole scaglie di catrame fresco si staccano ancora dalle maniche.",
+        "options": [
+          "Sul nodo in movimento",
+          "Sul gancio"
+        ],
+        "answer": 1
+      },
+      "discovery": "Una linea di gesso sull'amo tocca un nodo diverso ad ogni giro. La corda è un anello. Un secondo paio di mani lo alimenta dal molo.",
+      "consequences": [
+        "Dopo il quarantesimo colpo, nel libro dei dazi appare il gesso su due palmi. Una stampa è molto più piccola della tua.",
+        "All'interno della scarpa sinistra trovi un'impronta digitale gessosa. Lasci il gancio abbastanza in basso da poter essere raggiunto da un bambino."
+      ]
+    }
   },
   {
     "id": "bahce",
@@ -247,7 +264,24 @@
     "source": "https://en.wikipedia.org/wiki/Vostok_1",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Separare i due rapporti di atterraggio",
+      "action": "Cosa ha portato Gagarin nell'ultima parte della sua discesa?",
+      "investigation": {
+        "clue": "Durante la discesa le strade del passeggero e del veicolo si sono separate. La notizia che la capsula aveva toccato terra non poteva più rispondere alla domanda che tutti a casa si ponevano.",
+        "options": [
+          "Il suo paracadute",
+          "Il sedile all'interno della capsula"
+        ],
+        "answer": 0
+      },
+      "discovery": "La capsula è atterrata sotto la propria tettoia. Gagarin l'aveva già lasciato. Una squadra di recupero potrebbe trovare un veicolo spaziale vuoto anche dopo un volo riuscito.",
+      "consequences": [
+        "Un raggio di ricerca tracciato soltanto attorno alla capsula avrebbe lasciato il pilota fuori dal centro della ricerca.",
+        "Un solo punto sulla mappa di un museo nasconde due viaggi. L'etichetta ora distingue l'atterraggio del pilota da quello della Vostok."
+      ]
+    }
   },
   {
     "id": "vostok-6",
@@ -281,7 +315,24 @@
     "source": "https://en.wikipedia.org/wiki/Vostok_6",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Controlla la richiesta di un appuntamento",
+      "action": "Cosa avrebbero potuto fare i due piloti durante l’avvicinamento?",
+      "investigation": {
+        "clue": "Immagina di provare a disegnare i loro percorsi su un mappamondo. Su questa scala, un polpastrello coprirebbe entrambi i veicoli spaziali, anche con chilometri di spazio vuoto tra di loro.",
+        "options": [
+          "Scambiare messaggi radio",
+          "Attracca le due navicelle spaziali"
+        ],
+        "answer": 0
+      },
+      "discovery": "Le loro voci superarono il divario in una frazione di secondo. Nessuno dei due piloti poteva coprire la distanza rimanente a piacimento.",
+      "consequences": [
+        "Nel registro di volo la conversazione appare accanto all'orario di massimo avvicinamento. Non fornisce alcuna prova di contatto fisico.",
+        "La distinzione cambia la mostra. I due posti si affacciano su finestrini separati, collegati solo tramite cuffie."
+      ]
+    }
   },
   {
     "id": "apollo-11",
@@ -315,7 +366,24 @@
     "source": "https://en.wikipedia.org/wiki/Apollo_11",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Recupera i secondi mancanti",
+      "action": "Chi continuava a gridare l'altitudine mentre Armstrong cercava il terreno libero?",
+      "investigation": {
+        "clue": "I numeri degli strumenti e le ombre sul terreno raccontavano parti diverse della stessa storia. Una patch di livello potrebbe essere troppo lontana. Uno più vicino potrebbe nascondere un masso.",
+        "options": [
+          "Buzz Aldrin",
+          "Michael Collins"
+        ],
+        "answer": 0
+      },
+      "discovery": "Aldrin poteva osservare gli strumenti mentre Armstrong guardava fuori. Collins stava girando intorno alla Luna a bordo di una navicella spaziale separata.",
+      "consequences": [
+        "L'ultimo tratto della discesa si legge diversamente con entrambe le voci presenti. Ogni chiamata dava ad Armstrong un nuovo limite sulla distanza che poteva volare.",
+        "Su un diagramma dell'atterraggio, l'orbita sopra il sito ora ha un nome. Collins doveva ancora riportare a casa gli altri due uomini."
+      ]
+    }
   },
   {
     "id": "voyager-2",
@@ -349,7 +417,24 @@
     "source": "https://en.wikipedia.org/wiki/Voyager_2",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Salva una fotografia sfocata",
+      "action": "Quando le istruzioni di tracciamento della telecamera hanno dovuto lasciare la Terra?",
+      "investigation": {
+        "clue": "Prova a seguire un volto che passa attraverso il finestrino di un treno. Nella penombra vicino a Nettuno la telecamera aveva bisogno di tenere fermo quel volto in movimento per molto più tempo.",
+        "options": [
+          "In quell'istante la persiana si aprì",
+          "Ore prima dell'esposizione"
+        ],
+        "answer": 1
+      },
+      "discovery": "Quando gli ingegneri riuscirono a vedere un'inquadratura sfocata, la navicella spaziale aveva già lasciato il luogo da cui aveva scattato la foto.",
+      "consequences": [
+        "I dettagli nitidi della fotografia registrano una previsione del movimento della fotocamera e una caratteristica di Nettuno.",
+        "La distanza dalla Terra appartiene alla didascalia. Spiega perché una correzione inviata dopo un'esposizione di prova potrebbe arrivare troppo tardi."
+      ]
+    }
   },
   {
     "id": "hubble-repair",
@@ -383,7 +468,24 @@
     "source": "https://en.wikipedia.org/wiki/STS-61",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Tenete conto dello strumento mancante",
+      "action": "Cosa occupava lo spazio di cui COSTAR aveva bisogno?",
+      "investigation": {
+        "clue": "In orbita non c'era un armadio di riserva per un nuovo strumento. Le dimensioni del vano attrezzature rendevano la riparazione una scelta su quale scienza avrebbe dovuto aspettare.",
+        "options": [
+          "Uno strumento scientifico",
+          "Lo specchio principale"
+        ],
+        "answer": 0
+      },
+      "discovery": "Gli astronauti hanno rimosso il fotometro ad alta velocità. Lo specchio primario difettoso è rimasto nel telescopio. La nuova ottica correggeva la luce nel suo percorso verso altri strumenti.",
+      "consequences": [
+        "Una fotografia del vano attrezzature aperto ora ti dice qual è il costo della riparazione. Un tipo di misurazione ha dovuto lasciare il posto a molti altri.",
+        "Le immagini restaurate appartengono accanto a un diagramma del percorso luminoso. Un visitatore può seguire la correzione senza immaginare che l'equipaggio abbia sostituito l'enorme specchio."
+      ]
+    }
   },
   {
     "id": "mars-pathfinder",
@@ -417,7 +519,24 @@
     "source": "https://en.wikipedia.org/wiki/Mars_Pathfinder",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Scegli un'uscita sicura per Sojourner",
+      "action": "Cosa minacciava di ostruire la rampa prima del primo viaggio?",
+      "investigation": {
+        "clue": "Le ruote erano ancora pulite. Prima che qualcuno potesse chiedersi cosa avrebbero potuto rivelare le tracce sul suolo marziano, qualcuno ha dovuto capire come far passare sei piccole ruote oltre una piega di stoffa.",
+        "options": [
+          "Tessuto dell'airbag allentato",
+          "Una ruota del rover rotta"
+        ],
+        "answer": 0
+      },
+      "discovery": "Lo stesso materiale che ha ammortizzato l'atterraggio potrebbe impigliarsi in una ruota. Lo spostamento di un pannello ha cambiato il percorso senza spendere un solo giro del motore del rover.",
+      "consequences": [
+        "Il tuo schizzo del percorso inizia sulla piattaforma. Il primo ostacolo su Marte era arrivato fin lì dalla Terra.",
+        "La fotografia dell'atterraggio diventa parte del manuale operativo. Una squadra successiva potrebbe usarlo per chiedere dove finirebbero i propri dispositivi di protezione."
+      ]
+    }
   },
   {
     "id": "cassini-finale",
@@ -451,7 +570,24 @@
     "source": "https://en.wikipedia.org/wiki/Cassini%E2%80%93Huygens",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Identifica la luna che ha cambiato la traiettoria",
+      "action": "Quale gravità ha contribuito a mettere Cassini sulla sua rotta finale?",
+      "investigation": {
+        "clue": "Un carro armato che si sta esaurendo non ferma un veicolo spaziale in orbita. Toglie la possibilità di scegliere dove porterà il prossimo incontro ravvicinato.",
+        "options": [
+          "La Luna che orbita attorno alla Terra",
+          "Titano"
+        ],
+        "answer": 1
+      },
+      "discovery": "Un incontro ravvicinato con Titano ha cambiato il percorso della navicella spaziale. La squadra potrebbe sfruttare la gravità per una svolta che altrimenti consumerebbe carburante prezioso.",
+      "consequences": [
+        "L’ultimo approccio ora inizia sulla Luna anziché ai margini dell’atmosfera. La svolta decisiva arrivò molto prima che il segnale cessasse.",
+        "Titano appare due volte nel racconto, come un mondo da proteggere e come mezzo per allontanare da esso la navicella spaziale."
+      ]
+    }
   },
   {
     "id": "philae-landing",
@@ -485,7 +621,24 @@
     "source": "https://en.wikipedia.org/wiki/Philae_(spacecraft)",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Ricostruire la perdita di potenza",
+      "action": "Cosa spiega la differenza tra il tempo di ricarica previsto e quello effettivo?",
+      "investigation": {
+        "clue": "Un'alba sulla cometa non raggiungerebbe necessariamente il lander. Il bordo di una scogliera vicina era diventato l'orizzonte locale.",
+        "options": [
+          "Il fallimento di ogni strumento",
+          "L'ombra di una scogliera"
+        ],
+        "answer": 1
+      },
+      "discovery": "Il primo contatto e il luogo del riposo finale erano lontani. Un pannello solare che funzionasse perfettamente potrebbe essere ancora inutilizzabile per gran parte della giornata.",
+      "consequences": [
+        "L'ordine delle prime misurazioni è importante. Un breve esperimento completato prima che l'oscurità potesse raggiungere la Terra, anche se uno più lungo non sarebbe mai stato completato.",
+        "Una mappa del pianerottolo necessita di un secondo livello che mostri il movimento dell'ombra. La distanza da sola non può spiegare la breve durata del funzionamento degli strumenti."
+      ]
+    }
   },
   {
     "id": "dart-impact",
@@ -519,7 +672,24 @@
     "source": "https://en.wikipedia.org/wiki/Double_Asteroid_Redirection_Test",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Leggi l'orologio alla luce delle stelle",
+      "action": "Quale misurazione verifica se l'orbita è cambiata?",
+      "investigation": {
+        "clue": "Un singolo punto luminoso in un telescopio può nascondere due corpi in movimento. Il trucco è continuare a guardare anche dopo che la polvere ha rovinato la vista.",
+        "options": [
+          "La luminosità di una singola fotografia",
+          "L'intervallo tra ripetuti cali di luminosità"
+        ],
+        "answer": 1
+      },
+      "discovery": "Ogni volta che un corpo passava davanti all'altro, la luce combinata cambiava. Osservazioni ripetute hanno permesso di cronometrare un'orbita anche da una grande distanza.",
+      "consequences": [
+        "L'ultimo fotogramma della telecamera segna la fine del volo. La voce successiva nel tuo record proviene da un telescopio sopravvissuto alla collisione.",
+        "Un osservatore può ripetere il test di cronometraggio una notte successiva. Una spettacolare nuvola di detriti da sola non potrebbe mai fornire questo paragone."
+      ]
+    }
   },
   {
     "id": "titanic-rescue",
@@ -553,7 +723,24 @@
     "source": "https://en.wikipedia.org/wiki/Sinking_of_the_Titanic",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Rintraccia un passeggero oltre la scialuppa di salvataggio",
+      "action": "Quale nave ha portato a bordo i sopravvissuti la mattina?",
+      "investigation": {
+        "clue": "Guarda la distanza dall'acqua al parapetto di un transatlantico. Per una persona con le mani insensibili, gli ultimi metri potrebbero essere formidabili quanto le ore trascorse ad aspettare.",
+        "options": [
+          "Titanico",
+          "Carpazi"
+        ],
+        "answer": 1
+      },
+      "discovery": "Il posto in una scialuppa di salvataggio è stata solo la prima parte del salvataggio. Le persone esauste dovevano ancora spostarsi da una barca bassa e aperta a una nave molto più grande.",
+      "consequences": [
+        "Il conto di salvataggio ora include l'altezza tra i due ponti. Una fionda potrebbe fare la differenza per una persona troppo infreddolita per arrampicarsi.",
+        "La destinazione dei passeggeri sopravvissuti segue la rotta dei Carpazi. L'elenco originale dei passeggeri da solo non può dirti chi è arrivato."
+      ]
+    }
   },
   {
     "id": "endurance-expedition",
@@ -587,7 +774,24 @@
     "source": "https://en.wikipedia.org/wiki/Imperial_Trans-Antarctic_Expedition",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Segna il secondo incrocio",
+      "action": "Dopo lo sbarco nella Georgia del Sud, cosa separava ancora i soccorritori dalle stazioni baleniere?",
+      "investigation": {
+        "clue": "Su una carta dell'oceano il viaggio sembra finire sulla costa. Su una mappa dell'isola proprio quel punto è l'inizio di una traversata di montagna.",
+        "options": [
+          "Una linea ferroviaria aperta",
+          "Montagne e ghiacciai"
+        ],
+        "answer": 1
+      },
+      "discovery": "La piccola imbarcazione aveva raggiunto la parte sbagliata dell'isola per chiedere soccorsi immediati. Tre uomini attraversarono l'interno mentre i loro compagni rimasero indietro.",
+      "consequences": [
+        "Gli uomini sul luogo dello sbarco avevano ancora bisogno di una barca per aggirare la costa. La loro attesa durò oltre l'arrivo del primo gruppo alla stazione.",
+        "La rotta per l'Isola dell'Elefante ricomincia dalla stazione baleniera. Raggiungere le persone con una nave è stato solo l'inizio di un altro salvataggio."
+      ]
+    }
   },
   {
     "id": "andes-flight-571",
@@ -621,7 +825,24 @@
     "source": "https://en.wikipedia.org/wiki/Uruguayan_Air_Force_Flight_571",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Esamina gli strati del sacco a pelo",
+      "action": "Cosa hanno adattato i sopravvissuti per tenere al caldo i camminatori durante la notte?",
+      "investigation": {
+        "clue": "Il relitto proiettava una lunga ombra sulla neve. Uscirne significava rinunciare all'unico posto in cui il gruppo poteva ripararsi dal vento dopo il tramonto.",
+        "options": [
+          "Isolamento dall'aereo",
+          "Un foglio di metallo nudo"
+        ],
+        "answer": 0
+      },
+      "discovery": "Potevano portare con sé un po' del riparo della fusoliera. Senza protezione notturna, la distanza che una persona poteva percorrere alla luce del giorno significava ben poco.",
+      "consequences": [
+        "I bordi cuciti spiegano perché la preparazione della spedizione ha richiesto tempo. Ogni notte lontana dal relitto avrebbe messo alla prova quelle cuciture.",
+        "La ricerca di aiuto ha coinvolto le persone rimaste. Il loro lavoro viaggiava oltre le montagne con le attrezzature da loro realizzate."
+      ]
+    }
   },
   {
     "id": "chile-mine-rescue",
@@ -655,7 +876,24 @@
     "source": "https://en.wikipedia.org/wiki/2010_Copiapo_mining_accident",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Controlla la larghezza della prima apertura",
+      "action": "Cosa potrebbe passare attraverso il primo stretto collegamento con la superficie?",
+      "investigation": {
+        "clue": "In superficie, la profondità del pozzo era il numero che tutti seguivano. Una volta che la punta raggiunse gli uomini, il suo diametro divenne altrettanto importante.",
+        "options": [
+          "Una capsula di salvataggio che trasporta un minatore",
+          "Un messaggio dai minatori"
+        ],
+        "answer": 1
+      },
+      "discovery": "Una trivella aveva attraversato tutta la profondità lasciando un'apertura troppo stretta per una persona. Il contatto e la fuga erano problemi tecnici separati.",
+      "consequences": [
+        "Una nota potrebbe dire alle famiglie che i minatori erano vivi. Non poteva dire loro quando sarebbe arrivata la prima persona.",
+        "La cronologia del salvataggio ha ora due pietre miliari. Lo stretto collegamento sosteneva gli uomini mentre veniva preparato un passaggio molto più ampio."
+      ]
+    }
   },
   {
     "id": "hudson-landing",
@@ -732,7 +970,24 @@
     "source": "https://en.wikipedia.org/wiki/Tham_Luang_cave_rescue",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Individuare l'interruzione nel percorso a piedi",
+      "action": "Cosa ha impedito ai ragazzi di seguire semplicemente i loro soccorritori all'esterno?",
+      "investigation": {
+        "clue": "Il raggio di una torcia individua una sporgenza asciutta. Oltre il bordo il tetto scende verso l'acqua finché lo spazio per respirare scompare del tutto.",
+        "options": [
+          "Passaggi allagati",
+          "Un cancello d'ingresso chiuso a chiave"
+        ],
+        "answer": 0
+      },
+      "discovery": "Il percorso attraversava tratti in cui una persona non poteva stare con la testa fuori dall'acqua. Conoscere la direzione dell'uscita non rendeva il percorso percorribile.",
+      "consequences": [
+        "Il momento della scoperta segna ora l'inizio di una lunga attesa sottoterra. I subacquei potevano andarsene con le notizie mentre il gruppo restava indietro.",
+        "La mappa del salvataggio segue i cambiamenti del livello dell'acqua e della distanza. Un passaggio potrebbe diventare più difficile da attraversare senza spostare una sola roccia."
+      ]
+    }
   },
   {
     "id": "great-fire-of-london",
@@ -766,7 +1021,24 @@
     "source": "https://en.wikipedia.org/wiki/Great_Fire_of_London",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Leggi un vuoto nella strada",
+      "action": "Perché una squadra potrebbe demolire una casa intatta sul percorso dell'incendio?",
+      "investigation": {
+        "clue": "Considera la vista dalla porta di una casa nella strada successiva. L'equipaggio che si avvicina con gli attrezzi potrebbe raggiungerlo molto prima del fumo.",
+        "options": [
+          "Per immagazzinare più combustibile accanto al fuoco",
+          "Per interrompere la propagazione delle fiamme"
+        ],
+        "answer": 1
+      },
+      "discovery": "Una fila di edifici in legno dava alle fiamme un percorso continuo. Un varco doveva essere sufficientemente ampio e pronto prima che arrivasse l'incendio.",
+      "consequences": [
+        "Una famiglia costretta ad abbandonare una casa solida potrebbe perdere la propria casa anche se le fiamme si fermassero prima del sito.",
+        "Quando ombreggiate il quartiere bruciato su una mappa, lasciate spazio agli edifici demoliti a mano. I soli danni da fuoco non spiegano ogni trama vuota."
+      ]
+    }
   },
   {
     "id": "lisbon-earthquake",
@@ -800,7 +1072,24 @@
     "source": "https://en.wikipedia.org/wiki/1755_Lisbon_earthquake",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Separare i disastri sul lungomare",
+      "action": "Quale pericolo è seguito allo scuotimento per le persone radunate vicino al fiume?",
+      "investigation": {
+        "clue": "Un elenco di edifici in rovina tralascia i movimenti delle persone. Per comprendere le perdite, bisogna ricostruire dove sono andate tra la prima scossa e l'arrivo del mare.",
+        "options": [
+          "Una serie di onde",
+          "Una seconda alba"
+        ],
+        "answer": 0
+      },
+      "discovery": "Il terreno aperto vicino all'acqua offriva spazio lontano dai muri che cadevano. L'arrivo delle onde trasformò quell'apparente rifugio in un altro luogo esposto.",
+      "consequences": [
+        "Un sopravvissuto potrebbe ricordare di essere fuggito da un edificio e di aver comunque perso un compagno sul lungomare. L'ordine degli eventi è importante.",
+        "Il confronto dei resoconti delle parrocchie dell’entroterra con quelli della costa aiuta a separare la portata della scossa da quella dell’acqua."
+      ]
+    }
   },
   {
     "id": "boston-molasses-flood",
@@ -834,7 +1123,24 @@
     "source": "https://en.wikipedia.org/wiki/Great_Molasses_Flood",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Datare i segnali di pericolo",
+      "action": "Quale osservazione è avvenuta prima che il serbatoio esplodesse?",
+      "investigation": {
+        "clue": "Una striscia scura lungo un serbatoio sembra insignificante accanto a una trave d'acciaio contorta. Metti le due immagini in ordine temporale e il segno più piccolo assume un'importanza diversa.",
+        "options": [
+          "Piccole perdite nel serbatoio",
+          "La distruzione della struttura ferroviaria sopraelevata"
+        ],
+        "answer": 0
+      },
+      "discovery": "Le segnalazioni di fughe di notizie appartenevano alla vita quotidiana del quartiere. Dopo la rottura sono diventate prove dello stato del serbatoio prima del disastro.",
+      "consequences": [
+        "Il racconto di un vicino che ha visto una lenta goccia è importante anche se quella persona non ha mai visto l’onda.",
+        "Ora le indagini possono chiedersi cosa sapessero i proprietari prima del crollo. Una fotografia scattata successivamente non può rispondere da sola a questa domanda."
+      ]
+    }
   },
   {
     "id": "halifax-explosion",
@@ -868,7 +1174,24 @@
     "source": "https://en.wikipedia.org/wiki/Halifax_Explosion",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Traccia l'avviso lungo la ferrovia",
+      "action": "Perché un avvertimento potrebbe raggiungere un treno oltre il porto?",
+      "investigation": {
+        "clue": "Disegna il porto come appariva dai binari. Gli edifici potevano nascondere alla vista una nave in fiamme mentre un filo sottile collegava ancora la stazione alla città vicina.",
+        "options": [
+          "Un telegrafo collegava le stazioni ferroviarie",
+          "L'equipaggio poteva vedere ogni nave dal treno"
+        ],
+        "answer": 0
+      },
+      "discovery": "Un messaggio potrebbe viaggiare lungo la ferrovia prima che i passeggeri in avvicinamento vedano qualsiasi segno della collisione. Il filo ha oltrepassato il confine del disastro visibile.",
+      "consequences": [
+        "Lo spedizioniere ferroviario si trovava di fronte a una scelta misurata nel tempo necessario per inviare alcune parole. Il suo posto di lavoro era ancora in pericolo.",
+        "Le stazioni fuori dal distretto danneggiato potrebbero trasmettere la notizia e aiutare a organizzare una risposta anche dopo che la comunicazione locale è venuta a mancare."
+      ]
+    }
   },
   {
     "id": "rosetta-stone",
@@ -945,7 +1268,24 @@
     "source": "https://en.wikipedia.org/wiki/Discovery_of_the_tomb_of_Tutankhamun",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Ripristina la posizione di un oggetto mancante",
+      "action": "Quale documento mostra cosa si trovava accanto a una cassa prima che fosse spostata?",
+      "investigation": {
+        "clue": "Prima di sollevare una cassa, considera cosa ha nascosto il suo peso. La polvere sottostante può preservare un contorno più netto rispetto al bordo usurato del legno.",
+        "options": [
+          "Un ritratto dello scopritore",
+          "Una fotografia scattata all'interno della tomba"
+        ],
+        "answer": 1
+      },
+      "discovery": "La prima fotografia tiene insieme oggetti che successivamente hanno viaggiato in vetrine separate. Anche un pezzo di pavimento vuoto ha un posto in quel disco.",
+      "consequences": [
+        "Ora una scatola può essere restituita su carta ai suoi vicini senza spostare un singolo oggetto fragile.",
+        "Un visitatore che confronta due musei può rintracciare pezzi della stessa disposizione sepolcrale in diverse collezioni."
+      ]
+    }
   },
   {
     "id": "lascaux-cave",
@@ -979,7 +1319,24 @@
     "source": "https://en.wikipedia.org/wiki/Lascaux",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Proteggi la mandria dipinta",
+      "action": "Quale cambiamento ha permesso alle folle di visitare senza respirare all'interno delle camere originali?",
+      "investigation": {
+        "clue": "Immagina di stare così vicino al muro che la curva di una pietra diventa la spalla di un animale. Riprodurre solo il colore perderebbe quell'effetto.",
+        "options": [
+          "Ampliamento dell'ingresso originario",
+          "Costruire una replica nelle vicinanze"
+        ],
+        "answer": 1
+      },
+      "discovery": "La replica separava due attività diventate incompatibili in un unico piccolo spazio. Le persone potevano seguire i dipinti mentre i ricercatori monitoravano le pareti originali.",
+      "consequences": [
+        "La curva del muro ricostruito diventa parte del quadro. Una fotografia piatta cambierebbe la forma di un animale in movimento.",
+        "La mostra può rimanere aperta anche quando un cambiamento nella grotta originaria richiede attenzione immediata."
+      ]
+    }
   },
   {
     "id": "sutton-hoo",
@@ -1013,7 +1370,24 @@
     "source": "https://en.wikipedia.org/wiki/Sutton_Hoo",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Trova lo scafo scomparso",
+      "action": "Cosa potrebbe segnare la linea di un'asse dopo che il legno si è decomposto?",
+      "investigation": {
+        "clue": "Una nave può lasciare una forma senza lasciare un ponte su cui stare. Raschiare via la sabbia più scura per trovare il legno potrebbe distruggere la traccia stessa del legno.",
+        "options": [
+          "La decorazione su un casco",
+          "Una fila di rivetti in ferro"
+        ],
+        "answer": 1
+      },
+      "discovery": "I fissaggi sono sopravvissuti dove erano scomparse le assi. La loro spaziatura ha contribuito a definire la forma della nave nella sabbia.",
+      "consequences": [
+        "Su un disegno della trincea anche un piccolo punto di ferro merita una posizione precisa. Diversi punti insieme rivelano una curva.",
+        "Una ricostruzione del vaso può essere convincente anche se il nome della persona ivi sepolta resta controverso."
+      ]
+    }
   },
   {
     "id": "pompeii-casts",
@@ -1047,7 +1421,24 @@
     "source": "https://en.wikipedia.org/wiki/Pompeii",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Esamina l'interno del calco",
+      "action": "Cosa consente a un ricercatore di ispezionare l'interno senza tagliare l'intonaco?",
+      "investigation": {
+        "clue": "Una cavità nel deposito ha due storie. Uno inizia durante l'eruzione. L’altro inizia secoli dopo, quando un escavatore versa intonaco liquido nello spazio.",
+        "options": [
+          "Una scansione di immagini",
+          "Una misurazione della sola superficie esterna"
+        ],
+        "answer": 0
+      },
+      "discovery": "L'esterno registra una cavità lasciata nel materiale indurito. Una scansione può distinguere i resti sopravvissuti dall'intonaco che successivamente occupò lo spazio vuoto.",
+      "consequences": [
+        "La forma apparente di una manica e la posizione di un osso sono osservazioni effettuate con metodi diversi.",
+        "Una mostra può ora mostrare i limiti di una ricostruzione. La postura da sola non può stabilire le relazioni tra due persone che si trovano insieme."
+      ]
+    }
   },
   {
     "id": "antikythera-mechanism",
@@ -1081,7 +1472,24 @@
     "source": "https://en.wikipedia.org/wiki/Antikythera_mechanism",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Prova gli ingranaggi proposti",
+      "action": "Dove si può girare una ruota appena costruita senza rischiare i frammenti sopravvissuti?",
+      "investigation": {
+        "clue": "Su un disegno fermo quasi ogni coppia di ruote può sembrare convincente. Girando la maniglia per un ciclo completo, un piccolo errore inizierà ad accumularsi.",
+        "options": [
+          "All'interno dell'originale corroso",
+          "In un modello funzionante"
+        ],
+        "answer": 1
+      },
+      "discovery": "Un dente in più cambia il tempo impiegato dal puntatore per tornare indietro. Un modello rende visibile quell'errore dopo molti giri senza esercitare pressione sul metallo antico.",
+      "consequences": [
+        "Una ricostruzione adeguata al caso deve anche spostare i suoi puntatori nei posti giusti al momento giusto.",
+        "Due modelli possono concordare sulle eclissi e tuttavia non essere d’accordo sulle parti mancanti. La tua dimostrazione mantiene visibili entrambe le possibilità."
+      ]
+    }
   },
   {
     "id": "terracotta-army",
@@ -1115,7 +1523,24 @@
     "source": "https://en.wikipedia.org/wiki/Terracotta_Army",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Trova la traccia del colore",
+      "action": "Cosa dovrebbe essere registrato prima che una superficie appena esposta inizi ad asciugarsi?",
+      "investigation": {
+        "clue": "Le familiari file di figure grigie danno un'impressione fuorviante del laboratorio. Osserva attentamente una piega in una manica dove il terreno copre ancora la superficie.",
+        "options": [
+          "La posizione dei pigmenti fragili",
+          "Il prezzo di una copia moderna"
+        ],
+        "answer": 0
+      },
+      "discovery": "Una macchia luminosa può restringersi o sfaldarsi subito dopo l'esposizione. Una fotografia scattata ai margini dello scavo può preservare le informazioni mancanti in un ritratto successivo.",
+      "consequences": [
+        "Il volto nella vetrina e la fotografia nel taccuino da campo possono apparire diversi anche quando mostrano la stessa figura.",
+        "Lasciare coperta una parte del sito può preservare i colori per una squadra con metodi di conservazione migliori."
+      ]
+    }
   },
   {
     "id": "ice-man",
@@ -1149,7 +1574,24 @@
     "source": "https://en.wikipedia.org/wiki/%C3%96tzi",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Riconsiderare la causa della morte",
+      "action": "Quale scoperta ha spostato l'attenzione dalle condizioni meteorologiche a un possibile attacco?",
+      "investigation": {
+        "clue": "Gli oggetti accanto a un viaggiatore possono suggerire cosa intendeva fare. Un piccolo oggetto nascosto sotto la sua pelle offriva un diverso tipo di prova.",
+        "options": [
+          "Una macchia di ghiaccio sui vestiti",
+          "Una punta di freccia nella spalla"
+        ],
+        "answer": 1
+      },
+      "discovery": "La scansione ha posizionato un'arma all'interno del corpo. Questa osservazione ha cambiato le domande poste dai ricercatori sul viaggio finale, senza identificare un aggressore.",
+      "consequences": [
+        "La ferita alla spalla merita un posto a parte nel resoconto accanto al freddo e all'altitudine.",
+        "Il museo è in grado di distinguere le prove della violenza dalle speculazioni sul movente. Nessun nome può essere associato alla freccia."
+      ]
+    }
   },
   {
     "id": "richard-iii",
@@ -1183,7 +1625,24 @@
     "source": "https://en.wikipedia.org/wiki/Exhumation_and_reburial_of_Richard_III_of_England",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Traccia la linea familiare",
+      "action": "Quali parenti potrebbero fornire un confronto per il DNA mitocondriale ereditato?",
+      "investigation": {
+        "clue": "Seguire una famiglia attraverso diversi secoli significa leggere documenti in cui cambiano i cognomi. La connessione più utile può essere invisibile in un indice alfabetico.",
+        "options": [
+          "Parenti legati dalla linea materna",
+          "Chiunque abbia lo stesso cognome"
+        ],
+        "answer": 0
+      },
+      "discovery": "Un cognome e una linea biologica seguono percorsi diversi all'interno di una famiglia. Il confronto dipendeva dalle relazioni documentate tra le generazioni.",
+      "consequences": [
+        "Il solo piano di scavo non è stato in grado di stabilire l'identità. I registri di famiglia hanno fornito al laboratorio un confronto specifico da effettuare.",
+        "Il caso di identificazione combina ascendenza, prove fisiche e luogo di sepoltura. Ogni linea di prova ha i suoi limiti."
+      ]
+    }
   },
   {
     "id": "mary-rose",
@@ -1217,7 +1676,24 @@
     "source": "https://en.wikipedia.org/wiki/Mary_Rose",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Impedisci al legno di cambiare forma",
+      "action": "Perché inizialmente il legno recuperato è stato mantenuto umido?",
+      "investigation": {
+        "clue": "Un legno che sembra solido sott’acqua può contenere una quantità sorprendente di acqua all’interno delle sue pareti. Il primo pomeriggio asciutto a terra potrebbe causare danni permanenti.",
+        "options": [
+          "Il museo voleva lavare via ogni traccia di utilizzo",
+          "L'acqua ha sostenuto la sua struttura indebolita"
+        ],
+        "answer": 1
+      },
+      "discovery": "Quando l’acqua lascia il legno danneggiato, la sua struttura può crollare. La conservazione dovette iniziare molto prima che lo scafo fosse pronto per una galleria asciutta.",
+      "consequences": [
+        "Una trave bagnata il giorno del recupero poteva ancora perdere la sua forma anni dopo che la gru aveva terminato il suo lavoro.",
+        "Gli anni della spruzzatura appartengono alla cronologia della mostra. Portare la nave in superficie è stata solo una fase per salvarla."
+      ]
+    }
   },
   {
     "id": "berlin-wall",
@@ -1251,7 +1727,24 @@
     "source": "https://en.wikipedia.org/wiki/Fall_of_the_Berlin_Wall",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Controlla l'ora sull'annuncio",
+      "action": "Cosa ha portato le persone ai valichi di frontiera prima che le guardie ricevessero istruzioni chiare?",
+      "investigation": {
+        "clue": "Un televisore in cucina e un telefono in un posto di guardia trasmettevano versioni diverse della stessa serata. Solo uno di loro aveva dato una risposta.",
+        "options": [
+          "Un orario distribuito a ogni guardia di frontiera",
+          "Una dichiarazione pubblica sui viaggi immediati"
+        ],
+        "answer": 1
+      },
+      "discovery": "Gli spettatori potevano agire in base a una risposta televisiva in pochi minuti. Le guardie stavano ancora aspettando ordini attraverso una catena di comunicazione separata.",
+      "consequences": [
+        "La folla fuori dalla barriera e le domande all'interno del posto di guardia ora condividono lo stesso orologio ma hanno fonti di informazione diverse.",
+        "L'apertura di una traversata e l'unificazione di due paesi appartengono a date diverse. L'intervallo tra loro durò mesi di decisioni politiche."
+      ]
+    }
   },
   {
     "id": "salt-march",
@@ -1285,7 +1778,24 @@
     "source": "https://en.wikipedia.org/wiki/Salt_March",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Mappa una protesta oltre il percorso",
+      "action": "Quale atto le persone potrebbero ripetere senza percorrere l'intera distanza fino a Dandi?",
+      "investigation": {
+        "clue": "Una cucina può rendere più facile vedere il costo di una legge che di un discorso. Ogni famiglia che cucinava con il sale sapeva già di cosa parlavano i manifestanti.",
+        "options": [
+          "Firma del registro ufficiale dei marciatori alla partenza",
+          "Raccogliere il sale contravvenendo alla legge"
+        ],
+        "answer": 1
+      },
+      "discovery": "Il sale poteva essere prodotto o raccolto in molti luoghi. Una necessità domestica ha dato alle comunità lontane un modo per sfidare la stessa restrizione.",
+      "consequences": [
+        "Il pugno raccolto sulla costa ha ora un secondo significato. Ha mostrato agli osservatori un atto che potevano compiere da soli.",
+        "Una mappa di partecipazione va oltre la linea della marcia. La tassazione continua aiuta a spiegare perché la ripetizione fosse importante."
+      ]
+    }
   },
   {
     "id": "montgomery-boycott",
@@ -1319,7 +1829,24 @@
     "source": "https://en.wikipedia.org/wiki/Montgomery_bus_boycott",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Segui un operaio all'alba",
+      "action": "Cosa ha permesso di mantenere un lavoro lontano da casa senza salire su un autobus segregato?",
+      "investigation": {
+        "clue": "Traccia una giornata lavorativa dalla porta d'ingresso alla fabbrica e ritorno. La sfida ricomincia il mattino dopo, anche quando nessuno è in riunione.",
+        "options": [
+          "Un'auto condivisa con ritiro programmato",
+          "Un unico comizio dopo il lavoro"
+        ],
+        "answer": 0
+      },
+      "discovery": "Un autista che arrivasse prima dell'inizio del turno potrebbe trattenere diverse famiglie nella protesta. I viaggi di ritorno e i cambiamenti degli orari di lavoro rendevano l’orario un problema quotidiano.",
+      "consequences": [
+        "Un posto vuoto su un autobus potrebbe significare diverse telefonate e un vicino che esce di casa presto.",
+        "La vittoria legale arrivò dopo mesi di ripetuti viaggi. La rete di trasporti ha aiutato le persone a sostenere il boicottaggio mentre il caso andava avanti."
+      ]
+    }
   },
   {
     "id": "new-zealand-vote",
@@ -1353,7 +1880,24 @@
     "source": "https://en.wikipedia.org/wiki/Women's_suffrage_in_New_Zealand",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Controlla le liste elettorali",
+      "action": "Di cosa aveva ancora bisogno un elettore appena idoneo prima del giorno delle elezioni?",
+      "investigation": {
+        "clue": "Immagina di trovare il tuo nome tra migliaia su una petizione e poi cercarlo di nuovo in un registro locale molto più breve. Solo la seconda lista controlla l'accesso alla votazione.",
+        "options": [
+          "Iscrizione nelle liste elettorali",
+          "Un seggio in Parlamento"
+        ],
+        "answer": 0
+      },
+      "discovery": "La petizione e il registro delle votazioni avevano scopi diversi. Firmarne uno non ha automaticamente assegnato un nome all'altro.",
+      "consequences": [
+        "La firma che conta al seggio elettorale appartiene a un documento diverso dalla lunga petizione consegnata al Parlamento.",
+        "Il diritto di voto e il diritto di eleggibilità sono arrivati in anni diversi. Il prossimo capitolo inizia con questa lacuna."
+      ]
+    }
   },
   {
     "id": "haitian-revolution",
@@ -1387,7 +1931,24 @@
     "source": "https://en.wikipedia.org/wiki/Haitian_Revolution",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Distinguere due decisioni politiche",
+      "action": "Quale dichiarazione riguardava chi avrebbe governato il paese stesso?",
+      "investigation": {
+        "clue": "Leggi le due decisioni con una domanda in mente. Se un governo d’oltre oceano potesse cambiare nuovamente la legge, chi avrebbe il potere di impedirlo?",
+        "options": [
+          "Il precedente decreto francese che aboliva la schiavitù",
+          "La dichiarazione di indipendenza"
+        ],
+        "answer": 1
+      },
+      "discovery": "Una promessa di libertà personale non stabiliva il controllo del territorio. I cambiamenti nella politica francese resero urgente la distinzione per gli ex schiavi.",
+      "consequences": [
+        "Una persona potrebbe essere legalmente libera e avere ancora motivo di temere ciò che potrebbe imporre una spedizione inviata dall’estero.",
+        "La proclamazione di Gonaïves ha una sua data. Trattarlo come una ripetizione del decreto di abolizione cancellerebbe la lotta per la sovranità."
+      ]
+    }
   },
   {
     "id": "first-assembly",
@@ -1421,7 +1982,24 @@
     "source": "https://en.wikipedia.org/wiki/Grand_National_Assembly_of_Turkey",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Ricostruire la disposizione dei posti a sedere",
+      "action": "Quali rappresentanti si sono uniti ai neoeletti ad Ankara?",
+      "investigation": {
+        "clue": "Un elenco di nomi dà poco senso al viaggio verso la camera. Aggiungiamo il luogo dove ha avuto inizio ciascun mandato e l'assemblea assumerà una forma diversa.",
+        "options": [
+          "Membri dell'ex parlamento di Istanbul",
+          "Solo il consiglio comunale di Ankara"
+        ],
+        "answer": 0
+      },
+      "discovery": "Alcuni seggi portavano mandati ottenuti prima dell'incontro di Ankara. La Camera ha riunito rappresentanti che vi erano arrivati per diverse vie politiche.",
+      "consequences": [
+        "Un deputato arrivato da Istanbul ha portato l'esperienza di un parlamento interrotto in un nuovo luogo di incontro.",
+        "La prima seduta può essere letta sia come un nuovo inizio che come un tentativo di preservare l’autorità rappresentativa dopo lo sconvolgimento."
+      ]
+    }
   },
   {
     "id": "south-africa-election",
@@ -1455,7 +2033,24 @@
     "source": "https://en.wikipedia.org/wiki/1994_South_African_general_election",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Leggi l'ultima aggiunta alla scheda elettorale",
+      "action": "Cosa ha permesso a un concorrente ritardatario di apparire su documenti già stampati?",
+      "investigation": {
+        "clue": "Una scheda elettorale normalmente appare come una lista completa. Qui una stretta striscia di carta conservava il momento in cui l'elenco stava ancora cambiando.",
+        "options": [
+          "Un'etichetta adesiva",
+          "Una seconda elezione nazionale"
+        ],
+        "answer": 0
+      },
+      "discovery": "L'Inkatha Freedom Party è entrato in prossimità del giorno delle elezioni. L'aggiunta di un'etichetta ha consentito ai documenti esistenti di riflettere una decisione politica dell'ultimo minuto.",
+      "consequences": [
+        "La striscia in più su una singola scheda elettorale mostra quanto poco tempo è rimasto tra la negoziazione e il voto.",
+        "Un tipografo e un funzionario elettorale entrano a far parte della storia politica. L'accordo doveva ancora raggiungere milioni di documenti fisici."
+      ]
+    }
   },
   {
     "id": "panama-canal",
@@ -1489,7 +2084,24 @@
     "source": "https://en.wikipedia.org/wiki/Panama_Canal",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Traccia l'acqua sotto una nave",
+      "action": "Come facevano le navi a raggiungere la parte più alta dell'entroterra?",
+      "investigation": {
+        "clue": "Cammina lungo il bordo di una chiusa mentre i cancelli sono chiusi. Un ponte che inizia sotto i tuoi piedi può sollevarsi finché non lo guardi dall'altra parte.",
+        "options": [
+          "L'intero percorso è stato tagliato fino al livello del mare",
+          "Le serrature li hanno sollevati gradualmente"
+        ],
+        "answer": 1
+      },
+      "discovery": "L'acqua entrava nelle camere e sollevava le navi verso il lago. Una nave potrebbe attraversare un'altura senza una trincea continua a livello del mare.",
+      "consequences": [
+        "Anche un capitano in attesa accanto a un cancello chiuso si stava muovendo verso l'alto. Un segno sul muro rivela il movimento.",
+        "Il lago appartiene sia al piano ingegneristico che al paesaggio. Sia la sua acqua che la sua superficie hanno reso possibile la traversata."
+      ]
+    }
   },
   {
     "id": "transcontinental-railroad",
@@ -1523,7 +2135,24 @@
     "source": "https://en.wikipedia.org/wiki/First_transcontinental_railroad",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Guarda oltre la fotografia cerimoniale",
+      "action": "Quale manodopera ha contribuito a portare la linea occidentale attraverso la Sierra Nevada?",
+      "investigation": {
+        "clue": "Una punta lucida si adatta a una vetrina. La pietra rimossa da un singolo tunnel riempirebbe la stanza molte volte.",
+        "options": [
+          "Ferrovieri cinesi",
+          "Gli ospiti arrivati per la cerimonia finale"
+        ],
+        "answer": 0
+      },
+      "discovery": "Una fotografia dell'ultima rotaia non può mostrare gli anni trascorsi a scavare tunnel e preparare il percorso attraverso neve e roccia.",
+      "consequences": [
+        "Gli uomini attorno all’ultimo picco ora condividono il conto con i lavoratori il cui contributo è stato versato a centinaia di chilometri di distanza.",
+        "Una mappa dei tempi di percorrenza ha bisogno anche delle comunità attraversate dalla ferrovia. Le conseguenze di un viaggio più breve dipendevano da dove si trovava la persona."
+      ]
+    }
   },
   {
     "id": "wright-flight",
@@ -1557,7 +2186,24 @@
     "source": "https://en.wikipedia.org/wiki/Wright_Flyer",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Confronta il primo e l'ultimo volo",
+      "action": "Quale strumento potrebbe distinguere un volo di dodici secondi da uno di quasi un minuto?",
+      "investigation": {
+        "clue": "Una persiana si apre per una frazione di secondo. Può catturare lo spazio sotto un'ala, ma i prossimi secondi decidono se la macchina continuerà a volare.",
+        "options": [
+          "Una sola fotografia",
+          "Un cronometro"
+        ],
+        "answer": 1
+      },
+      "discovery": "L'immagine ha stabilito che la macchina si era sollevata da terra. La tempistica dei voli successivi ha mostrato per quanto tempo l'aereo è rimasto sotto controllo.",
+      "consequences": [
+        "Il quarto volo merita una voce a parte anche se la fotografia più nota ricorda il primo.",
+        "Il danno più tardi quel giorno pose fine alle prove. Le quattro durate registrate sono sopravvissute come prova che il primo successo poteva essere ripetuto."
+      ]
+    }
   },
   {
     "id": "four-minute-mile",
@@ -1591,7 +2237,24 @@
     "source": "https://en.wikipedia.org/wiki/Four-minute_mile",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Trova i corridori mancanti dal titolo",
+      "action": "Cosa hanno fornito i due primi leader a Bannister?",
+      "investigation": {
+        "clue": "Dalla tribuna la capolista sembra vincente. Segui la posizione del corridore dietro di lui e lo scopo dei primi giri diventa più chiaro.",
+        "options": [
+          "Un ritmo che poteva seguire",
+          "Un percorso più breve attorno alla pista"
+        ],
+        "answer": 0
+      },
+      "discovery": "Chris Brasher e Chris Chataway si sono alternati in testa. Correre vicino a un altro atleta ha permesso a Bannister di giudicare il suo sforzo prima dell'accelerazione finale.",
+      "consequences": [
+        "Il cronometro registra un unico tempo finale. La classifica dei giri restituisce ai due leader la loro parte.",
+        "Il disco successivo arrivò rapidamente. La rivalità tra atleti e la cooperazione all'interno di una singola gara potrebbero coesistere."
+      ]
+    }
   },
   {
     "id": "jesse-owens",
@@ -1625,7 +2288,24 @@
     "source": "https://en.wikipedia.org/wiki/Jesse_Owens",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Conta i nomi dietro la quarta medaglia",
+      "action": "Quale vittoria ha richiesto uno scambio di testimone riuscito?",
+      "investigation": {
+        "clue": "C'è un breve momento durante una staffetta in cui la corsa dipende dal fatto che due mani si muovano alla stessa velocità. Nessun medagliere registra quel momento separatamente.",
+        "options": [
+          "La staffetta sprint",
+          "Il salto in lungo"
+        ],
+        "answer": 0
+      },
+      "discovery": "Il risultato della staffetta dipendeva da quattro corridori che coprivano insieme il percorso. Un tempo individuale non potrebbe mai garantire che il testimone raggiunga il traguardo.",
+      "consequences": [
+        "La quarta medaglia aggiunge tre compagni di squadra a una storia solitamente raccontata attraverso un'unica fotografia.",
+        "La vittoria condivisa e la segregazione che Owens ha dovuto affrontare in casa possono essere entrambe vere. Il traguardo ha cambiato il libro dei record più rapidamente della legge."
+      ]
+    }
   },
   {
     "id": "rome-marathon",
@@ -1659,7 +2339,24 @@
     "source": "https://en.wikipedia.org/wiki/Abebe_Bikila",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Metti alla prova la teoria sui piedi nudi",
+      "action": "Cosa è cambiato quando Bikila ha vinto un'altra maratona olimpica a Tokyo?",
+      "investigation": {
+        "clue": "Una fotografia di piedi nudi è facile da ricordare. Un confronto con la prossima maratona olimpica fornisce a questo sorprendente dettaglio un utile test.",
+        "options": [
+          "Indossava scarpe",
+          "Ha gareggiato per metà della distanza"
+        ],
+        "answer": 0
+      },
+      "discovery": "Due vittorie in condizioni diverse indeboliscono l’affermazione secondo cui una scelta di calzature spiega il primo risultato.",
+      "consequences": [
+        "La fotografia di Roma mostra esattamente cosa indossava quella notte. Non può isolare la causa della sua resistenza.",
+        "Il risultato di Tokyo sposta l'attenzione verso la preparazione e il recupero, soprattutto dopo l'intervento chirurgico che ha preceduto la seconda gara."
+      ]
+    }
   },
   {
     "id": "perfect-ten",
@@ -1693,7 +2390,24 @@
     "source": "https://en.wikipedia.org/wiki/Nadia_Com%C4%83neci",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Leggi la cifra mancante",
+      "action": "Cosa ha impedito al tabellone di mostrare il punteggio completo?",
+      "investigation": {
+        "clue": "Immagina di guardare solo il tabellone dei punteggi mentre il pubblico si alza per applaudire. Per un attimo il suono e il numero sembrano descrivere due performance diverse.",
+        "options": [
+          "I giudici avevano detratto nove punti",
+          "Il display aveva troppo poche posizioni"
+        ],
+        "answer": 1
+      },
+      "discovery": "Il display era stato progettato per punteggi inferiori a dieci. La cifra mostrata agli spettatori doveva rappresentare un risultato che l'attrezzatura non poteva stampare per intero.",
+      "consequences": [
+        "Il numero sopra l'arena indica il design della macchina e le prestazioni sulle sbarre.",
+        "I voti perfetti ripetuti hanno eliminato la possibilità di un singolo incidente di punteggio. L'insolita esibizione è diventata parte della memoria dei Giochi."
+      ]
+    }
   },
   {
     "id": "wilma-rudolph",
@@ -1727,7 +2441,24 @@
     "source": "https://en.wikipedia.org/wiki/Wilma_Rudolph",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Segui il testimone attraverso l'ultimo scambio",
+      "action": "Cosa doveva raggiungere Rudolph prima che la sua velocità potesse decidere il risultato?",
+      "investigation": {
+        "clue": "Guarda la mano tenuta dietro il corridore. Fino a quando il testimone non lo raggiunge, l'atleta più veloce in pista non ha alcuna gara da finire.",
+        "options": [
+          "Il testimone del corridore precedente",
+          "Un tempo parziale scritto da un ufficiale"
+        ],
+        "answer": 0
+      },
+      "discovery": "L'ultimo corridore potrebbe iniziare ad accelerare prima di ricevere il testimone. Ciò ha reso lo scambio un problema di tempistica per due atleti che si muovevano contemporaneamente.",
+      "consequences": [
+        "Alcuni passaggi di incertezza spiegano perché la staffetta comportava un rischio assente dalle sue vittorie individuali negli sprint.",
+        "La foto della squadra aggiunge le donne che hanno portato il testimone nel tratto finale. La medaglia appartiene a tutti e quattro."
+      ]
+    }
   },
   {
     "id": "boston-261",
@@ -1761,7 +2492,24 @@
     "source": "https://en.wikipedia.org/wiki/Kathrine_Switzer",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Identificare la finitura precedente",
+      "action": "Chi aveva già completato il percorso di Boston senza numero ufficiale nel 1966?",
+      "investigation": {
+        "clue": "Un direttore di gara può tenere un nome fuori da un elenco. La strada stessa non conserva alcun registro delle persone che raggiungono la sua fine.",
+        "options": [
+          "Bobbi Gibb",
+          "Il funzionario che ha tentato di rimuovere il numero"
+        ],
+        "answer": 0
+      },
+      "discovery": "Gibb ha completato il corso prima che Switzer corresse con un numero registrato. I due risultati rispondono a domande diverse sull’accesso.",
+      "consequences": [
+        "Il numero sulla fotografia identifica un concorrente registrato. Non è possibile stabilire chi abbia percorso per primo la distanza.",
+        "Due iscrizioni precedono ora l'ammissione ufficiale delle donne nel 1972. Il mantenimento di entrambe le date evita che un corridore scompaia dietro l'altro."
+      ]
+    }
   },
   {
     "id": "kinshasa-fight",
@@ -1795,7 +2543,24 @@
     "source": "https://en.wikipedia.org/wiki/The_Rumble_in_the_Jungle",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Cronometra il cambiamento nell'ottavo round",
+      "action": "Cos'è successo quando Foreman ha lasciato un posto libero?",
+      "investigation": {
+        "clue": "Scegli un punto sulle corde e osserva quanto spesso ogni uomo deve rimettere i piedi. La posizione cambia meno dell'energia spesa per mantenerla.",
+        "options": [
+          "La lotta si è conclusa sui punteggi dei giudici",
+          "Ali ha risposto con una combinazione"
+        ],
+        "answer": 1
+      },
+      "discovery": "Una sequenza di pugni trasformava una posizione difensiva in un attacco. Guardare solo i lunghi periodi contro le corde perderebbe il momento dell'arrivo.",
+      "consequences": [
+        "L'ultimo scambio dà un motivo per rivisitare i round precedenti e cercare i pugni brevi che Ali ha lanciato tra un attacco e l'altro.",
+        "Il titolo è passato di mano prima che fosse necessaria una decisione sui punti. Il conteggio finale conta tanto quanto il soprannome dato successivamente alla tattica."
+      ]
+    }
   },
   {
     "id": "lake-placid",
@@ -1829,7 +2594,24 @@
     "source": "https://en.wikipedia.org/wiki/Miracle_on_Ice",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Trova la partita dopo lo sconvolgimento",
+      "action": "Quale avversario si trovava ancora tra gli Stati Uniti e la medaglia d'oro?",
+      "investigation": {
+        "clue": "Una replica televisiva può fermarsi alla celebrazione. Il programma affisso al muro dell'arena aveva ancora una data da seguire.",
+        "options": [
+          "Una seconda partita contro l'Unione Sovietica",
+          "Finlandia"
+        ],
+        "answer": 1
+      },
+      "discovery": "Il girone per le medaglie utilizzava la classifica. La vittoria sulla squadra sovietica non pose fine alla competizione e gli americani dovettero ancora rimontare contro la Finlandia.",
+      "consequences": [
+        "Il fischio finale della famosa trasmissione segna la fine di una partita. Davanti a loro i giocatori avevano un altro discorso nello spogliatoio.",
+        "La tabella dei risultati mantiene una riga separata per la Finlandia. Senza quella fila il percorso verso la medaglia d'oro è incompleto."
+      ]
+    }
   },
   {
     "id": "istanbul-final",
@@ -1906,7 +2688,24 @@
     "source": "https://en.wikipedia.org/wiki/Naim_S%C3%BCleymano%C4%9Flu",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
-    "genres": []
+    "genres": [],
+    "sideQuest": {
+      "goal": "Verifica l'idoneità prima della pesatura",
+      "action": "Quale accordo ha permesso a Süleymanoğlu di competere per la Turchia a Seul?",
+      "investigation": {
+        "clue": "Ci sono due elenchi da confrontare. Si assegna una nazione a un atleta prima della gara. L'altro registra i chilogrammi sollevati dopo che l'arbitro ha dato il segnale.",
+        "options": [
+          "Un accordo con la Bulgaria",
+          "La decisione di cambiare il peso del bilanciere"
+        ],
+        "answer": 0
+      },
+      "discovery": "La competizione dipendeva dal permesso di rappresentare un paese diverso. Un sollevamento riuscito potrebbe risolvere un risultato sportivo solo dopo che la questione fosse stata risolta.",
+      "consequences": [
+        "La prima registrazione nel conto viene ora prima della piattaforma. I funzionari dovevano stabilire chi poteva comparire nella lista di partenza.",
+        "Le medaglie nei Giochi successivi mostrano per quanto tempo la carriera è continuata dopo la decisione presa per Seoul."
+      ]
+    }
   },
   {
     "id": "negative-six",
@@ -1944,6 +2743,23 @@
       "question": "Gli orologi hanno 12 minuti di scarto. Chi porta quello più avanti prende un’altra stampa. Di quanti minuti è ora lo scarto?",
       "answer": 18,
       "solution": "12 + 6 = 18"
+    },
+    "sideQuest": {
+      "goal": "Sviluppare il bordo della pellicola",
+      "action": "Cosa può trattenere la carta bagnata senza costare ad Ada sei minuti?",
+      "investigation": {
+        "clue": "Ada lascia un asciugamano asciutto tra i due orologi. Nessuno dei due vuole spiegarsi il rettangolo umido che si forma lentamente su di esso prima che la carta esca dal vassoio.",
+        "options": [
+          "Le pinze d'acciaio",
+          "Le sue dita nude"
+        ],
+        "answer": 0
+      },
+      "discovery": "Lungo il bordo non rifilato compare una parola invertita. Ada lo legge nella finestra buia. È il nome dipinto sul lato inferiore dell'aereo di soccorso.",
+      "consequences": [
+        "Il pilota ti sente chiamare il suo aereo per nome. Batte una risposta attraverso l'ultima striscia di ghiaccio.",
+        "Scrivi il nome al contrario sul vetro. La donna in basso mormora ogni lettera mentre la lancetta dei secondi inizia a muoversi."
+      ]
     }
   },
   {
@@ -1982,6 +2798,23 @@
       "question": "Il contatore segna 3. A ogni giro conta di nuovo le stesse 3 monete. Quanto segnerà dopo altri tre giri?",
       "answer": 12,
       "solution": "3 + 3 × 3 = 12"
+    },
+    "sideQuest": {
+      "goal": "Traccia il quarto suono",
+      "action": "Tre monete finiscono nel vassoio. Un quarto clic proviene da sotto. Quale parte puoi ispezionare senza svuotare il barattolo?",
+      "investigation": {
+        "clue": "La mappa del percorso riporta ancora una sosta accanto alla vecchia piscina. Qualcuno ha disegnato una scala con inchiostro blu da quella fermata al tetto del tram.",
+        "options": [
+          "L'interno sigillato del barattolo",
+          "Lo scivolo di ritorno"
+        ],
+        "answer": 1
+      },
+      "discovery": "Nello scivolo è incastrata una perforatrice per biglietti. Ti fa un buco nell'angolo della manica ogni volta che il ragazzo ti chiede la fermata successiva.",
+      "consequences": [
+        "L'autista più giovane indosserà il tuo cappotto per andare al lavoro la notte successiva. Tre fori netti segnano già la manica.",
+        "Al mattino il biglietto entra nei buchi della manica. Attraverso di essi puoi leggere l'ora dell'ultima traversata a secco."
+      ]
     }
   },
   {
@@ -2020,6 +2853,23 @@
       "question": "La cabina porta sei persone, compreso il manovratore a ogni salita. Quante salite servono per dodici minatori?",
       "answer": 3,
       "solution": "5 + 5 + 2 = 12"
+    },
+    "sideQuest": {
+      "goal": "Recupera il verso mancante",
+      "action": "Tuo padre si ferma a metà del tuo nome. Come puoi sentire ciò che aggiunge la pietra senza fornire tu stesso la sillaba mancante?",
+      "investigation": {
+        "clue": "Nella gabbia il canto sale dalle suole degli stivali. Le voci più alte viaggiano lungo il cavo. Una voce bassa rimane esattamente all'altezza del tuo orecchio.",
+        "options": [
+          "Grida il resto del nome",
+          "Tieni il casco vuoto contro il muro"
+        ],
+        "answer": 1
+      },
+      "discovery": "All'interno dell'elmo un coltello batte contro un tagliere. Tra una bracciata e l'altra tuo padre conta i posti sul tavolo della cucina. Si ferma alle sette.",
+      "consequences": [
+        "Il settimo posto ha una ciotola di sale e un elmetto sulla sedia. Puoi sentire la squadra sopra che lo chiama.",
+        "L'ultimo minatore che attraversa la porta restituisce il casco. Al suo interno tintinna un piccolo coltello da cucina, ancora caldo di lavastoviglie."
+      ]
     }
   },
   {
@@ -2058,6 +2908,23 @@
       "question": "La fotocamera scatta una foto al secondo. Quanti secondi passano dal primo scatto alla foto nera?",
       "answer": 3,
       "solution": "0 → 1 → 2 → 3"
+    },
+    "sideQuest": {
+      "goal": "Individua la scrivania extra",
+      "action": "Un foglio di carta blocca la luce proveniente dal pavimento. Dove deve andare per intercettare il raggio prima che raggiunga la scrivania?",
+      "investigation": {
+        "clue": "Un alunno ha portato due pranzi. A mezzogiorno spinge un panino sotto la sedia e aspetta che ritorni la crosta per iniziare a mangiarlo.",
+        "options": [
+          "Sopra l'armadio",
+          "Sotto la scrivania"
+        ],
+        "answer": 1
+      },
+      "discovery": "Una mano blu traccia il contorno della carta dal basso. Quando lo sollevi, un esercizio di ortografia in un altro alfabeto copre la parte inferiore.",
+      "consequences": [
+        "La faccia con gli occhiali pronuncia la prima parola sul foglio. I bambini rispondono in perfetta armonia.",
+        "Fai scivolare l'esercizio sotto il vetro. Una matita esce dalla cucitura e corregge il tuo nome."
+      ]
     }
   },
   {
@@ -2096,6 +2963,23 @@
       "question": "La prima risposta arriva con 30 secondi di ritardo. Qual è il numero della prima risposta che precede la registrazione?",
       "answer": 5,
       "solution": "30 → 20 → 10 → 0 → −10"
+    },
+    "sideQuest": {
+      "goal": "Traccia la boa silenziosa",
+      "action": "Le note di risposta corrono da prua a poppa. Quale disco rivelerà un divario tra loro?",
+      "investigation": {
+        "clue": "Un automobilista si lamenta perché una nota bassa continua a far scattare l'allarme della sua auto. Quando scollega la batteria, il volante continua a vibrare.",
+        "options": [
+          "Il conteggio totale dei passeggeri",
+          "L'ora di ciascuna risposta"
+        ],
+        "answer": 1
+      },
+      "discovery": "Un intervallo dura il doppio degli altri. La carta mostra una boa persa durante una tempesta in quella posizione esatta. Da sotto arriva un terzo richiamo.",
+      "consequences": [
+        "Durante la traversata di ritorno si abbassa una nuova boa nel divario. All'imbrunire comincia a cantare prima degli altri.",
+        "Il vitello più piccolo trasporta la boa mancante su un anello di corda. Una passeggera apre il bagagliaio della sua auto ed estrae un coltello."
+      ]
     }
   },
   {
@@ -2134,6 +3018,23 @@
       "question": "Una spia lampeggia ogni 4 secondi, l’altra ogni 6. Ora lampeggiano insieme. Fra quanti secondi accadrà di nuovo?",
       "answer": 12,
       "solution": "4 × 3 = 6 × 2 = 12"
+    },
+    "sideQuest": {
+      "goal": "Identificare il secondo impulso",
+      "action": "La ragazza batte un dito a tempo con il battito del cuore. Cosa può mostrare se l'altra mano segue un ritmo diverso?",
+      "investigation": {
+        "clue": "La ragazza conosce la melodia che sua madre canticchiava durante le analisi del sangue. Lo inizia lentamente. A metà del primo verso qualcosa all'interno del polsino inizia a canticchiare l'armonia.",
+        "options": [
+          "L'ombra del sesto dito",
+          "Il colore della tenda"
+        ],
+        "answer": 0
+      },
+      "discovery": "Il sesto dito tocca solo quando il robot solleva l'ago. La macchina ha ricevuto un impulso dal proprio motore.",
+      "consequences": [
+        "Nella sala d'attesa il filo rosso si allenta. La ragazza se lo avvolge attorno al dito e il motore riparte.",
+        "La mano striscia verso la tenda con brevi salti. Ogni salto avviene appena prima che l'ago cada."
+      ]
     }
   },
   {
@@ -2172,6 +3073,23 @@
       "question": "L’orologio di riserva segna le 8:36. Di quanti minuti deve tornare indietro per segnare l’ora del campanile?",
       "answer": 21,
       "solution": "8:36 − 8:15 = 21"
+    },
+    "sideQuest": {
+      "goal": "Controlla la vetrina",
+      "action": "Con quale orologio puoi verificare se l'immagine nel vetro mantiene il tuo tempo?",
+      "investigation": {
+        "clue": "Il negozio sommerso pubblicizza ancora le riparazioni mentre aspetti. Una sedia di legno è imbullonata al marciapiede esterno, rivolta verso la finestra anziché verso la strada.",
+        "options": [
+          "L'orologio al polso",
+          "L'orologio all'interno del riflesso da solo"
+        ],
+        "answer": 0
+      },
+      "discovery": "Giri la corona in avanti di un minuto. Il tuffatore nel riflesso la gira indietro di due. Una fessura sottile si apre tra i vostri volti.",
+      "consequences": [
+        "Nel negozio il proprietario ti chiede prima di riparare la crepa. Attraverso di esso puoi ancora vedere la barca in alto.",
+        "La tuta di riserva contiene un frammento di vetro. In esso un quinto passeggero ti tende pazientemente un remo."
+      ]
     }
   },
   {
@@ -2210,6 +3128,23 @@
       "question": "Le due cifre del numero civico sommate danno 8. Invertendole, il numero aumenta di 54. Qual era il numero originale?",
       "answer": 17,
       "solution": "71 − 54 = 17"
+    },
+    "sideQuest": {
+      "goal": "Leggi la filigrana",
+      "action": "Come è possibile vedere la filigrana senza reinserire la striscia nei rulli caldi?",
+      "investigation": {
+        "clue": "La vedova insiste per avere una ricevuta per le ceneri. Quando stampi la data, gli stessi numeri viola compaiono attraverso la fodera del tuo cappotto.",
+        "options": [
+          "Tieni la striscia sopra la lampada",
+          "Premilo contro la scrivania opaca"
+        ],
+        "answer": 0
+      },
+      "discovery": "Tra le righe appare un piano antincendio. Una croce a matita segna la porta di un appartamento vuoto da quando la vedova si è trasferita.",
+      "consequences": [
+        "I vigili del fuoco utilizzano il piano per raggiungere le scale sul retro. Accanto alla macchina da stampa trovano il vecchio timbro della biblioteca della vedova.",
+        "L'uomo ripiega il piano in una chiave. Prima che le prime pagine scompaiano, apre la porta tagliafuoco sul retro della biblioteca."
+      ]
     }
   },
   {
@@ -2248,6 +3183,23 @@
       "question": "Il passeggero della cuccetta sette si è addormentato a mezzanotte. Alle 8:15 quanti minuti di sonno gli restano?",
       "answer": 45,
       "solution": "09:00 − 08:15 = 45 min"
+    },
+    "sideQuest": {
+      "goal": "Individua l'ora mancante",
+      "action": "I due biglietti hanno fori corrispondenti lungo un bordo. Come si può ricostruire la forma senza creare un nuovo foro?",
+      "investigation": {
+        "clue": "Il direttore d'orchestra ha tracciato una linea sull'orario in cui inizia l'eclissi. Sotto qualcuno ha scritto un ordine per la colazione per un passeggero non ancora nato.",
+        "options": [
+          "Sovrapponi i bordi perforati",
+          "Perfora nuovamente entrambi i biglietti"
+        ],
+        "answer": 0
+      },
+      "discovery": "Una stretta fascia di luce diurna appare attraverso i biglietti. Cade sul cuscino tra le due cuccette, dove qualcuno ha cucito l'indirizzo del mittente.",
+      "consequences": [
+        "Il passeggero più anziano riconosce l'indirizzo. È la casa dove la bambina trascorrerà la prima estate dopo il viaggio.",
+        "Il bambino ti chiede di spedire i biglietti a quella casa. Il francobollo nel tuo portafoglio porta già il suo ritratto."
+      ]
     }
   },
   {
@@ -2362,7 +3314,24 @@
         "ending": "La miniera ha un'ora d'ombra e Mina raccoglie un ultimo raccolto. Sua nipote pianta i semi in vasi. Quando la famiglia si trasferisce al nord, l’intero frutteto può essere trasportato su un treno."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Individuare il primo ricorrente",
+      "action": "Quale mappa potrebbe mostrare il fiume prima che i due insediamenti fossero costruiti?",
+      "investigation": {
+        "clue": "Il registro ha una colonna per la firma di ciascun acquirente. Accanto all'ingresso più antico l'inchiostro si stende in tre rami sottili, come l'acqua che cerca un campo più basso.",
+        "options": [
+          "Rilievo del vecchio alveo",
+          "Pianta dei nuovi uffici minerari"
+        ],
+        "answer": 0
+      },
+      "discovery": "Le anse del fiume in secca corrispondono al sigillo della terza affermazione. Il contratto prevede che la prima pioggia raggiunga una fila di cippi interrati.",
+      "consequences": [
+        "Quando i pozzi si riempiono, Mina scopre l'ultima pietra sotto un pero. La prossima asta dell'acqua inizia con un posto riservato al fiume.",
+        "Mina trasporta la pietra più piccola a nord. Nella prima stazione in cui piove, la borsa stampa una nuova banconota a nome del fiume."
+      ]
+    }
   },
   {
     "id": "borrowed-crown",
@@ -2485,7 +3454,24 @@
         "ending": "La foto mostra la scanalatura sul lato opposto. Tuo zio ha fotografato il ritratto allo specchio per nascondere l'indirizzo dello studio. Ritira la denuncia quando l'investigatore chiede di vedere il negativo."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Recuperare la data di spedizione",
+      "action": "Quale strato del pacco è stato applicato prima dell'etichetta dell'asta?",
+      "investigation": {
+        "clue": "Il banditore ti dà guanti di cotone e un minuto in fondo alla stanza. Una striscia di carta marrone è rimasta attaccata alla vernice nel punto in cui un tempo la cornice poggiava contro un muro umido.",
+        "options": [
+          "Il nastro sotto",
+          "Il sigillo sopra l'etichetta"
+        ],
+        "answer": 0
+      },
+      "discovery": "Sotto il nastro un vecchio timbro postale attraversa la cornice. Il pacco viaggiò attraverso la città dove la donna studiò pittura, molto prima della richiesta di risarcimento all'assicurazione.",
+      "consequences": [
+        "Scrive la data sul retro del suo panorama studentesco. È la prima opera che può collocare nell'anno in cui suo padre morì.",
+        "L'investigatore confronta il timbro postale con la fotografia invertita. Nello specchio anche il nome della città corre al contrario."
+      ]
+    }
   },
   {
     "id": "last-descent",
@@ -2550,15 +3536,32 @@
     "dialogue": "Manterrai l'accordo che hai fatto con tuo fratello?",
     "choices": [
       {
-        "action": "Scarica l'assicurazione",
+        "action": "Stacca la corrente",
         "ending": "Ti sei avvolta l'abito da sposa attorno al braccio nell'oscurità. Mentre correvate in giardino, avete sentito il rumore dei piatti che si rompevano da dietro. Al mattino non trovarono nessuno nella sala. C'era ancora spazio per due al tavolo."
       },
       {
-        "action": "Fai un altro tentativo",
+        "action": "Scatta un’altra foto",
         "ending": "La mano del padre si chiuse davanti alla telecamera. Quando la foto è stata stampata, lo hai visto per la prima volta nella stessa cornice con tutta la famiglia. La sposa era sola. I piedi di tutti gli altri erano trenta centimetri sopra il suolo."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Conta gli ospiti viventi",
+      "action": "La sedia si muove quando la fotocamera lampeggia. Quale immagine registra la stanza prima che qualcuno possa girarsi?",
+      "investigation": {
+        "clue": "La sedia vuota ha un tovagliolo piegato e un cucchiaio. Ogni volta che i musicisti finiscono una canzone, il cucchiaio resta un po' più vicino al bordo del tavolo.",
+        "options": [
+          "Il primo fotogramma dello scoppio",
+          "Una fotografia scattata dopo la partenza degli ospiti"
+        ],
+        "answer": 0
+      },
+      "discovery": "Solo tua sorella si riflette nel lucido vassoio da portata. La sua mano si allunga di lato, cercando la tua sotto il tavolo.",
+      "consequences": [
+        "All'alba il vassoio giace nell'erba tra voi. Due volti si guardano indietro. Nessuno dei due appartiene a tua sorella.",
+        "Nella stampa la sposa tiene il vassoio inclinato. Sulla sua superficie curva tutta la famiglia è seduta e mangia tranquillamente."
+      ]
+    }
   },
   {
     "id": "tin-compass",
@@ -2590,7 +3593,24 @@
         "ending": "Con la bassa marea la terza isola affiora direttamente in superficie. Remy avverte in tempo il capitano. Trascorrono la notte ancorati accanto alla barriera corallina e al mattino riempiono i loro barili alla sorgente salata."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Prova la scatola di biscotti",
+      "action": "Quale prova separa l'effetto dello stagno da quello della nave?",
+      "investigation": {
+        "clue": "Ogni traversata inizia con lo stesso argomento in cambusa. Remy si fida dell'ago. Il capitano si fida dei gabbiani. Nessuno dei due ha pensato di chiedersi perché una scatola di biscotti abbia bisogno di un coperchio così pesante.",
+        "options": [
+          "Sposta la bussola su una tavola di legno",
+          "Girare insieme lo stagno e il compasso"
+        ],
+        "answer": 0
+      },
+      "discovery": "Un magnete nascosto sotto la fodera mantiene in posizione una ricetta piegata. Sulla tavola di legno l'ago si posiziona per la prima volta verso nord.",
+      "consequences": [
+        "I pescatori conservano la calamita per recuperare gli ami. Remy copia la ricetta sul coperchio della sua nuova scatola.",
+        "Alla sorgente Remy usa la calamita per sollevare un tappo di ferro dal fondo di una botte. Suo padre ha scolpito le tre isole nel legno sottostante."
+      ]
+    }
   },
   {
     "id": "slow-post",
@@ -2622,7 +3642,24 @@
         "ending": "La chiave apre una scatola nella sala arrivi. All'interno ci sono trenta torte di compleanno fatte di carta piegata. Padre e figlio trascorrono la prima sera spiegando le lettere nascoste nella glassa."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Trova il destinatario originale",
+      "action": "Quale data rivela l'età del bambino quando finalmente arriva la lettera?",
+      "investigation": {
+        "clue": "L'ufficio di smistamento tiene due francobolli su ogni scrivania. Uno porta la data a bordo della nave. L'altro è stato regolato da un messaggio dalla riva e ha quasi consumato le sue ruote di ottone.",
+        "options": [
+          "La data sul calendario della riva",
+          "L'undicesimo giorno sulla nave da solo"
+        ],
+        "answer": 0
+      },
+      "discovery": "L'ospedale ha inviato trenta cambi di indirizzo in una busta. Il bambino è cresciuto nella stessa strada, spostandosi ogni anno qualche porta più vicino al molo.",
+      "consequences": [
+        "Il dottore disegna la strada dietro il cucciolo verde. Suo padre indica una finestra e chiede quale sia la sua stanza.",
+        "Le torte di carta si sviluppano in una pianta stradale. Padre e figlio trascorrono la mattina successiva camminando nell'ordine dei compleanni."
+      ]
+    }
   },
   {
     "id": "iron-vow",
@@ -2632,7 +3669,7 @@
     "genre": "Gioco di ruolo (RPG)",
     "addedAt": "2026-12-24T01:27:00+03:00",
     "minutes": 15,
-    "summary": "Ti sei assunto il debito di un cavaliere sconfitto in duello. Il creditore vuole da te sette anni di souvenir.",
+    "summary": "Hai preso su di te il debito di un cavaliere sconfitto in duello. Il creditore pretende in cambio sette anni dei tuoi ricordi.",
     "cast": "Armaiolo viaggiatore",
     "scenes": [
       "Il Cavaliere ha lavorato per te quando eri bambino. La spada che gli hai forgiato aveva sette tacche sull'elsa. Ogni tacca racchiudeva il ricordo di un inverno trascorso insieme.",
@@ -2651,10 +3688,27 @@
       },
       {
         "action": "Consegnare la spada",
-        "ending": "Çırak ha lasciato la città senza conoscerti. Sette inverni dopo, un nuovo maestro venne alla tua porta. In mano aveva una spada a sette tacche. Ha viaggiato in tutto il paese per trovare la persona che l'ha realizzato."
+        "ending": "L’apprendista lasciò la città senza riconoscerti. Sette inverni dopo, un giovane maestro bussò alla tua porta. Stringeva una spada con sette tacche. Aveva attraversato il paese per trovare chi l’aveva forgiata."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Identificare il produttore della lama",
+      "action": "Dove un segno fatto prima del montaggio dell'impugnatura sarebbe rimasto protetto da anni di utilizzo?",
+      "investigation": {
+        "clue": "Il giudice chiede una ciotola di acqua fredda. Un anno di memoria dovrebbe galleggiare in superficie per un attimo prima di affondare. Il tuo apprendista rimuove silenziosamente la ciotola.",
+        "options": [
+          "Sul tagliente esposto",
+          "Sotto la presa"
+        ],
+        "answer": 1
+      },
+      "discovery": "Sette piccoli tagli circondano il segno di un fabbro viaggiante. Il tuo apprendista fa una copia carbone prima che il giudice possa richiedere la spada.",
+      "consequences": [
+        "Anni dopo lo sfregamento del carbone ti insegna a tagliare di nuovo il segno. Il giudice lo riconosce prima che tu lo riconosca.",
+        "Il nuovo maestro stende il vecchio sfregamento accanto ai sette tagli. Entrambe le metà di una lezione sopravvivono anche se nessuno dei due ricorda il primo giorno."
+      ]
+    }
   },
   {
     "id": "spice-scale",
@@ -2736,7 +3790,24 @@
         "ending": "Apre uno sportello di servizio con la punta del bastone. Il gatto porta la sardina dentro a quattro gattini. L'ispettore rinvia il lavoro. Riconoscete l'indirizzo del rifugio sull'orario e organizzate il loro viaggio."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Segui l'account del pesce",
+      "action": "La finestra è sbarrata. Quale documento può identificare la persona che sta ancora pagando la cena?",
+      "investigation": {
+        "clue": "Il pescivendolo avvolge ogni sardina in un riquadro del giornale di ieri. Stasera il pacco arriva legato con quattro corti pezzi di lana di diversi colori.",
+        "options": [
+          "Gli scontrini del pescivendolo",
+          "Un vecchio orario"
+        ],
+        "answer": 0
+      },
+      "discovery": "Nella parte inferiore di ogni scontrino una piccola impronta di zampa copre il prezzo. L'ultimo ordine è per cinque porzioni invece di una.",
+      "consequences": [
+        "Al rifugio si prenotano cinque posti. La sorella del portiere ride quando le spieghi perché quattro passeggeri condivideranno lo stesso cestino.",
+        "La donna picchietta cinque volte sui mattoni. Quattro piccoli nasi appaiono accanto al vecchio gatto prima che finisca di contare."
+      ]
+    }
   },
   {
     "id": "stage-fright",
@@ -2760,15 +3831,32 @@
     "dialogue": "A chi lascerai il tuo arco?",
     "choices": [
       {
-        "action": "Coinvolgi i messaggeri",
+        "action": "Avvisa la redazione",
         "ending": "Il server ha raggiunto il comune. Quando la demolizione si è fermata, la squadra ha trovato l'archivista intrappolato nel vecchio studio. La sera successiva la donna si è seduta al microfono e ha parlato per la prima volta sotto il proprio nome."
       },
       {
-        "action": "Segnale ai giocatori",
+        "action": "Fai un cenno agli attori",
         "ending": "L'attore principale ha incorporato la richiesta di aiuto nella commedia. Sentendo l'indirizzo, il guardiano notturno corse nell'edificio. Quando la donna uscì, gli attori non avevano ancora trovato l'ultima frase della scena che stavano improvvisando."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Verificare la voce sul canale di riserva",
+      "action": "Quale registrazione esporrebbe una voce che non è mai stata provata?",
+      "investigation": {
+        "clue": "Il tecnico del suono segna in rosso ogni interruzione prevista. Stasera c'è un respiro in più tra la chiusura di una porta e la prima battuta del secondo atto.",
+        "options": [
+          "La prova completa di ieri",
+          "Lo spot pubblicitario che segue lo spettacolo"
+        ],
+        "answer": 0
+      },
+      "discovery": "Nello stesso punto della prova ci sono sei secondi di silenzio. In diretta una donna sfrutta quei secondi per leggere il numero su una porta.",
+      "consequences": [
+        "La squadra di soccorso trova il numero dipinto dietro uno scaffale. L'archivista ha salvato tutte le prove dall'apertura della stazione.",
+        "Gli attori ripetono il numero tra le loro battute. Un tecnico in pensione in ascolto a casa si ricorda dell'ingresso di servizio e chiama la centrale."
+      ]
+    }
   },
   {
     "id": "gutters",
@@ -2792,15 +3880,32 @@
     "dialogue": "Quale mano metterai in acqua?",
     "choices": [
       {
-        "action": "Tendi la tua mano",
+        "action": "Tendi la mano",
         "ending": "I ragazzi ti hanno trascinato nella cabina e ti sono saliti sulle spalle. Quando l'ultimo arrivò sul tetto, la porta si chiuse. Hai visto il tuo nome sul pulsante in basso. Hai iniziato a guardare la strada dalla grondaia di una casa."
       },
       {
-        "action": "Fate spazio alle donne",
+        "action": "Lascia passare la donna",
         "ending": "La donna riconobbe la figlia dai capelli. Quando si chinò e la baciò, l'acqua gli salì fino alla fronte. I bambini salirono a turno sul tetto. L'ultima ragazza ad uscire ha consegnato la fibbia di sua madre e ha chiesto un cartellino."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Restituisci una forcina mancante",
+      "action": "Un nastro è ancora asciutto. In quale parte dell'edificio non è ancora arrivata la pioggia?",
+      "investigation": {
+        "clue": "Il primo perno si incastra nella griglia. Ognuno dopo arriva agganciato ordinatamente al successivo, formando una catena che trema ogni volta che qualcuno al piano di sotto apre un rubinetto.",
+        "options": [
+          "Lo spazio sotto la grondaia",
+          "Il fondo del serbatoio allagato"
+        ],
+        "answer": 0
+      },
+      "discovery": "In un angolo asciutto un bambino ha appuntato una lista di nomi capovolta. Leggi nell'acqua, il nome appartiene alla donna accanto a te.",
+      "consequences": [
+        "Una ragazza scende dal tetto per prendere l'ultimo tornante. Le sue dita hanno le stesse macchie di inchiostro della lista.",
+        "La donna legge il proprio nome nell'acqua. Si toglie le scarpe e ti chiede di tenere il nastro finché non torna."
+      ]
+    }
   },
   {
     "id": "rope-market",
@@ -2832,7 +3937,24 @@
         "ending": "Le famiglie si uniscono finché il cesto non tocca la piattaforma più lontana. La ruota cade nel fiume. Mentre tua sorella ripara la torre, il mercato viene da te in un corteo di piccole barche."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Segui la deriva della chiatta da fieno",
+      "action": "Quale punto fisso ti permette di misurare la distanza percorsa dalla chiatta tra due oscillazioni del cestello?",
+      "investigation": {
+        "clue": "Ogni mattina di mercato tua sorella conta i pali dal pianerottolo alla curva. Oggi il toro si è mangiato l'angolo della mappa dove scriveva le distanze.",
+        "options": [
+          "Una balla sulla chiatta",
+          "Un posto in banca"
+        ],
+        "answer": 1
+      },
+      "discovery": "La chiatta si sposta di un palo tra le altalene. Tua sorella lega una striscia di stoffa rossa al palo successivo e il barcaiolo vede il suo segnale.",
+      "consequences": [
+        "Il barcaiolo afferra il panno rosso con l'amo. Da anni pende dalla nuova campana sopra il pianerottolo.",
+        "Il barcaiolo segue la sponda segnalata sotto l'incrocio. Quando finalmente la ruota allentata cade, la prende nel fieno."
+      ]
+    }
   },
   {
     "id": "spare-gravity",
@@ -2864,7 +3986,24 @@
         "ending": "Il fornaio sigilla l'impasto in stampi rotanti e cuoce pani rotondi vicino all'asse. Il tram continua a correre. I bambini crescono credendo che il pane abbia sempre avuto un buco nel mezzo."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Preservare il percorso notturno dell'ambulanza",
+      "action": "Quale parte della vecchia linea del tram può mostrare se una barella può passare attraverso la curva più stretta?",
+      "investigation": {
+        "clue": "L'ultimo tram passeggeri ha smesso di circolare prima dell'apertura dell'ospedale. Il suo percorso dipinto termina ancora in una panetteria dove il personale notturno aspetta il pane.",
+        "options": [
+          "La distanza tra le pareti del tunnel",
+          "Il peso di una pagnotta"
+        ],
+        "answer": 0
+      },
+      "discovery": "Il contorno in gesso di un sedile del tram si adatta con una spanna in più. Il portiere dell'ospedale offre due ruote scartate per una prova.",
+      "consequences": [
+        "La prima barella effettua il giro senza toccare il muro. Il portiere mantiene il contorno in gesso come modello.",
+        "Con le rotaie intatte il portiere costruisce un piccolo carrello. I fornai lo usano per mandare la prima colazione calda al reparto notturno."
+      ]
+    }
   },
   {
     "id": "reed-judge",
@@ -2896,7 +4035,24 @@
         "ending": "L'impiegato stese la rete su una barca. Il pescatore ti ha portato al lago. Le uova si sono schiuse durante il viaggio. La corte fu rinviata di sei giorni per tessere una rete per il pescatore sulla nuova riva."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Leggi la linea di galleggiamento sul nido",
+      "action": "Quale segno mostra quanto era alto lo stagno prima della stagione secca?",
+      "investigation": {
+        "clue": "L'uccello ha intrecciato un pezzo di lenza tra le canne. Ogni volta che il pescatore tira la rete, il bordo del nido si inclina verso l'acqua.",
+        "options": [
+          "Il colore di un uovo appena deposto",
+          "Un anello di fango secco sulle canne"
+        ],
+        "answer": 1
+      },
+      "discovery": "La vecchia linea di galleggiamento attraversa il fondo del nido. Un improvviso rilascio d'acqua potrebbe coprire le uova prima che l'uccello possa spostarle.",
+      "consequences": [
+        "Il pescatore apre il canale un po' alla volta. Successivamente sei piume segnano l'altezza sicura sul cancello.",
+        "Scegli un bivio sopra la linea del fango. La prossima inondazione lascia un anello d'erba appena sotto il nuovo nido."
+      ]
+    }
   },
   {
     "id": "greenhouse-keys",
@@ -2978,7 +4134,24 @@
         "ending": "Il bambino ti consegna un invito scritto con la grafia del musicista morto. Ha organizzato la sorpresa prima della sua morte. La vedova apre la seconda custodia e trova la partitura di un duetto scritto per loro."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Individua il musicista invisibile",
+      "action": "Come provare la pipa senza interrompere l'inno funebre?",
+      "investigation": {
+        "clue": "La fornace è fredda, ma una pipa ronza quando la congregazione canta. Intorno ad esso è stato legato un nastro nero, all’altezza della spalla di un bambino.",
+        "options": [
+          "Grida attraverso il cortile",
+          "Tocca il metallo durante una pausa"
+        ],
+        "answer": 1
+      },
+      "discovery": "Una piccola mano fa eco al tocco dall'alto. Quindi il violino ripete lo stesso ritmo su una corda vuota. Il suono raggiunge il soppalco prima di raggiungere i banchi.",
+      "consequences": [
+        "La cantante lascia una pausa per la figlia nell'ultima strofa. Senti la risposta silenziosa viaggiare lungo il tubo.",
+        "Il bambino smette di giocare quando sente il tuo segnale. Porti il violino di sotto mentre lei prende il sentiero pulito attraverso gli stalli del coro."
+      ]
+    }
   },
   {
     "id": "ferry-list",
@@ -3002,15 +4175,32 @@
     "dialogue": "Quale viaggio rimanderai?",
     "choices": [
       {
-        "action": "Riconsegna veicolo",
+        "action": "Rimanda indietro il veicolo",
         "ending": "Quando l'autista si allontanò, gli uomini si rilassarono contemporaneamente. Uno era un testimone e l'altro era il suo gemello che non vedeva da anni. Entrambi hanno visto l'autista sulla scena. Per la prima volta hanno testimoniato fianco a fianco."
       },
       {
-        "action": "Fermare il traghetto",
+        "action": "Ferma il traghetto",
         "ending": "La polizia portuale ha confrontato le chiamate originali. Quella sera fu ristampato un documento. L'uomo che ha portato il documento falso ha detto che era venuto per avvertire suo fratello. La polizia ha trovato due biglietti di andata e ritorno separati nella borsa dell'autista."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Trova la metà mancante della fotografia",
+      "action": "Cosa potrebbe dimostrare che accanto al testimone si trovasse una seconda persona?",
+      "investigation": {
+        "clue": "L'immagine è stata piegata prima di essere tagliata. Sul retro rimane la metà di un piccolo sole giallo, i cui raggi scompaiono oltre il bordo della carta.",
+        "options": [
+          "Un'altra copia dell'immagine ritagliata",
+          "L'altra metà della stampa originale"
+        ],
+        "answer": 1
+      },
+      "discovery": "Il bambino ha disegnato una mano sul retro della fotografia. Con il bordo strappato si unisce a una manica del portafoglio del secondo uomo.",
+      "consequences": [
+        "I fratelli incastrano i pezzi sul cofano dell'auto in partenza. Il bambino ha scritto un nome diverso sopra ogni testa.",
+        "Con i motori spenti i due uomini finalmente si sentono usare lo stesso soprannome d'infanzia. Il capitano mette la fotografia in una busta asciutta."
+      ]
+    }
   },
   {
     "id": "second-serving",
@@ -3042,7 +4232,24 @@
         "ending": "Il bambino pianse quando lesse le lettere sul manico. Al mattino fu trovato un letto vuoto sul pavimento chiuso. Da quel giorno, ogni volta che tua madre ti chiama, un altro bambino risponde per primo al telefono."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Rintraccia il cucchiaio preso in prestito",
+      "action": "Quale oggetto può portare un messaggio nel reparto chiuso e ritornare con il pasto successivo?",
+      "investigation": {
+        "clue": "Il registro degli ordini ha un'impronta digitale unta su ogni pagina tranne quella di stasera. Stasera la carta profuma di sapone e la calligrafia sembra appena lavata.",
+        "options": [
+          "Il pavimento della cucina",
+          "Il vassoio lavabile"
+        ],
+        "answer": 1
+      },
+      "discovery": "Scrivi le tue iniziali nella farina sotto il vassoio. Risulta pulito, tranne che per una piccola impronta della mano e la data del tuo primo turno.",
+      "consequences": [
+        "Il piccolo cuoco disegna una seconda impronta della mano accanto alla tua. Di sopra si gira pagina e la data avanza di un anno.",
+        "Un cucchiaio ti cade nella tasca del grembiule. Nella sua superficie curva si vede un bambino al piano di sotto che porta un vassoio troppo grande per lui."
+      ]
+    }
   },
   {
     "id": "orchid-ridge",
@@ -3074,7 +4281,24 @@
         "ending": "Giri l'ottone lucido verso la ferrovia. L'autista si ferma accanto alla guida. Di sera una squadra di soccorso scala la cresta. Il ranger sistema il tuo quaderno da disegno mentre finisci il primo disegno dell'intera colonia."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Individuare la forcella a monte",
+      "action": "Il ranger rilascia una barchetta di carta. Quale direzione riporta al punto in cui è entrato nel canale?",
+      "investigation": {
+        "clue": "La superficie di ottone è abbastanza calda da arricciare l'angolo del tuo schizzo. Una sottile linea di acqua fredda percorre un solco che sembra un graffio fino a raggiungere il bordo.",
+        "options": [
+          "Contro corrente",
+          "Con la barca alla deriva"
+        ],
+        "answer": 0
+      },
+      "discovery": "Sotto la prima piega c'è il disegno a matita di una ringhiera rotta. Riconosci la ringhiera dalla mappa di ottone. Un ramo del canale passa direttamente sotto di esso.",
+      "consequences": [
+        "La ringhiera ti guida attraverso il fumo. Una striscia di carta bagnata si asciuga accanto al singolo petalo nel tuo quaderno da disegno.",
+        "Il personale del treno riconosce la ringhiera dal disegno. Si fermano accanto e calano una lampada nel canale."
+      ]
+    }
   },
   {
     "id": "glass-tide",
@@ -3106,7 +4330,24 @@
         "ending": "Si isola la macchina che ha modellato il vetro. Entro l'inverno può far crescere un muro dai rifiuti della cava. L'archivio è sparito. Tua madre passa le domeniche a disegnare a memoria i vecchi confini delle proprietà."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Salva un testimone della vecchia costa",
+      "action": "Quale documentazione individuerebbe i gradini pubblici prima della demolizione?",
+      "investigation": {
+        "clue": "Sotto la lente d'ingrandimento un granello di vetro rivela un paio di impronte fangose che attraversano il pavimento di un interno. Un altro granello contiene il passo successivo, già fuori in pieno sole.",
+        "options": [
+          "Un elenco dei prezzi del vetro",
+          "Un rilievo del lungomare"
+        ],
+        "answer": 1
+      },
+      "discovery": "L'indagine evidenzia uno stretto passaggio di pubblico attraverso il laboratorio. Tua madre ricorda che portava dei secchi giù per quei gradini quando i rubinetti si ghiacciavano.",
+      "consequences": [
+        "Le famiglie mantengono aperto il passaggio quando spostano il muro nell'entroterra. Il primo sentiero pubblico verso la spiaggia segue la linea di rilievo.",
+        "Il laboratorio sopravvive ad una condizione. Ogni mattina il proprietario deve sbloccare entrambe le porte in modo che le persone possano raggiungere i gradini."
+      ]
+    }
   },
   {
     "id": "paper-wolf",
@@ -3138,7 +4379,24 @@
         "ending": "Quando ha suonato il campanello, il tuo nome è stato cancellato dal libro dei dazi. Hai preso il lupo tra le braccia e sei passato sotto il ponte. Quando i bambini l'hanno visto, hanno piegato anche per te un paio di ali di carta."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Identificare la firma nascosta",
+      "action": "Come puoi ispezionare un secondo foglio senza distruggere il primo?",
+      "investigation": {
+        "clue": "Il lupo tiene la testa lontana dal braciere. Ogni volta che la fiamma si alza, una sottile linea di scrittura appare sotto la pelliccia di carta lungo il collo.",
+        "options": [
+          "Brucia le pagine prima della campana",
+          "Tieni entrambe le pagine contro una luce"
+        ],
+        "answer": 1
+      },
+      "discovery": "Una mano più piccola ha tracciato la sagoma del lupo sul retro. Le orecchie si allineano con due isole sulla mappa del confine.",
+      "consequences": [
+        "Il traghettatore naviga tra le isole. Entrambi compaiono dallo stesso lato del nuovo confine all'alba.",
+        "Pieghi il disegno nelle tue dimissioni. Quando la carta brucia, rimangono due piccole isole di cenere bianca e pulita."
+      ]
+    }
   },
   {
     "id": "ink-calendar",
@@ -3220,7 +4478,24 @@
         "ending": "Ogni famiglia scambia la propria lavatrice con la cauzione originale. Il registro è in pareggio esattamente. Nell'ultima busta trovi la mappa di un vecchio ponte pedonale a monte. Si riapre prima della prossima consegna."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Identificare il mittente dei pacchi",
+      "action": "Quale documento può collegare un pacco al sindaco senza affidarsi al suono del campanello?",
+      "investigation": {
+        "clue": "Le pietre sotto il vecchio ponte sono levigate in due stretti binari. Un carretto ha continuato a scendere in acqua molto tempo dopo che l'ultima tavola era scomparsa.",
+        "options": [
+          "Una ricevuta firmata all'interno della confezione",
+          "L'eco sotto il ponte vuoto"
+        ],
+        "answer": 0
+      },
+      "discovery": "La ricevuta riporta il numero di un secondo pacco. Nel libro dell’impiegato la riga successiva è vuota ad eccezione del nome di un villaggio sull’altra sponda.",
+      "consequences": [
+        "La riga vuota diventa la prima voce nel nuovo servizio. Un bambino dell'altra banca riporta una ricevuta firmata a matita.",
+        "Una rondella ha lo stesso numero punzonato sul bordo. Una famiglia lo usa per reclamare il pacco mai arrivato."
+      ]
+    }
   },
   {
     "id": "lift-test",
@@ -3252,7 +4527,24 @@
         "ending": "Hai acceso le luci e hai fatto aspettare il pubblico ai propri posti. Il coro è arrivato fino all'ultima persona. Il team tecnico del museo ha trovato la gruccia allentata. La settimana successiva il concerto si è concluso in giardino, sotto il cielo."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Trova il punto cieco sopra il coro",
+      "action": "Quale visione rivela quanto è scesa la costola rispetto al solista?",
+      "investigation": {
+        "clue": "Il direttore d'orchestra ha una visione chiara di ogni cantante ma le luci nascondono i cavi sopra di loro. Dalle quinte si vede un gancio di metallo che gira lentamente contro la tenda.",
+        "options": [
+          "La disposizione dei posti vista dall'alto",
+          "La vista dal lato del palco"
+        ],
+        "answer": 1
+      },
+      "discovery": "Il direttore di scena allinea la stecca con una cucitura del sipario. Lo spazio si chiude leggermente ogni volta che scatta il motore di sollevamento.",
+      "consequences": [
+        "La cucitura dà uno spunto al batterista. L'ultima fila libera il pavimento prima che la costola raggiunga l'altezza dei leggii.",
+        "Il manager segna la cucitura con del nastro adesivo per gli investigatori. Il segno continua a scendere negli ultimi secondi della registrazione."
+      ]
+    }
   },
   {
     "id": "rehearsal",
@@ -3276,15 +4568,32 @@
     "dialogue": "Cosa farai con l'ultimo scatto?",
     "choices": [
       {
-        "action": "Infilatelo di nuovo nel colletto",
+        "action": "Appunta di nuovo il colletto",
         "ending": "I passi si allontanarono. Le labbra del maestro si aprirono. Ti ha detto di trovare per prima cosa un nuovo apprendista. Nello specchio vedevi un sottile luccichio metallico all'angolo della sua bocca."
       },
       {
-        "action": "Dai l'ago al cliente",
+        "action": "Consegna l’ago al cliente",
         "ending": "Il cliente ha forato la carta e ha annullato l'ordine. Ha indossato il cappotto ed è andato a casa tua. Tua madre ha aperto la porta. Avresti voluto gridargli dietro, ma la tua voce non usciva da una testa coperta di stoffa."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Controllare la seconda misurazione",
+      "action": "Dove avrebbe registrato il sarto la lunghezza di una manica prima di tagliarla?",
+      "investigation": {
+        "clue": "Una custodia di carta pende da un chiodo accanto allo specchio. Ogni altro modello porta un numero cliente. Questo ha una piccola traccia della tua mano.",
+        "options": [
+          "Sull'ordine della lapide del cliente",
+          "Sul modello di carta"
+        ],
+        "answer": 1
+      },
+      "discovery": "Il disegno è tagliato attorno a una piccola mezzaluna di stoffa mancante. Quando lo tieni sul braccio, l'apertura espone la cicatrice dell'ustione della tua infanzia.",
+      "consequences": [
+        "Il maestro copre la mezzaluna con una toppa. Nello specchio il tuo io più giovane smette di bussare al vetro.",
+        "Il cliente spinge l'ago attraverso la mezzaluna. Per un attimo senti un punto freddo sul polso, esattamente dove prima c'era la cicatrice."
+      ]
+    }
   },
   {
     "id": "sand-organ",
@@ -3316,7 +4625,24 @@
         "ending": "Disponi i flauti nella cavità e suoni il ritmo del bambino. Tuo zio riconosce la melodia del campo. Arriva con le corde proprio mentre il primo viaggiatore spinge da parte la pietra."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Individua una seconda apertura",
+      "action": "Una striscia di stoffa sventola sopra una fessura. Cosa mostrerà la direzione dell'aria senza emettere suono?",
+      "investigation": {
+        "clue": "La sabbia è caduta in ogni avvallamento tranne uno. Attorno a quell'apertura i chicchi stanno in un piccolo anello, sollevandosi e abbassandosi come il petto di un animale addormentato.",
+        "options": [
+          "Una pietra pesante posta sopra la fessura",
+          "Un filo allentato dal tessuto"
+        ],
+        "answer": 1
+      },
+      "discovery": "Il filo viene tirato verso l'interno ogni volta che il bambino smette di battere. Un'altra apertura alimenta l'aria nella camera dal lato opposto del tubo più alto.",
+      "consequences": [
+        "L'ultimo viaggiatore emerge con una ciocca della tua stoffa impigliata tra i capelli. Il filo lo raggiunse prima dell'acqua.",
+        "Un secondo gruppo ascolta la risposta attraverso la stretta apertura e si unisce al ritmo. La squadra di soccorso segue il suono da entrambi i lati."
+      ]
+    }
   },
   {
     "id": "winter-inn",
@@ -3348,7 +4674,24 @@
         "ending": "I fratelli consegnarono la seconda chiave al più giovane. Voi due gestivate insieme la locanda in primavera. Ogni sera lasciavi tre scodelle di zuppa nel bosco. Una notte hai trovato la foto della tua famiglia accanto alle ciotole vuote."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Identificare la quarta impronta",
+      "action": "Quale traccia ti direbbe se un orso fosse entrato prima dei tre viaggiatori?",
+      "investigation": {
+        "clue": "La neve sulla soglia è stata pressata a strati. Nello strato più basso una larga zampa ha lasciato un'impronta così profonda che qualcuno l'ha scambiata per una piastrella mancante.",
+        "options": [
+          "Un'impronta di zampa sopra impronte fresche",
+          "Un'impronta di zampa sotto l'impronta del primo stivale"
+        ],
+        "answer": 1
+      },
+      "discovery": "Il tracciato più antico termina presso la stufa. Un solo capello bianco è impigliato nell'angolo del ritratto di famiglia, sotto il vetro.",
+      "consequences": [
+        "L'orso bianco abbassa la zampa sul vecchio sentiero. Le assi del pavimento si aprono sulla stanza dove tua madre teneva le coperte invernali.",
+        "La chiave che hai tenuto sta in una scatola sotto la stufa. All'interno c'è una ciocca di pelliccia bianca legata con il nastro del tuo ritratto d'infanzia."
+      ]
+    }
   },
   {
     "id": "coal-cart",
@@ -3471,7 +4814,24 @@
         "ending": "Hai chiamato la gendarmeria dal telefono fisso all'ingresso della cava. La squadra ha raccolto i bambini. L'autista ha ammesso di essersi perso. Quando restituì il quaderno, il bambino aveva disegnato sull'ultima pagina la strada per il villaggio."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Controllare la direzione del segnale",
+      "action": "Quale fotografia può mostrare dove puntava la freccia prima dei lavori stradali?",
+      "investigation": {
+        "clue": "Il ragazzo tiene il taccuino aperto contro il lunotto. Attraverso la nebbia il rettangolo pallido sembra un secondo parabrezza con dietro una strada molto più soleggiata.",
+        "options": [
+          "La fotografia mattutina nel taccuino",
+          "Una vista ravvicinata del cappotto del conducente"
+        ],
+        "answer": 0
+      },
+      "discovery": "Dietro l'autista la freccia punta verso la scuola. La stessa tavola ora è rivolta verso la cava. Un graffio luminoso attraversa il palo dove è stato girato.",
+      "consequences": [
+        "L'operaio manda un collega a fermarsi all'incrocio. Il prossimo autobus raggiunge la scuola senza fermarsi nella nebbia.",
+        "Al posto di blocco la fotografia risolve la questione. Il cartello viene girato indietro prima che l'autista effettui il viaggio di ritorno."
+      ]
+    }
   },
   {
     "id": "mackerel-run",
@@ -3503,7 +4863,24 @@
         "ending": "Il canale termina con una scalinata sommersa. Tutti scendono a terra portando scarpe e strumenti. La cerimonia inizia sul frangiflutti mentre la marea ritornante solleva le barche incagliate."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Segna il vecchio canale",
+      "action": "Quale punto di riferimento risale alla versione della canzone di tuo nonno?",
+      "investigation": {
+        "clue": "La sposa fa una pausa prima dell'ultimo verso per prendere fiato. Dall'altra parte dell'acqua il vogatore più anziano ha già iniziato una linea che non ha mai sentito.",
+        "options": [
+          "Il frangiflutti mancante nei suoi versi",
+          "Il colore dei fiori del matrimonio"
+        ],
+        "answer": 0
+      },
+      "discovery": "La battuta dove la sposa fa girare le barche è la battuta dove tuo nonno una volta diede il nome ad un bassofondo. Il nuovo muro ha cambiato l’approccio più sicuro.",
+      "consequences": [
+        "Il vogatore più anziano scrive le nuove parole accanto a quelle vecchie. Al ricevimento canta la prima strofa con la sposa.",
+        "Segni il vecchio banco con una lanterna galleggiante. L'ultima barca vira al semaforo invece di seguire il muro in acque poco profonde."
+      ]
+    }
   },
   {
     "id": "marble-debt",
@@ -3535,7 +4912,24 @@
         "ending": "Hai messo il viso della ragazza sotto l'elmo disegnato dal comandante. I due erano fianco a fianco all'apertura. La ragazza ha speso il suo stipendio per allestire una mensa per i passeggeri che attraversavano il ponte."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Ripristina i nomi sullo scudo",
+      "action": "Dove possono lasciare un nome tutte le quattordici famiglie senza cambiare il volto della statua?",
+      "investigation": {
+        "clue": "Una donna aspetta fuori dal laboratorio con un pezzo di metallo tagliato da una pentola. Suo marito incideva il suo nome su tutto ciò che riparava.",
+        "options": [
+          "Intorno al bordo dello scudo",
+          "Sotto un'unica palpebra dipinta"
+        ],
+        "answer": 0
+      },
+      "discovery": "Una linea di piccoli fori segue il bordo del metallo. Quattordici placche strette si inseriscono tra i rivetti. Ogni famiglia porta un'ortografia diversa in una mano familiare.",
+      "consequences": [
+        "I nomi circondano ogni riflessione. Il giorno del pagamento il cancelliere li legge ad alta voce invece di invocare un unico erede.",
+        "Una bambina fa scorrere un dito lungo il bordo e si ferma al nome di suo padre. Il comandante si toglie i guanti e l'aiuta a raggiungerlo."
+      ]
+    }
   },
   {
     "id": "tile-courtyard",
@@ -3617,7 +5011,24 @@
         "ending": "L'elettricista ricorda il fotografo che calava un modello in una vasca poco profonda. L'antenna apparteneva alla casa dietro. La famiglia dona al museo la chiesa in miniatura accanto al negativo originale."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Misura il villaggio rispetto al cavo",
+      "action": "Quale elemento dovrebbe mantenere la stessa scala da una casa all'altra in una strada a grandezza naturale?",
+      "investigation": {
+        "clue": "L'antenna proietta un'ombra netta sulla corsia. Sulla punta il selciato sembra improvvisamente molto più largo, anche se in lontananza la strada dovrebbe restringersi.",
+        "options": [
+          "La spaziatura di pietre per lastricati identiche",
+          "L'altezza di diversi alberi"
+        ],
+        "answer": 0
+      },
+      "discovery": "La pavimentazione cambia dimensione a metà della corsia. Una sottile cucitura divide la strada in sezioni abbastanza piccole da poter passare attraverso la porta di un'officina.",
+      "consequences": [
+        "La donna porta alla proiezione una delle sezioni. Sul lato inferiore suo padre scrisse i nomi delle persone che vivevano lì.",
+        "L'equipaggio della funivia identifica la giuntura in cui sono state unite due sezioni. Un uomo ha ancora una piccola porta di ottone della casa in cui è cresciuto."
+      ]
+    }
   },
   {
     "id": "dark-water",
@@ -3649,7 +5060,24 @@
         "ending": "C'era un secondo passaggio nel piano che non portava alla piscina. Da lì la squadra ha raggiunto il decoratore. Quando l'uomo ha aperto il palmo della mano, ha mostrato il braccialetto del bambino scomparso sul set. Il ragazzo dormiva all'altra estremità del corridoio."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Verificare la data dell'immagine subacquea",
+      "action": "Quale dettaglio potrebbe collegare la ripresa della telecamera a questo momento sul set?",
+      "investigation": {
+        "clue": "L'operatore della telecamera ha riposto l'attrezzatura asciutta. Resta acceso solo il monitor subacqueo, e nel suo angolo avanza un passo alla volta un riflesso rosso.",
+        "options": [
+          "Il riflesso dell'orologio in movimento dello studio",
+          "Un orologio dipinto sulla vecchia planimetria"
+        ],
+        "answer": 0
+      },
+      "discovery": "La lancetta dei secondi riflessa nell'acqua si muove con l'orologio sopra la piscina. Un dito sotto la superficie punta verso il vecchio scomparto prima di ogni minuto intero.",
+      "consequences": [
+        "L'equipaggio registra il gesto e ferma le pompe. L'arredatore in seguito spiega che il tubo ha vibrato poco prima che suonasse l'orologio.",
+        "Un tecnico confronta il gesto con il progetto e trova lo sportello di ispezione mancante. Il decoratore ne esce con in mano ancora una matita."
+      ]
+    }
   },
   {
     "id": "cedar-box",
@@ -3681,7 +5109,24 @@
         "ending": "La neve raggiunge l'isola in perfette condizioni. La donna lo divide tra gli scolari. Nel viaggio di ritorno porti con te una scatola di cedro piena dei loro disegni dell'inverno."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Conserva il primo fiocco di neve",
+      "action": "Quale superficie manterrebbe la neve fredda abbastanza a lungo da poter disegnare un cristallo?",
+      "investigation": {
+        "clue": "La donna ha inviato un elenco di domande con l'ordine. L'ultimo si chiede se le stelline sulle cartoline di Natale siano vere o semplicemente un'usanza degli stampatori del nord.",
+        "options": [
+          "Il caldo coperchio della scatola al sole",
+          "Un piatto raffreddato sul ghiaccio del mercato del pesce"
+        ],
+        "answer": 1
+      },
+      "discovery": "Sul piatto freddo la donna vede i sei rami di un unico cristallo. Li passa nella farina versata prima che i bordi scompaiano.",
+      "consequences": [
+        "Dopo che la palla di neve ha colpito i suoi occhiali, il nipote nota sei piccoli segni nella farina. Ordina una lastra di vetro con inciso il suo disegno.",
+        "Ogni immagine nella scatola di cedro contiene gli stessi sei rami. I bambini hanno regalato all'isola il suo primo alfabeto invernale."
+      ]
+    }
   },
   {
     "id": "lost-dialect",
@@ -3713,7 +5158,24 @@
         "ending": "Il Presidente ha ricevuto una ricevuta per due sacchi. Il drago calcolò anche il costo di stoccaggio. Il paese costruì un mulino davanti alla grotta per saldare il proprio debito. Sei stato il primo apprendista."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Datare la ricevuta di cereali più antica",
+      "action": "Quale documento mostra come la città chiamava il pagamento prima che tuo padre firmasse il trattato?",
+      "investigation": {
+        "clue": "Il drago pronuncia due volte la parola contestata. La prima volta che gli anziani si inchinano. La seconda volta i bambini tendono la mano. Nessuno al tavolo lo trova insolito.",
+        "options": [
+          "Una richiesta emessa questa mattina",
+          "Il registro del raccolto precedente"
+        ],
+        "answer": 1
+      },
+      "discovery": "Uno stelo di grano pressato segna la pagina in cui appare per la prima volta un'offerta volontaria. La parola per pagamento obbligatorio è aggiunta in una mano diversa.",
+      "consequences": [
+        "L'indagine inizia con un confronto tra i due inchiostri. Tuo padre è pregato di portare con sé la penna che ha utilizzato il giorno dell'accordo.",
+        "Il mugnaio si rifiuta di addebitare gli interessi sui sacchi più vecchi. Mantiene il gambo sopra la bilancia come ricordo del dono originale."
+      ]
+    }
   },
   {
     "id": "museum-code",
@@ -3795,7 +5257,24 @@
         "ending": "Appare una fattura scritta a mano. I barattoli extra appartengono alla cooperativa del personale. Il precedente manager utilizzava lo scaffale rotante per nascondere gli ordini non pagati. Restituisci i barattoli prima di colazione e saldi il conto."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Traccia il barattolo che non si è mai girato",
+      "action": "Quale segno resterà fisso quando lo scaffale gira?",
+      "investigation": {
+        "clue": "Il cuoco ricorda un barattolo rotto che nessuno osava spostare. Una mezzaluna di sciroppo indurito sull'intonaco si adatta ancora alla sua base.",
+        "options": [
+          "Un segno di gesso sul muro",
+          "Un'etichetta attaccata a un barattolo in movimento"
+        ],
+        "answer": 0
+      },
+      "discovery": "Il segno sul muro indica una rientranza poco profonda. All'interno c'è la ricevuta del primo lotto di ciliegie, intestata all'addetto alla lavanderia.",
+      "consequences": [
+        "Aggiunge il pagamento mancante al fondo del frutteto e ti mostra l'albero che ha prodotto il primo vaso.",
+        "La cooperativa appende una copia della ricevuta al muro fisso. Il prossimo manager dovrà vederlo ogni volta che l'armadio gira."
+      ]
+    }
   },
   {
     "id": "sealed-cabin",
@@ -3827,7 +5306,24 @@
         "ending": "La donna era la sorella della sua fonte. Ha portato la testimonianza che hai lasciato mancante nelle notizie. Nel tunnel vi siete incontrati in tre nello stesso scompartimento. Quando il treno partì, la correzione era arrivata alla scrivania del redattore."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Abbina l'annuncio del treno",
+      "action": "Quale suono distinguerebbe un messaggio dal vivo dalla registrazione di ieri?",
+      "investigation": {
+        "clue": "La donna abbassa il volume ogni volta che le ruote toccano un incrocio. Per un secondo chiaro vi arriva due volte l'annuncio della stazione, con un breve ritardo tra le voci.",
+        "options": [
+          "Il solito nome della stazione successiva",
+          "Un cambio di piattaforma annunciato proprio ora"
+        ],
+        "answer": 1
+      },
+      "discovery": "Il cambio di piattaforma viene ripetuto in sottofondo un secondo dopo averlo sentito dall'alto. Il telefono è collegato a qualcuno su questo treno.",
+      "consequences": [
+        "Il conduttore invia gli ufficiali sulla nuova piattaforma. Il testimone entra direttamente nella luce dell'ufficio della stazione.",
+        "Il tuo editor sente il numero di piattaforma modificato su entrambe le registrazioni. La correzione esce con allegata l'ora della conversazione."
+      ]
+    }
   },
   {
     "id": "ladder-island",
@@ -3859,7 +5355,24 @@
         "ending": "Abbassa la scala lateralmente come una culla. Il capitano lega il pacco tra i suoi pioli. Il tuo insegnante osserva dalla piccola barca e poi aggiunge un disegno della tua invenzione alla mappa dell'isola."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Leggi il segnale dell'insegnante",
+      "action": "Quale movimento distingue un segnale intenzionale dal movimento delle onde?",
+      "investigation": {
+        "clue": "L'armadio del faro contiene un quadrato di specchio avvolto in un vecchio foglio d'esame. L'unica domanda che non hai superato riguardava la segnalazione senza lampada.",
+        "options": [
+          "Un unico riflesso su un'onda",
+          "Tre brevi lampeggi secondo uno schema regolare"
+        ],
+        "answer": 1
+      },
+      "discovery": "Un piccolo specchio appare sopra il lato della barca spenta. Tre lampi sono seguiti dalla lunga pausa che il tuo insegnante lascia sempre per rispondere.",
+      "consequences": [
+        "Rispondi dalla grotta. Il tuo insegnante ti passa lo specchio con la lente e ti dice di tenerli entrambi.",
+        "Dalla scogliera mandi gli stessi tre lampi. Il capitano gira il pacco prima di abbassarlo in modo che il bicchiere sia rivolto lontano dalla roccia."
+      ]
+    }
   },
   {
     "id": "glass-guard",
@@ -3891,7 +5404,24 @@
         "ending": "La voce della principessa ruppe la linea d'assedio. Sua sorella, che era nell'esercito avversario, ha fermato il fuoco. Quando i due fratelli si incontrarono nel cortile, si ascoltarono per la prima volta davanti alla finestra rotta."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Trova il colore originale della finestra",
+      "action": "Dove potrebbe un pezzo di vetro sfuggire a secoli di luce solare e fuliggine?",
+      "investigation": {
+        "clue": "La principessa ha tracciato delle lettere lungo il bordo della tua cornice da quando ha potuto stare in piedi. Stasera una striscia di piombo allentata rivela una seconda riga di lettere molto più piccole.",
+        "options": [
+          "Al centro del vetro a vista",
+          "Sotto il bordo di piombo"
+        ],
+        "answer": 1
+      },
+      "discovery": "Il bordo protetto è chiaro. Il rosso e il blu sono stati dipinti sui volti opposti da due bambini che hanno firmato i loro nomi con il colore bagnato.",
+      "consequences": [
+        "A scuola una ragazza riconosce una delle firme. Gira il frammento e legge il nome di sua nonna alla classe.",
+        "Ogni sorella riconosce la propria calligrafia. Mettono insieme i pezzi sul tavolo del cortile e finiscono il quadro prima del tramonto."
+      ]
+    }
   },
   {
     "id": "lock-tender",
@@ -3973,7 +5503,24 @@
         "ending": "Contiene settimane di descrizioni scritte a mano per un critico cinematografico cieco. Due volontari si dividono il programma tra loro. Il bordo blu indica un posto gratuito. Il manager aggiunge una colonna separata per gli assistenti."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Misurare la sovrapposizione tra i film",
+      "action": "Quale evento offre ad entrambi i clienti lo stesso punto di riferimento?",
+      "investigation": {
+        "clue": "L'usciere ti fa sedere vicino al corridoio. Quando suona il fischio, due quadranti separati si illuminano nell'oscurità sui lati opposti della parete divisoria.",
+        "options": [
+          "Nell'istante in cui il treno lascia lo schermo",
+          "Nel momento in cui ogni cliente ha acquistato un biglietto"
+        ],
+        "answer": 0
+      },
+      "discovery": "Entrambi gli orologi si fermano sullo stesso fotogramma. Nel buio intervallo tra una bobina e l'altra i clienti si scambiano un taccuino senza mai sedersi insieme.",
+      "consequences": [
+        "Il proiezionista firma il foglio dei tempi. Il cassiere consegna agli apprendisti la prima coppia di biglietti stampati con il nuovo codice formazione.",
+        "Il critico riceve un resoconto continuo della serata. Il secondo volontario inizia con il rumore del treno che scompare oltre l'immagine."
+      ]
+    }
   },
   {
     "id": "thin-ice",
@@ -4005,7 +5552,24 @@
         "ending": "La squadra di pattinaggio ha indicato la linea di sicurezza con le bandierine. Quando le cuffie hanno ripreso a funzionare, hai afferrato il microfono. L'ultimo film proiettato quella sera fu guardato in silenzio nel piccolo caffè sulla riva."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Raggiungere gli spettatori rivolti lontano dalla riva",
+      "action": "Quale segnale può raggiungere qualcuno che indossa le cuffie e guarda lo schermo?",
+      "investigation": {
+        "clue": "L'operatore dei sottotitoli ha ancora una riga vuota in attesa sullo schermo. Il pubblico ha guardato quella stretta striscia bianca tutta la sera, anche durante le scene più rumorose.",
+        "options": [
+          "Una freccia luminosa sullo schermo",
+          "Un annuncio sussurrato dall'ultima fila"
+        ],
+        "answer": 0
+      },
+      "discovery": "Un bambino copia la freccia con entrambe le braccia. Sua madre lo ripete per chi sta dietro di lei finché il segnale non arriva all'ultima fila.",
+      "consequences": [
+        "La telecamera riprende la catena di braccia alzate. Sulla riva la madre conta ogni fila mentre lascia il ghiaccio.",
+        "I pattinatori copiano il gesto del bambino con le loro bandierine. Al bar disegna la freccia sul retro di ogni biglietto."
+      ]
+    }
   },
   {
     "id": "copper-saddle",
@@ -4037,7 +5601,24 @@
         "ending": "L'equipaggio stende un riparo di tela tra due pali. Quattro corridori abbandonano la corsa per portare a valle il loro amico. Il tuo cammello lo segue a suo piacimento con la sella recuperata in equilibrio sulla schiena."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Leggi il marchio sulla sella",
+      "action": "Dove puoi trovare un numero stabile indossato liscio all'esterno?",
+      "investigation": {
+        "clue": "Pressato nella pelle c'è un piccolo disco di rame. È stato lucidato da anni di contatto con un ginocchio, lasciando solo il bordo esterno di un numero.",
+        "options": [
+          "Sotto il cinturino in pelle piegato",
+          "Sul lontano muro della torre"
+        ],
+        "answer": 0
+      },
+      "discovery": "Il numero sotto la cinghia corrisponde alla prima corsa che il tuo cammello abbia mai corso. Il cavaliere aveva mantenuto la vecchia sella dopo il cambio di percorso ufficiale.",
+      "consequences": [
+        "Il cavaliere riconosce il numero e ti dice il nome a cui il tuo cammello ha risposto come vitello. Entrambe le orecchie si girano contemporaneamente.",
+        "Un volontario copia il numero sul modulo di salvataggio. La sella riporta alla stalla accanto alla mappa del percorso abbandonato."
+      ]
+    }
   },
   {
     "id": "oath-boat",
@@ -4069,7 +5650,24 @@
         "ending": "Lasci che il passeggero attraversi la strada gratuitamente. Lasci che i soldi fluiscano. Al mattino trovò i soldi sotto il cuscino della ragazza e venne al fiume. Voi due avete salutato insieme il passeggero successivo."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Identifica la mano che ha firmato il primo incrocio",
+      "action": "Cosa dimostrerebbe che un passeggero ha accettato personalmente il servizio?",
+      "investigation": {
+        "clue": "Il registro ha una pagina quasi consumata dalle dita bagnate. Tutte le firme pendono verso l'acqua tranne una, scritta da qualcuno seduto sulla panchina di fronte.",
+        "options": [
+          "Una firma autografa del passeggero",
+          "Una promessa scritta da un parente"
+        ],
+        "answer": 0
+      },
+      "discovery": "Una linea sottile sotto la prima firma vieta a un genitore di firmare per un figlio. Riconosci la calligrafia attenta di tua figlia.",
+      "consequences": [
+        "All'alba mostri a tua figlia lo spazio vuoto sotto il suo nome. Sceglie il suo primo giorno lavorativo e ti accompagna in banca.",
+        "Riporta la moneta e firma solo come testimone. Per la prima volta due persone salutano un passeggero senza possedere il debito dell’altro."
+      ]
+    }
   },
   {
     "id": "empty-shelves",
@@ -4151,7 +5749,24 @@
         "ending": "Mentre i cristalli bianchi si dissolvono, piccole lettere nere galleggiano sulla superficie. Viene visualizzato un messaggio di ringraziamento da parte degli sposi originali. La loro figlia riconosce la ricetta di famiglia e ti chiede di insegnarla a tutti e tre i bambini."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Recupera la punteggiatura mancante",
+      "action": "Quale superficie rivelerà la forma di un grano scuro senza scioglierlo?",
+      "investigation": {
+        "clue": "Il tipografo ha portato una lente d'ingrandimento con il manico scheggiato. Sotto di esso i granelli sembrano meno cristalli bruciati che il contenuto di un cassetto di tipo molto piccolo.",
+        "options": [
+          "Un cucchiaio di sciroppo bollente",
+          "Un foglio di carta bianca"
+        ],
+        "answer": 1
+      },
+      "discovery": "Un chicco è una piccola virgola. Si inserisce esattamente tra due parole dell'invito e trasforma l'ultima riga in una dedica.",
+      "consequences": [
+        "La nipote inserisce la virgola all'interno del ricettario. La prima torta che vende porta la dedica in zucchero nero.",
+        "I tre bambini imparano a fare la punteggiatura prima delle lettere. La loro madre riconosce la virgola su una nuova torta nuziale anni dopo."
+      ]
+    }
   },
   {
     "id": "red-envelope",
@@ -4183,7 +5798,24 @@
         "ending": "Il testimone ha riconosciuto l'avvocato quando ha sentito il suo soprannome. Ti ha chiesto di consegnargli la busta e di aspettarlo per una seconda dichiarazione. Il testimone teneva la mano di sua figlia sulle scale quando i pompieri ti hanno portato giù."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Conserva le parole del testimone",
+      "action": "Quale documento può stabilire chi ha ricevuto la dichiarazione sigillata?",
+      "investigation": {
+        "clue": "La plafoniera dell'ascensore è guasta. Un quadrato di luce verde si muove attraverso la busta ogni secondo, riflesso da qualcosa dall'altra parte delle porte.",
+        "options": [
+          "Un passaggio di consegne testimoniato dalla telecamera del corridoio",
+          "Un biglietto non firmato lasciato nell'ascensore"
+        ],
+        "answer": 0
+      },
+      "discovery": "L'orologio della fotocamera appare nella porta lucida dell'ascensore. Anche prima che le porte si aprano puoi vedere esattamente quando arriva la squadra di soccorso.",
+      "consequences": [
+        "Il giudice chiede la registrazione da quel momento. Mostra la busta che passa direttamente dalle tue mani al tribunale.",
+        "Il testimone indica l'orologio prima di iniziare la seconda deposizione. L'impiegato conserva i due conti nell'ordine in cui sono stati consegnati."
+      ]
+    }
   },
   {
     "id": "river-stage",
@@ -4215,7 +5847,24 @@
         "ending": "Abbassa la testa del drago nell'acqua e la rimorchi dietro il palco. Sulla banchina sembra inseguire gli attori a terra. Il festival assume la compagnia per un'altra stagione."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Recupera il pupazzo più piccolo",
+      "action": "Un uccello di legno fluttua verso le acque basse. Quale oggetto potrebbe catturarlo senza mandargli dietro un nuotatore?",
+      "investigation": {
+        "clue": "Prima che le corde si allentino, un uccellino dovrebbe atterrare sul naso del drago. Il suo operatore ha aspettato dietro lo scenario un segnale che non arriva mai.",
+        "options": [
+          "La rete da pesca della scena iniziale",
+          "La luna dipinta fissata all'albero maestro"
+        ],
+        "answer": 0
+      },
+      "discovery": "Una lettera piegata è infilata nel becco di legno. Il bambino aveva scritto un finale in cui il drago riporta a casa l'uccello.",
+      "consequences": [
+        "Sul banco di sabbia la ragazza legge il finale alla luce della lanterna. Per la prima volta il pubblico sente la voce dietro il drago.",
+        "Quando il drago raggiunge la banchina, l'uccello di legno vola fuori dalla bocca appeso a un filo. La nuova stagione si apre con la scena del bambino."
+      ]
+    }
   },
   {
     "id": "empty-banner",
@@ -4247,7 +5896,24 @@
         "ending": "La truppa trascorse l'inverno segnando le tombe perdute. Il giovane soldato ha trovato suo padre. Il vecchio soldato conficcò l'ultima spada nel terreno e rimase di guardia senza che nessuno gli desse ordini."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Dai voce ai sei perdenti",
+      "action": "Quale parte di uno striscione può portare un secondo disegno senza oscurare il primo?",
+      "investigation": {
+        "clue": "La guardia al cancello chiede di vedere uno striscione dalla strada. Non dice nulla di ciò che deve apparire dalla parte rivolta a chi lo porta.",
+        "options": [
+          "Una mano di vernice sul primo disegno",
+          "Il rovescio della tela"
+        ],
+        "answer": 1
+      },
+      "discovery": "Il vecchio soldato gira la stoffa. Sei anelli vuoti lungo la cucitura manterranno strisce di un secondo colore, una per ogni voce dissenziente.",
+      "consequences": [
+        "Le prime coperte hanno i nomi cuciti sul retro. D'inverno le famiglie li deponevano sulle tombe senza targa.",
+        "Le lapidi sono avvolte in strisce tessute dagli altri sei soldati. Quando arriva la primavera i più piccoli insegnano al paese a leggere la trama."
+      ]
+    }
   },
   {
     "id": "missing-hour",
@@ -4279,7 +5945,24 @@
         "ending": "Un cavo dimenticato corre fino alla biglietteria internazionale. L'impiegato carica fedelmente l'orologio straniero da quarant'anni. Sposti la sua faccia sopra la sua finestra e rimborsi le riparazioni non necessarie."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Recupera il nome della città cancellato",
+      "action": "Dove il pittore avrebbe mancato un frammento dell'antica scritta?",
+      "investigation": {
+        "clue": "Una spazzola sottile giace nella grondaia sopra l'ingresso. Le sue setole sono rigide con due colori di vernice, uno dei quali è lo stesso verde dei biglietti internazionali.",
+        "options": [
+          "Al centro del quadrante appena dipinto",
+          "Dietro la staffa di montaggio in metallo"
+        ],
+        "answer": 1
+      },
+      "discovery": "Sotto la parentesi rimane una sola lettera. Corrisponde alla prima lettera sulla targhetta di ottone nel nido. Una linea di vecchia vernice conduce al secondo quadrante.",
+      "consequences": [
+        "Il pittore usa il tratto sopravvissuto come guida. Il nome restaurato è visibile dalla bancarella dei fiori prima della partenza del prossimo treno.",
+        "L'impiegato scrive il nome completo su un nuovo cartello. Per la prima volta in quarant'anni può indicare il proprio orologio quando risponde a un passeggero."
+      ]
+    }
   },
   {
     "id": "choir-vault",
@@ -4311,7 +5994,24 @@
         "ending": "Noti che la tosse proviene dall'altoparlante sul muro. Gli agenti hanno seguito il rumore nella stanza accanto. Quando la porta si aprì, il ragazzo non lasciò andare la mano di suo nonno. La mattina dopo, la banca ha avviato appelli separati per le due stanze."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Individua la tosse tra le stanze",
+      "action": "Cosa può separare una voce portata da chi parla da una voce nella stanza stessa?",
+      "investigation": {
+        "clue": "Il contatore registra le voci ma non dà la posizione. Nel silenzio dopo l'orario di chiusura arriva un piccolo suono metallico molto più vicino della tosse.",
+        "options": [
+          "Ascoltare durante una pausa nella connessione interfono",
+          "Leggi nuovamente il totale sul contatore vocale"
+        ],
+        "answer": 0
+      },
+      "discovery": "Quando la connessione si interrompe, l'oratore tace ma un cucchiaino continua a colpire un termosifone dietro la parete della sala riunioni.",
+      "consequences": [
+        "Il bambino mostra alla squadra di soccorso come ha usato il cucchiaio per tenere sveglio suo nonno. Lo restituiscono con una tazza d'acqua.",
+        "L'ufficiale segue il battito dopo che l'oratore si è calmato. La mattina dopo la banca aggiunge un pulsante di chiamata separato accanto al radiatore."
+      ]
+    }
   },
   {
     "id": "orchard-sea",
@@ -4466,7 +6166,24 @@
         "ending": "La registrazione cattura l'inversione dell'aria al passaggio del treno. Il cavatore riconosce i pozzi respiratori di una galleria perduta. Il comune lo mappa prima di consentire a chiunque di costruire sul promontorio."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Isolare la vibrazione sepolta",
+      "action": "La marea cambia ma l'accordo mantiene lo stesso tempo. Quale disco può testare un'altra fonte di vibrazione?",
+      "investigation": {
+        "clue": "All'alba i gabbiani si posano sulla cengia di gesso. Poco prima che il suono raggiunga la spiaggia, ogni uccello alza prima una zampa e poi l'altra.",
+        "options": [
+          "Un calendario di sole alte maree",
+          "L'orario ferroviario"
+        ],
+        "answer": 1
+      },
+      "discovery": "Un treno merci mattutino passa il taglio nel momento esatto in cui inizia l'accordo. Un secondo microfono sulla scogliera rileva le ruote prima che il microfono sulla spiaggia senta la nota.",
+      "consequences": [
+        "L'autista si impegna a segnare la posizione del motore quando inizia il suono. Sotto quel punto trovi l'estremità del tubo di ferro.",
+        "Le due registrazioni rivelano un breve ritardo tra le ruote e il flusso d'aria. Segna il passaggio nascosto su una mappa della scogliera."
+      ]
+    }
   },
   {
     "id": "harvest-banks",
@@ -4498,7 +6215,24 @@
         "ending": "Gli agricoltori spostano metà del seme durante la notte. La strada resta aperta e la frutta si vende bene. L’anno successivo il villaggio acquista le sementi dai vicini e lascia incolti i campi più poveri."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Conservare una riserva asciutta per la primavera",
+      "action": "Quale luogo può immagazzinare i semi sopra l'acqua senza utilizzare legname da riparazione?",
+      "investigation": {
+        "clue": "I carpentieri hanno posato il legname vicino all'acqua. Dall'altra parte della valle una lampada arde in un'alta finestra dove una carrucola di legno è ancora sospesa sopra la porta del monastero.",
+        "options": [
+          "Il soppalco del monastero",
+          "La parte più bassa della strada occidentale"
+        ],
+        "answer": 0
+      },
+      "discovery": "Un vecchio misurino nel soppalco porta i nomi di due paesi. Il custode si offre di registrare i sacchi separatamente in modo che i semi presi in prestito possano essere restituiti dopo il raccolto.",
+      "consequences": [
+        "Gli equipaggi delle barche riportano la vecchia misura con il primo seme secco. Per la prima volta un villaggio tagliato fuori dall'acqua può prestare grano al suo vicino.",
+        "Quando la strada si apre il custode restituisce i sacchi nell'ordine in cui sono arrivati. La fattoria più povera ottiene il seme prima che i mercanti inizino a scaricare."
+      ]
+    }
   },
   {
     "id": "sunday-plates",
@@ -4530,7 +6264,24 @@
         "ending": "Vende undici piatti e ne tiene uno per la sua cucina. Tua madre dà la sua prima rappresentazione pubblica nella piazza del mercato. Successivamente le serve una fetta di torta all'arancia sull'ultimo piatto blu."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Identifica il piatto che tua madre ha tenuto per ultimo",
+      "action": "Come trovare il piatto che usava ogni mattina tra undici abbinati?",
+      "investigation": {
+        "clue": "Tua madre mescolava il tè esattamente per otto battute. Anche adesso, mentre aspetta che lo sconosciuto finisca di disfare le valigie, le sue dita tracciano un piccolo cerchio nell'aria.",
+        "options": [
+          "Contare nuovamente i piatti nella scatola",
+          "Cerca un anello usurato sotto lo smalto"
+        ],
+        "answer": 1
+      },
+      "discovery": "Una sottile mezzaluna segna il punto in cui ha appoggiato il cucchiaino. L'uomo ricorda di aver comprato quel piatto il giorno in cui lei ha ballato per la prima volta accanto al suo banco.",
+      "consequences": [
+        "Le serve le lenticchie sul piatto consunto. A fine serata usa il cucchiaio per insegnargli il ritmo del suo ballo preferito.",
+        "Il piatto unico della sua cucina ha una piccola mezzaluna sul bordo. Ogni domenica tua madre porta un cucchiaio e qualcosa di caldo da metterci sopra."
+      ]
+    }
   },
   {
     "id": "cloud-forest",
@@ -4562,7 +6313,24 @@
         "ending": "L'indicatore raccoglie più acqua dalla nebbia di quanta ne riceve il villaggio in caso di pioggia. Mostri le cifre al caposquadra. Gli alberi più alti restano in piedi e le piattaforme diventano una stazione meteorologica permanente."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Traccia il percorso del panno giallo",
+      "action": "Quale oggetto può viaggiare tra le piattaforme senza che nessuno scenda?",
+      "investigation": {
+        "clue": "Mentre sali, la strada scompare dietro le foglie sovrapposte. Il suono di una piccola ruota che corre lungo un filo teso passa due volte sopra la tua testa prima di vedere la prima piattaforma.",
+        "options": [
+          "L'albero radicato accanto alla strada",
+          "Il cestino sul cavo"
+        ],
+        "answer": 1
+      },
+      "discovery": "Nel cestino ritorna un pezzo di stoffa gialla piegato. All'interno c'è una pagina di misurazioni scritte da tre bambini che, a turno, leggono il fendinebbia.",
+      "consequences": [
+        "A scuola i bambini appendono il tuo disegno accanto alle loro figure. Un bambino aggiunge gli alberi che non si vedevano dalla strada.",
+        "L'osservatore più giovane scopre che nelle tue cifre manca un giorno. Quella mattina il suo panno giallo era legato al manometro mentre la classe lo riparava."
+      ]
+    }
   },
   {
     "id": "third-colour",
@@ -4594,7 +6362,24 @@
         "ending": "Il team lavora tutta la notte su una mappa a strisce che entrambi i giornali possono utilizzare. Il treno parte vuoto. Si rimborsa l'anticipo, ma la mappa diventa la targa standard per le prossime elezioni."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Mantenere aperta una correzione per il riconteggio",
+      "action": "Quale parte della scheda dei risultati deve rimanere bianca mentre un distretto è in parità?",
+      "investigation": {
+        "clue": "Sul tavolo delle prove un pollice copre il distretto conteso. Con quel quadrato nascosto, entrambi i redattori possono concordare su ogni numero che vedono.",
+        "options": [
+          "La data delle elezioni",
+          "Il totale del distretto contestato"
+        ],
+        "answer": 1
+      },
+      "discovery": "L'apprendista ritaglia una piccola finestra nella lastra da stampa. Un blocco sostitutivo può riempire quello spazio in seguito senza modificare il resto del foglio.",
+      "consequences": [
+        "All'alba un unico blocco fornisce la correzione in stazione. L'apprendista conserva la prova in bianco accanto al risultato firmato.",
+        "Il cartografo utilizza la finestra per una legenda che spiega le strisce. Lo stesso piccolo blocco si adatterà alla mappa del prossimo anno."
+      ]
+    }
   },
   {
     "id": "lost-vowels",
@@ -4626,7 +6411,24 @@
         "ending": "Lei è seduta sotto le cartoline con una matita rossa. Trascorrete la notte correggendovi a vicenda le traduzioni. La parola sull'ultima carta era il nome della strada dove è nata tua madre."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Recupera la parola mancante nella cartolina",
+      "action": "Cosa può fornire una vocale che la scrittura tralascia?",
+      "investigation": {
+        "clue": "Le carte sono disposte vicino alla finestra della cucina nell'ordine in cui sono arrivate. Nelle giornate ventose i loro angoli picchiettano sul vetro al ritmo di una canzone che conoscevate entrambi a scuola.",
+        "options": [
+          "Il colore del francobollo",
+          "Il suono della parola nella canzone"
+        ],
+        "answer": 1
+      },
+      "discovery": "L'addetto alla stazione canta la prima riga molto lentamente. La vocale mancante dura tre battute. Tua sorella lo teneva finché non rimanevi senza fiato dalle risate.",
+      "consequences": [
+        "Durante la seconda canzone tieni la nota per lei. Scende lungo il corridoio cantando l'armonia che avevi dimenticato.",
+        "Ti porge la matita rossa. Per una volta metti una nota musicale nello spazio vuoto e lascia stare l'ortografia."
+      ]
+    }
   },
   {
     "id": "sand-ink",
@@ -4658,7 +6460,24 @@
         "ending": "Il palo si trova all'interno di una cavità di pietra levigata da corde. Sotto l'argilla trovi le conchiglie di un antico lago. La nuova mappa mostra due viaggi lungo la stessa linea, separati da secoli."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Prova la linea blu senza perdere la mappa",
+      "action": "Dove puoi provare un drop senza bagnare la via stessa?",
+      "investigation": {
+        "clue": "La mappa del deserto è rigida lungo un bordo. Quando lo pieghi verso la luce, un filo di sale si stacca e cade sul tavolo come polvere bianca.",
+        "options": [
+          "Sul margine non segnato",
+          "Oltre il solo disegno della forcella"
+        ],
+        "answer": 0
+      },
+      "discovery": "Nel margine si sviluppa una minuscola vela azzurra. Il suo angolo corrisponde al telaio di legno della barca del falegname quando il vento viene da est.",
+      "consequences": [
+        "Il carpentiere mette la vela ad angolo sulla carta. A mezzogiorno i mercanti di sale possono vederti attraversare la pianura umida.",
+        "La presa sostiene un palo esattamente all'angolo della piccola vela. Una seconda linea appare sulla mappa mentre la pioggia si accumula nella buca."
+      ]
+    }
   },
   {
     "id": "coalition-pier",
@@ -4690,7 +6509,24 @@
         "ending": "La flotta peschereccia e un pendolare approvano un calendario di prova. Una coincidenza persa costa al pendolare il turno mattutino. Ritorna con una petizione e ottiene una partenza anticipata permanente prima della fine del processo."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Proteggi la barca più piccola nella votazione",
+      "action": "Quale documento rivelerà quando l'infermiera in visita potrà effettivamente atterrare il mese prossimo?",
+      "investigation": {
+        "clue": "L'infermiera ha portato il misuratore di legno dalla sua barca. Raggiunge appena la metà della scala dipinta sul muro del porto.",
+        "options": [
+          "La prossima tavola delle maree",
+          "Il numero dei seggi nel Consiglio"
+        ],
+        "answer": 0
+      },
+      "discovery": "La barca stretta può approdare in meno acque rispetto alla flotta da pesca. L'infermiera segna un breve intervallo su entrambe le classifiche mentre i consiglieri continuano a contare i voti.",
+      "consequences": [
+        "Il primo passaggio di emergenza utilizza l'intervallo da lei contrassegnato. Le barche più grandi scaricano senza rinunciare ad una sola marea piena.",
+        "Il programma di prova ora prevede una stretta striscia bianca per gli arrivi urgenti. Anche il capitano che ha votato contro il piano ne conserva una copia."
+      ]
+    }
   },
   {
     "id": "one-chair",
@@ -4722,7 +6558,24 @@
         "ending": "Ricreano la fotografia in prima fila. Scatti la foto dall'erba. Quando la mazza la appende accanto all'originale, il vecchio finalmente ti permette di piegare la sedia."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Identifica il secondo paio di mani",
+      "action": "Quale superficie potrebbe aver catturato un riflesso fuori dalla cornice della fotografia?",
+      "investigation": {
+        "clue": "Ogni sabato il portiere pulisce la stessa macchia di metallo con il fazzoletto. Il resto della sedia è diventato grigio sotto la pioggia.",
+        "options": [
+          "L'erba sotto il sedile",
+          "La gamba in metallo lucido della sedia"
+        ],
+        "answer": 1
+      },
+      "discovery": "Nel riflesso curvo una donna tiene la macchina fotografica con una mano e con l'altra tiene ferma la sedia. Sua figlia riconosce l'anello.",
+      "consequences": [
+        "La figlia si infila l'anello al dito prima di salire. Suo padre tiene la sedia esattamente dove una volta la teneva sua madre.",
+        "Lasci la gamba lucidata nella nuova fotografia. Anni dopo, la figlia riesce ancora a trovare la persona dietro la telecamera."
+      ]
+    }
   },
   {
     "id": "ceiling-garden",
@@ -4754,7 +6607,24 @@
         "ending": "Registra come ogni specchio cattura un raggio pomeridiano diverso. Un museo locale costruisce un modello funzionante. I visitatori ora possono osservare i fiori girare senza disturbare la grotta."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Ricrea la trave invernale",
+      "action": "Quale regolazione imita il sole invernale alla stessa ora?",
+      "investigation": {
+        "clue": "Una vecchia cerniera di ottone su uno specchio ha due fermi. Un pezzo di erba secca è intrappolato nella tacca inferiore, lontano dalla macchia verde più vicina.",
+        "options": [
+          "Abbassare la lampada verso l'orizzonte",
+          "Sollevare la lampada direttamente sopra la testa"
+        ],
+        "answer": 0
+      },
+      "discovery": "Ad un angolo più basso la luce salta lo specchio estivo e colpisce una piccola striscia argentata dietro le radici. Una fila di foglie pallide cattura il riflesso.",
+      "consequences": [
+        "Sopra la grotta scopri un secondo letto di semina. Riceve luce solo quando è in uso lo specchio inferiore.",
+        "Le iniziali compaiono due volte nel riflesso invernale. Il secondo set appartiene ad un apprendista il cui nome sopravvive nel libro paga delle ferrovie."
+      ]
+    }
   },
   {
     "id": "chess-factory",
@@ -4786,7 +6656,24 @@
         "ending": "L'intagliatore completa altre sei scacchiere accoppiando i pezzi mancanti. Due si divisero nella sala asciutta. Iniziano esattamente ventiquattro partite. Lunedì l'apprendista si occupa del nuovo essiccatoio."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Trova i colori mancanti",
+      "action": "Quali pezzi possono essere scambiati senza lasciare al giocatore due armate dello stesso colore?",
+      "investigation": {
+        "clue": "All'estremità della panchina due re di legno identici si fronteggiano su una scacchiera vuota. Un arbitro del torneo ne gira silenziosamente uno per controllare il colore della sua base.",
+        "options": [
+          "Due eserciti bianchi per una tavola",
+          "Completa eserciti dello stesso colore"
+        ],
+        "answer": 1
+      },
+      "discovery": "L'apprendista stende un panno scuro sotto i pezzi neri. Un cavallo mancante su una scacchiera e un alfiere mancante su un'altra possono essere raggruppati tra i set incompleti.",
+      "consequences": [
+        "Gli scolari utilizzano i pezzi di ricambio per allestire un tavolo pratica. La finalista più giovane mostra all'intagliatore la prima mossa che ha imparato lì.",
+        "L'apprendista conserva la stoffa e controlla ogni nuovo set su di essa. Uno sguardo agli spazi vuoti coglie un errore prima che la vernice si asciughi."
+      ]
+    }
   },
   {
     "id": "laundry-list",
@@ -4818,7 +6705,24 @@
         "ending": "L'etichetta riporta l'indirizzo della lavanderia stessa. Tuo padre ha pagato l'impiegato perché tenesse un fagotto pronto nel caso avesse mai avuto bisogno di una scusa per rivederla. Tua madre porta le magliette a casa."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Leggi la data sotto la cucitura",
+      "action": "Dove sopravviverebbe un segno di bucato a lavaggi ripetuti?",
+      "investigation": {
+        "clue": "Le camicie odorano leggermente di cotone caldo. Un colletto è stato stirato così spesso che il tessuto è quasi trasparente nel punto in cui si incrociano due serie di punti.",
+        "options": [
+          "Su un involucro di carta sciolto sotto la pioggia",
+          "All'interno del colletto ripiegato"
+        ],
+        "answer": 1
+      },
+      "discovery": "Un secondo appuntamento si trova sotto il primo. Entrambi sono giovedì esattamente a una settimana di distanza. La lavanderia ha dato ai tuoi genitori un motivo per incontrarsi anche quando nessuno dei due aveva una camicia pulita da ritirare.",
+      "consequences": [
+        "Tua madre è andata in giro giovedì scorso. Quello è stato il giorno in cui sono passati davanti a casa per la prima volta e hanno scelto una stanza per te.",
+        "Nella lavanderia il proprietario tiene ancora una panca per due accanto al bancone. Ti siedi con tua madre mentre viene piegata l'ultima maglietta."
+      ]
+    }
   },
   {
     "id": "cold-current",
@@ -4850,7 +6754,24 @@
         "ending": "L'arco conduce a un deposito di legname allagato. Le date scolpite mostrano quanto si è alzato il lago. Le tue fotografie aiutano il villaggio a recuperare i nomi dei lavoratori scomparsi dai registri della fabbrica."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Trova la fonte sotto la superficie",
+      "action": "Una telecamera si allontana dal punto più freddo. In che modo la prossima indagine dovrebbe seguire la corrente per trovare la sua origine?",
+      "investigation": {
+        "clue": "Il nuotatore lascia una ciocca di capelli sul molo. Il ghiaccio si scioglie prima su entrambe le estremità, lasciando una chiara goccia d'acqua attorno a un singolo granello di segatura.",
+        "options": [
+          "A valle nel lago caldo",
+          "A monte verso l'acqua più fredda"
+        ],
+        "answer": 1
+      },
+      "discovery": "Una sottile linea di bollicine gira sotto l'arco prima di raggiungere la ruota. La nuotatrice indica la curva esatta in cui il ghiaccio le si è impigliato per la prima volta nei capelli.",
+      "consequences": [
+        "Uno stretto foro dietro la parete del mulino rilascia bolle allo stesso ritmo. Lo fai risalire alla sorgente nascosta.",
+        "La telecamera trova un vecchio metro accanto al legname. In corrispondenza della stagione più fredda si è formato un nuovo strato di ghiaccio."
+      ]
+    }
   },
   {
     "id": "shared-wind",
@@ -4882,7 +6803,24 @@
         "ending": "Il caseificio sfrutta innanzitutto il vento. Per il film il municipio mette a disposizione il suo proiettore manuale. I volontari si alternano alla maniglia. Ogni tanto l'immagine supera la musica, per la gioia dei bambini."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Mantieni il proiettore silenzioso durante l'assolo",
+      "action": "Quale parte della prestazione può continuare mentre tutta l'elettricità va al frigorifero?",
+      "investigation": {
+        "clue": "L'orologio del cinema e l'orologio del caseificio sono visibili dalle estremità opposte della piazza. Il pianista sta in mezzo a loro con una matita e un programma piegato.",
+        "options": [
+          "La proiezione cinematografica motorizzata",
+          "L'introduzione del pianoforte acustico"
+        ],
+        "answer": 1
+      },
+      "discovery": "Il pianista cronometra la scena di apertura su una tastiera spenta. Può tenere la stanza finché la latteria non dà un segnale dalla collina.",
+      "consequences": [
+        "Il pubblico riconosce la prima immagine solo dalla musica. Il direttore suona il campanello del latte proprio mentre lo schermo prende vita.",
+        "Nel municipio il pianista comincia nell'oscurità. I bambini portano dentro a tempo le ultime sedie con la sua mano sinistra."
+      ]
+    }
   },
   {
     "id": "last-dub",
@@ -4914,7 +6852,24 @@
         "ending": "Registi l'ombrello che gocciola sulle piastrelle. Il pubblico inizia a ridere alla terza goccia. Nel buio senti tua sorella sussurrare la frase che ha sempre immaginato avesse detto."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Recupera il suono sotto la battuta",
+      "action": "Quale traccia preserva la stanza dopo la fine del dialogo mancante?",
+      "investigation": {
+        "clue": "L'ingegnere abbassa le voci finché rimane solo la cucina. Ricordi il modo in cui tuo fratello provava un nuovo paio di scarpe scivolando su un pavimento lucido.",
+        "options": [
+          "La registrazione di sottofondo dalla cucina",
+          "La nuova audizione vocale"
+        ],
+        "answer": 0
+      },
+      "discovery": "Una suola di gomma scricchiola due volte sulle piastrelle. L'attrice comincia a ridere al secondo squittio, prima che tuo fratello avesse finito la frase.",
+      "consequences": [
+        "Lasci un po' di spazio prima di chiedere dei calzini. Alla prima la risata inizia al secondo squittio, proprio come in studio.",
+        "L'ombrello gocciola tra i due cigolii. L'attrice chiede una copia di quegli undici secondi da recitare per i suoi nipoti."
+      ]
+    }
   },
   {
     "id": "lichen-road",
@@ -4946,7 +6901,24 @@
         "ending": "Ai piedi del ghiacciaio trovi una seconda striscia arancione sepolta sotto un campo erboso. Le due linee rivelano la distanza raggiunta una volta dal ghiaccio. Il tuo marcatore si unisce a un sondaggio permanente."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Distinguere l'età della roccia dall'età del ghiaccio",
+      "action": "Quale oggetto in movimento potrebbe trasportare una vecchia macchia di licheni sul ghiaccio più giovane?",
+      "investigation": {
+        "clue": "La prima pietra arancione è calda sopra e congelata nel ghiaccio sottostante. Lungo un bordo il lichene termina con una nuova rottura, netta come un taglio nella carta.",
+        "options": [
+          "Un'ombra proiettata da una nuvola",
+          "Una pietra caduta dal dirupo"
+        ],
+        "answer": 1
+      },
+      "discovery": "La parte inferiore della pietra è nuda. La superficie arancione è stata esposta alla luce molto prima della caduta e ha continuato il suo viaggio in cima al ghiacciaio.",
+      "consequences": [
+        "La cicatrice vuota sulla sporgenza corrisponde alla pietra. La tua mappa registra una fonte di caduta massi dove un esploratore precedente potrebbe aver tracciato un sentiero.",
+        "Ai piedi del ghiacciaio le pietre giacciono nell'ordine in cui il ghiaccio le ha liberate. La striscia arancione è una registrazione del movimento piuttosto che una traccia da seguire."
+      ]
+    }
   },
   {
     "id": "narrow-quay",
@@ -4978,7 +6950,24 @@
         "ending": "La pompa parte prima dell'ora di punta serale. La nave del grano trascorre la notte lungo la banchina. Il commerciante si impegna a rinunciare alla metà del compenso quando l'equipaggio riceve acqua dolce per il viaggio di ritorno."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Stimare il cambiamento in profondità",
+      "action": "Quale segno mostrerà se lo scarico ha sollevato lo scafo abbastanza da liberare il fondo del porto?",
+      "investigation": {
+        "clue": "La figura più bassa della nave è quasi nascosta dalle erbacce. Un marinaio si sporge con una lunga spazzola e cancella una linea bianca mentre il primo carrello si allontana.",
+        "options": [
+          "La scala di pescaggio dipinta sullo scafo",
+          "L'altezza della bandiera sulla banchina"
+        ],
+        "answer": 0
+      },
+      "discovery": "L'acqua cade oltre un numero dipinto mentre i sacchi vengono a riva. Il pilota confronta la nuova lettura con il punto più superficiale sulla carta.",
+      "consequences": [
+        "Il pilota firma il bollettino di partenza accanto alla nuova lettura. L'ultima fionda di grano può rimanere a bordo per il prossimo porto.",
+        "La squadra di riparazione prende in prestito la scala del pilota per segnare la marea su un palo. Entro sera il capitano in attesa può vedere esattamente quando l'ormeggio sarà abbastanza profondo."
+      ]
+    }
   },
   {
     "id": "small-change",
@@ -5010,7 +6999,24 @@
         "ending": "L'addetto accetta di annaffiarlo. Spendi le monete su una panchina accanto all'albero. Lunedì la donna arriva a piedi con due sacchetti di carta e ti insegna la scorciatoia per i giardini."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Identificare il proprietario del posto di riserva",
+      "action": "Quale documento può mostrare chi ha percorso il percorso prima che tu lo prendessi in carico?",
+      "investigation": {
+        "clue": "Da anni un orario piegato è rimasto incastrato sotto il sedile del conducente. Il percorso stampato termina alla piscina, ma una linea a matita verde continua attraverso i giardini.",
+        "options": [
+          "Il vecchio elenco di servizio nel deposito",
+          "Totale del biglietto di oggi"
+        ],
+        "answer": 0
+      },
+      "discovery": "L'autista prima di te aveva scritto una piccola pera accanto all'ultima fermata su ogni foglio del venerdì. La donna ricorda di aver disegnato il primo mentre lo aspettava.",
+      "consequences": [
+        "Copi la pera sul manico della vanga. Ogni nuovo guidatore impara perché un albero si trova tra due parcheggi vuoti.",
+        "Il vecchio lenzuolo va sotto vetro sopra la panca. Il lunedì la donna porta una matita e aggiunge i nomi delle persone che ancora percorrono il cammino."
+      ]
+    }
   },
   {
     "id": "harbour-below",
@@ -5042,7 +7048,24 @@
         "ending": "Le tavolette registrano i pagamenti alle donne che trasportavano le barche su per i gradini. I loro nomi ritornano nei segnali del mercato. Il musicista recupera il suo diapason da un solco consumato da cento anni di corda."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Trova l'altezza originale dell'acqua",
+      "action": "Quale traccia sul muro segna il contatto ripetuto con imbarcazioni in movimento?",
+      "investigation": {
+        "clue": "Il diapason è caduto in un punto dove ogni nota sembra ritornare all'altezza delle caviglie. Ti inginocchi e senti una corrente fredda passare attraverso gli spazi tra le pietre.",
+        "options": [
+          "Una fascia consumata accanto agli anelli di ormeggio",
+          "La vernice più recente sulle bancarelle del mercato"
+        ],
+        "answer": 0
+      },
+      "discovery": "Una fascia scura corre lungo la murata all'altezza di una falchetta in legno. Quando la forchetta tocca un anello, la nota percorre la lunghezza di quella fascia.",
+      "consequences": [
+        "Il disegno della sezione colloca la vecchia linea di galleggiamento sotto il pavimento del mercato. I venditori di pesce riconoscono la curva dell'ex molo.",
+        "I pagamenti sui tablet ora possono essere abbinati ad una fila di anelli. Accanto ai luoghi in cui il muro è più usurato compaiono diversi nomi."
+      ]
+    }
   },
   {
     "id": "garden-pact",
@@ -5074,7 +7097,24 @@
         "ending": "Il custode trasforma un'aula soleggiata in un asilo nido temporaneo. La maggior parte dei pomodori sopravvive allo spostamento. In autunno i tre gruppi condividono un pasto e si dividono una piccola busta di semi messi da parte."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Mantieni vivo il record del fine settimana",
+      "action": "Quale messaggio può arrivare ai bambini che partono venerdì e ad un assistente che arriva sabato?",
+      "investigation": {
+        "clue": "La chiave passa attraverso tre mani tra venerdì pomeriggio e lunedì mattina. Nessuno che lo portasse ha incontrato tutti gli altri, ma ognuno di loro si ferma a guardare lo stesso barattolo.",
+        "options": [
+          "Nessuno dei due può partecipare a una conversazione durante una riunione",
+          "Un disegno lasciato accanto alle piantine"
+        ],
+        "answer": 1
+      },
+      "discovery": "Un bambino disegna il livello dell’acqua in un barattolo accanto ad una pianta di pomodoro. La domenica il custode aggiunge una seconda riga e una piccola immagine del tempo.",
+      "consequences": [
+        "I bambini notano che l'acqua cade più velocemente accanto alla finestra soleggiata. Spostano i barattoli prima del primo fine settimana caldo.",
+        "Il custode appende i disegni in classe. Ogni vaso di fagioli ha una linea che dice alla persona successiva quanta acqua è rimasta."
+      ]
+    }
   },
   {
     "id": "apricot-stones",
@@ -5106,7 +7146,24 @@
         "ending": "Capovolgi la lastra. Le pietre rotolano in ogni direzione. Il notaio torna e ti trova a tracciare un unico sentiero tortuoso attraverso entrambe le proprietà, largo abbastanza per due sedie accanto alla fontana."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Recupera il vecchio fischietto",
+      "action": "Quale parte della promessa infantile puoi mettere alla prova senza spostare le pietre di confine?",
+      "investigation": {
+        "clue": "La carta profuma di frutta secca. Sul retro ci sono tre fori grezzi a diverse altezze, alla stessa distanza delle linee tracciate a matita sul muro della cucina di tua zia.",
+        "options": [
+          "La melodia scritta sul retro del foglio",
+          "Il prezzo attuale del cortile"
+        ],
+        "answer": 0
+      },
+      "discovery": "Le prime tre note sono buchi fatti con uno spillo. Tenete il foglio contro il sole e la melodia appare sul muro dove vostra zia vi ha insegnato a fischiare.",
+      "consequences": [
+        "Tuo cugino fischia il primo tempo e aspetta. Ogni mattina rispondi dall'altra parte del muro prima di aprire il cancello.",
+        "Le pietre si disperdono attraverso lo schema della luce. Il bambino più piccolo nel cortile fischia entrambe le metà prima che uno di voi possa rivendicare un punto."
+      ]
+    }
   },
   {
     "id": "star-well",
@@ -5138,7 +7195,24 @@
         "ending": "L'astronomo ha utilizzato il pozzo per insegnare ai bambini come la distanza cambia la posizione apparente. Il suo allievo più giovane divenne geometra del villaggio. Ritorna con una nuova perla e insegna di nuovo la lezione."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Calibrare la perlina scorrevole",
+      "action": "Quale segno dà un riferimento fisso mentre la settima perla si muove?",
+      "investigation": {
+        "clue": "La scanalatura nell'ottone è lucidata ad un'estremità. La piccola perla rotola lì ogni volta che lasci andare, come se generazioni di dita le avessero insegnato dove fermarsi.",
+        "options": [
+          "Una tacca tagliata sulla piastra di ottone",
+          "Il riflesso di una nuvola che passa"
+        ],
+        "answer": 0
+      },
+      "discovery": "Con la perlina sopra l'intaglio un secondo puntino di luce cade sulla parete opposta. Un bambino in piedi sul bordo avrebbe potuto spostarlo senza scendere.",
+      "consequences": [
+        "All'alba chiedi a un bambino di far scorrere indietro la perlina. La macchia raggiunge nuovamente la tacca e l'intera classe può ripetere l'osservazione.",
+        "A margine del quaderno una piccola mano disegnava separatamente i due punti. La prima lezione è stata quella di muovere lo strumento prima di fidarsi dell'immagine."
+      ]
+    }
   },
   {
     "id": "two-casts",
@@ -5170,7 +7244,24 @@
         "ending": "Il drammaturgo racconta i ruoli mancanti sul crinale. Gli attori della valle si esibiscono senza narratore e scoprono un finale più tranquillo. L'edizione pubblicata include sia i finali che i titoli di coda delle due città."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Invia un segnale attraverso la collina",
+      "action": "Cosa possono riconoscere entrambi i cast anche se i costumi non arrivano mai?",
+      "investigation": {
+        "clue": "I due libri di testo condividono una vecchia macchia di caffè sull'ultima pagina. Quando la guardarobiera li tiene uniti, la macchia circonda una linea che nessuno ha provato da solo.",
+        "options": [
+          "Una frase ripetuta pronunciata prima dell'ingresso finale",
+          "Il colore di un cappotto mancante"
+        ],
+        "answer": 0
+      },
+      "discovery": "Lo scrittore sottolinea una frase che entrambi i cast conoscono a memoria. Una pausa dopo l'ultima parola lascia spazio all'ingresso di un attore diverso in ogni città.",
+      "consequences": [
+        "I nuovi arrivati consegnano la linea insieme. Due pubblici ridono in momenti diversi, ma entrambe le compagnie raggiungono il sipario prima che scoppi la tempesta.",
+        "Sulla collina lo scrittore pronuncia il verso al vento. Dietro le quinte un giovane attore risponde con la parte che tutti pensavano dovesse essere tagliata."
+      ]
+    }
   },
   {
     "id": "weather-book",
@@ -5202,7 +7293,24 @@
         "ending": "Dai la lettura finale con la voce precisa di tua madre. Il vicino porta a casa il canarino. Ogni mattina alle sette senti la melodia dalla finestra aperta prima di andare al lavoro."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Identificare il silenzio sul nastro",
+      "action": "Quale registrazione può dirti quanto tempo tua madre ha aspettato tra una lettura e il canto degli uccelli?",
+      "investigation": {
+        "clue": "Il vicino sistema la gabbia dove tua madre teneva il termometro. Una sottile striscia di legno consumato sulla scrivania mostra esattamente la distanza che usava per spostarla dal microfono.",
+        "options": [
+          "Una trasmissione mattutina inedita",
+          "L'elenco stampato delle temperature"
+        ],
+        "answer": 0
+      },
+      "discovery": "Sul nastro lascia undici secondi per l'uccello. A margine del diario undici brevi tratti si trovano accanto alla temperatura nelle mattine in cui rimaneva silenziosa.",
+      "consequences": [
+        "Conti fino a undici prima di toccare il microfono. Il vicino riconosce la pausa e sorride prima che qualcuno nello studio parli.",
+        "Lasci gli stessi undici secondi dopo il numero. Un'ascoltatrice telefona per dire che era solita cronometrare il tè con quel breve silenzio."
+      ]
+    }
   },
   {
     "id": "moss-letter",
@@ -5234,7 +7342,24 @@
         "ending": "Costruisci una seconda struttura accanto alla sorgente della città. I bambini tessono le loro mappe nel muschio. La prima cartolina di ritorno raggiunge l’altopiano nella tasca del mantello da pastore."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Individua il primo filo del cartamodello",
+      "action": "Quale parte della coperta sommersa dovrebbe mantenere la forma del telaio dopo che il muschio si è diffuso?",
+      "investigation": {
+        "clue": "Le lettere sulla cartolina sembrano ruvide in una direzione e lisce nell'altra. Un sottile filo di lana attraversa l'ultima lettera e corre fuori dall'angolo.",
+        "options": [
+          "Il bordo a trama fitta",
+          "Un ciuffo sciolto che galleggia a valle"
+        ],
+        "answer": 0
+      },
+      "discovery": "Sotto la superficie verde un filo raddoppiato gira ad ogni angolo. Il tessitore ti mostra come contare i giri senza sollevare l'intera coperta dalla piscina.",
+      "consequences": [
+        "La piazza vivente continua a crescere nel giardino della città. Il filo raddoppiato rimane visibile sotto le prime nuove foglie e consente di seguire il disegno fino al suo creatore.",
+        "I bambini copiano le svolte con due colori di lana. Un mese dopo la primavera ha disegnato un confine verde esattamente dove avevano previsto."
+      ]
+    }
   },
   {
     "id": "island-reserve",
@@ -5266,7 +7391,24 @@
         "ending": "Restituisci la caparra in piccoli importi settimanali. La coppia si sposa tranquillamente accanto al mulino. Quando le scorte ritornano, i bambini della scuola cuociono quaranta piccoli pani e li consegnano in corteo agli sposi."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Proteggi l'ultima mattina di pane",
+      "action": "Cosa bisogna contare prima di promettere agli invitati al matrimonio una pagnotta in più?",
+      "investigation": {
+        "clue": "Ogni mattina il negoziante mette davanti alla porta un cesto coperto. All'ora di apertura è vuoto, e sullo scontrino non compare mai la farina usata per quei pani.",
+        "options": [
+          "Il numero di candele sul tavolo del matrimonio",
+          "La razione giornaliera già promessa alle famiglie"
+        ],
+        "answer": 1
+      },
+      "discovery": "Sulla copertina è attaccata una pagina della tessera annonaria. Elenca le famiglie che raccolgono il pane prima dell'apertura del negozio perché le loro barche partono all'alba.",
+      "consequences": [
+        "La coppia mette da parte il primo cesto per il porto. I primi equipaggi ritornano con le castagne per l'ultima infornata prima della fine delle danze.",
+        "Ogni rimborso settimanale va in una busta separata. Le famiglie al porto riportano le buste vuote con le date delle prossime traversate in traghetto."
+      ]
+    }
   },
   {
     "id": "linen-screen",
@@ -5298,6 +7440,23 @@
         "ending": "Un visualizzatore di diapositive preso in prestito ingrandisce ogni fotogramma sul muro. La sposa batte il ritmo sulla tua scrivania. I suoi figli scoprono che il padre stava ballando verso un bambino piccolo appena fuori dall'immagine."
       }
     ],
-    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+    "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "sideQuest": {
+      "goal": "Ripristina il ritmo della danza",
+      "action": "Cosa può dirti quando la sposa ha cambiato direzione tra due fotogrammi sopravvissuti?",
+      "investigation": {
+        "clue": "L'orlo della biancheria reca un leggero filo di polvere del vecchio palcoscenico. La sposa prova il pavimento accanto, muovendo un piede avanti e indietro finché un'asse non emette un cigolio familiare.",
+        "options": [
+          "Il numero di posti vuoti",
+          "I passi che ricorda di aver ballato"
+        ],
+        "answer": 1
+      },
+      "discovery": "Batte due volte con il tallone e si riposa sul terzo movimento. Nell'intervallo tra le fotografie il suo compagno deve essersi girato per lasciarla passare.",
+      "consequences": [
+        "La famiglia si unisce dietro lo schermo. Per un giro l'ombra di un nipote si inserisce esattamente nella parte mancante della danza.",
+        "Tieni il secondo fotogramma per un battito extra. La sposa si pone davanti all'immagine e termina il giro con gli occhi chiusi."
+      ]
+    }
   }
 ]
