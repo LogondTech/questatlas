@@ -6776,46 +6776,52 @@
     "genre": "Exploración",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Un cartógrafo encuentra una línea azul en un mapa del desierto que aparece sólo cuando el papel se moja.",
-    "cast": "Conservador de mapas",
+    "summary": "Una gotera revela una línea azul en un mapa del desierto. Une tres pueblos donde aún se construyen barcos.",
+    "cast": "Restauras mapas. En el último pueblo un carpintero de ribera te enseña los patines de su barca.",
     "scenes": [
-      "Un techo con goteras deja una cinta oscura a lo largo de un estudio del siglo XIX. Secas la sábana y la cinta desaparece. Debajo de una lente se encuentran granos de mineral azul presionados en las fibras.",
-      "Una copia de la encuesta cuelga en la sala de lectura. En la copia la misma tira está completamente en blanco. Sólo el original tiene una serie de pequeños agujeros a lo largo del borde, espaciados a intervalos regulares como las puntadas de una vela reparada a mano.",
-      "La línea cruza tres asentamientos donde la gente todavía construye barcos. Nadie recuerda un río. En el tercer pueblo, un carpintero le muestra un barco con patines debajo del casco.",
-      "Las guías están pulidas por debajo y rugosas por los lados. Entre ellos, una estrecha cubeta contiene un pequeño montón de cristales blancos. El carpintero cubre el montón con una tabla antes de que las primeras gotas de lluvia empiecen a golpear el techo de chapa del cobertizo.",
-      "Después de una noche de lluvia, la arena se endurece formando una llanura brillante. El carpintero iza una pequeña vela. Desde el techo del taller se puede ver una cadena de postes blancos siguiendo la línea invisible."
+      "Una hora antes de que abra el archivo llama el vigilante de noche. «He salvado el desierto del estante de abajo. A los mares de arriba les ha caído un poco de agua». Cree que ha devuelto un mapa al estante equivocado. Una costa de color azul oscuro cruza las dunas.",
+      "Limpiaste este mapa de finales del siglo XIX el invierno pasado. No había costa. Mientras lo fotografías la línea empieza a encogerse por los extremos. Al secarse el papel, con la lupa solo alcanzas a ver unos granos azules incrustados en las fibras.",
+      "En la sala de lectura cuelga una copia. Esa franja está en blanco. Solo el original tiene una hilera de agujeritos en el borde, a intervalos regulares como las puntadas de una vela remendada a mano.",
+      "Mides las distancias en la foto con un compás de puntas. Seis agujeros equidistantes, un hueco largo, otros seis. A la altura del hueco la línea azul se bifurca. Al cartón del reverso hay pegado un billete de autobús de hace treinta años. Destino «El Embarcadero». El mar más cercano queda a dos días de viaje.",
+      "Te llevas la foto y un calco de los agujeros. La línea une tres pueblos de constructores de barcas. En el primero nadie abre la puerta. En el segundo unos niños rescatan una cometa del tejado del astillero. En el tercero un carpintero de ribera te pide que te agaches. «Mira debajo».",
+      "A cada lado de la quilla hay un patín largo. La base pulida, los costados ásperos. En la ranura se ha acumulado un puñado de cristales blancos. El carpintero los tapa con una tabla antes de que las primeras gotas repiquen en el techo de chapa. A la hora de cenar echa un pellizco de esa sal en la sopa.",
+      "Por la mañana la arcilla dura bajo la arena brilla como el cristal. Desde el tejado cuentas seis postes blancos, un hueco y otros seis. El carpintero llama a ese tramo la parada nocturna. Cuando su padre llegaba allí a oscuras arriaba la vela y esperaba a que amaneciera.",
+      "Vuelves a mirar la bifurcación en la foto. El camino de la derecha es ancho y recto. El de la izquierda describe un arco largo. El carpintero lanza un taco de madera a la derecha. Se clava de punta en el suelo. «La primera vez todo el mundo quiere ir por ahí».",
+      "Se levanta viento del este. Antes de que se seque la arcilla puedes tomar la curva con él para buscar el embarcadero del billete o examinar el pie del poste inclinado junto al hueco. El único autobús pasa al anochecer."
     ],
-    "mechanic": "Compara las publicaciones con el mapa húmedo.",
+    "mechanic": "Haz coincidir los agujeros del calco con los postes de la llanura.",
     "tasks": [
-      "Descubra para qué superficie fueron diseñados los corredores."
+      "Localiza el intervalo más largo de lo normal.",
+      "Compara el suelo de la derecha con el desgaste de los patines.",
+      "Elige entre trazar el recorrido y estudiar un solo poste antes de que se seque la arcilla."
     ],
-    "dialogue": "¿Cómo inspeccionarás la ruta?",
+    "dialogue": "¿Qué añadirás hoy al mapa?",
     "choices": [
       {
-        "action": "Viajar con el carpintero",
-        "ending": "El barco navega sobre arcilla húmeda hasta un mercado de sal al borde de la llanura. Vuelve a dibujar la línea azul como una carretera estacional y marca cada refugio donde un marinero puede esperar a que llueva."
+        "action": "Toma el camino de la izquierda con el carpintero",
+        "ending": "Oyes agua bajo los patines. Bajas la mano y la retiras con los dedos cubiertos de una película de arcilla. Al final del arco está el mercado de la sal. El Embarcadero es un cobertizo de tres escalones con un autobús aparcado delante. A la sombra los viajeros apuntan con tiza la hora de la última lluvia. De vuelta al archivo dejas el mapa sin horarios de salida. Marcas en los tres pueblos los tejados bajo los que se puede esperar."
       },
       {
-        "action": "Excavar un poste",
-        "ending": "El poste se encuentra dentro de un casquillo de piedra desgastado por cuerdas. Debajo de la arcilla se encuentran conchas de un antiguo lago. El nuevo mapa muestra dos viajes en la misma línea, separados por siglos."
+        "action": "Examina el encaje del poste inclinado",
+        "ending": "Al retirarse el agua queda a la vista una piedra ahuecada. Una cuerda ha dejado un surco en una cara. En la otra se apiñan conchas diminutas de caracoles de agua dulce. Al ver la foto el carpintero recuerda que de niño preguntó por qué llamaban a aquel lugar el embarcadero. Su padre tampoco lo sabía. Dibujas dos líneas en el mapa, una para la antigua orilla del lago y otra para el recorrido actual de los patines."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Prueba la línea azul sin perder el mapa",
-      "action": "¿Dónde puedes probar una gota sin mojar la ruta?",
+      "goal": "Estudia la marca azul sin tocar el original",
+      "action": "¿Qué imagen amplías para ver lo que apareció al primer contacto con el agua?",
       "investigation": {
-        "clue": "El mapa del desierto está rígido en un borde. Cuando lo doblas hacia la luz, una línea de sal se suelta y cae sobre la mesa como polvo blanco.",
+        "clue": "El vigilante hizo dos fotos. En una se ve la bifurcación de cerca. En la otra, una gota sobre el margen que creías en blanco.",
         "options": [
-          "En el margen sin marcar",
-          "Sobre el único dibujo del tenedor."
+          "La foto con la gota en el margen",
+          "Solo la bifurcación seca"
         ],
         "answer": 0
       },
-      "discovery": "En el margen se desarrolla una pequeña vela azul. Su ángulo coincide con el marco de madera del barco del carpintero cuando el viento sopla del este.",
+      "discovery": "En la gota se distingue una vela azul. Al girar la foto, la esquina inferior apunta al primer agujero al otro lado del hueco. El carpintero usa esa señal con viento del este.",
       "consequences": [
-        "El carpintero coloca la vela en ángulo sobre el papel. Al mediodía, los comerciantes de sal te verán cruzar la llanura húmeda.",
-        "El casquillo sujeta un poste exactamente en el ángulo de la pequeña vela. Aparece una segunda línea en el mapa a medida que la lluvia se acumula en el agujero."
+        "Ajusta la vela al ángulo de la foto. En la otra orilla relumbra un espejo. Los mercaderes de sal han reconocido vuestra señal de paso libre.",
+        "El poste tiene la misma inclinación que la vela de la foto. Si diriges la mirada en ese sentido ves otro encaje de piedra al otro lado del hueco. Entre los dos, dice el carpintero, habría cabido justo la barca de su padre."
       ]
     }
   },
@@ -6827,97 +6833,109 @@
     "genre": "Estrategia",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "El ayuntamiento debe elegir entre un muelle de pesca y un desembarcadero de pasajeros antes de que expire la subvención.",
-    "cast": "presidente del consejo",
+    "summary": "A las seis vence el plazo para la subvención del único muelle de la isla. Necesitas cinco firmas y no tienes voto.",
+    "cast": "Presides la sesión del concejo. Nueve personas tienen derecho a voto.",
     "scenes": [
-      "Cuatro concejales favorecen a la flota pesquera. Tres representan a los viajeros. Dos enfermeras de la isla se niegan a apoyar ninguno de los planes sin un lugar protegido para los pacientes. Cinco votos deciden el resultado.",
-      "En el muelle, una enfermera muestra el giro desde la pasarela con una camilla vacía. Las manijas frontales despejan la pared. Los traseros pasan directamente por el espacio marcado para una pila de cajas de pescado. Dos concejales tienen que salir a la calle para dejarla terminar.",
-      "La subvención cubre un rellano y una rampa. Los pescadores ofrecen madera para el techo si llegan las horas del amanecer. Los viajeros necesitan dos salidas antes del amanecer para conservar sus trabajos.",
-      "Un viajero coloca una tarjeta de tiempo de fábrica junto al horario propuesto. El primer turno comienza a la misma hora todo el año. Un pescador abre un almanaque al lado y pasa las páginas hasta que cae la marea de la mañana en medio del servicio de cercanías propuesto.",
-      "Un gráfico de mareas muestra que los barcos pesqueros más grandes sólo pueden descargar después de las siete de este mes. El mes que viene, su mejor horario cambiará más temprano. Las enfermeras quieren una garantía que sobreviva al cambio."
+      "Entras en la sala con una caja de pescado. El secretario extiende un periódico debajo. «Va a calar igual». Pones la caja en la cabecera de la mesa y mides la distancia a la pared. Es el mismo rectángulo que dibujasteis ayer con tiza en el muelle.",
+      "Cuatro concejales representan a los pescadores y tres a quienes cruzan a diario para trabajar. Las dos enfermeras de la isla piden un lugar cubierto para los pacientes. Si el distrito no recibe el acuerdo con cinco firmas antes de las seis de la tarde, el dinero irá a otra isla.",
+      "Una enfermera despliega una camilla y repite alrededor de la mesa el giro de ayer en el muelle. Las asas delanteras salvan la pared. Las traseras tiran la caja al suelo. Se forma un charco en el periódico. «¿Tomarías así la curva con tu padre encima de la camilla?»",
+      "La subvención alcanza para un muelle y una rampa. Los pescadores ofrecen madera para el techo a cambio de descargar por la mañana. Nermin, obrera de la fábrica, deja su tarjeta roja de fichar sobre la mesa. Sin las salidas de las 5.40 y las 6.10 alguien perderá el autobús de la fábrica al otro lado. Los dos turnos no caben en un barco.",
+      "Mañana los pesqueros grandes no tendrán calado suficiente para atracar hasta las 7.10. El lunes en que vuelva a abrir la fábrica el mes que viene podrán hacerlo a las seis. Hasta la tripulación más rápida tarda veinte minutos en descargar. Nermin tacha con una regla la segunda salida. «¿Quién pierde el jornal esa mañana?»",
+      "El patrón vuelve a dibujar las cajas. Dos filas en vez de tres. Llevará la última al depósito de hielo en una carretilla. Seis minutos entre ida y vuelta. Las enfermeras giran otra vez la camilla. Ahora queda un palmo hasta la pared.",
+      "El secretario se acuerda del toldo del antiguo mercado. La lona está bien, faltan los postes. «Los postes los conseguimos nosotras», dice una enfermera. «Escribe quién soltará amarras cuando llegue la lancha ambulancia». El patrón coge el bolígrafo pero no firma.",
+      "Nermin propone cinco días de prueba. Si coinciden los horarios, una mañana tendrá preferencia la carga y la siguiente los pasajeros. Los otros dos representantes de los pasajeros niegan con la cabeza. «Nosotros no podemos devolverte el turno que pierdas».",
+      "Las seis menos diez. El periódico ha absorbido el agua. El secretario te pone delante dos propuestas. Al pie de cada una hay sitio para cinco firmas justas."
     ],
-    "mechanic": "Construya una mayoría sin contar ningún voto dos veces.",
+    "mechanic": "Reúne cinco firmas sin contar a nadie dos veces. Tú no votas.",
     "tasks": [
-      "Pruebe el horario con ambas cartas de mareas."
+      "Marca veinte minutos de descarga en las dos tablas de mareas.",
+      "Averigua qué cajas deben moverse para que gire la camilla.",
+      "Deja por escrito quién pondrá el toldo y quién despejará el muelle en una urgencia."
     ],
-    "dialogue": "¿Qué acuerdo someterá a votación?",
+    "dialogue": "¿Qué propuesta pasas a la firma?",
     "choices": [
       {
-        "action": "Reservar acceso de emergencia",
-        "ending": "Las enfermeras y los viajeros forman la mayoría. El primer barco ambulancia utiliza la rampa durante una tormenta. Los pescadores proporcionan un techo más tarde a cambio de espacios de descarga anunciados con cada nueva tabla de mareas."
+        "action": "Mantén las dos salidas y da prioridad a las urgencias",
+        "ending": "Firman los tres representantes de los pasajeros y las dos enfermeras. En el primer temporal el propio patrón suelta amarras con media pesca a bordo. Espera bajo la lluvia hasta que la camilla queda a cubierto. Terminar la descarga por la tarde le cuesta el doble en hielo. Aceptas publicar las horas de descarga con cada nueva tabla de mareas. La primera viga del techo definitivo la trae él."
       },
       {
-        "action": "Rotar las horas del amanecer",
-        "ending": "La flota pesquera y un viajero aprueban un calendario de pruebas. Una conexión perdida le cuesta al viajero su turno de mañana. Ella regresa con una petición y obtiene una salida anticipada permanente antes de que finalice el juicio."
+        "action": "Alterna la prioridad cinco mañanas",
+        "ending": "Nermin firma debajo de los cuatro pescadores. El primer lunes el ferry sale a las 6.20. Al llegar, el autobús ya se ha ido. La casilla del día en la tarjeta roja queda en blanco. El viernes la trae con las firmas de otras diecisiete personas que perdieron el mismo autobús. El concejo garantiza la salida de las 5.40 a diario. La de las 6.10 sigue sujeta a la marea. Por primera vez el secretario imprime al lado la hora del último autobús."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Proteger al barco más pequeño en la votación",
-      "action": "¿Qué registro revelará cuándo podrá aterrizar la enfermera visitante el próximo mes?",
+      "goal": "Busca un hueco para la lancha pequeña",
+      "action": "¿Dónde compruebas si la enfermera puede atracar antes que los pesqueros?",
       "investigation": {
-        "clue": "La enfermera ha traído el medidor de madera de su barco. Apenas llega a la mitad de la escala pintada en el muro del puerto.",
+        "clue": "La vara de madera de la enfermera tiene dos muescas. La inferior indica la profundidad que necesita su lancha y la superior la de un pesquero cargado.",
         "options": [
-          "La próxima tabla de mareas",
-          "El número de escaños en el consejo."
+          "En las previsiones de altura del agua por horas del mes que viene",
+          "En el recuento de pasajeros del mes pasado"
         ],
         "answer": 0
       },
-      "discovery": "El barco angosto puede desembarcar en menos agua que la flota pesquera. La enfermera marca un breve intervalo en ambos gráficos mientras los concejales todavía cuentan los votos.",
+      "discovery": "Al trasladar las dos marcas a la tabla encuentras diez minutos libres tras la primera salida del lunes. La enfermera sombrea en azul el tramo de las 5.45 a las 5.55.",
       "consequences": [
-        "El primer cruce de emergencia utiliza el intervalo que ella marcó. Los barcos más grandes descargan sin renunciar a una sola marea llena.",
-        "El calendario de pruebas tiene ahora una estrecha franja en blanco para las llegadas urgentes. Incluso el capitán que votó en contra del plan conserva una copia."
+        "El lunes siguiente la lancha atraca a las 5.48. En cuanto embarca el paciente que esperaba bajo el toldo, el patrón deja la primera caja en tierra. Esta vez no tiene que volver a comprar hielo.",
+        "Nermin recorta la franja azul y la cuelga en la parada del autobús. Hasta la enfermera que votó en contra de la prueba organiza su primera visita del lunes en función de esos diez minutos."
       ]
     }
   },
   {
     "id": "one-chair",
-    "title": "Una silla para el portero",
+    "title": "La silla del portero",
     "category": "fiction",
     "genres": [],
     "genre": "Ficción",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Un portero retirado lleva todos los sábados una silla plegable al borde de un campo de fútbol y nunca se sienta.",
-    "cast": "jardinero",
+    "summary": "Un portero retirado lleva una silla plegable a la banda todos los sábados. Nunca lo has visto sentarse.",
+    "cast": "Te encargas de cuidar el campo. El antiguo portero y su hija te piden cinco minutos antes del partido.",
     "scenes": [
-      "El club te pide que despejes la línea de banda antes de un partido televisado. El anciano accede a mover todo menos la silla. Su lienzo lleva el descolorido nombre de un circo ambulante.",
-      "El jardinero recuerda la silla que viajaba en el autobús del equipo, plegada entre las camisetas de repuesto. En los partidos fuera de casa, el viejo lo colocaba en la línea de banda y controlaba las piernas con un nivel antes de siquiera mirar el estado de la portería.",
-      "Una fotografía en la casa club muestra a una mujer balanceándose en una silla durante una actuación de entretiempo. El portero está detrás de ella con ambas manos levantadas. Parece más asustado que nunca en la portería.",
-      "Detrás del marco hay una fotografía más pequeña. La misma mujer está sentada en el césped con una niña de rodillas. Ambos tienen las manos apoyadas en el asiento de la silla. Alguien ha dibujado las manos más pequeñas con tiza azul de sastre.",
-      "Su hija llega con una caja de herramientas. Hoy habría sido el ochenta cumpleaños de su madre. Pide cinco minutos sobre el césped antes de que comiencen las cámaras."
+      "Cada sábado la rueda izquierda del carro de marcar las líneas se atasca en el mismo sitio. Al principio buscaste una piedra entre la hierba. Terminaste con cuatro terrones diminutos en la palma de la mano. Las patas de la silla del portero hunden un poco más los mismos cuatro agujeros cada semana.",
+      "Hoy televisan el partido y el club te pide que despejes la línea de banda. El viejo acepta retirar todo menos la silla. En la lona apenas se lee el nombre de un circo ambulante.",
+      "El utillero cuenta que en el autobús del equipo guardaba la silla entre las camisetas de repuesto. Cuando jugaban fuera, el portero pasaba un nivel de bolsillo por el asiento antes de mirar siquiera el césped delante de la portería. «Una vez paró tres penaltis. A la vuelta nos habló dos horas de la pata izquierda de esa silla».",
+      "En una foto de la sede del club una mujer hace equilibrios sobre la silla durante el descanso. El portero está detrás con las manos en alto. Nunca le habías visto tanto miedo bajo los palos.",
+      "Hay otra foto detrás del marco. La mujer está sentada en la hierba con una niña en el regazo. Las dos apoyan las palmas en el asiento. Alguien ha trazado el contorno de las manos pequeñas con tiza azul de sastre. Dos palabras por detrás. «Ensayo terminado».",
+      "Al volver al campo encuentras al portero en cuclillas, intentando apretar una tuerca con los dedos. «¿Por qué no te sientas un rato?» Mira un punto detrás de la silla, un poco por encima de su cabeza. «¿Y cómo la cojo si se cae?»",
+      "Llega su hija con una caja de herramientas. Hoy su madre habría cumplido ochenta años. La niña de las manos de tiza ahora monta escenarios para compañías de gira. Lo primero que saca es un taco de goma que encaja justo en la pata izquierda.",
+      "En la foto grande mira el reloj del fondo antes que la cara de su madre. «Minuto nueve del descanso. A la abuela le quedaban seis para sacar el carrete y llevarlo corriendo a la tienda. Para el periódico del lunes». Pasa un dedo por el borde recortado. «Ojalá tuviéramos una sola foto en la que saliera ella».",
+      "El realizador inicia la cuenta atrás. Cinco minutos. Puedes rellenar los agujeros y colocar la silla sobre césped firme detrás de la línea. O abrir la primera fila antes de que entre el público para recuperar el ángulo de la foto antigua."
     ],
-    "mechanic": "Pregunte por qué la silla todavía necesita un portero.",
+    "mechanic": "Busca un sitio llano para la silla. La línea de banda debe quedar libre todo el partido.",
     "tasks": [
-      "Consulte la fotografía antigua para ver un segundo par de manos."
+      "Revisa los cuatro agujeros y el taco de goma de la izquierda.",
+      "Compara las manos en las dos fotos.",
+      "Diles al padre y a la hija dónde pueden pasar sus cinco minutos."
     ],
-    "dialogue": "¿Qué les puede ofrecer el club?",
+    "dialogue": "¿Dónde pasarán esos cinco minutos?",
     "choices": [
       {
-        "action": "Dales el tono",
-        "ending": "La hija está de pie sobre la silla reparada. Su padre levanta las manos por costumbre. Ella baja con seguridad y lo guía hacia el asiento. Desde allí mira todo el partido."
+        "action": "En el césped detrás de la línea",
+        "ending": "Ella aprieta la tuerca con una llave, saca el nivel del bolsillo de su padre y lo posa en el asiento. Cuando la burbuja se centra, se sube y encuentra el equilibrio. Las manos del portero se disparan hacia arriba. Al bajar le coge las muñecas, le lleva las manos a las rodillas y lo ayuda a sentarse. Solo se levanta de un salto una vez en la primera parte. Mientras el balón rebota en el poste, su hija le arrima la silla por detrás. Esta vez se sienta sin mirar."
       },
       {
-        "action": "Abre el stand vacío",
-        "ending": "Recrean la fotografía en primera fila. Tomas la foto desde la hierba. Cuando el club lo cuelga al lado del original, el anciano finalmente le permite doblar la silla."
+        "action": "En la primera fila de la grada vacía",
+        "ending": "Te tumbas en el césped mientras ella aprieta las palmas contra el asiento. Las puntas de los dedos sobrepasan de sobra las marcas azules. Su padre se inclina para dibujar de nuevo el contorno. Justo antes de que pulses el disparador ella dice «Ensayo terminado». Lo pillas en plena carcajada. El lunes el club cuelga las dos fotos juntas. El portero pliega la silla. Mientras rellenas los agujeros te trae tierra a puñados."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Identificar el segundo par de manos.",
-      "action": "¿Qué superficie pudo haber captado un reflejo fuera del marco de la fotografía?",
+      "goal": "Averigua quién hizo la primera foto",
+      "action": "¿Dónde podría reflejarse alguien que queda fuera del encuadre?",
       "investigation": {
-        "clue": "Todos los sábados el portero limpia con su pañuelo el mismo trozo de metal. El resto de la silla se ha vuelto gris bajo la lluvia.",
+        "clue": "Cada sábado el portero saca brillo con el pañuelo al mismo trozo de metal. Las otras tres patas, grises por la lluvia, ni las toca.",
         "options": [
-          "La hierba debajo del asiento.",
-          "La pata de metal pulido de la silla."
+          "En la hierba bajo el asiento",
+          "En la pata de metal pulido"
         ],
         "answer": 1
       },
-      "discovery": "En el reflejo curvo, una mujer sostiene la cámara con una mano y sostiene la silla con la otra. Su hija reconoce el anillo.",
+      "discovery": "Al ampliar la foto ves reflejada en el metal a una mujer con la cámara pegada a la cara. Con la mano libre sujeta la silla. La hija reconoce el anillo del meñique de su abuela. Perdió la piedra hace años.",
       "consequences": [
-        "La hija desliza el anillo sobre su dedo antes de subir. Su padre sostiene la silla exactamente donde una vez la sostuvo su madre.",
-        "Os dejáis la pata pulida en la nueva fotografía. Años más tarde, la hija todavía puede encontrar a la persona detrás de la cámara."
+        "Tras el partido saca el anillo sin piedra del compartimento más pequeño de la caja. Su padre gira la pata hacia ti. Ella coloca la foto antigua entre las manos de los dos. En una sola imagen caben las manos de tres generaciones.",
+        "Has dejado la pata brillante en el encuadre. Ella estudia la foto con la lupa de su abuela. «Mira, papá. Esta vez conozco a quien hizo la foto». Ahí estás tú, de cuerpo entero sobre el césped."
       ]
     }
   },

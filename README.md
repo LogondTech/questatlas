@@ -83,10 +83,13 @@ Her senaryoda en az beş sahne, ana görevler, bir yan görev ve iki sonuç vard
 
 ### Uzun senaryoların dil incelemesi
 
-Aşağıdaki öykülerde Türkçe, İngilizce, Almanca, Fransızca, İtalyanca, İspanyolca ve Arapça metinler sahne sahne karşılaştırıldı. Her öykünün üç ana görevi, yan görevin sonucu ve iki finali birlikte ele alındı. Kalan 137 öykünün uzun sürümleri ve dil incelemeleri henüz tamamlanmadı. Bağımsız ana dil editörü onayı alınmadı.
+Aşağıdaki öykülerde Türkçe, İngilizce, Almanca, Fransızca, İtalyanca, İspanyolca ve Arapça metinler sahne sahne karşılaştırıldı. Her öykünün üç ana görevi, yan görevin sonucu ve iki finali birlikte ele alındı. Kalan 134 öykünün uzun sürümleri ve dil incelemeleri henüz tamamlanmadı. Bağımsız ana dil editörü onayı alınmadı.
 
 | Öykü | İncelemede izlenen ayrıntı |
 | --- | --- |
+| [Silinen kıyı çizgisi](https://questatlas.pages.dev/tr/stories/sand-ink/) | Haritadaki delikler, direklerin aralığı ve yağmurdan sonra kızakların geçtiği zemin |
+| [İskele için beş oy](https://questatlas.pages.dev/tr/stories/coalition-pier/) | Dokuz üyenin iki farklı çoğunluğu, yük boşaltma süresi, hasta ve işçi seferleri |
+| [Kalecinin sandalyesi](https://questatlas.pages.dev/tr/stories/one-chair/) | İki eski fotoğraftaki eller ve üç kuşağı bir araya getiren yansıma |
 | [Kayalıkların şarkısı](https://questatlas.pages.dev/tr/stories/singing-chalk/) | Gelgit ile tren saatleri, iki mikrofon ve kaşıkla iletilen işaret |
 | [İki yaka](https://questatlas.pages.dev/tr/stories/harvest-banks/) | Üç sabah için iş bölümü, yirmi dört çuval tohumluk ve otuz sepet armudun iki plandaki dağılımı |
 | [Bulutların üstündeki orman](https://questatlas.pages.dev/tr/stories/cloud-forest/) | Ortak kökten çıkan gövdeler, sis ağı, ölçüm yapılmayan gün ile sıfır değerinin farkı |

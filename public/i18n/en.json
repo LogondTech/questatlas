@@ -6776,46 +6776,52 @@
     "genre": "Exploration",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "A mapmaker finds a blue line on a desert map that appears only when the paper gets wet.",
-    "cast": "Map conservator",
+    "summary": "A leak reveals a blue line across a desert map. It runs straight through three villages where people still build boats.",
+    "cast": "You conserve maps. A boatbuilder in the last village shows you his runners.",
     "scenes": [
-      "A leaking roof leaves a dark ribbon across a nineteenth-century survey. You blot the sheet and the ribbon vanishes. Under a lens you find grains of blue mineral pressed into the fibres.",
+      "An hour before the archive opens the night watchman calls. “I saved the desert on the bottom shelf. The seas up top got a bit wet.” He thinks he put a map back in the wrong place. A dark blue coastline runs through the dunes.",
+      "You cleaned this late nineteenth-century map last winter. There was no coast. As you photograph it the line starts shrinking at both ends. When the sheet dries, all you can see under the lens is a scattering of blue grains embedded in the fibres.",
       "A copy of the survey hangs in the reading room. On the copy the same strip is completely blank. Only the original has a series of small holes along the border, spaced at regular intervals like the stitches of a sail repaired by hand.",
-      "The line crosses three settlements where people still build boats. Nobody remembers a river. In the third village a carpenter shows you a boat with runners underneath its hull.",
-      "The runners are polished underneath and rough along the sides. Between them a narrow trough holds a little heap of white crystals. The carpenter covers the heap with a board before the first raindrops start beating against the tin roof of the shed.",
-      "After a night of rain the sand hardens into a shining plain. The carpenter raises a small sail. From the workshop roof you can see a chain of white posts following the invisible line."
+      "On the photograph you step off the holes with dividers. Six evenly spaced holes, a long gap, then six more. Level with the long gap, the blue line forks. A thirty-year-old bus ticket is stuck to the backing board. Destination, The Landing. The nearest sea is two days away.",
+      "You take the photograph and a transparent tracing of the holes. The line crosses three boatbuilding villages. At the first nobody answers the door. At the second, children are rescuing a kite from the roof of the slipway. In the third a boatbuilder makes you squat. “Look underneath.”",
+      "A long runner on either side of the keel. Polished soles, rough edges. A handful of white crystals has collected in the groove. He covers them with a board before the first drops rattle on the tin roof. At supper he puts a pinch of that salt in his soup.",
+      "By morning the hard clay under the sand shines like glass. From the roof you count six white posts, a gap, then six more. The builder calls the gap the night allowance. If his father got there after dark he would drop the sail and stay put till morning.",
+      "You look at the fork on the photograph again. The right branch is wide and straight. The left sweeps in a long arc. He throws a scrap of wood to the right. It sticks end first in the ground. “First-timers always want to go that way.”",
+      "The east wind is up. Before the clay dries you can take the curve with him to find the landing on the ticket or examine the foot of the leaning post at the gap. The evening bus stops here once a day."
     ],
-    "mechanic": "Compare the posts with the wet map.",
+    "mechanic": "Line up the holes on the tracing with the posts on the plain.",
     "tasks": [
-      "Find out which surface the runners were designed to cross."
+      "Find the unusually long interval.",
+      "Compare the ground on the right with the wear on the runners.",
+      "Choose between surveying the route and studying a single post before the clay dries."
     ],
-    "dialogue": "How will you survey the route?",
+    "dialogue": "What will you add to the map today?",
     "choices": [
       {
-        "action": "Travel with the carpenter",
-        "ending": "The boat skims across wet clay to a salt market at the edge of the plain. You redraw the blue line as a seasonal road and mark every shelter where a sailor can wait for rain."
+        "action": "Take the left fork with the boatbuilder",
+        "ending": "You hear water under the runners. You trail a hand and your fingers come up coated in a film of clay. At the end of the arc there’s a salt market. The Landing is a three-step shelter with a bus parked outside. Travellers in the shade chalk up the time of the last rain. Back in the archive you leave departure times off your map. You mark the roofs where you can wait in all three villages."
       },
       {
-        "action": "Excavate one post",
-        "ending": "The post stands inside a stone socket worn smooth by ropes. Beneath the clay you find shells from an ancient lake. The new map shows two journeys along the same line, separated by centuries."
+        "action": "Study the socket of the leaning post",
+        "ending": "Retreating water uncovers a hollowed stone. A rope has scored one face. Tiny freshwater snail shells cling together on the other. Looking at your photograph, the builder recalls asking as a boy why they called this place the landing. His father didn’t know either. You draw two lines on your chart, one for the old lakeshore and another for the present route of the boats."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Test the blue line without losing the map",
-      "action": "Where can you try one drop without wetting the route itself?",
+      "goal": "Examine the blue mark without touching the original",
+      "action": "Which image would you enlarge to see what appeared on first contact with water?",
       "investigation": {
-        "clue": "The desert map is stiff along one edge. When you bend it toward the light, a line of salt breaks loose and falls across the table like white dust.",
+        "clue": "The watchman took two pictures. One shows the fork up close. The other includes a drop on the margin you thought was blank.",
         "options": [
-          "On the unmarked margin",
-          "Over the only drawing of the fork"
+          "The frame with the drop on the margin",
+          "Just the dry fork"
         ],
         "answer": 0
       },
-      "discovery": "A tiny blue sail develops in the margin. Its angle matches the wooden frame of the carpenter’s boat when the wind comes from the east.",
+      "discovery": "There’s a blue sail in the drop. Turn the photograph and its lower corner points to the first hole beyond the long gap. The builder uses this signal in an east wind.",
       "consequences": [
-        "The carpenter sets the sail at the angle on the paper. By noon the salt merchants can see you coming across the wet plain.",
-        "The socket holds a post at exactly the angle of the little sail. A second line appears on the map as rain collects in the hole."
+        "He sets the sail at the angle in the photograph. A mirror flashes from the far shore. The salt merchants have recognised your signal that the way is clear.",
+        "The post leans at the very angle of the sail in the photograph. Sight along it and you can see a second socket across the gap. The builder says his father’s boat would have fitted exactly between the two."
       ]
     }
   },
@@ -6827,46 +6833,52 @@
     "genre": "Strategy",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "A village council must choose between a fishing pier and a passenger landing before a grant expires.",
-    "cast": "Council chair",
+    "summary": "A grant for one island pier expires at six. You need five signatures and you don’t have a vote.",
+    "cast": "You chair the village meeting. Nine councillors can vote.",
     "scenes": [
-      "Four councillors favour the fishing fleet. Three represent commuters. Two island nurses refuse to support either plan without a sheltered place for patients. Five votes decide the outcome.",
-      "On the quay a nurse demonstrates the turn from the gangway with an empty stretcher. The front handles clear the wall. The rear ones swing straight through the space marked for a stack of fish crates. Two councillors have to step into the street to let her finish.",
-      "The grant covers one landing and a ramp. The fishermen offer timber for a roof if they get the dawn hours. Commuters need two departures before sunrise to keep their jobs.",
-      "A commuter lays a factory time card alongside the proposed schedule. The first shift begins at the same hour all year. A fisherman opens an almanac beside it, turning the pages until the morning tide falls in the middle of the proposed commuter service.",
-      "A tide chart shows that the larger fishing boats can unload only after seven this month. Next month their best hour shifts earlier. The nurses want a guarantee that will survive the change."
+      "You walk into the meeting carrying a fish crate. The clerk spreads newspaper underneath. “It’ll leak anyway.” You set it at the short end of the table and measure the gap to the wall. Exactly the rectangle you chalked on the quay yesterday.",
+      "Four members speak for the fishing fleet, three for commuters. The two island nurses want a sheltered place for patients. Unless a resolution with five signatures reaches the district office by six this evening, the money goes to another island.",
+      "A nurse unfolds a stretcher. She repeats yesterday’s turn around the table. The front handles clear the wall. The back ones knock the crate to the floor. Water pools on the clerk’s newspaper. “Would you take that corner like that with your father on here?”",
+      "The grant pays for one pier and a ramp. The fishing crews offer timber for a roof in return for morning unloading rights. Nermin, a factory worker, puts down her red time card. Unless boats leave at 5.40 and 6.10 somebody misses a factory bus across the water. One boat can’t take both shifts.",
+      "Tomorrow the bigger boats won’t have enough water to berth until 7.10. On the Monday the factory reopens next month, they’ll have it at six. Even the fastest crew needs twenty minutes to unload. Nermin rules a line through the second departure. “Who loses a day’s pay that morning?”",
+      "The skipper sketches the crates on fresh paper. He’ll stack two rows instead of three and wheel the last row to the icehouse. Six minutes there and back. The nurses turn the stretcher again. A hand’s breadth clears the wall this time.",
+      "The clerk remembers the awning from the old market. The cloth is sound, the poles are gone. “We can find poles,” says a nurse. “Write down who casts off when the ambulance comes.” The skipper takes the pen but doesn’t sign.",
+      "Nermin proposes a five-day trial. On mornings when the times clash, freight and passengers take turns going first. The other two commuters shake their heads. “We can’t give you back a lost shift.”",
+      "Ten to six. The paper has soaked up the water. The clerk sets two resolutions in front of you. Each has exactly five spaces for signatures."
     ],
-    "mechanic": "Build a majority without counting any vote twice.",
+    "mechanic": "Collect five signatures without counting anyone twice. You can’t vote.",
     "tasks": [
-      "Test the timetable against both tide charts."
+      "Mark twenty minutes for unloading on both tide tables.",
+      "Work out which crates must move for the stretcher to turn.",
+      "Name the people responsible for shelter and for clearing the pier in an emergency."
     ],
-    "dialogue": "Which agreement will you put to a vote?",
+    "dialogue": "Which resolution will you circulate?",
     "choices": [
       {
-        "action": "Reserve emergency access",
-        "ending": "The nurses and commuters form a majority. The first ambulance boat uses the ramp during a storm. The fishermen supply a roof later in exchange for unloading slots announced with each new tide chart."
+        "action": "Protect both departures and give emergencies priority",
+        "ending": "Three commuters and both nurses sign. In the first storm the skipper casts off himself with half the catch still aboard. He waits in the rain until the stretcher is under the awning. Unloading the rest that evening doubles his ice bill. You agree to publish unloading slots with each new tide table. He brings the first beam for the permanent roof."
       },
       {
-        "action": "Rotate the dawn hours",
-        "ending": "The fishing fleet and one commuter approve a trial calendar. A missed connection costs the commuter her morning shift. She returns with a petition and wins a permanent early departure before the trial ends."
+        "action": "Alternate for five mornings",
+        "ending": "Nermin signs below the four fishermen. The first Monday the ferry leaves at 6.20. By the time she gets across, the bus is gone. That day’s square on the red card stays empty. On Friday she brings it back with seventeen signatures from people who missed the same bus. The council guarantees the 5.40 every day. The 6.10 still depends on the tide. For the first time the clerk prints the last bus time beside it."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Protect the smallest boat in the vote",
-      "action": "Which record will reveal when the visiting nurse can actually land next month?",
+      "goal": "Find room for the small boat",
+      "action": "Which record tells you whether the nurse can berth before the bigger boats?",
       "investigation": {
-        "clue": "The nurse has brought the wooden gauge from her boat. It barely reaches halfway up the painted scale on the harbour wall.",
+        "clue": "The nurse’s wooden gauge has two notches. The lower one marks the depth her boat needs, the upper one the depth a loaded fishing boat needs.",
         "options": [
-          "The next tide table",
-          "The number of seats on the council"
+          "Next month’s hourly water levels",
+          "Last month’s passenger count"
         ],
         "answer": 0
       },
-      "discovery": "The narrow boat can land in less water than the fishing fleet. The nurse marks a short interval on both charts while the councillors are still counting votes.",
+      "discovery": "Transferring the two marks to the table gives you ten minutes after Monday’s first sailing. The nurse shades in 5.45 to 5.55 in blue.",
       "consequences": [
-        "The first emergency crossing uses the interval she marked. The larger boats unload without giving up a single full tide.",
-        "The trial schedule now has a narrow blank strip for urgent arrivals. Even the captain who voted against the plan keeps a copy."
+        "Next Monday the little boat comes alongside at 5.48. Once the patient waiting under the awning is aboard, the skipper sets his first crate on dry ground. This time he doesn’t buy a second load of ice.",
+        "Nermin cuts out the blue strip and posts it at the bus stop. Even the nurse who opposed the trial schedules her first Monday visit around those ten minutes."
       ]
     }
   },
@@ -6879,45 +6891,51 @@
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
     "summary": "A retired goalkeeper carries a folding chair to the edge of a football pitch every Saturday and never sits down.",
-    "cast": "Groundskeeper",
+    "cast": "You look after the pitch. The old goalkeeper and his daughter want five minutes before kick-off.",
     "scenes": [
+      "Every Saturday the left wheel of your line marker catches in the same spot. At first you dug for a stone. Then you came up with four little plugs of soil in your palm. Each week the feet of the goalkeeper’s folding chair drive the same four holes a little deeper.",
       "The club asks you to clear the touchline before a televised match. The old man agrees to move everything except the chair. Its canvas bears the faded name of a travelling circus.",
-      "The groundsman remembers the chair travelling on the team bus, folded flat between the spare shirts. At away games the old man would set it on the touchline and check the legs with a spirit level before he even looked at the state of the goalmouth.",
+      "The kit man tells you he used to pack the chair between the spare shirts on the team bus. At away games the keeper ran a pocket spirit level over the seat before he even looked at the goalmouth. “Saved three penalties once. All the way home, two solid hours about the left leg of that chair.”",
       "A photograph in the clubhouse shows a woman balancing on the chair during a half-time performance. The goalkeeper is standing behind her with both hands raised. He looks more frightened than he ever did in goal.",
-      "A smaller photograph is tucked behind the frame. The same woman sits on the grass with a little girl on her knees. Both have their hands flat on the seat of the chair. Someone has drawn round the smaller pair of hands in blue tailor's chalk.",
-      "His daughter arrives with a toolbox. Today would have been her mother’s eightieth birthday. She asks for five minutes on the grass before the cameras start."
+      "In a second photograph tucked behind the frame the woman sits on the grass with a little girl on her lap. Both have their palms flat on the seat. Someone has outlined the smaller hands in blue tailor’s chalk. Two words on the back. “Rehearsal over.”",
+      "Back on the pitch the keeper is crouched over a nut, trying to tighten it with his fingers. “Why don’t you sit down for a bit?” He looks at a point just above head height behind the chair. “How would I catch her then?”",
+      "His daughter arrives with a toolbox. Today would have been her mother’s eightieth birthday. The child with the chalk outlines now builds stages for touring companies. The first thing out of her box is a little rubber foot that fits the left leg exactly.",
+      "In the larger photograph she looks at the clock in the background before she looks at her mother. “Nine minutes into half-time. Gran had six minutes to get the film out and run it down to the shop. For Monday’s paper.” Her finger runs along the cropped edge. “I wish we had just one with her in it.”",
+      "The broadcast director starts counting down. Five minutes. You could fill the holes and put the chair on firm turf behind the line. Or open the front row before the crowd comes in and get close to the angle of the old photograph."
     ],
-    "mechanic": "Ask why the chair still needs a goalkeeper.",
+    "mechanic": "Find level ground for the chair. The touchline must stay clear throughout the match.",
     "tasks": [
-      "Check the old photograph for a second pair of hands."
+      "Check the four holes and the rubber foot on the left.",
+      "Compare the hands in the two photographs.",
+      "Tell father and daughter where they can have their five minutes."
     ],
-    "dialogue": "What can the club offer them?",
+    "dialogue": "Where will they spend the five minutes?",
     "choices": [
       {
-        "action": "Give them the pitch",
-        "ending": "The daughter stands on the repaired chair. Her father raises his hands out of habit. She steps down safely and guides him into the seat. He watches the entire match from there."
+        "action": "On the grass behind the line",
+        "ending": "She tightens the nut with a spanner, takes the level from her father’s pocket and lays it on the seat. When the bubble settles, she steps up and finds her balance. His hands fly up. Stepping down, she takes his wrists and lowers his hands to his knees as she guides him into the chair. He leaps up just once in the first half. As the ball comes back off the post she slides the empty chair behind him. This time he sits without looking."
       },
       {
-        "action": "Open the empty stand",
-        "ending": "They recreate the photograph in the front row. You take the picture from the grass. When the club hangs it beside the original, the old man finally lets you fold the chair."
+        "action": "In the front row of the empty stand",
+        "ending": "You lie on the grass as she presses her palms to the seat. Her fingertips extend well beyond the old blue marks. Her father leans over to draw round her hands again. Just as you’re about to press the shutter she says, “Rehearsal over.” You catch him laughing. On Monday the club hangs the two pictures side by side. He folds the chair. While you fill the four holes he brings you soil in his hands."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Identify the second pair of hands",
-      "action": "Which surface could have caught a reflection outside the photograph’s frame?",
+      "goal": "Find the photographer in the first picture",
+      "action": "Where might you see someone outside the frame?",
       "investigation": {
-        "clue": "Every Saturday the goalkeeper wipes the same patch of metal with his handkerchief. The rest of the chair has turned grey in the rain.",
+        "clue": "Every Saturday he polishes the same patch of metal with his handkerchief. He never touches the other three legs, grey from the rain.",
         "options": [
-          "The grass beneath the seat",
-          "The polished metal leg of the chair"
+          "In the grass under the seat",
+          "In the polished leg of the chair"
         ],
         "answer": 1
       },
-      "discovery": "In the curved reflection a woman is holding the camera with one hand and steadying the chair with the other. Her daughter recognises the ring.",
+      "discovery": "Enlarged, the metal shows a woman with a camera to her face. Her free hand steadies the chair. His daughter recognises the ring on her grandmother’s little finger. The stone fell out years ago.",
       "consequences": [
-        "The daughter slips the ring over her own finger before climbing up. Her father holds the chair exactly where her mother once held it.",
-        "You leave the polished leg in the new photograph. Years later the daughter can still find the person behind the camera."
+        "After the match she takes the empty setting from the smallest compartment of her toolbox. Her father turns the chair leg towards you. She lays the old print between their hands. You get three generations of hands in one picture.",
+        "You kept the shiny leg in your shot. She studies the print with her grandmother’s magnifying glass. “Look, Dad. I know the photographer in this one.” There you are, stretched out on the grass."
       ]
     }
   },

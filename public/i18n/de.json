@@ -6776,148 +6776,166 @@
     "genre": "Entdeckungen",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Ein Kartograph findet auf einer Wüstenkarte eine blaue Linie, die nur erscheint, wenn das Papier nass wird.",
-    "cast": "Kartenkonservator",
+    "summary": "Durch ein Leck im Dach kommt auf einer Wüstenkarte eine blaue Linie zum Vorschein. Sie verbindet drei Dörfer, in denen noch Boote gebaut werden.",
+    "cast": "Du restaurierst Landkarten. Im letzten Dorf zeigt dir ein Bootsbauer seine Kufen.",
     "scenes": [
-      "Ein undichtes Dach hinterlässt ein dunkles Band in einer Vermessung aus dem 19. Jahrhundert. Sie tupfen das Blatt ab und das Band verschwindet. Unter einer Linse finden Sie in die Fasern eingepresste blaue Mineralkörner.",
-      "Eine Kopie der Umfrage hängt im Lesesaal. Auf der Kopie ist derselbe Streifen völlig leer. Nur das Original weist am Rand eine Reihe kleiner Löcher auf, die in regelmäßigen Abständen angeordnet sind, wie die Nähte eines von Hand reparierten Segels.",
-      "Die Linie durchquert drei Siedlungen, in denen noch immer Boote gebaut werden. Niemand erinnert sich an einen Fluss. Im dritten Dorf zeigt Ihnen ein Zimmermann ein Boot mit Kufen unter dem Rumpf.",
-      "Die Kufen sind an der Unterseite poliert und an den Seiten rau. Dazwischen befindet sich in einer schmalen Mulde ein Häufchen weißer Kristalle. Der Zimmermann deckt den Haufen mit einem Brett ab, bevor die ersten Regentropfen auf das Blechdach des Schuppens prasseln.",
-      "Nach einer Regennacht verhärtet sich der Sand zu einer leuchtenden Ebene. Der Zimmermann hisst ein kleines Segel. Vom Dach der Werkstatt aus sieht man eine Kette weißer Pfosten, die der unsichtbaren Linie folgt."
+      "Eine Stunde bevor das Archiv öffnet, ruft der Nachtwächter an. »Die Wüste im unteren Fach hab ich gerettet. Die Meere oben haben etwas Wasser abbekommen.« Er glaubt, eine Karte falsch einsortiert zu haben. Mitten durch die Dünen verläuft eine dunkelblaue Küste.",
+      "Letzten Winter hast du diese Karte aus dem späten 19. Jahrhundert gereinigt. Da war keine Küste. Während du sie fotografierst, wird die Linie von beiden Enden her kürzer. Auf dem trockenen Blatt siehst du unter der Lupe nur noch ein paar blaue Körner in den Fasern.",
+      "Im Lesesaal hängt eine Kopie. An derselben Stelle ist sie völlig leer. Nur das Original hat am Rand kleine Löcher in regelmäßigen Abständen, wie die Stiche in einem von Hand geflickten Segel.",
+      "Mit dem Stechzirkel misst du die Abstände auf dem Foto. Sechs gleichmäßig verteilte Löcher, eine lange Lücke, dann wieder sechs. Auf Höhe der Lücke gabelt sich die blaue Linie. Hinten auf dem Karton klebt ein dreißig Jahre alter Busfahrschein. Zielort »Anlegestelle«. Bis zum Meer sind es zwei Tagesreisen.",
+      "Du nimmst das Foto und eine durchsichtige Folie mit den abgepausten Löchern mit. Die Linie verbindet drei Dörfer, in denen Boote gebaut werden. Im ersten öffnet niemand. Im zweiten holen Kinder einen Drachen vom Dach der Bootshalle. Im dritten bittet dich ein Bootsbauer, in die Hocke zu gehen. »Schau mal drunter.«",
+      "Auf jeder Seite des Kiels eine lange Kufe. Unten blank poliert, an den Seiten rau. In der Rille liegt eine Handvoll weißer Kristalle. Er deckt sie mit einem Brett ab, bevor die ersten Tropfen aufs Blechdach trommeln. Beim Abendessen streut er eine Prise von dem Salz in seine Suppe.",
+      "Am Morgen glänzt der feste Lehm unter dem Sand wie Glas. Vom Dach aus zählst du sechs weiße Pfosten, eine Lücke, dann noch sechs. Der Bootsbauer nennt die Lücke den Nachtplatz. Kam sein Vater im Dunkeln dort an, holte er das Segel ein und blieb bis zum Morgen.",
+      "Du betrachtest die Gabelung auf dem Foto. Der rechte Weg ist breit und gerade. Der linke macht einen weiten Bogen. Der Bootsbauer wirft ein Stück Holz nach rechts. Es bleibt hochkant im Boden stecken. »Wer zum ersten Mal hier ist, will immer da lang.«",
+      "Der Ostwind frischt auf. Bis der Lehm trocknet, kannst du mit ihm um die Biegung zur Anlegestelle auf dem Fahrschein fahren oder den Fuß des schiefen Pfostens an der Lücke untersuchen. Der einzige Bus fährt abends."
     ],
-    "mechanic": "Vergleichen Sie die Beiträge mit der Wet-Map.",
+    "mechanic": "Bring die Löcher auf der Folie mit den Pfosten in der Ebene zur Deckung.",
     "tasks": [
-      "Finden Sie heraus, welche Oberfläche die Läufer überqueren sollten."
+      "Finde den ungewöhnlich großen Abstand.",
+      "Vergleiche den Boden rechts mit den Gebrauchsspuren an den Kufen.",
+      "Entscheide dich vor dem Trocknen des Lehms für die Strecke oder den einzelnen Pfosten."
     ],
-    "dialogue": "Wie werden Sie die Route vermessen?",
+    "dialogue": "Was trägst du heute in die Karte ein?",
     "choices": [
       {
-        "action": "Reisen Sie mit dem Zimmermann",
-        "ending": "Das Boot gleitet über feuchten Lehm zu einem Salzmarkt am Rande der Ebene. Sie zeichnen die blaue Linie als saisonale Straße um und markieren jeden Schutzraum, in dem ein Segler auf Regen warten kann."
+        "action": "Mit dem Bootsbauer nach links fahren",
+        "ending": "Unter den Kufen rauscht Wasser. Du lässt die Hand über den Boden streifen. Ein hauchdünner Lehmfilm überzieht deine Finger. Am Ende des Bogens liegt ein Salzmarkt. Die Anlegestelle ist ein Unterstand mit drei Stufen, davor parkt ein Bus. Reisende im Schatten schreiben mit Kreide die Uhrzeit des letzten Regens an die Tafel. Zurück im Archiv lässt du die Abfahrtszeiten auf der Karte weg. Du zeichnest für alle drei Dörfer ein, wo man im Trockenen warten kann."
       },
       {
-        "action": "Graben Sie einen Pfosten aus",
-        "ending": "Der Pfosten steht in einem von Seilen glattgeschliffenen Steinsockel. Unter dem Lehm finden Sie Muscheln aus einem alten See. Die neue Karte zeigt zwei Reisen entlang derselben Linie, getrennt durch Jahrhunderte."
+        "action": "Die Fassung des schiefen Pfostens untersuchen",
+        "ending": "Das Wasser zieht sich zurück und legt einen ausgehöhlten Stein frei. Auf der einen Seite hat ein Seil eine Rille hinterlassen. Auf der anderen kleben winzige Gehäuse von Süßwasserschnecken. Als der Bootsbauer dein Foto sieht, fällt ihm ein, wie er als Junge nach dem Namen der Anlegestelle fragte. Sein Vater wusste es auch nicht. Auf deiner Karte verlaufen nun zwei Linien, eine für das alte Seeufer und eine für den heutigen Kufenweg."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Testen Sie die blaue Linie, ohne die Karte zu verlieren",
-      "action": "Wo kann man einen Tropfen ausprobieren, ohne die Route selbst zu benetzen?",
+      "goal": "Untersuche das blaue Zeichen, ohne das Original anzufassen",
+      "action": "Welchen Ausschnitt vergrößerst du, um zu sehen, was beim ersten Wasserkontakt sichtbar wurde?",
       "investigation": {
-        "clue": "Die Wüstenkarte ist an einer Kante steif. Wenn man es in Richtung Licht beugt, löst sich eine Salzlinie und fällt wie weißer Staub über den Tisch.",
+        "clue": "Der Nachtwächter hat zwei Fotos gemacht. Auf einem ist die Gabelung in Nahaufnahme zu sehen. Auf dem anderen liegt ein Tropfen auf dem vermeintlich leeren Rand.",
         "options": [
-          "Am unbezeichneten Rand",
-          "Über der einzigen Zeichnung der Gabel"
+          "Das Bild mit dem Tropfen am Rand",
+          "Nur die trockene Gabelung"
         ],
         "answer": 0
       },
-      "discovery": "Am Rand entwickelt sich ein kleines blaues Segel. Sein Winkel passt sich dem Holzrahmen des Zimmermannsbootes an, wenn der Wind aus Osten kommt.",
+      "discovery": "Im Tropfen erkennst du ein blaues Segel. Drehst du das Foto, zeigt die untere Ecke auf das erste Loch hinter der Lücke. Bei Ostwind benutzt der Bootsbauer dieses Zeichen.",
       "consequences": [
-        "Der Zimmermann stellt das Segel schräg auf das Papier. Gegen Mittag können die Salzhändler Sie über die feuchte Ebene kommen sehen.",
-        "Der Sockel hält einen Pfosten genau im Winkel des kleinen Segels. Eine zweite Linie erscheint auf der Karte, während sich Regen im Loch sammelt."
+        "Er stellt das Segel im Winkel auf dem Foto ein. Am anderen Ufer blitzt ein Spiegel auf. Die Salzhändler haben euer Zeichen für freie Fahrt erkannt.",
+        "Der Pfosten steht im selben Winkel wie das Segel. In dieser Blickrichtung erkennst du jenseits der Lücke eine zweite Steinfassung. Dazwischen hätte das Boot seines Vaters genau Platz gehabt, sagt der Bootsbauer."
       ]
     }
   },
   {
     "id": "coalition-pier",
-    "title": "Fünf Stimmen für einen Pier",
+    "title": "Fünf Stimmen für den Anleger",
     "category": "strategy",
     "genres": [],
     "genre": "Strategie",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Ein Dorfrat muss sich zwischen einem Angelsteg und einem Passagieranlegeplatz entscheiden, bevor ein Zuschuss ausläuft.",
-    "cast": "Ratsvorsitzender",
+    "summary": "Um sechs verfällt der Zuschuss für den einzigen Anleger. Du brauchst fünf Unterschriften und hast selbst kein Stimmrecht.",
+    "cast": "Du leitest die Sitzung des Dorfrats. Neun Mitglieder dürfen abstimmen.",
     "scenes": [
-      "Vier Stadträte befürworten die Fischereiflotte. Drei repräsentieren Pendler. Zwei Inselkrankenschwestern weigern sich, einen der beiden Pläne zu unterstützen, ohne einen geschützten Platz für Patienten zu haben. Fünf Stimmen entscheiden über das Ergebnis.",
-      "Am Kai demonstriert eine Krankenschwester mit einer leeren Trage das Abbiegen von der Gangway. Die vorderen Griffe stehen nicht an der Wand. Die hinteren schwenken geradewegs durch den Platz, der für einen Stapel Fischkisten vorgesehen ist. Zwei Stadträte müssen auf die Straße gehen, um sie ausreden zu lassen.",
-      "Der Zuschuss umfasst einen Treppenabsatz und eine Rampe. Die Fischer bieten Holz für ein Dach an, wenn sie die Morgenstunden haben. Pendler brauchen zwei Abfahrten vor Sonnenaufgang, um ihren Arbeitsplatz zu behalten.",
-      "Ein Pendler legt eine Arbeitszeitkarte neben den vorgeschlagenen Zeitplan. Die erste Schicht beginnt das ganze Jahr über zur gleichen Zeit. Ein Fischer schlägt daneben einen Almanach auf und blättert darin um, bis die Morgenflut mitten in den geplanten Pendlerdienst fällt.",
-      "Eine Gezeitenkarte zeigt, dass die größeren Fischerboote diesen Monat erst nach sieben Uhr entladen werden können. Nächsten Monat verschiebt sich ihre beste Stunde früher. Die Pflegekräfte wollen eine Garantie, die den Wandel übersteht."
+      "Du trägst eine Fischkiste in die Sitzung. Der Schriftführer breitet Zeitungspapier darunter aus. »Läuft trotzdem durch.« Du stellst die Kiste ans Kopfende des Tischs und misst den Abstand zur Wand. Genau das Rechteck, das ihr gestern mit Kreide auf den Kai gezeichnet habt.",
+      "Vier Mitglieder vertreten die Fischer, drei die Pendler. Die beiden Krankenschwestern der Insel wollen einen überdachten Warteplatz für ihre Patienten. Liegt dem Bezirksamt bis heute Abend um sechs kein Beschluss mit fünf Unterschriften vor, geht das Geld an eine andere Insel.",
+      "Eine der Schwestern klappt die Trage auf. Am Tisch macht sie dieselbe Drehung wie gestern am Kai. Die vorderen Griffe kommen an der Wand vorbei. Die hinteren stoßen die Kiste um. Auf der Zeitung sammelt sich Wasser. »Würdest du so um die Ecke gehen, wenn dein Vater auf der Trage läge?«",
+      "Der Zuschuss reicht für einen Anleger mit Rampe. Die Fischer bieten Bauholz fürs Dach, wenn sie morgens löschen dürfen. Nermin aus der Fabrik legt ihre rote Stempelkarte hin. Ohne die Fähren um 5.40 und 6.10 Uhr verpasst drüben jemand den Werksbus. Beide Schichten passen nicht in ein Boot.",
+      "Morgen reicht die Wassertiefe für die großen Boote erst um 7.10 Uhr. An dem Montag, an dem nächsten Monat die Fabrik wieder öffnet, ist es schon um sechs so weit. Selbst die schnellste Mannschaft braucht zwanzig Minuten zum Entladen. Nermin streicht mit dem Lineal die zweite Abfahrt durch. »Wessen Tageslohn fällt da weg?«",
+      "Der Kapitän zeichnet die Kisten neu ein. Zwei Reihen statt drei. Die letzte bringt er mit der Karre ins Eishaus. Sechs Minuten hin und zurück. Die Schwestern wenden die Trage erneut. Diesmal bleibt eine Handbreit Platz zur Wand.",
+      "Dem Schriftführer fällt die alte Marktplane ein. Der Stoff ist heil, die Stangen fehlen. »Stangen besorgen wir«, sagt eine der Schwestern. »Schreib auf, wer ablegt, wenn das Rettungsboot kommt.« Der Kapitän nimmt den Stift, unterschreibt aber nicht.",
+      "Nermin schlägt fünf Tage auf Probe vor. Überschneiden sich die Zeiten, haben morgens abwechselnd Fracht und Fahrgäste Vorrang. Die beiden anderen Pendler schütteln den Kopf. »Eine verlorene Schicht können wir dir nicht zurückgeben.«",
+      "Zehn vor sechs. Die Zeitung hat das Wasser aufgesogen. Der Schriftführer legt dir zwei Anträge vor. Unter jedem sind genau fünf Unterschriftsfelder."
     ],
-    "mechanic": "Bilden Sie eine Mehrheit, ohne eine Stimme doppelt zu zählen.",
+    "mechanic": "Hol fünf Unterschriften ein. Jede Stimme zählt nur einmal, du selbst stimmst nicht mit.",
     "tasks": [
-      "Testen Sie den Zeitplan anhand beider Gezeitenkarten."
+      "Markiere in beiden Gezeitentafeln zwanzig Minuten zum Entladen.",
+      "Welche Kisten müssen weg, damit die Trage um die Ecke kommt?",
+      "Halte fest, wer für das Dach sorgt und wer im Notfall den Anleger räumt."
     ],
-    "dialogue": "Über welches Abkommen werden Sie abstimmen?",
+    "dialogue": "Welchen Antrag gibst du zur Unterschrift herum?",
     "choices": [
       {
-        "action": "Notzugang reservieren",
-        "ending": "Die Pflegekräfte und Pendler bilden die Mehrheit. Das erste Rettungsboot nutzt die Rampe während eines Sturms. Die Fischer liefern später ein Dach im Austausch gegen Entladeplätze, die mit jeder neuen Gezeitenkarte bekannt gegeben werden."
+        "action": "Beide Abfahrten sichern und Notfällen Vorrang geben",
+        "ending": "Drei Pendler und beide Schwestern unterschreiben. Beim ersten Sturm wirft der Kapitän selbst die Leinen los, den halben Fang noch an Bord. Er wartet im Regen, bis die Trage unter der Plane ist. Für den Rest der Ladung braucht er bis abends doppelt so viel Eis. Du sagst zu, die Löschzeiten mit jeder neuen Gezeitentafel auszuhängen. Den ersten Balken fürs feste Dach bringt der Kapitän."
       },
       {
-        "action": "Drehen Sie die Morgenstunden",
-        "ending": "Die Fischereiflotte und ein Pendler genehmigen einen Testkalender. Ein verpasster Anschluss kostet die Pendlerin ihre Morgenschicht. Sie kehrt mit einer Petition zurück und setzt sich vor Ende des Prozesses für eine endgültige vorzeitige Abreise durch."
+        "action": "Fünf Morgen lang abwechseln",
+        "ending": "Nermin unterschreibt unter den vier Fischern. Am ersten Montag legt die Fähre um 6.20 Uhr ab. Drüben ist der Bus schon weg. Das Feld auf der roten Karte bleibt leer. Am Freitag bringt sie die Karte mit siebzehn Unterschriften von Leuten zurück, die denselben Bus verpasst haben. Der Rat garantiert täglich die Fahrt um 5.40 Uhr. Die um 6.10 Uhr hängt weiter von den Gezeiten ab. Zum ersten Mal druckt der Schriftführer die Abfahrtszeit des letzten Busses daneben."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Schützen Sie das kleinste Boot bei der Abstimmung",
-      "action": "Welcher Rekord wird zeigen, wann die Gastkrankenschwester nächsten Monat tatsächlich landen kann?",
+      "goal": "Finde eine Lücke für das kleine Boot",
+      "action": "Wo kannst du nachsehen, ob die Schwester früher anlegen kann als die Fischer?",
       "investigation": {
-        "clue": "Die Krankenschwester hat das hölzerne Messgerät von ihrem Boot mitgebracht. Es reicht kaum bis zur Hälfte der auf der Hafenmauer gemalten Skala.",
+        "clue": "Ihr Messstab hat zwei Kerben. Die untere gibt die nötige Wassertiefe für ihr Boot an, die obere die für ein beladenes Fischerboot.",
         "options": [
-          "Die nächste Gezeitentabelle",
-          "Die Anzahl der Sitze im Rat"
+          "Bei den stündlichen Wasserständen für nächsten Monat",
+          "Bei den Fahrgastzahlen vom letzten Monat"
         ],
         "answer": 0
       },
-      "discovery": "Das schmale Boot kann in weniger Wasser landen als die Fischereiflotte. Die Krankenschwester markiert auf beiden Diagrammen eine kurze Pause, während die Stadträte noch ihre Stimmen zählen.",
+      "discovery": "Legst du die beiden Marken an die Tabelle, bleiben nach der ersten Montagsfähre zehn Minuten frei. Die Schwester schraffiert die Zeit von 5.45 bis 5.55 Uhr blau.",
       "consequences": [
-        "Die erste Notüberfahrt nutzt das von ihr markierte Intervall. Die größeren Boote werden entladen, ohne auch nur eine einzige Flut aufzugeben.",
-        "Der Prozessplan hat jetzt einen schmalen Leerstreifen für dringende Ankünfte. Sogar der Kapitän, der gegen den Plan gestimmt hat, behält eine Kopie."
+        "Am nächsten Montag legt das kleine Boot um 5.48 Uhr an. Als der Patient unter der Plane an Bord ist, stellt der Kapitän die erste Kiste an Land. Diesmal kauft er kein zweites Mal Eis.",
+        "Nermin schneidet den blauen Streifen aus und hängt ihn an der Bushaltestelle auf. Sogar die Schwester, die gegen den Versuch gestimmt hat, richtet ihren ersten Montagsbesuch nach diesen zehn Minuten."
       ]
     }
   },
   {
     "id": "one-chair",
-    "title": "Ein Stuhl für den Torwart",
+    "title": "Der Stuhl des Torwarts",
     "category": "fiction",
     "genres": [],
     "genre": "Fiktion",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Ein pensionierter Torwart trägt jeden Samstag einen Klappstuhl an den Rand eines Fußballfeldes und setzt sich nie hin.",
-    "cast": "Platzwart",
+    "summary": "Jeden Samstag bringt ein ehemaliger Torwart einen Klappstuhl an den Spielfeldrand. Du hast ihn noch nie darauf sitzen sehen.",
+    "cast": "Du pflegst den Platz. Der alte Torwart und seine Tochter bitten dich um fünf Minuten vor dem Anpfiff.",
     "scenes": [
-      "Der Verein bittet Sie, vor einem im Fernsehen übertragenen Spiel die Seitenlinie zu räumen. Der alte Mann willigt ein, alles außer dem Stuhl zu bewegen. Die Leinwand trägt den verblassten Namen eines Wanderzirkus.",
-      "Der Platzwart erinnert sich an den Stuhl, der im Mannschaftsbus unterwegs war, flach zusammengefaltet zwischen den Ersatztrikots. Bei Auswärtsspielen stellte der alte Mann es auf die Seitenlinie und überprüfte die Beine mit einer Wasserwaage, bevor er sich überhaupt den Zustand des Torraums ansah.",
-      "Ein Foto im Clubhaus zeigt eine Frau, die während einer Halbzeitvorstellung auf dem Stuhl balanciert. Der Torwart steht mit erhobenen Händen hinter ihr. Er sieht verängstigter aus als jemals zuvor im Tor.",
-      "Hinter dem Rahmen ist ein kleineres Foto versteckt. Dieselbe Frau sitzt mit einem kleinen Mädchen auf den Knien im Gras. Beide haben ihre Hände flach auf die Sitzfläche des Stuhls gelegt. Jemand hat mit blauer Schneiderkreide die kleineren Hände umgezeichnet.",
-      "Seine Tochter kommt mit einem Werkzeugkasten. Heute wäre der achtzigste Geburtstag ihrer Mutter gewesen. Sie bittet um fünf Minuten im Gras, bevor die Kameras starten."
+      "Jeden Samstag bleibt das linke Rad deines Markierwagens an derselben Stelle hängen. Erst hast du im Rasen nach einem Stein gesucht. Dann hattest du vier kleine Erdklumpen in der Hand. Die Füße des Klappstuhls drücken Woche für Woche dieselben vier Löcher tiefer in den Boden.",
+      "Heute wird das Spiel im Fernsehen übertragen. Der Verein will die Seitenlinie frei haben. Der alte Mann räumt alles weg bis auf den Stuhl. Auf dem Sitzbezug ist kaum noch der Name eines Wanderzirkus zu lesen.",
+      "Der Zeugwart hat den Stuhl früher im Mannschaftsbus zwischen die Ersatztrikots gepackt. Auswärts legte der Torwart zuerst eine kleine Wasserwaage auf den Sitz, dann erst sah er sich den Torraum an. »Einmal hat er drei Elfmeter gehalten. Auf der Rückfahrt hat er zwei Stunden lang nur von dem linken Stuhlbein geredet.«",
+      "Auf einem Foto im Vereinsheim balanciert in der Halbzeitpause eine Frau auf dem Stuhl. Hinter ihr steht der Torwart mit erhobenen Händen. So viel Angst hat man ihm im Tor nie angesehen.",
+      "In einem zweiten Bild hinter dem Rahmen sitzt die Frau im Gras, auf ihrem Schoß ein kleines Mädchen. Beide legen die Hände flach auf den Sitz. Jemand hat die kleinen Hände mit blauer Schneiderkreide umrandet. Hinten stehen zwei Wörter. »Probe vorbei.«",
+      "Draußen hockt der Torwart vor dem Stuhl und versucht, mit den Fingern eine Mutter festzuziehen. »Setz dich doch mal.« Sein Blick bleibt an einer Stelle hinter dem Stuhl hängen, etwas über Kopfhöhe. »Wie soll ich sie dann auffangen?«",
+      "Seine Tochter kommt mit dem Werkzeugkasten. Ihre Mutter wäre heute achtzig geworden. Das Mädchen mit den Kreidehänden baut inzwischen Bühnen für Tourneetheater. Als Erstes holt sie eine kleine Gummikappe heraus, die genau aufs linke Stuhlbein passt.",
+      "Auf dem großen Foto schaut sie erst auf die Uhr im Hintergrund, dann ins Gesicht der Mutter. »Neunte Minute der Halbzeitpause. Oma hatte noch sechs Minuten, um den Film rauszuholen und zum Laden zu laufen. Für die Montagszeitung.« Ihr Finger fährt über die Schnittkante. »Wenn wir doch wenigstens ein Bild mit ihr drauf hätten.«",
+      "Der Regisseur zählt die Zeit bis zur Übertragung herunter. Fünf Minuten. Du kannst die Löcher füllen und den Stuhl hinter der Linie auf festen Rasen stellen. Oder vor dem Einlass die erste Reihe öffnen und versuchen, den alten Blickwinkel zu treffen."
     ],
-    "mechanic": "Fragen Sie, warum der Stuhl noch einen Torwart braucht.",
+    "mechanic": "Such eine ebene Stelle für den Stuhl. Die Seitenlinie muss das ganze Spiel über frei bleiben.",
     "tasks": [
-      "Überprüfen Sie das alte Foto auf ein zweites Paar Hände."
+      "Prüfe die vier Löcher und den Gummifuß links.",
+      "Vergleiche die Hände auf beiden Fotos.",
+      "Sag den beiden, wo sie ihre fünf Minuten haben können."
     ],
-    "dialogue": "Was kann ihnen der Verein bieten?",
+    "dialogue": "Wo sollen sie die fünf Minuten verbringen?",
     "choices": [
       {
-        "action": "Geben Sie ihnen den Platz",
-        "ending": "Die Tochter steht auf dem reparierten Stuhl. Ihr Vater hebt aus Gewohnheit die Hände. Sie steigt sicher herunter und führt ihn auf den Sitz. Von dort aus verfolgt er das gesamte Spiel."
+        "action": "Auf dem Rasen hinter der Linie",
+        "ending": "Sie zieht die Mutter mit dem Schlüssel fest, nimmt ihrem Vater die Wasserwaage aus der Tasche und legt sie auf den Sitz. Als die Blase in der Mitte steht, steigt sie hinauf und hält das Gleichgewicht. Seine Hände schnellen hoch. Beim Absteigen nimmt sie ihn an den Handgelenken und führt seine Hände auf die Knie, während er sich setzt. In der ersten Hälfte springt er ein einziges Mal auf. Der Ball prallt vom Pfosten ab. Sie schiebt ihm den Stuhl hinterher. Diesmal setzt er sich, ohne hinzusehen."
       },
       {
-        "action": "Öffnen Sie den leeren Ständer",
-        "ending": "Sie stellen das Foto in der ersten Reihe nach. Du machst das Bild vom Gras aus. Als der Club ihn neben das Original hängt, lässt der alte Mann endlich zu, dass man den Stuhl zusammenfaltet."
+        "action": "In der ersten Reihe der leeren Tribüne",
+        "ending": "Du legst dich ins Gras. Sie drückt die Hände auf den Sitz. Ihre Finger reichen weit über die blauen Linien hinaus. Ihr Vater beugt sich vor und zieht die Umrisse neu. Kurz bevor du abdrückst, sagt sie »Probe vorbei«. Du erwischst ihn mitten im Lachen. Am Montag hängt der Verein die beiden Fotos nebeneinander. Er klappt den Stuhl zusammen. Während du die Löcher füllst, bringt er dir Erde in beiden Händen."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Identifizieren Sie das zweite Paar Hände",
-      "action": "Auf welcher Oberfläche könnte eine Reflexion außerhalb des Bildrahmens eingefangen worden sein?",
+      "goal": "Finde heraus, wer das erste Bild gemacht hat",
+      "action": "Wo könnte sich jemand spiegeln, der außerhalb des Bildausschnitts steht?",
       "investigation": {
-        "clue": "Jeden Samstag wischt der Torwart mit seinem Taschentuch denselben Metallfleck ab. Der Rest des Stuhls ist durch den Regen grau geworden.",
+        "clue": "Jeden Samstag poliert der Torwart mit dem Taschentuch dieselbe Stelle am Metall. Die anderen drei Beine sind vom Regen grau. Die rührt er nie an.",
         "options": [
-          "Das Gras unter dem Sitz",
-          "Das polierte Metallbein des Stuhls"
+          "Im Gras unter dem Sitz",
+          "Im blanken Stuhlbein"
         ],
         "answer": 1
       },
-      "discovery": "In der geschwungenen Spiegelung hält eine Frau die Kamera mit einer Hand und stützt mit der anderen den Stuhl. Ihre Tochter erkennt den Ring.",
+      "discovery": "In der Vergrößerung siehst du im Metall eine Frau mit der Kamera am Auge. Die freie Hand hält den Stuhl. Seine Tochter erkennt den Ring am kleinen Finger der Großmutter. Der Stein ist vor Jahren herausgefallen.",
       "consequences": [
-        "Die Tochter streift den Ring über ihren eigenen Finger, bevor sie hinaufklettert. Ihr Vater hält den Stuhl genau dort, wo ihre Mutter ihn einst hielt.",
-        "Auf dem neuen Foto belassen Sie das polierte Bein. Jahre später kann die Tochter die Person hinter der Kamera immer noch finden."
+        "Nach dem Spiel holt sie den Ring mit der leeren Fassung aus dem kleinsten Werkzeugfach. Ihr Vater dreht das Stuhlbein zu dir. Sie legt den alten Abzug zwischen ihre Hände und die ihres Vaters. Du hast die Hände dreier Generationen auf einem Bild.",
+        "Du hast das blanke Bein mit aufgenommen. Sie betrachtet den Abzug durch Omas Lupe. »Schau, Papa. Diesmal kenne ich den Fotografen.« Da liegst du, lang ausgestreckt im Gras."
       ]
     }
   },

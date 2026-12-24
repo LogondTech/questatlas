@@ -6776,46 +6776,52 @@
     "genre": "Keşif",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Çöl haritasında yalnızca kâğıt ıslandığında görünen mavi bir hat buldun.",
-    "cast": "Harita restoratörü",
+    "summary": "Çölü gösteren eski bir haritada yağmur suyuyla ortaya çıkan mavi hat, üç tekne atölyesini birbirine bağlıyor.",
+    "cast": "Harita restoratörüsün. Son köyde bir tekne ustası sana kızaklarını gösteriyor.",
     "scenes": [
-      "Çatıdan sızan su, on dokuzuncu yüzyıldan kalma haritada koyu bir şerit bırakmıştı. Kurulayınca şerit kayboldu. Büyütecin altında kâğıdın liflerine bastırılmış mavi mineral taneleri gördün.",
+      "Nöbetçi, arşivi açmana bir saat kala telefon ediyor. «Alt raftaki çölü kurtardım. Üst raftaki denizler biraz su aldı.» Haritaları taşırken bir tanesini yanlış rafa kaldırdığını sanıyor. Kum tepelerinin arasından lacivert bir kıyı çizgisi geçiyor.",
+      "On dokuzuncu yüzyılın sonunda çizilmiş bu haritayı geçen kış sen temizledin. Burada kıyı yoktu. Fotoğrafını çekerken çizgi iki ucundan kısalmaya başlıyor. Kâğıt kuruduğunda büyütecin altında liflere gömülmüş birkaç mavi tanecik kalıyor.",
       "Okuma odasındaki kopyada aynı şerit tamamen boş. Yalnızca aslının kenarında düzenli aralıklarla açılmış küçük delikler var. Elle onarılan bir yelkenin dikişlerine benziyorlar.",
-      "Hat, hâlâ tekne yapılan üç köyden geçiyor. Kimse oralarda bir nehir hatırlamıyor. Son köyde bir marangoz sana altına kızak takılmış bir tekne gösterdi.",
-      "Kızakların altı cilalı, yanları pürüzlü. Aralarındaki ince olukta beyaz kristaller yığılmış. İlk yağmur damlaları teneke çatıyı dövmeye başlamadan marangoz yığının üstünü bir tahtayla örtüyor.",
-      "Gece yağan yağmur kumu sert, parlak bir düzlüğe çevirdi. Marangoz küçük bir yelken açtı. Atölyenin çatısından beyaz direklerin görünmez hattı izlediğini seçebiliyorsun."
+      "Deliklerin arasını pergelin ucuyla fotoğraf üzerinde ölçüyorsun. Birbirine eşit uzaklıkta altı delik, bir uzun boşluk, sonra yine altı delik. Uzun boşluğun hizasında mavi hat çatallanıyor. Otuz yıl önce basılmış bir otobüs bileti haritanın arka kartonuna yapışmış. Varış yeri «İskele». En yakın deniz iki günlük yolda.",
+      "Arşivden fotoğrafı ve deliklerin yerlerini işlediğin saydam kopyayı alıp yola çıkıyorsun. Hat, hâlâ tekne yapılan üç köyden geçiyor. İlkinde kapıyı açan yok. İkincisinde çocuklar çekek yerinin çatısında uçurtma kurtarıyor. Üçüncü köyde bir usta seni yere çömeltiyor. «Altına bak.»",
+      "Teknenin omurgasının iki yanında uzun birer kızak var. Altları cilalı, yanları pürüzlü. Olukta bir avuç beyaz kristal birikmiş. Usta ilk damlalar teneke çatıyı dövmeden üstlerini bir tahtayla örtüyor. Akşam yemeğinde o tuzdan bir tutamı çorbasına atıyor.",
+      "Sabah kumun altındaki sert kil ayna gibi parlıyor. Çatıdan altı beyaz direk sayıyorsun. Ardından bir boşluk, sonra altı direk daha. Usta uzun boşluğa «gece payı» diyor. Babası karanlıkta oraya varınca yelkeni indirir, sabaha kadar kıpırdamazmış.",
+      "Fotoğrafta iki kola ayrılan yola yeniden bakıyorsun. Sağ kol geniş, dümdüz. Soldaki yay çiziyor. Usta bir tahta parçasını sağa fırlatıyor. Tahta baş aşağı saplanıyor. «İlk kez gelenler hep oradan gitmek ister.»",
+      "Doğu rüzgârı çıktı. Kil kurumadan ya ustayla kıvrımı geçip biletin kesildiği iskeleyi bulacaksın ya da boşluğun başındaki eğri direğin dibine bakacaksın. Buradan geçen tek otobüs akşamüstü kalkıyor."
     ],
-    "mechanic": "Direkleri eski haritayla eşleştir.",
+    "mechanic": "Saydam kopyadaki delikleri ovadaki direklerle çakıştır.",
     "tasks": [
-      "Kızakların hangi zeminde işlediğini bul."
+      "Normal aralıktan uzun boşluğu bul.",
+      "Sağdaki zemini kızakların altındaki izle karşılaştır.",
+      "Kil kurumadan rotayı mı, tek bir direği mi inceleyeceğine karar ver."
     ],
-    "dialogue": "Rotayı nasıl inceleyeceksin?",
+    "dialogue": "Bugün haritaya hangi bilgiyi ekleyeceksin?",
     "choices": [
       {
-        "action": "Marangozla yola çık",
-        "ending": "Tekne ıslak kilin üzerinden tuz pazarına kadar kaydı. Haritaya mevsimlik bir yol çizdin. Yolcuların yağmur bekleyebileceği her sığınağı tek tek işaretledin."
+        "action": "Ustayla sol koldan git",
+        "ending": "Kızakların altından su sesi geliyor. Elini sarkıtınca parmaklarına incecik bir kil tabakası bulaşıyor. Yayın öbür ucunda tuz pazarı kurulmuş. Biletteki iskele, önünde otobüs duran üç basamaklı bir sundurma. Gölgeye çekilen yolcular yağmurun saatini tahtaya yazıyor. Arşive dönünce yeni haritana hareket saati yazmıyorsun. Üç köyde de beklemeye elverişli damları işaretliyorsun."
       },
       {
-        "action": "Direğin dibini kaz",
-        "ending": "Direk, halatların aşındırdığı taş bir yuvaya oturuyor. Kilin altında eski bir gölden kalma kabuklar buldun. Yeni haritanda aynı çizgi, aralarında yüzyıllar olan iki yolculuğu anlatıyor."
+        "action": "Eğri direğin yuvasına bak",
+        "ending": "Çekilen su, direğin dibinde oyulmuş bir taşı açığa çıkarıyor. Taşın bir yüzünde halatın bıraktığı iz, ötekinde birbirine yapışmış küçücük göl salyangozu kabukları var. Usta fotoğrafa bakıp çocukken buraya neden iskele dediklerini sorduğunu anlatıyor. Babası da bilmiyormuş. Yeni haritaya biri eski göl kıyısını, öteki bugünkü kızak yolunu gösteren iki ayrı çizgi ekliyorsun."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Haritayı bozmadan mavi çizgiyi sına",
-      "action": "Güzergâhı ıslatmadan tek damlayı nereye bırakabilirsin?",
+      "goal": "Mavi işareti aslına dokunmadan incele",
+      "action": "Suyun ilk temasında ortaya çıkan ayrıntıyı bulmak için hangi görüntüyü büyütürsün?",
       "investigation": {
-        "clue": "Çöl haritasının bir kenarı sertleşmiş. Işığa doğru bükünce ince bir tuz şeridi kopup beyaz toz hâlinde masaya dökülüyor.",
+        "clue": "Nöbetçi iki fotoğraf çekmiş. Biri yol ayrımına yakın plan. Diğerinde boş olduğunu sandığın kâğıt kenarı, üzerindeki damlayla birlikte görünüyor.",
         "options": [
-          "Kâğıdın boş kenarına",
-          "Yol ayrımının tek çiziminin üstüne"
+          "Kenardaki damlanın olduğu kareyi",
+          "Yalnızca yol ayrımının kuru hâlini"
         ],
         "answer": 0
       },
-      "discovery": "Kenarda küçücük mavi bir yelken beliriyor. Marangoz doğu rüzgârında teknesinin ahşap direğini tam bu açıyla dikiyor.",
+      "discovery": "Damlanın içinde mavi bir yelken seçiliyor. Fotoğrafı çevirince kumaşın alt köşesi uzun boşluktan sonraki ilk deliğe bakıyor. Usta bu işareti doğu rüzgârında kullanıyor.",
       "consequences": [
-        "Marangoz yelkeni çizime göre ayarlıyor. Öğleye doğru tuz tüccarları ıslak düzlükte size doğru yaklaşan yelkeni seçiyor.",
-        "Yuvaya oturan direk küçük yelkenle aynı açıda duruyor. Çukura yağmur doldukça haritada ikinci bir çizgi beliriyor."
+        "Yelkeni fotoğraftaki açıya getirince diğer kıyıdan küçük bir ayna parlıyor. Tuz tüccarları yolun açık olduğunu bildiren işaretinizi tanımış.",
+        "Eğri direk, fotoğraftaki yelkenle aynı açıda. O doğrultudan bakınca aralığın öbür ucunda ikinci bir taş yuva görüyorsun. Usta iki yuvanın arasına babasının teknesinin tam sığacağını söylüyor."
       ]
     }
   },
@@ -6828,45 +6834,51 @@
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
     "summary": "Hibe süresi dolmadan köy meclisinde beş oyu bir araya getirmen gerek. Tek iskele yapılacak. Balıkçıların mı, yolcuların mı?",
-    "cast": "Meclis başkanı",
+    "cast": "Köy meclisinin oturumunu yönetiyorsun. Dokuz üyenin oy hakkı var. Senin yok.",
     "scenes": [
-      "Dört üye balıkçıları, üçü her gün işe gidip gelenleri temsil ediyor. İki ada hemşiresi hastalar için korunaklı bir yer ayrılmadıkça iki tasarıya da oy vermeyecek. Beş oy yeterli.",
-      "Rıhtımda hemşire boş bir sedyeyle geçit köprüsünden dönüşü gösteriyor. Ön tutamaklar duvarı geçiyor. Arkadakiler tam balık kasalarına ayrılan alana savruluyor. Dönüşü bitirebilsin diye iki meclis üyesi yola iniyor.",
-      "Hibe bir iskeleyle bir rampaya yetiyor. Balıkçılar gün doğumundaki saatleri alırlarsa çatı için kereste verecek. İşçilerin vardiyaya yetişebilmesi içinse güneş doğmadan iki sefer gerekiyor.",
-      "Yolculardan biri çizelgenin yanına fabrikanın mesai kartını koyuyor. İlk vardiya yıl boyu aynı saatte başlıyor. Bir balıkçı da yanına yıllığı açıp sabah suları tam işçi seferine denk gelene kadar sayfaları çeviriyor.",
-      "Gelgit cetveline göre büyük balıkçı tekneleri bu ay yediden önce yük boşaltamaz. Gelecek ay uygun saat erkene kayıyor. Hemşireler suların saati değişse de geçerli kalacak bir güvence istiyor."
+      "Toplantıya bir balık kasasıyla giriyorsun. Kâtip altına gazete seriyor. «Yine de akar.» Kasayı masanın kısa ucuna koyup duvarla arasındaki mesafeyi ölçüyorsun. Dün limanda tebeşirle çizdiğiniz dikdörtgenin aynısı.",
+      "Dört üye balıkçıları, üçü her gün karşı kıyıya işe gidenleri temsil ediyor. Adanın iki hemşiresi hastalar için üstü örtülü bir bekleme yeri istiyor. Beş imzalı kararı akşam altıdan önce ilçeye göndermezsen hibe başka adaya gidecek.",
+      "Hemşirelerden biri katlanır sedyeyi açıyor. Dün rıhtımda yaptığı dönüşü masanın çevresinde tekrarlıyor. Ön tutamaklar duvarı geçiyor. Arkadakiler kasayı yere indiriyor. Kâtibin gazetesine bir parmak su doluyor. «İçinde baban olsaydı bu köşeyi böyle döner miydin?»",
+      "Hibe tek iskeleyle bir rampaya yetiyor. Balıkçılar sabah boşaltma hakkını alırlarsa çatının kerestesini verecek. Fabrikada çalışan Nermin, kırmızı kartını masaya bırakıyor. İlk tekne beş kırkta, ikincisi altı onda kalkmazsa karşı kıyıdaki servislerden biri kaçıyor. Tek tekne iki vardiyayı taşıyamıyor.",
+      "Yarın büyük teknelerin yanaşmasına yetecek su ancak yediyi on geçe var. Gelecek ay fabrikanın yeniden açılacağı pazartesi su bu derinliğe altıda ulaşacak. En hızlı tayfa bile yirmi dakikada boşaltıyor. Nermin, ikinci seferin üstüne cetvelle bir çizgi çekiyor. «O sabah kimin yevmiyesi gidecek?»",
+      "Kaptan yeni bir kâğıda kasaların yerini çiziyor. Üç sırayı ikiye indirip son sırayı buzhaneye kadar el arabasıyla götürecek. Gidiş geliş altı dakika. Hemşireler sedyeyi yeniden çeviriyor. Bu sefer arka tutamakla duvar arasında bir avuç yer kalıyor.",
+      "Kâtip, eski pazarın sökülen tentesini hatırlatıyor. Bez sağlam, ayakları eksik. Hemşirelerden biri «Direkleri biz buluruz. Acil tekne geldiğinde kim halat çözecek, onu yaz» diyor. Kaptan kalemi alıyor ama imza atmıyor.",
+      "Nermin beş günlük deneme öneriyor. Çakışma varsa bir sabah yük, bir sabah yolcu öncelikli olacak. Öbür iki yolcu temsilcisi başlarını sallıyor. «Senin kaçıracağın vardiyayı biz geri veremeyiz.»",
+      "Saat altıya on var. Gazete suyu çekti. Kâtip önüne iki ayrı karar metni koyuyor. Her birinin altında tam beş imza yeri var."
     ],
-    "mechanic": "Her üyeyi yalnızca bir kez sayarak beş oya ulaş.",
+    "mechanic": "Oy hakkın yok. Aynı üyeyi iki kez saymadan beş imza topla.",
     "tasks": [
-      "Önerdiğin saatleri iki ayın gelgit cetvellerinde de sına."
+      "İki gelgit tablosunda yirmi dakikalık boşaltma süresini işaretle.",
+      "Sedye dönerken hangi kasaların taşınması gerektiğini bul.",
+      "Örtüyü ve acil durumda iskeleyi boşaltma işini kimin üstleneceğini yaz."
     ],
-    "dialogue": "Hangi anlaşmayı oylamaya sunacaksın?",
+    "dialogue": "Hangi metni imzaya açacaksın?",
     "choices": [
       {
-        "action": "Acil geçiş hakkı tanı",
-        "ending": "Hemşirelerle yolcu temsilcilerinin oyları çoğunluğa yetiyor. Rampayı ilk ambulans teknesi bir fırtınada kullanıyor. Balıkçılar her yeni gelgit cetveliyle birlikte boşaltma saatlerinin ilan edilmesi karşılığında çatıyı kuruyor."
+        "action": "İki seferi koru, acil tekneye öncelik ver",
+        "ending": "Üç yolcu temsilcisiyle iki hemşire imzalıyor. İlk fırtınada kaptan henüz yarısı boşalmış teknesinin halatını kendi çözüyor. Sedyenin ayakları tentenin altına girene kadar yağmurda bekliyor. Kalan yükü akşam indirdiği için buz parası iki katına çıkıyor. Ertesi ay boşaltma saatlerini gelgit cetveliyle birlikte ilan etmeyi kabul ediyorsun. Kalıcı çatının ilk kirişini kaptan getiriyor."
       },
       {
-        "action": "Sabah saatlerini dönüşümlü paylaş",
-        "ending": "Balıkçıların dört oyuna bir yolcu temsilcisi katılıyor. Deneme haftasında aktarmayı kaçıran da o. Sabah vardiyasını kaybedince imza topluyor. Deneme süresi dolmadan ilk sefer çizelgede kalıcı yerini alıyor."
+        "action": "Beş sabah dönüşümlü kullan",
+        "ending": "Dört balıkçının altına Nermin imza atıyor. İlk pazartesi vapur iskeleden altı yirmide ayrılıyor. Nermin karşı kıyıya vardığında servis gitmiş. Kırmızı kartın o günkü gözü boş kalıyor. Cuma günü kartı, aynı şeyi yaşayan on yedi kişinin imzasıyla geri getiriyor. Meclis beş kırk seferini her gün güvenceye alıyor. Altı on hâlâ gelgite bağlı. Kâtip o saatin yanına ilk kez son servis saatini de yazıyor."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "En küçük teknenin de yanaşabilmesini sağla",
-      "action": "Gezici hemşirenin gelecek ay hangi saatlerde karaya çıkabileceğini nereden öğrenirsin?",
+      "goal": "Küçük tekne için boşluk bul",
+      "action": "Hemşirenin teknesinin büyüklerden önce yanaşıp yanaşamayacağını hangi kayıtla sınarsın?",
       "investigation": {
-        "clue": "Hemşire teknesinin tahta ölçü çubuğunu getirmiş. Boyu liman duvarına boyayla çizilmiş ölçeğin ancak yarısına yetişiyor.",
+        "clue": "Hemşirenin getirdiği tahta ölçü çubuğunda iki çentik var. Alttaki kendi teknesine, üstteki yüklü balıkçı teknesine gereken su derinliğini gösteriyor.",
         "options": [
-          "Gelecek ayın gelgit cetvelinden",
-          "Meclisteki koltuk sayısından"
+          "Gelecek ayın su derinliklerini saat saat gösteren cetvelle",
+          "Geçen ay rıhtıma inen yolcu sayısıyla"
         ],
         "answer": 0
       },
-      "discovery": "İnce tekne balıkçı teknelerinden daha sığ suda yanaşabiliyor. Meclis hâlâ oy sayarken hemşire iki çizelgede de kısa bir aralığı işaretliyor.",
+      "discovery": "İki çentiğin arasındaki farkı cetvelde izleyince pazartesi sabahı ilk seferden sonra on dakikalık bir aralık buluyorsun. Hemşire 05.45 ile 05.55 arasını mavi kalemle tarıyor.",
       "consequences": [
-        "İlk acil sefer o aralığa denk geliyor. Büyük tekneler tek bir yüksek su vaktini bile kaçırmadan yük boşaltıyor.",
-        "Deneme çizelgesinde acil seferler için ince bir boşluk var. Plana karşı oy veren kaptan bile bir kopyasını saklıyor."
+        "Bir sonraki pazartesi küçük tekne beş kırk sekizde yanaşıyor. Tente altında bekleyen hasta bindikten sonra kaptan ilk kasayı kuru zemine koyuyor. Bu sefer bir yük buz yetiyor.",
+        "Nermin çizelgenin mavi aralığını kesip servis durağına asıyor. Denemeye karşı çıkan hemşire bile her pazartesi ilk vizitini o on dakikaya göre ayarlıyor."
       ]
     }
   },
@@ -6879,45 +6891,51 @@
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
     "summary": "Emekli kaleci her cumartesi saha kenarına katlanır bir sandalye getiriyor. Bir kez bile oturduğunu görmedin.",
-    "cast": "Saha görevlisi",
+    "cast": "Sahanın bakımından sen sorumlusun. Eski kaleciyle kızı, maçtan önce beş dakika istiyor.",
     "scenes": [
+      "Çizgi makinesinin sol tekeri her cumartesi aynı yerde takılıyor. Önce çimde taş aradın. Yeri parmaklarınla yoklayınca avucuna dört küçük toprak parçası döküldü. Kalecinin katlanır sandalyesinin ayakları her hafta aynı dört deliği biraz daha derinleştiriyor.",
       "Televizyonda yayımlanacak maçtan önce kulüp taç çizgisini boşaltmanı istiyor. İhtiyar sandalye hariç her şeyi kaldırmaya razı. Sandalyenin bezinde gezici bir sirkin adı zar zor okunuyor.",
-      "Saha görevlisi sandalyenin takım otobüsünde yedek formaların arasında katlı durduğunu hatırlıyor. Deplasmanda ihtiyar daha kale ağzının zeminine bakmadan sandalyeyi çizgiye koyar, ayaklarını su terazisiyle kontrol edermiş.",
+      "Malzemeci, takım otobüsünde sandalyeyi yedek formaların arasına kendisinin koyduğunu anlatıyor. Deplasmanda kaleci daha kale ağzına bakmadan cebinden küçük bir su terazisi çıkarır, oturağın üzerinde gezdirirmiş. «Bir maçta adam üç penaltı kurtardı. Dönüşte bize iki saat bu sandalyenin sol ayağından söz etti.»",
       "Kulüp binasındaki fotoğrafta devre arasında sandalyenin üstünde dengede duran bir kadın var. Kaleci arkada, iki eli havada. Kalede hiç bu kadar korkmuş görünmemişti.",
-      "Çerçevenin arkasına sıkışmış küçük bir fotoğraf daha var. Aynı kadın kucağında bir kız çocuğuyla çimlere oturmuş. İkisi de avuçlarını sandalyeye bastırmış. Küçük ellerin çevresini biri mavi terzi tebeşiriyle çizmiş.",
-      "Kızı elinde alet çantasıyla geliyor. Annesi yaşasaydı bugün seksenine basacaktı. Kameralar çalışmadan önce çimlerde beş dakika istiyor."
+      "Çerçevenin arkasına sıkışmış ikinci fotoğrafta kadın çimlere oturmuş. Kucağında küçük bir kız var. İkisi de avuçlarını oturağa bastırmış. Birisi küçük ellerin çevresini mavi terzi tebeşiriyle çizmiş. Fotoğrafın arkasında iki kelime var. «Prova bitti.»",
+      "Sahaya döndüğünde kaleci sandalyenin önüne çökmüş, bir somunu parmaklarıyla sıkmaya çalışıyor. «Otursan bari» diyorsun. «Oturursam nasıl yakalarım?» Gözlerini sandalyenin arkasında, insan boyundan biraz yukarıda bir noktaya dikiyor.",
+      "Kızı elinde alet çantasıyla geliyor. Annesi bugün yaşasa seksenine basacakmış. Fotoğraftaki küçük kız şimdi turneye çıkan toplulukların sahnelerini kuruyor. Çantadan çıkan ilk şey sol ayağa tıpatıp uyan küçük bir lastik pabuç.",
+      "Kız büyük fotoğrafta annesinin yüzüne bakmadan önce arka plandaki saate bakıyor. «Devre arasının dokuzuncu dakikası. Kalan altı dakikada da babaannem filmi çıkarıp dükkâna yetiştirirdi. Pazartesi gazetesi için.» Parmağıyla fotoğrafın kesilmiş kenarını yokluyor. «Keşke bir karede o da olsaydı.»",
+      "Yayın yönetmeni saymaya başlıyor. Beş dakikanız var. Çizgideki delikleri kapatıp sandalyeyi biraz geride sağlam bir yere alabilirsin. Ya da seyirciler gelmeden ön sırayı açıp eski fotoğrafın açısını yakalayabilirsin."
     ],
-    "mechanic": "Kalecinin sandalyenin başından neden ayrılmadığını sor.",
+    "mechanic": "Yayın başlamadan sandalyeye düz bir yer bul. Taç çizgisi maç boyunca boş kalmalı.",
     "tasks": [
-      "Eski fotoğrafta sandalyeyi tutan ikinci kişiyi ara."
+      "Dört çukurun yerini ve sol ayağın lastiğini kontrol et.",
+      "İki fotoğraftaki elleri karşılaştır.",
+      "Baba ile kızına beş dakikayı nerede geçireceklerini söyle."
     ],
-    "dialogue": "Kulüp onlara ne sunabilir?",
+    "dialogue": "Bu beş dakikayı nerede geçirsinler?",
     "choices": [
       {
-        "action": "Sahayı onlara bırak",
-        "ending": "Kızı onarılan sandalyenin üstüne çıkıyor. Babası alışkanlıkla iki elini kaldırıyor. Kızı usulca yere inip onu sandalyeye oturtuyor. Yaşlı adam maçın tamamını oradan izliyor."
+        "action": "Çimde, çizginin gerisinde",
+        "ending": "Kızı somunu anahtarla sıkıyor. Babasının cebinden su terazisini çıkarıp oturağın üstüne bırakıyor. Kabarcık ortada durunca çıkıp dengesini buluyor. Kalecinin elleri birden havada. Kızı yere inerken onun bileklerini tutuyor. Ellerini yavaşça dizlerine indirip babasını sandalyeye oturtuyor. İlk yarı boyunca adam bir kez yerinden fırlıyor. Top direkten dönünce kızı boş sandalyeyi arkasına sürüyor. Bu defa bakmadan oturuyor."
       },
       {
-        "action": "Boş tribünü aç",
-        "ending": "Ön sırada eski fotoğraftaki gibi duruyorlar. Sen çimlere uzanıp deklanşöre basıyorsun. Kulüp yeni fotoğrafı eskisinin yanına asınca ihtiyar sonunda sandalyeyi katlamana izin veriyor."
+        "action": "Boş tribünün ön sırasında",
+        "ending": "Sen çime uzanırken kız, oturağa iki avucunu bastırıyor. Parmakları tebeşirden kalma mavi izleri epey aşmış. Babası arkasından eğilip ellerinin çevresini yeniden çiziyor. Deklanşöre basacağın sırada «Prova bitti» diyor kız. Kaleci gülünce çekiyorsun. Pazartesi kulüp iki fotoğrafı yan yana asıyor. Adam sandalyeyi katlıyor. Sen dört deliği doldururken kendi eliyle toprak getiriyor."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Sandalyeyi tutan kişiyi bul",
-      "action": "Kadrajın dışında kalan biri nerede yansımış olabilir?",
+      "goal": "İlk fotoğrafı çekeni bul",
+      "action": "Çerçevenin dışında kalan fotoğrafçıyı nerede görebilirsin?",
       "investigation": {
-        "clue": "Kaleci her cumartesi mendiliyle metalin hep aynı yerini siliyor. Sandalyenin geri kalanı yağmurdan grileşmiş.",
+        "clue": "Kaleci her cumartesi mendiliyle metalin hep aynı yerini siliyor. Yağmurda grileşen öteki üç ayağa hiç dokunmuyor.",
         "options": [
-          "Oturma yerinin altındaki otlarda",
-          "Sandalyenin cilalı metal ayağında"
+          "Oturağın altındaki çimlerde",
+          "Sandalyenin parlak ayağında"
         ],
         "answer": 1
       },
-      "discovery": "Eğri yüzeyde bir kadın görünüyor. Bir eliyle makineyi, ötekiyle sandalyeyi tutuyor. Kızı yüzüğü tanıyor.",
+      "discovery": "Fotoğrafı büyütünce metalde makinesini yüzüne dayamış bir kadın beliriyor. Boştaki eli sandalyeyi tutuyor. Kız, babaannesinin serçe parmağındaki yüzüğü tanıyor. Yüzüğün taşı yıllar önce düşmüş.",
       "consequences": [
-        "Kızı yukarı çıkmadan önce yüzüğü parmağına geçiriyor. Babası sandalyeyi bir zamanlar annesinin tuttuğu yerden kavrıyor.",
-        "Yeni fotoğrafta parlak ayağı kadrajda bırakıyorsun. Aradan yıllar geçse de kızı makinenin arkasında kimin durduğunu görebiliyor."
+        "Maçtan sonra kız alet çantasının en küçük gözünden taşsız yüzüğü çıkarıyor. Babası sandalyenin ayağını sana doğru çeviriyor. Kızı eski fotoğrafı ikisinin elleri arasına yerleştiriyor. Üç kuşağın elleri tek kareye sığıyor.",
+        "Yeni kareye parlak ayağı da almışsın. Kız fotoğrafı babaannesinin kullandığı büyüteçle inceliyor. «Bak» diyor babasına, «bu sefer fotoğrafçıyı tanıyorum.» Çimlere uzanmış sen varsın orada."
       ]
     }
   },

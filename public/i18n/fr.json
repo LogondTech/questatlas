@@ -6776,148 +6776,166 @@
     "genre": "Exploration",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Un cartographe trouve une ligne bleue sur une carte du désert qui n'apparaît que lorsque le papier est mouillé.",
-    "cast": "Conservateur de cartes",
+    "summary": "Une fuite révèle un trait bleu sur une carte du désert. Il relie trois villages où l’on construit encore des bateaux.",
+    "cast": "Tu restaures des cartes anciennes. Au dernier village, un charpentier de marine te montre ses patins.",
     "scenes": [
-      "Un toit qui fuit laisse un ruban sombre sur une enquête du XIXe siècle. Vous épongez la feuille et le ruban disparaît. Sous une lentille, vous trouvez des grains de minéraux bleus pressés dans les fibres.",
-      "Une copie de l'enquête est accrochée dans la salle de lecture. Sur la copie, la même bande est complètement vierge. Seul l'original présente une série de petits trous le long de la bordure, espacés à intervalles réguliers comme les coutures d'une voile réparée à la main.",
-      "La ligne traverse trois colonies où les gens construisent encore des bateaux. Personne ne se souvient d'une rivière. Dans le troisième village, un charpentier vous montre un bateau avec des patins sous la coque.",
-      "Les patins sont polis en dessous et rugueux sur les côtés. Entre eux, une étroite auge contient un petit amas de cristaux blancs. Le menuisier recouvre le tas d'une planche avant que les premières gouttes de pluie ne commencent à frapper le toit de tôle du hangar.",
-      "Après une nuit de pluie, le sable durcit pour former une plaine brillante. Le charpentier lève une petite voile. Depuis le toit de l'atelier, on aperçoit une chaîne de poteaux blancs suivant la ligne invisible."
+      "Une heure avant l’ouverture des archives, le veilleur de nuit appelle. « J’ai sauvé le désert sur l’étagère du bas. En haut, les mers ont pris un peu d’eau. » Il pense avoir mal rangé une carte. Une côte bleu sombre traverse les dunes.",
+      "Tu as nettoyé cette carte de la fin du XIXᵉ siècle l’hiver dernier. Il n’y avait pas de côte. Pendant que tu la photographies, le trait raccourcit par les deux bouts. Une fois le papier sec, la loupe ne révèle plus que quelques grains bleus incrustés dans les fibres.",
+      "Une copie est accrochée en salle de lecture. À cet endroit, un grand blanc. Seul l’original présente le long du bord de petits trous réguliers comme les points d’une voile rapiécée à la main.",
+      "Sur la photo, tu mesures les intervalles au compas à pointes sèches. Six trous régulièrement espacés, un grand vide, puis six autres. À hauteur du vide, le trait bleu se divise. Au dos du carton de montage colle un ticket de car vieux de trente ans. Destination « Le Débarcadère ». La mer la plus proche est à deux jours de voyage.",
+      "Tu emportes la photo et un calque des perforations. Le trait relie trois villages de constructeurs de bateaux. Au premier, personne ne répond. Au deuxième, des enfants récupèrent un cerf-volant sur le toit du hangar à bateaux. Au troisième, un charpentier te fait accroupir. « Regarde dessous. »",
+      "De chaque côté de la quille, un long patin. Dessous poli, flancs rugueux. Une poignée de cristaux blancs s’est logée dans la rainure. Le charpentier les couvre d’une planche avant que les premières gouttes ne tambourinent sur la tôle. Au dîner, il met une pincée de ce sel dans sa soupe.",
+      "Au matin, l’argile ferme sous le sable luit comme du verre. Du toit, tu comptes six poteaux blancs, un grand vide, puis six autres. Le charpentier appelle cet espace la halte de nuit. Quand son père y arrivait dans le noir, il affalait la voile et attendait le jour.",
+      "Tu regardes de nouveau la bifurcation sur la photo. À droite, une large ligne droite. À gauche, une grande courbe. Le charpentier lance une chute de bois à droite. Elle se plante debout dans le sol. « La première fois, tout le monde veut passer par là. »",
+      "Le vent d’est se lève. Avant que l’argile sèche, tu peux suivre avec lui la courbe jusqu’au débarcadère du billet ou examiner le pied du poteau incliné au bord du grand vide. Le seul car passe le soir."
     ],
-    "mechanic": "Comparez les messages avec la carte humide.",
+    "mechanic": "Fais coïncider les trous du calque avec les poteaux de la plaine.",
     "tasks": [
-      "Découvrez quelle surface les coureurs ont été conçus pour traverser."
+      "Repère l’intervalle anormalement long.",
+      "Compare le sol à droite avec l’usure des patins.",
+      "Choisis entre le relevé du trajet et l’étude d’un seul poteau avant que l’argile sèche."
     ],
-    "dialogue": "Comment allez-vous étudier l’itinéraire ?",
+    "dialogue": "Qu’ajouteras-tu à la carte aujourd’hui ?",
     "choices": [
       {
-        "action": "Voyager avec le menuisier",
-        "ending": "Le bateau frôle l'argile humide jusqu'à un marché au sel au bord de la plaine. Vous redessinez la ligne bleue comme une route saisonnière et marquez chaque abri où un marin peut attendre la pluie."
+        "action": "Prendre à gauche avec le charpentier",
+        "ending": "Tu entends l’eau sous les patins. Tu laisses traîner la main et tes doigts remontent couverts d’une pellicule d’argile. Au bout de la courbe se tient le marché au sel. Le Débarcadère est un abri à trois marches devant lequel stationne un car. À l’ombre, les voyageurs notent à la craie l’heure de la dernière pluie. Aux archives, tu renonces à inscrire des heures de départ sur la carte. Tu indiques dans les trois villages les toits sous lesquels on peut attendre."
       },
       {
-        "action": "Excaver un post",
-        "ending": "Le poteau se trouve à l’intérieur d’une douille en pierre lisse par des cordes. Sous l'argile, vous trouvez des coquillages provenant d'un ancien lac. La nouvelle carte montre deux voyages sur la même ligne, séparés par des siècles."
+        "action": "Examiner le logement du poteau incliné",
+        "ending": "En se retirant, l’eau découvre une pierre évidée. Une corde a creusé un sillon sur une face. Sur l’autre s’agglutinent de minuscules coquilles d’escargots d’eau douce. Devant ta photo, le charpentier se souvient qu’enfant il avait demandé pourquoi on appelait cet endroit le débarcadère. Son père l’ignorait aussi. Sur ta carte, un trait suit l’ancienne rive du lac, l’autre le trajet actuel des patins."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Testez la ligne bleue sans perdre la carte",
-      "action": "Où peut-on essayer une goutte sans mouiller la route elle-même ?",
+      "goal": "Étudie le signe bleu sans toucher à l’original",
+      "action": "Quelle image agrandis-tu pour voir ce qui est apparu au premier contact de l’eau ?",
       "investigation": {
-        "clue": "La carte du désert est rigide sur un bord. Lorsque vous le penchez vers la lumière, une ligne de sel se détache et tombe sur la table comme une poussière blanche.",
+        "clue": "Le veilleur a pris deux photos. L’une montre la bifurcation de près. Sur l’autre on voit une goutte sur la marge que tu croyais vierge.",
         "options": [
-          "Sur la marge non marquée",
-          "Sur le seul dessin de la fourchette"
+          "La photo avec la goutte sur la marge",
+          "La bifurcation à sec uniquement"
         ],
         "answer": 0
       },
-      "discovery": "Une petite voile bleue se développe en marge. Son angle correspond à la charpente en bois du bateau du menuisier lorsque le vent vient de l’est.",
+      "discovery": "Une voile bleue apparaît dans la goutte. Quand tu tournes la photo, son coin inférieur pointe vers le premier trou après le grand vide. Le charpentier emploie ce signal par vent d’est.",
       "consequences": [
-        "Le menuisier place la voile selon l'angle indiqué sur le papier. Vers midi, les marchands de sel vous voient traverser la plaine humide.",
-        "La douille maintient un poteau exactement à l'angle de la petite voile. Une deuxième ligne apparaît sur la carte alors que la pluie s'accumule dans le trou."
+        "Il règle la voile selon l’angle de la photo. Un miroir lance un éclair de l’autre rive. Les marchands de sel ont reconnu votre signal de passage libre.",
+        "Le poteau penche exactement comme la voile de la photo. Dans son alignement tu distingues une deuxième pierre creuse de l’autre côté du vide. Le bateau de son père aurait tenu tout juste entre les deux, dit le charpentier."
       ]
     }
   },
   {
     "id": "coalition-pier",
-    "title": "Cinq voix pour une jetée",
+    "title": "Cinq voix pour un embarcadère",
     "category": "strategy",
     "genres": [],
     "genre": "Stratégie",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Un conseil de village doit choisir entre un quai de pêche et un débarcadère pour passagers avant l'expiration d'une subvention.",
-    "cast": "Président du Conseil",
+    "summary": "La subvention pour le seul embarcadère de l’île expire à six heures. Il te faut cinq signatures. Tu n’as pas le droit de vote.",
+    "cast": "Tu présides la séance du conseil du village. Neuf membres peuvent voter.",
     "scenes": [
-      "Quatre conseillers privilégient la flotte de pêche. Trois représentent les navetteurs. Deux infirmières de l'île refusent de soutenir l'un ou l'autre de ces plans sans place abritée pour les patients. Cinq votes décident du résultat.",
-      "Sur le quai, une infirmière fait la démonstration du virage depuis la passerelle avec une civière vide. Les poignées avant dégagent le mur. Ceux de l’arrière se balancent directement à travers l’espace réservé à une pile de caisses à poisson. Deux conseillers doivent descendre dans la rue pour la laisser finir.",
-      "La subvention couvre un atterrissage et une rampe. Les pêcheurs proposent du bois pour le toit s'ils parviennent à l'aube. Les navetteurs ont besoin de deux départs avant le lever du soleil pour conserver leur emploi.",
-      "Un navetteur dépose une carte de pointage d'usine à côté de l'horaire proposé. Le premier quart de travail commence à la même heure toute l'année. Un pêcheur ouvre un almanach à côté, tournant les pages jusqu'à ce que la marée matinale tombe au milieu du service de navette proposé.",
-      "Un tableau des marées montre que les plus gros bateaux de pêche ne peuvent décharger qu'après sept heures ce mois-ci. Le mois prochain, leurs meilleures heures seront décalées plus tôt. Les infirmières veulent une garantie qui survivra au changement."
+      "Tu entres dans la salle avec une caisse à poisson. Le secrétaire étale du papier journal dessous. « Ça va passer à travers. » Tu poses la caisse en bout de table et tu mesures la distance au mur. Exactement le rectangle tracé hier à la craie sur le quai.",
+      "Quatre membres représentent les pêcheurs, trois les gens qui travaillent sur l’autre rive. Les deux infirmières de l’île réclament un abri pour leurs patients. Si le district ne reçoit pas une délibération signée par cinq membres avant six heures ce soir, une autre île aura l’argent.",
+      "Une infirmière déplie un brancard. Elle refait autour de la table le virage d’hier sur le quai. Les poignées avant passent tout juste. Celles de derrière renversent la caisse. Une flaque se forme sur le journal. « Tu prendrais ce virage comme ça si c’était ton père, là-dessus ? »",
+      "La subvention couvre un embarcadère et une rampe. Les pêcheurs offrent le bois de la toiture si on leur réserve le déchargement du matin. Nermin, ouvrière à l’usine, pose sa carte de pointage rouge sur la table. Sans les départs de 5 h 40 et de 6 h 10, quelqu’un ratera le car de l’usine en face. Les deux équipes ne tiennent pas dans un bateau.",
+      "Demain les gros bateaux n’auront assez d’eau qu’à 7 h 10. Le lundi de la réouverture de l’usine, le mois prochain, ils pourront accoster dès six heures. Le plus rapide des équipages met vingt minutes à décharger. Nermin raye le second départ à la règle. « Qui perd sa journée de salaire ce matin-là ? »",
+      "Le patron du bateau redessine les caisses. Deux rangées au lieu de trois. Il emmènera la dernière à la glacière en charrette. Six minutes aller-retour. Les infirmières refont le virage. Cette fois il reste une largeur de main entre la poignée et le mur.",
+      "Le secrétaire se souvient de l’auvent de l’ancien marché. La toile est bonne, il manque les montants. « Les montants, on les trouvera. Écris qui larguera les amarres quand le bateau de secours arrivera », dit une infirmière. Le patron prend le stylo sans signer.",
+      "Nermin propose cinq jours d’essai. En cas de chevauchement, priorité un matin au fret, le suivant aux passagers. Les deux autres représentants des passagers secouent la tête. « La journée que tu perdras, on ne pourra pas te la rendre. »",
+      "Six heures moins dix. Le journal a bu toute l’eau. Le secrétaire te présente deux textes. Au bas de chacun, cinq places pour les signatures."
     ],
-    "mechanic": "Construisez une majorité sans compter deux fois les votes.",
+    "mechanic": "Réunis cinq signatures sans compter deux fois la même voix. Tu ne votes pas.",
     "tasks": [
-      "Testez l'horaire par rapport aux deux cartes des marées."
+      "Reporte vingt minutes de déchargement sur les deux tables de marées.",
+      "Repère les caisses à déplacer pour laisser tourner le brancard.",
+      "Précise qui fournira l’abri et qui libérera le quai en cas d’urgence."
     ],
-    "dialogue": "Quel accord allez-vous soumettre au vote ?",
+    "dialogue": "Quel texte présentes-tu à la signature ?",
     "choices": [
       {
-        "action": "Réserver un accès d'urgence",
-        "ending": "Les infirmières et les navetteurs constituent la majorité. Le premier bateau-ambulance utilise la rampe lors d'une tempête. Les pêcheurs fournissent un toit plus tard en échange de créneaux de déchargement annoncés à chaque nouvelle carte des marées."
+        "action": "Maintenir les deux départs et donner la priorité aux urgences",
+        "ending": "Les trois représentants des passagers et les deux infirmières signent. À la première tempête le patron largue lui-même les amarres, la moitié de la pêche encore à bord. Il attend sous la pluie que le brancard soit à l’abri. Finir de décharger le soir lui coûte le double en glace. Tu acceptes de publier les heures de déchargement avec chaque nouvelle table de marées. C’est lui qui apporte la première poutre du toit définitif."
       },
       {
-        "action": "Faites pivoter les heures de l'aube",
-        "ending": "La flotte de pêche et un navetteur approuvent un calendrier d'essai. Une correspondance manquée coûte au navetteur son quart de travail du matin. Elle revient avec une pétition et obtient un départ anticipé permanent avant la fin du procès."
+        "action": "Alterner pendant cinq matins",
+        "ending": "Nermin signe sous les quatre pêcheurs. Le premier lundi, le bateau part à 6 h 20. À son arrivée, le car est parti. La case du jour reste vide sur sa carte rouge. Vendredi elle la rapporte avec dix-sept signatures de personnes qui ont raté le même car. Le conseil garantit la traversée de 5 h 40 tous les jours. Celle de 6 h 10 reste soumise à la marée. Pour la première fois le secrétaire imprime à côté l’heure du dernier car."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Protégez le plus petit bateau lors du vote",
-      "action": "Quel dossier révélera quand l’infirmière visiteuse pourra effectivement atterrir le mois prochain ?",
+      "goal": "Trouve un créneau pour la petite embarcation",
+      "action": "Comment savoir si l’infirmière peut accoster avant les gros bateaux ?",
       "investigation": {
-        "clue": "L'infirmière a ramené la jauge en bois de son bateau. Il atteint à peine la moitié de l’échelle peinte du mur du port.",
+        "clue": "La pige en bois de l’infirmière porte deux encoches. Celle du bas indique la profondeur nécessaire à sa barque, celle du haut à un bateau de pêche chargé.",
         "options": [
-          "La prochaine table des marées",
-          "Le nombre de sièges au conseil"
+          "Consulter les hauteurs d’eau heure par heure du mois prochain",
+          "Compter les passagers du mois dernier"
         ],
         "answer": 0
       },
-      "discovery": "Le bateau étroit peut atterrir dans moins d’eau que la flotte de pêche. L'infirmière marque un court intervalle sur les deux tableaux pendant que les conseillers continuent de compter les votes.",
+      "discovery": "En reportant les encoches sur le tableau, tu trouves dix minutes après le premier départ du lundi. L’infirmière hachure en bleu l’intervalle de 5 h 45 à 5 h 55.",
       "consequences": [
-        "Le premier passage de secours utilise l'intervalle qu'elle a marqué. Les plus gros bateaux déchargent sans abandonner une seule marée pleine.",
-        "Le calendrier des essais comporte désormais une étroite bande vierge pour les arrivées urgentes. Même le capitaine qui a voté contre le plan en conserve une copie."
+        "Le lundi suivant la barque accoste à 5 h 48. Dès que le patient qui attendait sous la toile est à bord, le patron pose sa première caisse à terre. Cette fois il n’achète pas de glace supplémentaire.",
+        "Nermin découpe la bande bleue et l’affiche à l’arrêt du car. Même l’infirmière qui avait voté contre l’essai organise sa première visite du lundi en fonction de ces dix minutes."
       ]
     }
   },
   {
     "id": "one-chair",
-    "title": "Une chaise pour le gardien de but",
+    "title": "La chaise du gardien",
     "category": "fiction",
     "genres": [],
     "genre": "Fiction",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Un gardien de but à la retraite transporte chaque samedi une chaise pliante au bord d’un terrain de football et ne s’assoit jamais.",
-    "cast": "Jardinier",
+    "summary": "Tous les samedis, un ancien gardien de but apporte une chaise pliante au bord du terrain. Tu ne l’as jamais vu s’y asseoir.",
+    "cast": "Tu entretiens le terrain. L’ancien gardien et sa fille te demandent cinq minutes avant le coup d’envoi.",
     "scenes": [
-      "Le club vous demande de dégager la ligne de touche avant un match télévisé. Le vieil homme accepte de tout déplacer sauf la chaise. Sa toile porte le nom fané d'un cirque ambulant.",
-      "Le gardien de terrain se souvient de la chaise voyageant dans le bus de l'équipe, pliée à plat entre les chemises de rechange. Lors des matchs à l'extérieur, le vieil homme le plaçait sur la ligne de touche et vérifiait les jambes avec un niveau à bulle avant même de regarder l'état de la bouche de but.",
-      "Une photographie dans le club-house montre une femme en équilibre sur une chaise pendant une représentation à la mi-temps. Le gardien de but se tient derrière elle, les deux mains levées. Il a l’air plus effrayé que jamais dans le but.",
-      "Une photographie plus petite est cachée derrière le cadre. La même femme est assise sur l’herbe avec une petite fille à genoux. Tous deux ont les mains à plat sur le siège de la chaise. Quelqu’un a dessiné autour de la petite paire de mains à la craie bleue de tailleur.",
-      "Sa fille arrive avec une boîte à outils. Aujourd’hui, c’aurait été le quatre-vingtième anniversaire de sa mère. Elle demande cinq minutes sur l'herbe avant que les caméras ne démarrent."
+      "Chaque samedi, la roue gauche de ta traceuse accroche au même endroit. Au début, tu cherchais une pierre dans la pelouse. Puis tu t’es retrouvé avec quatre petites mottes dans la paume. Les pieds de la chaise creusent un peu plus les quatre mêmes trous chaque semaine.",
+      "Le match passe à la télévision. Le club te demande de dégager la ligne de touche. Le vieil homme veut bien tout enlever sauf la chaise. Sur la toile, on déchiffre à peine le nom d’un cirque ambulant.",
+      "Le responsable du matériel te raconte qu’il rangeait la chaise entre les maillots de rechange dans le car de l’équipe. En déplacement, le gardien sortait un niveau à bulle de sa poche pour vérifier l’assise avant même de jeter un œil à la surface de but. « Une fois il a arrêté trois penalties. Au retour il nous a parlé deux heures du pied gauche de cette chaise. »",
+      "Sur une photo au siège du club, une femme fait un numéro d’équilibre sur la chaise à la mi-temps. Derrière elle, le gardien lève les deux mains. Jamais tu ne lui as vu si peur dans ses buts.",
+      "Sur une seconde photo glissée derrière le cadre, la femme est assise dans l’herbe avec une petite fille sur les genoux. Toutes deux posent les mains à plat sur l’assise. Quelqu’un a tracé le contour des petites mains à la craie bleue de tailleur. Deux mots au dos. « Répétition terminée. »",
+      "Sur le terrain, le gardien accroupi essaie de serrer un écrou avec les doigts. « Tu devrais t’asseoir un peu. » Il fixe un point derrière la chaise, un peu au-dessus de sa tête. « Et comment je la rattrape, alors ? »",
+      "Sa fille arrive avec sa caisse à outils. Sa mère aurait eu quatre-vingts ans aujourd’hui. La petite fille aux mains de craie monte désormais les scènes des troupes en tournée. La première chose qu’elle sort est un embout de caoutchouc qui va exactement au pied gauche.",
+      "Sur la grande photo, avant de regarder le visage de sa mère, elle cherche l’horloge au fond. « Neuvième minute de la pause. Il restait six minutes à mamie pour retirer la pellicule et courir à la boutique. Pour le journal du lundi. » Elle passe le doigt le long du bord recoupé. « Si seulement on en avait une avec elle dessus. »",
+      "Le réalisateur lance le compte à rebours. Cinq minutes. Tu peux reboucher les trous et installer la chaise sur du gazon ferme en retrait de la ligne. Ou ouvrir le premier rang avant l’entrée du public pour retrouver l’angle de la vieille photo."
     ],
-    "mechanic": "Demandez pourquoi le président a encore besoin d’un gardien de but.",
+    "mechanic": "Trouve un endroit plat pour la chaise. La ligne de touche doit rester dégagée pendant tout le match.",
     "tasks": [
-      "Vérifiez l'ancienne photo pour une deuxième paire de mains."
+      "Vérifie les quatre trous et l’embout du pied gauche.",
+      "Compare les mains sur les deux photos.",
+      "Dis au père et à sa fille où ils peuvent passer leurs cinq minutes."
     ],
-    "dialogue": "Que peut leur offrir le club ?",
+    "dialogue": "Où leur accordes-tu ces cinq minutes ?",
     "choices": [
       {
-        "action": "Donnez-leur le pitch",
-        "ending": "La fille se tient sur la chaise réparée. Son père lève les mains par habitude. Elle descend en toute sécurité et le guide vers le siège. De là, il regarde tout le match."
+        "action": "Sur la pelouse en retrait de la ligne",
+        "ending": "Elle serre l’écrou avec une clé, prend le niveau dans la poche de son père et le pose sur l’assise. La bulle au centre, elle monte et trouve son équilibre. Les mains du gardien se lèvent d’un coup. En descendant, elle lui saisit les poignets et ramène ses mains sur ses genoux pour le faire asseoir. Il ne bondit qu’une fois en première mi-temps. Quand le ballon rebondit sur le poteau, elle glisse la chaise derrière lui. Cette fois il s’assoit sans regarder."
       },
       {
-        "action": "Ouvrez le stand vide",
-        "ending": "Ils recréent la photographie au premier rang. Vous prenez la photo depuis l'herbe. Lorsque le club l'accroche à côté de l'original, le vieil homme vous laisse enfin plier la chaise."
+        "action": "Au premier rang de la tribune vide",
+        "ending": "Tu t’allonges sur la pelouse. Elle pose les paumes sur l’assise. Ses doigts dépassent largement les traits bleus. Son père se penche pour en refaire le contour. Juste avant que tu déclenches, elle dit « Répétition terminée ». Tu le prends en plein rire. Lundi le club accroche les deux photos côte à côte. Il replie la chaise. Pendant que tu rebouches les quatre trous, il t’apporte de la terre à pleines mains."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Identifiez la deuxième paire de mains",
-      "action": "Quelle surface aurait pu capter un reflet en dehors du cadre de la photographie ?",
+      "goal": "Retrouve la personne qui a pris la première photo",
+      "action": "Où peut se refléter une personne hors champ ?",
       "investigation": {
-        "clue": "Chaque samedi, le gardien essuie le même morceau de métal avec son mouchoir. Le reste de la chaise est devenu gris à cause de la pluie.",
+        "clue": "Chaque samedi, le gardien astique du mouchoir le même bout de métal. Il ne touche jamais aux trois autres pieds grisés par la pluie.",
         "options": [
-          "L'herbe sous le siège",
-          "Le pied en métal poli de la chaise"
+          "Dans l’herbe sous la chaise",
+          "Dans le pied de métal poli"
         ],
         "answer": 1
       },
-      "discovery": "Dans le reflet incurvé, une femme tient l’appareil photo d’une main et stabilise la chaise de l’autre. Sa fille reconnaît la bague.",
+      "discovery": "Sur l’agrandissement se dessine dans le métal une femme, l’appareil contre le visage. De l’autre main elle tient la chaise. La fille du gardien reconnaît la bague au petit doigt de sa grand-mère. La pierre est tombée il y a des années.",
       "consequences": [
-        "La fille passe la bague à son doigt avant de grimper. Son père tient la chaise exactement là où sa mère la tenait autrefois.",
-        "Vous laissez la jambe polie sur la nouvelle photo. Des années plus tard, la fille parvient encore à retrouver la personne derrière la caméra."
+        "Après le match elle sort la bague sans pierre du plus petit casier de sa boîte. Son père tourne le pied vers toi. Elle glisse l’ancien tirage entre leurs mains. Sur ta photo on voit les mains de trois générations.",
+        "Tu as gardé le pied brillant dans le cadre. Elle examine le tirage à la loupe de sa grand-mère. « Regarde, papa. Cette fois, je connais le photographe. » On te voit de tout ton long dans l’herbe."
       ]
     }
   },
