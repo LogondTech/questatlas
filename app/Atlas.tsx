@@ -475,7 +475,7 @@ export function Reader({ lang, id }: { lang: Lang; id: string }) {
                 {s.scenes.map((scene, i) => (
                   <Fragment key={i}>
                     <p>{scene}</p>
-                    {i === 1 && s.sideQuest?.investigation && (
+                    {i === s.scenes.length - 2 && s.sideQuest?.investigation && (
                       <p className="story-clue">
                         {s.sideQuest.investigation.clue}
                       </p>

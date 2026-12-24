@@ -25,7 +25,7 @@ export default function EndingPreview({
   const complete = sideQuest ? investigated : picks.length === scenes.length;
   const failed =
     mistake !== null || picks.some((value, index) => value !== index);
-  const order = sequence(id);
+  const order = sequence(id, scenes.length);
   return (
     <>
       <details className="quest side">

@@ -48,7 +48,7 @@ export function markdown(s: Story, lang: Lang = "tr") {
       s.genre + " · " + s.minutes + " " + t.minutes,
       s.summary,
       ...(s.scenes ?? []).flatMap((scene, i) =>
-        i === 1 && s.sideQuest?.investigation
+        i === s.scenes.length - 2 && s.sideQuest?.investigation
           ? [scene, s.sideQuest.investigation.clue]
           : [scene],
       ),
@@ -90,7 +90,7 @@ export function markdown(s: Story, lang: Lang = "tr") {
           ]
         : [
             t.instructions,
-            ...sequence(s.id).map((i) => fragment(s.scenes[i])),
+            ...sequence(s.id, s.scenes.length).map((i) => fragment(s.scenes[i])),
           ]),
       ...(s.puzzle
         ? [

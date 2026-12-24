@@ -15,7 +15,7 @@ test("All seven editions have complete, separately addressable stories", () => {
     assert.deepEqual(Object.keys(words[lang]), Object.keys(words.tr));
     for (const [i, s] of list.entries()) {
       const tr = editions.tr[i];
-      assert.equal(s.scenes.length, 3);
+      assert.equal(s.scenes.length, 5);
       assert.equal(s.choices.length, 2);
       assert.equal(s.source, tr.source);
       assert.equal(s.minutes, tr.minutes);
@@ -51,7 +51,7 @@ test("Every historical subject has ten independent documented events in each edi
       for (const s of real) {
         assert.equal(new URL(s.source).protocol, "https:");
         assert.ok(s.scenes.join(" ").length > 340, s.id);
-        assert.equal(new Set(s.scenes).size, 3);
+        assert.equal(new Set(s.scenes).size, 5);
       }
     }
   }
@@ -118,7 +118,7 @@ test("Individual covers and distinct story outcomes", async () => {
     covers.add(await readFile(`public/plates/${id}.svg`, "utf8"));
     for (const lang of langs) {
       const story = editions[lang].find((s) => s.id === id);
-      assert.equal(new Set(story.scenes).size, 3, lang + id);
+      assert.equal(new Set(story.scenes).size, 5, lang + id);
       assert.notEqual(
         story.choices[0].ending,
         story.choices[1].ending,
@@ -161,7 +161,7 @@ test("Every category has a localized branching side quest and every story has a 
   }
 });
 
-test("Timeline fragments preserve German dates and distinguish all three scenes", async () => {
+test("Timeline fragments preserve German dates and distinguish all five scenes", async () => {
   const { fragment, sequence } = await import("./src/sequence.ts");
   assert.equal(
     fragment("Am 12. April begann die Reise. Danach schlief er."),
@@ -169,8 +169,10 @@ test("Timeline fragments preserve German dates and distinguish all three scenes"
   );
   for (const lang of langs) {
     for (const s of editions[lang]) {
-      assert.equal(new Set(s.scenes.map(fragment)).size, 3, lang + s.id);
-      assert.notDeepEqual(sequence(s.id), [0, 1, 2]);
+      assert.equal(new Set(s.scenes.map(fragment)).size, 5, lang + s.id);
+      const order = sequence(s.id, s.scenes.length);
+      assert.notDeepEqual(order, [0, 1, 2, 3, 4]);
+      assert.deepEqual(order.slice().sort(), [0, 1, 2, 3, 4]);
     }
   }
 });
@@ -241,5 +243,45 @@ test("Evidence changes both endings in every edition and survives export", async
       seen.add(answer);
     }
     assert.equal(seen.size, 2);
+  }
+});
+
+test("Five distinct scenes survive in reading order with the clue before the decision", async () => {
+  const { markdown } = await import("./src/format.ts");
+  for (const lang of langs) {
+    const passages = new Set();
+    for (const s of editions[lang]) {
+      const story = markdown(s, lang);
+      const sequence = [...s.scenes];
+      const clue = s.sideQuest?.investigation?.clue;
+      if (clue) sequence.splice(-1, 0, clue);
+      let pos = 0;
+      for (const passage of sequence) {
+        const key = passage.normalize("NFC").trim();
+        assert.ok(!passages.has(key), lang + s.id + " reused passage");
+        assert.doesNotMatch(key, /[\uFFFD\u0000-\u001F]/u);
+        passages.add(key);
+        const next = story.indexOf(passage, pos);
+        assert.ok(next >= pos, lang + s.id);
+        pos = next + passage.length;
+      }
+    }
+  }
+});
+
+test("The rescue ship and the two puzzle rules agree across editions", () => {
+  for (const lang of langs) {
+    const story = id => editions[lang].find(s => s.id === id);
+    const rescue = story("titanic-rescue").sideQuest.investigation;
+    assert.equal(rescue.options[rescue.answer], lang === "ar" ? "كارباثيا" : "Carpathia");
+    const packets = [2, 5, 11, 23, story("museum-code").puzzle.answer];
+    for (let i = 1; i < packets.length; i++) {
+      assert.equal(packets[i], packets[i - 1] * 2 + 1);
+    }
+    const lights = story("paired-lamps");
+    const seconds = Array.from({length: 30}, (_, i) => i + 1)
+      .find(n => n % 6 === 0 && n % 8 === 0);
+    assert.equal(lights.puzzle.answer, seconds);
+    assert.equal(lights.sideQuest.challenge.answer, 30 - seconds);
   }
 });

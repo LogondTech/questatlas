@@ -12,16 +12,15 @@ export function fragment(scene: string) {
   return line;
 }
 
-export function sequence(id: string) {
-  const permutations = [
-    [1, 2, 0],
-    [2, 0, 1],
-    [1, 0, 2],
-    [2, 1, 0],
-    [0, 2, 1],
-  ];
-  return permutations[
-    Array.from(id).reduce((sum, c) => sum + c.charCodeAt(0), 0) %
-      permutations.length
-  ];
+export function sequence(id: string, count: number) {
+  const order = Array.from({ length: count }, (_, index) => index);
+  let seed = Array.from(id).reduce((n, c) => (n * 31 + c.charCodeAt(0)) >>> 0, 0);
+  // Keep the exercise stable across languages and never show a solved order.
+  for (let i = count - 1; i > 0; i--) {
+    seed = (Math.imul(seed, 1664525) + 1013904223) >>> 0;
+    const j = seed % (i + 1);
+    [order[i], order[j]] = [order[j], order[i]];
+  }
+  if (count > 1 && order.every((v, i) => v === i)) order.reverse();
+  return order;
 }
