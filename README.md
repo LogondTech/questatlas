@@ -79,7 +79,21 @@ Senaryo metinleri, çevirileri ve bunların JSON ile Markdown sürümleri [CC BY
 
 Türkçe için `public/catalog.json`, diğer diller için `public/i18n/{en,de,fr,it,es,ar}.json` dosyalarını düzenleyin. Tüm dillerde aynı kimlikleri ve sırayı koruyun. Arayüz metinleri `src/ui.json` ile `app/hesap/labels.json` içindedir. REST ve MCP varsayılan olarak Türkçe sunulur. REST için `/api/scenarios?lang=en`, MCP için `lang` parametresi kullanılır. Desteklenen kodlar tr, en, de, fr, it, es ve ar. Her dilin tam JSON kataloğu ve tekil indirmeleri giriş gerektirmeden sunulur.
 
-Her senaryo üç anlatı sahnesi, görevler ve iki sonuç içerir. Tarihsel anlatıda `source` alanına birincil kaynak bağlantısı koyun. İki anlatıcı aynı doğrulanmış sonucu farklı açılardan ele alır. Oyun için üretilen soruları gerçek kişilerin sözleri gibi sunmayın. `npm run check` çeviri eşleşmelerini, dil yönünü, canonical ve hreflang bağlantılarını, site haritasını ve indirilen dosyaları sınar. Yayından önce her metinde özne, hitap, ipuçları ve olay sırasını ayrıca okuyun.
+Her senaryoda en az beş sahne, ana görevler, bir yan görev ve iki sonuç vardır. Sahne sayısı öyküye göre değişebilir. Aynı öykünün yedi sürümünde de sahne sırasını ve sayısını koruyun. Tarihsel anlatıda `source` alanına birincil kaynak bağlantısı koyun. İki anlatıcı aynı doğrulanmış sonucu farklı açılardan ele alır. Oyun için üretilen soruları gerçek kişilerin sözleri gibi sunmayın. `npm run check` çeviri eşleşmelerini, dil yönünü, canonical ve hreflang bağlantılarını, site haritasını ve indirilen dosyaları sınar. Yayından önce her metinde özne, hitap, ipuçları ve olay sırasını ayrıca okuyun.
+
+### Uzun senaryoların dil incelemesi
+
+Aşağıdaki öykülerde Türkçe, İngilizce, Almanca, Fransızca, İtalyanca, İspanyolca ve Arapça metinler sahne sahne karşılaştırıldı. Her öykünün üç ana görevi, yan görevin sonucu ve iki finali birlikte ele alındı. Kalan 144 öykünün uzun sürümleri ve dil incelemeleri henüz tamamlanmadı. Bağımsız ana dil editörü onayı alınmadı.
+
+| Öykü | İncelemede izlenen ayrıntı |
+| --- | --- |
+| [Yüzen bahçe](https://questatlas.pages.dev/tr/stories/orchard-sea/) | Akıntı, çıkrık ve elmanın yerel adındaki ilk harf |
+| [Ekmeğin yolu](https://questatlas.pages.dev/tr/stories/bread-route/) | İki teslim planında elli dakikalık yol ve her yükleme ile boşaltma için beşer dakika |
+| [Dikiş payı](https://questatlas.pages.dev/tr/stories/hemline/) | Manşetin iki yüzündeki el yazıları, makbuz ve süpürgedeki harfler |
+| [Yankı İstasyonu](https://questatlas.pages.dev/tr/stories/echo-station/) | Üç kaydın süresi, son vuruş ve kapsüldeki tek bağlantı |
+| [Sis Nöbeti](https://questatlas.pages.dev/tr/stories/fog-watch/) | Kırkıncı bardak, çanın ipi ve kapının iki yanındaki ayak izleri |
+| [Kum Saati Bahçesi](https://questatlas.pages.dev/tr/stories/hourglass-garden/) | Sulama suyu ile kuyudaki tuzlu suyun farklı işlevleri |
+| [Apollo 13](https://questatlas.pages.dev/tr/stories/apollo-13/) | NASA kayıtlarına göre oksijen kaybı, seyir kontrolü, filtre ve modüllerin ayrılma sırası |
 
 ### Editoryal kaynaklar
 
@@ -91,7 +105,7 @@ Gizlilik ve çerez sayfaları geliştirme aşamasındaki uygulamayı açıklar. 
 - [NASA görev kaydı](https://www.nasa.gov/mission/apollo-13/) ve [görev ayrıntıları](https://www.nasa.gov/missions/apollo/apollo-13-mission-details/) Apollo 13 anlatısının tarihleri ve filtre uyarlaması için kullanıldı.
 - Bilim kurgu için [The Time Machine](https://www.gutenberg.org/ebooks/35) içindeki küçük fiziksel belirtiler ve [Outer Wilds](https://www.mobiusdigitalgames.com/outer-wilds.html) tanıtımındaki zaman döngüsü incelendi. Yankı İstasyonu'nda saatin camına vurmak kimliğe dair bir ipucu verir.
 - Korku için [The Tell-Tale Heart](https://www.gutenberg.org/ebooks/2148) içindeki ses tekrarları ve [DREDGE](https://www.dredge.game/) tanıtımındaki denizcilik işleri incelendi. Sis Nöbeti’nde çay kaşığının sesi gerçeküstü bir konuşmayı başlatır.
-- Bulmaca için [The Secret Garden](https://www.gutenberg.org/ebooks/17396) içindeki gömülü anahtar ve [Monument Valley](https://www.monumentvalleygame.com/) tanıtımındaki değişen yollar incelendi. Kum Saati Bahçesi’nde bir gülün gölgesi yarım kalmış haritayı tamamlar.
+- Bulmaca için [The Secret Garden](https://www.gutenberg.org/ebooks/17396) içindeki gömülü anahtar ve [Monument Valley](https://www.monumentvalleygame.com/) tanıtımındaki değişen yollar incelendi. Kum Saati Bahçesi’nde bir gülün gölgesi tıkalı oluğu açmak için gereken kayışı buldurur.
 
 ## Hesaplar ve kullanıcı yönetimi
 
@@ -113,6 +127,6 @@ Hesaplar için aynı Pages projesine D1 ve GitHub OAuth bağlayın.
 
 `addedAt` ilk eklenme zamanıdır. Eski kayıtlarda Git geçmişi esas alınır. Yeni öyküyü aynı ISO 8601 zaman damgasıyla yedi kataloğa ekleyin. Birlikte yayımlananlar dosya sırasını korur. `year` anlatılan olayın yılıdır. Varsayılan görünüm eklenme zamanına göre azalan sırada 20 kayıt gösterir. İkinci katalog sayfası örneği `/tr/catalog/page/2/`. Arama, sıralama, süre ve türe göre daraltılan listelerde sorgu parametreleri kullanılır.
 
-`category` ana konuyu veya türü, `genres` diğer ilgili türleri taşır. Kategori sayıları kesişebilir. Tarihsel konularda en az on farklı kaynaklı olay, kurgu türlerinde en az on farklı öykü korunur. Rol yapma etiketinde oyuncu bir karakter adına seçim yapar. Gerçek olaylarda sonuç değişmez. `puzzles` kayıtlarında `puzzle.question`, sayısal `puzzle.answer` ve `puzzle.solution` bulunur. Yanıt tarayıcıda kontrol edilir. Bu bölümdeki soruları ve çözümleri Markdown ve JSON indirmelerinde de doğrulayın.
+`category` ana konuyu veya türü, `genres` diğer ilgili türleri taşır. Kategori sayıları yalnızca ana kategoriye göre hesaplanır. Tarihsel konularda en az on farklı kaynaklı olay, kurgu türlerinde en az on farklı öykü korunur. Rol yapma etiketinde oyuncu bir karakter adına seçim yapar. Gerçek olaylarda sonuç değişmez. `puzzles` kayıtlarında `puzzle.question`, sayısal `puzzle.answer` ve `puzzle.solution` bulunur. Yanıt tarayıcıda kontrol edilir. Bu bölümdeki soruları ve çözümleri Markdown ve JSON indirmelerinde de doğrulayın.
 
 Yeni dokuz kısa kurgunun Türkçe ve İngilizce metinleri, her öyküye özgü çizimleri ve mantık soruları bu proje için hazırlandı. Diğer beş dildeki öykü çevirilerinin ilk taslağında Google Translate kullanıldı. Dil editörü kontrolü bekleniyor.

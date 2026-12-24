@@ -8,9 +8,9 @@
     "cast": "Pilot Ada ve uçuş bilgisayarı NAR",
     "mechanic": "Üç kaydın her biri üç dakika sürüyor. Gölgeye kadar kalan on iki dakikanın son üçünü kapsülde kullan.",
     "tasks": [
-      "Babanın saatini kullanarak üç kaydı aynı saniyede başlat.",
+      "Babanın saatiyle üç kaydın başlangıçlarını eşleştir.",
       "Tıkırtıları, kayıtta adının duyulduğu andan başlayarak çöz.",
-      "Kapsüle neyi götüreceğine karar ver."
+      "Kapsüldeki yuvaya neyi takacağına karar ver."
     ],
     "dialogue": "Ada — Beni kaç kez kurtardın? NAR — Saymayı bıraktığın geceye kadar saydım.",
     "choices": [
@@ -19,22 +19,22 @@
         "ending": "İmdat cümlesini tamamlıyorsun. «Sakın kenetlenme.» Son hece daha ağzındayken dışarıda bir motor parlıyor. Dünkü Ada iki aracı yan yana getiriyor. Geçiş körüğünde sana elini uzatınca eldiveninde aynı sayıların yazılı olduğunu görüyorsun. Kutuyu almak için dönüyorsun. Kablo boşlukta sallanıyor. Öteki Ada’nın telsizinden NAR, tek yolcu için hazırladığı dönüş hesabını okuyor. İkinizin ağırlığını söylemen gerekiyor. Ağzını açınca öteki Ada senin yerine söylüyor."
       },
       {
-        "action": "Vericiyi sök",
+        "action": "NAR’ın belleğini tak",
         "ending": "Vericiyi koltuğa geri bırakıp NAR’ı yuvaya itiyorsun. Kapsül ayrıldığında üç kadrandan ikisi sönüyor. Kalanın saniye kolu ilk kez on ikiyi geçiyor. Arkanda istasyonun gölgesi Ay’a karışırken NAR rotayı okuyor. Sonra boş koltuğun kemerini bağlamanı istiyor. «Neden?» Bir süre yalnızca fanı duyuyorsun. «Hep orada biri oturuyordu.» Kemeri çekip tokayı takıyorsun. Dönüş boyunca ilk kez uyuyacak kadar vaktin var."
       }
     ],
     "scenes": [
       "İmdat çağrısının sana ait olduğunu ikinci nefeste anlıyorsun. İlkini burnundan almışsın. İkincisini, sol taraftaki kırık dişe soğuk hava değmesin diye dilini kıvırarak. Dün akşam yemekte bir zeytin çekirdeğine denk gelene kadar böyle bir huyun yoktu.",
-      "«Ada, sakın kenet…» Metal bir şey cama üç kez vuruyor. Sonra kendi sesinin bir daha başladığını duyuyorsun. Bu kez ağzının içinde zeytin çekirdeğini ararken iki araç birbirine kilitleniyor. Kemer göğsünü kesiyor. İstasyonun saatiyle cebindeki kurmalı saat aynı anda duruyor.",
+      "«Ada, sakın kenet…» Metal bir şey cama üç kez vuruyor. Sonra kendi sesinin bir daha başladığını duyuyorsun. Dilin kırık dişin keskin kenarını yoklarken iki araç birbirine kilitleniyor. Kemer göğsünü kesiyor. İstasyonun saatiyle cebindeki kurmalı saat aynı anda duruyor.",
       "NAR, ayrılma komutuna cevap vermeyen dört mandalı ön camda kırmızıyla gösteriyor. Bakım aracın istasyona çakılı kaldı. Arkadaki iki kişilik kurtarma kapsülü sağlam. Kapsülü uçuracak kadar eğitimin var. Ay’ın bu yüzünde, röle uydusu ufkun altına inmeden önce rotayı hesaplayacak kadar vaktin yok.",
       "«Gölgeye on iki dakika» diyor NAR. «Kayıtları açıyorum.»",
-      "Babanın saatini çıkarıyorsun. Çocukken durduğunda camına tırnağıyla üç kere vururdu. İlk iki vuruş sert, sonuncusu öyle hafif olurdu ki baban bazen kulağını bileğine dayayıp kendisi de dinlerdi. Sen de öyle yapıyorsun. Saniye kolu ilerliyor. Kulaklığındaki ses kesiliyor.",
+      "Babanın saatini çıkarıyorsun. Sen küçükken, saat her durduğunda baban tırnağıyla camına üç kere vururdu. İlk iki vuruş sert, sonuncusu öyle hafif olurdu ki baban bazen kulağını bileğine dayayıp kendisi de dinlerdi. Sen de öyle yapıyorsun. Saniye kolu ilerliyor. Kulaklığındaki ses kesiliyor.",
       "NAR saati saniyesine kadar okutuyor sana. Cama üç kadran yansıtıyor. Solda dünün tarihi var, istasyona yaklaşmak için dönüşe başladığın an. Ortada şimdi. Sağda yarın, imdat çağrısının gönderildiği dakika. Üçünde de saniye kolu aynı yerde takılıyor. Elini uzatıp kadranları üst üste getiriyorsun.",
       "İlk üç dakikayı yalnızca nefesini dinleyerek geçiriyorsun. Bir yerde yutkunuyorsun. Tam o sırada kayıtta da bir yutkunma var. Bir daha deniyorsun. Bu kez kayıttaki kadın senden önce yutkunuyor. «Sıradakini aç» diyorsun. NAR çoktan açmış.",
       "İkinci kanaldaki tıkırtının aralıklarını eldiveninin üstüne yazıyorsun. Uzun, kısa, kısa. Yıllarca arızalı araçların yerini bildiren darbeleri kulaktan çözdün. Sayıları üçüncü kanalda adının söylendiği yerden başlayarak okuyunca NAR haritada bir nokta yakıyor. Bir an istasyonun tamamını görüyorsun. Harita büyüyor. Bakım aracı. Kokpit. Oturduğun minder.",
       "Dokuz dakika dolmuş. Kemeri çözünce nokta seninle yükselip geri düşüyor. Tulumunun cebine uzanan bakır bir tel buluyorsun. Ucu koltuk astarına dikilmiş. İğneye ipliği hep iki kat geçirirsin. Son düğümü de annenin öğrettiği gibi başparmağında yuvarlarsın. Düğümü tırnağınla tanıyorsun.",
       "Astarı sökünce avucun kadar bir vericiyle katlanmış bir kâğıt çıkıyor. Kâğıdın ön yüzünde dünkü yemek listesi, arka yüzünde kendi yazın var. «Bu sefer onu da götür.» NAR’a kâğıdı gösteriyorsun. Yazıyı okumasını beklerken ilk kez onun da beklediğini fark ediyorsun.",
-      "Kapsüle geçiyorsun. Ana motorun kendi pili var. Koltuğun altındaki tek yuva ise ya vericiyi ya NAR’ın bellek kutusunu besleyebilir. Vericiyi takarsan çağrı dünkü sana ulaşacak. O, rotasını düzeltip sağlam bir araçla seni almaya gelebilir. NAR’ı takarsan dönüşü o hesaplayacak. Dün duyduğun çağrıyı bu kez kimse göndermeyecek.",
+      "Kapsüle geçiyorsun. Ana motorun kendi pili var. Koltuğun altındaki tek yuva ise ya vericiyi ya NAR’ın bellek kutusunu besleyebilir. Vericiyi takarsan çağrı dünkü sana ulaşacak. O, rotasını düzeltip sağlam bir araçla seni almaya gelebilir. NAR’ı takarsan dönüşü o hesaplayacak. Az önce duyduğun çağrıyı bu kez kimse göndermeyecek.",
       "Gölgenin ince ucu cama değiyor. NAR’ın kutusunu yerinden çekiyorsun. Kablo boyu, onu dizlerinde tutmana ancak yetiyor. Parmaklarının altında küçük bir parça kıpırdıyor. Bir, iki. Üçüncüyü duymak için kutuyu kulağına götürüyorsun."
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
@@ -175,29 +175,33 @@
     "minutes": 20,
     "summary": "Nisan 1970. Ay’a inişten vazgeçildi. Üç astronotu Dünya’ya döndürmek için iki kişilik bir araca ve kare bir filtreye ihtiyaç var.",
     "cast": "Jim Lovell, Jack Swigert, Fred Haise ve Houston ekibi",
-    "mechanic": "NASA kayıtlarından uyarlama. İki ekip aynı olayı farklı açılardan anlatır. Aşağıdaki soru oyun için yazıldı.",
+    "mechanic": "Bir ekip kapsüldeki üç kişinin, öteki Houston’ın kayıtlarını tutsun. Aynı olayı iki taraftan anlatın. NASA’nın görev kayıtlarını esas alın. Tartışma sorusu oyun için yazıldı.",
     "tasks": [
-      "İniş planını kaldır.",
-      "İki aracın filtrelerini karşılaştır.",
-      "Dönüş sırasını kur."
+      "İlk gürültüyle penceredeki görüntü arasına hangi bulgular girdiğini sıralayın.",
+      "Elinizdeki malzemeleri çizerek gösterin. Sonra çizimi saklayıp bağlantıyı öteki ekibe sözle tarif edin.",
+      "Dönüşte Odyssey’den önce hangi modülün, sonra hangisinin ayrıldığını gerekçeleriyle açıklayın."
     ],
-    "dialogue": "Tartışma sorusu — Hangi parçayı dönüşün son dakikalarına kadar saklardınız?",
+    "dialogue": "Tartışma sorusu — Hasarlı servis modülünü hemen ayırsaydınız hangi parçayı günlerce uzay soğuğuna açık bırakacaktınız?",
     "choices": [
       {
         "action": "Kapsülden bak",
-        "ending": "17 Nisan’da üç paraşüt açıldı. Odyssey Pasifik’e indi. Altı gün önce Ay’a doğru yola çıkan üç kişi de sağdı."
+        "ending": "Denize inişe dört saat kala servis modülü ayrıldı. Pencereden ilk kez hasarın boyutunu gördüler. Yan panellerden biri bütünüyle kopmuştu. Yaklaşık üç saat sonra Aquarius’u da bıraktılar. Odyssey atmosfere girip yavaşlarken tavandaki damlalar astronotların üstüne yağdı. 17 Nisan’da üç ana paraşüt açıldı. Altı gün önce yola çıkan üç kişi Samoa yakınlarında Pasifik’e indi."
       },
       {
         "action": "Houston’dan bak",
-        "ending": "Atmosfere girişte telsiz sustu. Bekleyişin ardından Odyssey yeniden ses verdi. 17 Nisan’da üç mürettebat üyesi de kurtarıldı. İniş haritası artık gereksizdi."
+        "ending": "Houston’da yazılan açılış sırası ilk kez uzayda uygulanırken beklenen kısa devre olmadı. Önce servis modülü, ardından Aquarius ayrıldı. Atmosfere girişte telsiz bağlantısı kesildi. Yeniden ses aldıklarında üç astronot da Odyssey’deydi. 17 Nisan’da Pasifik’ten gelen kurtarma haberiyle Houston’daki ekibin altı günlük nöbeti bitti."
       }
     ],
     "scenes": [
-      "11 Nisan’da Apollo 13, Ay’daki Fra Mauro bölgesine doğru havalandı. İki gün sonra bir oksijen tankı patladı. Komuta modülü Odyssey’nin elektriğini korumak için ekip sistemlerin çoğunu kapattı.",
-      "Oksijen kaybı iki kaynağı birden etkiledi. Yakıt hücreleri hidrojenle oksijeni birleştirirken elektrik ve içme suyu üretiyordu. Kararan kabinde artık her yudum su hesaba dahildi. Dünya’ya dönüş için ayrılan pillerin yükünü korumak gerekiyordu.",
-      "Ay modülü Aquarius iki kişiyi Ay yüzeyine götürecekti. Şimdi üç kişiyi hayatta tutuyordu. Karbondioksit birikiyordu. Odyssey’nin yedek filtre kutuları kareydi. Aquarius’un yuvaları yuvarlaktı.",
-      "Soluk verdikçe kabinde karbondioksit birikiyordu. Solunacak oksijen varken bile mürettebat tehlikedeydi. Yerde çalışan bir düzenek tasarlamak işin yarısıydı. Düzeneği hiç görmemiş üç kişi, telsizden dinledikleri tarife bakarak aynısını kurabilmeliydi.",
-      "Houston’daki ekip, araçta bulunan malzemelerle bir bağlantı parçası tasarladı. Astronotlar bant, karton ve plastikle filtreleri bağladı. Ay’ın çevresinden dolaşıp Dünya’ya yaklaşınca Odyssey’yi yeniden çalıştırdılar. Isı kalkanı yalnızca Odyssey’de vardı."
+      "Jack Swigert kapağı yerine oturtmaya çalıştı. Kilit tutmadı. Jim Lovell denedi. Kapak yine açıldı. Az önce televizyon izleyicilerine Ay modülünün içini göstermişlerdi. Şimdi ikisi de o araçla aralarına hava geçirmeyen bir kapı koymak için uğraşıyordu.",
+      "Apollo 13, 11 Nisan 1970’te Ay’ın Fra Mauro bölgesine gitmek üzere yola çıkmıştı. Kalkıştan 55 saat 46 dakika sonra Lovell yayını bitirdi. Dokuz dakika sonra servis modülündeki iki numaralı oksijen tankı patladı. Astronotlar o sırada yalnızca bir gürültü duymuş, ardından uyarı ışıklarını görmüştü.",
+      "Kabindeki hava basıncı sabitti. Kapağı söküp bir koltuğa bağladılar. Patlamadan on üç dakika sonra Lovell sol pencereden dışarı baktı. Geminin yanından uzaya doğru gaz püskürüyordu. Bir numaralı tankın basıncı da düşüyordu. Yerdeki ekibin ekranında gerileyen ibrenin karşılığı artık pencerenin önündeydi.",
+      "Odyssey’nin elektriğini sağlayan yakıt hücrelerinde oksijenle hidrojen birleşirken içme suyu da açığa çıkıyordu. Oksijen tükendiğinde iki kaynağı birden kaybedeceklerdi. Aküleri dönüşe saklamaları gerekiyordu. Az önce kapatmaya çalıştıkları geçitten bu kez üçü birden geçecekti.",
+      "Fred Haise’in Ay yüzeyinde Lovell’la iki gün kullanmayı beklediği Aquarius, artık üç kişiyi yaklaşık dört gün yaşatmak zorundaydı. Ekip komuta modülündeki sistemlerin çoğunu kapattı. Yörüngeyi düzeltmek için Ay modülünün motorunu kullanabilirlerdi. Önce aracın hangi yöne baktığını kesin olarak bilmeleri gerekiyordu.",
+      "Patlamada kopan parçalar güneş ışığında parlıyordu. Seyir teleskobundan bakınca gerçek yıldızları enkazdan ayırmak mümkün değildi. Houston bunun yerine Güneş’in nerede görünmesi gerektiğini hesapladı. Lovell aracı çevirdi. Ölçümle hesap arasındaki fark yarım dereceden azdı. Ay’ın arkasından dolandıktan sonra motoru birkaç dakika çalıştırarak yolculuğu kısalttılar.",
+      "Aquarius’a geçişin üzerinden bir buçuk gün geçtiğinde kabindeki karbondioksit tehlike sınırına ulaştı. Odyssey’de yeterince yedek kartuş vardı. Birini yerinden söküp öteki aracın filtresinin yanına getirince sorun anlaşılıyordu. Kartuşun tabanı kare, gireceği yuva yuvarlaktı.",
+      "Houston’da mühendisler araçtaki malzeme listesinden bir plastik torba, karton ve bant seçti. Kurdukları düzeneği telsizle tarif ettiler. Astronotlar hava hortumunu kare kartuşa bağladı. Şimdi her solukta kabine yayılan karbondioksit, kartuşun içinden geçen havadan ayrılıyordu.",
+      "Elektrik tüketimini kısmak kabini ısıtan cihazları da susturmuştu. Sıcaklık üç dereceye kadar indi. Houston’ın normalde üç ay sürecek bir iş için üç günü vardı. Komuta modülünü elde kalan enerjiyle yeniden açmanın sırasını yazmaları gerekiyordu. Swigert’ın döndüğü kabinde düğmelerin, kabloların ve tavanın üstü su damlalarıyla kaplıydı."
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "source": "https://www.nasa.gov/missions/apollo/apollo-13-mission-details/",
@@ -205,12 +209,12 @@
     "addedAt": "2026-12-23T23:56:57+03:00",
     "genres": [],
     "sideQuest": {
-      "goal": "Isı kalkanının izini sür",
-      "action": "İki aracın dönüşteki işlevlerini karşılaştır",
-      "discovery": "Aquarius mürettebatı yaşattı. Atmosfere giriş için gereken kalkan Odyssey’deydi.",
+      "goal": "Isı kalkanını hangi parça korudu?",
+      "action": "Servis modülünün, Odyssey’nin ve Aquarius’un birleştiği yerleri çizin. Atmosfere girecek yüzeyi işaretleyin.",
+      "discovery": "Odyssey’nin tabanındaki ısı kalkanının önünü servis modülü örtüyordu. Houston, kalkanın uzun süre soğukta kalmasından çekindiği için hasarlı bölümü yolun sonuna kadar tuttu.",
       "consequences": [
-        "Kapsülün elektriğini korumak dönüş seçeneğini açık tuttu.",
-        "Yerdeki plan filtrelerin yanı sıra Odyssey’nin yeniden çalıştırılmasını da kapsamalıydı."
+        "Çiziminizde şimdi yalnızca Odyssey’yi bırakın. Kalkanın iki yanında ne kaldığına bakın. Bir yanında üç koltuk, öbüründe artık boşluk var.",
+        "Yer ekibinin çizelgesine iki ayrı saat yazın. Servis modülü inişten dört saat önce ayrıldı. Mürettebatın Aquarius’a ihtiyacı üç saat daha sürdü."
       ]
     }
   },
@@ -6280,38 +6284,43 @@
     "genre": "Keşif",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Su üstünde sürüklenen bir elma ağacı, seni yıllar önce baraj altında kalan aile bahçesine götürüyor.",
-    "cast": "Kıyı haritacısı",
+    "summary": "Baraj gölünde sürüklenen bir elma ağacı seni otuz yıl önce sular altında kalan aile bahçesine götürüyor.",
+    "cast": "Köyün eski haritasını çizen haritacı ve vapur kaptanı",
     "scenes": [
-      "Vapur kaptanı akıntıya karşı giden bir ağaç gördüğünü telsizden bildirdi. Sandala atlayıp peşine düştün. Köklerin altındaki saz örgüsüne paslı bir bahçe kapısı takılmış. Menteşelerin arasından kekik fışkırıyor.",
-      "Adacık her yalpaladığında tahta sürgü kapıya çarpıyor. Üçüncü vuruşta suya olgun bir elma düşüyor. Kaptan kepçeyle eğilip elmayı çıkarıyor. Sapına ince köklerden bir yumak dolanmış.",
-      "Bir elmayı ikiye böldün. İçi pembe. Büyükannen baraj yapılmadan önce tam bu elmadan yetiştirirdi. Kapıdaki pirinç numarayı eski tapu krokisinde buldun. Parsel on iki metre suyun altında.",
-      "Eski planda kapıdan köy kuyusuna bir yol gidiyor. Sazların arasında aynı yönde bir şerit kekik ezilmiş. Uzak ucunda birinin tekneyi sudan çekerken açtığı iki derin iz var.",
-      "Akşama doğru ada dar bir koya yöneldi. Kıyıda bir sıra kütük, her birinde taze aşı izleri var. Birileri bu bahçeleri yıllardır suya bırakıyor."
+      "«Şamandırayı biraz sağa alsanız?» Kaptan telsizden bunu her sabah söylüyor. Bugün bir de ağaçtan söz ediyor. «Onu da mı siz diktiniz?» Ofisin penceresinden dürbünle bakıyorsun. Üç numaralı şamandıranın yanından bir elma ağacı geçiyor. Vapur geri yol veriyor.",
+      "Sabahki işin, yaz boyunca su çekildikçe açığa çıkan kayaları işaretlemek. Sandalın burnundaki sırığa dün akşam bir metre daha ekledin. Ağacın yanında sırığı suya daldırıyorsun. Dibi bulamıyorsun. Dalların altında ise sırık bir karışta takılıyor. Ucuna bir tutam saman rengi saz takılmış.",
+      "Vapurun dalgası sazları kaldırınca arada paslı bir bahçe kapısı görüyorsun. Tahta sürgü demire vuruyor. Üçüncü vuruşta bir elma suya düşüyor. Kaptan kepçeyle alıp sana atıyor. Elmayı ikiye böldüğünde bıçağın ucunda pembe bir üçgen kalıyor. Büyükannen bu cinsin kabuğunu uzun bir şerit soyar, şeridin iki ucunu birbirine düğümlerdi.",
+      "Kapının pirinç levhasında 26 yazıyor. Sandalın oturağının altında, eski köyün tapu krokisini saklıyorsun. O kroki ilk işindi. Sular yükselmeden önce kapıları tek tek numaralamıştın. Kendi evinizde büyükannen sayıyı beğenmemiş, altıyı çiviyle bir kere daha oymuştu. Parmağın ikinci oluğa takılıyor.",
+      "Krokideki kapının hizasına gelince iskandili bırakıyorsun. On iki metre. Eski eşiğin üstündesin. Rüzgâr sandalı kıyıya iterken ağaç ters yöne, gölün ortasına açılıyor. Akıntıyı ölçmek için suya attığın iki elma yarısı da sandalla birlikte kıyıya dönüyor.",
+      "Kapının üstüne bir tebeşir çizgisi çekip saatine bakıyorsun. Ağaç her doksan saniyede bir aynı yana yatıyor. Üçüncüde sırığı sazların altına yatay sürüyorsun. Gergin bir ip sırığın ucundan kayıp suya çarpıyor. Avucundaki titreşim dinmeden uzaktaki koydan bir sürü kuş havalanıyor.",
+      "İpin doğrultusunu krokiye işliyorsun. Eski kuyuya giden yolun üstünden geçiyor. Koyda eski bir çıkrığın kolu iki kazık arasında ağır ağır dönüyor. İp her sarılışta bahçeyi biraz daha yaklaştırıyor. Yan yana dizilmiş küçük iskelelerde birer kapı eşiği var. Hiçbirinin kapısı yok.",
+      "Kıyıdaki fidanların kabuklarında da elma ağacındaki gibi kalkan biçimli kesikler görüyorsun. Biri daha bugün bağlanmış. Koyun içlerinden budama makasının sesi geliyor. Arkanda, sazların altından bir konserve kutusu çıkıyor. İçinde katlanmış bir kâğıt var. «26’yı almaya geliyorum. Bu sefer beni bekle.»"
     ],
-    "mechanic": "Adanın izlediği yolu krokiye işle.",
+    "mechanic": "Akıntının yönünü adanın rotasıyla karşılaştır. Eski köyü bugünkü gölün üzerine çiz.",
     "tasks": [
-      "Ağaçla kütüklerin kabuklarını karşılaştır."
+      "Derinliği ölçerek eski kapının yerini doğrula.",
+      "Elma yarılarını ve ağacı izleyip haritaya iki ayrı ok çiz.",
+      "İpin vardığı kıyıda aşı izlerini ara."
     ],
-    "dialogue": "Bahçeye bakan kişiyi nasıl bulacaksın?",
+    "dialogue": "Makas sesini mi izleyeceksin, kapıyı almaya geleni mi bekleyeceksin?",
     "choices": [
       {
         "action": "Koyun içlerine ilerle",
-        "ending": "Koyun sonunda yaşlı bir bahçıvan, son dalları yüzen fidanlıklara aşılıyor. Birlikte saz yataklarını rüzgârdan korunaklı bir yere bağladınız. Ekimde vapur büfesinde otuz yıl sonra ilk kez pembe elmalı turta satıldı."
+        "ending": "Emekli bahçıvan dişleriyle aşı bandını koparıyor. «Geç kaldın» diyor. Kolunun altından bir kroki uzatıyor. Otuz yıl önce büyükannene verdiğin kopya. Her evin yanına o evden alınan aşı kalemlerinin sayısını yazmışlar. Yirmi altının yanında tek çizgi var. Akşam birlikte ağacı rüzgâr almayan bir iskeleye bağlıyor, üç yeni fidan aşılıyorsunuz. Ekimde vapur büfesindeki ilk turtayı kaptan kesiyor. En büyük dilim sana düşüyor."
       },
       {
         "action": "Kapının yanında bekle",
-        "ending": "Meyveleri toplamaya bir çocuk geldi. Seni her sınıfın bir yüzen bahçeye baktığı okuluna götürdü. Çizdiğin kroki, rüzgârla yer değiştiren bir köyün ilk haritası oldu."
+        "ending": "Bir çocuk kanosunu kapıya yanaştırıp kolunu sürgüden geçiriyor. «Geçen sene beni almadan çektiler» diyor. Kolu çeviren okul arkadaşlarına ıslıkla haber veriyor. Son metreleri birlikte gidiyorsunuz. Okulun duvarında her sınıfın baktığı ağaçların fotoğrafları var. Senin ilk krokinde evlerin olduğu yerlere çocuklar fotoğrafları raptiyeliyor. Rüzgâr değiştiğinde raptiyeleri söküp bahçeleri yeni yerlerine taşıyabilsinler diye haritayı onlara bırakıyorsun."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
       "goal": "Elmanın eski adını bul",
-      "action": "Kapı numarasının altındaki yosunu sıyır",
-      "discovery": "Pirinç levhaya bir bıçakla «Gül yanağı» kazınmış. Büyükannenin G harfini tanıyorsun.",
+      "action": "Çift çizgili altının altındaki yosunu sıyır",
+      "discovery": "Pirinç levhaya «Gül yanağı» kazınmış. Büyükannenin G harfini tanıyorsun. İçe kıvırdığı kuyruk, düğüm attığı elma kabuğuna benziyor.",
       "consequences": [
-        "Bahçıvan ilk fidanın etiketini sana yazdırdı. O kıvrımlı G için üç kez denedin.",
-        "Çocuk haritanda adı olan tek ağacı kırmızıyla işaretledi. Ertesi gün öteki ağaçların adlarını sormaya çıktınız."
+        "Bahçıvan ilk fidanın etiketini sana uzatıyor. G’nin kuyruğunu üçüncü denemede tutturuyorsun. Vapurun menüsüne de senin yazını geçiriyorlar.",
+        "Çocuk haritada adı olan tek ağacı kırmızıyla işaretliyor. Ertesi gün öbür ağaçların adlarını sormak için kapı kapı dolaşıyorsunuz."
       ]
     }
   },
@@ -6324,37 +6333,42 @@
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
     "summary": "Üç yüz ekmek, iki fırın, bir minibüs. Hamur kazanı bozulduğunda ilk otobüsün kalkmasına bir saat elli dakika kalıyor.",
-    "cast": "Fırıncı",
+    "cast": "Tepedeki fırıncı, eskiden fırında çalışan şoför ve okulun karşısındaki fırıncı",
     "scenes": [
-      "Saat altıyı on geçiyor. Okulun sipariş fişi tezgâhında. Üç yüz küçük ekmek, sabah sekizde teslim. Tepedeki fırının üç yüzünü birden alıyor ama okul buradan minibüsle elli dakika. Okulun karşısındaki küçük fırınsa yediye kadar boş. Sahibi dün gece arayıp «İhtiyacın olursa anahtar süt kutusunda» demişti.",
-      "Şoför boş ekmek kasalarını minibüse dizmiş bile. Her birine serdiği temiz bez ekmeklerin plastiğe sürtünmesini önlüyor. Soğuk sabahlarda aynı bezlerin altında hamur tepeden inene kadar sıcak kalıp kabarabiliyor.",
-      "Hamur kazanı bir kere silkelenip duruyor. Kayışı değiştirsen bile ilk ekmekler yedi buçukta çıkacak. Şoför kapıdan sesleniyor. «Pişmesini niye bekliyoruz? Hamuru şimdi götüreyim.» Küçük fırına telefon ediyorsun. Sekize kadar yüz elli ekmek çıkarabileceklerini söylüyorlar. Fazlasına yer yok.",
-      "Okul sekreteri sipariş formundaki isimlerin yarısının yanına küçük bir otobüs çizmiş. Hareket saatini yağ lekesi örtüyor. Arka kapısından okul zilini duyabilen fırıncı temiz bir kopyayla karşıya geçmeyi teklif ediyor.",
-      "Müdür aradığında arka planda çocukların sesini duyuyorsun. Yüz ellisi sekizde müzeye gidecek. Kalanlar dokuzda kahvaltı edebilir. Sözleşmeye göre yeni saatin altında iki imza gerek. Yoksa gecikme cezası bir haftalık yakıt paranı götürecek. Müdür kalemini almış. Şoförse yola çıkmak için elini kornaya koymuş."
+      "Saat 06.10. Kazan bir kez silkelenip duruyor. Kayışın bir parçası tezgâhtaki sipariş fişinin üstüne düşüyor. Yağ lekesinin iki yanında hâlâ okuyabildiğin iki sayı var. Üç yüz ekmek. Saat sekiz.",
+      "İlk hamurdan yüz elli bezeyi çoktan yuvarladın. Üzerlerine temiz bez serdin. Kazanda bir o kadar hamur var, daha suyu ununa karışmamış. Çırağın kasayı açıp tamircinin geçen sefer bıraktığı kayışı çıkarıyor. «Bunun kısa geldiğini söylemiştin.»",
+      "Minibüsün şoförü bir zamanlar seninle aynı teknede hamur yoğururdu. Ellerini yıkamak için musluğa uzanıyor, sonra kapının önündeki kasaları gösteriyor. «Beni burada tutarsan iki tekneyi birden yoğururuz. Gönderirsen ilk hamur yolda kabarır.»",
+      "Tepeden okula elli dakika. Dört lastiği de yeniyken minibüs bu yolu yine elli dakikada alırdı. Kasaları yüklemek beş, indirmek beş dakika. Şoför şimdi çıkarsa geri dönmeden önce onu başka hiçbir işte kullanamazsın.",
+      "Okulun karşısındaki fırıncı telefonu dirseğiyle açıyor. Bu sabah en büyük müşterisi siparişi iptal etmiş. Saat 07.10’dan 07.40’a kadar fırını boş. Tam yüz elli ekmek alıyor. «Kazancı yarı yarıya paylaşırız» diyor. «Okula kendim taşırım. Ama yarın bana yine sadece yetiştiremediğin işleri getireceksen hiç başlamayalım.»",
+      "Müdür fişin temiz kopyasını gönderiyor. Yüz elli ismin yanına birer otobüs çizilmiş. Müze gezisi saat sekizde başlıyor. Geride kalanlar dokuzda kahvaltı edebilir. Öğretmenlerden biri küçük harflerle bir not düşmüş. «İlk molamız öğlen. Çocukları aç yollamayın.»",
+      "Pencerenin önünden boş bir otobüs geçiyor. Her sabah garajdan çıkıp okula inen ilk araç. Şoför parmağıyla ikincisinin duracağı cebi gösteriyor. «Bizim gezi otobüsü yedide buradan geçecek. Ekmekleri almaya razılar.» Senin fırınında üç yüz ekmeğe yer var. Ama ilk yüz elli ekmeği 06.55’te çıkarabilmek için şoförün de burada kalıp çalışması gerek.",
+      "Yalnız çalışırsan ikinci parti 07.50’de hazır olur. İki kişi çalışırsanız ikinci partiyi 07.30’da çıkarırsınız. Müdür değişiklikleri ikinizin de imzalaması gerektiğini söylüyor. Yoksa ceza bir haftalık yakıt parası. Çırağın saatin yanına iki boş kâğıt asıyor. Birine «direksiyon», ötekine «tezgâh» yazıyor."
     ],
-    "mechanic": "Fırından çıkış saatine elli dakikalık yolu ekle. Gezi otobüsünün de tepeden geçtiğini unutma.",
+    "mechanic": "Saati 06.10’a kur. Her yolculuk için elli, yükleme ve boşaltma için ayrı ayrı beş dakika ayır. Şoför yoldayken fırında çalışamaz.",
     "tasks": [
-      "Geziye çıkan çocukları sekizde, kalanları dokuzda doyur. Yeni teslim planını müdüre onaylat."
+      "İlk hamuru aşağı gönderirsen minibüsün tepeye ne zaman döneceğini hesapla.",
+      "Şoför kalırsa gezi otobüsünün ekmekleri hangi saatte teslim alacağını işaretle.",
+      "İki planda da gezi grubuna sekizde, diğer çocuklara en geç dokuzda ekmek ulaştır. Yeni saatlere iki imza al."
     ],
-    "dialogue": "Müdüre hangi planı imzalatacaksın?",
+    "dialogue": "Kazancı paylaşmayı mı, otobüsü beş dakikada yüklemeyi mi göze alacaksın?",
     "choices": [
       {
         "action": "Siparişi ikiye böl",
-        "ending": "Müdür iki teslim saatinin yanına imza atıyor. Şoför hamurun yarısını aşağıya indiriyor. Gezi grubu sıcak ekmeklerini alırken minibüs ikinci parti için tepeye dönüyor. Dokuzda son sepet de okulda. İki fırın, o günün kazancını ve gelecek ayın siparişini paylaşıyor."
+        "ending": "Minibüs 06.15’te yola çıkıyor. Saat 07.10’da son kasa küçük fırının tezgâhında. Şoför doğruca geri dönüyor. Ekmekler pişerken okulun karşısındaki fırıncıya gelecek ayın siparişini de ikiye bölen bir sözleşme gönderiyorsun. Saat 07.40’ta ilk ekmekleri okula o götürüyor. Minibüs saat sekizde kapında. Beş dakika yükleme, elli dakika yol, beş dakika boşaltma. Müdür son kasayı tam dokuzda indiriyor. Bir lokma ekmek yerken fişin arkasına yazdığın dört tane beşin altını çiziyorsun. Birini bile hesaba katmasan kâğıt üzerinde beş dakika kazanacaktın."
       },
       {
-        "action": "Kahvaltıyı tepeye taşı",
-        "ending": "Müdür teslim adresini değiştiriyor. Gezi otobüsü fırının önüne yanaştığında çocuklar ilk tepsiyi alkışlarla karşılıyor. Minibüs ikinci partiyi okula yetiştiriyor. Öğleden sonra şoförün bir işi daha var. Otobüste kalan tepsileri almak için müzeye gidiyor."
+        "action": "Gezi otobüsünü fırında durdur",
+        "ending": "Şoför önlüğünü bağlayıp ilk tepsileri hazırlıyor. Sen de kazandaki hamuru yoğurmaya başlıyorsun. Saat 06.55’te fırının ağzından çıkan ekmekleri beş dakikada durağa diziyorsunuz. Beş dakikada yüklediğiniz otobüs saat 07.05’te yola çıkıyor. Saat 07.55’te okulda. Beş dakikada ekmekler çocukların elinde. İkinci partiyle minibüs 07.35’te çıkıyor. Saat 08.30’da okulun mutfağındasın. Yarım saat arttı. Öğretmenin önüne koyduğu teslim fişinde otobüse verdiğin altı tepsinin dönüş hanesi boş."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
       "goal": "Kayıp tepsilerin izini sür",
       "action": "Geçen haftanın teslim fişini çevir",
-      "discovery": "Arkasında müzenin damgası var. Bekçi her öğlen boş kasaları okula götürüyor.",
+      "discovery": "Arkasında müzenin damgası ve bir telefon numarası var. Bekçi öğlen okula evrak götürüyormuş. Tepsileri sayıp teslim almayı kabul ediyor.",
       "consequences": [
-        "Bekçi tepsileri dönüşte topluyor. İki fırın ilk ortak kazancıyla tepsilere numara vurduruyor.",
-        "Öğleden sonra şoför müzeye vardığında tepsiler çoktan yola çıkmış. İlk kez sergiyi gezmeye vakti kalıyor."
+        "Öğlen bekçi geçen haftanın tepsilerini getiriyor. İki fırının kazancından ayrılan ilk parayla üzerlerine sıra numarası vurduruyorsunuz.",
+        "Öğlen müzeden fotoğraf geliyor. Altı tepsi de bekçinin arabasında. Boşa çıkan zamanda çırağın tamirciye gidip kısa kayışı değiştiriyor. Yarın aynı hesabı yapmak zorunda kalmayacaksın."
       ]
     }
   },
@@ -6367,37 +6381,42 @@
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
     "summary": "Babanın diktiği okul ceketlerinin manşetlerinde öğrencilerin kimseye anlatmadığı anılar saklı.",
-    "cast": "Terzi",
+    "cast": "Terzinin kızı ve babasının eski müşterisi",
     "scenes": [
-      "Babandan kalan terzi dükkânını kapatacağın sabah, bir adam kolunun altında küçücük lacivert bir ceketle geldi. «Torunuma olacak da kolları kısa», dedi. Askıları kolilere yerleştirmiştin bile. Yine de söküğü açtın. Manşetin içinden babanın ince yazısıyla işlenmiş bir satır çıktı.",
-      "Mürekkep açık çay rengine dönmüş. Birkaç kelimede bir iki harfin arasından özenle atılmış bir dikiş geçiyor. Yaşlı adam gözlüğünü takıp kalın tırnağıyla dikişleri izliyor. Her satırın sonunda kolu çevirmeni bekliyor.",
-      "«İlk ceketinin parasını dükkânı süpürerek ödedi.» Adam yazıyı okumak için gözlüğünü taktı. Süpürgeyi hatırladı. Sonra birden kapının üstündeki zile baktı. Baban akşamları zili pamukla sararmış. Dışarıdan müşteri geldi sanıp okumayı bırakmasın diye. Adam her akşam gazetenin bir sütununu bitirene kadar o masada otururmuş.",
-      "Arka odadan sapı beline zor gelen bir süpürge getiriyor. Kılların hemen üstünde eğri büğrü kalem izleri duruyor. Küçükken her akşam süpürgeyi kaldırmadan önce sapına yeni öğrendiği bir kelimeyi yazarmış.",
-      "Akşama kadar altı manşet daha söktün. Birinde parasız dikilen bir cep, birinde yağmurda eve bırakılan bir çocuk. Dükkân sahibi camı tıklattı. Anahtarları almaya gelmişti. Sabah başka bir şehirde işe başlayacaksın. Masada bir makas, yedi şerit ve kolları hâlâ kısa bir ceket var."
+      "Dükkânın kapısına «Kapandı» yazıp yapıştırmışsın. Bir adam yazının altından eğilip seni görünce elindeki lacivert ceketi cama dayıyor. İç cepleri dışarı sarkıyor. Babana ne zaman paçası sökük bir pantolon getirseler, makineye bozuk para kaçmasın diye önce cepleri boşalttırırdı. Bu adam âdeti biliyor.",
+      "«Torunuma tam oldu da kolları kısa.» Askıları kolilere yerleştirdin, ütünün suyunu döktün. Yarın sabah başka şehirde bir atölyede işe başlayacaksın. Adamın başparmağı kol ağzındaki dikişi arıyor. Yanlış ipliği çekerse astarı boydan boya sökecek. Kapıyı açıyorsun.",
+      "Baban büyüme payını hep içe kıvırır, en alta bir şerit beyaz patiska koyardı. Kolu uzattığında eski kat izi görünmesin diye sanırdın. Makasın sivri ucuyla üç dikiş alıyorsun. Patiska avucuna doğru açılıyor. Üstünde açık çay renginde bir satır yazı var. Baban her dikişte iğneyi iki harfin arasından geçirmiş.",
+      "«İlk ceketinin parasını dükkânı süpürerek ödedi.» Adam gözlüğünü indiriyor. «Bunu yanlış yazmış.» Cüzdanından dört katlı bir makbuz çıkarıyor. Kumaş, düğme, işçilik. Altında babanın imzası, üstünde peşin ödendi damgası. «Parayı annem vermişti. Ben burada başka bir şeyin borcunu ödedim.»",
+      "Kapının üstündeki zili işaret ediyor. Baban akşamları tokmağına pamuk sararmış. Oğlan, müşteri geldi sanıp yerinden kalkmasın diye. Evde yüksek sesle okuduğunda küçük kardeşleri gülermiş. Burada gazetenin bir sütununu baştan sona okuyana kadar masadan kalkmaz, sonra yerleri süpürürmüş.",
+      "Arka odada, demir dolapla duvar arasında kısacık bir süpürge buluyorsunuz. Sapı adamın ancak beline geliyor. Her akşam süpürgeyi yerine kaldırmadan önce o gün öğrendiği bir kelimeyi sapa yazarmış. En altta «il», biraz yukarıda «istasyon». Bez sarılı tutamağın hemen altında «muvaffakiyet». Adam kelimeyi hiç takılmadan okuyor. Sen harfleri bir daha sayıyorsun.",
+      "Teyel ipini kesmek için kolu çevirince şeridin arkasındaki ikinci satır açılıyor. Başka bir el yazısı. «İtirazım var. Parasını annem verdi.» Adam gözlüğünü yeniden takıyor. «Bunu yazdığımı unutmuşum.»",
+      "Tezgâhın altındaki emanet torbasında altı okul ceketi daha var. İsimleri tek tek okuyorsun. Adam üçüncüde telefonu eline alıyor. Dördüncüde eli duruyor. «O gelmez. Kızını arasak?» Camı bu kez dükkân sahibi tıklatıyor. Anahtarları gece yarısına kadar karşıdaki eczaneye bırakabilirsin. Masada yedi ceket, bir makas ve son otobüs için aldığın bilet var."
     ],
-    "mechanic": "Ceketin içindeki yazıyla adamın hatırladıklarını karşılaştır.",
+    "mechanic": "Patiska şeridin iki yüzündeki yazıyı makbuzla karşılaştır. Hangi satırı kimin yazdığına karar ver.",
     "tasks": [
-      "Anahtarları teslim etmeden önce babanın manşetlere işlediği anıları sahiplerine ulaştır."
+      "Astarı kesmeden kol ağzındaki şeridi çıkar.",
+      "Makbuzdaki üç kalemin dışında kalan borcunu adama sor.",
+      "Son otobüse kadar hangi işi bitirebileceğini seç. Anahtarları eczaneye bırak."
     ],
-    "dialogue": "Dükkânın son akşamını nasıl geçireceksin?",
+    "dialogue": "Ceketi torununa mı yetiştireceksin, diğer altı ceketin sahiplerini mi bulacaksın?",
     "choices": [
       {
         "action": "Torunun ceketini bitir",
-        "ending": "Manşete boş bir pamuk şerit diktin. İlk satırı dedesi yazdı. Yıllar sonra yeni adresine bir paket geldi. İçinde tek bir ceket kolu vardı. Astarında üç kuşağın el yazısı birbirine karışmıştı."
+        "ending": "Kol boyunu uzatıp eski şeridi yerine dikiyorsun. Öteki kola boş bir patiska ekliyorsun. Dede ilk satıra «Bu ceketi torunuma ben verdim» yazıyor. Sen dükkânı kapatırken altı ismi cebine koyuyor. Yıllar sonra yeni adresine bir paket geliyor. İçinde tek bir ceket kolu. Dedenin satırının altına çocuk kendi itirazını eklemiş. «Verdin ama her bayram geri istedin.» En altta, üçüncü bir el yazısıyla iki kelime var. «Bana kaldı.»"
       },
       {
         "action": "Eski öğrencileri çağır",
-        "ending": "Kimi alışveriş poşetinde kimi bisküvi kutusunda, eski önlüklerini getirdiler. Gece yarısı dükkân hâlâ doluydu. Birbirlerine manşetlerini okuyorlardı. En son çıkan adam süpürgeyi alıp yerleri süpürdü."
+        "ending": "Biletini bozdurup sabaha karşı kalkan trene yer alıyorsun. Gelenler kendi kol dikişlerini kendileri söküyor. Dördüncü ceketin sahibinin kızı, şeridi okumadan önce telefonda annesini arıyor. «Sen anlat, sonra bakacağım.» Gece yarısına doğru bir tek o ceketin dikişleri hâlâ kapalı. İki kadın konuşmayı bitirememiş. Dede yerleri süpürüyor. Torununun kol ölçüsünü yeni adresine göndermek üzere mezurayla birlikte cebine koyuyor."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
       "goal": "Terzinin ilk öğrencisini bul",
       "action": "Süpürgenin sapındaki bezi çöz",
-      "discovery": "Sapta eğri büğrü harflerle müşterinin adı yazılı. Son harfi baban tamamlamış.",
+      "discovery": "Kumaşın altında müşterinin adı var. Eğri büğrü harflerin sonuncusunu baban tamamlamış. İkinci denemede çocuğun kendi çizgisi babanın çizgisinin üstünden geçiyor.",
       "consequences": [
-        "Dede bu kez adının son harfini torununa bıraktı.",
-        "Adam süpürgeyi eline alınca herkes sustu. İlk okuma dersini orada, ayakta verdi."
+        "Dede imzasının son harfini boş bırakmıştı. Paketten çıkan kolda o harfin üstünden üç ayrı renkte kalem geçmiş.",
+        "İçeridekiler süpürgenin sapını elden ele geçiriyor. Dede «muvaffakiyet» kelimesini hecelere bölüp sana okutuyor. Bu dükkânda verdiği ilk ders."
       ]
     }
   },

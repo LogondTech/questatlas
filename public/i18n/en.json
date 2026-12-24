@@ -10,7 +10,7 @@
     "tasks": [
       "Use your father’s watch to align the three tracks to the second.",
       "Decode the clicks starting at the sound of your name.",
-      "Decide what to take into the pod."
+      "Choose what to plug into the socket in the pod."
     ],
     "dialogue": "Ada — How many times have you saved me? NAR — I counted until the night you stopped counting.",
     "choices": [
@@ -19,13 +19,13 @@
         "ending": "You finish the sentence. “Don’t dock.” Before the word is out, an engine flares outside. Yesterday’s Ada draws alongside. When she reaches for you in the transfer tunnel, you see the same figures on her glove. You turn back for the box. A loose cable swings in the gap. Over the other Ada’s radio, NAR reads out a course calculated for one passenger. You need to give it your combined weight. As you open your mouth the other Ada says it for you."
       },
       {
-        "action": "Pull the transmitter",
+        "action": "Plug in NAR’s memory unit",
         "ending": "You leave the transmitter on the seat and push NAR into the socket. Two dials go dark as the pod breaks free. On the last, the second hand ticks past twelve for the first time. The station’s shadow merges with the Moon. NAR reads out the course, then asks you to buckle the harness on the empty seat. “Why?” For a while there’s only the fan. “There used to be someone there every time.” You pull the strap across and click it home. For once you can sleep on the way back."
       }
     ],
     "scenes": [
       "It takes two breaths to recognise your own distress call. The first comes through the nose. On the second you curl your tongue to keep cold air off the broken tooth on the left. You’ve only been doing that since the olive stone at supper last night.",
-      "“Ada, whatever you do, don’t d—” Something metal taps three times against glass. Your voice starts over. While your tongue is still hunting for the stone, the docking collars lock. The harness cuts into your chest. The station clock and the watch in your pocket stop together.",
+      "“Ada, whatever you do, don’t d—” Something metal taps three times against glass. Your voice starts over. As your tongue finds the sharp edge of the tooth, the docking collars lock. The harness cuts into your chest. The station clock and the watch in your pocket stop together.",
       "NAR paints four red catches across the windscreen. None responds to the release command. The maintenance craft is stuck fast to the station. The two-seat escape pod aft is intact. You know how to fly it. But here on the far side of the Moon you’ll never work out a course before the relay satellite slips below the horizon.",
       "“Twelve minutes to shadow,” says NAR. “Opening the recordings.”",
       "You fish out your father’s watch. When it stopped, he used to tap the crystal three times with a fingernail. Two hard knocks and a third so faint he sometimes laid his own ear against his wrist to catch it. You try it. The second hand moves. The voice in your headset cuts out.",
@@ -34,7 +34,7 @@
       "On the back of your glove you mark the gaps between the clicks on the second track. Long, short, short. For years you decoded the position signals of stranded craft by ear. Start counting where your name comes in on the third track and a dot lights up on NAR’s map. For an instant you see the whole station. Then the view closes in. Maintenance craft. Cockpit. The cushion underneath you.",
       "Nine minutes gone. You undo the harness. The dot rises with you, then falls back. A copper wire runs to the pocket of your flight suit. One end is sewn into the seat lining. You always double the thread and roll the last knot under your thumb the way your mother taught you. You know that knot by the feel of it under your nail.",
       "Inside the lining you find a transmitter the size of your palm and a folded slip of paper. Yesterday’s menu on the front. On the back, your handwriting. “Take NAR with you this time.” You hold it up to the camera. While you wait for NAR to read it out, it strikes you that NAR is waiting too.",
-      "You climb into the pod. The main engine has its own battery. The single socket under the seat will power either the transmitter or NAR’s memory unit. Plug in the transmitter and yesterday’s Ada will get the call. She can change course and pick you up in an undamaged craft. Plug in NAR and it can plot your way home. This time no one will send the call you heard yesterday.",
+      "You climb into the pod. The main engine has its own battery. The single socket under the seat will power either the transmitter or NAR’s memory unit. Plug in the transmitter and yesterday’s Ada will get the call. She can change course and pick you up in an undamaged craft. Plug in NAR and it can plot your way home. This time no one will send the call you just heard.",
       "A sliver of shadow touches the window. You ease NAR out of its rack. There’s just enough slack in the cable to rest the unit on your knees. Under your fingers something stirs. Once, twice. To hear the third you lift the box to your ear."
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
@@ -175,29 +175,33 @@
     "minutes": 20,
     "summary": "April 1970. The Moon landing is off. Getting three astronauts home will take a craft built for two and a square filter.",
     "cast": "Jim Lovell, Jack Swigert, Fred Haise and Mission Control",
-    "mechanic": "Based on NASA records. Two teams tell the same outcome from different perspectives. The discussion prompt was written for play.",
+    "mechanic": "Use the NASA account to keep two logs, one for the crew and one for Houston. Tell the same events from both sides. The discussion question was written for the game.",
     "tasks": [
-      "Set aside the landing plan.",
-      "Compare the two sets of filters.",
-      "Reconstruct the return sequence."
+      "List the clues in order from the first bang to the sighting at the window.",
+      "Sketch the materials available. Hide the sketch and talk the other team through the connection.",
+      "Explain which module separated from Odyssey first on the way home and why the other stayed on longer."
     ],
-    "dialogue": "Discussion prompt — Which part would you save for the final minutes of the journey?",
+    "dialogue": "Discussion — If you had jettisoned the damaged service module at once, what part would have been exposed to the cold of space for days?",
     "choices": [
       {
         "action": "From the capsule",
-        "ending": "On April 17, three parachutes opened. Odyssey splashed down in the Pacific. All three men who had set out for the Moon six days earlier were alive."
+        "ending": "Four hours before splashdown the service module fell away. Through the windows the crew got their first look at the extent of the damage. An entire side panel was gone. About three hours later they let Aquarius go too. As Odyssey slowed in the atmosphere, droplets rained down from the ceiling. On April 17 three main parachutes opened. The three men who had left Earth six days earlier splashed down in the Pacific near Samoa."
       },
       {
         "action": "From Houston",
-        "ending": "Radio contact broke off during reentry. After a long wait, Odyssey answered again. All three crew members were recovered on April 17. The landing map could stay folded."
+        "ending": "The power-up sequence written in Houston got its first trial in space. The feared short circuit never came. First the service module went, then Aquarius. On reentry the radio went silent. When contact resumed, all three men were aboard Odyssey. Word of their recovery in the Pacific on April 17 closed six days of watches in Houston."
       }
     ],
     "scenes": [
-      "On April 11, Apollo 13 lifted off for the Fra Mauro region of the Moon. Two days later an oxygen tank exploded. To conserve power in the command module Odyssey, the crew shut down most of its systems.",
-      "The loss of oxygen affected two supplies at once. The fuel cells combined oxygen and hydrogen to produce electricity and drinking water. In the darkening cabin even a sip of water now had to come out of a dwindling reserve. The batteries needed for the return had to be protected.",
-      "The lunar module Aquarius was meant to take two people to the surface. Now it was keeping three alive. Carbon dioxide was building up. Spare filter canisters on Odyssey were square. The sockets on Aquarius were round.",
-      "Each breath carried carbon dioxide into the cabin. The crew could have oxygen to breathe and still be in danger. On the ground, a working model had to pass a second test. Someone who could only hear the directions over a radio had to be able to build it.",
-      "Engineers in Houston designed an adapter using supplies available on board. With tape, cardboard and plastic, the crew fitted the filters. After looping round the Moon, they powered Odyssey back up for reentry. Only Odyssey had a heat shield."
+      "Jack Swigert tried to seat the hatch. The latch wouldn’t hold. Jim Lovell tried. The hatch came loose again. Only minutes earlier they had been showing television viewers around the lunar module. Now both men were trying to put an airtight door between themselves and that same craft.",
+      "Apollo 13 had left Earth on April 11, 1970, bound for the Fra Mauro region of the Moon. Fifty-five hours and forty-six minutes after liftoff, Lovell signed off the broadcast. Nine minutes later oxygen tank number two exploded in the service module. What the crew had to go on at first was a bang and a bank of warning lights.",
+      "Cabin pressure was holding. They strapped the hatch to a couch. Thirteen minutes after the explosion Lovell looked out of the left window. Gas was streaming past the spacecraft. Pressure in tank number one was falling too. Lovell could see with his own eyes what the figures coming down to Houston meant.",
+      "The fuel cells that supplied Odyssey with electricity made drinking water in the process, combining hydrogen with oxygen. When the oxygen ran out, both supplies would go with it. They needed the batteries for reentry. All three men would now have to go through the opening they had just tried to seal.",
+      "Fred Haise had expected to spend two days on the Moon with Lovell in Aquarius. The lander would have to sustain three men for roughly four days. They shut down most of the command module. They could use the lunar module’s engine to change course, provided they could tell exactly which way it was pointing.",
+      "Fragments from the explosion caught the sunlight. Through the navigation telescope it was impossible to tell debris from stars. Houston worked out where the Sun itself should appear instead. Lovell turned the spacecraft. The sighting was less than half a degree off. After rounding the Moon, they fired the engine for several minutes to shorten the trip home.",
+      "A day and a half into their stay in Aquarius, carbon dioxide reached a dangerous level. Odyssey had plenty of spare cartridges. The trouble was plain as soon as you held one next to the filter housing in the lander. The cartridge was square. The opening was round.",
+      "Working from the inventory on board, engineers in Houston picked out a plastic bag, cardboard and tape. The instructions went up by radio. The astronauts fitted an air hose to the square cartridge. The air passing through it now gave up the carbon dioxide that each breath put back into the cabin.",
+      "Powering down had also shut off equipment that kept the cabin warm. The temperature fell to 38°F, barely 3°C. Houston had three days for a job that usually took three months. They had to work out the order in which to bring Odyssey back to life on the power left. Swigert returned to a cabin with beads of water on the switches, wiring and ceiling."
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "source": "https://www.nasa.gov/missions/apollo/apollo-13-mission-details/",
@@ -205,12 +209,12 @@
     "addedAt": "2026-12-23T23:56:57+03:00",
     "genres": [],
     "sideQuest": {
-      "goal": "Locate the heat shield",
-      "action": "Compare the two modules on the return leg",
-      "discovery": "Aquarius sustained the crew. Odyssey had the shield needed for reentry.",
+      "goal": "What protected the heat shield?",
+      "action": "Sketch where the service module and Aquarius joined Odyssey. Mark the surface that would meet the atmosphere first.",
+      "discovery": "The service module covered the heat shield at the base of Odyssey. Houston kept the damaged section attached for most of the trip for fear of leaving the shield out in the cold too long.",
       "consequences": [
-        "Saving capsule power kept the route home open.",
-        "Houston needed a restart plan for Odyssey as well as a filter adapter."
+        "Erase everything but Odyssey from your sketch. Look at what was left on either side of the shield. Three couches on one side, open space on the other.",
+        "Enter two separate times in the ground log. The service module was gone four hours before splashdown. The crew still needed Aquarius for another three."
       ]
     }
   },
@@ -6274,44 +6278,49 @@
   },
   {
     "id": "orchard-sea",
-    "title": "Orchard at sea",
+    "title": "The Floating Orchard",
     "category": "exploration",
     "genres": [],
     "genre": "Exploration",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "An apple tree growing on a drifting island leads a surveyor back to a drowned orchard.",
-    "cast": "Coastal surveyor",
+    "summary": "An apple tree drifting across a reservoir leads you back to the family orchard that vanished under the water thirty years ago.",
+    "cast": "The surveyor who mapped the old village and the ferry captain",
     "scenes": [
-      "The ferry captain reports a tree moving against the tide. You follow it in a rowing boat. Beneath the roots a thick mat of reeds carries a rusted gate and a patch of flowering thyme.",
-      "A wooden latch knocks against the gate each time the little island rolls. On the third knock a ripe apple drops into the water. The captain leans over the side with a landing net and brings it up with a little nest of roots trailing from the stem.",
-      "The fruit has the pink flesh of a variety your grandmother grew before the reservoir filled. A brass number on the gate matches a plot on her old land survey. The plot lies twelve metres underwater.",
-      "The old survey shows a lane leading from the gate towards a public well. A strip of crushed thyme runs in the same direction across the reeds. At its far end a pair of deep grooves marks the spot where someone has hauled a boat out of the water.",
-      "At dusk the island turns towards a narrow inlet. On the bank you find fresh cuts on a row of stumps. Someone has been releasing these gardens for years."
+      "“Any chance of shifting that buoy a bit to the right?” The ferry captain asks you this over the radio every morning. Today he mentions a tree as well. “Did you put that there too?” Through the binoculars at the office window you see an apple tree sail past buoy three. The ferry goes astern.",
+      "Your job this morning is to mark rocks as the summer drawdown exposes them. Last night you added a metre to the sounding pole in the bow of your rowing boat. Alongside the tree you can’t touch bottom. Under the branches the pole catches a handspan down. A tuft of straw-coloured reeds comes up on the tip.",
+      "The ferry’s wake lifts the reeds to reveal a rusty garden gate. A wooden latch knocks against iron. On the third knock an apple drops into the water. The captain scoops it up in a landing net and tosses it to you. When you cut it in two, a pink triangle clings to the tip of the knife. Gran used to peel this variety in one long strip and tie the ends in a knot.",
+      "The brass plate on the gate reads 26. Under the thwart you keep an old survey of the village. Your first job. You numbered the gates one by one before the reservoir filled. At your own house Gran took exception to your figures and went over the six with a nail. Your finger catches in the second groove.",
+      "Over the spot marked on the survey, you drop a lead line. Twelve metres. You’re directly above the old threshold. The wind pushes you towards the bank while the tree heads out across the lake. You drop both halves of the apple to test the current. They drift inshore with the boat.",
+      "You chalk a line on the gate and check your watch. Every ninety seconds the tree lists to the same side. The third time it happens, you slide the pole sideways under the reeds. A taut rope slips off the tip and slaps the water. You can still feel it humming in your palm when a flock of birds rises from a distant inlet.",
+      "You draw the bearing of the rope on the survey. It runs along the old lane to the well. At the inlet a winch handle turns slowly between two posts. Each turn brings the orchard a little closer. A row of little jetties, each with a doorstep. Not a gate in sight.",
+      "The bark of the young trees on shore bears the same shield-shaped cuts as the floating tree. One graft was bound today. Somewhere inland a pair of secateurs snips shut. Behind you a tin bobs out from under the reeds. A folded note inside. “I’m coming for 26. Wait for me this time.”"
     ],
-    "mechanic": "Plot the island’s course on the old survey.",
+    "mechanic": "Compare the current with the course of the island. Trace the old village over the lake as it is today.",
     "tasks": [
-      "Compare the bark on the floating tree with the stumps."
+      "Check the position of the old gate with a sounding.",
+      "Follow the apple halves and the tree. Draw a separate arrow for each course.",
+      "Look for graft marks where the rope meets the shore."
     ],
-    "dialogue": "How will you trace the garden back to its keeper?",
+    "dialogue": "Will you follow the sound of the secateurs or wait for whoever is coming for the gate?",
     "choices": [
       {
-        "action": "Follow the inlet",
-        "ending": "A retired gardener is grafting the last surviving branches onto floating beds. You help her anchor them in a sheltered cove. In October the ferry serves pink apple pie for the first time in thirty years."
+        "action": "Go farther up the inlet",
+        "ending": "A retired gardener bites through a strip of grafting tape. “You’re late.” From under her arm she pulls the copy of the survey you gave Gran thirty years ago. Beside each house someone has recorded how many cuttings came from it. One stroke beside number 26. Together you tie the tree up at a sheltered jetty and graft three new saplings. In October the captain cuts the first pie at the ferry snack bar. You get the biggest slice."
       },
       {
         "action": "Wait by the gate",
-        "ending": "A boy arrives by canoe to collect ripe fruit. He brings you to his school, where every class tends a floating orchard. Your survey becomes the first map of a village that moves with the wind."
+        "ending": "A boy brings his canoe up to the gate and hooks an arm through the latch. “Last year they reeled it in without me.” He whistles to his classmates at the winch. You ride the last few metres together. On the school wall are photos of the trees each class tends. The children pin them over the houses on your first survey. You leave the map with them so they can pull the pins out and move the orchards when the wind changes."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Recover the apple’s old name",
-      "action": "Scrape the moss below the house number",
-      "discovery": "Someone carved “Rose Cheek” into the brass. You know Gran’s looping R.",
+      "goal": "Find the old name of the apple",
+      "action": "Scrape away the moss below the double stroke of the six",
+      "discovery": "“Rose Cheek” is scratched into the brass. You know Gran’s R. The tail curls back like a strip of peel tied in a knot.",
       "consequences": [
-        "The gardener handed you the first sapling’s label. It took three tries to get that R right.",
-        "The child marked the only named tree on your map in red. The next day you went looking for the other names."
+        "The gardener hands you the label for the first sapling. It takes three tries to get the curl of the R right. They copy your lettering onto the ferry menu too.",
+        "The boy marks the only tree with a name on your map in red. Next day you go from door to door asking about the others."
       ]
     }
   },
@@ -6324,37 +6333,42 @@
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
     "summary": "Three hundred rolls, two ovens, one van. The mixer gives out an hour and fifty minutes before the first bus leaves.",
-    "cast": "Baker",
+    "cast": "The baker on the hill, a driver who used to bake and the baker opposite the school",
     "scenes": [
-      "It’s ten past six. The school order is on your counter. Three hundred rolls by eight. Your oven on the hill can take the lot, but the drive takes fifty minutes. The little bakery opposite the school has a free oven until seven. Last night the owner told you where she keeps the key. In the milk crate.",
-      "The driver has already lined the van with empty bread crates. A clean cloth tucked inside each one keeps the rolls from rubbing against the plastic. On cold mornings the same cloths keep a batch of dough warm enough to rise on the journey down the hill.",
-      "The mixer shudders to a stop. Even with a new belt the first batch won’t be ready until half past seven. The driver leans in. “Why wait? I can take the dough now.” You call the other baker. She can turn out a hundred and fifty rolls by eight. No more.",
-      "On the order form the school secretary has drawn a little bus beside half the names. A line of grease runs through the departure time. The other baker can hear the school bell from her back door and offers to walk across the road with a clean copy.",
-      "You hear children in the background when the head teacher calls. Half are leaving for the museum at eight. The rest can eat at nine. A change of schedule needs both signatures or the late fee will cost a week’s fuel. The head has a pen ready. The driver has a hand on the horn."
+      "At 6:10 the mixer gives one kick and stops. A scrap of drive belt lands on the order slip. Two figures are still legible on either side of the grease stain. Three hundred rolls. Eight o’clock.",
+      "You’ve already shaped the first hundred and fifty and tucked them under clean cloths. Enough for as many again sits in the bowl, the water barely touching the flour. Your apprentice digs the spare belt out of the till. “Didn’t you say this one was too short?”",
+      "The van driver used to knead dough at the same trough as you. He reaches for the tap to wash his hands, then points to the crates by the door. “Keep me here and we can work two troughs at once. Send me down and the first batch can rise on the way.”",
+      "Fifty minutes from the hill to the school. It took fifty even when all four tyres were new. Five minutes to load, five to unload. Once the driver sets off, he’s no use to you in the bakery until he gets back.",
+      "The baker opposite the school picks up the phone with her elbow. Her biggest customer cancelled this morning. Her oven is free from 7:10 to 7:40. Exactly a hundred and fifty rolls. “Half your takings. I’ll walk them across myself. But if tomorrow I’m back to getting the orders you can’t fit in, let’s forget it.”",
+      "The head sends a clean copy of the order. A little bus beside a hundred and fifty names. The museum trip leaves at eight. The rest can eat at nine. One teacher has added a note in small print. “Our first stop is at noon. Please don’t send them off hungry.”",
+      "An empty bus goes past the window. The first one out of the depot every morning, heading down to school. The driver points to the lay-by where the next one will stop. “The museum coach passes here at seven. They’ll take the bread.” Your oven holds all three hundred. To get the first half out by 6:55, though, you’ll need the driver here with you.",
+      "Working alone, you’ll have the second batch ready at 7:50. Together you can finish it by 7:30. The head needs both signatures on any changes. Otherwise the penalty eats up a week’s fuel. Your apprentice pins two blank sheets beside the clock. On one he writes “Wheel”. On the other, “Bench”."
     ],
-    "mechanic": "Allow fifty minutes for delivery. The school bus also passes the hill bakery.",
+    "mechanic": "Set the clock to 6:10. Allow fifty minutes per journey, five to load and five to unload. The driver can’t work the dough while he’s on the road.",
     "tasks": [
-      "Feed the first group by eight and the rest by nine. Get the new schedule signed."
+      "If you send the first batch downhill, work out when the van gets back.",
+      "If the driver stays, mark the time the museum coach can collect the rolls.",
+      "In both plans get breakfast to the museum group by eight and to the rest by nine. Get both signatures."
     ],
-    "dialogue": "Which plan will you put in writing?",
+    "dialogue": "Would you rather share the proceeds or bank on loading a coach in five minutes?",
     "choices": [
       {
         "action": "Split the order",
-        "ending": "The head signs for two deliveries. Half the dough goes downhill. As the museum group gets its warm rolls the van heads back for the second batch. The last basket reaches school at nine. The bakers split the proceeds and next month’s order."
+        "ending": "The van leaves at 6:15. At 7:10 the last crate is on the other baker’s bench. The driver turns straight round. While the rolls bake, you send her a contract splitting next month’s order too. At 7:40 she takes the rolls across to school. At eight the van is back. Five minutes to load, fifty on the road, five to unload. The head lifts out the last crate at nine on the dot. Over a bite of bread you underline the four fives on the back of the slip. Miss any one and you’d have five minutes to spare on paper."
       },
       {
-        "action": "Serve breakfast on the hill",
-        "ending": "The head changes the delivery address. The bus pulls up just in time for the children to cheer the first tray out of the oven. The van reaches school on time. That afternoon the driver heads to the museum to collect the trays left on the bus."
+        "action": "Stop the coach at the bakery",
+        "ending": "The driver ties on an apron and gets the first trays ready. You tackle the dough in the bowl. At 6:55 the first rolls come out. Five minutes to line up the trays at the stop. By 7:05 the coach is loaded and away. It reaches school at 7:55. Five minutes later every child going to the museum has a roll. The van leaves with the second batch at 7:35. You’re in the school kitchen at 8:30, half an hour to spare. On the teacher’s delivery slip the return column is blank for all six trays you put on the coach."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
       "goal": "Trace the missing trays",
-      "action": "Turn over last week’s receipt",
-      "discovery": "There’s a museum stamp on the back. The caretaker takes empty crates to school at noon.",
+      "action": "Turn over last week’s delivery slip",
+      "discovery": "A museum stamp and a phone number. The caretaker takes paperwork to the school at noon. He agrees to count the trays and sign for them.",
       "consequences": [
-        "He picks up the trays on his way back. The bakers spend their first shared earnings on numbering the trays.",
-        "By the time the driver reaches the museum, the trays are on their way. For once there’s time to see the exhibition."
+        "At noon the caretaker brings back last week’s trays. The first thing you pay for out of the shared proceeds is a number stamped on each one.",
+        "A photo arrives from the museum at noon. All six trays in the caretaker’s car. With the time you’ve saved, your apprentice takes the short belt back and gets the right size. You won’t have to do these sums again tomorrow."
       ]
     }
   },
@@ -6366,38 +6380,43 @@
     "genre": "Fiction",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "A tailor has been leaving an extra inch of cloth in every school uniform for forty years.",
-    "cast": "Tailor’s daughter",
+    "summary": "Inside the cuffs of the school blazers your father made, you find a record of his pupils’ secrets. One boy has filed an objection.",
+    "cast": "The tailor’s daughter and one of her father’s old customers",
     "scenes": [
-      "On the morning you inherit the shop a man brings in a tiny navy jacket. He wants the sleeves lengthened for his grandson. Inside the cuff you find a line of writing in your father’s careful hand.",
-      "The ink has faded to the colour of weak tea. Every few words a stitch passes neatly between two letters. The old man puts on his reading glasses and follows the stitches with a thick fingernail, pausing at the end of each line for the sleeve to be turned.",
-      "The words describe a boy who paid for his first jacket by sweeping the floor. The man remembers the broom. He had forgotten how often your father let him stay after closing to practise reading.",
-      "From the back room he brings out a broom with a handle barely reaching his waist. Under the bristles there is still a row of uneven pencil marks. As a boy he copied one new word onto the handle every evening before putting the broom away.",
-      "By evening you have opened six more cuffs. Each contains a small account of a kindness. The landlord arrives to collect the keys. You have already accepted a job in another town."
+      "You’ve taped a CLOSED sign to the shop door. A man ducks to look under it, spots you and presses a small navy blazer against the glass. Both pockets hang inside out. When anyone brought your father a pair of trousers to mend, he made them empty the pockets first. Loose change could wreck the machine. This man knows the drill.",
+      "“Fits my grandson a treat. Except for the sleeves.” You’ve boxed up the hangers and drained the iron. Tomorrow morning you start work in another town. His thumb is hunting for the seam at the cuff. One pull on the wrong thread and he’ll take the lining out. You open the door.",
+      "Your father always turned the extra inch under, with a strip of white cotton tucked inside. You thought it was to hide the old crease when he let the sleeves down. With the point of the scissors you pick out three stitches. The cotton unrolls into your hand. A line of ink the colour of weak tea. Each stitch has found its way between two letters.",
+      "“He paid for his first blazer by sweeping the shop.” The man lowers his glasses. “He’s got that wrong.” Out of his wallet comes a receipt folded in quarters. Cloth, buttons, labour. Your father’s signature under a PAID IN FULL stamp. “Mum paid for it. I owed him for something else.”",
+      "He points to the bell above the door. Your father used to wrap the clapper in cotton wool in the evenings so the boy wouldn’t jump up for every customer. His little brothers laughed when he read aloud at home. Here he sat at the table till he’d read a whole column of the paper. Then he swept up.",
+      "In the back room, wedged between a steel cupboard and the wall, you find a broom that barely comes up to his waist. Each night before he put it away he wrote a new word on the handle. At the bottom, “in”. Farther up, “station”. Just below the cloth grip, “accomplishment”. He reads it without stumbling. You count the letters again.",
+      "You turn the sleeve to snip the basting thread and a second line unfolds on the back of the strip. A different hand. “I object. Mum paid for it.” The man puts his glasses back on. “I’d forgotten I wrote that.”",
+      "Six more school blazers wait in the bag of unclaimed work under the counter. You read out the names. At the third he reaches for his phone. At the fourth he stops. “She won’t come. Could we ring her daughter?” This time it’s the landlord tapping on the glass. You can leave the keys at the chemist’s opposite by midnight. On the table, seven blazers, a pair of scissors and your ticket for the last bus."
     ],
-    "mechanic": "Read one note aloud to its owner.",
+    "mechanic": "Compare the writing on both sides of the strip with the receipt. Work out who wrote each line.",
     "tasks": [
-      "Decide which memories belong to the shop and which belong to the children."
+      "Unpick the cuff without cutting the lining.",
+      "Ask the man about the debt missing from the three items on his receipt.",
+      "Decide what you can finish before the last bus. Leave the keys at the chemist’s."
     ],
-    "dialogue": "What will you do with the last inch of cloth?",
+    "dialogue": "Will you finish the grandson’s blazer or track down the owners of the other six?",
     "choices": [
       {
         "action": "Finish the grandson’s jacket",
-        "ending": "You sew a blank cotton strip inside the cuff. The grandfather writes the first line himself. Years later a parcel arrives at your new address containing a sleeve covered in three generations of handwriting."
+        "ending": "You let down the sleeves and sew the strip back in. Inside the other cuff you put a fresh strip of cotton. The grandfather writes, “I gave this blazer to my grandson.” As you lock up, he pockets the list of six names. Years later a parcel reaches your new address. Inside, a single sleeve. Under his grandfather’s line the boy has added an objection of his own. “You did, but you asked for it back every holiday.” At the bottom, in a third hand, two words. “Mine now.”"
       },
       {
         "action": "Invite the former pupils",
-        "ending": "They bring uniforms in shopping bags and biscuit tins. By midnight the empty shop is full of people reading to each other. The last person to leave takes the broom and sweeps the floor."
+        "ending": "You cash in your ticket and book a seat on the dawn train. The visitors unpick their own cuffs. The daughter of the fourth blazer’s owner rings her mother before reading the strip. “You tell me first. Then I’ll look.” At midnight hers is the only cuff still intact. The two women haven’t finished talking. The grandfather sweeps up. He pockets the tape measure and his grandson’s sleeve measurements to send to your new address."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
       "goal": "Find the tailor’s first pupil",
-      "action": "Unwrap the broom handle",
-      "discovery": "The customer’s name is scratched into the wood in shaky letters. Your father finished the last one.",
+      "action": "Unwind the cloth on the broom handle",
+      "discovery": "Underneath is the customer’s name in shaky letters. Your father finished the last one. On the second attempt the boy’s pencil runs right over your father’s line.",
       "consequences": [
-        "This time the grandfather left the last letter for his grandson.",
-        "When the man picked up the broom, the room fell silent. He taught his first reading lesson standing there."
+        "The grandfather had left the last letter of his signature unfinished. On the sleeve in the parcel, three different colours of ink trace that one letter.",
+        "The broom goes from hand to hand. The grandfather breaks “accomplishment” into syllables and has you read it to him. His first lesson on this side of the table."
       ]
     }
   },

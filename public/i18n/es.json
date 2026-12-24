@@ -10,7 +10,7 @@
     "tasks": [
       "Usa el reloj de tu padre para sincronizar las tres pistas al segundo.",
       "Descifra los chasquidos a partir del momento en que oyes tu nombre.",
-      "Decide qué llevarte en la cápsula."
+      "Decide qué vas a conectar a la toma de la cápsula."
     ],
     "dialogue": "Ada — ¿Cuántas veces me has salvado? NAR — Llevé la cuenta hasta la noche en que tú dejaste de hacerlo.",
     "choices": [
@@ -19,13 +19,13 @@
         "ending": "Terminas la frase. «Ni se te ocurra acoplarte». Antes de la última sílaba se enciende un motor ahí fuera. La Ada de ayer se sitúa a tu lado. Cuando te tiende la mano en el túnel de paso, ves las mismas cifras en su guante. Te vuelves a recoger la caja. Un cable suelto se balancea en el vacío. Por la radio de la otra Ada, NAR lee una trayectoria calculada para una sola pasajera. Tienes que decirle cuánto pesáis entre las dos. Abres la boca y la otra Ada contesta por ti."
       },
       {
-        "action": "Retirar el transmisor",
+        "action": "Conectar la memoria de NAR",
         "ending": "Dejas el transmisor en el asiento y conectas a NAR. Dos esferas se apagan al soltarse la cápsula. En la última, el segundero pasa del doce por primera vez. La sombra de la estación se confunde con la Luna. NAR lee el rumbo y te pide que abroches el cinturón del asiento vacío. «¿Por qué?» Durante un rato solo se oye el ventilador. «Ahí siempre iba alguien». Tiras de la correa hasta que encaja la hebilla. Por una vez tendrás tiempo de dormir a la vuelta."
       }
     ],
     "scenes": [
       "Al segundo aliento reconoces a la persona que pide auxilio. La primera vez tomas aire por la nariz. La segunda, doblas la lengua para que el frío no te dé en la muela rota del lado izquierdo. Solo llevas haciendo eso desde la cena de anoche, desde el hueso de aceituna.",
-      "«Ada, ni se te ocurra acopla…» Tres golpes de metal contra el cristal. Tu voz vuelve a empezar. Aún buscas el hueso con la lengua cuando encajan los anillos de acoplamiento. El arnés se te clava en el pecho. El reloj de la estación y el que llevas en el bolsillo se paran a la vez.",
+      "«Ada, ni se te ocurra acopla…» Tres golpes de metal contra el cristal. Tu voz vuelve a empezar. Rozas con la lengua el filo de la muela rota cuando encajan los anillos de acoplamiento. El arnés se te clava en el pecho. El reloj de la estación y el que llevas en el bolsillo se paran a la vez.",
       "NAR te señala en rojo sobre el parabrisas los cuatro cierres que no responden a la orden de soltarse. La nave de mantenimiento ha quedado enganchada a la estación. A popa sigue intacta la cápsula de rescate de dos plazas. Sabes pilotarla. Pero en esta cara de la Luna no te dará tiempo a calcular la trayectoria antes de que el satélite de comunicaciones se oculte bajo el horizonte.",
       "«Doce minutos para entrar en sombra», dice NAR. «Abriendo las grabaciones».",
       "Sacas el reloj de tu padre. Cuando se paraba, él daba tres golpecitos con la uña en el cristal. Dos secos y el último tan leve que a veces se acercaba la muñeca al oído para oírlo. Haces lo mismo. El segundero avanza. La voz de los auriculares se calla.",
@@ -34,7 +34,7 @@
       "En el dorso del guante anotas los intervalos entre los chasquidos de la segunda pista. Largo, corto, corto. Llevas años descifrando de oído las señales de posición de las naves averiadas. Empiezas a contar desde el momento en que suena tu nombre en la tercera pista. Se ilumina un punto en el mapa. Por un instante ves la estación entera. NAR amplía la imagen. La nave de mantenimiento. La cabina. El cojín donde estás sentada.",
       "Han pasado nueve minutos. Te desabrochas el arnés. El punto sube contigo y vuelve a caer. Un hilo de cobre llega hasta el bolsillo del mono de vuelo. El otro extremo va cosido al forro del asiento. Siempre coses con la hebra doble y enrollas el último nudo bajo el pulgar, como te enseñó tu madre. Reconoces el nudo al pasar la uña.",
       "Abres la costura y encuentras un transmisor del tamaño de la palma de tu mano y un papel doblado. Por un lado, el menú de ayer. Por el otro, una frase de tu puño y letra. «Esta vez llévate también a NAR». Acercas el papel a la cámara. Mientras esperas a que NAR lo lea en voz alta, te das cuenta de que NAR también está esperando.",
-      "Pasas a la cápsula. El motor principal tiene su propia batería. La única toma bajo el asiento puede alimentar el transmisor o la memoria de NAR. Si conectas el transmisor, la Ada de ayer recibirá la llamada. Podrá cambiar de rumbo y venir a buscarte con la nave intacta. Si conectas a NAR, calculará el camino de vuelta. Esta vez nadie enviará la llamada que oíste ayer.",
+      "Pasas a la cápsula. El motor principal tiene su propia batería. La única toma bajo el asiento puede alimentar el transmisor o la memoria de NAR. Si conectas el transmisor, la Ada de ayer recibirá la llamada. Podrá cambiar de rumbo y venir a buscarte con la nave intacta. Si conectas a NAR, calculará el camino de vuelta. Esta vez nadie enviará la llamada que acabas de oír.",
       "Un hilo de sombra roza la ventanilla. Sacas a NAR de su soporte. El cable apenas te permite apoyar la caja en las rodillas. Bajo los dedos se mueve una pieza. Una vez, dos veces. Para oír el tercer golpe, te acercas la caja al oído."
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
@@ -175,29 +175,33 @@
     "minutes": 20,
     "summary": "Abril de 1970. Se cancela el alunizaje. Para traer de vuelta a tres astronautas harán falta una nave para dos y un filtro cuadrado.",
     "cast": "Jim Lovell, Jack Swigert, Fred Haise y el equipo de Houston",
-    "mechanic": "Basado en archivos de la NASA. Dos equipos cuentan el mismo desenlace desde perspectivas distintas. La pregunta se escribió para el juego.",
+    "mechanic": "Con el relato de la NASA, llevad dos diarios de misión, uno de la tripulación y otro de Houston. Narrad los mismos hechos desde ambos puntos de vista. La pregunta de debate se escribió para el juego.",
     "tasks": [
-      "Apartad el plan de alunizaje.",
-      "Comparad los filtros de ambos módulos.",
-      "Reconstruid la secuencia de regreso."
+      "Ordenad las pistas desde el primer golpe hasta lo que vio Lovell por la ventanilla.",
+      "Dibujad el material disponible. Ocultad el dibujo y explicad al otro equipo de palabra cómo hacer la conexión.",
+      "Indicad qué módulo se separó primero de Odyssey y por qué el otro siguió acoplado."
     ],
-    "dialogue": "Para debatir — ¿Qué pieza guardaríais para los últimos minutos de vuelo?",
+    "dialogue": "Para debatir — Si os hubierais desprendido de inmediato del módulo de servicio averiado, ¿qué pieza habría quedado expuesta durante días al frío del espacio?",
     "choices": [
       {
         "action": "Desde la cápsula",
-        "ending": "El 17 de abril se abrieron tres paracaídas. Odyssey amerizó en el Pacífico. Los tres hombres que habían partido hacia la Luna seis días antes estaban vivos."
+        "ending": "A cuatro horas del amerizaje se separó el módulo de servicio. Por las ventanillas los astronautas vieron por primera vez el alcance de los daños. Faltaba un panel lateral entero. Unas tres horas después se despidieron también de Aquarius. Cuando la atmósfera frenó el descenso de Odyssey, las gotas del techo les cayeron encima como lluvia. El 17 de abril se abrieron los tres paracaídas principales. Los tres hombres que habían partido seis días antes amerizaron en el Pacífico, cerca de Samoa."
       },
       {
         "action": "Desde Houston",
-        "ending": "Al entrar en la atmósfera se cortó la comunicación por radio. Tras una larga espera, Odyssey respondió. El 17 de abril rescataron a los tres tripulantes. El mapa del alunizaje podía seguir doblado."
+        "ending": "La secuencia de encendido redactada en Houston se puso a prueba por primera vez en el espacio. El temido cortocircuito no llegó a producirse. Se separó el módulo de servicio y después Aquarius. Durante la reentrada se interrumpió el contacto por radio. Cuando se recuperó la señal, los tres hombres estaban a bordo de Odyssey. El aviso de su rescate en el Pacífico puso fin el 17 de abril a seis días de guardias en Houston."
       }
     ],
     "scenes": [
-      "El 11 de abril el Apolo 13 despegó rumbo a la región lunar de Fra Mauro. Dos días después explotó un tanque de oxígeno. Para ahorrar energía, la tripulación apagó casi todos los sistemas del módulo de mando Odyssey.",
-      "La pérdida de oxígeno afectó a dos suministros a la vez. Las pilas de combustible combinaban oxígeno e hidrógeno para producir electricidad y agua potable. En la cabina cada vez más oscura, incluso un sorbo de agua tenía que salir de una reserva cada vez menor. Había que proteger las pilas necesarias para el regreso.",
-      "El módulo lunar Aquarius debía llevar a dos personas a la superficie. Ahora mantenía a tres con vida. Se acumulaba dióxido de carbono. Los cartuchos de repuesto de Odyssey eran cuadrados y las aberturas de Aquarius, redondas.",
-      "Cada respiración transportaba dióxido de carbono a la cabina. La tripulación podría tener oxígeno para respirar y aún estar en peligro. En tierra, un modelo funcional tuvo que pasar una segunda prueba. Alguien que sólo pudiera escuchar las instrucciones por radio tenía que poder construirlo.",
-      "En Houston diseñaron un adaptador con materiales disponibles a bordo. La tripulación conectó los filtros con cinta adhesiva, cartón y plástico. Tras rodear la Luna, reactivaron Odyssey para el regreso. Solo ese módulo tenía escudo térmico."
+      "Jack Swigert intentó encajar la escotilla. El cierre no aguantó. Lo intentó Jim Lovell y la tapa volvió a soltarse. Hacía apenas unos minutos que habían enseñado a los telespectadores el interior del módulo lunar. Ahora los dos se empeñaban en interponer una puerta hermética entre aquel módulo y ellos.",
+      "El Apolo 13 había despegado el 11 de abril de 1970 rumbo a la región lunar de Fra Mauro. A las 55 horas y 46 minutos de vuelo, Lovell se despidió de los espectadores. Nueve minutos después explotó el tanque de oxígeno número dos del módulo de servicio. De momento, lo único que supo la tripulación fue que había sonado un golpe y se había encendido toda una fila de luces de alarma.",
+      "La presión de la cabina se mantenía estable. Sujetaron la tapa a un asiento con correas. Trece minutos después de la explosión, Lovell miró por la ventanilla izquierda. Un chorro de gas se perdía en el espacio. La presión del tanque número uno también bajaba. Lovell tenía ante los ojos lo que indicaban las cifras que recibían en Houston.",
+      "Las pilas de combustible de Odyssey combinaban oxígeno e hidrógeno para generar electricidad. En el proceso producían agua potable. Cuando se agotara el oxígeno perderían ambas fuentes de suministro. Necesitaban reservar las baterías para la reentrada. Los tres iban a tener que cruzar el paso que acababan de intentar cerrar.",
+      "Fred Haise contaba con pasar dos días en la Luna con Lovell a bordo de Aquarius. Ahora el módulo lunar tendría que mantener con vida a tres hombres durante unos cuatro días. Apagaron la mayoría de los sistemas del módulo de mando. Podían usar el motor de Aquarius para corregir la trayectoria, siempre que supieran con precisión hacia dónde apuntaba.",
+      "Los fragmentos desprendidos en la explosión reflejaban la luz del sol. Por el telescopio de navegación era imposible distinguirlos de las estrellas. Houston calculó dónde debía aparecer el propio Sol. Lovell hizo girar la nave. La diferencia entre el cálculo y la observación era inferior a medio grado. Tras rodear la Luna encendieron el motor durante unos minutos para acortar el regreso.",
+      "Llevaban día y medio en Aquarius cuando la concentración de dióxido de carbono alcanzó un nivel peligroso. En Odyssey sobraban cartuchos de repuesto. Bastaba acercar uno al alojamiento del filtro de Aquarius para entender el problema. El cartucho era de sección cuadrada y la abertura, redonda.",
+      "Del inventario de a bordo, los ingenieros de Houston escogieron una bolsa de plástico, cartón y cinta adhesiva. Explicaron el montaje por radio. Los astronautas acoplaron una manguera de aire al cartucho cuadrado. Al circular por él, el aire de la cabina se desprendía del dióxido de carbono que los tres expulsaban con cada respiración.",
+      "Al desconectar los equipos para ahorrar electricidad habían perdido también el calor que desprendían. La temperatura bajó a tres grados. Houston disponía de tres días para un trabajo que solía llevar tres meses. Había que decidir en qué orden encender los sistemas de Odyssey con la energía que quedaba. Cuando Swigert volvió a la cabina, los interruptores, los cables y el techo estaban cubiertos de gotas de agua."
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "source": "https://www.nasa.gov/missions/apollo/apollo-13-mission-details/",
@@ -205,12 +209,12 @@
     "addedAt": "2026-12-23T23:56:57+03:00",
     "genres": [],
     "sideQuest": {
-      "goal": "Localiza el escudo térmico",
-      "action": "Compara los módulos en el regreso",
-      "discovery": "Aquarius mantenía con vida a la tripulación. Odyssey llevaba el escudo de reentrada.",
+      "goal": "¿Qué protegía el escudo térmico?",
+      "action": "Dibujad los puntos de unión del módulo de servicio y de Aquarius con Odyssey. Marcad la superficie que entraría primero en la atmósfera.",
+      "discovery": "El módulo de servicio cubría el escudo térmico de la base de Odyssey. A pesar de los daños, Houston decidió mantenerlo unido a la cápsula casi hasta el final para no exponer el escudo al frío demasiado tiempo.",
       "consequences": [
-        "Ahorrar energía permitió usar la cápsula al volver.",
-        "Houston también debía planificar el reinicio de Odyssey."
+        "Borrad del dibujo todo salvo Odyssey. Fijaos en lo que quedaba a ambos lados del escudo. A un lado, tres asientos. Al otro, el vacío.",
+        "Anotad dos horas distintas en el diario de Houston. El módulo de servicio se separó cuatro horas antes del amerizaje. La tripulación necesitó Aquarius otras tres horas."
       ]
     }
   },
@@ -6274,44 +6278,49 @@
   },
   {
     "id": "orchard-sea",
-    "title": "Huerto en el mar",
+    "title": "El huerto flotante",
     "category": "exploration",
     "genres": [],
     "genre": "Exploración",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Un manzano que crece en una isla a la deriva lleva a un topógrafo de regreso a un huerto inundado.",
-    "cast": "topógrafo costero",
+    "summary": "Un manzano a la deriva en el embalse te lleva al huerto de tu familia, sumergido hace treinta años.",
+    "cast": "Tú trazaste el plano del antiguo pueblo. Te acompaña el capitán del transbordador.",
     "scenes": [
-      "El capitán del ferry informa que un árbol se mueve contra la corriente. Lo sigues en un bote de remos. Debajo de las raíces, una espesa estera de juncos lleva una puerta oxidada y un parche de tomillo en flor.",
-      "Un pestillo de madera golpea la puerta cada vez que la pequeña isla rueda. Al tercer golpe, una manzana madura cae al agua. El capitán se inclina por la borda con una red de desembarco y la levanta con un pequeño nido de raíces que salen del tallo.",
-      "La fruta tiene la pulpa rosada de una variedad que tu abuela cultivaba antes de que se llenara el depósito. Un número de latón en la puerta coincide con un diagrama de su antiguo estudio topográfico. La trama se encuentra a doce metros bajo el agua.",
-      "El antiguo estudio muestra un camino que va desde la puerta hacia un pozo público. Una franja de tomillo triturado corre en la misma dirección a través de los juncos. En el otro extremo, un par de surcos profundos marcan el lugar donde alguien ha sacado un barco del agua.",
-      "Al anochecer, la isla gira hacia una estrecha ensenada. En la orilla se encuentran cortes recientes en una hilera de tocones. Alguien lleva años liberando estos jardines."
+      "«¿Podríais mover la boya un poco a la derecha?». El capitán del transbordador lo pide por radio todas las mañanas. Hoy menciona también un árbol. «¿Ese también lo habéis plantado vosotros?». Te asomas a la ventana de la oficina con los prismáticos. Un manzano pasa junto a la boya número tres. El transbordador da marcha atrás.",
+      "Esta mañana te toca señalizar las rocas que asoman a medida que baja el nivel del embalse en verano. Anoche le añadiste un metro a la pértiga que llevas en la proa del bote. Al lado del árbol no tocas fondo. Bajo las ramas la pértiga tropieza con algo a un palmo de profundidad. Sacas en la punta un manojo de juncos pajizos.",
+      "La estela del transbordador levanta los juncos y deja ver una verja oxidada. Un pestillo de madera golpea el hierro. Al tercer golpe cae al agua una manzana. El capitán la recoge con un salabre y te la lanza. La partes por la mitad. En la punta del cuchillo queda un triángulo de pulpa rosa. La abuela pelaba estas manzanas de una sola tira y anudaba los extremos.",
+      "En la placa de latón de la verja se lee el número 26. Bajo el banco del bote guardas el antiguo plano catastral del pueblo. Tu primer encargo. Antes de que llenaran el embalse numeraste las verjas una por una. En casa, a la abuela no le gustaron tus cifras y repasó el seis con un clavo. El dedo se te engancha en el segundo surco.",
+      "Al pasar por donde el plano sitúa la verja, echas la sonda. Doce metros. Estás justo encima del umbral. El viento te empuja hacia la orilla mientras el árbol se adentra en el embalse. Echas al agua las dos mitades de la manzana para comprobar la corriente. Van hacia la orilla con el bote.",
+      "Trazas una raya con tiza en la verja y miras el reloj. Cada noventa segundos el árbol se inclina hacia el mismo lado. A la tercera deslizas la pértiga en horizontal bajo los juncos. Una cuerda tensa resbala por la punta y azota el agua. Aún te vibra la palma de la mano cuando una bandada de pájaros levanta el vuelo en una ensenada a lo lejos.",
+      "Marcas en el plano la dirección de la cuerda. Sigue el antiguo camino del pozo. En la ensenada, entre dos postes, gira despacio la manivela de un torno. Cada vuelta acerca un poco más el huerto. En la orilla hay una hilera de embarcaderos pequeños. Un umbral en cada uno. Ni una sola verja.",
+      "En la corteza de los arbolitos de la orilla encuentras los mismos cortes en forma de escudo que en el manzano. Uno de los injertos lleva una atadura recién hecha. Tierra adentro oyes cerrarse unas tijeras de podar. A tu espalda asoma una lata entre los juncos. Dentro, una nota doblada. «Voy a por el 26. Espérame esta vez»."
     ],
-    "mechanic": "Traza el curso de la isla en el mapa anterior.",
+    "mechanic": "Compara la corriente con el rumbo de la isla. Superpón el pueblo de entonces al embalse de hoy.",
     "tasks": [
-      "Compara la corteza del árbol flotante con los tocones."
+      "Comprueba con la sonda la posición original de la verja.",
+      "Observa las mitades de la manzana y el árbol. Dibuja una flecha para cada rumbo.",
+      "Busca señales de injertos donde la cuerda llega a la orilla."
     ],
-    "dialogue": "¿Cómo rastrearás el jardín hasta su guardián?",
+    "dialogue": "¿Sigues el sonido de las tijeras o esperas a quien viene a por la verja?",
     "choices": [
       {
-        "action": "Sigue la entrada",
-        "ending": "Un jardinero jubilado está injertando las últimas ramas supervivientes en parterres flotantes. La ayudas a anclarlos en una cala protegida. En octubre, por primera vez en treinta años, el ferry sirve tarta de manzana rosa."
+        "action": "Adentrarte en la ensenada",
+        "ending": "Una jardinera jubilada corta con los dientes la cinta de injertar. «Ya era hora». Saca de debajo del brazo la copia del plano que le diste a la abuela hace treinta años. Junto a cada casa figura el número de púas que se recogieron allí para los injertos. Una sola raya junto al 26. Amarráis el árbol en un embarcadero al abrigo del viento e injertáis tres arbolitos. En octubre el capitán corta la primera tarta en el bar del transbordador. Te toca el trozo más grande."
       },
       {
-        "action": "Espera en la puerta",
-        "ending": "Un niño llega en canoa para recoger fruta madura. Te lleva a su escuela, donde cada clase cuida un huerto flotante. Tu encuesta se convierte en el primer mapa de un pueblo que se mueve con el viento."
+        "action": "Esperar junto a la verja",
+        "ending": "Un niño acerca su canoa a la verja y pasa el brazo por debajo del pestillo. «El año pasado tiraron sin esperarme». Avisa con un silbido a sus compañeros de clase, que están en el torno. Hacéis juntos los últimos metros. En la pared de la escuela hay fotos de los árboles que cuida cada clase. Los niños las sujetan con chinchetas sobre las casas de tu primer plano. Se lo dejas para que puedan cambiar de sitio los huertos cuando cambie el viento."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Recupera el nombre de la manzana",
-      "action": "Raspa el musgo bajo el número",
-      "discovery": "En el latón se lee «Mejilla de rosa». Reconoces la M de tu abuela.",
+      "goal": "Recupera el antiguo nombre de la manzana",
+      "action": "Raspa el musgo bajo el doble trazo del seis",
+      "discovery": "En el latón se lee «Mejilla de rosa». Reconoces la M de la abuela. El último trazo se curva como una tira de piel anudada.",
       "consequences": [
-        "El jardinero te deja escribir la primera etiqueta. Necesitas tres intentos para imitar esa M.",
-        "El niño marca en rojo el único árbol con nombre en tu mapa. Al día siguiente salís a preguntar por los demás."
+        "La jardinera te tiende la etiqueta del primer árbol. Al tercer intento te sale la curva de la M. En la carta del transbordador reproducen tu letra.",
+        "El niño marca en rojo el único árbol con nombre del plano. Al día siguiente vais de puerta en puerta a preguntar por los demás."
       ]
     }
   },
@@ -6324,37 +6333,42 @@
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
     "summary": "Trescientos panecillos, dos hornos y una furgoneta. La amasadora se avería una hora y cincuenta minutos antes de que salga el autobús.",
-    "cast": "Panadero",
+    "cast": "Llevas la panadería de lo alto de la cuesta. Tu conductor fue panadero. Frente a la escuela trabaja una compañera de oficio.",
     "scenes": [
-      "Son las seis y diez. En el mostrador está el pedido de la escuela. Trescientos panecillos para las ocho. En tu horno de la colina caben todos, pero el viaje dura cincuenta minutos. El horno de enfrente de la escuela está libre hasta las siete. Anoche la panadera te dijo dónde guarda la llave. En la caja de la leche.",
-      "El conductor ya ha llenado la furgoneta con cajas de pan vacías. Un paño limpio dentro de cada uno evita que los rollos rocen el plástico. En las mañanas frías, los mismos paños mantienen una masa de masa lo suficientemente caliente como para que crezca durante el viaje colina abajo.",
-      "La amasadora da una sacudida y se para. Aunque cambies la correa, la primera hornada no saldrá hasta las siete y media. El conductor se asoma. «¿Para qué esperar? Puedo bajar la masa ahora». Llamas a la panadera. Puede hacer ciento cincuenta panecillos para las ocho. Ni uno más.",
-      "En la hoja de pedido, la secretaria de la escuela ha dibujado un pequeño autobús junto a la mitad de los nombres. Una línea de grasa recorre la hora de salida. El otro panadero puede oír el timbre de la escuela desde la puerta trasera y se ofrece a cruzar la calle con una copia limpia.",
-      "Cuando llama el director oyes a los niños de fondo. La mitad sale para el museo a las ocho. Los demás pueden desayunar a las nueve. Sin las dos firmas en el nuevo horario, la penalización te costará una semana de combustible. El director tiene el bolígrafo en la mano. El conductor tiene la mano en el claxon."
+      "A las 6:10 la amasadora da una sacudida y se para. Un trozo de correa cae sobre la hoja del pedido. A ambos lados de la mancha de grasa aún se leen dos números. Trescientos panecillos. A las ocho.",
+      "Ya has boleado las primeras ciento cincuenta porciones y las has tapado con paños limpios. En la cuba hay para otras tantas, pero el agua apenas se ha mezclado con la harina. Tu aprendiz saca del cajón de la caja la correa de repuesto. «¿No decías que esta era demasiado corta?».",
+      "El conductor de la furgoneta trabajó contigo en la misma artesa. Alarga el brazo para abrir el grifo y lavarse las manos. Luego señala las cajas junto a la puerta. «Si me quedo, podemos trabajar en dos artesas a la vez. Si me mandas al pueblo, los primeros panecillos pueden fermentar por el camino».",
+      "Cincuenta minutos desde lo alto de la cuesta hasta la escuela. Ya eran cincuenta cuando las cuatro ruedas estaban nuevas. Cinco minutos para cargar y cinco para descargar. En cuanto arranque la furgoneta, te las tendrás que arreglar en el obrador sin él hasta que vuelva.",
+      "La panadera de enfrente de la escuela contesta al teléfono con el codo. Su mejor cliente ha cancelado el pedido esta mañana. Tiene el horno libre de 7:10 a 7:40. Caben ciento cincuenta panecillos justos. «Vamos a medias con la venta. Los llevo yo misma al otro lado de la calle. Pero si mañana vuelves a pasarme solo lo que te sobra, mejor lo dejamos».",
+      "El director envía una copia limpia del pedido. Junto a ciento cincuenta nombres hay dibujado un autobús. Salida al museo a las ocho. Los demás pueden desayunar a las nueve. Una maestra ha añadido una nota con letra diminuta. «La primera parada es a mediodía. Que no salgan en ayunas, por favor».",
+      "Por la ventana ves pasar un autobús vacío. El primero que baja de las cocheras a la escuela cada mañana. Tu conductor señala el apartadero donde parará el siguiente. «El del museo pasa por aquí a las siete. Nos llevan el pan». En tu horno caben los trescientos panecillos. Para sacar los primeros ciento cincuenta a las 6:55 necesitas que el conductor se quede a trabajar contigo.",
+      "Sin ayuda, la segunda hornada estará lista a las 7:50. Entre los dos podéis terminar a las 7:30. El director exige las dos firmas para cualquier cambio. De lo contrario, la penalización te costará lo que gastas en combustible en una semana. Tu aprendiz cuelga dos hojas en blanco junto al reloj. En una escribe «Volante». En la otra, «Obrador»."
     ],
-    "mechanic": "Cuenta con cincuenta minutos de viaje. El autobús pasa por tu panadería.",
+    "mechanic": "Pon el reloj a las 6:10. Cuenta cincuenta minutos por trayecto, cinco para cargar y cinco para descargar. Mientras conduce, el chófer no puede amasar.",
     "tasks": [
-      "Sirve al primer grupo a las ocho y al resto a las nueve. Consigue la firma del director."
+      "Si envías la primera masa al pueblo, calcula cuándo estará la furgoneta de vuelta.",
+      "Si el conductor se queda, marca la hora a la que el autobús puede recoger el pan.",
+      "En ambos planes, entrega el pan al grupo del museo a las ocho y al resto a las nueve como muy tarde. Consigue las dos firmas."
     ],
-    "dialogue": "¿Qué plan le propones al director?",
+    "dialogue": "¿Prefieres compartir la recaudación o apostar por cargar el autobús en cinco minutos?",
     "choices": [
       {
         "action": "Repartir el pedido",
-        "ending": "El director firma dos entregas. La mitad de la masa baja al pueblo. Mientras el primer grupo recibe el pan caliente, la furgoneta sube a por la segunda hornada. La última cesta llega a las nueve. Las dos panaderías se reparten la recaudación y el pedido del mes que viene."
+        "ending": "La furgoneta sale a las 6:15. A las 7:10 la última caja está en la mesa de la panadera. El conductor da media vuelta. Mientras se hornea el pan, le envías a tu compañera un contrato para repartir también el pedido del mes que viene. A las 7:40 ella cruza la calle con los panecillos. A las ocho vuelve la furgoneta. Cinco minutos de carga, cincuenta de camino y cinco de descarga. El director baja la última caja a las nueve en punto. Mientras comes un bocado, subrayas los cuatro cincos del dorso del pedido. Con olvidar uno solo te habrían sobrado cinco minutos sobre el papel."
       },
       {
-        "action": "Servir el desayuno en la colina",
-        "ending": "El director cambia la dirección de entrega. El autobús para en la panadería. Los niños aplauden al ver salir la primera bandeja. La furgoneta llega a tiempo a la escuela. Por la tarde el conductor va al museo a recoger las bandejas que quedaron en el autobús."
+        "action": "Pedir que el autobús pare en la panadería",
+        "ending": "El conductor se ata el delantal y prepara las primeras bandejas. Tú te ocupas de la masa de la cuba. A las 6:55 salen los panecillos del horno. Cinco minutos para disponer las bandejas en la parada. A las 7:05 el autobús arranca con la carga. Llega a la escuela a las 7:55. Cinco minutos después cada niño de la excursión tiene su panecillo. La furgoneta sale a las 7:35 con la segunda hornada. A las 8:30 estás en la cocina de la escuela. Te sobra media hora. En el albarán que te tiende la maestra nadie ha firmado la devolución de las seis bandejas que subieron al autobús."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Localiza las bandejas perdidas",
-      "action": "Dale la vuelta al albarán anterior",
-      "discovery": "Al dorso está el sello del museo. A mediodía el conserje lleva las cajas vacías a la escuela.",
+      "goal": "Localiza las bandejas que faltan",
+      "action": "Dale la vuelta al albarán de la semana pasada",
+      "discovery": "El sello del museo y un número de teléfono. El conserje lleva documentos a la escuela a mediodía. Se compromete a contar las bandejas y firmar el recibo.",
       "consequences": [
-        "A la vuelta recoge las bandejas. Los panaderos invierten sus primeras ganancias conjuntas en numerarlas.",
-        "Cuando el conductor llega al museo, las bandejas ya están de camino. Por una vez tiene tiempo de ver la exposición."
+        "A mediodía el conserje trae las bandejas de la semana pasada. Con los primeros ingresos en común encargáis que graben un número en cada una.",
+        "A mediodía llega una foto del museo. Las seis bandejas están en el coche del conserje. Tu aprendiz aprovecha el tiempo ganado para cambiar la correa corta por una de la medida correcta. Mañana te ahorrarás estas cuentas."
       ]
     }
   },
@@ -6366,38 +6380,43 @@
     "genre": "Ficción",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Un sastre lleva cuarenta años dejando un centímetro extra de tela en cada uniforme escolar.",
-    "cast": "hija del sastre",
+    "summary": "En los dobladillos de las chaquetas escolares tu padre dejó escritos los secretos de los alumnos. Uno de ellos quiso dejar constancia de su desacuerdo.",
+    "cast": "La hija del sastre y un antiguo cliente de su padre",
     "scenes": [
-      "La mañana que heredas la tienda, un hombre trae una diminuta chaqueta azul marino. Quiere que le alarguen las mangas a su nieto. Dentro del brazalete encuentras una línea escrita con la cuidadosa letra de tu padre.",
-      "La tinta se ha desvanecido hasta adquirir el color del té débil. Cada pocas palabras, un punto pasa limpiamente entre dos letras. El anciano se pone las gafas de leer y sigue los puntos con una uña gruesa, deteniéndose al final de cada línea para girar la manga.",
-      "Las palabras describen a un niño que pagó su primera chaqueta barriendo el suelo. El hombre recuerda la escoba. Había olvidado con qué frecuencia tu padre le dejaba quedarse después del cierre para practicar la lectura.",
-      "Del cuarto de atrás saca una escoba cuyo mango apenas le llega a la cintura. Debajo de las cerdas todavía hay una hilera de marcas de lápiz irregulares. Cuando era niño, todas las noches copiaba una palabra nueva en el mango antes de guardar la escoba.",
-      "Por la noche habrás abierto seis esposas más. Cada uno contiene una pequeña cuenta de una bondad. El propietario llega a recoger las llaves. Ya has aceptado un trabajo en otra ciudad."
+      "Has pegado en la puerta un cartel de «Cerrado». Un hombre se agacha para mirar por debajo, te ve y apoya en el cristal una chaqueta de uniforme escolar azul marino. Los bolsillos están vueltos del revés. A quien le traía un pantalón para remendar, tu padre le hacía vaciar antes los bolsillos. Una moneda suelta podía estropear la máquina. Este hombre conoce la costumbre.",
+      "«A mi nieto le queda como un guante. Salvo las mangas». Ya has guardado las perchas en cajas y vaciado el depósito de la plancha. Mañana empiezas a trabajar en un taller de otra ciudad. El hombre busca con el pulgar la costura del puño. Como tire del hilo equivocado va a descoser el forro entero. Abres la puerta.",
+      "Tu padre doblaba la tela sobrante hacia dentro y ponía debajo una tira de algodón blanco. Creías que era para disimular la marca del doblez al alargar la manga. Con la punta de las tijeras sueltas tres puntadas. La tira se despliega en tu mano. Una línea de tinta del color de un té muy claro. Cada puntada pasa justo entre dos letras.",
+      "«Pagó su primera chaqueta barriendo la sastrería». El hombre se baja las gafas. «En eso se equivocó». Saca de la cartera un recibo doblado en cuatro. Tela, botones, mano de obra. La firma de tu padre bajo el sello de «Pagado». «La chaqueta la pagó mi madre. Yo le debía otra cosa».",
+      "Señala la campanilla de la puerta. Por las tardes tu padre envolvía el badajo en algodón para que el chico no se levantara de un salto cada vez que entraba un cliente. En casa sus hermanos pequeños se reían cuando leía en voz alta. Aquí se quedaba a la mesa hasta leer una columna entera del periódico. Luego barría.",
+      "En la trastienda, entre el armario metálico y la pared, encontráis una escoba que apenas le llega a la cintura. Cada noche, antes de guardarla, escribía una palabra nueva en el palo. Abajo del todo, «en». Más arriba, «estación». Justo debajo de la empuñadura de tela, «perseverancia». La lee sin tropezar. Tú vuelves a contar las letras.",
+      "Giras la manga para cortar el hilván y aparece un segundo renglón al dorso de la tira. Otra letra. «Protesto. La pagó mi madre». El hombre se coloca bien las gafas. «Se me había olvidado que escribí eso».",
+      "Debajo del mostrador quedan otras seis chaquetas de uniforme en la bolsa de las prendas sin recoger. Lees los nombres en voz alta. Al tercero saca el teléfono. Al cuarto se detiene. «Ella no vendrá. ¿Llamamos a la hija?». Esta vez quien golpea el cristal es el dueño del local. Puedes dejar las llaves en la farmacia de enfrente hasta medianoche. En la mesa, siete chaquetas, unas tijeras y tu billete para el último autobús."
     ],
-    "mechanic": "Lea una nota en voz alta a su dueño.",
+    "mechanic": "Compara las dos caras de la tira con el recibo. Averigua quién escribió cada renglón.",
     "tasks": [
-      "Decide qué recuerdos pertenecen a la tienda y cuáles pertenecen a los niños."
+      "Deshaz el dobladillo de la manga sin cortar el forro.",
+      "Pregúntale al cliente por la deuda que no figura entre los tres conceptos del recibo.",
+      "Decide qué puedes terminar antes del último autobús. Deja las llaves en la farmacia."
     ],
-    "dialogue": "¿Qué harás con el último centímetro de tela?",
+    "dialogue": "¿Terminas la chaqueta del nieto o buscas a los dueños de las otras seis?",
     "choices": [
       {
-        "action": "Terminar la chaqueta del nieto.",
-        "ending": "Coses una tira de algodón en blanco dentro del puño. El abuelo escribe él mismo la primera línea. Años más tarde, llega a su nueva dirección un paquete que contiene una funda cubierta con tres generaciones de escritura a mano."
+        "action": "Terminar la chaqueta del nieto",
+        "ending": "Alargas las mangas y vuelves a coser la tira en su sitio. En la otra manga pones una nueva. El abuelo escribe el primer renglón. «Le regalé esta chaqueta a mi nieto». Mientras cierras, se guarda los seis nombres en el bolsillo. Años después llega un paquete a tu nueva dirección. Dentro, una sola manga. Bajo la frase del abuelo el chico ha añadido su propia protesta. «Sí, pero cada vez que había una fiesta me pedías que te la devolviera». Al pie, con una tercera letra, dos palabras. «Me toca»."
       },
       {
-        "action": "Invitar a los antiguos alumnos.",
-        "ending": "Traen uniformes en bolsas de la compra y latas de galletas. A medianoche, la tienda vacía se llena de gente leyendo entre ellos. El último en salir coge la escoba y barre el suelo."
+        "action": "Llamar a los antiguos alumnos",
+        "ending": "Devuelves el billete y reservas plaza en el tren del amanecer. Cada persona que llega descose su propia manga. La hija de la cuarta clienta llama a su madre antes de leer la tira. «Primero cuéntamelo tú. Luego miro». Cerca de medianoche esa es la única costura intacta. Las dos siguen hablando. El abuelo barre el suelo. Se guarda en el bolsillo, junto a la cinta métrica, las medidas de su nieto para enviártelas a tu nueva dirección."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Busca al primer alumno del sastre",
-      "action": "Quita la tela del palo de la escoba",
-      "discovery": "El nombre del cliente está grabado con pulso inseguro. Tu padre terminó la última letra.",
+      "goal": "Encuentra al primer alumno del sastre",
+      "action": "Desenrolla la tela del palo de la escoba",
+      "discovery": "Debajo está el nombre del cliente escrito con pulso inseguro. Tu padre terminó la última letra. En el segundo intento, el lápiz del chico sigue exactamente el trazo de tu padre.",
       "consequences": [
-        "Esta vez el abuelo le deja la última letra al nieto.",
-        "Cuando el hombre coge la escoba, se hace el silencio. Allí de pie da su primera clase de lectura."
+        "El abuelo había dejado a medias la última letra de su firma. En la manga que llegó por correo, esa letra está repasada con tres tintas de distinto color.",
+        "La escoba pasa de mano en mano. El abuelo separa «perseverancia» en sílabas y te pide que leas la palabra. Es la primera vez que da clase en la sastrería."
       ]
     }
   },

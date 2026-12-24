@@ -10,7 +10,7 @@
     "tasks": [
       "À l’aide de la montre de ton père, cale les trois pistes à la seconde près.",
       "Déchiffre les déclics à partir du moment où tu entends ton prénom.",
-      "Choisis ce que tu emporteras dans la capsule."
+      "Choisis ce que tu vas brancher sur la prise de la capsule."
     ],
     "dialogue": "Ada — Combien de fois m’as-tu sauvée ? NAR — J’ai compté jusqu’à la nuit où tu as cessé de le faire.",
     "choices": [
@@ -19,13 +19,13 @@
         "ending": "Tu achèves la phrase. « Surtout, ne t’amarre pas. » Avant la dernière syllabe, un moteur s’allume dehors. L’Ada d’hier vient se ranger à tes côtés. Quand elle te tend la main dans le sas, tu vois les mêmes chiffres sur son gant. Tu te retournes pour prendre le boîtier. Un câble se balance dans le vide. À la radio de l’autre Ada, NAR lit une trajectoire calculée pour une seule passagère. Il faut lui donner votre poids à toutes les deux. Tu ouvres la bouche. L’autre Ada répond à ta place."
       },
       {
-        "action": "Retirer l’émetteur",
+        "action": "Brancher la mémoire de NAR",
         "ending": "Tu laisses l’émetteur sur le siège et tu branches NAR. Deux cadrans s’éteignent quand la capsule se détache. Sur le dernier, la trotteuse franchit enfin le douze. L’ombre de la station se confond avec la Lune. NAR te lit la trajectoire, puis te demande de boucler la ceinture du siège vide. « Pourquoi ? » Pendant un moment, seul le ventilateur tourne. « D’habitude, il y avait toujours quelqu’un. » Tu tires la sangle jusqu’au déclic. Pour une fois tu auras le temps de dormir pendant le retour."
       }
     ],
     "scenes": [
       "Il te faut deux respirations pour reconnaître la personne qui appelle au secours. La première, tu la prends par le nez. À la seconde, tu replies la langue pour protéger de l’air froid ta dent cassée, à gauche. Tu n’as ce réflexe que depuis le dîner d’hier, depuis le noyau d’olive.",
-      "« Ada, surtout, ne t’amarre… » Trois petits chocs métalliques contre une vitre. Ta voix reprend depuis le début. Ta langue cherche encore le noyau quand les deux colliers d’amarrage se verrouillent. Le harnais te scie la poitrine. L’horloge de la station et la montre dans ta poche s’arrêtent ensemble.",
+      "« Ada, surtout, ne t’amarre… » Trois petits chocs métalliques contre une vitre. Ta voix reprend depuis le début. Ta langue effleure le bord coupant de ta dent quand les deux colliers d’amarrage se verrouillent. Le harnais te scie la poitrine. L’horloge de la station et la montre dans ta poche s’arrêtent ensemble.",
       "Sur le pare-brise, NAR fait apparaître en rouge les quatre verrous qui refusent de s’ouvrir. Le vaisseau de maintenance est coincé. À l’arrière, la capsule de secours à deux places est intacte. Tu sais la piloter. Mais sur cette face de la Lune, tu n’auras jamais fini de calculer ta trajectoire avant que le satellite relais passe sous l’horizon.",
       "« Passage dans l’ombre dans douze minutes, dit NAR. J’ouvre les enregistrements. »",
       "Tu sors la montre de ton père. Quand elle s’arrêtait, il donnait trois coups d’ongle sur le verre. Deux coups secs, puis un dernier si léger que parfois il collait lui-même l’oreille à son poignet pour l’entendre. Tu fais comme lui. La trotteuse repart. Dans ton casque, la voix se tait.",
@@ -34,7 +34,7 @@
       "Sur le dos de ton gant, tu notes les intervalles entre les déclics de la deuxième piste. Long, court, court. Pendant des années tu as déchiffré à l’oreille les signaux de position des appareils en panne. Tu prends pour point de départ ton prénom sur la troisième piste. Un point s’allume sur la carte. Un instant, la station apparaît tout entière. NAR agrandit l’image. Le vaisseau de maintenance. La cabine. Le coussin sur lequel tu es assise.",
       "Neuf minutes ont passé. Tu détaches le harnais. Le point se soulève avec toi et retombe. Un fil de cuivre court jusqu’à la poche de ta combinaison. L’autre bout est cousu dans la doublure du siège. Pour coudre, tu doubles toujours le fil et tu roules le dernier nœud sous le pouce, comme te l’a appris ta mère. Ce nœud, tu le reconnais au passage de l’ongle.",
       "Tu défais la couture. Un émetteur grand comme ta paume, un papier plié en deux. Au recto, le menu d’hier. Au verso, de ta main, « Cette fois, emmène NAR. » Tu tends le papier à la caméra. Tu attends que NAR lise le mot à haute voix et tout à coup tu comprends que NAR attend aussi.",
-      "Tu passes dans la capsule. Le moteur principal a sa propre batterie. L’unique prise sous le siège peut alimenter l’émetteur ou le boîtier mémoire de NAR. Avec l’émetteur, l’Ada d’hier recevra l’appel. Elle pourra dévier de sa route et venir te chercher à bord d’un vaisseau intact. Avec NAR, tu auras ta trajectoire de retour. Cette fois, personne ne lancera l’appel que tu as entendu hier.",
+      "Tu passes dans la capsule. Le moteur principal a sa propre batterie. L’unique prise sous le siège peut alimenter l’émetteur ou le boîtier mémoire de NAR. Avec l’émetteur, l’Ada d’hier recevra l’appel. Elle pourra dévier de sa route et venir te chercher à bord d’un vaisseau intact. Avec NAR, tu auras ta trajectoire de retour. Cette fois, personne ne lancera l’appel que tu viens d’entendre.",
       "Un filet d’ombre effleure le hublot. Tu dégages NAR de son support. Le câble est juste assez long pour que tu puisses poser le boîtier sur tes genoux. Sous tes doigts, une pièce bouge. Une fois, deux fois. Pour entendre le troisième coup, tu portes le boîtier à ton oreille."
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
@@ -175,29 +175,33 @@
     "minutes": 20,
     "summary": "Avril 1970. On renonce à se poser sur la Lune. Pour ramener trois astronautes, il faudra un engin prévu pour deux et un filtre carré.",
     "cast": "Jim Lovell, Jack Swigert, Fred Haise et le centre de Houston",
-    "mechanic": "D’après les archives de la NASA. Deux équipes racontent la même issue sous deux angles. La question a été conçue pour le jeu.",
+    "mechanic": "À partir du récit de la NASA, tenez deux journaux de bord, l’un pour l’équipage, l’autre pour Houston. Racontez les mêmes événements des deux points de vue. La question à débattre a été écrite pour le jeu.",
     "tasks": [
-      "Écartez le plan d’alunissage.",
-      "Comparez les filtres des deux modules.",
-      "Reconstituez les étapes du retour."
+      "Relevez dans l’ordre les indices recueillis entre la détonation et l’observation au hublot.",
+      "Dessinez le matériel disponible. Cachez le dessin, puis expliquez oralement le raccordement à l’autre équipe.",
+      "Indiquez quel module se détache d’Odyssey en premier et pourquoi l’autre reste plus longtemps."
     ],
-    "dialogue": "À débattre — Quelle pièce garderiez-vous pour les dernières minutes du vol ?",
+    "dialogue": "À débattre — Si vous aviez aussitôt largué le module de service endommagé, quelle pièce serait restée plusieurs jours exposée au froid de l’espace ?",
     "choices": [
       {
         "action": "Dans la capsule",
-        "ending": "Le 17 avril, trois parachutes se sont ouverts. Odyssey a amerri dans le Pacifique. Les trois hommes partis vers la Lune six jours plus tôt étaient en vie."
+        "ending": "Quatre heures avant l’amerrissage, le module de service se détache. Par les hublots, les hommes découvrent enfin l’étendue des dégâts. Il manque tout un panneau latéral. Environ trois heures plus tard, ils se séparent aussi d’Aquarius. Quand l’atmosphère freine Odyssey, les gouttes du plafond leur tombent dessus en pluie. Le 17 avril, trois parachutes principaux se déploient. Les trois hommes partis six jours plus tôt amerrissent dans le Pacifique, près des Samoa."
       },
       {
         "action": "À Houston",
-        "ending": "À la rentrée atmosphérique, silence radio. Après une longue attente, Odyssey a répondu. Les trois hommes ont été récupérés le 17 avril. La carte du site d’alunissage est restée pliée."
+        "ending": "La procédure de remise en route rédigée à Houston subit son premier essai dans l’espace. Le court-circuit tant redouté ne se produit pas. Le module de service se détache, puis Aquarius. À la rentrée, la radio se tait. Quand le contact reprend, les trois hommes sont à bord d’Odyssey. À Houston, six jours de veille prennent fin le 17 avril avec l’annonce de leur récupération dans le Pacifique."
       }
     ],
     "scenes": [
-      "Le 11 avril, Apollo 13 décolle pour la région lunaire de Fra Mauro. Deux jours plus tard, un réservoir d’oxygène explose. Pour économiser l’électricité, l’équipage coupe la plupart des systèmes du module de commande Odyssey.",
-      "La perte d’oxygène a affecté deux approvisionnements à la fois. Les piles à combustible combinaient l’oxygène et l’hydrogène pour produire de l’électricité et de l’eau potable. Dans la cabine sombre, même une gorgée d'eau devait désormais sortir d'une réserve en diminution. Les batteries nécessaires au retour devaient être protégées.",
-      "Le module lunaire Aquarius devait déposer deux hommes sur la Lune. Il en maintient trois en vie. Le taux de dioxyde de carbone monte. Les cartouches de rechange d’Odyssey sont carrées, les ouvertures d’Aquarius rondes.",
-      "Chaque respiration transportait du dioxyde de carbone dans la cabine. L’équipage pourrait avoir de l’oxygène pour respirer tout en étant toujours en danger. Sur le terrain, un modèle fonctionnel a dû passer un deuxième test. Quelqu'un qui ne pouvait entendre les instructions qu'à la radio devait être capable de le construire.",
-      "À Houston, on conçoit un adaptateur avec les moyens du bord. Les astronautes raccordent les filtres à l’aide de ruban adhésif, de carton et de plastique. Après avoir contourné la Lune, ils rallument Odyssey pour la rentrée. C’est le seul module doté d’un bouclier thermique."
+      "Jack Swigert essaie de caler le panneau de l’écoutille. Le verrou ne tient pas. Jim Lovell s’y met à son tour. Le panneau se dégage encore. Quelques minutes plus tôt, ils faisaient visiter le module lunaire aux téléspectateurs. Les voilà tous les deux occupés à dresser une cloison étanche entre eux et ce même module.",
+      "Apollo 13 a décollé le 11 avril 1970 pour la région de Fra Mauro, sur la Lune. Après 55 heures et 46 minutes de vol, Lovell prend congé des téléspectateurs. Neuf minutes plus tard, le réservoir d’oxygène numéro deux explose dans le module de service. À bord, on entend un grand bruit. Une rangée de voyants s’allume.",
+      "La pression dans la cabine reste stable. Les astronautes attachent le panneau à une couchette. Treize minutes après l’explosion, Lovell regarde par le hublot de gauche. Un jet de gaz s’échappe le long du vaisseau. La pression baisse aussi dans le réservoir numéro un. Lovell a sous les yeux ce que racontent les chiffres transmis à Houston.",
+      "En combinant hydrogène et oxygène, les piles à combustible d’Odyssey produisent à la fois de l’électricité et de l’eau potable. Quand l’oxygène viendra à manquer, les deux sources se tariront. Il faut réserver les batteries pour la rentrée. Tous les trois vont emprunter le passage qu’ils viennent d’essayer de condamner.",
+      "Fred Haise comptait passer deux jours sur la Lune avec Lovell à bord d’Aquarius. Le module lunaire devra faire vivre trois hommes pendant près de quatre jours. L’équipage coupe la plupart des systèmes du module de commande. Le moteur d’Aquarius peut servir à corriger la trajectoire, à condition de savoir précisément dans quelle direction il pointe.",
+      "Les débris arrachés par l’explosion brillent au soleil. Dans la lunette de navigation, impossible de les distinguer des étoiles. Houston calcule alors où devrait apparaître le Soleil lui-même. Lovell fait pivoter le vaisseau. L’écart entre le calcul et la visée est inférieur à un demi-degré. Après avoir contourné la Lune, ils allument le moteur pendant quelques minutes pour raccourcir le retour.",
+      "Au bout d’un jour et demi dans Aquarius, le taux de dioxyde de carbone atteint un seuil dangereux. Les cartouches de rechange ne manquent pas dans Odyssey. Il suffit d’en présenter une devant le logement du filtre d’Aquarius pour comprendre. La cartouche a une section carrée, l’ouverture est ronde.",
+      "À Houston, les ingénieurs repèrent sur l’inventaire du bord un sac en plastique, du carton et du ruban adhésif. Ils expliquent le montage par radio. Les astronautes raccordent un tuyau d’aération à la cartouche carrée. L’air de la cabine y circule enfin et le filtre retient le dioxyde de carbone que les trois hommes rejettent à chaque expiration.",
+      "En éteignant les appareils pour économiser le courant, on s’est aussi privé de leur chaleur. Il fait à peine trois degrés. Houston a trois jours pour un travail qui en prendrait d’ordinaire trois mois. Dans quel ordre rallumer les systèmes d’Odyssey avec le peu d’énergie qui reste ? Quand Swigert regagne la cabine, des gouttes d’eau perlent sur les interrupteurs, les câbles et le plafond."
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "source": "https://www.nasa.gov/missions/apollo/apollo-13-mission-details/",
@@ -205,12 +209,12 @@
     "addedAt": "2026-12-23T23:56:57+03:00",
     "genres": [],
     "sideQuest": {
-      "goal": "Localiser le bouclier thermique",
-      "action": "Comparer les modules au retour",
-      "discovery": "Aquarius maintenait l’équipage en vie. Odyssey avait le bouclier de rentrée.",
+      "goal": "Qu’est-ce qui protège le bouclier thermique ?",
+      "action": "Dessinez les points de jonction du module de service et d’Aquarius avec Odyssey. Marquez la surface qui entrera la première dans l’atmosphère.",
+      "discovery": "Le module de service recouvre le bouclier thermique à la base d’Odyssey. Malgré les dégâts, Houston le garde en place presque jusqu’au bout pour éviter d’exposer le bouclier au froid trop longtemps.",
       "consequences": [
-        "Économiser le courant préservait la possibilité du retour.",
-        "Houston devait aussi prévoir le redémarrage d’Odyssey."
+        "Ne gardez sur votre dessin qu’Odyssey. Regardez ce qu’il reste de chaque côté du bouclier. D’un côté trois couchettes, de l’autre le vide.",
+        "Notez deux horaires distincts dans le journal de Houston. Quatre heures avant l’amerrissage, le module de service est déjà parti. L’équipage a encore besoin d’Aquarius pendant trois heures."
       ]
     }
   },
@@ -6274,44 +6278,49 @@
   },
   {
     "id": "orchard-sea",
-    "title": "Verger en mer",
+    "title": "Le verger flottant",
     "category": "exploration",
     "genres": [],
     "genre": "Exploration",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Un pommier poussant sur une île à la dérive ramène un géomètre vers un verger noyé.",
-    "cast": "Arpenteur côtier",
+    "summary": "Un pommier à la dérive sur un lac de barrage te ramène au verger familial englouti il y a trente ans.",
+    "cast": "Tu as dressé le plan de l’ancien village. Le capitaine du bac te prête main-forte.",
     "scenes": [
-      "Le capitaine du ferry signale un arbre se déplaçant à contre-courant. Vous le suivez dans un bateau à rames. Sous les racines, une épaisse natte de roseaux porte une grille rouillée et une parcelle de thym en fleurs.",
-      "Un loquet en bois vient heurter le portail à chaque fois que la petite île roule. Au troisième coup, une pomme mûre tombe dans l’eau. Le capitaine se penche sur le côté avec une épuisette et la remonte avec un petit nid de racines sortant de la tige.",
-      "Le fruit a la chair rose d'une variété que votre grand-mère cultivait avant que le réservoir ne se remplisse. Un numéro en laiton sur le portail correspond à un terrain sur son ancien cadastre. Le terrain se trouve à douze mètres sous l’eau.",
-      "L'ancienne enquête montre une ruelle menant de la porte vers un puits public. Une bande de thym écrasé court dans le même sens à travers les roseaux. À son extrémité, deux rainures profondes marquent l'endroit où quelqu'un a tiré un bateau hors de l'eau.",
-      "Au crépuscule, l'île se tourne vers une crique étroite. Sur la berge, vous trouvez des coupes fraîches sur une rangée de souches. Quelqu'un libère ces jardins depuis des années."
+      "« Vous pourriez décaler la bouée un peu à droite ? » Tous les matins, le capitaine du bac demande la même chose à la radio. Aujourd’hui, il est aussi question d’un arbre. « C’est vous qui l’avez planté là, lui aussi ? » À la fenêtre du bureau, tu prends les jumelles. Un pommier passe devant la bouée numéro trois. Le bac fait machine arrière.",
+      "Ce matin, tu dois baliser les rochers qui affleurent à mesure que le lac baisse en été. Hier soir, tu as rallongé d’un mètre la perche de sondage à l’avant de ta barque. À côté du pommier, tu ne touches pas le fond. Sous les branches, la perche bute à un empan de profondeur. Une touffe de roseaux couleur de paille remonte avec elle.",
+      "Le sillage du bac soulève les roseaux. Un portail de jardin tout rouillé apparaît. Un loquet en bois cogne contre le fer. Au troisième coup, une pomme tombe à l’eau. Le capitaine la repêche à l’épuisette et te la lance. Tu la coupes en deux. Un petit triangle rose reste à la pointe du couteau. Mamie pelait ces pommes d’un seul ruban dont elle nouait les deux bouts.",
+      "Sur la plaque en laiton du portail, le numéro 26. Sous le banc de nage, tu gardes l’ancien plan cadastral du village. Ton premier travail. Avant la mise en eau du barrage, tu as numéroté tous les portails. À la maison, Mamie a trouvé tes chiffres mal faits et repassé le six avec un clou. Ton doigt accroche le second sillon.",
+      "À l’aplomb du portail sur le plan, tu jettes la sonde. Douze mètres. Tu es juste au-dessus du seuil. Le vent te pousse vers la berge tandis que l’arbre gagne le large. Tu mets à l’eau les deux moitiés de pomme pour connaître le sens du courant. Elles dérivent vers la rive avec ta barque.",
+      "Tu traces un trait de craie sur le portail et tu regardes ta montre. Toutes les quatre-vingt-dix secondes, l’arbre penche du même côté. La troisième fois, tu glisses la perche à plat sous les roseaux. Une corde tendue échappe à la pointe et claque sur l’eau. Tu en sens encore la vibration dans ta paume quand une nuée d’oiseaux s’envole d’une anse au loin.",
+      "Tu reportes sur le plan la direction de la corde. Elle suit l’ancien chemin du puits. Dans l’anse, entre deux pieux, la manivelle d’un treuil tourne lentement. À chaque tour, le verger se rapproche un peu. Sur la berge, une rangée de petits pontons. Sur chacun, un seuil. Les portails ont disparu.",
+      "Sur l’écorce des jeunes arbres de la rive, les mêmes entailles en écusson que sur le pommier flottant. Une greffe a été ligaturée aujourd’hui. Plus loin, côté terre, tu entends claquer un sécateur. Derrière toi, une boîte en fer surgit de sous les roseaux. À l’intérieur, un billet plié. « Je viens chercher le 26. Attends-moi cette fois. »"
     ],
-    "mechanic": "Tracez le cap de l’île sur l’ancienne enquête.",
+    "mechanic": "Compare la direction du courant à la trajectoire de l’île. Superpose le village d’autrefois au lac d’aujourd’hui.",
     "tasks": [
-      "Comparez l'écorce de l'arbre flottant avec les souches."
+      "Vérifie à la sonde l’emplacement de l’ancien portail.",
+      "Observe les deux moitiés de pomme et l’arbre. Trace une flèche pour chaque trajectoire.",
+      "Cherche des traces de greffe là où la corde rejoint la rive."
     ],
-    "dialogue": "Comment allez-vous retracer le jardin jusqu’à son gardien ?",
+    "dialogue": "Vas-tu suivre le bruit du sécateur ou attendre la personne qui vient chercher le portail ?",
     "choices": [
       {
-        "action": "Suivez l'entrée",
-        "ending": "Un jardinier à la retraite greffe les dernières branches survivantes sur des plates-bandes flottantes. Vous l'aidez à les ancrer dans une crique abritée. En octobre, le ferry sert une tarte aux pommes roses pour la première fois depuis trente ans."
+        "action": "Remonter jusqu’au fond de l’anse",
+        "ending": "Une jardinière à la retraite coupe du ruban à greffer avec les dents. « Tu en as mis du temps ! » Elle sort de sous son bras le double du plan que tu as donné à Mamie il y a trente ans. À côté de chaque maison figure le nombre de greffons qu’on y a prélevés. Un seul trait à côté du 26. Ensemble, vous amarrez l’arbre à un ponton abrité et vous greffez trois jeunes plants. En octobre, au comptoir du bac, le capitaine découpe la première tarte. La plus grosse part est pour toi."
       },
       {
-        "action": "Attends près de la porte",
-        "ending": "Un garçon arrive en canoë pour ramasser des fruits mûrs. Il vous amène à son école, où chaque classe entretient un verger flottant. Votre enquête devient la première carte d'un village qui bouge avec le vent."
+        "action": "Attendre près du portail",
+        "ending": "Un garçon approche en canoë et passe le bras sous le loquet. « L’an dernier ils l’ont ramené sans moi. » Il siffle ses camarades au treuil. Vous faites les derniers mètres ensemble. Au mur de l’école, des photos des arbres dont chaque classe prend soin. Les enfants les punaisent sur les maisons de ton premier plan. Tu leur laisses la carte pour qu’ils puissent déplacer les vergers quand le vent tourne."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Retrouver le nom de la pomme",
-      "action": "Gratter la mousse sous le numéro",
-      "discovery": "« Joue de rose » est gravé dans le laiton. Tu reconnais la boucle du J de ta grand-mère.",
+      "goal": "Retrouve l’ancien nom de la pomme",
+      "action": "Gratte la mousse sous le double trait du six",
+      "discovery": "« Joue de rose » est gravé dans le laiton. Tu reconnais le J de Mamie. La boucle se referme comme un ruban de pelure noué.",
       "consequences": [
-        "Le jardinier te confie la première étiquette. Il te faut trois essais pour réussir ce J.",
-        "L’enfant marque en rouge le seul arbre qui porte un nom sur ta carte. Le lendemain, vous partez à la recherche des autres noms."
+        "La jardinière te tend l’étiquette du premier plant. Tu t’y reprends à trois fois pour réussir la boucle du J. On reproduit aussi ton écriture sur le menu du bac.",
+        "Sur ta carte, le garçon marque en rouge le seul arbre qui porte un nom. Le lendemain, vous allez de porte en porte demander les autres noms."
       ]
     }
   },
@@ -6324,37 +6333,42 @@
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
     "summary": "Trois cents petits pains, deux fours, une camionnette. Le pétrin tombe en panne une heure et cinquante minutes avant le départ du car.",
-    "cast": "Boulanger",
+    "cast": "Tu tiens la boulangerie en haut de la côte. Ton chauffeur est un ancien boulanger. Une collègue travaille en face de l’école.",
     "scenes": [
-      "Il est six heures dix. Sur le comptoir, le bon de commande de l’école. Trois cents petits pains pour huit heures. Ton four, en haut de la côte, peut tout cuire en une fois, mais il faut cinquante minutes pour descendre. En face de l’école, le petit four est libre jusqu’à sept heures. Hier soir, la boulangère t’a dit où elle laisse la clé. Dans le casier à bouteilles de lait.",
-      "Le chauffeur a déjà rempli la camionnette de caisses de pain vides. Un chiffon propre glissé à l’intérieur de chacun d’eux empêche les rouleaux de frotter contre le plastique. Les matins froids, les mêmes torchons gardent un lot de pâte suffisamment chaud pour qu'il lève pendant la descente de la colline.",
-      "Le pétrin tremble et s’arrête. Même en changeant la courroie, rien ne sortira avant sept heures et demie. Le chauffeur passe la tête par la porte. « Pourquoi attendre ? Je peux descendre la pâte maintenant. » Tu appelles la boulangère. Elle peut cuire cent cinquante pains pour huit heures. Pas un de plus.",
-      "Sur le bon de commande, le secrétaire de l'école a dessiné un petit bus à côté de la moitié des noms. Une ligne de graisse traverse l'heure de départ. L'autre boulanger peut entendre la cloche de l'école depuis sa porte arrière et propose de traverser la route avec une copie vierge.",
-      "Quand le directeur appelle, tu entends les enfants derrière lui. La moitié part au musée à huit heures. Les autres peuvent manger à neuf heures. Sans vos deux signatures, le retard coûtera une semaine de carburant. Le directeur a son stylo en main. Le chauffeur a la main sur le klaxon."
+      "À 6 h 10, le pétrin donne une secousse et s’arrête. Un bout de courroie atterrit sur le bon de commande. De part et d’autre de la tache de graisse, on peut encore lire deux chiffres. Trois cents petits pains. Huit heures.",
+      "Tu as déjà façonné les cent cinquante premiers et tu les as couverts de linges propres. Dans la cuve, de quoi en faire autant, mais l’eau et la farine sont à peine mélangées. Ton apprenti sort la courroie de rechange du tiroir-caisse. « Tu m’avais pas dit qu’elle était trop courte, celle-là ? »",
+      "Le chauffeur de la camionnette a longtemps pétri la pâte à tes côtés. Il tend la main vers le robinet pour se laver les mains, puis désigne les caisses près de la porte. « Si tu me gardes, on peut pétrir à deux. Si tu m’envoies en bas, les premiers pâtons lèveront en route. »",
+      "Cinquante minutes pour descendre à l’école. Il en fallait déjà cinquante quand les quatre pneus étaient neufs. Cinq minutes pour charger, cinq pour décharger. Dès que le chauffeur se met en route, il faut te passer de lui au fournil jusqu’à son retour.",
+      "La boulangère d’en face de l’école décroche du coude. Son plus gros client a annulé ce matin. Son four est libre de 7 h 10 à 7 h 40. Cent cinquante petits pains tout juste. « On partage la recette. Je les porte moi-même de l’autre côté de la rue. Mais si demain tu me refiles encore uniquement ce qui ne rentre pas chez toi, autant laisser tomber. »",
+      "Le directeur envoie une copie propre de la commande. Un petit car est dessiné à côté de cent cinquante noms. Départ pour le musée à huit heures. Les autres peuvent attendre neuf heures pour le petit déjeuner. Une institutrice a ajouté en tout petit qu’on ne s’arrêtera pas avant midi. « Ne les laissez pas partir le ventre vide. »",
+      "Un car vide passe devant la fenêtre. Le premier qui descend du dépôt à l’école chaque matin. Ton chauffeur te montre l’arrêt où se rangera le suivant. « Le car du musée passe ici à sept heures. Ils sont d’accord pour prendre le pain. » Ton four peut contenir les trois cents petits pains. Pour sortir les cent cinquante premiers à 6 h 55, il te faut les bras du chauffeur.",
+      "Sans aide, tu peux sortir la seconde fournée à 7 h 50. À deux, vous aurez fini à 7 h 30. Le directeur exige vos deux signatures pour toute modification. Sinon la pénalité te coûtera une semaine de carburant. Ton apprenti épingle deux feuilles à côté de l’horloge. Sur l’une, il écrit « Volant ». Sur l’autre, « Fournil »."
     ],
-    "mechanic": "Prévois cinquante minutes de livraison. Le car passe aussi devant ta boulangerie.",
+    "mechanic": "Règle l’horloge sur 6 h 10. Compte cinquante minutes par trajet, cinq pour charger et cinq pour décharger. Au volant, le chauffeur ne peut pas pétrir.",
     "tasks": [
-      "Fais déjeuner le premier groupe à huit heures et les autres à neuf heures. Fais signer le nouvel horaire."
+      "Si tu envoies les premiers pâtons en bas, calcule à quelle heure la camionnette sera de retour.",
+      "Si le chauffeur reste, note l’heure où le car peut prendre le pain.",
+      "Dans les deux cas, sers le groupe du musée pour le départ de huit heures et les autres à neuf heures au plus tard. Obtiens les deux signatures."
     ],
-    "dialogue": "Quel plan vas-tu faire signer ?",
+    "dialogue": "Préfères-tu partager la recette ou miser sur un chargement du car en cinq minutes ?",
     "choices": [
       {
         "action": "Partager la commande",
-        "ending": "Le directeur signe pour deux livraisons. La moitié de la pâte descend en ville. Pendant que les enfants du car reçoivent leurs pains chauds, le chauffeur remonte chercher la seconde fournée. À neuf heures, le dernier panier arrive. Vous partagez la recette et la commande du mois prochain."
+        "ending": "La camionnette part à 6 h 15. À 7 h 10 la dernière caisse est sur le plan de travail de ta collègue. Le chauffeur remonte aussitôt. Pendant la cuisson, tu envoies à la boulangère un contrat qui partage aussi la commande du mois prochain entre vos deux boulangeries. À 7 h 40 elle porte le pain à l’école. À huit heures la camionnette est de retour. Cinq minutes de chargement, cinquante de route, cinq de déchargement. Le directeur sort la dernière caisse à neuf heures pile. En mangeant un bout de pain, tu soulignes les quatre cinq au dos du bon. Oublie un seul de ces chiffres et tu gagnes cinq minutes sur le papier."
       },
       {
-        "action": "Servir le petit déjeuner en haut de la côte",
-        "ending": "Le directeur change l’adresse de livraison. Le car s’arrête devant la boulangerie. Les enfants applaudissent à la sortie de la première plaque. La camionnette arrive à l’heure à l’école. L’après-midi, le chauffeur part au musée récupérer les plaques restées dans le car."
+        "action": "Faire arrêter le car à la boulangerie",
+        "ending": "Le chauffeur noue son tablier et prépare les premières plaques. Tu t’attaques à la pâte restée dans la cuve. À 6 h 55 le pain sort du four. Cinq minutes pour aligner les plaques à l’arrêt. À 7 h 05 le car repart chargé. Il arrive à 7 h 55 à l’école. Cinq minutes plus tard chaque enfant du groupe a son pain. La camionnette part à 7 h 35 avec la seconde fournée. À 8 h 30 tu es dans la cuisine de l’école avec une demi-heure d’avance. Sur le bon que te tend l’institutrice, personne n’a signé le retour des six plaques chargées dans le car."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Retrouver les plaques de cuisson",
-      "action": "Retourner le bon de livraison précédent",
-      "discovery": "Au dos, le tampon du musée. À midi, le gardien rapporte les caisses vides à l’école.",
+      "goal": "Retrouve les plaques manquantes",
+      "action": "Retourne le bon de livraison de la semaine dernière",
+      "discovery": "Le tampon du musée et un numéro de téléphone. Le gardien apporte des papiers à l’école à midi. Il accepte de compter les plaques et de signer un reçu.",
       "consequences": [
-        "Il récupère les plaques au retour. Les boulangers les font numéroter avec leurs premiers bénéfices communs.",
-        "Quand le chauffeur arrive au musée, les plaques sont déjà parties. Pour une fois, il a le temps de voir l’exposition."
+        "À midi le gardien rapporte les plaques de la semaine dernière. Avec vos premiers gains en commun, vous faites frapper un numéro sur chacune.",
+        "À midi une photo arrive du musée. Les six plaques sont dans la voiture du gardien. Ton apprenti profite du temps gagné pour échanger la courroie trop courte. Demain tu n’auras pas à refaire tous ces calculs."
       ]
     }
   },
@@ -6366,38 +6380,43 @@
     "genre": "Fiction",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Depuis quarante ans, un tailleur laisse un pouce supplémentaire de tissu dans chaque uniforme scolaire.",
-    "cast": "Fille du tailleur",
+    "summary": "Dans les ourlets des vestes d’uniforme, ton père a consigné les secrets des écoliers. L’un des enfants a tenu à rectifier sa version.",
+    "cast": "La fille du tailleur et un ancien client de son père",
     "scenes": [
-      "Le matin où vous héritez de la boutique, un homme apporte une petite veste bleu marine. Il souhaite que les manches soient allongées pour son petit-fils. À l’intérieur du poignet, vous trouvez une ligne d’écriture écrite par votre père.",
-      "L’encre a pris la couleur d’un thé faible. Tous les quelques mots, un point passe parfaitement entre deux lettres. Le vieil homme met ses lunettes de lecture et suit les points de suture avec un ongle épais, s'arrêtant à la fin de chaque ligne pour tourner la manche.",
-      "Les mots décrivent un garçon qui a payé sa première veste en balayant le sol. L'homme se souvient du balai. Il avait oublié combien de fois votre père le laissait rester après la fermeture pour s'entraîner à lire.",
-      "De l'arrière-boutique, il sort un balai dont le manche atteint à peine sa taille. Sous les poils, il y a encore une rangée de traces de crayon inégales. Enfant, il copiait chaque soir un nouveau mot sur le manche avant de ranger le balai.",
-      "Le soir, vous avez ouvert six autres manchettes. Chacun contient un petit récit d'une gentillesse. Le propriétaire arrive pour récupérer les clés. Vous avez déjà accepté un emploi dans une autre ville."
+      "Tu as collé un écriteau « Fermé » sur la porte. Un homme se baisse pour regarder dessous, t’aperçoit et plaque une petite veste d’uniforme bleu marine contre la vitre. Les poches sont retournées. Quand on apportait un pantalon à repriser à ton père, il fallait d’abord vider ses poches. Une pièce de monnaie pouvait abîmer la machine. Cet homme connaît les usages.",
+      "« Elle va comme un gant à mon petit-fils. Sauf les manches. » Tu as déjà mis les cintres en carton et vidé le réservoir du fer. Demain matin, tu commences dans un atelier d’une autre ville. Le pouce de l’homme cherche la couture au bas de la manche. S’il tire sur le mauvais fil, toute la doublure va venir. Tu ouvres.",
+      "Ton père repliait toujours le surplus vers l’intérieur, avec une bande de coton blanc dessous. Tu pensais que c’était pour masquer l’ancien pli le jour où il faudrait rallonger la manche. De la pointe des ciseaux, tu défais trois points. Le coton se déroule dans ta main. Une ligne d’écriture à l’encre couleur de thé clair. Chaque point de couture passe exactement entre deux lettres.",
+      "« Il a payé sa première veste en balayant la boutique. » L’homme fait glisser ses lunettes sur son nez. « Là, il se trompe. » Il sort de son portefeuille un reçu plié en quatre. Tissu, boutons, façon. Sous le tampon « Acquitté », la signature de ton père. « C’est ma mère qui a payé la veste. Moi, je lui devais autre chose. »",
+      "Il désigne la clochette au-dessus de la porte. Le soir, ton père enveloppait le battant de coton pour que le petit ne se lève pas d’un bond à chaque client. Chez lui, ses frères cadets riaient quand il lisait à voix haute. Ici, il restait à table le temps de lire une colonne entière du journal. Ensuite, il balayait.",
+      "Dans l’arrière-boutique, entre l’armoire métallique et le mur, vous trouvez un balai qui lui arrive à peine à la taille. Avant de le ranger, chaque soir, il écrivait un mot nouveau sur le manche. Tout en bas, « île ». Un peu plus haut, « gare ». Juste sous la poignée de tissu, « persévérance ». Il lit sans buter. Tu recomptes les lettres.",
+      "Tu tournes la manche pour couper le fil de bâti. Une seconde ligne se déplie au dos de la bande. Une autre écriture. « Je proteste. C’est maman qui a payé. » L’homme remonte ses lunettes. « J’avais oublié que j’avais écrit ça. »",
+      "Sous le comptoir, six autres vestes d’écoliers attendent dans le sac des vêtements que personne n’a réclamés. Tu lis les noms. Au troisième, il prend son téléphone. Au quatrième, il s’arrête. « Elle ne viendra pas. On appelle sa fille ? » Cette fois, c’est le propriétaire qui frappe à la vitre. Tu peux déposer les clés à la pharmacie d’en face avant minuit. Sur la table, sept vestes, des ciseaux et ton billet pour le dernier car."
     ],
-    "mechanic": "Lisez une note à haute voix à son propriétaire.",
+    "mechanic": "Compare les deux faces de la bande de coton au reçu. Retrouve l’auteur de chaque ligne.",
     "tasks": [
-      "Décidez quels souvenirs appartiennent à la boutique et lesquels appartiennent aux enfants."
+      "Découds le bas de la manche sans entamer la doublure.",
+      "Demande au client quelle dette manque sur les trois lignes du reçu.",
+      "Choisis ce que tu peux terminer avant le dernier car. Dépose les clés à la pharmacie."
     ],
-    "dialogue": "Que ferez-vous du dernier pouce de tissu ?",
+    "dialogue": "Vas-tu finir la veste du petit-fils ou retrouver les propriétaires des six autres ?",
     "choices": [
       {
         "action": "Finir la veste du petit-fils",
-        "ending": "Vous cousez une bande de coton vierge à l’intérieur du poignet. Le grand-père écrit lui-même la première ligne. Des années plus tard, un colis arrive à votre nouvelle adresse contenant une pochette couverte de trois générations d'écriture manuscrite."
+        "ending": "Tu rallonges les manches et tu remets la bande en place. Dans l’autre manche, tu en couds une neuve. Le grand-père écrit la première ligne. « J’ai donné cette veste à mon petit-fils. » Quand tu fermes, il glisse les six noms dans sa poche. Des années plus tard, un colis arrive à ta nouvelle adresse. Une manche, une seule. Sous la phrase du grand-père, le garçon a ajouté sa protestation. « Oui, mais à chaque fête tu me la réclamais. » Tout en bas, d’une troisième écriture, deux mots. « À moi. »"
       },
       {
         "action": "Inviter les anciens élèves",
-        "ending": "Ils apportent des uniformes dans des sacs à provisions et des boîtes à biscuits. À minuit, la boutique vide est pleine de gens qui se lisent entre eux. La dernière personne à partir prend le balai et balaie le sol."
+        "ending": "Tu te fais rembourser ton billet et réserves une place dans le train de l’aube. Les visiteurs décousent eux-mêmes leurs manches. La fille de la quatrième cliente appelle sa mère avant de lire la bande. « Raconte d’abord. Après, je regarde. » Vers minuit, c’est la seule couture encore intacte. Les deux femmes parlent toujours. Le grand-père passe le balai. Il range les mesures de son petit-fils avec son mètre ruban pour te les envoyer à ta nouvelle adresse."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Retrouver le premier élève du tailleur",
-      "action": "Défaire le tissu du manche à balai",
-      "discovery": "Le nom du client est gravé d’une main hésitante. Ton père a terminé la dernière lettre.",
+      "goal": "Retrouve le premier élève du tailleur",
+      "action": "Déroule le tissu autour du manche à balai",
+      "discovery": "Sous le tissu, le nom du client en lettres mal assurées. Ton père a terminé la dernière. Au deuxième essai, le crayon du garçon repasse exactement sur le trait de ton père.",
       "consequences": [
-        "Cette fois le grand-père laisse la dernière lettre à son petit-fils.",
-        "Quand l’homme prend le balai, le silence se fait. Debout, il donne sa première leçon de lecture."
+        "Le grand-père avait laissé en suspens la dernière lettre de sa signature. Sur la manche du colis, on a repassé cette lettre avec trois encres de couleurs différentes.",
+        "Le balai passe de main en main. Le grand-père découpe « persévérance » en syllabes et te fait lire le mot. Pour la première fois, c’est lui qui donne la leçon."
       ]
     }
   },

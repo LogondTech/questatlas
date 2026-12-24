@@ -10,7 +10,7 @@
     "tasks": [
       "Gleiche die drei Tonspuren mithilfe der Uhr deines Vaters sekundengenau ab.",
       "Entschlüssle die Klicks ab dem Moment, in dem dein Name fällt.",
-      "Entscheide, was du in die Kapsel mitnimmst."
+      "Entscheide, was du in der Kapsel an die Buchse anschließt."
     ],
     "dialogue": "Ada — Wie oft hast du mich gerettet? NAR — Ich habe mitgezählt, bis du eines Nachts damit aufgehört hast.",
     "choices": [
@@ -19,13 +19,13 @@
         "ending": "Du sprichst den Satz zu Ende. „Auf keinen Fall andocken.“ Noch vor der letzten Silbe leuchtet draußen ein Triebwerk auf. Die Ada von gestern fliegt längsseits. Als sie dir im Verbindungstunnel die Hand reicht, stehen auf ihrem Handschuh dieselben Zahlen. Du drehst dich nach dem Speicher um. Ein loses Kabel baumelt im Spalt. Aus dem Funkgerät der anderen Ada liest NAR den Kurs für einen einzigen Fluggast vor. Du musst euer gemeinsames Gewicht durchgeben. Als du den Mund öffnest, sagt die andere Ada die Zahl für dich."
       },
       {
-        "action": "Den Sender ausbauen",
+        "action": "NARs Speicher anschließen",
         "ending": "Du lässt den Sender auf dem Sitz und steckst NAR ein. Als die Kapsel sich löst, erlöschen zwei Zifferblätter. Auf dem dritten wandert der Sekundenzeiger zum ersten Mal über die Zwölf. Der Schatten der Station verschmilzt mit dem Mond. NAR liest den Kurs vor und bittet dich, den Gurt auf dem leeren Sitz zu schließen. „Warum?“ Eine Weile hörst du nur den Lüfter. „Da saß sonst immer jemand.“ Du ziehst den Gurt herüber und lässt die Schnalle einrasten. Diesmal bleibt dir auf dem Heimweg Zeit zum Schlafen."
       }
     ],
     "scenes": [
       "Am zweiten Atemzug erkennst du, wer da um Hilfe ruft. Den ersten holst du durch die Nase. Beim zweiten legst du die Zunge über den abgebrochenen Zahn links, damit die kalte Luft nicht daran kommt. Das machst du erst seit gestern Abend, seit dem Olivenkern.",
-      "„Ada, auf keinen Fall ando…“ Dreimal klopft Metall gegen Glas. Deine Stimme setzt von vorn ein. Noch während deine Zunge nach dem Kern sucht, rasten die beiden Kopplungsringe ein. Der Gurt schneidet dir in die Brust. Die Stationsuhr und die Uhr in deiner Tasche bleiben gleichzeitig stehen.",
+      "„Ada, auf keinen Fall ando…“ Dreimal klopft Metall gegen Glas. Deine Stimme setzt von vorn ein. Als du mit der Zunge die scharfe Zahnkante abtastest, rasten die beiden Kopplungsringe ein. Der Gurt schneidet dir in die Brust. Die Stationsuhr und die Uhr in deiner Tasche bleiben gleichzeitig stehen.",
       "Vier rote Markierungen leuchten auf der Frontscheibe auf. NAR zeigt dir die Riegel, die sich nicht mehr lösen lassen. Das Wartungsschiff hängt fest. Hinten ist die Rettungskapsel für zwei Personen noch intakt. Du kannst sie fliegen. Aber bis der Relaissatellit hinter dem Horizont verschwindet, schaffst du auf dieser Seite des Mondes die Kursberechnung nicht mehr.",
       "„Noch zwölf Minuten bis zum Schatten“, sagt NAR. „Ich öffne die Aufnahmen.“",
       "Du holst die Uhr deines Vaters hervor. Wenn sie stehen blieb, klopfte er dreimal mit dem Fingernagel aufs Glas. Zweimal kräftig und einmal so sacht, dass er manchmal selbst das Ohr ans Handgelenk legte, um den dritten Schlag zu hören. Du machst es ihm nach. Der Sekundenzeiger rückt vor. Die Stimme im Kopfhörer verstummt.",
@@ -34,7 +34,7 @@
       "Auf dem Handschuhrücken notierst du die Abstände zwischen den Klicks auf der zweiten Spur. Lang, kurz, kurz. Jahrelang hast du die Positionssignale havarierter Schiffe nach Gehör entschlüsselt. Du setzt dort an, wo auf der dritten Spur dein Name fällt. Ein Punkt leuchtet auf der Karte auf. Für einen Moment siehst du die ganze Station. NAR vergrößert den Ausschnitt. Wartungsschiff. Cockpit. Dein Sitzpolster.",
       "Neun Minuten sind um. Du löst den Gurt. Der Punkt hebt sich mit dir und fällt zurück. Ein Kupferdraht führt bis in die Tasche deines Fluganzugs. Das andere Ende ist ins Sitzfutter eingenäht. Du nimmst den Faden immer doppelt und rollst den letzten Knoten unter dem Daumen, wie deine Mutter es dir gezeigt hat. Einmal mit dem Nagel darüber, und du weißt, wer hier genäht hat.",
       "Unter dem Futter liegen ein handtellergroßer Sender und ein gefalteter Zettel. Vorn die Speisekarte von gestern, hinten deine Handschrift. „Nimm NAR diesmal mit.“ Du hältst den Zettel vor die Kamera. Während du darauf wartest, dass NAR vorliest, fällt dir auf, dass NAR auch wartet.",
-      "Du steigst in die Kapsel. Der Hauptantrieb hat eine eigene Batterie. Die einzige Buchse unter dem Sitz reicht entweder für den Sender oder für NARs Speicher. Mit dem Sender erreichst du die Ada von gestern. Sie kann den Kurs ändern und dich mit einem heilen Schiff abholen. Mit NAR kannst du den Heimweg berechnen. Dann schickt diesmal niemand den Ruf, den du gestern gehört hast.",
+      "Du steigst in die Kapsel. Der Hauptantrieb hat eine eigene Batterie. Die einzige Buchse unter dem Sitz reicht entweder für den Sender oder für NARs Speicher. Mit dem Sender erreichst du die Ada von gestern. Sie kann den Kurs ändern und dich mit einem heilen Schiff abholen. Mit NAR kannst du den Heimweg berechnen. Dann schickt diesmal niemand den Ruf, den du eben gehört hast.",
       "Ein dünner Schatten streift den Fensterrand. Du ziehst NAR aus der Halterung. Das Kabel reicht gerade bis auf deine Knie. Unter deinen Fingern regt sich etwas. Einmal, zweimal. Für den dritten Schlag hältst du das Gehäuse ans Ohr."
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
@@ -175,29 +175,33 @@
     "minutes": 20,
     "summary": "April 1970. Die Mondlandung fällt aus. Drei Astronauten müssen mit einer Fähre für zwei und einem eckigen Filter nach Hause kommen.",
     "cast": "Jim Lovell, Jack Swigert, Fred Haise und die Bodencrew in Houston",
-    "mechanic": "Nach NASA-Berichten. Zwei Gruppen schildern denselben Ausgang aus ihrer Sicht. Die Diskussionsfrage gehört zum Spiel.",
+    "mechanic": "Führt anhand des NASA-Berichts zwei Protokolle, eins für die Besatzung und eins für Houston. Schildert dieselben Ereignisse aus beiden Blickwinkeln. Die Frage zur Diskussion gehört zum Spiel.",
     "tasks": [
-      "Legt den Landeplan beiseite.",
-      "Vergleicht die Filter beider Fahrzeuge.",
-      "Ordnet die Schritte der Rückkehr."
+      "Ordnet die Beobachtungen vom ersten Knall bis zum Blick aus dem Fenster.",
+      "Zeichnet das verfügbare Material auf. Deckt die Zeichnung ab und erklärt der anderen Gruppe den Anschluss mündlich.",
+      "Welches Modul löste sich zuerst von Odyssey? Erklärt, warum das andere länger angekoppelt blieb."
     ],
-    "dialogue": "Diskussionsfrage — Welches Bauteil würdet ihr bis zu den letzten Flugminuten aufsparen?",
+    "dialogue": "Zur Diskussion — Welches Bauteil wäre tagelang der Kälte im All ausgesetzt gewesen, wenn ihr das beschädigte Servicemodul sofort abgetrennt hättet?",
     "choices": [
       {
         "action": "In der Kapsel",
-        "ending": "Am 17. April öffneten sich drei Fallschirme. Odyssey wasserte im Pazifik. Alle drei Männer, die sechs Tage zuvor zum Mond aufgebrochen waren, lebten."
+        "ending": "Vier Stunden vor der Wasserung löste sich das Servicemodul. Durch die Fenster sahen die Männer zum ersten Mal, wie groß der Schaden war. Eine ganze Seitenwand fehlte. Etwa drei Stunden später trennten sie sich auch von Aquarius. Als die Atmosphäre Odyssey abbremste, regnete es von der Decke. Am 17. April öffneten sich drei Hauptfallschirme. Die drei Männer, die sechs Tage zuvor gestartet waren, wasserten nahe Samoa im Pazifik."
       },
       {
         "action": "In Houston",
-        "ending": "Beim Wiedereintritt brach der Funkkontakt ab. Nach langem Warten meldete sich Odyssey wieder. Am 17. April wurden alle drei geborgen. Die Landekarte konnte zusammengefaltet bleiben."
+        "ending": "Zum ersten Mal wurde die in Houston festgelegte Einschaltfolge im All erprobt. Der befürchtete Kurzschluss blieb aus. Erst löste sich das Servicemodul, dann Aquarius. Beim Wiedereintritt riss die Funkverbindung ab. Als der Kontakt wieder stand, waren alle drei Männer an Bord von Odyssey. Mit der Nachricht von ihrer Bergung im Pazifik endeten am 17. April sechs Tage Schichtdienst in Houston."
       }
     ],
     "scenes": [
-      "Am 11. April startete Apollo 13 zur Region Fra Mauro auf dem Mond. Zwei Tage später explodierte ein Sauerstofftank. Um Strom zu sparen, schaltete die Besatzung die meisten Systeme der Kommandokapsel Odyssey ab.",
-      "Der Sauerstoffverlust betraf zwei Vorräte gleichzeitig. Die Brennstoffzellen kombinierten Sauerstoff und Wasserstoff, um Strom und Trinkwasser zu erzeugen. In der sich verdunkelnden Kabine musste nun sogar ein Schluck Wasser aus einem schwindenden Vorrat kommen. Die für die Rücksendung benötigten Batterien mussten geschützt werden.",
-      "Die Mondfähre Aquarius sollte zwei Menschen zur Oberfläche bringen. Nun hielt sie drei am Leben. Der Kohlendioxidgehalt stieg. Die Ersatzfilter aus Odyssey waren eckig, die Öffnungen in Aquarius rund.",
-      "Jeder Atemzug trug Kohlendioxid in die Kabine. Die Besatzung könnte Sauerstoff zum Atmen haben und trotzdem in Gefahr sein. Am Boden musste ein funktionsfähiges Modell einen zweiten Test bestehen. Jemand, der die Anweisungen nur über ein Radio hören konnte, musste in der Lage sein, es zu bauen.",
-      "In Houston entwarf man mit den an Bord verfügbaren Materialien einen Adapter. Die Crew verband die Filter mit Klebeband, Pappe und Kunststoff. Nach der Mondumrundung fuhr sie Odyssey für den Wiedereintritt wieder hoch. Nur Odyssey hatte einen Hitzeschild."
+      "Jack Swigert versuchte, die Luke einzusetzen. Der Verschluss hielt nicht. Jim Lovell versuchte es. Wieder löste sich der Deckel. Vor wenigen Minuten hatten sie dem Fernsehpublikum noch die Mondfähre gezeigt. Jetzt wollten beide so schnell wie möglich eine luftdichte Tür zwischen sich und diese Fähre bringen.",
+      "Apollo 13 war am 11. April 1970 mit Kurs auf die Mondregion Fra Mauro gestartet. 55 Stunden und 46 Minuten nach dem Start verabschiedete sich Lovell von den Zuschauern. Neun Minuten später explodierte im Servicemodul Sauerstofftank Nummer zwei. Was die Männer zunächst davon mitbekamen, war ein Knall. Dann leuchtete eine ganze Reihe von Warnlampen auf.",
+      "Der Kabinendruck blieb stabil. Sie schnallten den Lukendeckel auf einer Liege fest. Dreizehn Minuten nach der Explosion sah Lovell aus dem linken Fenster. Gas strömte am Raumschiff vorbei ins All. Auch in Tank Nummer eins fiel der Druck. Was die Messwerte in Houston anzeigten, konnte Lovell jetzt mit eigenen Augen sehen.",
+      "Die Brennstoffzellen von Odyssey lieferten Strom und zugleich Trinkwasser. Dazu brauchten sie Wasserstoff und Sauerstoff. Ging der Sauerstoff zur Neige, versiegten beide Quellen. Die Batterien mussten für den Wiedereintritt reichen. Durch die Öffnung, die sie gerade hatten verschließen wollen, mussten jetzt alle drei hindurch.",
+      "Fred Haise hatte damit gerechnet, mit Lovell zwei Tage in der Mondfähre Aquarius auf dem Mond zu verbringen. Nun musste sie drei Männer rund vier Tage lang versorgen. Die Besatzung schaltete die meisten Systeme der Kommandokapsel ab. Für die Kurskorrektur konnten sie das Triebwerk der Fähre einsetzen. Nur mussten sie genau wissen, in welche Richtung es zeigte.",
+      "Trümmer der Explosion glitzerten im Sonnenlicht. Im Navigationsteleskop waren sie von Sternen nicht zu unterscheiden. Houston berechnete deshalb, wo die Sonne selbst zu sehen sein müsste. Lovell drehte das Raumschiff. Die Abweichung betrug weniger als ein halbes Grad. Nachdem sie den Mond umrundet hatten, zündeten sie das Triebwerk für einige Minuten und verkürzten so den Heimflug.",
+      "Nach anderthalb Tagen in Aquarius erreichte die Kohlendioxidkonzentration einen gefährlichen Wert. In Odyssey lagen reichlich Ersatzpatronen. Man brauchte nur eine neben die Filterhalterung der Fähre zu halten, um das Problem zu erkennen. Die Patrone war im Querschnitt quadratisch, die Öffnung rund.",
+      "Die Ingenieure in Houston suchten auf der Inventarliste eine Plastiktüte, Pappe und Klebeband heraus. Per Funk erklärten sie der Besatzung den Zusammenbau. Die Astronauten schlossen einen Luftschlauch an die eckige Patrone an. Nun strömte die Kabinenluft durch den Filter, der ihr das ausgeatmete Kohlendioxid entzog.",
+      "Mit den elektrischen Geräten waren auch Wärmequellen ausgefallen. Es wurde drei Grad kalt. Houston blieben für eine Arbeit, die sonst drei Monate dauerte, drei Tage. In welcher Reihenfolge ließen sich die Systeme von Odyssey mit dem restlichen Strom einschalten? Als Swigert in die Kapsel zurückkehrte, hingen Wassertropfen an den Schaltern, den Kabeln und der Decke."
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "source": "https://www.nasa.gov/missions/apollo/apollo-13-mission-details/",
@@ -205,12 +209,12 @@
     "addedAt": "2026-12-23T23:56:57+03:00",
     "genres": [],
     "sideQuest": {
-      "goal": "Finde den Hitzeschild",
-      "action": "Vergleiche die Module auf dem Rückweg",
-      "discovery": "Aquarius hielt die Crew am Leben. Odyssey hatte den Hitzeschild für den Wiedereintritt.",
+      "goal": "Was schützte den Hitzeschild?",
+      "action": "Zeichnet ein, wo Servicemodul und Mondfähre an Odyssey saßen. Markiert die Fläche, die zuerst in die Atmosphäre eintauchen würde.",
+      "discovery": "Das Servicemodul deckte den Hitzeschild am Boden von Odyssey ab. Houston ließ es trotz des Schadens fast bis zum Schluss an der Kapsel, um den Schild nicht zu lange der Kälte auszusetzen.",
       "consequences": [
-        "Die Stromreserve sicherte den Rückweg.",
-        "Houston musste neben dem Filteradapter auch den Neustart von Odyssey planen."
+        "Lasst auf der Zeichnung nur Odyssey stehen. Was blieb zu beiden Seiten des Schilds? Auf der einen Seite drei Liegen, auf der anderen das freie All.",
+        "Tragt ins Bodenprotokoll zwei Zeiten ein. Vier Stunden vor der Wasserung war das Servicemodul abgetrennt. Aquarius brauchte die Besatzung noch drei Stunden länger."
       ]
     }
   },
@@ -6274,44 +6278,49 @@
   },
   {
     "id": "orchard-sea",
-    "title": "Obstgarten am Meer",
+    "title": "Der schwimmende Obstgarten",
     "category": "exploration",
     "genres": [],
     "genre": "Entdeckungen",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Ein Apfelbaum, der auf einer treibenden Insel wächst, führt einen Vermesser zurück zu einem versunkenen Obstgarten.",
-    "cast": "Küstenvermesser",
+    "summary": "Ein Apfelbaum treibt über den Stausee. Er führt dich zum Obstgarten deiner Familie, der vor dreißig Jahren im Wasser versank.",
+    "cast": "Du hast das alte Dorf vermessen. Der Fährkapitän hilft dir bei der Suche.",
     "scenes": [
-      "Der Fährkapitän meldet einen Baum, der sich gegen den Strom bewegt. Sie folgen ihm in einem Ruderboot. Unter den Wurzeln trägt eine dicke Schilfmatte ein verrostetes Tor und ein Stück blühenden Thymian.",
-      "Jedes Mal, wenn die kleine Insel rollt, schlägt ein Holzriegel gegen das Tor. Beim dritten Klopfen fällt ein reifer Apfel ins Wasser. Der Kapitän beugt sich mit einem Kescher über die Seite und holt ihn mit einem kleinen Wurzelnest, das vom Stamm herabhängt, hoch.",
-      "Die Frucht hat das rosafarbene Fruchtfleisch einer Sorte, die Ihre Großmutter angebaut hat, bevor sich das Reservoir füllte. Eine Messingnummer am Tor entspricht einem Grundstück auf ihrer alten Landvermessung. Das Grundstück liegt zwölf Meter unter Wasser.",
-      "Die alte Vermessung zeigt einen Weg, der vom Tor zu einem öffentlichen Brunnen führt. Ein Streifen zerkleinerten Thymians verläuft in der gleichen Richtung über das Schilf. Am anderen Ende markieren zwei tiefe Rillen die Stelle, an der jemand ein Boot aus dem Wasser gezogen hat.",
-      "In der Abenddämmerung wendet sich die Insel einer schmalen Bucht zu. Am Ufer findet man an einer Reihe von Baumstümpfen frische Schnitte. Jemand gibt diese Gärten seit Jahren frei."
+      "»Könnt ihr die Boje ein Stück nach rechts versetzen?« Das fragt der Fährkapitän jeden Morgen über Funk. Heute erwähnt er noch einen Baum. »Habt ihr den auch da hingepflanzt?« Du nimmst am Bürofenster das Fernglas hoch. An Boje drei treibt ein Apfelbaum vorbei. Die Fähre setzt zurück.",
+      "Heute früh sollst du die Felsen markieren, die der sinkende Wasserspiegel im Sommer freilegt. Gestern Abend hast du die Peilstange im Bug deines Ruderboots um einen Meter verlängert. Neben dem Baum erreichst du den Grund nicht. Unter den Zweigen stößt die Stange schon nach einer Handbreit auf Widerstand. An der Spitze hängt ein Büschel strohgelbes Schilf.",
+      "Die Heckwelle der Fähre hebt das Schilf an. Dazwischen steckt ein verrostetes Gartentor. Ein Holzriegel schlägt gegen Eisen. Beim dritten Schlag fällt ein Apfel ins Wasser. Der Kapitän fischt ihn mit dem Kescher heraus und wirft ihn dir zu. Du halbierst ihn. An der Messerspitze bleibt ein rosa Dreieck hängen. Oma schälte diese Sorte in einem einzigen langen Streifen und verknotete die Enden.",
+      "Auf dem Messingschild am Tor steht 26. Unter der Ruderbank liegt der alte Flurplan des Dorfs. Dein erster Auftrag. Bevor der Stausee geflutet wurde, hast du jedes Tor nummeriert. Bei euch zu Hause gefielen Oma die Ziffern nicht. Sie zog die Sechs mit einem Nagel nach. Dein Finger bleibt in der zweiten Rille hängen.",
+      "An der im Plan vermerkten Stelle lässt du das Lot hinab. Zwölf Meter. Du bist genau über der alten Schwelle. Der Wind drückt dich ans Ufer, doch der Baum zieht hinaus auf den See. Du wirfst beide Apfelhälften ins Wasser, um die Strömung zu prüfen. Sie treiben mit dem Boot ans Ufer.",
+      "Du ziehst einen Kreidestrich aufs Tor und schaust auf die Uhr. Alle neunzig Sekunden neigt sich der Baum zur selben Seite. Beim dritten Mal schiebst du die Stange quer unter das Schilf. Ein gespanntes Seil gleitet von der Spitze und klatscht aufs Wasser. Noch spürst du das Zittern in der Hand, da steigt in einer fernen Bucht ein Vogelschwarm auf.",
+      "Du zeichnest den Verlauf des Seils in den Plan. Es folgt dem alten Weg zum Brunnen. In der Bucht dreht sich zwischen zwei Pfählen langsam die Kurbel einer Winde. Mit jeder Drehung kommt der Garten ein Stück näher. Am Ufer liegen kleine Stege nebeneinander. Auf jedem eine Schwelle. Die Tore fehlen.",
+      "In der Rinde der jungen Bäume am Ufer entdeckst du dieselben schildförmigen Schnitte wie am schwimmenden Apfelbaum. Eine Veredlungsstelle wurde erst heute umwickelt. Landeinwärts schnippt eine Gartenschere. Hinter dir taucht unter dem Schilf eine Blechdose auf. Darin ein gefalteter Zettel. »Ich komme die 26 holen. Warte diesmal auf mich.«"
     ],
-    "mechanic": "Zeichnen Sie den Kurs der Insel anhand der alten Vermessung ein.",
+    "mechanic": "Vergleiche die Strömung mit dem Kurs der Insel. Zeichne das alte Dorf in die heutige Seekarte ein.",
     "tasks": [
-      "Vergleichen Sie die Rinde des schwimmenden Baumes mit den Baumstümpfen."
+      "Prüfe mit dem Lot, wo früher das Tor stand.",
+      "Beobachte die Apfelhälften und den Baum. Zeichne für jeden Kurs einen Pfeil ein.",
+      "Suche am Ufer, wo das Seil endet, nach Veredlungsstellen."
     ],
-    "dialogue": "Wie können Sie den Garten bis zu seinem Besitzer zurückverfolgen?",
+    "dialogue": "Folgst du dem Geräusch der Schere oder wartest du darauf, dass jemand das Tor abholt?",
     "choices": [
       {
-        "action": "Folgen Sie dem Einlass",
-        "ending": "Ein pensionierter Gärtner pfropft die letzten verbliebenen Zweige auf Schwebebeete. Du hilfst ihr, sie in einer geschützten Bucht zu verankern. Im Oktober serviert die Fähre zum ersten Mal seit dreißig Jahren wieder rosa Apfelkuchen."
+        "action": "Weiter in die Bucht fahren",
+        "ending": "Eine Gärtnerin im Ruhestand beißt ein Stück Veredlungsband ab. »Du kommst spät.« Unter dem Arm trägt sie den Plan, den du Oma vor dreißig Jahren gegeben hast. Neben jedem Haus ist vermerkt, wie viele Edelreiser von dort stammen. Bei der 26 ein einziger Strich. Ihr macht den Baum an einem windgeschützten Steg fest und veredelt drei junge Bäume. Im Oktober schneidet der Kapitän am Fährkiosk den ersten Apfelkuchen an. Das größte Stück bekommst du."
       },
       {
-        "action": "Warten Sie am Tor",
-        "ending": "Ein Junge kommt mit dem Kanu, um reife Früchte zu sammeln. Er bringt Sie zu seiner Schule, wo jede Klasse einen schwimmenden Obstgarten pflegt. Ihre Vermessung wird zur ersten Karte eines Dorfes, das sich mit dem Wind bewegt."
+        "action": "Am Tor warten",
+        "ending": "Ein Junge paddelt im Kanu ans Tor und hakt den Arm unter den Riegel. »Letztes Jahr haben sie es ohne mich eingeholt.« Er pfeift seinen Klassenkameraden an der Winde zu. Die letzten Meter fahrt ihr gemeinsam. In der Schule hängen Fotos von den Bäumen, die jede Klasse betreut. Die Kinder heften sie mit Reißzwecken auf die Häuser in deinem ersten Plan. Du lässt ihn da, damit sie die Gärten umstecken können, wenn der Wind dreht."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Finde den alten Apfelnamen",
-      "action": "Kratz das Moos unter der Hausnummer ab",
-      "discovery": "Ins Messing ist »Rosenbacke« geritzt. Du erkennst Omas geschwungenes R.",
+      "goal": "Finde den alten Namen der Apfelsorte",
+      "action": "Kratz das Moos unter der doppelt gezogenen Sechs ab",
+      "discovery": "»Rosenbacke« ist ins Messing geritzt. Du erkennst Omas R. Der Abstrich kringelt sich wie ein verknoteter Streifen Apfelschale.",
       "consequences": [
-        "Der Gärtner ließ dich das erste Schild beschriften. Für das R brauchtest du drei Versuche.",
-        "Das Kind markierte den einzigen Baum mit Namen rot auf der Karte. Am nächsten Tag habt ihr euch nach den anderen Namen erkundigt."
+        "Die Gärtnerin reicht dir das Schild für das erste Bäumchen. Beim dritten Versuch gelingt dir der Schwung des R. Auch auf der Speisekarte der Fähre steht jetzt dein Schriftzug.",
+        "Der Junge markiert den einzigen Baum mit Namen auf deiner Karte rot. Am nächsten Tag geht ihr von Tür zu Tür und fragt nach den anderen Namen."
       ]
     }
   },
@@ -6324,37 +6333,42 @@
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
     "summary": "Dreihundert Brötchen, zwei Öfen, ein Lieferwagen. Eine Stunde und fünfzig Minuten vor Abfahrt des ersten Busses streikt die Knetmaschine.",
-    "cast": "Bäcker",
+    "cast": "Du führst die Bäckerei am Berg. Dein Fahrer war früher Bäcker. Gegenüber der Schule backt eine Kollegin.",
     "scenes": [
-      "Es ist zehn nach sechs. Auf der Theke liegt der Auftrag der Schule. Dreihundert Brötchen bis acht. In deinen Ofen oben am Hang passen alle auf einmal, aber die Fahrt dauert fünfzig Minuten. In der kleinen Bäckerei gegenüber der Schule ist der Ofen bis sieben frei. Gestern Abend hat dir die Inhaberin verraten, wo der Schlüssel liegt. Im Milchkasten.",
-      "Der Fahrer hat den Transporter bereits mit leeren Brotkisten aufgereiht. Ein sauberes Tuch im Inneren jeder Rolle verhindert, dass die Rollen am Kunststoff reiben. An kalten Morgen halten dieselben Tücher eine Teigportion warm genug, um auf der Fahrt den Hügel hinunter aufzugehen.",
-      "Die Knetmaschine ruckelt und bleibt stehen. Selbst mit einem neuen Riemen wird die erste Ladung erst um halb acht fertig. Der Fahrer steckt den Kopf zur Tür herein. »Warum warten? Ich kann den Teig gleich mitnehmen.« Du rufst die Bäckerin an. Hundertfünfzig Brötchen schafft sie bis acht. Mehr nicht.",
-      "Auf dem Bestellformular hat die Schulsekretärin neben die Hälfte der Namen einen kleinen Bus gezeichnet. Eine Fettlinie verläuft durch die Abfahrtszeit. Die andere Bäckerin hört die Schulklingel an ihrer Hintertür und bietet an, mit einem sauberen Exemplar über die Straße zu gehen.",
-      "Als der Schulleiter anruft, hörst du Kinderstimmen. Die Hälfte fährt um acht ins Museum. Die anderen können um neun essen. Ohne zwei Unterschriften unter dem neuen Zeitplan kostet die Verspätung eine Wochenration Sprit. Der Schulleiter hat den Stift in der Hand, der Fahrer die Hand auf der Hupe."
+      "Um 6.10 Uhr macht die Knetmaschine einen Satz und bleibt stehen. Ein Stück vom Antriebsriemen landet auf dem Bestellzettel. Links und rechts vom Fettfleck sind zwei Zahlen zu lesen. Dreihundert Brötchen. Acht Uhr.",
+      "Die ersten hundertfünfzig hast du schon rund gewirkt und mit sauberen Tüchern abgedeckt. Für ebenso viele reicht der Teig in der Maschine. Dabei haben sich Wasser und Mehl kaum vermischt. Dein Lehrling holt den Ersatzriemen aus der Kasse. »War der hier nicht zu kurz?«",
+      "Der Fahrer des Lieferwagens hat früher mit dir am selben Backtrog gestanden. Er greift schon nach dem Wasserhahn, um sich die Hände zu waschen. Dann zeigt er auf die Kisten an der Tür. »Bleib ich hier, können wir an zwei Trögen gleichzeitig kneten. Fahr ich runter, kann der erste Teig unterwegs gehen.«",
+      "Fünfzig Minuten vom Berg bis zur Schule. So lange hat es auch mit vier neuen Reifen gedauert. Fünf Minuten fürs Einladen, fünf fürs Ausladen. Sobald der Fahrer losfährt, fehlt er dir in der Backstube, bis er wieder da ist.",
+      "Die Bäckerin gegenüber der Schule nimmt den Anruf mit dem Ellbogen an. Ihr größter Kunde hat heute früh abgesagt. Von 7.10 bis 7.40 Uhr ist ihr Ofen frei. Genau hundertfünfzig Brötchen. »Wir teilen den Erlös. Ich trag sie selbst rüber. Aber wenn ich morgen wieder nur die Aufträge kriege, die du nicht schaffst, lassen wir es lieber gleich.«",
+      "Der Schulleiter schickt eine saubere Kopie der Bestellung. Neben hundertfünfzig Namen ist ein kleiner Bus eingezeichnet. Abfahrt zum Museum um acht. Die anderen können um neun frühstücken. Eine Lehrerin hat in kleiner Schrift dazugesetzt: »Die erste Pause ist erst mittags. Bitte schicken Sie die Kinder nicht hungrig los.«",
+      "Ein leerer Bus fährt am Fenster vorbei. Jeden Morgen der erste aus dem Depot auf dem Weg zur Schule. Dein Fahrer zeigt auf die Haltebucht für den nächsten. »Der Museumsbus kommt um sieben hier vorbei. Sie nehmen die Brötchen mit.« In deinen Ofen passen alle dreihundert. Damit die ersten hundertfünfzig um 6.55 Uhr fertig sind, muss der Fahrer aber mit anpacken.",
+      "Allein schaffst du die zweite Ladung bis 7.50 Uhr. Zu zweit seid ihr um 7.30 Uhr fertig. Der Schulleiter braucht für jede Änderung eure beiden Unterschriften. Sonst kostet dich die Vertragsstrafe den Sprit für eine Woche. Dein Lehrling hängt zwei leere Blätter neben die Uhr. Auf eins schreibt er »Lenkrad«, aufs andere »Backtisch«."
     ],
-    "mechanic": "Rechne fünfzig Minuten für die Fahrt ein. Der Schulbus kommt auch an deiner Bäckerei vorbei.",
+    "mechanic": "Stell die Uhr auf 6.10 Uhr. Rechne pro Fahrt fünfzig Minuten, dazu je fünf fürs Ein- und Ausladen. Unterwegs kann der Fahrer keinen Teig kneten.",
     "tasks": [
-      "Versorge die erste Gruppe bis acht und den Rest bis neun. Lass dir den neuen Plan unterschreiben."
+      "Berechne, wann der Wagen wieder oben ist, wenn die erste Ladung ins Tal fährt.",
+      "Markiere die Abholzeit des Museumsbusses, falls der Fahrer bleibt.",
+      "In beiden Plänen braucht die Museumsgruppe bis acht ihr Frühstück, der Rest bis neun. Hol beide Unterschriften ein."
     ],
-    "dialogue": "Welchen Plan legst du zur Unterschrift vor?",
+    "dialogue": "Teilst du den Erlös oder vertraust du darauf, dass ihr den Bus in fünf Minuten beladen könnt?",
     "choices": [
       {
         "action": "Den Auftrag teilen",
-        "ending": "Der Schulleiter bestätigt zwei Lieferzeiten. Die Hälfte des Teigs fährt ins Tal. Während die erste Gruppe warme Brötchen bekommt, holt der Fahrer die zweite Ladung ab. Um neun ist der letzte Korb in der Schule. Ihr teilt euch den Erlös und den nächsten Monatsauftrag."
+        "ending": "Um 6.15 Uhr fährt der Wagen los. Um 7.10 Uhr steht die letzte Kiste auf dem Backtisch der Kollegin. Der Fahrer kehrt sofort um. Noch während die Brötchen backen, schickst du ihr einen Vertrag, der auch den nächsten Monatsauftrag teilt. Um 7.40 Uhr trägt sie die Brötchen zur Schule. Um acht steht der Wagen vor der Tür. Fünf Minuten laden, fünfzig fahren, fünf ausladen. Punkt neun hebt der Schulleiter die letzte Kiste heraus. Beim Frühstück unterstreichst du die vier Fünfen auf der Rückseite des Zettels. Übersiehst du eine, hast du auf dem Papier fünf Minuten übrig."
       },
       {
-        "action": "Frühstück am Hang anbieten",
-        "ending": "Der Schulleiter ändert die Lieferadresse. Als das erste Blech aus dem Ofen kommt, jubeln die Kinder vor der Bäckerei. Der Lieferwagen erreicht die Schule rechtzeitig. Nachmittags fährt der Fahrer zum Museum, um die Bleche aus dem Bus zu holen."
+        "action": "Den Bus an der Bäckerei halten lassen",
+        "ending": "Der Fahrer bindet sich die Schürze um und bereitet die ersten Bleche vor. Du nimmst dir den restlichen Teig vor. Um 6.55 Uhr kommen die Brötchen aus dem Ofen. Fünf Minuten, um die Bleche an die Haltestelle zu tragen. Um 7.05 Uhr fährt der beladene Bus los. Um 7.55 Uhr ist er an der Schule. Fünf Minuten später hat jedes Kind der Museumsgruppe ein Brötchen. Der Lieferwagen fährt um 7.35 Uhr mit der zweiten Ladung los. Um 8.30 Uhr bist du in der Schulküche, eine halbe Stunde zu früh. Auf dem Lieferschein der Lehrerin fehlt für alle sechs Bleche im Bus die Rückgabebestätigung."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Finde die fehlenden Bleche",
-      "action": "Dreh den alten Lieferschein um",
-      "discovery": "Hinten ist ein Museumsstempel. Der Hausmeister bringt mittags leere Kisten zur Schule.",
+      "goal": "Spür die fehlenden Bleche auf",
+      "action": "Dreh den Lieferschein von letzter Woche um",
+      "discovery": "Ein Museumsstempel und eine Telefonnummer. Der Hausmeister bringt mittags Unterlagen zur Schule. Er erklärt sich bereit, die Bleche zu zählen und den Empfang zu quittieren.",
       "consequences": [
-        "Auf dem Rückweg nimmt er die Bleche mit. Vom ersten gemeinsamen Gewinn lassen die Bäcker die Bleche nummerieren.",
-        "Als der Fahrer am Museum ankommt, sind die Bleche schon unterwegs. Zum ersten Mal hat er Zeit für die Ausstellung."
+        "Mittags bringt der Hausmeister die Bleche von letzter Woche. Vom ersten gemeinsamen Erlös lasst ihr in jedes Blech eine Nummer stanzen.",
+        "Mittags kommt ein Foto vom Museum. Alle sechs Bleche liegen im Wagen des Hausmeisters. In der gewonnenen Zeit tauscht dein Lehrling den zu kurzen Riemen um. Morgen bleibt dir die Rechnerei erspart."
       ]
     }
   },
@@ -6366,38 +6380,43 @@
     "genre": "Fiktion",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Seit vierzig Jahren lässt ein Schneider in jeder Schuluniform einen Zentimeter Stoff übrig.",
-    "cast": "Tochter des Schneiders",
+    "summary": "In den Ärmeln der Schuljacken hat dein Vater die Geheimnisse der Kinder festgehalten. Ein Junge hat Einspruch eingelegt.",
+    "cast": "Die Tochter des Schneiders und ein alter Kunde ihres Vaters",
     "scenes": [
-      "An dem Morgen, als Sie den Laden erben, bringt ein Mann eine winzige Marinejacke mit. Er möchte, dass die Ärmel für seinen Enkel verlängert werden. Im Inneren der Manschette finden Sie eine Zeile mit der sorgfältigen Handschrift Ihres Vaters.",
-      "Die Tinte ist zur Farbe von schwachem Tee verblasst. Alle paar Wörter verläuft eine Masche sauber zwischen zwei Buchstaben. Der alte Mann setzt seine Lesebrille auf und verfolgt die Stiche mit einem dicken Fingernagel, wobei er am Ende jeder Linie innehält, damit der Ärmel umgedreht werden kann.",
-      "Die Worte beschreiben einen Jungen, der seine erste Jacke bezahlte, indem er den Boden fegte. Der Mann erinnert sich an den Besen. Er hatte vergessen, wie oft dein Vater ihn nach Ladenschluss bleiben ließ, um das Lesen zu üben.",
-      "Aus dem Hinterzimmer holt er einen Besen hervor, dessen Stiel ihm kaum bis zur Hüfte reicht. Unter den Borsten befindet sich noch eine Reihe ungleichmäßiger Bleistiftstriche. Als Junge schrieb er jeden Abend ein neues Wort auf den Stiel, bevor er den Besen weglegte.",
-      "Bis zum Abend haben Sie sechs weitere Handschellen geöffnet. Jedes enthält einen kleinen Bericht über eine Freundlichkeit. Der Vermieter kommt, um die Schlüssel abzuholen. Sie haben bereits einen Job in einer anderen Stadt angenommen."
+      "An der Ladentür klebt dein Schild: »Geschlossen«. Ein Mann bückt sich, schaut darunter hindurch und drückt eine kleine dunkelblaue Schuljacke an die Scheibe. Beide Taschen sind nach außen gekehrt. Wer deinem Vater eine Hose zum Flicken brachte, musste erst die Taschen leeren. Eine Münze im Nähwerk konnte teuer werden. Der Mann kennt sich aus.",
+      "»Meinem Enkel passt sie wie angegossen. Bis auf die Ärmel.« Du hast die Kleiderbügel schon eingepackt und das Wasser aus dem Bügeleisen gegossen. Morgen früh fängst du in einer anderen Stadt an. Sein Daumen sucht die Naht am Ärmel. Zieht er am falschen Faden, trennt er das ganze Futter auf. Du schließt auf.",
+      "Dein Vater schlug die Zugabe immer nach innen um und legte einen Streifen weißen Baumwollstoff darunter. Du dachtest, das sei wegen der alten Bügelfalte, die man sonst beim Verlängern sehen würde. Mit der Scherenspitze löst du drei Stiche. Der Stoff rollt sich in deine Hand. Eine Zeile Schrift, die Tinte blass wie dünner Tee. Jeder Stich sitzt genau zwischen zwei Buchstaben.",
+      "»Seine erste Jacke hat er sich mit Fegen verdient.« Der Mann schiebt die Brille auf die Nasenspitze. »Da hat er sich geirrt.« Aus der Brieftasche holt er eine zweimal gefaltete Quittung. Stoff, Knöpfe, Arbeitslohn. Unter dem Stempel »Bezahlt« die Unterschrift deines Vaters. »Die Jacke hat meine Mutter bezahlt. Ich hatte andere Schulden bei ihm.«",
+      "Er zeigt auf die Türglocke. Abends wickelte dein Vater Watte um den Klöppel, damit der Junge nicht bei jedem Kunden aufsprang. Zu Hause lachten die kleinen Brüder, wenn er laut las. Hier blieb er am Tisch sitzen, bis er eine ganze Zeitungsspalte geschafft hatte. Erst dann fegte er.",
+      "Im Hinterzimmer findet ihr zwischen dem Stahlschrank und der Wand einen Besen, der ihm kaum bis zur Hüfte reicht. Jeden Abend schrieb er ein neues Wort auf den Stiel, ehe er den Besen wegstellte. Ganz unten »im«. Ein Stück darüber »Bahnhof«. Direkt unter dem Stoffgriff »Geschicklichkeit«. Er liest das Wort, ohne zu stocken. Du zählst die Buchstaben noch mal nach.",
+      "Du drehst den Ärmel, um den Heftfaden abzuschneiden. Auf der Rückseite des Streifens kommt eine zweite Zeile zum Vorschein. Eine andere Handschrift. »Einspruch. Meine Mutter hat bezahlt.« Der Mann rückt die Brille zurecht. »Das hatte ich ganz vergessen, dass ich das geschrieben habe.«",
+      "Im Beutel mit den nicht abgeholten Sachen unter dem Ladentisch stecken sechs weitere Schuljacken. Du liest die Namen vor. Beim dritten greift er zum Telefon. Beim vierten hält er inne. »Die kommt nicht. Sollen wir ihre Tochter anrufen?« Jetzt klopft der Vermieter ans Fenster. Den Schlüssel kannst du bis Mitternacht in der Apotheke gegenüber abgeben. Auf dem Tisch liegen sieben Jacken, eine Schere und deine Fahrkarte für den letzten Bus."
     ],
-    "mechanic": "Lesen Sie dem Besitzer eine Notiz vor.",
+    "mechanic": "Vergleiche die Schrift auf beiden Seiten des Stoffs mit der Quittung. Wer hat welche Zeile geschrieben?",
     "tasks": [
-      "Entscheiden Sie, welche Erinnerungen zum Laden und welche zu den Kindern gehören."
+      "Trenne den Ärmelsaum auf, ohne ins Futter zu schneiden.",
+      "Frag den Mann nach der Schuld, die unter den drei Posten auf der Quittung fehlt.",
+      "Entscheide, was du vor dem letzten Bus noch schaffst. Gib den Schlüssel in der Apotheke ab."
     ],
-    "dialogue": "Was machen Sie mit dem letzten Zentimeter Stoff?",
+    "dialogue": "Machst du die Jacke für den Enkel fertig oder suchst du die Besitzer der anderen sechs?",
     "choices": [
       {
-        "action": "Beenden Sie die Jacke des Enkels",
-        "ending": "Sie nähen einen leeren Baumwollstreifen in die Manschette. Der Großvater schreibt die erste Zeile selbst. Jahre später kommt an Ihrer neuen Adresse ein Paket an, das eine Hülle enthält, die mit drei Generationen Handschrift bedeckt ist."
+        "action": "Die Jacke des Enkels fertig nähen",
+        "ending": "Du lässt die Ärmel aus und nähst den Streifen wieder ein. In den anderen Ärmel kommt ein frischer Baumwollstreifen. Der Großvater schreibt: »Diese Jacke habe ich meinem Enkel geschenkt.« Als du abschließt, steckt er die sechs Namen ein. Jahre später kommt ein Päckchen an deine neue Adresse. Darin ein einzelner Ärmel. Unter dem Satz des Großvaters hat der Junge selbst Einspruch eingelegt. »Stimmt, aber in allen Ferien wolltest du sie wiederhaben.« Ganz unten, in einer dritten Handschrift, zwei Wörter. »Jetzt meine.«"
       },
       {
-        "action": "Laden Sie die ehemaligen Schüler ein",
-        "ending": "Sie bringen Uniformen in Einkaufstüten und Keksdosen mit. Um Mitternacht ist der leere Laden voller Leute, die sich gegenseitig vorlesen. Wer als Letzter geht, nimmt den Besen und fegt den Boden."
+        "action": "Die früheren Schulkinder einladen",
+        "ending": "Du gibst die Fahrkarte zurück und buchst einen Platz im ersten Zug am Morgen. Die Gäste trennen ihre Ärmel selbst auf. Die Tochter der vierten Kundin ruft ihre Mutter an, bevor sie den Streifen liest. »Erzähl erst du. Dann schau ich nach.« Um Mitternacht ist nur diese eine Naht noch zu. Die beiden reden immer noch. Der Großvater fegt. Die Ärmelmaße des Enkels steckt er zum Maßband, um sie dir an die neue Adresse zu schicken."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
       "goal": "Finde den ersten Schüler des Schneiders",
-      "action": "Wickle den Besenstiel aus",
-      "discovery": "Im Holz steht ungelenk der Name des Kunden. Den letzten Buchstaben hat dein Vater vollendet.",
+      "action": "Wickle den Stoff vom Besenstiel",
+      "discovery": "Unter dem Stoff steht in krakeliger Schrift der Name des Kunden. Den letzten Buchstaben hat dein Vater zu Ende geschrieben. Beim zweiten Versuch führt der Junge den Stift genau über die Linie deines Vaters.",
       "consequences": [
-        "Diesmal überließ der Großvater den letzten Buchstaben seinem Enkel.",
-        "Als der Mann den Besen nahm, wurde es still. Im Stehen gab er seine erste Lesestunde."
+        "Der Großvater hatte den letzten Buchstaben seiner Unterschrift offengelassen. Auf dem Ärmel im Päckchen ist dieser eine Buchstabe in drei Farben nachgezogen.",
+        "Der Besen geht von Hand zu Hand. Der Großvater zerlegt »Geschicklichkeit« in Silben und lässt dich das Wort vorlesen. Zum ersten Mal gibt er hier selbst Unterricht."
       ]
     }
   },
