@@ -7573,46 +7573,53 @@
     "genre": "Fiktion",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Zwei Cousins teilen einen geerbten Hof, indem sie das Spiel spielen, das sie als Kinder erfunden haben.",
-    "cast": "Älterer Cousin",
+    "summary": "Du hast mit deinem Cousin einen Hof geerbt. Als eine Linie den Brunnen in zwei Hälften teilt, fällt euch beiden ein längst vergessenes Spiel ein.",
+    "cast": "Du bist der Ältere. Du hast immer die Punkte aufgeschrieben. Cem hat deinem Heft nie getraut.",
     "scenes": [
-      "Der Notar zeichnet eine gerade Linie durch den Brunnen. Ihr Cousin schüttet leise einen Beutel Aprikosenkerne auf den Schreibtisch. In Ihrem alten Spiel konnte ein Stein jedes Stück Boden beanspruchen, auf dem er aufhörte zu rollen.",
-      "Ein Stein entwischt über den polierten Schreibtisch und landet in der offenen Aktentasche des Notars. Zum ersten Mal an diesem Morgen sind sich die Cousins und Cousinen über etwas einig. Durch die strengen Spielregeln gehört die Aktentasche nun der Familie. Der Notar gibt den Stein zurück und bietet an, den Hof zu besichtigen.",
-      "Sie verbringen den Nachmittag damit, Steine von der Haustür aus zu rollen. Der unebene Bodenbelag schickt fast alle in die gleiche Ecke. Unter einer losen Platte finden Sie die Blechdose, in der Sie Ihre Kindheitsgewinne aufbewahrt haben.",
-      "Der Deckel der Box ist verrostet. Ein wenig Öl aus der Küche lockert es und der Geruch von Sommermarmelade steigt aus einem Bündel Papier am Boden auf. Zwei Zahnreihen haben kleine Dellen in derselben Blechpfeife hinterlassen.",
-      "Darin liegen zwei Zettel, die dem Cousin ersten Grades, der pfeifen lernt, den Hof versprechen. Dein Cousin hat den ganzen Nachmittag durch die Zähne gepfiffen. Er wartet darauf, dass Sie es bemerken."
+      "Als der Notar das Lineal wegnimmt, liegt der Wasserhahn auf deiner Seite und das Becken auf Cems. „Zum Händewaschen muss ich dich dann jedes Mal um Erlaubnis bitten“, sagt Cem. „Und bevor du aufdrehst, musst du mich fragen, ob noch Wäsche im Becken liegt.“",
+      "Er zieht einen roten Beutel aus der Tasche. Schon beim Anblick der Kordel wandert deine Hand an die Tischkante. Den Daumen hinter der Linie lassen. Jeder rollt einen Aprikosenkern. Wo deiner liegen bleibt, gehört der Boden dir. Treffen sich beide auf derselben Platte, gehört sie euch gemeinsam.",
+      "Ein Kern flitzt über die polierte Tischplatte in die offene Aktentasche des Notars. Zum ersten Mal an diesem Vormittag seid ihr euch einig. Nach den Spielregeln gehört die Tasche jetzt der Familie. Der Notar gibt den Kern zurück und schlägt eine Ortsbesichtigung vor.",
+      "Im Hof fängst du an. Dein Kern rollt über den Schatten der Wäscheleine ins linke Eck. Cems auch. In der vierten Runde zieht der Notar sein Jackett aus und geht auf der Schwelle in die Hocke. „Was ist denn da in der Ecke?“ Das Pflaster hat sich mit den Jahren einseitig gesenkt. Viermal habt ihr beide dieselbe Platte gewonnen.",
+      "Der Notar geht ins Büro zurück, um neue Pläne zu holen. Du drückst mit der flachen Hand auf die Platte. Das andere Ende kippt hoch. Cem hält es mit dem Fuß fest. Darunter liegt die Keksdose mit den Schätzen, die ihr als Kinder gewonnen habt.",
+      "Der Deckel ist festgerostet. Mit etwas Öl aus der Küche bekommst du ihn auf. Die Papiere auf dem Boden der Dose riechen nach eingekochten Sommerfrüchten. Auf der Blechpfeife erkennt ihr beide eure Zahnabdrücke.",
+      "Du ziehst zwei zusammengerollte Zettel aus der Pfeife. Deine Schrift und Cems. „Wer zuerst ohne Pfeife pfeifen kann, kriegt den Hof.“ Schon mit neun hast du deine Unterschrift mit dem langen Schwung beendet, den du heute noch machst. Auf Cems Zettel steht ein Datum. Der Tag, an dem seine Familie bei euch auszog.",
+      "Während ihr auf den Möbelwagen gewartet habt, habt ihr die Platten gezählt. Deine Mutter und deine Tante schrieben alle neuen Adressen auf. Cem wollte seine Telefonnummer nicht dazuschreiben. „Komm ans Tor und ruf. Wenn ich nicht aufmache, mach das hier.“ Er legte einen Finger an den Mund, blies die Backen auf und zeigte einen Zahn.",
+      "Den ganzen Nachmittag hast du geglaubt, das dünne Pfeifen käme vom Wasserkessel. Du schaust zum Herd. Er ist aus. Cem lehnt an der gegenüberliegenden Mauer, die Hände in den Taschen, und pfeift durch die Zähne. Auch als du ihn anschaust, pfeift er weiter.",
+      "Der Notar kommt mit zwei Plänen ohne Trennlinie zurück. „Euer Spiel kann ich nicht beurkunden. Aber wenn ihr euch einig seid, können wir das einzeichnen.“ Cem legt die letzten beiden Kerne auf die Schwelle. „Wir wissen beide, wer es zuerst konnte.“"
     ],
-    "mechanic": "Rekonstruieren Sie die Regeln, bevor Sie die Platte verschieben.",
+    "mechanic": "Zeichnet einen Plan, der euer Versprechen und eure heutigen Bedürfnisse berücksichtigt.",
     "tasks": [
-      "Entscheiden Sie, ob das Kindheitsversprechen noch zählt."
+      "Erinnere dich an die Regel für zwei Kerne auf derselben Platte.",
+      "Vergleiche die beiden Zettel aus der Dose.",
+      "Zeige, wie ihr beide zum Hahn und zum Becken kommt."
     ],
-    "dialogue": "Wie regeln Sie das Erbe?",
+    "dialogue": "Wie teilt ihr den Hof auf?",
     "choices": [
       {
-        "action": "Halten Sie das Versprechen ein",
-        "ending": "Dein Cousin übernimmt den Hof und überlässt dir die Räume darüber. Jeden Abend pfeift er von unten, bis man einen Korb für die Aprikosen herunterlässt. Im August bewegt sich der Korb ohne Signal."
+        "action": "Das Versprechen halten",
+        "ending": "Cem bekommt den Hof, du die Zimmer oben. Den Zugang zur Treppe und zum Brunnen zeichnet ihr gemeinsam ein. „Wann hast du’s gelernt?“ „Im Möbelwagen. Noch bevor wir am Ende der Straße waren.“ Den Sommer über pfeift er jeden Abend, bis du einen Korb aus dem Fenster lässt. Er füllt ihn mit Aprikosen. Im August senkt sich der Korb wie von selbst. Ihr kennt beide die Uhrzeit."
       },
       {
-        "action": "Spielen Sie eine letzte Runde",
-        "ending": "Du drehst die Platte um. Die Steine rollen in alle Richtungen. Der Notar kehrt zurück und stellt fest, dass Sie einen einzigen gewundenen Weg durch beide Grundstücke zeichnen, der breit genug ist, um zwei Stühle neben dem Brunnen zu platzieren."
+        "action": "Noch eine Runde spielen",
+        "ending": "Ihr dreht die Platte mit der glatten Seite nach oben. Dein Kern bleibt am Hahn liegen, Cems am Beckenrand. Als der Notar die Zeichnung vom Morgen hervorholt, müsst ihr lachen. Diesmal zählen auch die ersten vier Runden. Von der gemeinsamen Ecke aus zeichnet ihr einen gewundenen Weg zu beiden Türen. Am Brunnen wird er breit genug für zwei Stühle. „Gib mir das Heft“, sagt Cem und schreibt zum ersten Mal unter deine Zahlen „Stimmt“."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Stellen Sie die alte Pfeife wieder her",
-      "action": "Welchen Teil des Kindheitsversprechens können Sie testen, ohne die Grenzsteine zu verschieben?",
+      "goal": "Halte die Zettel gegen das Licht.",
+      "action": "Wie kannst du prüfen, ob die Zettel einmal zusammengesteckt waren?",
       "investigation": {
-        "clue": "Das Papier riecht nach Trockenfrüchten. Auf der Rückseite befinden sich drei grobe Löcher in unterschiedlichen Höhen, im gleichen Abstand wie die Bleistiftlinien an der Küchenwand Ihrer Tante.",
+        "clue": "Auf beiden Zetteln sind drei Nadellöcher. Bei einem sind die Papierfasern um die Löcher eingedrückt, beim anderen stehen sie ab.",
         "options": [
-          "Die Melodie steht auf der Rückseite des Papiers",
-          "Der aktuelle Preis des Hofes"
+          "Die Zettel aufeinanderlegen und die Lage der Löcher vergleichen",
+          "Nur das Datum auf Cems Zettel lesen"
         ],
         "answer": 0
       },
-      "discovery": "Die ersten drei Noten sind Löcher, die mit einer Nadel gebohrt werden. Halten Sie das Papier gegen die Sonne und die Melodie erscheint an der Wand, wo Ihre Tante Ihnen beiden das Pfeifen beigebracht hat.",
+      "discovery": "Die Löcher decken sich genau. Durch beide Zettel fallen drei Lichtpunkte auf die Mauer. Deine Tante hatte sich die Zettel damals beim Warten am Tor an den Rockbund gesteckt.",
       "consequences": [
-        "Dein Cousin pfeift die erste Halbzeit und wartet. Jeden Morgen antwortest du von der anderen Seite der Mauer, bevor du das Tor öffnest.",
-        "Die Steine verteilen sich über das Lichtmuster. Das jüngste Kind im Hof pfeift beide Hälften, bevor einer von euch einen Punkt beanspruchen kann."
+        "Cem erinnert sich, was seine Mutter sagte, als sie die Zettel zurückgab. „Wer es zuerst kann, bringt es dem anderen bei.“ Am Abend gehst du zur ersten Unterrichtsstunde nach unten.",
+        "Cems Tochter legt die Hand auf die drei Lichtpunkte an der Mauer. Sie pfeift. „Was hab ich gewonnen, ohne einen Kern zu rollen?“ Ihr steht beide auf und holt ihr noch einen Stuhl."
       ]
     }
   },

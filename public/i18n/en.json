@@ -7573,46 +7573,53 @@
     "genre": "Fiction",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Two cousins divide an inherited courtyard by playing the game they invented as children.",
-    "cast": "Older cousin",
+    "summary": "You and your cousin have inherited a courtyard. The sight of a line cutting the fountain in half reminds you both of a game you haven’t played in years.",
+    "cast": "You’re the older cousin. You always kept score. Cem never trusted your book.",
     "scenes": [
-      "The notary draws a straight line through the fountain. Your cousin quietly empties a pouch of apricot stones onto the desk. In your old game a stone could claim any patch of ground where it stopped rolling.",
-      "One stone escapes across the polished desk and lands in the notary's open briefcase. For the first time that morning the cousins agree on something. By the strict rules of the game the briefcase now belongs to the family. The notary hands back the stone and offers to visit the courtyard.",
-      "You spend the afternoon rolling stones from the doorstep. The uneven paving sends almost every one towards the same corner. Under a loose slab you find the tin box where you kept your childhood winnings.",
+      "When the notary lifts his ruler, the tap is on your side of the line and the basin on Cem’s. “I’ll have to ask you every time I want to wash my hands,” says Cem. “And you’ll have to ask if I’ve left any washing in there before you turn on the tap.”",
+      "He takes a red pouch out of his pocket. At the sight of the drawstring your hand goes straight to the edge of the desk. Thumb behind the line. Roll one apricot stone each. You own the spot where yours stops. If they land in the same place, you share it.",
+      "One stone skitters across the polished desk into the notary’s open briefcase. For the first time all morning you agree on something. Under the rules the briefcase now belongs to the family. The notary hands back the stone and suggests a visit to the courtyard.",
+      "You go first. Your stone rolls past the shadow of the washing line and into the left corner. So does Cem’s. By the fourth round the notary has taken his jacket off and squatted on the threshold. “What’s in that corner?” The paving has settled to one side over the years. You’ve both won the same slab four times.",
+      "The notary goes back to his office for fresh plans. You press your palm against the slab. The other end tips up. Cem holds it with his foot. Underneath sits the biscuit tin where you stashed your childhood winnings.",
       "The lid has rusted to the box. A little oil from the kitchen loosens it and the smell of summer preserves rises from a wad of paper at the bottom. Two sets of teeth have left small dents in the same tin whistle.",
-      "Inside are two slips of paper promising the courtyard to the first cousin who learns to whistle. Your cousin has been whistling through his teeth all afternoon. He waits for you to notice."
+      "You coax two rolls of paper out of the whistle. One in your handwriting, the other in Cem’s. “First to whistle without the whistle gets the courtyard.” At nine you already gave your signature the long tail you still use. Cem dated his slip. The day his family moved out of your house.",
+      "You counted slabs that day while you waited for the lorry. Your mother and your aunt were writing down everyone’s new address. Cem wouldn’t put his phone number on the paper. “Come to the gate and call me. If I don’t answer, do this.” He put a finger to his mouth, puffed out his cheeks and showed you a tooth.",
+      "All afternoon you’ve been blaming that high whistle on the kettle. You glance at the stove. It’s off. Cem leans against the opposite wall, hands in his pockets, whistling through his teeth. He goes right on whistling as you watch.",
+      "The notary returns with two unmarked plans. “I can’t put your game in the deeds. But if you both want the same thing we can draw it up.” Cem sets the last two stones on the threshold. “We both know who learned first.”"
     ],
-    "mechanic": "Reconstruct the rules before moving the slab.",
+    "mechanic": "Draw a plan you can both agree on, taking the old promise into account.",
     "tasks": [
-      "Decide whether the childhood promise still counts."
+      "Recall what happens when two stones land on one slab.",
+      "Compare the two slips in the tin.",
+      "Show how both of you will reach the tap and basin."
     ],
     "dialogue": "How will you settle the inheritance?",
     "choices": [
       {
         "action": "Honour the promise",
-        "ending": "Your cousin takes the courtyard and gives you the rooms above it. Every evening he whistles from below until you lower a basket for the apricots. By August the basket travels without a signal."
+        "ending": "Cem gets the courtyard and you get the upstairs rooms. Together you mark access to the steps and the fountain. “When did you learn?” you ask. “In the lorry. Before we got to the end of the street.” Every evening that summer he whistles until you lower a basket from your window. He fills it with apricots. By August the basket seems to go down of its own accord. You both know the hour."
       },
       {
-        "action": "Play one final round",
-        "ending": "You turn the slab over. The stones roll in every direction. The notary returns to find you drawing a single winding path through both properties, wide enough for two chairs beside the fountain."
+        "action": "Play a final round",
+        "ending": "You turn the slab smooth side up. Your stone stops at the tap, Cem’s on the rim of the basin. When the notary produces the morning’s drawing you both laugh. This time you count the first four rounds too. From the shared corner you draw a winding path to both doors, broadening it at the fountain to make room for two chairs. “Give me the book,” says Cem. For the first time he writes “Score correct” under your figures."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Recover the old whistle",
-      "action": "Which part of the childhood promise can you test without moving the boundary stones?",
+      "goal": "Hold the slips up to the light",
+      "action": "What might tell you whether the two slips were once pinned together?",
       "investigation": {
-        "clue": "The paper smells of dried fruit. On the back are three rough holes at different heights, the same distance apart as the pencil lines on your aunt’s kitchen wall.",
+        "clue": "Each slip has three pinholes. The paper fibres dip in around the holes on one slip and poke out of the other.",
         "options": [
-          "The tune written on the back of the paper",
-          "The current price of the courtyard"
+          "Lay the slips together and see if the holes line up",
+          "Look only at the date on Cem’s slip"
         ],
         "answer": 0
       },
-      "discovery": "The first three notes are holes made with a pin. Hold the paper against the sun and the tune appears on the wall where your aunt taught you both to whistle.",
+      "discovery": "They line up perfectly. Three spots of light shine through both slips onto the wall. Your aunt pinned the slips to her waistband while she waited at the gate that day.",
       "consequences": [
-        "Your cousin whistles the first half and waits. Every morning you answer from the other side of the wall before opening the gate.",
-        "The stones scatter across the pattern of light. The youngest child in the courtyard whistles both halves before either of you can claim a point."
+        "Cem remembers what his mother said when she gave the slips back. “Whoever learns first has to teach the other one.” That evening you go downstairs for your first lesson.",
+        "Cem’s daughter covers the three bright dots with her palm. She whistles. “What do I win if I didn’t roll a stone?” You both get up to fetch her another chair."
       ]
     }
   },

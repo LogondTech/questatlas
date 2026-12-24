@@ -7573,46 +7573,53 @@
     "genre": "Ficción",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Dos primos dividen un patio heredado jugando al juego que inventaron cuando eran niños.",
-    "cast": "prima mayor",
+    "summary": "Tu primo y tú habéis heredado un patio. Al ver una raya que parte la fuente por la mitad os acordáis de un juego al que hace años que no jugáis.",
+    "cast": "Eres el mayor de los dos. Siempre llevabas la cuenta de los puntos. Cem nunca se fio de tu cuaderno.",
     "scenes": [
-      "El notario traza una línea recta a través de la fuente. Tu prima vacía silenciosamente una bolsa de huesos de albaricoque sobre el escritorio. En tu antiguo juego, una piedra podía reclamar cualquier trozo de terreno donde dejara de rodar.",
-      "Una piedra se escapa por el pulido escritorio y aterriza en el maletín abierto del notario. Por primera vez esa mañana los primos coinciden en algo. Según las estrictas reglas del juego, el maletín ahora pertenece a la familia. El notario le devuelve la piedra y se ofrece a visitar el patio.",
-      "Pasas la tarde rodando piedras desde la puerta. El pavimento irregular hace que casi todos vayan hacia la misma esquina. Debajo de una losa suelta encuentras la caja de hojalata donde guardabas las ganancias de tu infancia.",
-      "La tapa se ha oxidado en la caja. Un poco de aceite de cocina lo suelta y el olor a conserva de verano se eleva desde un fajo de papel en el fondo. Dos juegos de dientes han dejado pequeñas abolladuras en el mismo silbato.",
-      "En el interior hay dos trozos de papel que prometen el patio al primo hermano que aprende a silbar. Tu primo ha estado silbando entre dientes toda la tarde. Él espera que te des cuenta."
+      "Cuando el notario levanta la regla, el grifo de la fuente queda de tu lado y la pila del de Cem. «Tendré que pedirte permiso para lavarme las manos», dice Cem. «Y tú, antes de abrir el grifo, tendrás que preguntarme si he dejado ropa en remojo».",
+      "Se saca del bolsillo una bolsa roja. En cuanto ves el cordón, la mano se te va sola al borde del escritorio. El pulgar detrás de la raya. Cada uno echa a rodar un hueso de albaricoque. La losa en la que se pare el tuyo es tuya. Si caen los dos en la misma, es de los dos.",
+      "Un hueso cruza la madera pulida y cae en el maletín abierto del notario. Por primera vez en toda la mañana estáis de acuerdo. Según las reglas, el maletín pertenece ahora a la familia. El notario devuelve el hueso y propone ir a ver el patio.",
+      "Empiezas tú. Tu hueso rebasa la sombra del tendedero y va a parar a la esquina izquierda. El de Cem también. A la cuarta ronda el notario se quita la chaqueta y se pone en cuclillas en el umbral. «¿Qué hay en ese rincón?» Con los años el suelo ha cedido de un lado. Habéis ganado los dos la misma losa cuatro veces.",
+      "El notario vuelve al despacho a buscar otras copias del plano. Aprietas la losa con la palma. El otro extremo se levanta y Cem lo sujeta con el pie. Debajo está la lata de galletas donde escondíais de niños lo que ganabais.",
+      "El óxido ha pegado la tapa a la lata. La aflojas con un poco de aceite de la cocina. Del montón de papeles del fondo sube un olor a mermelada de verano. En el mismo silbato de hojalata cada uno reconoce las marcas de sus dientes.",
+      "Sacas del silbato dos papelitos enrollados. Uno con tu letra y otro con la de Cem. «El patio para el primero que aprenda a silbar sin silbato». A los nueve años ya acababas la firma con ese trazo largo que todavía haces hoy. Cem puso la fecha. El día en que su familia se mudó de vuestra casa.",
+      "Aquel día contasteis las losas mientras esperabais el camión. Tu madre y tu tía apuntaban las nuevas direcciones en un cuaderno. Cem no quiso escribir su número de teléfono. «Ven a la puerta y llama. Si no abro, haz así». Se llevó un dedo a la boca, hinchó los carrillos y enseñó un diente.",
+      "Toda la tarde has creído que ese silbido fino venía de la tetera. Miras el fogón. Está apagado. Apoyado en la pared de enfrente, con las manos en los bolsillos, Cem silba entre dientes. Te mira y sigue silbando.",
+      "El notario vuelve con dos planos sin marcar. «El juego no lo puedo poner en la escritura. Pero si estáis de acuerdo, podemos dibujar el reparto». Cem deja los dos últimos huesos en el umbral. «Los dos sabemos quién aprendió primero»."
     ],
-    "mechanic": "Reconstruya las reglas antes de mover la losa.",
+    "mechanic": "Dibuja un reparto que tenga en cuenta vuestra promesa y lo que necesitáis hoy.",
     "tasks": [
-      "Decide si la promesa de la infancia todavía cuenta."
+      "Recuerda la regla de los dos huesos en una misma losa.",
+      "Compara los dos papeles de la lata.",
+      "Indica cómo vais a llegar los dos al grifo y a la pila."
     ],
-    "dialogue": "¿Cómo liquidarás la herencia?",
+    "dialogue": "¿Cómo vais a repartir el patio?",
     "choices": [
       {
-        "action": "Honra la promesa",
-        "ending": "Tu prima ocupa el patio y te cede las habitaciones de encima. Todas las noches silba desde abajo hasta que bajas una cesta para los albaricoques. En agosto la cesta viaja sin señal."
+        "action": "Cumplir la promesa",
+        "ending": "Para Cem el patio, para ti las habitaciones de arriba. Marcáis juntos el paso a la escalera y la fuente. «¿Cuándo aprendiste?» «En el camión. Antes de llegar al final de la calle». Ese verano silba todas las tardes hasta que le bajas una cesta por la ventana. La llena de albaricoques a puñados. En agosto parece que la cesta baja sola. Los dos os sabéis ya la hora."
       },
       {
-        "action": "Juega una ronda final",
-        "ending": "Le das la vuelta a la losa. Las piedras ruedan en todas direcciones. El notario regresa y lo encuentra dibujando un camino sinuoso a través de ambas propiedades, lo suficientemente ancho para dos sillas al lado de la fuente."
+        "action": "Jugar una última ronda",
+        "ending": "Dais la vuelta a la losa y dejáis la cara lisa hacia arriba. Tu hueso se para en el grifo y el de Cem en el borde de la pila. Cuando el notario saca el dibujo de la mañana os entra la risa. Esta vez contáis también las primeras cuatro rondas. Desde el rincón compartido trazáis un camino sinuoso hasta las dos puertas. Junto a la fuente lo ensanchas para que quepan dos sillas. «Dame el cuaderno». Por primera vez Cem escribe debajo de tus cifras «Las cuentas cuadran»."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Recuperar el viejo silbato",
-      "action": "¿Qué parte de la promesa de la infancia puedes probar sin mover los mojones?",
+      "goal": "Mira los papeles al trasluz.",
+      "action": "¿Cómo puedes saber si los dos papeles estuvieron sujetos con el mismo alfiler?",
       "investigation": {
-        "clue": "El papel huele a frutos secos. En la parte posterior hay tres agujeros toscos a diferentes alturas, a la misma distancia que las líneas de lápiz en la pared de la cocina de tu tía.",
+        "clue": "En cada papel hay tres agujeritos. Alrededor de los agujeros las fibras están hundidas en un papel y sobresalen en el otro.",
         "options": [
-          "La melodía escrita en el reverso del papel.",
-          "El precio actual del patio."
+          "Superponer los papeles y comprobar si coinciden los agujeros",
+          "Mirar solo la fecha que escribió Cem"
         ],
         "answer": 0
       },
-      "discovery": "Las tres primeras notas son agujeros hechos con un alfiler. Sostén el papel contra el sol y aparecerá en la pared la melodía donde tu tía os enseñó a silbar a ambos.",
+      "discovery": "Los agujeros coinciden al milímetro. Tres puntos de luz atraviesan los papeles y se proyectan en la pared. Tu tía se los había prendido a la cintura de la falda mientras esperaba junto a la puerta.",
       "consequences": [
-        "Tu prima pita el primer tiempo y espera. Todas las mañanas respondes desde el otro lado del muro antes de abrir la puerta.",
-        "Las piedras se dispersan a lo largo del patrón de luz. El niño más pequeño en el patio pita ambas mitades antes de que cualquiera de los dos pueda reclamar un punto."
+        "Cem recuerda lo que dijo su madre al devolveros los papeles. «El primero que aprenda se lo enseña al otro». Esa tarde bajas a tu primera clase.",
+        "La hija de Cem tapa con la mano los tres puntos de luz de la pared y silba. «Y yo, sin tirar un solo hueso, ¿qué he ganado?» Los dos os levantáis a buscarle otra silla."
       ]
     }
   },

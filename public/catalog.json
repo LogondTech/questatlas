@@ -7573,46 +7573,53 @@
     "genre": "Kurgu",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "İki kuzen, çocukken icat ettikleri oyunu oynayarak kendilerine miras kalan bir avluyu bölerler.",
-    "cast": "Büyük kuzen",
+    "summary": "Kuzeninle ortak bir avlu miras aldınız. Çeşmeyi ortadan ikiye bölen çizgiyi görünce yıllardır oynamadığınız bir oyun ikinizin de aklına geliyor.",
+    "cast": "İkinizin büyüğü sensin. Oyun defterini hep sen tutardın. Kuzenin Cem ise o deftere bir kere bile güvenmedi.",
     "scenes": [
-      "Noter planda çeşmenin tam ortasından bir çizgi geçirdi. Kuzenin masaya bir kese kayısı çekirdeği boşalttı. Çocukken oynadığınız oyunda çekirdek nerede durursa orası atan kişinin olurdu.",
+      "Noter cetvelini kaldırınca çeşmenin musluğu senin payında, yalağı Cem’in tarafında kalıyor. «Ellerimi yıkamak için senden izin alacağım» diyor Cem. «Sen de suyu açmadan önce benim tarafta çamaşır var mı diye soracaksın.»",
+      "Cebinden kırmızı bir kese çıkarıyor. Bağcığını görünce elin kendiliğinden masanın kenarına gidiyor. Başparmağın çizginin gerisinde kalacak. Birer kayısı çekirdeği yuvarlayacaksınız. Çekirdek nerede durursa orası atan kişinin. İkisi aynı yere düşerse orası ortak.",
       "Çekirdeklerden biri cilalı masayı geçip noterin açık çantasına düşüyor. Sabah beri ilk kez kuzeninle aynı fikirdesiniz. Oyunun kuralına göre çanta artık aileye ait. Noter çekirdeği geri verip avluyu görmeyi öneriyor.",
-      "Öğleden sonra kapı eşiğinden avluya çekirdek yuvarladınız. Eğri döşeme hepsini aynı köşeye sürükledi. Oynayan taşın altında çocukken kazandıklarınızı koyduğunuz teneke kutuyu buldunuz.",
+      "Avluda ilk atışı sen yapıyorsun. Çekirdeğin çamaşır ipinin gölgesini aşıp sol köşeye gidiyor. Cem’inki de öyle. Dördüncü elde noter ceketini çıkarıp eşiğe çömeliyor. «Şu köşede ne var?» Döşeme yıllar içinde bir yana yatmış. İkiniz de aynı taşı dört kere kazandınız.",
+      "Noter planın iki temiz kopyasını almak için büroya dönüyor. Sen avcunu taşın üstüne koyup bastırıyorsun. Öbür ucu kalkıyor. Cem ayağıyla tutuyor. Altında, çocukken ganimetleri sakladığınız bisküvi tenekesi var.",
       "Kapak paslanıp kutuya yapışmış. Mutfaktan biraz yağ getirip gevşetiyorsun. Dipteki kâğıt tomarından yazın kaynayan reçellerin kokusu yükseliyor. Aynı teneke düdüğün üzerinde iki ayrı diş izi var.",
-      "Kutudan iki pusula çıktı. Avluyu ıslık çalmayı ilk öğrenen kuzen alacaktı. Kuzenin öğleden beri dişlerinin arasından ıslık çalıyordu. Şimdi fark etmeni bekliyordu."
+      "Düdüğün içinden kıvrılmış iki pusula çıkarıyorsun. Birini sen, ötekini Cem yazmış. «Düdüksüz ıslık çalmayı ilk kim öğrenirse avlu onun.» Dokuz yaşında da imzanın sonuna o uzun kuyruğu ekliyormuşsun. Cem’in kâğıdında bir de tarih var. Halanların evden taşındığı gün.",
+      "O gün kamyon beklerken taşları saymıştınız. Annenle halan herkesin yeni adresini bir deftere geçiriyordu. Cem kâğıda telefon numarasını yazmak istememişti. «Kapıya kadar gelirsen seslen. Açmazsam böyle yap.» Parmağını ağzına götürmüş, iki yanağını şişirip bir dişini göstermişti.",
+      "Öğleden beri o ince ıslığın çaydanlıktan geldiğini sanıyordun. Ocağa bakıyorsun. Altı kapalı. Cem karşı duvara yaslanmış, elleri cebinde, dişlerinin arasından ıslık çalıyor. Seni izlerken de çalmayı sürdürüyor.",
+      "Noter elinde iki temiz planla kapıda beliriyor. «Sizin oyunu tutanağa geçiremem. Ama ikiniz de aynı şeyi istiyorsanız oturup çizebiliriz.» Cem, «Kim önce öğrendi, onu ikimiz de biliyoruz» diyor. Eşiğin üstüne son iki çekirdeği bırakıyor."
     ],
-    "mechanic": "Taşları yerinden oynatmadan oyunun kurallarını hatırla.",
+    "mechanic": "Çocukluk sözünüzle bugünkü ihtiyaçlarınızı yan yana koyup ikinizin de kabul edeceği bir plan çiz.",
     "tasks": [
-      "Çocukken verdiğiniz sözün bugün de geçerli olup olmadığına karar ver."
+      "Aynı taşa iki çekirdek düşerse ne olduğunu hatırla.",
+      "Tenekedeki iki pusulayı karşılaştır.",
+      "Musluğa ve yalağa ikinizin de nasıl ulaşacağını göster."
     ],
     "dialogue": "Avluyu nasıl paylaşacaksın?",
     "choices": [
       {
         "action": "Sözünü tut",
-        "ending": "Avlu kuzenine, üstündeki odalar sana kalıyor. Her akşam sen kayısı sepetini sarkıtana kadar aşağıdan ıslık çalıyor. Ağustos geldiğinde artık ıslığa gerek kalmadan sepet inip çıkıyor."
+        "ending": "Avlu Cem’e, üst kattaki odalar sana kalıyor. Merdivenle çeşmeye geçişi plana birlikte işliyorsunuz. «Ne zaman öğrendin?» diyorsun. «Kamyonda. Daha sokağın başına varmadan.» O yaz her akşam aşağıdan ıslık çalıyor. Sen pencereden sepeti sarkıtıyorsun, o da içine avuç avuç kayısı dolduruyor. Ağustosta sepet kendiliğinden iner gibi oluyor. İkiniz de saatini bellemişsiniz."
       },
       {
         "action": "Son bir el oyna",
-        "ending": "Döşeme taşını ters çeviriyorsun. Çekirdekler dört yana dağılıyor. Noter döndüğünde iki mülkten de geçen kıvrımlı bir yol çiziyorsun. Çeşmenin yanında yol iki sandalye sığacak kadar genişliyor."
+        "ending": "Taşın düz yüzünü üste çeviriyorsunuz. Senin çekirdeğin muslukta duruyor, Cem’inki yalağın kenarında. Noter sabahki çizgiyi çıkarınca gülüyorsunuz. Bu kez iki çekirdeğin aynı taşta durduğu ilk dört eli de sayıyorsunuz. Ortak köşeden başlayıp iki kapıya uzanan kıvrımlı bir yol çiziyorsunuz. Çeşmenin önünde yolu iki sandalye sığacak kadar genişletiyorsun. Cem, «Defteri ver» diyor. Altına ilk kez «Hesap doğru» yazıyor."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Çocukken çaldığınız ıslığı hatırla",
-      "action": "Sınır taşlarını oynatmadan eski sözünüzün hangi kısmını sınayabilirsin?",
+      "goal": "İki pusulayı ışığa tut",
+      "action": "Pusulaların aynı anda üst üste durduğunu hangi iz gösterebilir?",
       "investigation": {
-        "clue": "Kâğıt kuru meyve kokuyor. Arkasında farklı yüksekliklerde üç pürüzlü delik var. Aralarındaki mesafe mutfak duvarındaki kalem çizgilerinin aralığıyla aynı.",
+        "clue": "İkisinin de arkasında üçer iğne deliği var. Birinde kâğıdın lifleri içeri doğru çökmüş. Ötekinde deliklerin kenarı dışarı kabarmış.",
         "options": [
-          "Kâğıdın arkasındaki ezgiyi",
-          "Avlunun bugünkü fiyatını"
+          "Kâğıtları üst üste getirip deliklerin hizasına bak",
+          "Yalnızca Cem’in yazdığı tarihe bak"
         ],
         "answer": 0
       },
-      "discovery": "İlk üç notayı toplu iğneyle delmişler. Kâğıdı güneşe tutunca ezgi, ikinize de ıslık çalmayı öğrettiği duvarda beliriyor.",
+      "discovery": "Delikler tam çakışıyor. Işığa kaldırdığın iki kâğıttan duvara üç nokta vuruyor. Halan kapının önünde sizi beklerken iki pusulayı birden iğneyle kemerine tutturmuştu.",
       "consequences": [
-        "Kuzenin ezginin ilk yarısını çalıp bekliyor. Her sabah kapıyı açmadan önce duvarın öbür yanından cevap veriyorsun.",
-        "Taşlar ışığın çizdiği desenin üstüne saçılıyor. İkinizden biri puanını sayamadan avlunun en küçük çocuğu ezginin iki yarısını da çalıyor."
+        "Cem, annesinin taşınma günü kâğıtları geri verirken ne dediğini hatırlıyor. «Hanginiz önce öğrenirse öbürüne de öğretsin.» O gece ilk dersin için aşağı iniyorsun.",
+        "Duvardaki üç ışık noktasının üstüne Cem’in kızı elini koyuyor. Bir ıslık çalıyor. «Ben çekirdek atmadan ne kazandım?» İkiniz de kalkıp ona bir sandalye daha getiriyorsunuz."
       ]
     }
   },

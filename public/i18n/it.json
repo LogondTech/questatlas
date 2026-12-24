@@ -7573,46 +7573,53 @@
     "genre": "Narrativa",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Due cugini si dividono un cortile ereditato giocando al gioco che hanno inventato da bambini.",
-    "cast": "Cugino più grande",
+    "summary": "Tu e tuo cugino avete ereditato un cortile. Alla vista di una riga che taglia in due la fontana vi torna in mente un gioco che non fate da anni.",
+    "cast": "Sei il più grande dei due. I punti li segnavi sempre tu. Cem non si è mai fidato del tuo quaderno.",
     "scenes": [
-      "Il notaio traccia una linea retta attraverso la fontana. Tuo cugino svuota silenziosamente un sacchetto di noccioli di albicocca sulla scrivania. Nel tuo vecchio gioco una pietra poteva rivendicare qualsiasi pezzo di terreno dove smetteva di rotolare.",
-      "Una pietra scappa attraverso la scrivania lucida e finisce nella valigetta aperta del notaio. Per la prima volta quella mattina i cugini si mettono d'accordo su qualcosa. Secondo le rigide regole del gioco, la valigetta ora appartiene alla famiglia. Il notaio restituisce la pietra e si offre di visitare il cortile.",
-      "Passi il pomeriggio a rotolare pietre dalla soglia di casa. La pavimentazione irregolare manda quasi tutti verso lo stesso angolo. Sotto una lastra sconnessa trovi la scatola di latta dove conservavi le vincite della tua infanzia.",
-      "Il coperchio della scatola è arrugginito. Un po' d'olio di cucina lo scioglie e da un batuffolo di carta sul fondo sale il profumo della confettura estiva. Due serie di denti hanno lasciato piccole ammaccature nello stesso fischietto di latta.",
-      "Dentro ci sono due foglietti che promettono il cortile al cugino di primo grado che impara a fischiare. Tuo cugino ha fischiato tra i denti tutto il pomeriggio. Aspetta che tu lo noti."
+      "Quando il notaio solleva il righello, il rubinetto della fontana è dalla tua parte e la vasca da quella di Cem. «Per lavarmi le mani dovrò chiederti il permesso» dice Cem. «E tu, prima di aprire l’acqua, dovrai chiedermi se ho lasciato il bucato a mollo.»",
+      "Tira fuori dalla tasca un sacchetto rosso. Alla vista del laccio la mano ti va da sola al bordo della scrivania. Pollice dietro la linea. Si fa rotolare un nocciolo di albicocca a testa. La lastra su cui si ferma il tuo è tua. Se si fermano entrambi sulla stessa lastra, è di tutti e due.",
+      "Un nocciolo scivola sul legno lucido e finisce nella borsa aperta del notaio. Per la prima volta da stamattina siete d’accordo. Stando al regolamento la borsa ora è di famiglia. Il notaio restituisce il nocciolo e propone di andare a vedere il cortile.",
+      "Cominci tu. Il tuo nocciolo supera l’ombra del filo per il bucato e va a finire nell’angolo a sinistra. Quello di Cem pure. Al quarto turno il notaio si toglie la giacca e si accovaccia sulla soglia. «Cosa c’è in quell’angolo?» Negli anni il lastricato ha ceduto da un lato. Avete vinto tutti e due la stessa lastra quattro volte.",
+      "Il notaio torna in studio a prendere altre copie della pianta. Premi il palmo sulla lastra. L’altro capo si solleva e Cem lo blocca col piede. Sotto c’è la scatola di biscotti in cui nascondevate le vincite da bambini.",
+      "La ruggine ha saldato il coperchio. Con un po’ d’olio preso in cucina riesci a smuoverlo. Dalle carte sul fondo sale il profumo delle confetture estive. Sullo stesso fischietto di latta riconoscete entrambi il segno dei vostri denti.",
+      "Dal fischietto sfili due foglietti arrotolati. Uno con la tua grafia, l’altro con quella di Cem. «Il cortile va al primo che impara a fischiare senza fischietto.» Già a nove anni finivi la firma con quello svolazzo lungo che fai ancora oggi. Cem ha messo la data. Il giorno in cui la sua famiglia ha traslocato da casa vostra.",
+      "In attesa del camion quel giorno avevate contato le lastre. Tua madre e tua zia segnavano i nuovi indirizzi su un quaderno. Cem non voleva scrivere il numero di telefono. «Vieni al cancello e chiama. Se non apro, fai così.» Si era portato un dito alla bocca, aveva gonfiato le guance e mostrato un dente.",
+      "Per tutto il pomeriggio hai dato la colpa di quel fischio sottile al bollitore. Guardi il fornello. È spento. Appoggiato al muro di fronte, le mani in tasca, Cem fischia fra i denti. Ti guarda e continua a fischiare.",
+      "Il notaio ricompare con due copie della pianta senza segni. «Il gioco non posso metterlo nell’atto. Se però siete d’accordo possiamo disegnare la divisione.» Cem posa gli ultimi due noccioli sulla soglia. «Lo sappiamo tutti e due chi ha imparato per primo.»"
     ],
-    "mechanic": "Ricostruire le regole prima di spostare la lastra.",
+    "mechanic": "Disegnate una divisione che tenga conto della promessa e delle necessità di oggi.",
     "tasks": [
-      "Decidi se la promessa dell'infanzia conta ancora."
+      "Ricorda la regola dei due noccioli sulla stessa lastra.",
+      "Confronta i due foglietti della scatola.",
+      "Indica come raggiungerete entrambi il rubinetto e la vasca."
     ],
-    "dialogue": "Come regolerai l'eredità?",
+    "dialogue": "Come vi dividete il cortile?",
     "choices": [
       {
-        "action": "Onora la promessa",
-        "ending": "Tuo cugino prende il cortile e ti dà le stanze sopra. Ogni sera fischia dal basso finché non si abbassa un cesto per le albicocche. Ad agosto il canestro viaggia senza segnale."
+        "action": "Mantieni la promessa",
+        "ending": "A Cem il cortile, a te le stanze di sopra. Segnate insieme il passaggio per le scale e la fontana. «Quando hai imparato?» «Sul camion. Prima di arrivare in fondo alla via.» Quell’estate ogni sera fischia finché non cali dalla finestra un cesto. Lo riempie di albicocche a due mani. Ad agosto il cesto sembra scendere da solo. Ormai sapete entrambi l’ora."
       },
       {
-        "action": "Gioca un round finale",
-        "ending": "Capovolgi la lastra. Le pietre rotolano in ogni direzione. Il notaio torna e ti trova a tracciare un unico sentiero tortuoso attraverso entrambe le proprietà, largo abbastanza per due sedie accanto alla fontana."
+        "action": "Gioca un’ultima volta",
+        "ending": "Girate la lastra col lato liscio in su. Il tuo nocciolo si ferma al rubinetto, quello di Cem sul bordo della vasca. Quando il notaio tira fuori il disegno del mattino scoppiate a ridere. Stavolta contate anche i primi quattro turni. Dall’angolo in comune tracciate un sentiero tortuoso verso le due porte. Davanti alla fontana lo allarghi per farci stare due sedie. «Dammi il quaderno.» Per la prima volta Cem scrive sotto le tue cifre «I conti tornano»."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Recupera il vecchio fischietto",
-      "action": "Quale parte della promessa infantile puoi mettere alla prova senza spostare le pietre di confine?",
+      "goal": "Guarda i foglietti in controluce.",
+      "action": "Come puoi verificare se i foglietti erano appuntati insieme con uno spillo?",
       "investigation": {
-        "clue": "La carta profuma di frutta secca. Sul retro ci sono tre fori grezzi a diverse altezze, alla stessa distanza delle linee tracciate a matita sul muro della cucina di tua zia.",
+        "clue": "Su entrambi ci sono tre forellini. Intorno ai fori le fibre della carta sono infossate su un foglietto e sporgono sull’altro.",
         "options": [
-          "La melodia scritta sul retro del foglio",
-          "Il prezzo attuale del cortile"
+          "Sovrapponi i foglietti e controlla se i fori coincidono",
+          "Guarda solo la data scritta da Cem"
         ],
         "answer": 0
       },
-      "discovery": "Le prime tre note sono buchi fatti con uno spillo. Tenete il foglio contro il sole e la melodia appare sul muro dove vostra zia vi ha insegnato a fischiare.",
+      "discovery": "I fori coincidono alla perfezione. Tre punti di luce attraversano i foglietti e si posano sul muro. Mentre aspettava al cancello tua zia se li era appuntati alla cintura della gonna.",
       "consequences": [
-        "Tuo cugino fischia il primo tempo e aspetta. Ogni mattina rispondi dall'altra parte del muro prima di aprire il cancello.",
-        "Le pietre si disperdono attraverso lo schema della luce. Il bambino più piccolo nel cortile fischia entrambe le metà prima che uno di voi possa rivendicare un punto."
+        "Cem ricorda le parole della madre quando vi restituì i foglietti. «Il primo che impara lo insegna all’altro.» Quella sera scendi per la prima lezione.",
+        "La figlia di Cem copre i tre punti luminosi col palmo e fischia. «Io che non ho tirato un nocciolo cosa ho vinto?» Vi alzate tutti e due per andarle a prendere una sedia."
       ]
     }
   },

@@ -7573,46 +7573,53 @@
     "genre": "Fiction",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Deux cousins se partagent une cour héritée en jouant au jeu qu'ils ont inventé étant enfants.",
-    "cast": "Cousine plus âgée",
+    "summary": "Ton cousin et toi avez hérité d’une cour. En voyant un trait couper la fontaine en deux, vous repensez à un jeu auquel vous n’avez pas joué depuis des années.",
+    "cast": "Tu es l’aîné. C’est toi qui tenais le cahier des points. Cem n’a jamais eu confiance en ce cahier.",
     "scenes": [
-      "Le notaire trace une ligne droite passant par la fontaine. Votre cousin vide tranquillement un sachet de noyaux d'abricots sur le bureau. Dans votre ancien jeu, une pierre pouvait s'emparer de n'importe quelle parcelle de terrain où elle arrêtait de rouler.",
-      "Une pierre s'échappe du bureau poli et atterrit dans la mallette ouverte du notaire. Pour la première fois ce matin-là, les cousins se mettent d'accord sur quelque chose. Selon les règles strictes du jeu, la mallette appartient désormais à la famille. Le notaire rend la pierre et propose de visiter la cour.",
-      "Vous passez l’après-midi à rouler des pierres devant la porte. Le pavage inégal envoie presque tout le monde vers le même coin. Sous une dalle détachée, vous trouvez la boîte en fer blanc dans laquelle vous avez conservé les gains de votre enfance.",
-      "Le couvercle de la boîte est rouillé. Un peu d'huile de cuisine le détend et l'odeur des conserves d'été monte d'une liasse de papier au fond. Deux séries de dents ont laissé de petites bosses dans le même sifflet.",
-      "A l'intérieur se trouvent deux bouts de papier promettant la cour au cousin germain qui apprend à siffler. Votre cousin a sifflé entre ses dents tout l'après-midi. Il attend que vous le remarquiez."
+      "Quand le notaire soulève sa règle, le robinet de la fontaine est de ton côté, le bassin du côté de Cem. « Pour me laver les mains, il faudra que je te demande la permission. Et toi, avant d’ouvrir le robinet, tu me demanderas si j’ai laissé du linge à tremper. »",
+      "Il sort de sa poche un petit sac rouge. À la vue du cordon, ta main se pose toute seule au bord du bureau. Le pouce derrière la ligne. Chacun fait rouler un noyau d’abricot. La dalle où il s’arrête est à lui. Si les deux s’arrêtent sur la même dalle, elle est à vous deux.",
+      "Un noyau file sur le bois ciré et tombe dans la serviette ouverte du notaire. Pour la première fois de la matinée vous êtes d’accord. D’après le règlement, la serviette appartient désormais à la famille. Le notaire vous rend le noyau et propose d’aller voir la cour.",
+      "À toi de commencer. Ton noyau franchit l’ombre de la corde à linge et finit dans le coin gauche. Celui de Cem aussi. À la quatrième manche le notaire retire sa veste et s’accroupit sur le seuil. « Qu’est-ce qu’il y a dans ce coin ? » Avec les années, le dallage s’est affaissé de ce côté. Vous venez de gagner quatre fois la même dalle à deux.",
+      "Le notaire retourne à l’étude chercher de nouveaux plans. Tu appuies du plat de la main sur la dalle. L’autre bout se soulève, Cem le cale avec son pied. Dessous, la boîte à biscuits où vous cachiez vos gains d’enfants.",
+      "La rouille a soudé le couvercle. Un peu d’huile de la cuisine en vient à bout. Des papiers entassés au fond monte une odeur de confiture d’été. Sur le même sifflet en fer-blanc vous reconnaissez chacun la marque de vos dents.",
+      "Tu sors du sifflet deux billets roulés. L’un de ta main, l’autre de celle de Cem. « La cour au premier qui saura siffler sans sifflet. » À neuf ans tu terminais déjà ta signature par cette longue boucle que tu traces encore. Cem a daté son billet. C’est le jour où sa famille a quitté votre maison.",
+      "Ce jour-là vous comptiez les dalles en attendant le camion. Ta mère et ta tante notaient les nouvelles adresses dans un carnet. Cem refusait de donner son numéro de téléphone. « Viens au portail et appelle. Si je n’ouvre pas, fais ça. » Il a porté un doigt à ses lèvres, gonflé les joues et découvert une dent.",
+      "Tout l’après-midi tu as attribué ce petit sifflement à la bouilloire. Un coup d’œil à la cuisinière. Le feu est éteint. Adossé au mur d’en face, les mains dans les poches, Cem siffle entre ses dents. Il continue en te regardant.",
+      "Le notaire revient avec deux plans vierges. « Votre jeu, je ne peux pas le mettre dans l’acte. Mais si vous êtes d’accord, on peut dessiner ce que vous voulez. » Cem pose les deux derniers noyaux sur le seuil. « On sait tous les deux qui a appris le premier. »"
     ],
-    "mechanic": "Reconstruisez les règles avant de déplacer la dalle.",
+    "mechanic": "Trouvez un partage qui tienne compte de votre promesse et de vos besoins d’aujourd’hui.",
     "tasks": [
-      "Décidez si la promesse de l’enfance compte toujours."
+      "Retrouve la règle des deux noyaux sur la même dalle.",
+      "Compare les deux billets de la boîte.",
+      "Prévois l’accès de chacun au robinet et au bassin."
     ],
-    "dialogue": "Comment allez-vous régler l’héritage ?",
+    "dialogue": "Comment allez-vous partager la cour ?",
     "choices": [
       {
-        "action": "Honorez la promesse",
-        "ending": "Votre cousin prend la cour et vous cède les chambres au-dessus. Chaque soir, il siffle d'en bas jusqu'à ce que vous descendiez un panier pour les abricots. En août, le panier voyage sans signal."
+        "action": "Tenir ta promesse",
+        "ending": "À Cem la cour, à toi les chambres du haut. Vous tracez ensemble le passage vers l’escalier et la fontaine. « Tu as appris quand ? — Dans le camion. Avant même le bout de la rue. » Tout l’été il siffle le soir jusqu’à ce que tu descendes un panier par la fenêtre. Il le remplit d’abricots. En août, le panier semble descendre tout seul. Vous connaissez l’heure tous les deux."
       },
       {
-        "action": "Jouez un dernier tour",
-        "ending": "Vous retournez la dalle. Les pierres roulent dans tous les sens. Le notaire revient et vous trouve en train de tracer un seul chemin sinueux à travers les deux propriétés, suffisamment large pour accueillir deux chaises à côté de la fontaine."
+        "action": "Jouer une dernière manche",
+        "ending": "Vous retournez la dalle, face lisse en haut. Ton noyau s’arrête au robinet, celui de Cem au bord du bassin. Vous éclatez de rire quand le notaire ressort le plan du matin. Cette fois les quatre premières manches comptent aussi. Du coin commun part un chemin sinueux vers les deux portes. Devant la fontaine tu l’élargis pour deux chaises. « Passe-moi le cahier. » Pour la première fois Cem écrit sous tes chiffres « Le compte est bon »."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Récupérer le vieux sifflet",
-      "action": "Quelle partie de la promesse de l’enfance pouvez-vous tester sans déplacer les bornes ?",
+      "goal": "Regarde les billets à contre-jour.",
+      "action": "Comment vérifier si les deux billets ont été épinglés ensemble ?",
       "investigation": {
-        "clue": "Le papier sent les fruits secs. Au dos se trouvent trois trous bruts à différentes hauteurs, à la même distance que les lignes au crayon sur le mur de la cuisine de votre tante.",
+        "clue": "Chaque billet porte trois trous d’épingle. Au bord des trous, les fibres du papier s’enfoncent d’un côté et ressortent en relief sur l’autre billet.",
         "options": [
-          "La mélodie écrite au dos du papier",
-          "Le prix actuel de la cour"
+          "Superposer les billets pour voir si les trous coïncident",
+          "Lire seulement la date inscrite par Cem"
         ],
         "answer": 0
       },
-      "discovery": "Les trois premières notes sont des trous faits avec une épingle. Tenez le papier face au soleil et la mélodie apparaît sur le mur où votre tante vous a appris à tous les deux à siffler.",
+      "discovery": "Les trous coïncident exactement. Trois points de lumière traversent les deux billets et se posent sur le mur. Ta tante avait épinglé les papiers à la ceinture de sa jupe en attendant au portail.",
       "consequences": [
-        "Votre cousin siffle la première mi-temps et attend. Chaque matin, vous répondez de l'autre côté du mur avant d'ouvrir le portail.",
-        "Les pierres se dispersent dans le motif de lumière. Le plus jeune enfant dans la cour siffle les deux moitiés avant que l'un de vous deux puisse réclamer un point."
+        "Cem se rappelle les mots de sa mère en rendant les billets. « Celui qui y arrive le premier montre à l’autre comment faire. » Le soir tu descends prendre ta première leçon.",
+        "La fille de Cem pose la main sur les trois points de lumière. Elle siffle. « J’ai gagné quoi sans faire rouler de noyau ? » Vous vous levez tous les deux pour lui chercher une chaise."
       ]
     }
   },
