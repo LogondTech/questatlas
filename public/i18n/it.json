@@ -2407,7 +2407,7 @@
   },
   {
     "id": "paired-lamps",
-    "title": "Due lanterne",
+    "title": "I due fari",
     "category": "puzzles",
     "genres": [],
     "genre": "Giochi di logica",
@@ -2422,7 +2422,7 @@
     ],
     "mechanic": "Prepara sequenze temporali separate per le due luci.",
     "tasks": [
-      "Segna il primo tempo insieme."
+      "Individua il prossimo istante in cui i due fari illumineranno insieme il passaggio prima che la barca raggiunga gli scogli."
     ],
     "dialogue": "Riuscirai a vedere il passo una seconda volta?",
     "choices": [
@@ -2437,7 +2437,7 @@
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "puzzle": {
-      "question": "Dopo quanti secondi si accendono di nuovo insieme le due luci?",
+      "question": "Fra quanti secondi si riaccenderanno insieme i due fari?",
       "answer": 24,
       "solution": "6 × 4 = 8 × 3"
     },
@@ -2658,7 +2658,7 @@
   },
   {
     "id": "spice-scale",
-    "title": "Scale nel mercato",
+    "title": "La bilancia dello zafferano",
     "category": "puzzles",
     "genres": [],
     "genre": "Giochi di logica",
@@ -2673,7 +2673,7 @@
     ],
     "mechanic": "Disegna tre possibili risultati di ciascuna pesata.",
     "tasks": [
-      "Calcola quanti sospetti rimarranno dopo la prima pesatura."
+      "Trova la scatola più leggera con due pesate senza rompere i sigilli."
     ],
     "dialogue": "Puoi mantenere il sigillo sulle scatole?",
     "choices": [
@@ -2688,7 +2688,7 @@
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "puzzle": {
-      "question": "Quante scatole sospette restano dopo la prima pesata?",
+      "question": "Quante scatole restano da controllare dopo la prima pesata?",
       "answer": 3,
       "solution": "9 ÷ 3"
     },
@@ -2900,7 +2900,7 @@
   },
   {
     "id": "greenhouse-keys",
-    "title": "Chiavi della serra",
+    "title": "Le chiavi delle serre",
     "category": "puzzles",
     "genres": [],
     "genre": "Giochi di logica",
@@ -2915,7 +2915,7 @@
     ],
     "mechanic": "Rimuovere la chiave confermata corretta dall'elenco.",
     "tasks": [
-      "Applica la regola del falso tag alle restanti due porte."
+      "Usa le etichette scambiate per individuare la chiave della serra dei fichi."
     ],
     "dialogue": "«Dimmi solo il numero», disse l’apprendista. «Stavolta la chiave non la mollo.»",
     "choices": [
@@ -2930,7 +2930,7 @@
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "puzzle": {
-      "question": "Quale chiave porterai per la serra dei fichi?",
+      "question": "Che numero porta la chiave giusta?",
       "answer": 2,
       "solution": "1 → 🍋, 3 → 🌹"
     },
@@ -3142,7 +3142,7 @@
   },
   {
     "id": "ink-calendar",
-    "title": "Calendario strappato",
+    "title": "Il calendario strappato",
     "category": "puzzles",
     "genres": [],
     "genre": "Giochi di logica",
@@ -3157,7 +3157,7 @@
     ],
     "mechanic": "Trova il primo venerdì del mese.",
     "tasks": [
-      "Andare avanti di sette giorni alla volta, senza superare i trenta giorni."
+      "Stampa la data giusta sul manifesto del mercato prima di finire l’inchiostro."
     ],
     "dialogue": "«Mescolo l’inchiostro, maestro? Il rosso si deposita sul fondo.»",
     "choices": [
@@ -3172,7 +3172,7 @@
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "puzzle": {
-      "question": "In che giorno cade l'ultimo venerdì?",
+      "question": "Che data ha l’ultimo venerdì del mese?",
       "answer": 26,
       "solution": "5 + 3 × 7"
     },
@@ -3352,7 +3352,7 @@
   },
   {
     "id": "coal-cart",
-    "title": "Carro sulla collina",
+    "title": "Il carrello del carbone",
     "category": "puzzles",
     "genres": [],
     "genre": "Giochi di logica",
@@ -3367,7 +3367,7 @@
     ],
     "mechanic": "Annotare la posizione dopo ogni spinta.",
     "tasks": [
-      "Cambia la regola del freno all'ultima spinta."
+      "Spingi il carrello fino al cancello. All’ultima spinta il fermo bloccherà la ruota."
     ],
     "dialogue": "«Avvisami prima dell’ultima spinta», disse l’apprendista. «Così poso il gesso.»",
     "choices": [
@@ -3382,7 +3382,7 @@
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "puzzle": {
-      "question": "Quante spinte totali sono necessarie?",
+      "question": "Quante spinte servono in tutto?",
       "answer": 5,
       "solution": "4 × (5 − 2) + 5 = 17"
     },
@@ -3539,7 +3539,7 @@
   },
   {
     "id": "tile-courtyard",
-    "title": "Piastrelle nel cortile",
+    "title": "Il bordo azzurro",
     "category": "puzzles",
     "genres": [],
     "genre": "Giochi di logica",
@@ -3554,7 +3554,7 @@
     ],
     "mechanic": "Per prima cosa conta l'intero cortile.",
     "tasks": [
-      "Rimuovi il rettangolo bianco al centro."
+      "Controlla il conto del bordo azzurro contando ogni angolo una volta sola."
     ],
     "dialogue": "L’apprendista coprì un angolo col piede. «Adesso a quale lato manca una piastrella, maestro?»",
     "choices": [
@@ -3569,7 +3569,7 @@
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "puzzle": {
-      "question": "Quante tessere sono necessarie per la fila esterna?",
+      "question": "Quante piastrelle azzurre servono per il bordo del cortile?",
       "answer": 20,
       "solution": "7 × 5 − 5 × 3"
     },
@@ -3717,7 +3717,7 @@
   },
   {
     "id": "museum-code",
-    "title": "Sala perduta",
+    "title": "La sala perduta",
     "category": "puzzles",
     "genres": [],
     "genre": "Giochi di logica",
@@ -3732,7 +3732,7 @@
     ],
     "mechanic": "Verifica la regola con i primi quattro numeri.",
     "tasks": [
-      "Calcolare il numero del quinto pacchetto."
+      "Usa il numero di oggetti nei primi quattro pacchi per ritrovare la vetrina."
     ],
     "dialogue": "Il custode strinse le chiavi nel pugno. «Puoi prenderne una. L’altra resta a me.»",
     "choices": [
@@ -3747,7 +3747,7 @@
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "puzzle": {
-      "question": "Quale numero di sala aprirai?",
+      "question": "Qual è il numero della sala?",
       "answer": 47,
       "solution": "23 × 2 + 1"
     },
@@ -3895,37 +3895,37 @@
   },
   {
     "id": "lock-tender",
-    "title": "Ordine dei canali",
+    "title": "Alla chiusa",
     "category": "puzzles",
     "genres": [],
     "genre": "Giochi di logica",
     "addedAt": "2026-12-24T01:27:00+03:00",
     "minutes": 15,
-    "summary": "Apri le porte dell'acqua per il passaggio della barca. I due capitani hanno portato ricevute diverse che riportano la stessa ora.",
-    "cast": "Guardiano del canale",
+    "summary": "Il custode del ponte traccia due cifre col dito sul vetro della tua cabina. Alle dieci deve passare un’ambulanza. Otto barche aspettano. La fila delle auto arriva fino all’acqua.",
+    "cast": "Addetto alla chiusa",
     "scenes": [
-      "Nel compartimento del canale possono entrare un massimo di tre piccole imbarcazioni alla volta. Otto barche stanno aspettando. Ogni traversata dura dieci minuti. Sono necessari quattro minuti affinché la camera si riempia tra un passaggio e l'altro.",
-      "Il primo capitano aspetterà il passaggio dell'ultima barca e prenderà sua figlia. Il primo ufficiale deve raggiungere la stazione ferroviaria. Hai aperto la prima porta esattamente alle nove.",
-      "Non è prevista alcuna ricarica alla fine del canale. Il ponte si chiuderà non appena l'ultima barca partirà. L'ufficiale sul ponte ti chiederà il tempo totale."
+      "Alle nove apri la prima porta. L’acqua scende e sul muro riaffiora la vecchia asta graduata. Stamattina uno scafo l’ha graffiata. Ci stanno al massimo tre barche affiancate. Per far scendere un gruppo servono dieci minuti. Per riempire la conca prima del prossimo ce ne vogliono altri quattro.",
+      "Il primo barcaiolo ti porge un biglietto della figlia. «Papà, aspettami in fondo al ponte. Io e la mamma arriviamo con l’ultima barca.» Non vuole passare da solo. Il secondo deve prendere un treno. Se non parte col primo gruppo non farà in tempo a raggiungere la stazione a piedi.",
+      "Le prime due barche trasportano i musicisti di un matrimonio. Su altre tre c’è la famiglia della sposa e sulle ultime tre quella dello sposo. Telefona il custode. Riaprirà la strada appena sarà passata l’ultima barca. Sul vetro appannato disegni due possibili ordini di passaggio."
     ],
-    "mechanic": "Dividere le barche nel minor numero possibile di gruppi.",
+    "mechanic": "Disegna i gruppi e prevedi un riempimento fra un passaggio e l’altro. Chi può aspettare?",
     "tasks": [
-      "Contano solo le attese tra due gruppi."
+      "Fai passare le otto barche nel minor tempo possibile. Dopo l’ultimo gruppo non serve riempire la conca."
     ],
-    "dialogue": "Il custode del ponte si portò l’orologio all’orecchio. «Il mio si è fermato. Avvertimi quando apri la chiusa.»",
+    "dialogue": "A chi dai il terzo posto al primo giro?",
     "choices": [
       {
-        "action": "Combina piccole imbarcazioni",
-        "ending": "Quando fu completata la terza traversata, la ragazza stava salutando dal ponte. Suo padre lo portò sulla barca. Mentre correva verso la stazione, l'ufficiale notò che l'orario riportato sulla ricevuta era quello della prenotazione, non quello della partenza."
+        "action": "Dai la precedenza al viaggiatore",
+        "ending": "Tre barche, poi tre, poi due. Di corsa il barcaiolo rilegge il biglietto. Aveva guardato l’ora di acquisto. Si siede accanto al padre sotto il ponte. Dall’ultima barca spunta una manina. Il padre prende in braccio la figlia e la porta a bordo."
       },
       {
-        "action": "Lascia fare ai capitani",
-        "ending": "Due barche entrarono nel primo scompartimento. Le restanti sei barche formavano due gruppi da tre. Il ponte si chiuse di nuovo nello stesso momento. Nei giorni successivi i capitani hanno messo in fila i passeggeri senza separarli dalle loro famiglie."
+        "action": "Fai passare prima i musicisti",
+        "ending": "Partono due barche. Le famiglie seguono con tre barche ciascuna. La strada riapre puntuale. Il primo barcaiolo affianca la barca della figlia e le affida il timone. I musicisti lasciano uno spartito alla finestra. Sul retro ci sono tre cifre scritte di tuo pugno."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "puzzle": {
-      "question": "Quanti minuti ci vorranno perché l'ultima barca attraversi?",
+      "question": "Quanti minuti passano dall’apertura della prima porta all’uscita dell’ultima barca?",
       "answer": 38,
       "solution": "30 + 4 × 2"
     },
@@ -4073,7 +4073,7 @@
   },
   {
     "id": "empty-shelves",
-    "title": "Scaffali vuoti",
+    "title": "Gli scaffali vuoti",
     "category": "puzzles",
     "genres": [],
     "genre": "Giochi di logica",
@@ -4088,7 +4088,7 @@
     ],
     "mechanic": "Pensa a quanto diminuisce la differenza quando sposti un libro.",
     "tasks": [
-      "Trova la somma dei due scaffali iniziali."
+      "Rintraccia i sei libri spostati e ricrea la disposizione del giorno di apertura."
     ],
     "dialogue": "«Quei sei libri li ho spostati io», disse uno dei soci. «Ricordo ancora quale braccio mi faceva male.»",
     "choices": [
@@ -4103,7 +4103,7 @@
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "puzzle": {
-      "question": "Quanti libri c'erano in totale sui due scaffali?",
+      "question": "Quanti libri c’erano in tutto sui due ripiani?",
       "answer": 36,
       "solution": "12 + 24"
     },

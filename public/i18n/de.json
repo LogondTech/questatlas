@@ -110,7 +110,7 @@
     "addedAt": "2026-12-23T21:55:51+03:00",
     "genres": [],
     "puzzle": {
-      "question": "Die Wurzeln brauchen 5 Maß Wasser, die Samen 3. Unterwegs gehen 3 verloren. Wie viele Maß müssen Sie mindestens mitnehmen?",
+      "question": "Die Wurzeln brauchen fünf Maß Wasser, die Samen drei. Unterwegs verlierst du drei Maß. Wie viele Maß musst du mindestens mitnehmen?",
       "answer": 11,
       "solution": "5 + 3 + 3 = 11"
     },
@@ -2407,7 +2407,7 @@
   },
   {
     "id": "paired-lamps",
-    "title": "Zwei Laternen",
+    "title": "Zwei Leuchtfeuer",
     "category": "puzzles",
     "genres": [],
     "genre": "Denkspiele",
@@ -2422,7 +2422,7 @@
     ],
     "mechanic": "Bereiten Sie separate Zeitpläne für die beiden Lichter vor.",
     "tasks": [
-      "Markieren Sie das erste gemeinsame Mal."
+      "Finde heraus, wann beide Feuer die Durchfahrt wieder beleuchten, bevor du die Felsen erreichst."
     ],
     "dialogue": "Werden Sie den Pass ein zweites Mal sehen?",
     "choices": [
@@ -2437,7 +2437,7 @@
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "puzzle": {
-      "question": "Nach wie vielen Sekunden leuchten beide wieder gleichzeitig?",
+      "question": "Nach wie vielen Sekunden blitzen beide Feuer wieder gleichzeitig auf?",
       "answer": 24,
       "solution": "6 × 4 = 8 × 3"
     },
@@ -2658,7 +2658,7 @@
   },
   {
     "id": "spice-scale",
-    "title": "Waagen auf dem Markt",
+    "title": "Die Safranwaage",
     "category": "puzzles",
     "genres": [],
     "genre": "Denkspiele",
@@ -2673,7 +2673,7 @@
     ],
     "mechanic": "Zeichnen Sie drei mögliche Ergebnisse jeder Wägung.",
     "tasks": [
-      "Berechnen Sie, wie viele Verdächtige nach dem ersten Wiegen noch übrig sind."
+      "Finde mit zwei Wägungen die leichtere Dose, ohne ein Siegel zu brechen."
     ],
     "dialogue": "Können Sie die Versiegelung der Kartons behalten?",
     "choices": [
@@ -2688,7 +2688,7 @@
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "puzzle": {
-      "question": "Wie viele verdächtige Schachteln bleiben nach dem ersten Wiegen?",
+      "question": "Wie viele Dosen kommen nach der ersten Wägung noch infrage?",
       "answer": 3,
       "solution": "9 ÷ 3"
     },
@@ -2900,7 +2900,7 @@
   },
   {
     "id": "greenhouse-keys",
-    "title": "Schlüssel zum Gewächshaus",
+    "title": "Die Gewächshausschlüssel",
     "category": "puzzles",
     "genres": [],
     "genre": "Denkspiele",
@@ -2915,7 +2915,7 @@
     ],
     "mechanic": "Entfernen Sie den Schlüssel, dessen Richtigkeit bestätigt wurde, aus der Liste.",
     "tasks": [
-      "Wenden Sie die False-Tag-Regel auf die verbleibenden zwei Türen an."
+      "Finde anhand der vertauschten Schilder den Schlüssel für das Feigenhaus."
     ],
     "dialogue": "»Sag mir nur die Nummer«, sagte der Lehrling. »Diesmal lasse ich den Schlüssel nicht los.«",
     "choices": [
@@ -2930,7 +2930,7 @@
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "puzzle": {
-      "question": "Welchen Schlüssel nimmst du zum Feigengewächshaus mit?",
+      "question": "Welche Nummer hat der Schlüssel zum Feigenhaus?",
       "answer": 2,
       "solution": "1 → 🍋, 3 → 🌹"
     },
@@ -3142,7 +3142,7 @@
   },
   {
     "id": "ink-calendar",
-    "title": "Zerrissener Kalender",
+    "title": "Der zerrissene Kalender",
     "category": "puzzles",
     "genres": [],
     "genre": "Denkspiele",
@@ -3157,7 +3157,7 @@
     ],
     "mechanic": "Finden Sie den ersten Freitag im Monat.",
     "tasks": [
-      "Gehen Sie sieben Tage am Stück vor, ohne die Zeit von dreißig Tagen zu überschreiten."
+      "Setze das richtige Datum auf den Marktanschlag, bevor die Farbe ausgeht."
     ],
     "dialogue": "»Soll ich die Farbe umrühren? Das Rot setzt sich schon ab.«",
     "choices": [
@@ -3172,7 +3172,7 @@
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "puzzle": {
-      "question": "Auf welchen Tag fällt der letzte Freitag?",
+      "question": "Auf den wievielten fällt der letzte Freitag des Monats?",
       "answer": 26,
       "solution": "5 + 3 × 7"
     },
@@ -3352,7 +3352,7 @@
   },
   {
     "id": "coal-cart",
-    "title": "Wagen auf dem Hügel",
+    "title": "Der Kohlenwagen",
     "category": "puzzles",
     "genres": [],
     "genre": "Denkspiele",
@@ -3367,7 +3367,7 @@
     ],
     "mechanic": "Notieren Sie die Position nach jedem Stoß.",
     "tasks": [
-      "Bremsregel beim letzten Drücken ändern."
+      "Schieb den Wagen bis zum Tor. Beim letzten Schub rastet das Rad ein."
     ],
     "dialogue": "»Sag mir vor dem letzten Schub Bescheid«, sagte der Lehrling. »Dann lege ich die Kreide weg.«",
     "choices": [
@@ -3382,7 +3382,7 @@
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "puzzle": {
-      "question": "Wie viele Gesamtschübe sind erforderlich?",
+      "question": "Wie oft musst du insgesamt schieben?",
       "answer": 5,
       "solution": "4 × (5 − 2) + 5 = 17"
     },
@@ -3539,7 +3539,7 @@
   },
   {
     "id": "tile-courtyard",
-    "title": "Fliesen im Innenhof",
+    "title": "Der blaue Rand",
     "category": "puzzles",
     "genres": [],
     "genre": "Denkspiele",
@@ -3554,7 +3554,7 @@
     ],
     "mechanic": "Zählen Sie zunächst den gesamten Hof.",
     "tasks": [
-      "Entfernen Sie das weiße Rechteck in der Mitte."
+      "Prüfe die Rechnung für den blauen Rand. Zähle jede Ecke nur einmal."
     ],
     "dialogue": "Der Lehrling stellte einen Fuß auf eine Ecke. »Auf welcher Seite fehlt jetzt eine Fliese, Meister?«",
     "choices": [
@@ -3569,7 +3569,7 @@
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "puzzle": {
-      "question": "Wie viele Fliesen werden für die äußere Reihe benötigt?",
+      "question": "Wie viele blaue Fliesen brauchst du für die Umrandung?",
       "answer": 20,
       "solution": "7 × 5 − 5 × 3"
     },
@@ -3717,7 +3717,7 @@
   },
   {
     "id": "museum-code",
-    "title": "Verlorene Halle",
+    "title": "Der verschollene Saal",
     "category": "puzzles",
     "genres": [],
     "genre": "Denkspiele",
@@ -3732,7 +3732,7 @@
     ],
     "mechanic": "Überprüfen Sie die Regel mit den ersten vier Zahlen.",
     "tasks": [
-      "Berechnen Sie die Nummer des fünften Pakets."
+      "Finde die Vitrine mithilfe der Stückzahlen in den ersten vier Paketen."
     ],
     "dialogue": "Der Wächter schloss die Hand um die Schlüssel. »Einen bekommst du. Den anderen behalte ich.«",
     "choices": [
@@ -3747,7 +3747,7 @@
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "puzzle": {
-      "question": "Welche Hallennummer werden Sie eröffnen?",
+      "question": "Welche Nummer hat der gesuchte Saal?",
       "answer": 47,
       "solution": "23 × 2 + 1"
     },
@@ -3895,37 +3895,37 @@
   },
   {
     "id": "lock-tender",
-    "title": "Kanalreihenfolge",
+    "title": "An der Schleuse",
     "category": "puzzles",
     "genres": [],
     "genre": "Denkspiele",
     "addedAt": "2026-12-24T01:27:00+03:00",
     "minutes": 15,
-    "summary": "Sie öffnen die Schleusentore für den Bootsdurchgang. Die beiden Kapitäne brachten unterschiedliche Quittungen mit, aus denen die gleiche Uhrzeit hervorging.",
-    "cast": "Kanalwärter",
+    "summary": "Der Brückenwärter malt mit dem Finger zwei Ziffern an deine Scheibe. Um zehn muss ein Krankenwagen über die Brücke. Acht Boote warten. Die Autos stauen sich schon bis ans Wasser.",
+    "cast": "Schleusenwärter",
     "scenes": [
-      "In das Kanalabteil passen maximal drei kleine Boote gleichzeitig. Acht Boote warten. Jede Überfahrt dauert zehn Minuten. Zwischen den Durchgängen dauert es vier Minuten, bis sich die Kammer wieder füllt.",
-      "Der erste Kapitän wartet, bis das letzte Boot vorbeifährt, und holt seine Tochter ab. Der Erste Offizier muss zum Bahnhof kommen. Pünktlich um neun Uhr hast du die erste Tür geöffnet.",
-      "Am Ende des Kanals wird kein Nachfüllen erwartet. Die Brücke wird geschlossen, sobald das letzte Boot abfährt. Der Offizier auf der Brücke fragt Sie nach der Gesamtzeit."
+      "Um neun öffnest du das erste Tor. Mit dem sinkenden Wasser kommt die alte Pegellatte zum Vorschein. Heute Morgen hat ein Boot daran geschrammt. Mehr als drei Boote passen nicht nebeneinander. Das Absenken dauert zehn Minuten. Bis die Kammer für die nächste Gruppe wieder voll ist, vergehen weitere vier.",
+      "Der erste Schiffer reicht dir einen Zettel seiner Tochter. »Papa, warte am anderen Ende der Brücke. Mama und ich kommen mit dem letzten Boot.« Er möchte nicht allein hinüber. Der zweite Schiffer muss zum Zug. Wenn er nicht gleich mitkommt, schafft er es zu Fuß nicht zum Bahnhof.",
+      "Auf den ersten beiden Booten spielt eine Hochzeitskapelle. Drei weitere Boote bringen die Familie der Braut, drei die des Bräutigams. Der Brückenwärter ruft an. Sobald das letzte Boot durch ist, gibt er die Straße frei. Du zeichnest zwei mögliche Reihenfolgen auf die beschlagene Scheibe."
     ],
-    "mechanic": "Teilen Sie die Boote in möglichst wenige Gruppen auf.",
+    "mechanic": "Zeichne die Gruppen auf und plane zwischen ihnen je eine Füllung ein. Wer kann warten?",
     "tasks": [
-      "Zählen Sie nur Wartezeiten zwischen zwei Gruppen."
+      "Schleuse alle acht Boote so schnell wie möglich durch. Nach der letzten Gruppe musst du die Kammer nicht mehr füllen."
     ],
-    "dialogue": "Der Brückenwärter hielt die Uhr ans Ohr. »Meine steht. Ruf, wenn du das Tor öffnest.«",
+    "dialogue": "Wer bekommt den dritten Platz in der ersten Gruppe?",
     "choices": [
       {
-        "action": "Kombinieren Sie kleine Boote",
-        "ending": "Als die dritte Überfahrt beendet war, winkte das Mädchen von der Brücke aus. Sein Vater nahm ihn mit auf das Boot. Während er zum Bahnhof rannte, bemerkte der Maat, dass die Zeit auf seiner Quittung die Reservierungszeit und nicht die Abfahrtszeit war."
+        "action": "Den Fahrgast vorlassen",
+        "ending": "Erst drei Boote, dann drei, dann zwei. Auf halbem Weg zum Bahnhof schaut der Schiffer auf die Fahrkarte. Er hat die Kaufzeit abgelesen. Er setzt sich zum wartenden Vater unter die Brücke. Vom letzten Boot streckt sich eine kleine Hand aus. Der Vater hebt seine Tochter zu sich an Bord."
       },
       {
-        "action": "Überlassen Sie es den Kapitänen",
-        "ending": "Zwei Boote betraten das erste Abteil. Die restlichen sechs Boote bildeten zwei Dreiergruppen. Gleichzeitig wurde die Brücke wieder geschlossen. In den folgenden Tagen stellten die Kapitäne die Passagiere in einer Reihe auf, ohne sie von ihren Familien zu trennen."
+        "action": "Die Musiker vorausfahren lassen",
+        "ending": "Zwei Boote fahren voraus. Dann kommen die Familien mit je drei Booten. Die Straße ist pünktlich frei. Der erste Schiffer fährt neben das Boot seiner Tochter und überlässt ihr die Pinne. Die Musiker hängen ein Notenblatt an dein Fenster. Hinten stehen drei Zahlen in deiner Handschrift."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "puzzle": {
-      "question": "Wie viele Minuten wird es dauern, bis das letzte Boot überquert?",
+      "question": "Wie viele Minuten nach dem Öffnen des ersten Tors fährt das letzte Boot hinaus?",
       "answer": 38,
       "solution": "30 + 4 × 2"
     },
@@ -4073,7 +4073,7 @@
   },
   {
     "id": "empty-shelves",
-    "title": "Leere Regale",
+    "title": "Die leeren Regale",
     "category": "puzzles",
     "genres": [],
     "genre": "Denkspiele",
@@ -4088,7 +4088,7 @@
     ],
     "mechanic": "Überlegen Sie, um wie viel sich der Unterschied verringert, wenn Sie ein Buch verschieben.",
     "tasks": [
-      "Finden Sie die Summe der beiden Anfangsregale."
+      "Verfolge den Weg der sechs Bücher und stelle die Ordnung vom Eröffnungstag wieder her."
     ],
     "dialogue": "»Die sechs Bücher habe ich getragen«, sagte einer der beiden. »Ich weiß noch, welcher Arm mir wehtat.«",
     "choices": [
@@ -4103,7 +4103,7 @@
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "puzzle": {
-      "question": "Wie viele Bücher befanden sich insgesamt in den beiden Regalen?",
+      "question": "Wie viele Bücher standen insgesamt auf beiden Regalbrettern?",
       "answer": 36,
       "solution": "12 + 24"
     },

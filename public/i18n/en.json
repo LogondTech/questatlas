@@ -2407,7 +2407,7 @@
   },
   {
     "id": "paired-lamps",
-    "title": "Two lanterns",
+    "title": "Two beacons",
     "category": "puzzles",
     "genres": [],
     "genre": "Logic puzzles",
@@ -2422,7 +2422,7 @@
     ],
     "mechanic": "Prepare separate timelines for the two lights.",
     "tasks": [
-      "Mark the first joint time."
+      "Find the next instant both beacons will light the channel before you reach the rocks."
     ],
     "dialogue": "Will you be able to see the pass a second time?",
     "choices": [
@@ -2658,7 +2658,7 @@
   },
   {
     "id": "spice-scale",
-    "title": "Scales in the market",
+    "title": "The saffron scales",
     "category": "puzzles",
     "genres": [],
     "genre": "Logic puzzles",
@@ -2673,7 +2673,7 @@
     ],
     "mechanic": "Draw three possible outcomes of each weighing.",
     "tasks": [
-      "Calculate how many suspects will remain after the first weigh-in."
+      "Find the lighter tin in two weighings without breaking a seal."
     ],
     "dialogue": "Can you keep the seal on the boxes?",
     "choices": [
@@ -2688,7 +2688,7 @@
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "puzzle": {
-      "question": "How many suspect boxes remain after the first weighing?",
+      "question": "How many tins could still be the light one after the first weighing?",
       "answer": 3,
       "solution": "9 ÷ 3"
     },
@@ -2900,7 +2900,7 @@
   },
   {
     "id": "greenhouse-keys",
-    "title": "Keys to the greenhouse",
+    "title": "The greenhouse keys",
     "category": "puzzles",
     "genres": [],
     "genre": "Logic puzzles",
@@ -2915,7 +2915,7 @@
     ],
     "mechanic": "Remove the key that is confirmed to be correct from the list.",
     "tasks": [
-      "Apply the false tag rule to the remaining two doors."
+      "Use the misplaced labels to identify the key to the fig house."
     ],
     "dialogue": "“Just tell me the number,” the apprentice said. “I won’t let go of the key this time.”",
     "choices": [
@@ -2930,7 +2930,7 @@
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "puzzle": {
-      "question": "Which key will you take to the fig greenhouse?",
+      "question": "What number is on the key that opens the fig house?",
       "answer": 2,
       "solution": "1 → 🍋, 3 → 🌹"
     },
@@ -3142,7 +3142,7 @@
   },
   {
     "id": "ink-calendar",
-    "title": "Torn calendar",
+    "title": "The torn calendar",
     "category": "puzzles",
     "genres": [],
     "genre": "Logic puzzles",
@@ -3157,7 +3157,7 @@
     ],
     "mechanic": "Find the first Friday of the month.",
     "tasks": [
-      "Move forward seven days at a time, without exceeding thirty days."
+      "Set the date on the market notice before the ink runs out."
     ],
     "dialogue": "“Shall I stir the ink? The red’s settling at the bottom.”",
     "choices": [
@@ -3172,7 +3172,7 @@
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "puzzle": {
-      "question": "What day does the last Friday fall on?",
+      "question": "What is the date of the last Friday of the month?",
       "answer": 26,
       "solution": "5 + 3 × 7"
     },
@@ -3352,7 +3352,7 @@
   },
   {
     "id": "coal-cart",
-    "title": "Wagon on the hill",
+    "title": "The coal cart",
     "category": "puzzles",
     "genres": [],
     "genre": "Logic puzzles",
@@ -3367,7 +3367,7 @@
     ],
     "mechanic": "Write down the position after each thrust.",
     "tasks": [
-      "Change brake rule on last push."
+      "Get the cart up to the gate. The catch will hold the wheel on the last push."
     ],
     "dialogue": "“Tell me before the last push,” said the apprentice. “I’ll put the chalk down for that one.”",
     "choices": [
@@ -3382,7 +3382,7 @@
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "puzzle": {
-      "question": "How many total thrusts are required?",
+      "question": "How many pushes does it take to reach the gate?",
       "answer": 5,
       "solution": "4 × (5 − 2) + 5 = 17"
     },
@@ -3539,7 +3539,7 @@
   },
   {
     "id": "tile-courtyard",
-    "title": "Tiles in the courtyard",
+    "title": "The courtyard border",
     "category": "puzzles",
     "genres": [],
     "genre": "Logic puzzles",
@@ -3554,7 +3554,7 @@
     ],
     "mechanic": "First, count the entire courtyard.",
     "tasks": [
-      "Remove the white rectangle in the middle."
+      "Check the bill for the blue border. Count each corner once."
     ],
     "dialogue": "The apprentice covered a corner with one foot. “Which side is short now?”",
     "choices": [
@@ -3569,7 +3569,7 @@
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "puzzle": {
-      "question": "How many tiles are needed for the outer row?",
+      "question": "How many blue tiles will frame the courtyard?",
       "answer": 20,
       "solution": "7 × 5 − 5 × 3"
     },
@@ -3717,7 +3717,7 @@
   },
   {
     "id": "museum-code",
-    "title": "Lost hall",
+    "title": "The missing gallery",
     "category": "puzzles",
     "genres": [],
     "genre": "Logic puzzles",
@@ -3732,7 +3732,7 @@
     ],
     "mechanic": "Verify the rule with the first four numbers.",
     "tasks": [
-      "Calculate the number of the fifth packet."
+      "Use the object counts in the first four parcels to locate the missing display case."
     ],
     "dialogue": "The guard closed a fist around the keys. “You take one. I keep the other.”",
     "choices": [
@@ -3747,7 +3747,7 @@
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "puzzle": {
-      "question": "Which hall number will you open?",
+      "question": "What is the gallery number?",
       "answer": 47,
       "solution": "23 × 2 + 1"
     },
@@ -3895,37 +3895,37 @@
   },
   {
     "id": "lock-tender",
-    "title": "Channel order",
+    "title": "The lock keeper",
     "category": "puzzles",
     "genres": [],
     "genre": "Logic puzzles",
     "addedAt": "2026-12-24T01:27:00+03:00",
     "minutes": 15,
-    "summary": "You open the water gates for boat passage. The two captains brought different receipts showing the same time.",
-    "cast": "Canal keeper",
+    "summary": "The bridge keeper traces two digits on the window of your hut. An ambulance is due at ten. Eight boats are waiting below you. Behind them the line of cars stretches down to the water.",
+    "cast": "Lock keeper",
     "scenes": [
-      "A maximum of three small boats fit into the canal compartment at a time. Eight boats are waiting. Each crossing takes ten minutes. It takes four minutes for the chamber to refill between passes.",
-      "The first captain will wait for the last boat to pass and pick up his daughter. The first officer has to get to the train station. You opened the first door at exactly nine o'clock.",
-      "No refill is expected at the end of the channel. The bridge will close as soon as the last boat leaves. The officer on the bridge asks you for the total time."
+      "At nine you open the first gate. As the water falls, the old gauge on the wall emerges. A hull scraped it this morning. Three boats abreast is the limit. Lowering a group takes ten minutes. Refilling the chamber for the next group takes another four.",
+      "The first skipper hands you a note from his daughter. “Dad, wait at the far end of the bridge. Mum and I are on the last boat.” He hates the thought of crossing alone. The second skipper has a train to catch. Unless he goes first, he won’t make it to the station on foot.",
+      "The two boats at the head of the queue carry a wedding band. Three of the remaining boats carry the bride’s family and three the groom’s. The bridge keeper rings. He’ll reopen the road as soon as the last boat clears the bridge. You sketch two possible orders on the misted window."
     ],
-    "mechanic": "Divide boats into as few groups as possible.",
+    "mechanic": "Draw the groups and mark a refill between each pair. Decide which skipper can afford to wait.",
     "tasks": [
-      "Only count waits between two groups."
+      "Get all eight boats through as quickly as possible. There’s no need to refill the lock after the last group."
     ],
-    "dialogue": "The bridge keeper held his watch to his ear. “Mine’s stopped. Give me a shout when you open the gate.”",
+    "dialogue": "Who gets the third place on the first run?",
     "choices": [
       {
-        "action": "Combine small boats",
-        "ending": "When the third crossing was completed, the girl was waving from the bridge. His father took him on the boat. While running to the station, the mate noticed that the time on his receipt was the reservation time, not the departure time."
+        "action": "Wave the train passenger through",
+        "ending": "Three boats, three more, then two. Halfway up the bank the skipper checks his ticket. He’s been reading the time of purchase. He sits beside the waiting father under the bridge. A small hand reaches out from the last boat. The father lifts his daughter aboard."
       },
       {
-        "action": "Leave it to the captains",
-        "ending": "Two boats entered the first compartment. The remaining six boats formed two groups of three. The bridge closed at the same time again. In the following days, the captains lined up the passengers without separating them from their families."
+        "action": "Send the musicians ahead",
+        "ending": "Two boats go first. Each family follows in a group of three. The road opens right on schedule. The first skipper draws alongside his daughter and hands her the tiller. The musicians leave a sheet of music pinned to your window. On the back are three numbers in your handwriting."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "puzzle": {
-      "question": "How many minutes will it take for the last boat to cross?",
+      "question": "How many minutes after the first gate opens will the last boat leave?",
       "answer": 38,
       "solution": "30 + 4 × 2"
     },
@@ -4073,7 +4073,7 @@
   },
   {
     "id": "empty-shelves",
-    "title": "Empty shelves",
+    "title": "The empty shelves",
     "category": "puzzles",
     "genres": [],
     "genre": "Logic puzzles",
@@ -4088,7 +4088,7 @@
     ],
     "mechanic": "Think about how much the difference decreases when you move a book.",
     "tasks": [
-      "Find the sum of the two initial shelves."
+      "Trace the six books that changed shelves and recreate the opening-day display."
     ],
     "dialogue": "“I moved those six books,” one partner said. “I still remember which arm ached.”",
     "choices": [
@@ -4103,7 +4103,7 @@
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "puzzle": {
-      "question": "How many books in total were on the two shelves?",
+      "question": "How many books were on the two shelves altogether?",
       "answer": 36,
       "solution": "12 + 24"
     },

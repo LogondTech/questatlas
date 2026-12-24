@@ -2407,7 +2407,7 @@
   },
   {
     "id": "paired-lamps",
-    "title": "Dos linternas",
+    "title": "Los dos faros",
     "category": "puzzles",
     "genres": [],
     "genre": "Juegos de lógica",
@@ -2422,7 +2422,7 @@
     ],
     "mechanic": "Prepare cronogramas separados para las dos luces.",
     "tasks": [
-      "Marque el primer tiempo conjunto."
+      "Averigua cuándo volverán a iluminar el paso los dos faros antes de que la barca choque con las rocas."
     ],
     "dialogue": "¿Verás el pase por segunda vez?",
     "choices": [
@@ -2437,7 +2437,7 @@
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "puzzle": {
-      "question": "¿Cuántos segundos tardan en coincidir las luces de nuevo?",
+      "question": "¿Cuántos segundos faltan para que vuelvan a coincidir los destellos?",
       "answer": 24,
       "solution": "6 × 4 = 8 × 3"
     },
@@ -2658,7 +2658,7 @@
   },
   {
     "id": "spice-scale",
-    "title": "Escalas en el mercado",
+    "title": "La balanza del azafrán",
     "category": "puzzles",
     "genres": [],
     "genre": "Juegos de lógica",
@@ -2673,7 +2673,7 @@
     ],
     "mechanic": "Dibuja tres resultados posibles de cada pesaje.",
     "tasks": [
-      "Calcule cuántos sospechosos quedarán después del primer pesaje."
+      "Localiza la caja más ligera en dos pesadas sin romper los precintos."
     ],
     "dialogue": "¿Puedes conservar el sello de las cajas?",
     "choices": [
@@ -2688,7 +2688,7 @@
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "puzzle": {
-      "question": "¿Cuántas cajas sospechosas quedan después de la primera pesada?",
+      "question": "¿Cuántas cajas quedan por comprobar tras la primera pesada?",
       "answer": 3,
       "solution": "9 ÷ 3"
     },
@@ -2900,7 +2900,7 @@
   },
   {
     "id": "greenhouse-keys",
-    "title": "Llaves del invernadero",
+    "title": "Las llaves de los invernaderos",
     "category": "puzzles",
     "genres": [],
     "genre": "Juegos de lógica",
@@ -2915,7 +2915,7 @@
     ],
     "mechanic": "Elimine la clave que se haya confirmado que es correcta de la lista.",
     "tasks": [
-      "Aplique la regla de etiqueta falsa a las dos puertas restantes."
+      "Usa las etiquetas intercambiadas para identificar la llave del invernadero de higueras."
     ],
     "dialogue": "«Dime el número», pidió el aprendiz. «Esta vez no suelto la llave».",
     "choices": [
@@ -2930,7 +2930,7 @@
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "puzzle": {
-      "question": "¿Qué llave llevarás al invernadero de higueras?",
+      "question": "¿Qué número lleva esa llave?",
       "answer": 2,
       "solution": "1 → 🍋, 3 → 🌹"
     },
@@ -3142,7 +3142,7 @@
   },
   {
     "id": "ink-calendar",
-    "title": "Calendario roto",
+    "title": "El calendario roto",
     "category": "puzzles",
     "genres": [],
     "genre": "Juegos de lógica",
@@ -3157,7 +3157,7 @@
     ],
     "mechanic": "Encuentra el primer viernes del mes.",
     "tasks": [
-      "Avanzar siete días seguidos, sin exceder de treinta días."
+      "Imprime la fecha correcta en el cartel del mercado antes de quedarte sin tinta."
     ],
     "dialogue": "«¿Remuevo la tinta, maestro? El rojo se está quedando en el fondo».",
     "choices": [
@@ -3172,7 +3172,7 @@
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "puzzle": {
-      "question": "¿En qué día cae el último viernes?",
+      "question": "¿En qué fecha cae el último viernes del mes?",
       "answer": 26,
       "solution": "5 + 3 × 7"
     },
@@ -3352,7 +3352,7 @@
   },
   {
     "id": "coal-cart",
-    "title": "Carro en la colina",
+    "title": "La vagoneta de carbón",
     "category": "puzzles",
     "genres": [],
     "genre": "Juegos de lógica",
@@ -3367,7 +3367,7 @@
     ],
     "mechanic": "Anota la posición después de cada estocada.",
     "tasks": [
-      "Cambie la regla de freno en el último empujón."
+      "Lleva la vagoneta hasta la puerta. El tope sujetará la rueda tras el último empujón."
     ],
     "dialogue": "«Avísame antes del último empujón», dijo el aprendiz. «Así suelto la tiza».",
     "choices": [
@@ -3382,7 +3382,7 @@
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "puzzle": {
-      "question": "¿Cuántos empujes totales se requieren?",
+      "question": "¿Cuántos empujones hacen falta en total?",
       "answer": 5,
       "solution": "4 × (5 − 2) + 5 = 17"
     },
@@ -3539,7 +3539,7 @@
   },
   {
     "id": "tile-courtyard",
-    "title": "Azulejos en el patio",
+    "title": "La cenefa azul",
     "category": "puzzles",
     "genres": [],
     "genre": "Juegos de lógica",
@@ -3554,7 +3554,7 @@
     ],
     "mechanic": "Primero, cuente todo el patio.",
     "tasks": [
-      "Retire el rectángulo blanco en el medio."
+      "Comprueba la factura de la cenefa contando cada esquina una sola vez."
     ],
     "dialogue": "El aprendiz tapó una esquina con el pie. «Ahora, maestro, ¿a qué lado le falta un azulejo?»",
     "choices": [
@@ -3569,7 +3569,7 @@
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "puzzle": {
-      "question": "¿Cuántas fichas se necesitan para la fila exterior?",
+      "question": "¿Cuántos azulejos azules hacen falta para rodear el patio?",
       "answer": 20,
       "solution": "7 × 5 − 5 × 3"
     },
@@ -3717,7 +3717,7 @@
   },
   {
     "id": "museum-code",
-    "title": "Salón perdido",
+    "title": "La sala perdida",
     "category": "puzzles",
     "genres": [],
     "genre": "Juegos de lógica",
@@ -3732,7 +3732,7 @@
     ],
     "mechanic": "Verifica la regla con los primeros cuatro números.",
     "tasks": [
-      "Calcula el número del quinto paquete."
+      "Usa la cantidad de objetos de cada uno de los cuatro primeros paquetes para localizar la vitrina."
     ],
     "dialogue": "El vigilante cerró el puño sobre las llaves. «Te llevas una. La otra me la quedo yo».",
     "choices": [
@@ -3747,7 +3747,7 @@
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "puzzle": {
-      "question": "¿Qué número de salón abrirás?",
+      "question": "¿Qué número tiene la sala?",
       "answer": 47,
       "solution": "23 × 2 + 1"
     },
@@ -3895,37 +3895,37 @@
   },
   {
     "id": "lock-tender",
-    "title": "Orden de canales",
+    "title": "La esclusa",
     "category": "puzzles",
     "genres": [],
     "genre": "Juegos de lógica",
     "addedAt": "2026-12-24T01:27:00+03:00",
     "minutes": 15,
-    "summary": "Abres las compuertas de agua para el paso del barco. Los dos capitanes trajeron recibos diferentes que mostraban la misma hora.",
-    "cast": "Guardián del canal",
+    "summary": "El guarda del puente dibuja dos cifras con el dedo en el cristal de tu caseta. A las diez tiene que pasar una ambulancia. Hay ocho barcas esperando. La cola de coches baja hasta el agua.",
+    "cast": "Responsable de la esclusa",
     "scenes": [
-      "En el compartimento del canal caben como máximo tres embarcaciones pequeñas a la vez. Ocho barcos esperan. Cada cruce dura diez minutos. La cámara tarda cuatro minutos en recargarse entre pasadas.",
-      "El primer capitán esperará a que pase el último barco y recogerá a su hija. El primer oficial tiene que llegar a la estación de tren. Abriste la primera puerta exactamente a las nueve.",
-      "No se espera recarga al final del canal. El puente se cerrará en cuanto salga el último barco. El oficial en el puente te pregunta el tiempo total."
+      "A las nueve abres la primera compuerta. Al bajar el agua aparece la vieja escala de la pared. Esta mañana un casco ha rozado las marcas. Solo caben tres barcas en paralelo. Cada grupo tarda diez minutos en bajar. Volver a llenar la cámara para el siguiente lleva otros cuatro.",
+      "El primer barquero te da una nota de su hija. «Papá, espera al otro lado del puente. Mamá y yo vamos en la última barca». No quiere cruzar solo. El segundo tiene que coger un tren. Si no pasa en el primer grupo, no llegará a pie a la estación a tiempo.",
+      "Las dos primeras barcas llevan a los músicos de una boda. En otras tres viaja la familia de la novia y en las tres restantes la del novio. Llama el guarda. Abrirá la carretera en cuanto pase la última barca. Dibujas dos órdenes de paso en el cristal empañado."
     ],
-    "mechanic": "Divida los barcos en el menor número de grupos posible.",
+    "mechanic": "Dibuja los grupos y deja tiempo para llenar la cámara entre dos pasos. Decide quién puede esperar.",
     "tasks": [
-      "Solo cuente las esperas entre dos grupos."
+      "Haz pasar las ocho barcas lo antes posible. Tras el último grupo no hace falta volver a llenar la esclusa."
     ],
-    "dialogue": "El guarda del puente se acercó el reloj al oído. «Se ha parado. Avísame cuando abras la compuerta».",
+    "dialogue": "¿A quién le das la tercera plaza del primer turno?",
     "choices": [
       {
-        "action": "Combinar embarcaciones pequeñas",
-        "ending": "Cuando se completó el tercer cruce, la niña saludaba desde el puente. Su padre lo llevó en el barco. Mientras corría hacia la estación, el oficial notó que la hora que figuraba en su recibo era la hora de reserva, no la hora de salida."
+        "action": "Dar paso al viajero",
+        "ending": "Tres barcas, luego tres y por último dos. A media carrera el barquero relee el billete. Había mirado la hora de compra. Se sienta junto al padre bajo el puente. De la última barca asoma una mano pequeña. El padre alza a su hija y la sube a bordo."
       },
       {
-        "action": "Déjalo en manos de los capitanes.",
-        "ending": "Dos barcos entraron en el primer compartimento. Los seis barcos restantes formaron dos grupos de tres. El puente volvió a cerrarse al mismo tiempo. En los días siguientes, los capitanes alinearon a los pasajeros sin separarlos de sus familias."
+        "action": "Enviar primero a los músicos",
+        "ending": "Pasan dos barcas y después cada familia con sus tres barcas. La carretera abre a la hora prevista. El primer barquero se acerca a su hija y le cede el timón. Los músicos dejan una partitura en tu ventana. Al dorso hay tres cifras de tu puño y letra."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "puzzle": {
-      "question": "¿Cuántos minutos tardará en cruzar el último barco?",
+      "question": "¿Cuántos minutos pasan desde que se abre la primera compuerta hasta que sale la última barca?",
       "answer": 38,
       "solution": "30 + 4 × 2"
     },
@@ -4073,7 +4073,7 @@
   },
   {
     "id": "empty-shelves",
-    "title": "Estantes vacios",
+    "title": "Los estantes vacíos",
     "category": "puzzles",
     "genres": [],
     "genre": "Juegos de lógica",
@@ -4088,7 +4088,7 @@
     ],
     "mechanic": "Piensa en cuánto disminuye la diferencia cuando mueves un libro.",
     "tasks": [
-      "Encuentra la suma de los dos estantes iniciales."
+      "Sigue el rastro de los seis libros que cambiaron de sitio y reconstruye el escaparate del día de la apertura."
     ],
     "dialogue": "«Esos seis libros los moví yo», dijo uno de los socios. «Todavía me acuerdo de qué brazo me dolía».",
     "choices": [
@@ -4103,7 +4103,7 @@
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "puzzle": {
-      "question": "¿Cuántos libros en total había en los dos estantes?",
+      "question": "¿Cuántos libros había en total en los dos estantes?",
       "answer": 36,
       "solution": "12 + 24"
     },

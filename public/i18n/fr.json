@@ -110,7 +110,7 @@
     "addedAt": "2026-12-23T21:55:51+03:00",
     "genres": [],
     "puzzle": {
-      "question": "Les racines ont besoin de 5 mesures d’eau et les graines de 3. Vous en perdez 3 en route. Combien faut-il emporter au minimum ?",
+      "question": "Il faut cinq mesures d’eau pour les racines et trois pour les graines. Tu en perds trois en route. Combien dois-tu en emporter au minimum ?",
       "answer": 11,
       "solution": "5 + 3 + 3 = 11"
     },
@@ -2407,7 +2407,7 @@
   },
   {
     "id": "paired-lamps",
-    "title": "Deux lanternes",
+    "title": "Les deux phares",
     "category": "puzzles",
     "genres": [],
     "genre": "Jeux de logique",
@@ -2422,7 +2422,7 @@
     ],
     "mechanic": "Préparez des délais distincts pour les deux lumières.",
     "tasks": [
-      "Marquez la première fois commune."
+      "Repère le prochain instant où les deux phares éclaireront la passe avant que la barque touche les rochers."
     ],
     "dialogue": "Pourrez-vous revoir le col une seconde fois ?",
     "choices": [
@@ -2437,7 +2437,7 @@
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "puzzle": {
-      "question": "Après combien de secondes les deux feux se rallument-ils ensemble ?",
+      "question": "Dans combien de secondes les deux feux brilleront-ils de nouveau ensemble ?",
       "answer": 24,
       "solution": "6 × 4 = 8 × 3"
     },
@@ -2658,7 +2658,7 @@
   },
   {
     "id": "spice-scale",
-    "title": "Balances sur le marché",
+    "title": "La balance du marchand de safran",
     "category": "puzzles",
     "genres": [],
     "genre": "Jeux de logique",
@@ -2673,7 +2673,7 @@
     ],
     "mechanic": "Dessinez trois résultats possibles de chaque pesée.",
     "tasks": [
-      "Calculez combien de suspects il restera après la première pesée."
+      "Repère la boîte la plus légère en deux pesées sans briser les scellés."
     ],
     "dialogue": "Pouvez-vous garder le sceau sur les cartons ?",
     "choices": [
@@ -2688,7 +2688,7 @@
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "puzzle": {
-      "question": "Combien de boîtes suspectes reste-t-il après la première pesée ?",
+      "question": "Combien de boîtes restent en cause après la première pesée ?",
       "answer": 3,
       "solution": "9 ÷ 3"
     },
@@ -2900,7 +2900,7 @@
   },
   {
     "id": "greenhouse-keys",
-    "title": "Les clés de la serre",
+    "title": "Les clés des serres",
     "category": "puzzles",
     "genres": [],
     "genre": "Jeux de logique",
@@ -2915,7 +2915,7 @@
     ],
     "mechanic": "Supprimez la clé dont l'exactitude est confirmée de la liste.",
     "tasks": [
-      "Appliquez la règle des fausses balises aux deux portes restantes."
+      "Déduis des étiquettes interverties quelle clé ouvre la serre des figuiers."
     ],
     "dialogue": "« Dis-moi juste le numéro, souffle l’apprenti. Cette fois, je garde la clé en main. »",
     "choices": [
@@ -2930,7 +2930,7 @@
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "puzzle": {
-      "question": "Quelle clé apporterez-vous à la serre à figuiers ?",
+      "question": "Quel numéro porte cette clé ?",
       "answer": 2,
       "solution": "1 → 🍋, 3 → 🌹"
     },
@@ -3142,7 +3142,7 @@
   },
   {
     "id": "ink-calendar",
-    "title": "Calendrier déchiré",
+    "title": "Le calendrier déchiré",
     "category": "puzzles",
     "genres": [],
     "genre": "Jeux de logique",
@@ -3157,7 +3157,7 @@
     ],
     "mechanic": "Trouvez le premier vendredi du mois.",
     "tasks": [
-      "Avancez de sept jours à la fois, sans dépasser trente jours."
+      "Imprime la bonne date sur l’affiche du marché avant de manquer d’encre."
     ],
     "dialogue": "« Je remue l’encre, patron ? Le rouge se dépose au fond. »",
     "choices": [
@@ -3172,7 +3172,7 @@
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "puzzle": {
-      "question": "Quel jour tombe le dernier vendredi ?",
+      "question": "À quelle date tombe le dernier vendredi du mois ?",
       "answer": 26,
       "solution": "5 + 3 × 7"
     },
@@ -3352,7 +3352,7 @@
   },
   {
     "id": "coal-cart",
-    "title": "Chariot sur la colline",
+    "title": "Le wagon de charbon",
     "category": "puzzles",
     "genres": [],
     "genre": "Jeux de logique",
@@ -3367,7 +3367,7 @@
     ],
     "mechanic": "Notez la position après chaque poussée.",
     "tasks": [
-      "Changez la règle de freinage lors de la dernière poussée."
+      "Pousse le wagon jusqu’au portail. Le loquet retiendra la roue à la dernière poussée."
     ],
     "dialogue": "« Préviens-moi avant la dernière poussée, dit l’apprenti. Je poserai ma craie. »",
     "choices": [
@@ -3382,7 +3382,7 @@
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "puzzle": {
-      "question": "Combien de poussées totales sont nécessaires ?",
+      "question": "Combien de poussées faudra-t-il en tout ?",
       "answer": 5,
       "solution": "4 × (5 − 2) + 5 = 17"
     },
@@ -3539,7 +3539,7 @@
   },
   {
     "id": "tile-courtyard",
-    "title": "Carrelage dans la cour",
+    "title": "La bordure bleue",
     "category": "puzzles",
     "genres": [],
     "genre": "Jeux de logique",
@@ -3554,7 +3554,7 @@
     ],
     "mechanic": "Tout d’abord, comptez toute la cour.",
     "tasks": [
-      "Retirez le rectangle blanc au milieu."
+      "Vérifie la facture en comptant chaque angle une seule fois."
     ],
     "dialogue": "L’apprenti pose le pied sur un angle. « De quel côté manque-t-il un carreau, maintenant ? »",
     "choices": [
@@ -3569,7 +3569,7 @@
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "puzzle": {
-      "question": "Combien de tuiles faut-il pour la rangée extérieure ?",
+      "question": "Combien de carreaux bleus faut-il pour border la cour ?",
       "answer": 20,
       "solution": "7 × 5 − 5 × 3"
     },
@@ -3717,7 +3717,7 @@
   },
   {
     "id": "museum-code",
-    "title": "Salle perdue",
+    "title": "La salle introuvable",
     "category": "puzzles",
     "genres": [],
     "genre": "Jeux de logique",
@@ -3732,7 +3732,7 @@
     ],
     "mechanic": "Vérifiez la règle avec les quatre premiers nombres.",
     "tasks": [
-      "Calculez le numéro du cinquième paquet."
+      "Retrouve la vitrine à partir du nombre d’objets dans chacun des quatre premiers paquets."
     ],
     "dialogue": "Le gardien referme la main sur les clés. « Tu en prends une. Je garde l’autre. »",
     "choices": [
@@ -3747,7 +3747,7 @@
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "puzzle": {
-      "question": "Quel numéro de salle allez-vous ouvrir ?",
+      "question": "Quel est le numéro de la salle ?",
       "answer": 47,
       "solution": "23 × 2 + 1"
     },
@@ -3895,37 +3895,37 @@
   },
   {
     "id": "lock-tender",
-    "title": "Ordre des chaînes",
+    "title": "À l’écluse",
     "category": "puzzles",
     "genres": [],
     "genre": "Jeux de logique",
     "addedAt": "2026-12-24T01:27:00+03:00",
     "minutes": 15,
-    "summary": "Vous ouvrez les portes d'eau pour le passage des bateaux. Les deux capitaines apportèrent des reçus différents indiquant la même heure.",
-    "cast": "Gardien du canal",
+    "summary": "Le gardien du pont trace deux chiffres du doigt sur ta vitre. Une ambulance doit passer à dix heures. Huit bateaux attendent. La file des voitures descend jusqu’au bord de l’eau.",
+    "cast": "Éclusier",
     "scenes": [
-      "Un maximum de trois petits bateaux peuvent entrer à la fois dans le compartiment du canal. Huit bateaux attendent. Chaque traversée dure dix minutes. Il faut quatre minutes à la chambre pour se remplir entre les passes.",
-      "Le premier capitaine attendra le passage du dernier bateau et récupèrera sa fille. Le premier officier doit se rendre à la gare. Vous avez ouvert la première porte à neuf heures exactement.",
-      "Aucune recharge n’est prévue en fin de canal. Le pont fermera dès le départ du dernier bateau. L'officier sur la passerelle vous demande la durée totale."
+      "À neuf heures, tu ouvres la première porte. Le niveau baisse et la vieille échelle graduée réapparaît sur le mur. Une coque l’a éraflée ce matin. Trois bateaux de front, c’est le maximum. Il faut dix minutes pour faire descendre un groupe et quatre pour remplir le sas avant le suivant.",
+      "Le premier batelier te tend un mot de sa fille. « Papa, attends au bout du pont. Maman et moi, on arrive sur le dernier bateau. » Il n’a pas envie de passer seul. Le deuxième doit prendre le train. Sans une place dans le premier groupe, il n’aura pas le temps de rejoindre la gare à pied.",
+      "Les deux premiers bateaux transportent les musiciens d’une noce. Trois autres emmènent la famille de la mariée et trois celle du marié. Le gardien appelle. Il rouvrira la route dès que le dernier bateau sera passé. Sur la vitre embuée, tu traces deux ordres de passage."
     ],
-    "mechanic": "Divisez les bateaux en aussi peu de groupes que possible.",
+    "mechanic": "Dessine les groupes et prévois un remplissage entre deux passages. Qui peut attendre ?",
     "tasks": [
-      "Ne comptez que les attentes entre deux groupes."
+      "Fais passer les huit bateaux au plus vite. Inutile de remplir le sas après le dernier groupe."
     ],
-    "dialogue": "Le gardien du pont porte sa montre à l’oreille. « Elle s’est arrêtée. Fais-moi signe quand tu ouvriras la porte. »",
+    "dialogue": "À qui réserver la troisième place du premier passage ?",
     "choices": [
       {
-        "action": "Combinez des petits bateaux",
-        "ending": "Lorsque la troisième traversée fut terminée, la jeune fille faisait signe depuis le pont. Son père l'a emmené sur le bateau. Alors qu'il courait vers la gare, le second a remarqué que l'heure indiquée sur son reçu était l'heure de réservation et non l'heure de départ."
+        "action": "Faire passer le voyageur",
+        "ending": "Trois bateaux, puis trois, puis deux. En pleine course le batelier relit son billet. C’était l’heure d’achat ! Il rejoint le père sous le pont. Une petite main se tend depuis le dernier bateau. Le père soulève sa fille et la prend à bord."
       },
       {
-        "action": "Laissez-le aux capitaines",
-        "ending": "Deux bateaux sont entrés dans le premier compartiment. Les six bateaux restants formaient deux groupes de trois. Le pont se ferma à nouveau au même moment. Les jours suivants, les capitaines alignèrent les passagers sans les séparer de leurs familles."
+        "action": "Envoyer les musiciens devant",
+        "ending": "Deux bateaux ouvrent la marche. Les familles suivent, chacune avec trois bateaux. La route rouvre à l’heure prévue. Le premier batelier rejoint sa fille et lui confie la barre. Les musiciens laissent une partition à ta fenêtre. Au dos, trois chiffres de ta main."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "puzzle": {
-      "question": "Combien de minutes faudra-t-il pour que le dernier bateau traverse ?",
+      "question": "Combien de minutes après l’ouverture de la première porte le dernier bateau sortira-t-il ?",
       "answer": 38,
       "solution": "30 + 4 × 2"
     },
@@ -4073,7 +4073,7 @@
   },
   {
     "id": "empty-shelves",
-    "title": "Étagères vides",
+    "title": "Les étagères vides",
     "category": "puzzles",
     "genres": [],
     "genre": "Jeux de logique",
@@ -4088,7 +4088,7 @@
     ],
     "mechanic": "Pensez à quel point la différence diminue lorsque vous déplacez un livre.",
     "tasks": [
-      "Trouvez la somme des deux étagères initiales."
+      "Retrouve la place des six livres déplacés pour reconstituer les rayons du jour de l’ouverture."
     ],
     "dialogue": "« Ces six livres, c’est moi qui les ai portés, dit l’un des associés. Je me souviens encore du bras qui me faisait mal. »",
     "choices": [
@@ -4103,7 +4103,7 @@
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "puzzle": {
-      "question": "Combien de livres au total y avait-il sur les deux étagères ?",
+      "question": "Combien de livres les deux étagères contenaient-elles en tout ?",
       "answer": 36,
       "solution": "12 + 24"
     },
