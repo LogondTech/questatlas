@@ -83,13 +83,14 @@ Her senaryoda en az beş sahne, ana görevler, bir yan görev ve iki sonuç vard
 
 ### Uzun senaryoların dil incelemesi
 
-Aşağıdaki öykülerde Türkçe, İngilizce, Almanca, Fransızca, İtalyanca, İspanyolca ve Arapça metinler sahne sahne karşılaştırıldı. Her öykünün üç ana görevi, yan görevin sonucu ve iki finali birlikte ele alındı. Kalan 144 öykünün uzun sürümleri ve dil incelemeleri henüz tamamlanmadı. Bağımsız ana dil editörü onayı alınmadı.
+Aşağıdaki öykülerde Türkçe, İngilizce, Almanca, Fransızca, İtalyanca, İspanyolca ve Arapça metinler sahne sahne karşılaştırıldı. Her öykünün üç ana görevi, yan görevin sonucu ve iki finali birlikte ele alındı. Kalan 143 öykünün uzun sürümleri ve dil incelemeleri henüz tamamlanmadı. Bağımsız ana dil editörü onayı alınmadı.
 
 | Öykü | İncelemede izlenen ayrıntı |
 | --- | --- |
 | [Yüzen bahçe](https://questatlas.pages.dev/tr/stories/orchard-sea/) | Akıntı, çıkrık ve elmanın yerel adındaki ilk harf |
 | [Ekmeğin yolu](https://questatlas.pages.dev/tr/stories/bread-route/) | İki teslim planında elli dakikalık yol ve her yükleme ile boşaltma için beşer dakika |
 | [Dikiş payı](https://questatlas.pages.dev/tr/stories/hemline/) | Manşetin iki yüzündeki el yazıları, makbuz ve süpürgedeki harfler |
+| [Badana](https://questatlas.pages.dev/tr/stories/lime-room/) | Fazladan makbuzdaki adres, ters tarih ve sol eldeki iz |
 | [Yankı İstasyonu](https://questatlas.pages.dev/tr/stories/echo-station/) | Üç kaydın süresi, son vuruş ve kapsüldeki tek bağlantı |
 | [Sis Nöbeti](https://questatlas.pages.dev/tr/stories/fog-watch/) | Kırkıncı bardak, çanın ipi ve kapının iki yanındaki ayak izleri |
 | [Kum Saati Bahçesi](https://questatlas.pages.dev/tr/stories/hourglass-garden/) | Sulama suyu ile kuyudaki tuzlu suyun farklı işlevleri |

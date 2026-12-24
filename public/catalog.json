@@ -3360,35 +3360,41 @@
     "summary": "Alıcılar sabah gelecek. Babaannenin mutfağında bir tek kapının arkası kaldı. Ruloyu sürdüğünde duvar kâğıdı bileğine kadar sıyrılıyor.",
     "cast": "Evin varisi",
     "scenes": [
+      "Kardeşin senden hep aynı şeyi isterdi. «Kalemi eğik tut. Biraz da ucundan tut.» Öyle yapınca çizgi saçlarının iki parmak üstüne çıkardı. Sen de karşılığında onun tatlısının vişnelerini alırdın. Kâğıdın açıldığı yerde kurumuş, kahverengi bir vişne sapı duruyor. İki ucunu dişleriyle düğümlemeyi öğrenmişti.",
       "İlk çizginin yanında kardeşinin adı var. O yaz cetveli başına sen dayamıştın. Boyu uzun çıksın diye topuklarını kaldırınca ikiniz de gülmüştünüz. Tarihi ezbere biliyorsun. Öğleden sonra dereye gittiniz. Akşam eve tek başına döndün. Çizginin ucunda sararmış bir bant, altında da küçücük bir süt dişi var.",
-      "Babaannen dişleri en üst rafta bir çay tabağında saklardı. Düşen her diş için bir bozukluk verir, pek ciddi bir yüzle makbuz keserdi. Tabak yerinde. Altında bir deste makbuz, hepsi aynı çocuğun adına.",
+      "Babaannen düşen her dişi bir bozukluğa satın alırdı. Bir de makbuz keserdi. En üst raftaki çay tabağının altında o makbuzları buluyorsun. Hepsi kardeşinin adına. Yirmi tane sayıyorsun. En altta, tabağa yapışmış bir tane daha var.",
+      "Yirmi birinci makbuzda «İade» yazıyor. Karşısında bir adres. Kendi sokağın, kendi kapı numaran. Kat hanesinde dört. Pencereyi açıp aşağı bakıyorsun. Birinci kattaki pastanenin tentesi, ikinci kattaki çamaşır ipi, üçüncü katta senin boya damlattığın pervaz. Yukarıda çatı oluğu var.",
       "Süngeri sıcak suya batırıp kâğıdı gevşetiyorsun. Alttaki çizgi üç santim daha yukarıda. Aynı gün, bir yıl sonra. Babaannen her yaz mutfağı yeniden kaplatırdı. Annene sorsan rutubetten. Şimdi ayaklarının dibinde on yedi yaz birikti. Son tarihi okumak için merdivene çıkıyorsun. Dün. Oysa dün burada, kapı kilitliyken, sabahtan akşama kadar sen çalıştın.",
-      "Islak duvar kâğıdı kıvrılıp merdivenin ayağına sarılıyor. Tavandaki boyanın altında iki soluk kahverengi leke var. Araları iki elin sığacağı kadar. Soldakinde serçe parmağın ucuna denk gelen yer boş.",
+      "Son tarih ters yazılmış. Telefonu ön kameraya alıyorsun. Ekranda rakamlar düzeliyor. Omzunun üstünde annenin eline benzeyen bir el beliriyor. Fotoğrafı çekip büyütünce elin kimin olduğunu anlıyorsun. Geçen kış odun kırarken sol serçe parmağının ucunu kesen sendin.",
+      "Merdivenden inip kapıyı açıyorsun. Koridor evi satmak için çektirdiğin fotoğraftaki kadar dar. Mutfak duvarının öbür yanında bir boy aynası asılı. Aynanın sağ alt köşesindeki çatlak, mutfağa döndüğünde sol ayağının dibinden başlayıp yukarı doğru yürüyor.",
+      "Islak duvar kâğıdı merdivenin ayağına dolanıyor. Tavanda boyanın içinden iki kahverengi el izi çıkıyor. Soldakinin serçe parmağı kısa. Basamakları yeniden tırmanıyorsun. Parmaklarını izlerin üstüne koymadan hemen önce, sağ elin altında kalacak yerde küçük bir yumruk açılıyor. Avucuna bir vişne çekirdeği düşüyor.",
       "Merdivenin son basamağında yanağını duvara yaslıyorsun. İçeride biri de aynısını yapıyor. Sıvanın altında bir dirsek kıpırdıyor. «Topuklarım yerde», diyor kardeşin. «İstersen bak.» Aşağıya bakıyorsun. Süpürgeliğin altından su sızıyor. İki ıslak ayak izi senin ayakkabılarının üstünde bitiyor. Cebindeki kalemi çıkarıyorsun."
     ],
     "mechanic": "İlk tarihle son tarihi karşılaştır. Duvarın hangi yüzünde durduğuna dikkat et.",
     "tasks": [
+      "Pencereden katları sayıp makbuzdaki adresi kontrol et.",
+      "Ters yazılmış tarihe ve tavandaki parmak izlerine bak. Ölçüyü kimin tuttuğunu bul.",
       "Kardeşinin boyunu son kez ölç. Hangi yaştaki hâlini eve alacaksın?"
     ],
     "dialogue": "Kalemi nereye dayayacaksın?",
     "choices": [
       {
         "action": "Tavana çiz",
-        "ending": "Tavan ortasından yırtılıyor. Kardeşin doğruldukça üst katlar yükseliyor. Karşı kaldırıma kaçıp pencereleri sayıyorsun. Fazladan bir tane var. Ardında kısa boylu bir çocuk merdivene çıkmış, elinde senin kalemin."
+        "ending": "Kalemi ilk kez yere paralel tutuyorsun. Tavan ortasından yırtılıyor. Kardeşin doğruldukça çatının altında yeni bir kat yükseliyor. Karşı kaldırıma kaçıp pencereleri sayıyorsun. Dördüncü katta, senin mutfağının tıpatıp aynısında küçük bir çocuk merdivene çıkmış. Elinde senin kalemin. Aşağıda pastacı kepengi açarken yukarı sesleniyor. «Bugün de mi iki vişneli tart?» Çocuk başını sallıyor. Pastacı iki kutuyu her sabah yaptığı gibi sana uzatıyor."
       },
       {
         "action": "İlk çizginin üstünden geç",
-        "ending": "Sıva dizlerinin hizasında dökülüyor. Islak önlüklü bir çocuk mutfağa adım atıyor. Elini tuttuğunda duvarda annenin yazısı beliriyor. Senin adın, bugünün tarihi. Çocuk cetveli başına dayayıp topuklarını indirmeni istiyor."
+        "ending": "Kalemi eskisi gibi yatırıyorsun. Sıva dizlerinin hizasında dökülüyor. Islak önlüklü bir çocuk mutfağa adım atıyor. Elini tuttuğunda duvarda annenin yazısı beliriyor. Senin adın, bugünün tarihi. Çocuk cetveli başına dayayıp topuklarını indirmeni istiyor. İndiriyorsun. Kapı koluna yetişmek için şimdi parmak ucuna kalkman gerek. Dışarıdan alıcıların sesleri geliyor. «Mutfak nerede?» Emlakçı uzun süre cevap vermiyor."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
       "goal": "Süt dişinin kime ait olduğunu öğren",
       "action": "Bandı buharla gevşet",
-      "discovery": "Bandın arkasında annenin yazısıyla senin adın var. Dilinle azı dişinin yerindeki boşluğu yokluyorsun. Bu sabah orada bir diş vardı.",
+      "discovery": "Buharda yumuşayan bandı ters çeviriyorsun. Annenin yazısıyla senin adın var. Dilinle azı dişinin yerindeki boşluğu yokluyorsun. Bu sabah orada bir diş vardı. İade makbuzunun kenarındaki delik dişin köküne tam oturuyor.",
       "consequences": [
-        "Yukarıdaki çocuk gülümsüyor. Ağzında senin eksik dişin parlıyor.",
-        "Çocuk avucunu açıyor. «Bunu dere kenarında düşürmüştün», diyor. Elinde senin çocukluk fotoğrafın var. Arkasına kayıp ilanı basılmış."
+        "Yukarıdaki çocuk gülümsüyor. Ağzının sol yanında senin altın dolgun parlıyor. Makbuzu geri vermek için uzanıyorsun. Parmağın dördüncü katın camına değiyor.",
+        "Çocuk avucunu açıyor. «Bunu dere kenarında düşürmüştün.» Elinde senin çocukluk fotoğrafın var. Arkasındaki kayıp ilanında sol serçe parmağının eksik olduğu yazıyor. Parmağını kesmene daha on bir yıl var."
       ]
     }
   },

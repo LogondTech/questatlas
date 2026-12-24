@@ -3360,35 +3360,41 @@
     "summary": "Les acheteurs passent demain matin. Dans la cuisine de mamie, il ne reste que le pan de mur derrière la porte. Au premier coup de rouleau, le papier peint se décolle et te retombe sur le poignet.",
     "cast": "Héritier de la maison",
     "scenes": [
+      "Ton frère te demandait toujours la même chose. « Penche le crayon. Tiens-le près de la mine. » Comme ça, le trait passait deux doigts au-dessus de sa tête. En échange, tu avais les cerises de son dessert. Dans le pli du papier peint, une queue de cerise toute sèche. Il avait appris à en nouer les deux bouts avec les dents.",
       "À côté du premier trait, le prénom de ton frère. Cet été-là, c’est toi qui tenais la règle. Il s’était mis sur la pointe des pieds et vous aviez eu un fou rire. La date, tu la connais par cœur. Cet après-midi-là, vous êtes allés au ruisseau ensemble. Le soir, toi seul es rentré. Au bout du trait, un morceau de ruban adhésif jauni retient une minuscule dent de lait.",
-      "Grand-mère gardait une soucoupe remplie de dents sur l'étagère la plus haute. Chaque fois qu'il y en avait une, elle payait une pièce de monnaie, puis faisait une grande démonstration en rédigeant un reçu. La soucoupe est toujours là. En dessous se trouve une pile de reçus, tous adressés au même garçon.",
+      "Mamie vous achetait chaque dent de lait pour une pièce. Elle faisait même des reçus. Tu les retrouves sous une soucoupe sur l’étagère du haut. Tous au nom de ton frère. Tu en comptes vingt. Un autre est collé sous la soucoupe.",
+      "Le vingt et unième porte la mention « Rendu ». À côté, une adresse. Ta rue, ton numéro. Niveau quatre. Tu ouvres la fenêtre pour compter. Premier niveau, le store de la pâtisserie. Au deuxième, la corde à linge. Au troisième, l’appui de fenêtre où tu as fait couler de la peinture. Au-dessus, la gouttière.",
       "Tu détrempes le papier avec une éponge chaude. Le trait du dessous est trois centimètres plus haut. Même jour, un an plus tard. Mamie faisait retapisser la cuisine chaque été. À cause de l’humidité, disait maman. Voilà dix-sept étés à tes pieds. Pour lire la dernière date, il faut monter sur l’escabeau. Hier. Pourtant, hier, tu as travaillé ici toute la journée, la porte fermée à clé.",
-      "Une boucle de papier peint mouillé se resserre autour du pied de l’échelle. Sous la peinture du plafond, il y a deux légères marques brunes, juste assez espacées pour tenir une paire de mains. Celui de gauche a un espace là où devrait se trouver le bout d’un petit doigt.",
+      "La dernière date est écrite à l’envers. Tu passes à la caméra avant de ton téléphone. À l’écran, les chiffres se remettent à l’endroit. Une main qui ressemble à celle de maman apparaît par-dessus ton épaule. Tu prends une photo et tu l’agrandis. Tu sais maintenant à qui est cette main. C’est toi qui t’es coupé le bout de l’auriculaire gauche en fendant du bois l’hiver dernier.",
+      "Tu redescends et tu ouvres la porte. Le couloir est aussi étroit que sur les photos de l’agence. Au revers du mur de la cuisine est accrochée une grande glace. Elle est fendue en bas à droite. De retour dans la cuisine, tu vois la fêlure grimper le long du mur en partant de ton pied gauche.",
+      "Le papier peint trempé s’enroule autour du pied de l’escabeau. À travers la peinture du plafond apparaissent deux empreintes de mains brunes. À gauche, il manque le bout du petit doigt. Tu remontes. Juste avant que tu poses tes mains sur les empreintes, un petit poing s’ouvre à l’emplacement de ta main droite. Un noyau de cerise tombe dans ta paume.",
       "Sur la dernière marche, tu poses la joue contre le mur. Quelqu’un fait de même de l’autre côté. Un coude bouge sous le plâtre. « J’ai les talons par terre, dit ton frère. Tu peux vérifier. » De l’eau suinte sous la plinthe. Deux empreintes de pieds mouillés s’arrêtent sur le bout de tes chaussures. Tu sors le crayon de ta poche."
     ],
     "mechanic": "Compare la première date à la dernière. Fais attention au côté du mur où tu te trouves.",
     "tasks": [
+      "Compte les niveaux de l’immeuble depuis la fenêtre et vérifie l’adresse du reçu.",
+      "À l’aide de la date à l’envers et des empreintes, cherche qui tient la règle.",
       "Mesure ton frère une dernière fois. À quel âge vas-tu le laisser rentrer ?"
     ],
     "dialogue": "Où poses-tu la mine du crayon ?",
     "choices": [
       {
         "action": "Tracer un trait au plafond",
-        "ending": "Le plafond se déchire en deux. Ton frère se redresse, soulevant les étages au-dessus de vous. Tu traverses la rue en courant et tu comptes les fenêtres. Il y en a une de plus. Derrière, un petit garçon sur un escabeau tient ton crayon."
+        "ending": "Pour une fois, tu tiens le crayon bien à plat. Le plafond se déchire en deux. Ton frère se redresse et un étage pousse sous le toit. Tu cours sur le trottoir d’en face pour compter les fenêtres. Au quatrième niveau, dans une cuisine identique à la tienne, un petit garçon est debout sur un escabeau, ton crayon à la main. En bas le pâtissier lève le rideau de fer. « Deux tartelettes aux cerises comme d’habitude ? » Le petit fait oui de la tête. Le pâtissier te tend deux boîtes comme s’il le faisait tous les matins."
       },
       {
         "action": "Repasser sur le premier trait",
-        "ending": "Le plâtre s’effrite à hauteur de tes genoux. Un garçon en blouse trempée entre dans la cuisine. Quand tu lui prends la main, tu reconnais sur le mur l’écriture de maman. Ton prénom, la date du jour. Il pose la règle sur ta tête et te demande de baisser les talons."
+        "ending": "Tu penches le crayon comme autrefois. Le plâtre s’effrite à hauteur de tes genoux. Un garçon en blouse trempée entre dans la cuisine. Quand tu lui prends la main, tu reconnais sur le mur l’écriture de maman. Ton prénom, la date du jour. Il pose la règle sur ta tête et te demande de baisser les talons. Tu obéis. Maintenant il faut te mettre sur la pointe des pieds pour atteindre la poignée. Dans le couloir les acheteurs demandent où est la cuisine. L’agent immobilier met longtemps à répondre."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
       "goal": "Découvrir à qui appartient la dent",
       "action": "Décoller le ruban à la vapeur",
-      "discovery": "Maman a écrit ton prénom au dos. Ta langue rencontre un vide à la place d’une molaire. Ce matin, elle était encore là.",
+      "discovery": "Tu retournes le ruban ramolli par la vapeur. Maman a écrit ton prénom au dos. Ta langue rencontre un vide à la place d’une molaire. Ce matin, elle était encore là. La racine de la dent entre tout juste dans le trou percé au bord du reçu de retour.",
       "consequences": [
-        "L’enfant là-haut sourit. Ta dent brille dans sa bouche.",
-        "Le garçon ouvre la main. « Tu as perdu ça au bord du ruisseau. » C’est une photo de toi, enfant. Au dos, un avis de disparition."
+        "Le petit là-haut sourit. À gauche, dans sa bouche, ton plombage en or scintille. Tu tends le bras pour rendre le reçu. Ton doigt touche la vitre du quatrième niveau.",
+        "Le garçon ouvre la main. « Tu as perdu ça au bord du ruisseau. » Une photo de toi, enfant. L’avis de disparition au dos mentionne le bout manquant de ton auriculaire gauche. Il te reste onze ans avant de te le couper."
       ]
     }
   },

@@ -3360,35 +3360,41 @@
     "summary": "I compratori arrivano domattina. Nella cucina della nonna manca solo il pezzo dietro la porta. Alla prima passata di rullo la carta da parati si stacca e ti ricade sul polso.",
     "cast": "Erede della casa",
     "scenes": [
+      "Tuo fratello ti chiedeva sempre la stessa cosa. «Inclina la matita. Tienila vicino alla punta». Così la tacca veniva due dita sopra la sua testa. In cambio ti cedeva le ciliegie del dolce. Nella piega della carta da parati c’è un picciolo di ciliegia secco e scuro. Aveva imparato ad annodarne le estremità con i denti.",
       "Accanto alla prima tacca c’è il nome di tuo fratello. Quell’estate reggevi tu il righello. Si era alzato in punta di piedi e vi era venuto da ridere. Conosci la data a memoria. Quel pomeriggio siete andati insieme al torrente. La sera a casa sei tornato solo tu. In fondo alla riga, sotto un pezzo di nastro adesivo ingiallito, c’è un minuscolo dente da latte.",
-      "La nonna teneva un piattino con i denti sullo scaffale più alto. Ogni volta che ne cadeva uno, lei lo pagava con una moneta, poi faceva bella mostra di scrivere una ricevuta. Il piattino è ancora lì. Sotto c'è una pila di ricevute, tutte intestate allo stesso ragazzo.",
+      "La nonna comprava ogni dente da latte che perdevate. Una moneta a dente. Faceva perfino la ricevuta. Le ritrovi sotto un piattino sul ripiano più alto, tutte intestate a tuo fratello. Ne conti venti. Un’altra è incollata al fondo del piattino.",
+      "Sulla ventunesima c’è scritto «Reso». Accanto, un indirizzo. La tua via, il tuo numero civico. Livello quattro. Apri la finestra per contare. In basso la tenda della pasticceria, al secondo livello il filo della biancheria, al terzo il davanzale su cui hai fatto gocciolare la pittura. Sopra, la grondaia.",
       "Ammorbidisci la carta con una spugna imbevuta d’acqua calda. La tacca sotto è tre centimetri più in alto. Stesso giorno, un anno dopo. La nonna faceva cambiare la tappezzeria ogni estate. Per via dell’umidità, diceva mamma. Ora hai diciassette estati ai tuoi piedi. Per leggere l’ultima data devi salire sulla scala. Ieri. Eppure ieri hai lavorato qui tutto il giorno con la porta chiusa a chiave.",
-      "Un ricciolo di carta da parati bagnata si stringe attorno ai piedi della scala. Sotto la vernice sul soffitto ci sono due deboli segni marroni, abbastanza distanti per far passare un paio di mani. Quello sinistro ha uno spazio vuoto dove dovrebbe trovarsi la punta del mignolo.",
+      "L’ultima data è scritta al contrario. Passi alla fotocamera frontale del telefono. Sullo schermo le cifre tornano per il verso giusto. Sopra la tua spalla compare una mano che sembra quella di mamma. Scatti una foto e la ingrandisci. Adesso sai di chi è la mano. Sei tu che l’inverno scorso, spaccando la legna, ti sei tagliato la punta del mignolo sinistro.",
+      "Scendi e apri la porta. Il corridoio è stretto come nelle foto dell’agenzia. Dall’altra parte del muro della cucina è appeso uno specchio a figura intera. In basso a destra c’è una crepa. Torni in cucina e la vedi risalire il muro da un punto accanto al tuo piede sinistro.",
+      "La carta bagnata si avvolge attorno a un piede della scala. Attraverso la pittura del soffitto affiorano due impronte di mani, marroni. A quella di sinistra manca la punta del mignolo. Risali. Stai per appoggiare le mani sulle impronte quando, al posto della tua destra, si apre un pugno minuscolo. Ti cade nel palmo un nocciolo di ciliegia.",
       "Dall’ultimo piolo appoggi la guancia al muro. Qualcuno dall’altra parte fa lo stesso. Un gomito si muove sotto l’intonaco. «Ho i talloni per terra», dice tuo fratello. «Guarda pure.» Da sotto il battiscopa filtra acqua. Due impronte di piedi bagnati finiscono sulla punta delle tue scarpe. Tiri fuori la matita dalla tasca."
     ],
-    "mechanic": "Confronta la prima data con l’ultima. Fa’ attenzione a quale lato del muro ti trovi.",
+    "mechanic": "Confronta la prima data con l’ultima. Fai attenzione a quale lato del muro occupi.",
     "tasks": [
+      "Conta i livelli dell’edificio dalla finestra e controlla l’indirizzo sulla ricevuta.",
+      "Osserva la data al contrario e le impronte. Cerca di capire chi tiene il righello.",
       "Misura tuo fratello un’ultima volta. Quanti anni avrà quando lo farai entrare?"
     ],
     "dialogue": "Dove appoggi la matita?",
     "choices": [
       {
         "action": "Segna il soffitto",
-        "ending": "Il soffitto si strappa a metà. Tuo fratello si raddrizza e solleva i piani superiori. Corri dall’altra parte della strada e conti le finestre. Ce n’è una in più. Dietro il vetro, un bambino in cima a una scala stringe la tua matita."
+        "ending": "Per una volta tieni la matita orizzontale. Il soffitto si strappa a metà. Tuo fratello si raddrizza e sotto il tetto cresce un piano. Corri sul marciapiede di fronte e conti le finestre. Al quarto livello, in una cucina identica alla tua, un bambino sta in cima a una scala con la tua matita in mano. Il pasticciere alza la serranda e gli grida: «Anche oggi due crostatine alle ciliegie?» Il bambino annuisce. Il pasticciere ti porge due scatole come se lo facesse ogni mattina."
       },
       {
         "action": "Ripassa la prima tacca",
-        "ending": "L’intonaco si sgretola all’altezza delle tue ginocchia. Un bambino col grembiule fradicio entra in cucina. Quando gli prendi la mano, sul muro compare la grafia di mamma. Il tuo nome, la data di oggi. Ti posa il righello sulla testa e ti chiede di abbassare i talloni."
+        "ending": "Inclini la matita come una volta. L’intonaco si sgretola all’altezza delle ginocchia. Un bambino col grembiule fradicio entra in cucina. Quando gli prendi la mano, sul muro compare la grafia di mamma. Il tuo nome, la data di oggi. Ti posa il righello sulla testa e ti chiede di abbassare i talloni. Obbedisci. Adesso per arrivare alla maniglia devi alzarti in punta di piedi. Fuori, i compratori chiedono dove sia la cucina. L’agente immobiliare ci mette un bel po’ a rispondere."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
       "goal": "Scopri di chi è il dente",
       "action": "Stacca il nastro col vapore",
-      "discovery": "Sul retro mamma ha scritto il tuo nome. Con la lingua senti un vuoto. Stamattina lì c’era un molare.",
+      "discovery": "Giri il nastro ammorbidito dal vapore. Sul retro mamma ha scritto il tuo nome. La lingua trova un vuoto dove stamattina c’era un molare. La radice del dente entra alla perfezione nel foro sul bordo della ricevuta di reso.",
       "consequences": [
-        "Il bambino lassù sorride. Nella sua bocca luccica il dente che ti manca.",
-        "Il bambino apre la mano. «Ti è caduta al torrente.» È una tua foto da piccolo. Sul retro c’è un avviso di scomparsa."
+        "Il bambino lassù sorride. Dietro la guancia sinistra brilla la tua otturazione d’oro. Allunghi il braccio per restituire la ricevuta. Il dito tocca il vetro della finestra al quarto livello.",
+        "Il bambino apre la mano. «Ti è caduta al torrente». È una tua foto da piccolo. Nell’avviso di scomparsa sul retro si legge che ti manca la punta del mignolo sinistro. Mancano ancora undici anni al giorno in cui te la taglierai."
       ]
     }
   },

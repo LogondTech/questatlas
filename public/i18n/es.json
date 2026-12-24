@@ -3360,35 +3360,41 @@
     "summary": "Los compradores vienen mañana por la mañana. En la cocina de la abuela solo queda la pared detrás de la puerta. En cuanto pasas el rodillo, el papel se despega y te cae sobre la muñeca.",
     "cast": "Heredero de la casa",
     "scenes": [
+      "Tu hermano siempre te pedía lo mismo. «Inclina el lápiz. Cógelo cerca de la punta». Así la raya quedaba dos dedos por encima de su cabeza. A cambio te daba las cerezas de su postre. En el pliegue del papel pintado hay un rabito de cereza seco y oscuro. Había aprendido a hacerle un nudo con los dientes.",
       "Junto a la primera raya está el nombre de tu hermano. Aquel verano sostenías tú la regla. Se puso de puntillas y a los dos os dio la risa. Te sabes la fecha de memoria. Aquella tarde fuisteis juntos al arroyo. Por la noche solo volviste tú. Al final de la raya, un trozo de cinta adhesiva amarillenta sujeta un diminuto diente de leche.",
-      "La abuela tenía un plato lleno de dientes en el estante más alto. Cada vez que uno se caía, pagaba una moneda por él y luego hacía un gran espectáculo al escribir un recibo. El platillo sigue ahí. Debajo hay una pila de recibos, todos a nombre del mismo chico.",
-      "Ablandas el papel con una esponja empapada en agua caliente. La raya de abajo está tres centímetros más arriba. El mismo día, un año después. La abuela mandaba empapelar la cocina cada verano. Por la humedad, decía mamá. Ahora tienes diecisiete veranos a tus pies. Para leer la última fecha te subes a la escalera. Ayer. Pero ayer te pasaste el día trabajando aquí con la puerta cerrada con llave.",
-      "Un rizo de papel pintado mojado se aprieta alrededor del pie de la escalera. Debajo de la pintura del techo hay dos marcas marrones tenues, lo suficientemente separadas para dejar pasar un par de manos. El de la izquierda tiene un hueco donde debería estar la punta del dedo meñique.",
+      "La abuela os compraba los dientes de leche. Una moneda por cada uno. Hasta extendía recibos. Los encuentras debajo de un platillo en el estante de arriba, todos a nombre de tu hermano. Cuentas veinte. Hay otro pegado a la base del platillo.",
+      "En el número veintiuno pone «Devuelto». Al lado, una dirección. Tu calle, tu número. Cuarta planta. Abres la ventana para contar. Abajo del todo, el toldo de la pastelería. En la segunda planta, el tendedero. En la tercera, el alféizar donde te ha goteado la pintura. Encima, el canalón.",
+      "Ablandas el papel con una esponja empapada en agua caliente. Al retirar la primera capa descubres otra raya tres centímetros más arriba. El mismo día, un año después. La abuela mandaba empapelar la cocina cada verano. Por la humedad, decía mamá. Tienes diecisiete veranos a tus pies. Para leer la última fecha te subes a la escalera. Ayer. Pero ayer te pasaste el día trabajando aquí con la puerta cerrada con llave.",
+      "La última fecha está escrita al revés. Cambias a la cámara frontal del móvil. En la pantalla los números se enderezan. Por encima de tu hombro asoma una mano que parece la de mamá. Haces una foto y la amplías. Ya sabes de quién es la mano. Fuiste tú quien se cortó la punta del meñique izquierdo al partir leña el invierno pasado.",
+      "Bajas y abres la puerta. El pasillo es tan estrecho como en las fotos de la inmobiliaria. Al otro lado del tabique de la cocina hay un espejo de cuerpo entero. Tiene una grieta en la esquina inferior derecha. Vuelves a la cocina y ves la grieta trepar por la pared desde tu pie izquierdo.",
+      "El papel mojado se enrolla en una pata de la escalera. Bajo la pintura del techo se transparentan dos huellas de manos de color pardo. A la izquierda le falta la punta del meñique. Vuelves a subir. Justo antes de cubrir las huellas con las manos, un puño diminuto se abre donde ibas a poner la derecha. Te cae en la palma un hueso de cereza.",
       "En el último peldaño apoyas la mejilla contra la pared. Alguien hace lo mismo al otro lado. Un codo se mueve bajo el yeso. «Tengo los talones en el suelo», dice tu hermano. «Mira si quieres». Se filtra agua por debajo del rodapié. Dos huellas de pies mojados terminan en la punta de tus zapatos. Sacas el lápiz del bolsillo."
     ],
     "mechanic": "Compara la primera fecha con la última. Fíjate en qué lado de la pared estás.",
     "tasks": [
+      "Cuenta las plantas desde la ventana y comprueba la dirección del recibo.",
+      "Fíjate en la fecha al revés y en las huellas. Averigua quién sostiene la regla.",
       "Mide a tu hermano por última vez. ¿Qué edad tendrá cuando lo dejes entrar?"
     ],
     "dialogue": "¿Dónde apoyas el lápiz?",
     "choices": [
       {
         "action": "Trazar una raya en el techo",
-        "ending": "El techo se rasga por la mitad. Al enderezarse, tu hermano levanta todos los pisos de arriba. Cruzas la calle corriendo y cuentas las ventanas. Hay una de más. Detrás del cristal, un niño pequeño en lo alto de una escalera sostiene tu lápiz."
+        "ending": "Por una vez sostienes el lápiz horizontal. El techo se abre por la mitad. Al enderezarse tu hermano, crece una planta bajo el tejado. Corres a la acera de enfrente y cuentas las ventanas. En la cuarta planta, en una cocina idéntica a la tuya, un niño pequeño está subido a una escalera con tu lápiz en la mano. Abajo, el pastelero levanta la persiana y le grita: «¿Hoy también dos tartaletas de cereza?». El niño asiente. El pastelero te entrega dos cajas como si lo hiciera todas las mañanas."
       },
       {
         "action": "Repasar la primera raya",
-        "ending": "El yeso se desmorona a la altura de tus rodillas. Un niño con el babi empapado entra en la cocina. Al darle la mano, reconoces la letra de mamá en la pared. Tu nombre, la fecha de hoy. Te pone la regla en la cabeza y te pide que bajes los talones."
+        "ending": "Inclinas el lápiz como antes. El yeso se desmorona a la altura de tus rodillas. Un niño con el babi empapado entra en la cocina. Al darle la mano reconoces la letra de mamá en la pared. Tu nombre, la fecha de hoy. Te pone la regla en la cabeza y te pide que bajes los talones. Obedeces. Ahora tienes que ponerte de puntillas para alcanzar el pomo. Fuera, los compradores preguntan dónde está la cocina. El agente inmobiliario tarda mucho en contestar."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
       "goal": "Averiguar de quién es el diente",
       "action": "Despegar la cinta con vapor",
-      "discovery": "Mamá escribió tu nombre al dorso. La lengua encuentra un hueco donde esta mañana tenías una muela.",
+      "discovery": "Le das la vuelta a la cinta ablandada por el vapor. Mamá escribió tu nombre al dorso. La lengua encuentra un hueco donde esta mañana tenías una muela. La raíz del diente encaja en el agujero del borde del recibo de devolución.",
       "consequences": [
-        "El niño de arriba sonríe. En su boca brilla la muela que te falta.",
-        "El niño abre la mano. «Se te cayó junto al arroyo». Es una foto tuya de pequeño. Al dorso hay un anuncio de desaparición."
+        "El niño de arriba sonríe. Por dentro de su mejilla izquierda brilla tu empaste de oro. Alargas el brazo para devolverle el recibo. Tu dedo toca el cristal de la cuarta planta.",
+        "El niño abre la mano. «Se te cayó junto al arroyo». Una foto tuya de pequeño. El aviso de desaparición al dorso dice que te falta la punta del meñique izquierdo. Aún faltan once años para que te la cortes."
       ]
     }
   },

@@ -3360,35 +3360,41 @@
     "summary": "The buyers are coming in the morning. All that’s left of Gran’s kitchen is the patch behind the door. One pass of the roller and the wallpaper peels down over your wrist.",
     "cast": "Heir to the house",
     "scenes": [
+      "Your brother always made the same request. “Tilt the pencil. Hold it near the point.” That put the mark two fingers above his head. In return you got the cherries off his pudding. A dry brown cherry stem sits in the fold of wallpaper on your wrist. He’d learnt to tie the ends together with his teeth.",
       "Your brother’s name is beside the first mark. You held the ruler that summer. He went up on tiptoe and you both got the giggles. You know the date by heart. That afternoon you went down to the creek together. That evening you came home alone. At the end of the pencil line a tiny milk tooth sits under yellowing tape.",
-      "Gran kept a saucer of teeth on the highest shelf. Whenever one fell out she paid a coin for it, then made a great show of writing a receipt. The saucer is still there. Under it lies a stack of receipts, all made out to the same boy.",
+      "Gran bought each tooth you lost for a coin. She even wrote out receipts. You find them under a saucer on the highest shelf. All in your brother’s name. You count twenty. One more is stuck to the bottom of the saucer.",
+      "Number twenty-one says “Returned”. Beside it an address. Your street, your house number. Floor four. You open the window to count. Level one, the awning over the cake shop. Two, a washing line. Three, the sill you’ve dripped paint on. Above that, the gutter.",
       "You wet the paper with a hot sponge. The mark beneath is three centimetres higher. Same day, one year later. Gran had the kitchen papered every summer. Damp, Mum always said. Seventeen summers lie at your feet now. You climb the ladder to read the last date. Yesterday. You spent all of yesterday working in here with the door locked.",
-      "A curl of wet wallpaper tightens around the foot of the ladder. Under the paint on the ceiling there are two faint brown marks, just far enough apart for a pair of hands. The left one has a gap where the tip of a little finger should be.",
+      "The last date is backwards. You switch to the front camera on your phone. On the screen the figures come right. A hand that looks like Mum’s appears over your shoulder. You take a picture and zoom in. You know whose hand it is now. You were the one who took the tip off your left little finger splitting logs last winter.",
+      "You climb down and open the door. The hall is as narrow as it looks in the estate agent’s pictures. A full-length mirror hangs on the other side of the kitchen wall. There’s a crack in its bottom right corner. Back in the kitchen you watch that crack climb the wall from beside your left foot.",
+      "Wet wallpaper winds round the foot of the ladder. Two brown handprints bleed through the ceiling paint. The left one is short a fingertip. You climb back up. Just before you lay your hands over the prints, a small fist opens where your right hand should go. A cherry stone drops into your palm.",
       "On the top rung you press your cheek to the wall. Someone on the other side does the same. An elbow shifts under the plaster. “My heels are down,” says your brother. “You can check.” Water seeps under the skirting board. Two wet footprints end on the toes of your shoes. You take the pencil out of your pocket."
     ],
     "mechanic": "Compare the first date with the last. Keep track of which side of the wall you’re on.",
     "tasks": [
+      "Count the floors from outside the kitchen window. Check the receipt.",
+      "Use the reversed date and the handprints to work out who’s taking the measurement.",
       "Measure your brother one last time. How old will he be when you let him in?"
     ],
     "dialogue": "Where do you put the pencil?",
     "choices": [
       {
         "action": "Mark the ceiling",
-        "ending": "The ceiling tears down the middle. As your brother straightens up, the floors above rise with him. You run across the street and count the windows. There’s one extra. Behind it a small child stands on a ladder holding your pencil."
+        "ending": "For once you hold the pencil level. The ceiling tears down the middle. As your brother straightens up, a new floor rises under the roof. You run across the street and count the windows. On the fourth floor, in a kitchen identical to yours, a small boy stands on a ladder with your pencil. Below him the baker lifts the shutters and calls up, “Two cherry tarts again?” The boy nods. The baker hands you two boxes as if he did it every morning."
       },
       {
         "action": "Trace the first mark",
-        "ending": "Plaster crumbles at knee height. A boy in a wet school smock steps into the kitchen. When you take his hand, Mum’s handwriting appears on the wall. Your name, today’s date. He rests the ruler on your head and asks you to put your heels down."
+        "ending": "You tilt the pencil like you used to. Plaster crumbles at knee height. A boy in a wet school smock steps into the kitchen. When you take his hand, Mum’s handwriting appears on the wall. Your name, today’s date. He rests the ruler on your head and asks you to put your heels down. You do. Now you have to stand on tiptoe to reach the door handle. Outside you hear the buyers asking where the kitchen is. It takes the agent a long time to answer."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
       "goal": "Find out whose tooth it is",
       "action": "Steam the tape loose",
-      "discovery": "Mum wrote your name on the back. Your tongue finds a gap where a molar was this morning.",
+      "discovery": "You turn over the strip of tape, soft from the steam. Mum wrote your name on the back. Your tongue finds a gap where a molar was this morning. The root fits the hole punched in the edge of the return slip.",
       "consequences": [
-        "The child upstairs grins. Your missing tooth gleams in his mouth.",
-        "The boy opens his hand. “You dropped this by the creek.” It’s a childhood photo of you. On the back is a missing person notice."
+        "The boy upstairs grins. Your gold filling glints inside his left cheek. You reach out to give the receipt back. Your finger touches the glass of the fourth-floor window.",
+        "He opens his hand. “You dropped this by the creek.” A photo of you as a boy. The missing person notice on the back mentions the tip of your left little finger. It’ll be another eleven years before you cut it off."
       ]
     }
   },

@@ -3360,35 +3360,41 @@
     "summary": "Morgen früh kommen die Käufer. In Omas Küche fehlt nur noch die Stelle hinter der Tür. Kaum setzt du die Rolle an, löst sich die Tapete und fällt dir übers Handgelenk.",
     "cast": "Erbe des Hauses",
     "scenes": [
+      "Dein Bruder hatte immer dieselbe Bitte. »Halt den Stift schräg. Fass ihn weiter vorn an.« Damit saß der Strich zwei Fingerbreit über seinem Kopf. Dafür bekamst du die Kirschen von seinem Pudding. In der losen Tapetenfalte steckt ein vertrockneter Kirschstiel. Er hatte gelernt, die Enden mit den Zähnen zu verknoten.",
       "Neben dem ersten Strich steht der Name deines Bruders. Damals hast du ihm das Lineal auf den Kopf gelegt. Er stellte sich auf die Zehenspitzen und ihr musstet beide kichern. Du kennst das Datum auswendig. Am Nachmittag seid ihr zusammen zum Bach gegangen. Am Abend bist du allein heimgekommen. Am Ende des Strichs klebt unter vergilbtem Klebeband ein winziger Milchzahn.",
-      "Oma hatte auf dem obersten Regal eine Untertasse mit Zähnen. Wann immer eines ausfiel, zahlte sie eine Münze dafür und schrieb dann mit großem Aufwand eine Quittung. Die Untertasse ist noch da. Darunter liegt ein Stapel Quittungen, die alle auf denselben Jungen ausgestellt sind.",
+      "Oma kaufte euch jeden ausgefallenen Zahn für eine Münze ab. Sie schrieb sogar Quittungen. Unter einer Untertasse auf dem obersten Regal findest du sie. Alle auf den Namen deines Bruders ausgestellt. Du zählst zwanzig. Eine weitere klebt unten an der Untertasse.",
+      "Auf der einundzwanzigsten steht »Zurückgegeben«. Daneben eine Adresse. Deine Straße, deine Hausnummer. Vierte Etage. Du öffnest das Fenster und zählst nach. Ganz unten die Markise der Konditorei. Eine Etage höher die Wäscheleine. Auf der dritten Ebene das Fensterbrett mit deinen Farbklecksen. Darüber die Dachrinne.",
       "Mit einem heißen, nassen Schwamm weichst du die Tapete ein. Der Strich darunter liegt drei Zentimeter höher. Derselbe Tag, ein Jahr später. Oma ließ jeden Sommer neu tapezieren. Wegen der Feuchtigkeit, sagte Mama. Jetzt liegen siebzehn Sommer vor deinen Füßen. Für das letzte Datum musst du auf die Leiter. Gestern. Dabei hast du gestern den ganzen Tag bei abgeschlossener Tür hier gearbeitet.",
-      "Eine Locke nasser Tapete zieht sich um den Fuß der Leiter. Unter der Farbe an der Decke sind zwei schwache braune Flecken zu sehen, die gerade weit genug voneinander entfernt sind, dass ein Paar Hände hineinpasst. Der linke hat eine Lücke, wo die Spitze eines kleinen Fingers sein sollte.",
+      "Das letzte Datum steht spiegelverkehrt da. Du schaltest die Frontkamera am Handy ein. Auf dem Bildschirm stimmen die Zahlen. Über deiner Schulter erscheint eine Hand, die aussieht wie Mamas. Du machst ein Foto und zoomst heran. Jetzt erkennst du die Hand. Du hast dir letzten Winter beim Holzhacken die Spitze des linken kleinen Fingers abgehackt.",
+      "Du steigst hinunter und öffnest die Tür. Der Flur ist so schmal wie auf den Fotos des Maklers. Auf der Rückseite der Küchenwand hängt ein langer Spiegel. Unten rechts hat er einen Sprung. Zurück in der Küche siehst du, wie dieser Riss neben deinem linken Fuß die Wand hinaufwandert.",
+      "Die nasse Tapete wickelt sich um den Fuß der Leiter. Durch die Deckenfarbe treten zwei braune Handabdrücke. Dem linken fehlt die kleine Fingerkuppe. Du steigst wieder hinauf. Kurz bevor du die Abdrücke mit den Händen bedeckst, öffnet sich dort, wo deine rechte Hand hinwill, eine kleine Faust. Ein Kirschkern fällt dir in die Hand.",
       "Auf der obersten Sprosse legst du die Wange an die Wand. Auf der anderen Seite tut es dir jemand gleich. Unter dem Putz bewegt sich ein Ellbogen. »Die Fersen sind unten«, sagt dein Bruder. »Schau ruhig nach.« Unter der Fußleiste sickert Wasser hervor. Zwei nasse Fußabdrücke enden auf deinen Schuhspitzen. Du ziehst den Bleistift aus der Tasche."
     ],
     "mechanic": "Vergleiche das erste und das letzte Datum. Achte darauf, auf welcher Seite der Wand du stehst.",
     "tasks": [
+      "Zähle die Stockwerke von außen und prüfe die Adresse auf der Quittung.",
+      "Wer nimmt hier Maß? Achte auf das spiegelverkehrte Datum und die Handabdrücke.",
       "Miss deinen Bruder ein letztes Mal. Wie alt soll er sein, wenn du ihn hereinlässt?"
     ],
     "dialogue": "Wo setzt du den Stift an?",
     "choices": [
       {
         "action": "Einen Strich an die Decke ziehen",
-        "ending": "Die Decke reißt in der Mitte auf. Dein Bruder richtet sich auf und hebt die Stockwerke über euch an. Du rennst über die Straße und zählst die Fenster. Eins ist dazugekommen. Dahinter steht ein kleines Kind mit deinem Bleistift auf einer Leiter."
+        "ending": "Zum ersten Mal hältst du den Stift waagerecht. Die Decke reißt in der Mitte auf. Dein Bruder richtet sich auf und unter dem Dach wächst ein Stockwerk nach. Du rennst über die Straße und zählst die Fenster. Auf der vierten Ebene steht in einer Küche wie deiner ein kleiner Junge mit deinem Stift auf einer Leiter. Unten zieht der Konditor die Rollläden hoch und ruft: »Wieder zwei Kirschtörtchen?« Der Junge nickt. Der Konditor drückt dir zwei Schachteln in die Hand, als täte er das jeden Morgen."
       },
       {
         "action": "Den ersten Strich nachziehen",
-        "ending": "Auf Kniehöhe bröckelt der Putz. Ein Junge im nassen Schulkittel tritt in die Küche. Als du seine Hand nimmst, erscheint Mamas Handschrift an der Wand. Dein Name, das heutige Datum. Er legt dir das Lineal auf den Kopf und bittet dich, die Fersen auf den Boden zu stellen."
+        "ending": "Du hältst den Stift schräg wie früher. Auf Kniehöhe bröckelt der Putz. Ein Junge im nassen Schulkittel tritt in die Küche. Als du seine Hand nimmst, erscheint Mamas Handschrift an der Wand. Dein Name, das heutige Datum. Er legt dir das Lineal auf den Kopf und bittet dich, die Fersen auf den Boden zu stellen. Du gehorchst. Jetzt erreichst du die Türklinke nur noch auf Zehenspitzen. Draußen fragen die Käufer, wo die Küche ist. Der Makler lässt sich mit der Antwort lange Zeit."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
       "goal": "Finde heraus, wem der Zahn gehört",
       "action": "Das Klebeband mit Dampf lösen",
-      "discovery": "Auf die Rückseite hat Mama deinen Namen geschrieben. Deine Zunge ertastet eine Lücke. Heute Morgen war da noch ein Backenzahn.",
+      "discovery": "Du drehst das vom Dampf aufgeweichte Klebeband um. Auf die Rückseite hat Mama deinen Namen geschrieben. Deine Zunge findet eine Lücke, wo heute früh noch ein Backenzahn war. Die Zahnwurzel passt genau ins Loch am Rand des Rückgabebelegs.",
       "consequences": [
-        "Das Kind oben grinst. In seinem Mund blitzt dein fehlender Zahn.",
-        "Der Junge öffnet die Hand. »Das hast du am Bach verloren.« Ein Kinderfoto von dir. Auf der Rückseite steht eine Vermisstenanzeige."
+        "Der Junge oben grinst. Links im Mund blitzt deine Goldfüllung. Du streckst die Hand aus, um die Quittung zurückzugeben. Dein Finger berührt das Fensterglas im vierten Stockwerk.",
+        "Der Junge öffnet die Hand. »Das hast du am Bach verloren.« Ein Kinderfoto von dir. Die Vermisstenanzeige auf der Rückseite erwähnt die fehlende Kuppe am linken kleinen Finger. Bis zum Unfall beim Holzhacken sind es noch elf Jahre."
       ]
     }
   },
