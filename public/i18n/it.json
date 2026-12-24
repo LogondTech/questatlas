@@ -7631,46 +7631,51 @@
     "genre": "Esplorazione",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Un pozzo asciutto mostra uno squarcio di cielo notturno a metà pomeriggio.",
-    "cast": "Apprendista dell'Osservatorio",
+    "summary": "A mezzogiorno sul fondo di un pozzo asciutto brillano sette stelle.",
+    "cast": "All’osservatorio stai imparando il mestiere. È la prima volta che ti mandano fuori senza accompagnarti. Al pozzo una bambina di nove anni ha già preso le misure.",
     "scenes": [
-      "Gli abitanti del villaggio ti chiedono di identificare sette punti luminosi sotto il pozzo. Assomigliano a una costellazione familiare, tranne per il fatto che una stella è troppo vicina alla vicina. Una nuvola che passa fa svanire ogni punto.",
-      "Un secchio calato a metà del pozzo nasconde brevemente tre punti. Gli altri rimangono visibili anche quando la corda comincia a oscillare. Sul bordo una ragazza tiene un fazzoletto bianco attraverso l'apertura e una macchia luminosa si deposita sulla punta del suo pollice.",
-      "Calai un panno bianco nel pozzo. Su di esso compaiono sette punti. Man mano che il tessuto scende, le macchie si allontanano. Una piccola finestra nell'osservatorio in rovina si affaccia sul pozzo.",
-      "Il tessuto si attorciglia in una corrente d'aria. Tutti e sette i punti scorrono lateralmente insieme, verso una cucitura nella pietra. Oltre il bordo del pozzo una striscia di luce solare attraversa una persiana sulla parete dell'osservatorio e cattura una fila di piccoli fori rotondi.",
-      "Dietro la finestra una piastra di ottone contiene sette perle di vetro. Una perla può scorrere lungo una scanalatura. Una bambina ti racconta che suo nonno la spostava ogni primavera."
+      "Si chiama Duru. Ti porge un quaderno a righe. Sulla pagina di sinistra sette punti disegnano una specie di mestolo. A destra li ha disegnati di nuovo, stavolta con un manico cortissimo. «Il maestro dice che ho sbagliato. Quale dei due?»",
+      "A sinistra riconosci il Grande Carro che cerchi di notte in cielo. A destra c’è esattamente quello che vedi sul fondo del pozzo. Prima che tu riesca a tirare fuori il righello una nuvola copre il sole. Si spengono tutte e sette le luci. Duru punta la matita verso la nuvola. «Anche ieri ha fatto così.»",
+      "Stende un fazzoletto bianco sulla grata di ferro che chiude il pozzo. Torna il sole e un punto luminoso le si posa sulla punta del pollice. «Lo mandiamo giù?» Tendi un telo bianco sul vecchio secchio. Tu giri l’argano, Duru conta i nodi della corda.",
+      "Al secondo nodo sul telo ci sono sette luci. Duru appoggia il righello sulla grata e guarda giù. «Due dita di distanza.» Al quarto nodo dice «Un dito e mezzo». Esiti prima di scriverlo. Il righello è rimasto fermo. Il telo ora è al doppio della distanza.",
+      "Ritiri il secchio e tracci sul telo delle righe a un centimetro l’una dall’altra. Fra gli stessi due punti conti quattro intervalli al secondo nodo, sei al quarto. Duru non cancella la prima stima. Le disegna accanto una manina. «Queste erano le mie dita. Questi sono i centimetri del telo.»",
+      "Con lo spostarsi del sole di mezzogiorno, le sette luci risalgono insieme la parete del pozzo. Una lama di luce attraversa lo scuro della finestra dell’osservatorio che guarda sul pozzo. Metti un cartone davanti alla finestra. La parete si oscura.",
+      "Su una piastra d’ottone ci sono sette perline di vetro. Dietro ciascuna uno specchietto manda la luce nel pozzo con un’angolazione leggermente diversa. Sei sono fisse. La settima scorre insieme allo specchio in una breve scanalatura. «Ogni primavera il nonno tirava questo spago e lo legava qui» dice Duru.",
+      "Il nodo è ancora sulla maniglia della finestra. Appena lo sciogli il manico del mestolo si allunga. Duru ripiega la pagina di sinistra sulla destra e le guarda in controluce. Con la tua matita indica uno dei due punti che non combaciano. «Perché lo spostavano ogni primavera?»"
     ],
-    "mechanic": "Confronta il modello a due profondità.",
+    "mechanic": "Confronta i disegni di Duru e scopri cosa fa spostare la settima luce.",
     "tasks": [
-      "Trova il motivo per cui un punto può spostarsi."
+      "Osserva il fondo del pozzo quando passa la nuvola.",
+      "Misura la distanza fra gli stessi due punti con le righe sul telo.",
+      "Trova lo spago che sposta soltanto il settimo specchio."
     ],
-    "dialogue": "Quale osservazione risolverà la questione?",
+    "dialogue": "Dove cerchi la risposta alla domanda di Duru?",
     "choices": [
       {
-        "action": "Guarda l'alba primaverile",
-        "ending": "Il punto in movimento tocca una tacca la prima mattina in cui i campi ricevono abbastanza luce per la semina. Il villaggio ripristina il suo calendario agricolo. Aggiungi la data della tua osservazione sotto i vecchi segni."
+        "action": "Torna alla finestra all’alba",
+        "ending": "Con lo spago legato, il settimo specchio intercetta il primo raggio che supera il valico a est. Lo riflette sul nome di uno dei tre mesi incisi sul telaio della finestra. Ogni primavera il nonno di Duru incontrava qui i braccianti. Prima di scegliere la data della semina segnavano la posizione della luce e la temperatura del terreno. Duru corre nel campo col termometro. Accanto al segno di stamattina scrive una sola parola. «Aspettare.»"
       },
       {
-        "action": "Leggi i quaderni dell'Osservatorio",
-        "ending": "L'astronomo ha utilizzato il pozzo per insegnare ai bambini come la distanza cambia la posizione apparente. Il suo allievo più giovane divenne geometra del villaggio. Ritorna con una nuova perla e insegna di nuovo la lezione."
+        "action": "Apri i vecchi quaderni delle lezioni",
+        "ending": "Ogni primavera arrivava una classe nuova dalla scuola del paese. Alla prima lezione l’astronomo spostava uno specchio e chiedeva «Chi ha sbagliato a disegnare la stella?». La firma sull’ultima pagina l’hai vista sulle mappe del comune. La geometra viene in classe la settimana dopo. Appende i disegni di Duru uno accanto all’altro. «Il primo anno io ho cancellato quello di destra.» Poi posa il righello sulla grata e aspetta che qualcuno protesti."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Calibrare la perlina scorrevole",
-      "action": "Quale segno dà un riferimento fisso mentre la settima perla si muove?",
+      "goal": "Ritrova la posizione di partenza del settimo specchio.",
+      "action": "Quando tiri di nuovo lo spago, come puoi riportare lo specchio nella posizione di ieri?",
       "investigation": {
-        "clue": "La scanalatura nell'ottone è lucidata ad un'estremità. La piccola perla rotola lì ogni volta che lasci andare, come se generazioni di dita le avessero insegnato dove fermarsi.",
+        "clue": "Verso la fine della scanalatura l’unghia si impiglia in una tacca nell’ottone. Sul vetro della finestra il riflesso di una nuvola passa accanto alla perlina.",
         "options": [
-          "Una tacca tagliata sulla piastra di ottone",
-          "Il riflesso di una nuvola che passa"
+          "Allinea il bordo della perlina alla tacca",
+          "Fermati quando il riflesso tocca la perlina"
         ],
         "answer": 0
       },
-      "discovery": "Con la perlina sopra l'intaglio un secondo puntino di luce cade sulla parete opposta. Un bambino in piedi sul bordo avrebbe potuto spostarlo senza scendere.",
+      "discovery": "Duru molla lo spago e lo tira di nuovo per tre volte. Ogni volta che il bordo della perlina arriva alla tacca, la luce torna nella posizione disegnata sulla pagina di destra.",
       "consequences": [
-        "All'alba chiedi a un bambino di far scorrere indietro la perlina. La macchia raggiunge nuovamente la tacca e l'intera classe può ripetere l'osservazione.",
-        "A margine del quaderno una piccola mano disegnava separatamente i due punti. La prima lezione è stata quella di muovere lo strumento prima di fidarsi dell'immagine."
+        "La mattina dopo Duru regola lo specchio prima del tuo arrivo. Quando la luce si sposta sul telaio, sapete che la perlina non è scivolata.",
+        "La geometra mostra a Duru un ditino disegnato vicino alla tacca nel suo vecchio quaderno. Duru apre il proprio alla pagina con la manina. Mettono il righello fra i disegni e si fanno fotografare insieme."
       ]
     }
   },

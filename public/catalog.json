@@ -7632,45 +7632,50 @@
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
     "summary": "Öğle vakti kuru bir kuyunun dibinde yıldızlar görünüyor.",
-    "cast": "Gözlemevi çırağı",
+    "cast": "Gözlemevinde çıraksın. İlk kez tek başına gözlem yapacaksın. Kuyunun başında, senden önce ölçüm yapmış dokuz yaşında bir kız var.",
     "scenes": [
-      "Köylüler aşağıdaki yedi parlak noktayı tanımanı istedi. Bildiğin bir takımyıldıza benziyor ama yıldızlardan biri komşusuna fazla yakın. Güneşi bir bulut örtünce yedisi de söndü.",
-      "Yarı yola indirilen kova üç noktayı kısa süreliğine örtüyor. İp sallanmaya başladığında bile ötekiler görünüyor. Kuyunun başında bir kız ağzına beyaz mendil geriyor. Başparmağının ucuna parlak bir benek konuyor.",
-      "Kuyuya beyaz bir bez indirdin. Üzerine yedi ışık düştü. Bez aşağı indikçe noktalar birbirinden uzaklaştı. Yıkık gözlemevinin küçük bir penceresi kuyuya bakıyor.",
-      "Hava akımı bezi döndürüyor. Yedi nokta birlikte taşların arasındaki derze doğru kayıyor. Kuyunun ötesinde gözlemevinin kepengini tarayan ince gün ışığı bir sıra yuvarlak deliğe denk geliyor.",
-      "Pencerenin arkasındaki pirinç levhaya yedi cam boncuk takılmış. Biri bir olukta kayıyor. Bir çocuk, dedesinin her bahar o boncuğu oynattığını söyledi."
+      "Kızın adı Duru. Sana çizgili bir defter uzatıyor. Sol sayfaya kepçeye benzeyen yedi nokta çizmiş. Sağa aynı noktaları bir kere daha, bu kez kepçenin sapını kısacık bırakarak işaretlemiş. «Öğretmenim yanlış çizdiğimi söylüyor. Hangisini yanlış çizmişim?»",
+      "İlk resim, gece gökyüzünde aradığın Büyük Kepçe. İkincisi tam şu anda kuyunun dibinde duran şekil. Daha cetvelini çantadan çıkaramadan güneşin önünden bir bulut geçiyor. Yedi nokta birden sönüyor. Duru kurşun kaleminin ucuyla bulutu gösteriyor. «Dün de böyle yaptı.»",
+      "Duru, kuyunun ağzını örten demir ızgaranın üstüne beyaz mendilini seriyor. Güneş yeniden görününce başparmağının ucunda parlak bir leke beliriyor. «Şimdi bunu aşağıya gönderelim.» Kuyunun eski kovasına beyaz bir bez geriyorsun. Çıkrığı sen çeviriyorsun, Duru ipteki düğümleri sayıyor.",
+      "İkinci düğümde bezin üstünde yedi küçük ışık var. Duru cetveli ızgaraya koyup yukarıdan bakıyor. «İki parmak.» Dördüncü düğümde «Bir buçuk» diyor. Deftere yazmadan önce duruyorsun. Cetvel hep aynı yerde kaldı, bezse iki kat uzağa gitti.",
+      "Bezi geri çekip üstüne araları birer santim olan çizgiler çiziyorsun. Aynı iki ışığın arasına ikinci düğümde dört aralık, dördüncüde altı aralık sığıyor. Duru ilk tahminini silmiyor. Yanına minicik bir el çiziyor. «Şurada parmağımla ölçmüştüm. Burada bezin üstündeki çizgilerle.»",
+      "Öğle ışığı kayarken yedi benek birden taş duvara tırmanıyor. Gözlemevinin kuyuya bakan penceresindeki kepenkten ince bir ışık şeridi geçiyor. Elindeki kartonu pencerenin önüne getiriyorsun. Kuyunun duvarı kararıyor.",
+      "Pirinç bir levhanın üstünde yedi cam boncuk var. Her birinin arkasında ışığı kuyuya doğru ayrı bir açıyla gönderen küçük bir ayna. Altısı yerinden oynamıyor. Yedinci boncuk aynasıyla birlikte kısa bir olukta kayıyor. Duru «Dedem her bahar şunu çekip ipi buraya bağlardı» diyor.",
+      "İpin düğümü hâlâ pencere kolunda. Çözünce kuyudaki kısa sap uzuyor. Duru sol sayfayı sağdakinin üstüne katlayıp ikisini birden ışığa kaldırıyor. Kâğıtta birbirine değmeyen iki noktadan birine senin kalemini dayıyor. «Bunu niye her bahar değiştirmişler?»"
     ],
-    "mechanic": "İki derinlikteki desenleri karşılaştır.",
+    "mechanic": "Duru’nun iki çizimini karşılaştır ve yedinci ışığın neden yer değiştirdiğini araştır.",
     "tasks": [
-      "Hareketli boncuğun işlevini araştır."
+      "Bulut geçerken kuyunun dibine bak.",
+      "Aynı iki nokta arasındaki uzaklığı bezin üzerindeki çizgilerle ölç.",
+      "Yalnızca yedinci aynayı hareket ettiren ipi bul."
     ],
-    "dialogue": "Hangi gözlem soruyu çözer?",
+    "dialogue": "Duru’nun sorusuna nerede cevap arayacaksın?",
     "choices": [
       {
-        "action": "İlkbaharda gündoğumunu izle",
-        "ending": "Tarlaların ekim için yeterince ışık aldığı ilk sabah hareketli nokta bir çentiğe değdi. Köy eski tarım takvimine kavuştu. Sen de çentiklerin altına gözlem tarihini kazıdın."
+        "action": "Gün doğumunda pencereye dön",
+        "ending": "İp bağlıyken yedinci ayna, doğudaki geçitten süzülen ilk güneş ışığını pencerenin pervazına yansıtıyor. Pervaza kazınmış üç ay adından biri aydınlanıyor. Duru’nun dedesi yıllarca ilkbaharda bahçe işçilerini burada toplamış. Ekim gününü seçmeden önce bu işaretle toprağın ısısını deftere yazarlarmış. Duru termometreyi alıp tarlaya koşuyor. Defterinde o sabahın ölçümünün karşısına tek kelime yazıyor. «Bekle.»"
       },
       {
-        "action": "Gözlemevi defterlerini oku",
-        "ending": "Gökbilimci kuyuyu çocuklara uzaklığın görünür konumu nasıl değiştirdiğini öğretmek için kullanmış. En küçük öğrencisi köyün haritacısı olmuştu. Yeni bir boncuk getirip aynı dersi bu kez o verdi."
+        "action": "Eski ders defterlerini aç",
+        "ending": "Her bahar köy okulundan yeni bir sınıf gelmiş. Gökbilimci ilk derste bir aynayı kaydırıp sorarmış. «Yıldızı yanlış çizen kim?» Son sayfadaki imzayı belediyenin haritalarında görmüştün. Köyün haritacısı ertesi hafta sınıfa geliyor. Duru’nun iki sayfasını yan yana asıyor. «İlk yıl ben de defterin sağını silmiştim» diyor. Sonra cetveli kuyunun üstüne bırakıp çocukların itiraz etmesini bekliyor."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Kayan boncuğun başlangıç noktasını bul",
-      "action": "Yedinci boncuk hareket ederken hangi işareti sabit kabul edebilirsin?",
+      "goal": "Yedinci aynanın başlangıç yerini işaretle",
+      "action": "İpi tekrar çektiğinde aynayı dün durduğu yere nasıl getirebilirsin?",
       "investigation": {
-        "clue": "Pirinçteki oluğun bir ucu parlamış. Boncuk elini çektiğin anda oraya yuvarlanıyor. Sanki kuşaklar boyunca küçük parmaklar ona nerede duracağını öğretmiş.",
+        "clue": "Oluğun ucuna yakın, pirincin üstünde tırnağına takılan bir çentik var. Pencere camında bir bulutun yansıması da boncuğun yanından geçiyor.",
         "options": [
-          "Pirinç levhaya açılmış çentiği",
-          "Geçen bulutun yansımasını"
+          "Boncuğun kenarını çentiğe hizala",
+          "Bulutun yansıması boncuğa değince dur"
         ],
         "answer": 0
       },
-      "discovery": "Boncuk çentiğin üstüne gelince karşı duvarda ikinci bir ışık noktası beliriyor. Kuyunun başındaki bir çocuk bile aşağı inmeden boncuğu oynatabilir.",
+      "discovery": "Duru ipi üç kere bırakıp geri çekiyor. Boncuğun kenarı çentiğe her değdiğinde ışık sağ sayfadaki yerine dönüyor.",
       "consequences": [
-        "Gün doğarken bir çocuktan boncuğu geri çekmesini istiyorsun. Işık yeniden çentiğe geliyor. Şimdi bütün sınıf deneyi tekrarlayabilir.",
-        "Defterin kenarına küçük bir el iki noktayı ayrı ayrı çizmiş. İlk derste görüntüye güvenmeden önce aleti oynatmayı öğrenmişler."
+        "Ertesi sabah Duru aynayı sen gelmeden ayarlıyor. Pervazdaki aydınlık yer değiştirince ikiniz de artık bunun boncuğun kaymasından kaynaklanmadığını biliyorsunuz.",
+        "Haritacı eski ödevinde çentiğin yanına çizilmiş küçük parmağı gösteriyor. Duru da defterinde el çizdiği sayfayı açıyor. İki çizim arasına bir cetvel koyup birlikte fotoğraf çektiriyorlar."
       ]
     }
   },

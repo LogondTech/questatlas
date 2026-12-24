@@ -83,10 +83,11 @@ Her senaryoda en az beş sahne, ana görevler, bir yan görev ve iki sonuç vard
 
 ### Uzun senaryoların dil incelemesi
 
-Aşağıdaki öykülerde Türkçe, İngilizce, Almanca, Fransızca, İtalyanca, İspanyolca ve Arapça metinler sahne sahne karşılaştırıldı. Her öykünün üç ana görevi, yan görevin sonucu ve iki finali birlikte ele alındı. Kalan 122 öykünün uzun sürümleri ve dil incelemeleri henüz tamamlanmadı. Bağımsız ana dil editörü onayı alınmadı.
+Aşağıdaki öykülerde Türkçe, İngilizce, Almanca, Fransızca, İtalyanca, İspanyolca ve Arapça metinler sahne sahne karşılaştırıldı. Her öykünün üç ana görevi, yan görevin sonucu ve iki finali birlikte ele alındı. Kalan 121 öykünün uzun sürümleri ve dil incelemeleri henüz tamamlanmadı. Bağımsız ana dil editörü onayı alınmadı.
 
 | Öykü | İncelemede izlenen ayrıntı |
 | --- | --- |
+| [Kuyunun dibindeki yıldızlar](https://questatlas.pages.dev/tr/stories/star-well/) | İki derinlikte dört ve altı santimlik aralık, yedinci ayna ve baharda kullanılan sabit çentik |
 | [Kayısı çekirdekleri](https://questatlas.pages.dev/tr/stories/apricot-stones/) | Ortak döşeme taşı, imzalanan iki pusula, taşınma günü ve çeşmeye iki kapıdan erişim |
 | [Sera anlaşması](https://questatlas.pages.dev/tr/stories/garden-pact/) | Dört haftalık nöbet planı, 16 ziyaret, 12 domates fidesi ve tarihli sulama kartları |
 | [Meydanın altındaki liman](https://questatlas.pages.dev/tr/stories/harbour-below/) | İki tezgâh sesi, Seher ve Seher II, halat oyukları, sepet başına ücret ve seramik kayıtlar |

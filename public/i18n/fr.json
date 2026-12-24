@@ -7625,52 +7625,57 @@
   },
   {
     "id": "star-well",
-    "title": "Des étoiles au fond d'un puits",
+    "title": "Les étoiles au fond du puits",
     "category": "exploration",
     "genres": [],
     "genre": "Exploration",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Un puits sec montre une partie du ciel nocturne en milieu d’après-midi.",
-    "cast": "Apprenti Observatoire",
+    "summary": "À midi, sept étoiles brillent au fond d’un puits à sec.",
+    "cast": "Tu fais ton apprentissage à l’observatoire. C’est ta première mission en solitaire. Au puits, une fille de neuf ans a déjà pris des mesures.",
     "scenes": [
-      "Les villageois vous demandent d'identifier sept points lumineux sous le puits. Elles ressemblent à une constellation familière, sauf qu’une étoile est trop proche de sa voisine. Un nuage qui passe fait disparaître chaque point.",
-      "Un seau descendu à mi-hauteur du puits cache brièvement trois des points. Les autres restent visibles même lorsque la corde commence à se balancer. Au bord, une jeune fille tient un mouchoir blanc devant l'ouverture et une tache lumineuse se pose sur le bout de son pouce.",
-      "Vous abaissez un tissu blanc dans le puits. Sept taches y apparaissent. Au fur et à mesure que le tissu descend, les taches s'écartent. Une petite fenêtre dans l'observatoire en ruine fait face au puits.",
-      "Le tissu se tord dans un courant d'air. Les sept spots glissent latéralement ensemble, vers une couture dans la maçonnerie. Au-delà du bord du puits, une bande de lumière solaire traverse un volet situé sur le mur de l'observatoire et capte une rangée de petits trous ronds.",
-      "Derrière la fenêtre, une plaque de laiton contient sept perles de verre. Une perle peut glisser le long d'une rainure. Une enfant vous raconte que son grand-père le déplaçait chaque printemps."
+      "Elle s’appelle Duru. Elle te tend un cahier ligné. Sur la page de gauche, sept points dessinent une sorte de casserole. À droite, elle a refait le dessin, cette fois avec un manche très court. « Mon maître dit que je me suis trompée. Sur lequel des deux ? »",
+      "À gauche, c’est la Grande Casserole que tu cherches la nuit dans le ciel. À droite, c’est exactement ce que tu vois au fond du puits. Avant même que tu aies sorti ta règle, un nuage passe devant le soleil. Les sept points s’éteignent. Duru donne un coup de crayon en direction du nuage. « Hier aussi, il a fait ça. »",
+      "Elle étale un mouchoir blanc sur la grille qui ferme le puits. Le soleil revient. Un point lumineux se pose sur le bout de son pouce. « On le fait descendre ? » Tu tends une toile blanche sur le vieux seau. Tu tournes le treuil et Duru compte les nœuds de la corde.",
+      "Au deuxième nœud, sept points brillent sur la toile. Duru pose la règle sur la grille et regarde en bas. « Deux doigts d’écart. » Au quatrième nœud elle dit « Un et demi ». Tu hésites à le noter. La règle n’a pas bougé. La toile est deux fois plus loin.",
+      "Tu remontes le seau et tu traces sur la toile des lignes espacées d’un centimètre. Entre les mêmes points, tu comptes quatre intervalles au deuxième nœud, six au quatrième. Duru laisse sa première estimation dans le cahier. Elle dessine une petite main à côté. « Ça, c’étaient mes doigts. Là, ce sont les centimètres de la toile. »",
+      "À mesure que le soleil avance, les sept points grimpent ensemble le long de la paroi. Un rai de lumière traverse un volet de l’observatoire, face au puits. Tu places un carton devant la fenêtre. La paroi s’assombrit.",
+      "Sur une plaque de laiton, sept perles de verre. Derrière chacune, un petit miroir renvoie la lumière dans le puits sous un angle légèrement différent. Six sont fixes. La septième perle coulisse avec son miroir dans une courte rainure. « Tous les printemps, papi tirait là-dessus et attachait la ficelle ici », dit Duru.",
+      "Le nœud est toujours sur la poignée de la fenêtre. Tu le défais et le manche de la casserole s’allonge. Duru rabat la page de gauche sur celle de droite et les regarde à contre-jour. Du bout de ton crayon, elle montre un des deux points qui ne se superposent pas. « Pourquoi ils changeaient ça tous les printemps ? »"
     ],
-    "mechanic": "Comparez le motif à deux profondeurs.",
+    "mechanic": "Compare les dessins de Duru et cherche ce qui déplace le septième point.",
     "tasks": [
-      "Trouvez la raison pour laquelle un point peut bouger."
+      "Observe le fond du puits au passage du nuage.",
+      "Mesure l’écart entre les deux mêmes points à l’aide des lignes sur la toile.",
+      "Repère la ficelle qui déplace uniquement le septième miroir."
     ],
-    "dialogue": "Quelle observation tranchera la question ?",
+    "dialogue": "Où chercheras-tu la réponse à la question de Duru ?",
     "choices": [
       {
-        "action": "Regardez le lever du soleil du printemps",
-        "ending": "Le point mobile touche un cran le premier matin où les champs reçoivent suffisamment de lumière pour la plantation. Le village rétablit son calendrier agricole. Vous ajoutez la date de votre observation sous les anciennes marques."
+        "action": "Revenir à la fenêtre au lever du soleil",
+        "ending": "Une fois la ficelle attachée, le septième miroir capte le premier rayon au-dessus du col à l’est. Il le renvoie sur l’un des trois noms de mois gravés dans le cadre de la fenêtre. Le grand-père de Duru retrouvait ici les ouvriers agricoles chaque printemps. Avant de fixer la date des semis, ils notaient la position du reflet et la température du sol. Duru file au champ avec le thermomètre. En face du repère de ce matin elle écrit un mot. « Attendre. »"
       },
       {
-        "action": "Lire les cahiers de l'observatoire",
-        "ending": "L'astronome a utilisé le puits pour enseigner aux enfants comment la distance modifie la position apparente. Son plus jeune élève est devenu géomètre du village. Elle revient avec une nouvelle perle et donne à nouveau la leçon."
+        "action": "Ouvrir les anciens cahiers de classe",
+        "ending": "Chaque printemps, une nouvelle classe de l’école du village venait ici. Pour la première leçon, l’astronome déplaçait un miroir et demandait « Qui a mal placé l’étoile ? » Tu reconnais sur la dernière page la signature qui figure sur les plans de la commune. La géomètre vient en classe la semaine suivante. Elle affiche les dessins de Duru côte à côte. « La première année, moi, j’ai gommé celui de droite. » Puis elle pose la règle sur la grille et attend que quelqu’un proteste."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Calibrer la perle coulissante",
-      "action": "Quelle marque donne une référence fixe pendant que la septième perle bouge ?",
+      "goal": "Retrouve la position initiale du septième miroir.",
+      "action": "En tirant de nouveau sur la ficelle, comment retrouver le réglage de la veille ?",
       "investigation": {
-        "clue": "La rainure du laiton est polie à une extrémité. La petite perle roule là à chaque fois que vous la lâchez, comme si des générations de doigts lui avaient appris où s'arrêter.",
+        "clue": "Près du bout de la rainure, ton ongle accroche une encoche dans le laiton. Sur la vitre, le reflet d’un nuage passe à côté de la perle.",
         "options": [
-          "Une encoche découpée dans la plaque de laiton",
-          "Le reflet d'un nuage qui passe"
+          "Aligner le bord de la perle sur l’encoche",
+          "S’arrêter quand le reflet touche la perle"
         ],
         "answer": 0
       },
-      "discovery": "Avec la perle au-dessus de l’encoche, un deuxième point de lumière tombe sur le mur opposé. Un enfant debout au bord aurait pu le déplacer sans descendre.",
+      "discovery": "Trois fois Duru lâche la ficelle et tire de nouveau. Chaque fois que la perle arrive au ras de l’encoche, le point lumineux retrouve sa place sur le dessin de droite.",
       "consequences": [
-        "Au lever du soleil, vous demandez à un enfant de faire glisser la perle vers l'arrière. Le spot atteint à nouveau l'encoche et toute la classe peut répéter l'observation.",
-        "Dans la marge du carnet, une petite main a dessiné les deux taches séparément. La première leçon consistait à déplacer l'instrument avant de se fier à l'image."
+        "Le lendemain matin Duru règle le miroir avant ton arrivée. Quand la tache de lumière se déplace sur le cadre, vous savez que la perle n’a pas glissé.",
+        "La géomètre montre à Duru un petit doigt dessiné à côté de l’encoche dans son vieux cahier. Duru ouvre le sien à la page de la main. Elles posent la règle entre leurs dessins et se font prendre en photo."
       ]
     }
   },

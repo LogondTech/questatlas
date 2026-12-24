@@ -7631,46 +7631,51 @@
     "genre": "Exploración",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Un pozo seco muestra un trozo de cielo nocturno a media tarde.",
-    "cast": "Aprendiz de observatorio",
+    "summary": "A mediodía brillan siete estrellas en el fondo de un pozo seco.",
+    "cast": "Estás aprendiendo el oficio en el observatorio. Es la primera vez que te mandan a hacer una observación sin compañía. Al llegar al pozo descubres que una niña de nueve años ya ha tomado medidas.",
     "scenes": [
-      "Los aldeanos te piden que identifiques siete puntos brillantes debajo del pozo. Se parecen a una constelación familiar, excepto que una estrella está demasiado cerca de su vecina. Una nube pasajera hace que todos los puntos se desvanezcan.",
-      "Un cubo bajado a mitad del pozo oculta brevemente tres de los puntos. Los demás permanecen visibles incluso cuando la cuerda comienza a balancearse. En el borde, una niña sostiene un pañuelo blanco sobre la abertura y un punto brillante se posa en la punta de su pulgar.",
-      "Se introduce un paño blanco en el eje. Aparecen siete manchas en él. A medida que la tela desciende, las manchas se separan. Una pequeña ventana en el observatorio en ruinas da al pozo.",
-      "La tela se retuerce con una corriente de aire. Los siete puntos se deslizan juntos de lado, hacia una costura en la mampostería. Más allá del borde del pozo, una franja de luz solar atraviesa una contraventana en la pared del observatorio y atrapa una hilera de pequeños agujeros redondos.",
-      "Detrás de la ventana, una placa de latón sostiene siete cuentas de vidrio. Una cuenta puede deslizarse a lo largo de una ranura. Una niña te cuenta que su abuelo la trasladaba cada primavera."
+      "Se llama Duru. Te tiende un cuaderno de rayas. En la página izquierda siete puntos dibujan una especie de cazo. A la derecha los ha dibujado otra vez, ahora con un mango cortísimo. «Mi maestro dice que me he equivocado. ¿En cuál de los dos?»",
+      "A la izquierda está el Cazo que buscas de noche en la Osa Mayor. A la derecha, exactamente lo que ves en el fondo del pozo. Antes de que saques la regla de la bolsa, una nube tapa el sol. Se apagan las siete luces. Duru apunta a la nube con el lápiz. «Ayer hizo lo mismo».",
+      "Extiende un pañuelo blanco sobre la reja de hierro que cubre la boca del pozo. Vuelve el sol y un punto luminoso se le posa en la punta del pulgar. «¿Lo bajamos?» Tensas una tela blanca sobre el cubo viejo. Tú giras el torno y Duru cuenta los nudos de la cuerda.",
+      "En el segundo nudo hay siete luces en la tela. Duru apoya la regla en la reja y mira hacia abajo. «Dos dedos de separación». Al llegar al cuarto nudo dice «Uno y medio». Dudas antes de apuntarlo. La regla sigue en el mismo sitio. La tela está al doble de distancia.",
+      "Subes el cubo y trazas en la tela líneas separadas por un centímetro. Entre los mismos dos puntos cuentas cuatro espacios en el segundo nudo y seis en el cuarto. Duru conserva su primera estimación. Dibuja una manita al lado. «Estos eran mis dedos. Estos son los centímetros de la tela».",
+      "Conforme avanza el sol de mediodía las siete luces trepan juntas por la pared del pozo. Una rendija en la contraventana del observatorio deja pasar una franja de luz hacia el pozo. Pones un cartón delante de la ventana. La pared queda a oscuras.",
+      "En una placa de latón hay siete cuentas de vidrio. Detrás de cada una, un espejo pequeño dirige la luz hacia el pozo con un ángulo ligeramente distinto. Seis están fijas. La séptima se desliza con su espejo por una ranura corta. «Todas las primaveras el abuelo tiraba de este cordel y lo ataba aquí», dice Duru.",
+      "El nudo sigue en el picaporte de la ventana. Lo deshaces y el mango del cazo se alarga. Duru dobla la página izquierda sobre la derecha y mira las dos al trasluz. Con tu lápiz señala uno de los dos puntos que no coinciden. «¿Por qué lo cambiaban de sitio todas las primaveras?»"
     ],
-    "mechanic": "Compare el patrón en dos profundidades.",
+    "mechanic": "Compara los dibujos de Duru y averigua qué mueve la séptima luz.",
     "tasks": [
-      "Encuentra la razón por la que un punto puede moverse."
+      "Observa el fondo del pozo cuando pase la nube.",
+      "Mide la separación entre los mismos dos puntos con las rayas de la tela.",
+      "Busca el cordel que solo mueve el séptimo espejo."
     ],
-    "dialogue": "¿Qué observación resolverá la cuestión?",
+    "dialogue": "¿Dónde buscarás la respuesta a la pregunta de Duru?",
     "choices": [
       {
-        "action": "Mira el amanecer de primavera",
-        "ending": "El punto en movimiento toca una muesca la primera mañana en que los campos reciben suficiente luz para plantar. El pueblo recupera su calendario agrícola. Agrega la fecha de su observación debajo de las marcas antiguas."
+        "action": "Volver a la ventana al amanecer",
+        "ending": "Con el cordel atado, el séptimo espejo recoge el primer rayo que asoma por el puerto de montaña al este. Lo dirige hacia uno de los tres nombres de meses grabados en el marco. Allí se reunía el abuelo de Duru con los jornaleros cada primavera. Antes de elegir la fecha de la siembra anotaban la posición de la luz y la temperatura del suelo. Duru corre al campo con el termómetro. Junto a la marca de hoy escribe una sola palabra. «Esperar»."
       },
       {
-        "action": "Leer los cuadernos del observatorio.",
-        "ending": "El astrónomo utilizó el pozo para enseñar a los niños cómo la distancia cambia la posición aparente. Su alumno más joven se convirtió en el agrimensor del pueblo. Ella regresa con una cuenta nueva y vuelve a enseñar la lección."
+        "action": "Abrir los viejos cuadernos de clase",
+        "ending": "Cada primavera venía un grupo nuevo de la escuela del pueblo. Para la primera clase el astrónomo movía un espejo y preguntaba «¿Quién ha dibujado mal la estrella?». La firma de la última página la has visto en los planos del ayuntamiento. La topógrafa visita la clase la semana siguiente. Cuelga los dibujos de Duru uno al lado del otro. «El primer año yo borré el de la derecha». Luego apoya la regla sobre la reja y espera a que alguien proteste."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Calibrar el cordón deslizante",
-      "action": "¿Qué marca da una referencia fija mientras se mueve la séptima cuenta?",
+      "goal": "Encuentra la posición inicial del séptimo espejo.",
+      "action": "Cuando vuelvas a tirar del cordel, ¿cómo dejarás el espejo en la misma posición que ayer?",
       "investigation": {
-        "clue": "La ranura del latón está pulida en un extremo. La pequeña cuenta rueda allí cada vez que la sueltas, como si generaciones de dedos le hubieran enseñado dónde detenerse.",
+        "clue": "Hacia el extremo de la ranura se te engancha la uña en una muesca del latón. En el cristal de la ventana el reflejo de una nube pasa junto a la cuenta.",
         "options": [
-          "Una muesca cortada en la placa de latón.",
-          "El reflejo de una nube que pasa."
+          "Alinear el borde de la cuenta con la muesca",
+          "Parar cuando el reflejo toque la cuenta"
         ],
         "answer": 0
       },
-      "discovery": "Con la cuenta sobre la muesca, un segundo punto de luz cae sobre la pared opuesta. Un niño que estuviera junto al borde podría haberlo movido sin tener que bajar.",
+      "discovery": "Duru suelta el cordel y vuelve a tirar tres veces. Cada vez que el borde de la cuenta llega a la muesca, la luz vuelve al lugar del dibujo de la derecha.",
       "consequences": [
-        "Al amanecer le pides a un niño que deslice la cuenta hacia atrás. El punto vuelve a llegar a la muesca y toda la clase puede repetir la observación.",
-        "En el margen del cuaderno una manita dibujó los dos puntos por separado. La primera lección fue sobre mover el instrumento antes de confiar en la imagen."
+        "A la mañana siguiente Duru ajusta el espejo antes de que llegues. Cuando la mancha de luz se desplaza por el marco, los dos podéis descartar que se haya movido la cuenta.",
+        "La topógrafa le enseña a Duru un dedito dibujado al lado de la muesca en su antiguo cuaderno. Duru abre el suyo por la página de la manita. Ponen la regla entre los dos dibujos y posan para una foto."
       ]
     }
   },

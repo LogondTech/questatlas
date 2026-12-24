@@ -7631,46 +7631,51 @@
     "genre": "Entdeckungen",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Ein trockener Brunnen zeigt mitten am Nachmittag ein Stück Nachthimmel.",
-    "cast": "Observatoriumslehrling",
+    "summary": "Mittags leuchten auf dem Grund eines trockenen Brunnens sieben Sterne.",
+    "cast": "Du lernst an der Sternwarte und bist zum ersten Mal allein auf Beobachtungstour. Am Brunnen wartet ein neunjähriges Mädchen, das schon Messungen angestellt hat.",
     "scenes": [
-      "Die Dorfbewohner bitten Sie, sieben helle Punkte unterhalb des Brunnens zu identifizieren. Sie ähneln einer bekannten Konstellation, nur dass ein Stern seinem Nachbarn zu nahe ist. Eine vorbeiziehende Wolke lässt jeden Punkt verschwinden.",
-      "Ein auf halber Höhe des Brunnens abgesenkter Eimer verdeckt kurzzeitig drei der Punkte. Die anderen bleiben sichtbar, auch wenn das Seil zu schwingen beginnt. Am Rand hält ein Mädchen ein weißes Taschentuch über die Öffnung und auf ihrer Daumenspitze bildet sich ein heller Fleck.",
-      "Sie senken ein weißes Tuch in den Schacht. Darauf erscheinen sieben Flecken. Beim Absenken des Tuches entfernen sich die Flecken. Ein kleines Fenster in der zerstörten Sternwarte blickt auf den Brunnen.",
-      "Das Tuch windet sich im Luftzug. Alle sieben Punkte werden seitlich zusammengeschoben, in Richtung einer Fuge im Mauerwerk. Hinter dem Rand des Brunnens wandert ein Streifen Sonnenlicht über eine Blende an der Wand des Observatoriums und fängt eine Reihe kleiner runder Löcher ein.",
-      "Hinter dem Fenster hält eine Messingplatte sieben Glasperlen. Eine Perle kann entlang einer Rille gleiten. Ein Kind erzählt Ihnen, dass sein Großvater es jedes Frühjahr verschoben hat."
+      "Sie heißt Duru. Sie reicht dir ein liniertes Heft. Sieben Punkte auf der linken Seite sehen aus wie eine Schöpfkelle. Rechts hat sie die Punkte noch einmal gezeichnet, diesmal mit einem ganz kurzen Stiel. „Mein Lehrer sagt, ich hab mich verzeichnet. Bei welcher von beiden?“",
+      "Links ist der Große Wagen, den du nachts am Himmel suchst. Rechts siehst du genau das, was unten im Brunnen leuchtet. Noch bevor du dein Lineal aus der Tasche hast, schiebt sich eine Wolke vor die Sonne. Alle sieben Lichter gehen aus. Duru sticht mit dem Bleistift in Richtung Wolke. „Das hat sie gestern auch gemacht.“",
+      "Sie breitet ein weißes Taschentuch auf dem Eisengitter über dem Brunnen aus. Die Sonne kommt zurück. Ein heller Punkt sitzt auf ihrer Daumenspitze. „Den schicken wir jetzt runter.“ Du spannst weißen Stoff über den alten Eimer. Du drehst die Winde, Duru zählt die Knoten im Seil.",
+      "Beim zweiten Knoten leuchten sieben Punkte auf dem Stoff. Duru legt das Lineal aufs Gitter und schaut hinunter. „Zwei Finger Abstand.“ Beim vierten Knoten sagt sie „Anderthalb“. Du zögerst, bevor du es aufschreibst. Das Lineal liegt noch genau da. Der Stoff ist jetzt doppelt so weit weg.",
+      "Du holst den Eimer herauf und zeichnest im Zentimeterabstand Linien auf den Stoff. Zwischen dieselben beiden Punkte passen am zweiten Knoten vier Zwischenräume, am vierten sechs. Duru radiert ihre erste Schätzung nicht weg. Sie malt eine winzige Hand daneben. „Das waren meine Finger. Das hier sind die Zentimeter auf dem Stoff.“",
+      "Mit der Mittagssonne wandern alle sieben Punkte die Brunnenwand hinauf. Durch den Fensterladen der Sternwarte fällt ein schmaler Lichtstreifen in Richtung Brunnen. Du hältst ein Stück Pappe vors Fenster. Im Brunnen wird es dunkel.",
+      "Auf einer Messingplatte sitzen sieben Glasperlen. Dahinter lenken kleine Spiegel das Licht in leicht unterschiedlichen Winkeln in den Schacht. Sechs sitzen fest. Die siebte Perle lässt sich samt Spiegel in einer kurzen Rille verschieben. „Opa hat jedes Frühjahr daran gezogen und die Schnur hier festgebunden“, sagt Duru.",
+      "Der Knoten sitzt noch am Fenstergriff. Als du ihn löst, wird der kurze Stiel länger. Duru legt die linke Seite auf die rechte und hält beide gegen das Licht. Sie setzt deinen Bleistift auf einen der beiden Punkte, die sich nicht decken. „Warum haben sie das jedes Frühjahr verstellt?“"
     ],
-    "mechanic": "Vergleichen Sie das Muster in zwei Tiefen.",
+    "mechanic": "Vergleiche Durus Zeichnungen und finde heraus, was den siebten Punkt bewegt.",
     "tasks": [
-      "Finden Sie den Grund, warum sich ein Punkt verschieben kann."
+      "Beobachte den Brunnengrund, wenn die Wolke vorbeizieht.",
+      "Miss den Abstand derselben beiden Punkte an den Linien auf dem Stoff.",
+      "Suche die Schnur, die nur den siebten Spiegel verschiebt."
     ],
-    "dialogue": "Welche Beobachtung wird die Frage klären?",
+    "dialogue": "Wo suchst du die Antwort auf Durus Frage?",
     "choices": [
       {
-        "action": "Beobachten Sie den Frühlingssonnenaufgang",
-        "ending": "Am ersten Morgen, an dem die Felder ausreichend Licht für die Bepflanzung erhalten, erreicht der bewegliche Fleck eine Kerbe. Das Dorf stellt seinen landwirtschaftlichen Kalender wieder her. Unter den alten Markierungen tragen Sie das Datum Ihrer Beobachtung ein."
+        "action": "Bei Sonnenaufgang ans Fenster zurückkehren",
+        "ending": "Ist die Schnur festgebunden, lenkt der siebte Spiegel den ersten Sonnenstrahl über dem östlichen Pass auf einen von drei Monatsnamen im Fensterrahmen. Hier traf sich Durus Großvater jedes Frühjahr mit den Feldarbeitern. Bevor sie über die Aussaat entschieden, notierten sie den Lichtstand und die Bodentemperatur. Duru läuft mit dem Thermometer aufs Feld. Neben die heutige Markierung schreibt sie ein einziges Wort. „Warten.“"
       },
       {
-        "action": "Lesen Sie die Notizbücher der Sternwarte",
-        "ending": "Der Astronom nutzte den Brunnen, um Kindern beizubringen, wie die Entfernung die scheinbare Position verändert. Sein jüngster Schüler wurde Dorfvermesser. Sie kehrt mit einer neuen Perle zurück und erteilt die Lektion noch einmal."
+        "action": "Die alten Schulhefte aufschlagen",
+        "ending": "Jedes Frühjahr kam eine neue Klasse aus der Dorfschule. Zur ersten Stunde verstellte der Astronom einen Spiegel und fragte „Wer hat den Stern falsch gezeichnet?“ Die Unterschrift auf der letzten Seite kennst du von den Karten der Gemeinde. In der nächsten Woche besucht die Vermesserin die Klasse. Sie hängt Durus Zeichnungen nebeneinander. „Im ersten Jahr hab ich die rechte ausradiert.“ Dann legt sie das Lineal aufs Gitter und wartet auf Widerspruch."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Kalibrieren Sie die Gleitperle",
-      "action": "Welche Markierung gibt einen festen Bezug, während sich die siebte Perle bewegt?",
+      "goal": "Finde die Ausgangsstellung des siebten Spiegels.",
+      "action": "Wie stellst du den Spiegel beim nächsten Zug an der Schnur wieder genau wie gestern ein?",
       "investigation": {
-        "clue": "Die Nut im Messing ist an einem Ende poliert. Die kleine Perle rollt dorthin, wann immer Sie sie loslassen, als ob Generationen von Fingern ihr beigebracht hätten, wo sie anhalten soll.",
+        "clue": "Am Ende der Rille bleibt dein Fingernagel an einer Kerbe im Messing hängen. Im Fensterglas spiegelt sich neben der Perle eine vorbeiziehende Wolke.",
         "options": [
-          "Eine Kerbe in die Messingplatte geschnitten",
-          "Das Spiegelbild einer vorbeiziehenden Wolke"
+          "Den Rand der Perle an der Kerbe ausrichten",
+          "Anhalten, sobald das Spiegelbild der Wolke die Perle berührt"
         ],
         "answer": 0
       },
-      "discovery": "Wenn sich die Perle über der Kerbe befindet, fällt ein zweiter Lichtpunkt auf die gegenüberliegende Wand. Ein am Rand stehendes Kind hätte es bewegen können, ohne herunterzuklettern.",
+      "discovery": "Dreimal lässt Duru die Schnur los und zieht sie wieder an. Jedes Mal, wenn der Rand der Perle die Kerbe erreicht, steht der Lichtpunkt wieder so wie auf der rechten Seite im Heft.",
       "consequences": [
-        "Bei Sonnenaufgang bittet man ein Kind, die Perle zurückzuschieben. Der Punkt erreicht wieder die Kerbe und die gesamte Klasse kann die Beobachtung wiederholen.",
-        "Am Rand des Notizbuchs zeichnete eine kleine Hand die beiden Punkte getrennt ein. In der ersten Lektion ging es darum, das Instrument zu bewegen, bevor man dem Bild vertraute."
+        "Am nächsten Morgen hat Duru den Spiegel schon eingestellt, als du kommst. Der Lichtfleck auf dem Rahmen wandert. Ihr könnt beide ausschließen, dass die Perle verrutscht ist.",
+        "Die Vermesserin zeigt Duru einen kleinen Finger, den sie in ihrem alten Heft neben die Kerbe gemalt hat. Duru schlägt die Seite mit der Hand auf. Für ein Foto legen sie das Lineal zwischen die Zeichnungen."
       ]
     }
   },

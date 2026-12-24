@@ -7631,46 +7631,51 @@
     "genre": "Exploration",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "A dry well shows a patch of night sky in the middle of the afternoon.",
-    "cast": "Observatory apprentice",
+    "summary": "Seven stars shine at the bottom of a dry well at noon.",
+    "cast": "You’re an apprentice at the observatory, sent out alone for the first time. A nine-year-old girl at the well has already taken measurements.",
     "scenes": [
-      "The villagers ask you to identify seven bright points below the well. They resemble a familiar constellation, except that one star is too close to its neighbour. A passing cloud makes every point vanish.",
-      "A bucket lowered halfway down the well briefly hides three of the points. The others remain visible even as the rope begins to swing. At the rim a girl holds a white handkerchief across the opening and a bright spot settles on the tip of her thumb.",
-      "You lower a white cloth into the shaft. Seven spots appear on it. As the cloth descends the spots move apart. A small window in the ruined observatory faces the well.",
-      "The cloth twists in a draught. All seven spots slide sideways together, towards a seam in the stonework. Beyond the lip of the well a strip of sunlight travels across a shutter on the observatory wall and catches a row of small round holes.",
-      "Behind the window a brass plate holds seven glass beads. One bead can slide along a groove. A child tells you that her grandfather moved it every spring."
+      "Her name is Duru. She hands you a ruled notebook. Seven dots on the left page make a shape like a dipper. On the right she’s drawn them again, this time with a very short handle. “My teacher says I’ve got it wrong. Which one did I get wrong?”",
+      "On the left is the Big Dipper you look for at night. On the right is exactly what you see at the bottom of the well. Before you can get your ruler out, a cloud crosses the sun. All seven lights go out. Duru pokes at the cloud with her pencil. “Did that yesterday too.”",
+      "She spreads a white handkerchief over the iron grille across the mouth of the well. The sun comes back and a bright speck lands on her thumb. “Let’s send it down.” You stretch white cloth across the old bucket. You work the windlass while Duru counts knots in the rope.",
+      "At the second knot seven little lights fall on the cloth. Duru lays the ruler on the grille and peers down. “Two fingers apart.” At the fourth knot she says, “One and a half.” You hesitate before writing it down. The ruler hasn’t moved. The cloth is twice as far away.",
+      "You wind the bucket back up and rule lines a centimetre apart on the cloth. Between the same two spots you count four spaces at knot two, six at knot four. Duru keeps her first estimate. She draws a tiny hand beside it. “Those were my fingers. These are centimetres on the cloth.”",
+      "As the midday sun moves on, all seven spots climb the stone wall. A blade of light cuts through a shutter on the side of the observatory facing the well. You hold a piece of card in front of the window. The wall of the well goes dark.",
+      "Seven glass beads sit on a brass plate. Behind each is a little mirror sending light down the well at a slightly different angle. Six are fixed. The seventh slides with its mirror in a short groove. “Grandad used to pull this every spring and tie the string here,” Duru says.",
+      "The knot is still on the window latch. Untie it and the short handle grows longer. Duru folds the left page over the right and holds them up to the light. She puts the tip of your pencil on one of the two dots that don’t quite meet. “Why did they change that every spring?”"
     ],
-    "mechanic": "Compare the pattern at two depths.",
+    "mechanic": "Compare Duru’s drawings and find out what moves the seventh light.",
     "tasks": [
-      "Find the reason one point can move."
+      "Watch the bottom of the well as the cloud passes.",
+      "Measure the gap between the same two spots using the lines on the cloth.",
+      "Find the string that moves just the seventh mirror."
     ],
-    "dialogue": "Which observation will settle the question?",
+    "dialogue": "Where will you look for an answer?",
     "choices": [
       {
-        "action": "Watch the spring sunrise",
-        "ending": "The moving spot touches a notch on the first morning the fields receive enough light for planting. The village restores its agricultural calendar. You add the date of your observation beneath the old marks."
+        "action": "Come back to the window at sunrise",
+        "ending": "With the string tied, the seventh mirror catches the first ray over the eastern pass and sends it onto one of three months carved into the window frame. This was where Duru’s grandfather met the farmhands every spring. Before settling on a sowing date they’d log the position of the light and the soil temperature. Duru takes the thermometer out to the field. Beside this morning’s mark she writes one word. “Wait.”"
       },
       {
-        "action": "Read the observatory notebooks",
-        "ending": "The astronomer used the well to teach children how distance changes apparent position. His youngest pupil became the village surveyor. She returns with a new bead and teaches the lesson again."
+        "action": "Open the old class notebooks",
+        "ending": "Every spring a new class came from the village school. For their first lesson the astronomer moved one mirror and asked, “Who drew the star wrong?” You’ve seen the signature on the last page on the council maps. The village surveyor visits the class next week. She pins up Duru’s pages side by side. “My first year I rubbed out the one on the right.” Then she lays the ruler across the well and waits for someone to object."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Calibrate the sliding bead",
-      "action": "Which mark gives a fixed reference while the seventh bead moves?",
+      "goal": "Find the starting position of the seventh mirror",
+      "action": "How will you get the mirror back to yesterday’s setting when you pull the string again?",
       "investigation": {
-        "clue": "The groove in the brass is polished at one end. The little bead rolls there whenever you let go, as if generations of fingers had taught it where to stop.",
+        "clue": "Near the end of the groove a notch in the brass catches your nail. A passing cloud is reflected in the window beside the bead.",
         "options": [
-          "A notch cut into the brass plate",
-          "The reflection of a passing cloud"
+          "Line up the edge of the bead with the notch",
+          "Stop when the reflection touches the bead"
         ],
         "answer": 0
       },
-      "discovery": "With the bead over the notch a second pinpoint of light falls on the opposite wall. A child standing at the rim could have moved it without climbing down.",
+      "discovery": "Duru lets go of the string and pulls it back three times. Whenever the edge of the bead meets the notch the light returns to its position on the right-hand page.",
       "consequences": [
-        "At sunrise you ask a child to slide the bead back. The spot reaches the notch again and the entire class can repeat the observation.",
-        "In the margin of the notebook a small hand drew the two spots separately. The first lesson was about moving the instrument before trusting the image."
+        "Next morning Duru sets the mirror before you get there. When the bright patch on the frame shifts, you can both rule out a slipping bead.",
+        "The surveyor shows Duru a little finger drawn next to the notch on her old homework. Duru opens her book at the tiny hand. They lay a ruler between their drawings and pose for a photograph."
       ]
     }
   },
