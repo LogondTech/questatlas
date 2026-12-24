@@ -7111,52 +7111,58 @@
   },
   {
     "id": "cold-current",
-    "title": "Un río debajo del lago",
+    "title": "Un río bajo el lago",
     "category": "exploration",
     "genres": [],
     "genre": "Exploración",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Una nadadora regresa de un lago cálido con una tira de hielo atrapada en el pelo.",
-    "cast": "Buceador de agua dulce",
+    "summary": "Una nadadora sale del agua templada del lago con una esquirla de hielo enredada en el pelo.",
+    "cast": "Buceas para levantar un plano del fondo del lago. En el embarcadero te espera una nadadora.",
     "scenes": [
-      "Se baja un termómetro en diez puntos a lo largo de la orilla. Nueve lecturas coinciden. En el décimo, un estrecho chorro de agua fría arrastra el instrumento de lado debajo del muelle.",
-      "El termómetro regresa con una astilla de madera roja atrapada bajo la protección metálica. Un segundo descenso trae consigo otro cortado en el mismo ángulo. El pescador en el muelle abre su navaja y se rasca una viruta en la palma. Huele a lápiz recién afilado.",
-      "El arroyo arrastra diminutas astillas de cedro. Los cedros más cercanos crecen más allá de una cresta de piedra caliza. Un viejo molino en esa cresta dejó de funcionar la semana en que el pueblo llenó el lago.",
-      "En el molino el antiguo carrera termina contra un muro de piedra caliza. Unas astillas de madera roja giran en un charco en su base y se desvanecen una a una. Al otro lado de la cresta, un nadador encontró una mancha de agua lo suficientemente fría como para lastimarse los dientes.",
-      "Una cámara flotante sigue el agua fría hasta un arco de piedra sumergido. Una rueda de madera gira lentamente detrás de él. Hay suficiente luz natural para inspeccionar ambos extremos del pasaje."
+      "La nadadora abre la mano. Una veta de color herrumbre atraviesa el hielo que se ha sacado del pelo. «Todavía tengo dormida la piel detrás de la oreja izquierda». A mitad de una brazada se volvió de costado. «Había tan poco fondo que me di con la rodilla en una piedra».",
+      "Sumerges un termómetro en diez puntos de la orilla. Nueve veces marca veintidós grados. A la décima, el hilo se tensa bajo el embarcadero. Seis grados. Subes la sonda un palmo. Otra vez veintidós.",
+      "Hay una astilla rojiza atrapada en la funda de metal. En el segundo intento sacas otra con el mismo corte al sesgo. El pescador del muelle saca una viruta con la navaja. Huele a lápiz recién afilado. En la palma de la nadadora solo queda una pizca de serrín de cedro.",
+      "Los cedros más cercanos crecen al otro lado de una loma caliza. Llamas al nieto del molinero. Desde que tiene uso de razón jamás ha visto bajar por esa ladera una sola gota de agua hasta el lago. «Sube y lo verás. En mitad de la rueda crece un enebro».",
+      "Y ahí está. En el piso de arriba del molino han tendido una cuerda para la ropa entre dos palas rotas. Recorres la antigua acequia hasta la pared de roca. Tres virutas rojas dan vueltas en un charco del tamaño de tu mano. Mientras miras, el fondo se traga una.",
+      "Más arriba suenan hachazos. Dos hombres preparan para la lonja los bloques de hielo que cortaron en invierno. Retiran a paladas el serrín que cubre el suelo del pozo de hielo. Un bloque se parte. Varios pedazos resbalan con el serrín por una canaleta de piedra. Un minuto después asoma un trocito de hielo a tus pies.",
+      "El nieto del molinero descuelga un plano del molino en sección. En el borde inferior del cristal se adivina un arco marrón. Sacas la lámina del marco. Aparece otra rueda. En el lugar de la octava pala, el abuelo escribió a lápiz «pedida».",
+      "De vuelta en el muelle, la nadadora ha atado una piedra a un gorro amarillo para señalar el punto donde se golpeó la rodilla. Bajas la cámara. Una mancha amarilla en la pantalla, luego un arco de sillares bien labrados. Saltan esquirlas de hielo por las juntas. «Ahí se me quedó dormida la oreja».",
+      "Al otro lado del arco gira despacio una rueda. Pasan siete palas. Una pausa larga. Al teléfono, el nieto del molinero da un golpe en la mesa justo cuando tocaría oír el octavo. «De críos rellenábamos así el hueco». Antes de que el sol se oculte tras la loma solo te dará tiempo a explorar un extremo del paso."
     ],
-    "mechanic": "Marque el límite de temperatura.",
+    "mechanic": "Traza en el plano el camino del hielo y el serrín.",
     "tasks": [
-      "Compare la rueda con los dibujos del molino."
+      "Mide el espesor de la capa de agua fría bajo el muelle.",
+      "Sigue la canaleta del pozo de hielo hasta el pie de la pared.",
+      "Compara las palas de la pantalla con las del plano."
     ],
-    "dialogue": "¿Qué final explorarás?",
+    "dialogue": "¿Por qué extremo vas a explorar el paso?",
     "choices": [
       {
-        "action": "Subir al molino",
-        "ending": "Detrás de un muro derrumbado se encuentra un manantial alimentado por la nieve del verano. Su agua todavía impulsa la rueda inferior. El nieto del molinero abre una trampilla y oye las máquinas de su infancia."
+        "action": "Volver a subir al molino",
+        "ending": "El nieto recoge las sábanas. Entre las tablas del suelo asoma una argolla de hierro. Levantáis juntos la trampilla. Un arroyo alimentado por el deshielo mueve la rueda de abajo. En la cara interior de la trampilla hay siete muescas. Él saca del bolsillo una moneda y da el octavo golpe. Por el teléfono oyes al pescador responderle con un golpe de remo en el muelle."
       },
       {
-        "action": "Sigue la cámara",
-        "ending": "El arco conduce a un almacén de madera inundado. Las fechas talladas muestran hasta qué punto ha crecido el lago. Sus fotografías ayudan al pueblo a recuperar los nombres de los trabajadores que faltan en los registros del molino."
+        "action": "Guiar la cámara bajo el arco",
+        "ending": "En el almacén de madera inundado, cada poste lleva una marca del nivel del agua, una fecha y una firma. Al subir el lago, las dos últimas firmas acabaron en las vigas del techo. Al día siguiente cuelgas las fotos en la lonja. Uno de los hombres del pozo de hielo señala el nombre de su madre. «Siempre decía que trabajó allí tres inviernos». Nunca figuró en la nómina. Encuentra las firmas de los tres inviernos y te pide una copia de cada una."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Encuentra la fuente debajo de la superficie",
-      "action": "Una cámara se aleja del punto más frío. ¿En qué dirección debe seguir la corriente el próximo estudio para encontrar su origen?",
+      "goal": "Averigua dónde desemboca la canaleta en el arroyo.",
+      "action": "Apagas el motor. La cámara se aleja del arco y la temperatura sube. ¿Hacia dónde debes dirigirla para dar con el punto de encuentro?",
       "investigation": {
-        "clue": "El nadador deja un mechón de pelo en el embarcadero. El hielo se derrite primero en ambos extremos, dejando una gota de agua transparente alrededor de un solo grano de aserrín.",
+        "clue": "Un trocito de hielo sale de debajo del arco y pasa ante el objetivo. La temperatura en la pantalla sube de seis a doce grados.",
         "options": [
-          "Río abajo hacia el cálido lago",
-          "Río arriba hacia aguas más frías"
+          "A favor de la corriente, hacia el centro del lago",
+          "A contracorriente, hacia el arco"
         ],
         "answer": 1
       },
-      "discovery": "Una fina línea de burbujas gira bajo el arco antes de llegar a la rueda. La nadadora señala la curva exacta donde el hielo se le quedó atrapado por primera vez en el pelo.",
+      "discovery": "Justo antes de la rueda, un hilo de burbujas se desvía hacia un lado. Cada vez que se vacía la canaleta suben tres burbujas grandes seguidas de un puñado de pequeñas.",
       "consequences": [
-        "Un estrecho respiradero detrás de la pared del molino libera burbujas al mismo ritmo. Lo rastreas hasta el manantial escondido.",
-        "La cámara encuentra una vieja vara de medir al lado de la madera. Se ha formado una nueva capa de hielo en el momento de la estación más fría."
+        "Las tres burbujas asoman a la izquierda de la trampilla. El nieto obstruye la canaleta con una tabla. Cesan las burbujas y la rueda sigue girando. Dibujas dos cursos de agua distintos en el plano.",
+        "Las burbujas te llevan a una rampa en la pared lateral del almacén. En la piedra vuelve a aparecer su firma. El hombre del pozo ya sabe de qué se ocupaba su madre en invierno. En la compuerta se lee, de su puño y letra, «Aquí se recibe el hielo»."
       ]
     }
   },

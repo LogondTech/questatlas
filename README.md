@@ -83,10 +83,11 @@ Her senaryoda en az beş sahne, ana görevler, bir yan görev ve iki sonuç vard
 
 ### Uzun senaryoların dil incelemesi
 
-Aşağıdaki öykülerde Türkçe, İngilizce, Almanca, Fransızca, İtalyanca, İspanyolca ve Arapça metinler sahne sahne karşılaştırıldı. Her öykünün üç ana görevi, yan görevin sonucu ve iki finali birlikte ele alındı. Kalan 131 öykünün uzun sürümleri ve dil incelemeleri henüz tamamlanmadı. Bağımsız ana dil editörü onayı alınmadı.
+Aşağıdaki öykülerde Türkçe, İngilizce, Almanca, Fransızca, İtalyanca, İspanyolca ve Arapça metinler sahne sahne karşılaştırıldı. Her öykünün üç ana görevi, yan görevin sonucu ve iki finali birlikte ele alındı. Kalan 130 öykünün uzun sürümleri ve dil incelemeleri henüz tamamlanmadı. Bağımsız ana dil editörü onayı alınmadı.
 
 | Öykü | İncelemede izlenen ayrıntı |
 | --- | --- |
+| [Gölün altındaki nehir](https://questatlas.pages.dev/tr/stories/cold-current/) | Sedir talaşı, buz mahzeninin oluğu, eksik sekizinci kanat ve üç kışın imzası |
 | [Gömleklerdeki adresler](https://questatlas.pages.dev/tr/stories/laundry-list/) | 6 ve 13 Haziran 1996 perşembeleri, teslim ve iade adresleri, kulpu kırılan fincan |
 | [Tavanda açan çiçekler](https://questatlas.pages.dev/tr/stories/ceiling-garden/) | Güvenin üç gölgesi, açıölçerin izi ve kış ışığını yansıtan ikinci yüzey |
 | [Son ahşap at](https://questatlas.pages.dev/tr/stories/chess-factory/) | Eksik renklerin eşleştirilmesi, iki kırık at sonrası takım sayısı ve turnuva şartları |

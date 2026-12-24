@@ -7118,45 +7118,51 @@
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
     "summary": "Ilık bir gölde yüzen kadın, saçına takılmış ince bir buz parçasıyla kıyıya dönüyor.",
-    "cast": "Tatlı su dalgıcı",
+    "cast": "Göl tabanının haritasını çıkaran dalgıçsın. İskelede bir yüzücü seni bekliyor.",
     "scenes": [
-      "Kıyının on noktasında suya termometre indirdin. Dokuz ölçüm aynı çıktı. Onuncuda soğuk bir akıntı aleti iskelenin altına çekti.",
-      "Termometreyi çıkarınca metal kılıfına sıkışmış kırmızı bir kıymık görüyorsun. İkinci dalışta aynı açıyla kesilmiş bir tane daha geliyor. İskeledeki balıkçı çakısıyla avucuna biraz yonga kazıyor. Yeni açılmış kurşunkalem gibi kokuyor.",
-      "Akıntıyla küçücük sedir kıymıkları geliyor. En yakın sedirlik kireçtaşı sırtının ötesinde. Oradaki değirmenin çarkı, köylülerin göleti doldurduğu hafta durmuş.",
-      "Değirmenin eski su yolu kireçtaşı duvarında bitiyor. Dibindeki gölcükte birkaç kırmızı yonga dönüp birer birer kayboluyor. Sırtın öte yanında yüzen bir kadın dişlerini sızlatacak kadar soğuk bir suya rastlamış.",
-      "Yüzer kamera suyun altındaki taş kemere ulaştı. Arkasında bir çark ağır ağır dönüyor. Hava kararmadan geçidin ancak bir ucunu inceleyebilirsin."
+      "Yüzücü avucunu açıyor. Saçından çıkardığı buzun içinde pas rengi bir çizgi var. Kadın, «Sol kulağımın arkası hâlâ uyuşuk» diyor. Kulacını yarıda kesip yan dönmüş. «O kadar sığdı ki dizimi taşa vurdum.»",
+      "Kıyıda on noktada suya termometre indiriyorsun. Dokuzunda su yirmi iki derece. Onuncuda ip iskelenin altına doğru geriliyor. Altı derece. Aleti bir karış yukarı çekince yeniden yirmi iki.",
+      "Metal kılıfa kırmızı bir kıymık sıkışmış. İkinci denemede aynı açıyla kesilmiş bir tane daha çıkıyor. İskeledeki balıkçı kıymığın ucundan çakısıyla incecik bir yonga alıyor. Yeni açılmış kurşun kalem kokusu. Kadının avucundaki buzdan geriye de bir tutam sedir talaşı kalmış.",
+      "En yakın sedirlik, kireçtaşı sırtının ardında. Değirmencinin torununu arıyorsun. Kendisini bildi bileli o yamaçtan göle bir damla su akmadığını söylüyor. «Gel de kendin gör. Çarkın ortasında ardıç yetişiyor.»",
+      "Gerçekten de öyle. Değirmenin üst katında, çarkın kırık kanatlarına bir çamaşır ipi germişler. Eski su yolunu boydan boya yürüyorsun. Tam kaya duvarına dayandığı yerde, avuç içi kadar bir su birikintisinde üç kırmızı yonga dönüyor. Biri gözünün önünde dibe çekiliyor.",
+      "Yukarıdan balta sesi geliyor. İki adam kışın kestikleri buz kalıplarını balık haline götürecekler. Mahzenin döşemesini kaplayan sedir talaşını kürekle sıyırıyorlar. Çatlayan bir kalıptan kopan parçalar talaşla birlikte taş oluğa dökülüyor. Bir dakika sonra ayaklarının dibindeki birikintide bir parça buz beliriyor.",
+      "Değirmencinin torunu duvardan çerçeveli bir kesit çizimi indiriyor. Camın alt kenarında kahverengi bir yay seçiliyor. Çerçeveyi sökünce ikinci bir çark çıkıyor ortaya. Sekiz kanadından birinin yerine dedesi kurşun kalemle «sipariş verildi» yazmış.",
+      "İskeleye döndüğünde yüzücü sarı bir boneye taş bağlayıp dizini çarptığı yeri işaretlemiş. Suya indirdiğin kameranın ekranında önce sarı bir leke, sonra düzgün yontulmuş bir kemer beliriyor. Taşların arasından buz kırıkları fırlıyor. Yüzücü ekrana eğiliyor. «İşte orada kulağım dondu.»",
+      "Kemerin ardında ağır ağır dönen bir çark var. Yedi kanat sayıyorsun. Sonra uzun bir boşluk. Telefonda seni dinleyen torun, sekizinci kanadın sırası geldiğinde masaya eliyle vuruyor. «Biz küçükken o arayı böyle doldururduk.» Güneş tepenin ardına inmeden geçidin tek ucuna yetişebilirsin."
     ],
-    "mechanic": "Sıcaklığın değiştiği hattı işaretle.",
+    "mechanic": "Talaşın ve buzun izlediği yolu haritana işle.",
     "tasks": [
-      "Çarkı değirmenin eski çizimleriyle karşılaştır."
+      "İskeledeki soğuk akıntının kalınlığını ölç.",
+      "Buz mahzeninin oluğunu kaya dibine kadar izle.",
+      "Kameradaki kanatları çizimdekilerle karşılaştır."
     ],
-    "dialogue": "Hangi uçtan başlayacaksın?",
+    "dialogue": "Geçidin hangi ucunu inceleyeceksin?",
     "choices": [
       {
-        "action": "Değirmene tırman",
-        "ending": "Yıkık duvarın arkasında yazın bile kar suyuyla beslenen bir kaynak buldun. Su hâlâ alttaki çarkı çeviriyor. Değirmencinin torunu kapağı kaldırıp çocukluğundaki sesi yeniden duydu."
+        "action": "Değirmene geri dön",
+        "ending": "Torun, çamaşır ipindeki çarşafları indiriyor. Ayaklarınızın altında, tahtaların arasında demir bir halka var. Kapağı birlikte kaldırıyorsunuz. Kar suyuyla beslenen dere alt çarkın kanatlarına dökülüyor. Kapağın iç yüzüne yedi kısa çentik atılmış. Torun cebinden bir bozuk para çıkarıp sekizinci vuruşu yapıyor. Elindeki telefondan bir ses geliyor. İskeledeki balıkçı küreğini tahtalara vurup karşılık veriyor."
       },
       {
-        "action": "Kamerayı izle",
-        "ending": "Kemerin ardında su basmış bir kereste deposu var. Kirişlere kazınan tarihler gölün ne kadar yükseldiğini gösteriyor. Fotoğraflarından bordrolara hiç girmemiş işçilerin adları da okundu."
+        "action": "Kamerayı kemerden geçir",
+        "ending": "Kamera su basmış kereste deposuna giriyor. Her direkte bir tarih, bir su çizgisi ve bir imza var. Göl yükseldikçe son iki imzayı çatı kirişlerine atmışlar. Ertesi gün fotoğrafları balık haline asıyorsun. Buz kesen adamlardan biri annesinin adını gösteriyor. «Üç kış çalıştığını söylerdi.» Bordroda adı hiç geçmemiş. Üç ayrı kışın çizgisinde aynı imzayı buluyor. «Üçünden de birer baskı alabilir miyim?»"
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Soğuk suyun çıktığı yeri bul",
-      "action": "Kamera akıntıyla en soğuk noktadan uzaklaşıyor. Kaynağı aramak için hangi yöne gidersin?",
+      "goal": "Mahzenin suyunun dereye nerede karıştığını bul",
+      "action": "Motoru durdurunca kamera kemerden uzaklaşıyor, suyun sıcaklığı artıyor. Birleşme noktasını aramak için hangi yöne gideceksin?",
       "investigation": {
-        "clue": "İskelede yüzücünün saçından bir tel kalmış. Buz önce iki uçtan eriyor. Tek bir talaş tanesinin çevresinde berrak bir damla asılı kalıyor.",
+        "clue": "Bir buz kırığı kemerin altından çıkıp kameranın yanından geçiyor. Ekrandaki sıcaklık altı dereceden on ikiye yükseliyor.",
         "options": [
-          "Akıntıyla birlikte ılık göle doğru",
-          "Akıntıya karşı, soğuk suya doğru"
+          "Akıntıyla birlikte gölün açığına",
+          "Akıntıya karşı, kemere doğru"
         ],
         "answer": 1
       },
-      "discovery": "İnce bir kabarcık dizisi çarka varmadan kemerin altında kıvrılıyor. Yüzücü saçına ilk buzun takıldığı dirseği gösteriyor.",
+      "discovery": "Çarka varmadan ince bir kabarcık dizisi yana sapıyor. Mahzende oluk her boşaldığında üç büyük kabarcığın ardından bir avuç küçük kabarcık çıkıyor.",
       "consequences": [
-        "Değirmen duvarının ardındaki dar delikten aynı ritimle kabarcıklar çıkıyor. İzlerini sürerek gizli pınara ulaşıyorsun.",
-        "Kamera kerestenin yanında eski bir ölçü çubuğu buluyor. En soğuk mevsimi gösteren çizginin üstünde taze bir buz tabakası var."
+        "Aynı üç kabarcık kapağın solunda beliriyor. Torun üstteki oluğu bir tahta parçasıyla kapatınca kabarcıklar kesiliyor. Deredeki çark dönmeye devam ediyor. Haritaya iki ayrı su yolu çiziyorsun.",
+        "Kabarcıkları izleyince deponun yan duvarındaki oluğu buluyorsun. Taşın üstünde imzalardan biri daha var. Adam annesinin kışın ne iş yaptığını da o zaman öğreniyor. Oluk kapağına kendi eliyle «Buz burada teslim alınır» yazmış."
       ]
     }
   },

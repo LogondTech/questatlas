@@ -7111,52 +7111,58 @@
   },
   {
     "id": "cold-current",
-    "title": "Ein Fluss unterhalb des Sees",
+    "title": "Ein Fluss unter dem See",
     "category": "exploration",
     "genres": [],
     "genre": "Entdeckungen",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Eine Schwimmerin kommt mit einem Eisstreifen im Haar aus einem warmen See zurück.",
-    "cast": "Süßwassertaucher",
+    "summary": "Eine Schwimmerin kommt mit einem Splitter Eis im Haar ans Ufer. Dabei ist der See angenehm warm.",
+    "cast": "Du kartierst bei deinen Tauchgängen den Seegrund. Am Steg wartet eine Schwimmerin auf dich.",
     "scenes": [
-      "Sie senken ein Thermometer an zehn Punkten entlang des Ufers ab. Neun Lesungen stimmen überein. Am zehnten Punkt zieht ein schmaler Strahl kalten Wassers das Instrument seitwärts unter den Pier.",
-      "Das Thermometer kehrt mit einem Stück rotem Holz zurück, das unter dem Metallschutz gefangen ist. Ein zweiter Abstieg bringt einen weiteren Abstieg mit sich, der im gleichen Winkel verläuft. Der Fischer am Pier öffnet sein Taschenmesser und kratzt sich eine Rasur in die Handfläche. Es riecht nach einem frisch angespitzten Bleistift.",
-      "Der Bach trägt winzige Zedernsplitter. Die nächstgelegenen Zedern wachsen jenseits eines Kalksteinrückens. Eine alte Mühle auf diesem Bergrücken hörte in der Woche, in der das Dorf den See füllte, auf zu drehen.",
-      "Bei der Mühle endet der alte Lauf an einer Kalksteinmauer. Ein paar rote Holzspäne kreisen in einer Lache an der Basis und verschwinden nach und nach. Auf der anderen Seite des Bergrückens hat eine Schwimmerin eine Stelle mit Wasser gefunden, das so kalt war, dass sie sich die Zähne verletzte.",
-      "Eine schwebende Kamera folgt dem kalten Wasser zu einem versunkenen Steinbogen. Dahinter dreht sich langsam ein Holzrad. Es gibt genügend Tageslicht, um beide Enden des Durchgangs zu inspizieren."
+      "Die Schwimmerin öffnet die Hand. Ein rostbrauner Strich durchzieht das Stück Eis, das sie aus dem Haar gefischt hat. „Hinterm linken Ohr ist noch alles taub.“ Mitten im Kraulen hat sie sich auf die Seite gedreht. „Da war es so flach, dass ich mir das Knie an einem Stein angeschlagen habe.“",
+      "An zehn Stellen am Ufer lässt du ein Thermometer ins Wasser. Neunmal zeigt es zweiundzwanzig Grad an. An der zehnten Stelle zieht es die Schnur straff unter den Steg. Sechs Grad. Eine Handbreit höher sind es schon wieder zweiundzwanzig.",
+      "Unter der Metallhülse klemmt ein rötlicher Holzsplitter. Beim zweiten Versuch kommt noch einer mit, im selben Winkel abgeschnitten. Der Fischer am Steg hobelt mit dem Taschenmesser einen feinen Span davon ab. Es riecht nach frisch gespitztem Bleistift. In der Hand der Schwimmerin ist vom Eis nur ein Häufchen Sägemehl geblieben. Zedernholz.",
+      "Die nächsten Zedern wachsen jenseits eines Kalkrückens. Du rufst den Enkel des Müllers an. Solange er denken kann, ist an dem Hang kein Tropfen Wasser in den See geflossen. „Komm doch rauf. Mitten durchs Mühlrad wächst ein Wacholder.“",
+      "Tatsächlich. Oben in der Mühle hat jemand zwischen zwei gebrochenen Schaufeln eine Wäscheleine gespannt. Du gehst den alten Mühlgraben ab. Er endet an einer Felswand. In einer handtellergroßen Pfütze kreisen drei rote Späne. Vor deinen Augen verschwindet einer in der Tiefe.",
+      "Über dir hallen Axthiebe. Zwei Männer holen Eis für den Fischmarkt, dicke Blöcke, die sie im Winter gesägt haben. Sie schaufeln das Sägemehl vom Boden des Eiskellers. Ein Block zerspringt. Mit den Spänen rutschen Eisstücke in eine steinerne Rinne. Eine Minute später schaukelt ein Stückchen Eis vor deinen Füßen.",
+      "Der Müllersenkel nimmt eine gerahmte Zeichnung von der Wand. Die Mühle im Querschnitt. Ganz unten am Glas ist ein brauner Bogen zu erkennen. Du löst das Blatt aus dem Rahmen und siehst ein zweites Rad. Anstelle der achten Schaufel hat der Großvater mit Bleistift „bestellt“ vermerkt.",
+      "Zurück am Steg. Die Schwimmerin hat einen Stein in eine gelbe Badekappe geknotet und damit die Stelle markiert, an der sie sich das Knie gestoßen hat. Du lässt die Kamera hinab. Erst ein gelber Fleck, dann ein Bogen aus sauber behauenen Steinen. Eisstückchen schießen aus den Fugen. „Genau da ist mir das Ohr taub geworden.“",
+      "Hinter dem Bogen dreht sich langsam ein Rad. Sieben Schaufeln. Eine lange Pause. Am anderen Ende der Leitung klopft der Müllersenkel beim achten Schlag auf den Tisch. „So haben wir als Kinder die Lücke gefüllt.“ Bis die Sonne hinter dem Kamm verschwindet, reicht die Zeit nur für ein Ende des Durchlasses."
     ],
-    "mechanic": "Markieren Sie die Temperaturgrenze.",
+    "mechanic": "Zeichne den Weg von Eis und Sägemehl bis zum See ein.",
     "tasks": [
-      "Vergleichen Sie das Rad mit den Mühlenzeichnungen."
+      "Miss, wie dick die kalte Wasserschicht am Steg ist.",
+      "Folge der Rinne vom Eiskeller bis zur Felswand.",
+      "Vergleiche die Schaufeln im Kamerabild mit der Zeichnung."
     ],
-    "dialogue": "Welches Ende werden Sie erkunden?",
+    "dialogue": "Welches Ende willst du erkunden?",
     "choices": [
       {
-        "action": "Aufstieg zur Mühle",
-        "ending": "Hinter einer eingestürzten Mauer findet man eine Quelle, die von Sommerschnee gespeist wird. Sein Wasser treibt immer noch das untere Rad an. Der Enkel des Müllers öffnet eine Sichtluke und hört die Maschinen seiner Kindheit."
+        "action": "Wieder zur Mühle hinaufsteigen",
+        "ending": "Der Enkel nimmt die Laken ab. In die Dielen ist ein Eisenring eingelassen. Gemeinsam stemmt ihr die Luke hoch. Schmelzwasser aus den Bergen treibt das untere Rad an. Auf der Innenseite der Luke sind sieben Kerben. Er kramt eine Münze aus der Tasche und klopft den achten Schlag. Aus dem Telefon in deiner Hand kommt die Antwort. Unten am Steg schlägt der Fischer mit dem Ruder aufs Holz."
       },
       {
-        "action": "Folgen Sie der Kamera",
-        "ending": "Der Bogen führt in ein überflutetes Holzlager. Eingeschnitzte Daten zeigen, wie weit der See gestiegen ist. Ihre Fotos helfen dem Dorf, die Namen der in den Mühlenunterlagen vermissten Arbeiter wiederzufinden."
+        "action": "Die Kamera durch den Bogen steuern",
+        "ending": "Im überfluteten Holzlager trägt jeder Pfosten eine Wasserstandsmarke mit Datum und Unterschrift. Die letzten beiden stehen schon oben im Gebälk. Am nächsten Tag hängst du die Bilder auf dem Fischmarkt aus. Einer der Männer aus dem Eiskeller zeigt auf den Namen seiner Mutter. „Sie hat immer gesagt, sie wäre drei Winter da gewesen.“ Auf der Lohnliste fehlt ihr Name. Er findet ihre Unterschrift für alle drei Winter und bittet um je einen Abzug."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Finden Sie die Quelle unter der Oberfläche",
-      "action": "Eine Kamera driftet vom kältesten Punkt weg. In welche Richtung sollte die nächste Vermessung dem Strom folgen, um seinen Ursprung zu finden?",
+      "goal": "Finde die Stelle, an der die Rinne in den Bach mündet.",
+      "action": "Du stellst den Motor ab. Die Kamera treibt vom Bogen weg ins wärmere Wasser. In welche Richtung musst du sie lenken, um die Mündung zu finden?",
       "investigation": {
-        "clue": "Der Schwimmer hinterlässt eine Haarsträhne auf dem Steg. Das Eis schmilzt zuerst an beiden Enden und hinterlässt einen klaren Wassertropfen um ein einzelnes Sägemehlkorn.",
+        "clue": "Ein Eisstück treibt unter dem Bogen hervor und an der Kamera vorbei. Die Anzeige steigt von sechs auf zwölf Grad.",
         "options": [
-          "Flussabwärts in den warmen See",
-          "Flussaufwärts in Richtung kälteres Wasser"
+          "Mit der Strömung hinaus auf den See",
+          "Gegen die Strömung zum Bogen"
         ],
         "answer": 1
       },
-      "discovery": "Eine dünne Blasenlinie dreht sich unter dem Bogen, bevor sie das Rad erreicht. Die Schwimmerin zeigt genau auf die Biegung, wo sich das Eis zum ersten Mal in ihren Haaren verfangen hat.",
+      "discovery": "Kurz vor dem Rad biegt eine feine Blasenspur zur Seite ab. Jedes Mal, wenn sich die Rinne im Eiskeller leert, steigen drei große Blasen auf, dann eine Handvoll kleiner.",
       "consequences": [
-        "Eine schmale Öffnung hinter der Mühlenwand lässt im gleichen Rhythmus Blasen frei. Sie führen es auf die verborgene Quelle zurück.",
-        "Die Kamera findet neben dem Holz einen alten Maßstab. Anlässlich der kältesten Jahreszeit hat sich eine neue Eisschicht gebildet."
+        "Links von der Luke tauchen die drei Blasen auf. Der Enkel sperrt die Rinne oben mit einem Brett ab. Die Blasen bleiben aus. Das Rad dreht sich weiter. Du zeichnest zwei Wasserläufe in deine Karte ein.",
+        "Die Blasen führen dich zu einer Rutsche in der Seitenwand des Lagers. Auf dem Stein steht wieder ihr Name. Jetzt weiß der Mann vom Eiskeller, wofür seine Mutter im Winter zuständig war. Auf der Klappe steht in ihrer Schrift „Eisannahme hier“."
       ]
     }
   },

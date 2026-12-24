@@ -7118,45 +7118,51 @@
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
     "summary": "A swimmer returns from a warm lake with a strip of ice caught in her hair.",
-    "cast": "Freshwater diver",
+    "cast": "You dive for a survey team mapping the lake bed. A swimmer is waiting for you on the pier.",
     "scenes": [
-      "You lower a thermometer at ten points along the shore. Nine readings agree. At the tenth a narrow stream of cold water pulls the instrument sideways beneath the pier.",
-      "The thermometer returns with a sliver of red wood caught under the metal guard. A second descent brings up another, cut at the same angle. The fisherman on the pier opens his pocketknife and scrapes a shaving into his palm. It smells of a freshly sharpened pencil.",
-      "The stream carries tiny splinters of cedar. The nearest cedars grow beyond a limestone ridge. An old mill on that ridge stopped turning the week the village filled the lake.",
-      "At the mill the old race ends against a wall of limestone. A few chips of red wood spin in a pool at its base and vanish one by one. Across the ridge a swimmer has found a patch of water cold enough to hurt her teeth.",
-      "A floating camera follows the cold water to a submerged stone arch. A wooden wheel turns slowly behind it. There is enough daylight to inspect either end of the passage."
+      "The swimmer opens her hand. A rusty streak runs through the ice she picked out of her hair. “I still can’t feel the skin behind my left ear.” Halfway through a stroke she rolled over on her side. “It was so shallow I banged my knee on a rock.”",
+      "You lower a thermometer at ten points along the shore. Nine readings come back at twenty-two degrees Celsius. At the tenth the line pulls taut under the pier. Six degrees. You lift the instrument the span of a hand and the water is warm again.",
+      "A sliver of red wood has caught under the metal guard. A second dip brings up another, cut at the same angle. The fisherman on the pier pares a curl off one with his pocketknife. It smells of a freshly sharpened pencil. In the swimmer’s palm the ice has melted away to a pinch of cedar sawdust.",
+      "The nearest cedars grow beyond a limestone ridge. You call the miller’s grandson. In all his life, he says, he’s never seen so much as a trickle come down that hillside into the lake. “Come and see for yourself. There’s a juniper growing through the wheel.”",
+      "There is, too. Upstairs at the mill someone has strung a washing line between two broken paddles. You walk the length of the old millrace. Where it runs up against the rock face, three red chips circle in a puddle no bigger than your hand. One gets sucked under as you watch.",
+      "An axe rings out above you. Two men are taking ice to the fish market, great blocks they cut in winter. They shovel cedar sawdust off the floor of the icehouse. A block cracks and shards slide down a stone drain with the sawdust. A minute later a flake of ice bobs up at your feet.",
+      "The miller’s grandson takes a framed drawing down from the wall. It shows the mill in cross section. A brown arc just peeks out at the bottom of the glass. You ease the drawing out of its frame. A second wheel. In place of the eighth paddle his grandfather has pencilled in the words “on order”.",
+      "Back at the pier the swimmer has tied a stone to a yellow bathing cap to mark the spot where she scraped her knee. As you lower the camera, a blur of yellow on the screen gives way to a finely dressed stone arch. Ice splinters shoot out between the stones. She leans in close. “That’s where my ear went numb.”",
+      "A wheel turns slowly beyond the arch. Seven paddles go by. A long pause. Listening over the phone, the miller’s grandson taps once on his table where the eighth beat should be. “We used to fill in the gap when we were little.” Before the sun dips behind the ridge you have time for just one end of the passage."
     ],
-    "mechanic": "Mark the temperature boundary.",
+    "mechanic": "Map the route the ice and sawdust take to the lake.",
     "tasks": [
-      "Compare the wheel with the mill drawings."
+      "Measure the depth of the cold layer at the pier.",
+      "Follow the icehouse drain to the foot of the cliff.",
+      "Check the paddles on the screen against the drawing."
     ],
     "dialogue": "Which end will you explore?",
     "choices": [
       {
-        "action": "Climb to the mill",
-        "ending": "Behind a collapsed wall you find a spring fed by summer snow. Its water still drives the lower wheel. The miller’s grandson opens a viewing hatch and hears the machinery of his childhood."
+        "action": "Go back up to the mill",
+        "ending": "The grandson takes the sheets off the line. An iron ring lies flush with the floorboards. Together you heave up the hatch. A stream of snowmelt spills over the lower wheel. Seven short notches score the inside of the hatch. He fishes a coin out of his pocket and strikes the eighth beat. Over the phone you hear the fisherman answer with a knock of his oar on the pier."
       },
       {
-        "action": "Follow the camera",
-        "ending": "The arch leads into a flooded timber store. Carved dates show how far the lake has risen. Your photographs help the village recover the names of workers missing from the mill records."
+        "action": "Steer the camera through the arch",
+        "ending": "Inside the flooded timber store each post bears a date, a high-water mark and a signature. As the lake rose, the last two signatures went up on the rafters. The next day you pin the pictures up at the fish market. One of the ice cutters points to his mother’s name. “She always said she worked three winters there.” She never appeared on the payroll. He finds her signature for all three winters and asks for a print of each."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Find the source beneath the surface",
-      "action": "A camera drifts away from the coldest point. Which way should the next survey follow the current to find its origin?",
+      "goal": "Find where the drain meets the stream",
+      "action": "Cut the motor and the water gets warmer as the camera drifts away from the arch. Which way will you take it to find the junction?",
       "investigation": {
-        "clue": "The swimmer leaves a strand of hair on the jetty. The ice melts first at both ends, leaving a clear bead of water around a single grain of sawdust.",
+        "clue": "A chip of ice shoots out from under the arch and slips past the lens. The temperature on the screen climbs from six degrees to twelve.",
         "options": [
-          "Downstream into the warm lake",
-          "Upstream toward colder water"
+          "Downstream towards the open lake",
+          "Upstream towards the arch"
         ],
         "answer": 1
       },
-      "discovery": "A thin line of bubbles turns under the arch before reaching the wheel. The swimmer points to the exact bend where the ice first caught in her hair.",
+      "discovery": "Just short of the wheel a thin trail of bubbles veers off to one side. Each time the drain empties, three big bubbles rise, followed by a handful of little ones.",
       "consequences": [
-        "A narrow vent behind the mill wall releases bubbles at the same rhythm. You trace it back to the hidden spring.",
-        "The camera finds an old measuring rod beside the timber. A new layer of ice has formed at the mark for the coldest season."
+        "The same three bubbles surface to the left of the hatch. The grandson blocks the drain with a board. The bubbles stop. The wheel goes right on turning. You draw two separate waterways on the map.",
+        "The bubbles lead you to the mouth of a chute in the side of the store. Another signature on the stone. Now the ice cutter knows what his mother did each winter. In her own hand, on the gate of the chute, are the words “Ice deliveries here”."
       ]
     }
   },

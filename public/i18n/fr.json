@@ -7117,46 +7117,52 @@
     "genre": "Exploration",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Une nageuse revient d'un lac chaud avec une bande de glace coincée dans les cheveux.",
-    "cast": "Plongeur d'eau douce",
+    "summary": "Une nageuse sort d’un lac tiède avec un éclat de glace dans les cheveux.",
+    "cast": "Tu plonges pour dresser la carte du fond du lac. Une nageuse t’attend sur le ponton.",
     "scenes": [
-      "Vous abaissez un thermomètre en dix points le long du rivage. Neuf lectures concordent. Au dixième, un étroit filet d'eau froide tire l'instrument latéralement sous la jetée.",
-      "Le thermomètre revient avec un éclat de bois rouge coincé sous la protection métallique. Une seconde descente en amène une autre, coupée selon le même angle. Le pêcheur sur la jetée ouvre son canif et gratte un copeau dans sa paume. Ça sent le crayon fraîchement taillé.",
-      "Le ruisseau transporte de minuscules éclats de cèdre. Les cèdres les plus proches poussent au-delà d'une crête calcaire. Un vieux moulin sur cette crête a cessé de tourner la semaine où le village a rempli le lac.",
-      "Au moulin l'ancien couloir se termine contre un mur de calcaire. Quelques copeaux de bois rouge tournent en flaque à sa base et disparaissent un à un. De l’autre côté de la crête, une nageuse a trouvé une étendue d’eau suffisamment froide pour se faire mal aux dents.",
-      "Une caméra flottante suit l’eau froide jusqu’à une arche de pierre immergée. Une roue en bois tourne lentement derrière elle. Il y a suffisamment de lumière du jour pour inspecter les deux extrémités du passage."
+      "La nageuse ouvre la main. Un trait couleur de rouille traverse l’éclat de glace qu’elle a retiré de ses cheveux. « Je ne sens toujours rien derrière l’oreille gauche. » En plein crawl, elle a roulé sur le côté. « Il y avait si peu de fond que je me suis cogné le genou contre une pierre. »",
+      "Tu descends un thermomètre en dix points de la rive. Neuf fois, il indique vingt-deux degrés. À la dixième, le fil se tend sous le ponton. Six degrés. Tu remontes la sonde d’une largeur de main. De nouveau vingt-deux.",
+      "Une écharde rouge est coincée sous la gaine métallique. Au deuxième essai, tu en remontes une autre, taillée en biais comme la première. Du bout de son canif, le pêcheur en détache un fin copeau. Ça sent le crayon qu’on vient de tailler. Dans la main de la nageuse, il reste une pincée de sciure de cèdre.",
+      "Les premiers cèdres poussent de l’autre côté d’une crête calcaire. Tu appelles le petit-fils du meunier. De mémoire d’homme, pas une goutte d’eau n’a dévalé cette pente pour se jeter dans le lac. « Monte donc voir. Il pousse un genévrier en plein milieu de la roue. »",
+      "En effet. À l’étage du moulin, on a tendu un fil à linge entre deux aubes cassées. Tu longes l’ancien bief jusqu’à la paroi rocheuse. Trois copeaux rouges tournent dans une flaque grande comme la paume de ta main. Sous tes yeux, le fond en aspire un.",
+      "Des coups de hache résonnent au-dessus de toi. Deux hommes préparent pour la criée des blocs de glace débités en hiver. Ils dégagent à la pelle la sciure qui tapisse le sol de la glacière. Un bloc se fend. Des éclats dévalent une rigole en pierre avec la sciure. Une minute plus tard, un glaçon remonte à tes pieds.",
+      "Le petit-fils du meunier décroche un dessin du moulin en coupe. Tout en bas, au ras de la vitre, on devine un arc brun. Tu sors le dessin du cadre. Une seconde roue apparaît. À la place de la huitième aube, le grand-père a écrit au crayon « en commande ».",
+      "Au ponton, la nageuse a lesté un bonnet jaune d’une pierre pour marquer l’endroit où elle s’est cogné le genou. Tu descends la caméra. Une tache jaune à l’écran, puis une voûte en pierre de taille. Des éclats de glace fusent entre les pierres. La nageuse se penche. « C’est là que j’ai cessé de sentir mon oreille. »",
+      "Une roue tourne lentement derrière la voûte. Sept aubes passent. Un long silence. Au bout du fil, le petit-fils du meunier frappe du poing sur la table au huitième temps. « Petits, on comblait le trou comme ça. » Avant que le soleil passe derrière la crête, tu auras tout juste le temps d’explorer une extrémité du passage."
     ],
-    "mechanic": "Marquez la limite de température.",
+    "mechanic": "Reporte sur la carte le trajet de la glace et de la sciure.",
     "tasks": [
-      "Comparez la roue avec les dessins du moulin."
+      "Mesure l’épaisseur de la couche d’eau froide sous le ponton.",
+      "Suis la rigole de la glacière jusqu’au pied de la paroi.",
+      "Compare les aubes qui défilent à l’écran à celles du dessin."
     ],
-    "dialogue": "Quelle fin allez-vous explorer ?",
+    "dialogue": "Par quel bout vas-tu explorer le passage ?",
     "choices": [
       {
-        "action": "Monter au moulin",
-        "ending": "Derrière un mur effondré se trouve une source alimentée par la neige d'été. Son eau entraîne toujours la roue inférieure. Le petit-fils du meunier ouvre une trappe d’observation et entend les machines de son enfance."
+        "action": "Remonter au moulin",
+        "ending": "Le petit-fils décroche les draps. Un anneau de fer affleure entre les lames du plancher. À deux, vous soulevez la trappe. Un ruisseau alimenté par la fonte des neiges entraîne la roue du bas. Sept encoches à l’intérieur de la trappe. Il sort une pièce de sa poche et frappe le huitième coup. Dans ton téléphone, tu entends le pêcheur lui répondre d’un coup de rame sur le ponton."
       },
       {
-        "action": "Suivez la caméra",
-        "ending": "L'arche mène à un magasin de bois inondé. Les dates sculptées montrent à quel point le lac s'est élevé. Vos photographies aident le village à retrouver les noms des ouvriers disparus dans les registres de l'usine."
+        "action": "Faire passer la caméra sous la voûte",
+        "ending": "Dans le dépôt de bois inondé, chaque poteau porte un trait de niveau, une date et une signature. À mesure que l’eau montait, il a fallu signer jusque sur les poutres du toit. Le lendemain, tu affiches les photos à la criée. Un des hommes de la glacière montre le nom de sa mère. « Elle disait toujours qu’elle y avait travaillé trois hivers. » Son nom ne figure sur aucune feuille de paie. Il retrouve sa signature pour chacun des trois hivers et te demande les trois tirages."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Trouvez la source sous la surface",
-      "action": "Une caméra s'éloigne du point le plus froid. Dans quelle direction la prochaine enquête devrait-elle suivre le courant pour trouver son origine ?",
+      "goal": "Trouve l’endroit où la rigole rejoint le ruisseau.",
+      "action": "Moteur coupé, la caméra s’éloigne de la voûte et l’eau se réchauffe. Dans quel sens faut-il repartir pour trouver la jonction ?",
       "investigation": {
-        "clue": "Le nageur laisse une mèche de cheveux sur la jetée. La glace fond d’abord aux deux extrémités, laissant une goutte d’eau claire autour d’un seul grain de sciure.",
+        "clue": "Un glaçon sort de sous la voûte et passe devant l’objectif. La température à l’écran passe de six à douze degrés.",
         "options": [
-          "En aval dans le lac chaud",
-          "En amont vers des eaux plus froides"
+          "Suivre le courant vers le large",
+          "Remonter le courant jusqu’à la voûte"
         ],
         "answer": 1
       },
-      "discovery": "Une fine ligne de bulles tourne sous l'arche avant d'atteindre la roue. La nageuse montre le virage exact où la glace s'est d'abord coincée dans ses cheveux.",
+      "discovery": "Juste avant la roue, un mince chapelet de bulles dévie sur le côté. Chaque fois que la rigole se vide, trois grosses bulles remontent, suivies d’une poignée de petites.",
       "consequences": [
-        "Un étroit évent derrière la paroi du moulin libère des bulles au même rythme. Vous remontez jusqu'à la source cachée.",
-        "La caméra trouve une vieille toise à côté du bois. Une nouvelle couche de glace s'est formée à l'approche de la saison la plus froide."
+        "Les trois bulles apparaissent à gauche de la trappe. Le petit-fils barre la rigole avec une planche. Les bulles cessent. La roue tourne toujours. Sur ta carte, tu traces deux cours d’eau distincts.",
+        "Les bulles te conduisent à une goulotte dans le mur latéral du dépôt. Sur la pierre, encore sa signature. L’homme de la glacière sait enfin de quoi sa mère s’occupait l’hiver. Sur le volet, de sa main, on lit « Réception de la glace ici »."
       ]
     }
   },

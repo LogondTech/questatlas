@@ -7117,46 +7117,52 @@
     "genre": "Esplorazione",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Una nuotatrice ritorna da un lago caldo con una striscia di ghiaccio impigliata tra i capelli.",
-    "cast": "Subacqueo d'acqua dolce",
+    "summary": "Una nuotatrice esce dall’acqua tiepida del lago con una scheggia di ghiaccio fra i capelli.",
+    "cast": "Ti immergi per rilevare il fondale del lago. Sul pontile ti aspetta una nuotatrice.",
     "scenes": [
-      "Abbassi un termometro in dieci punti lungo la riva. Nove letture concordano. Alla decima uno stretto rivolo d'acqua fredda trascina lo strumento lateralmente sotto il molo.",
-      "Il termometro ritorna con una scheggia di legno rosso intrappolata sotto la protezione metallica. Una seconda discesa ne fa emergere un'altra, tagliata con la stessa angolazione. Il pescatore sul molo apre il coltellino e si gratta un truciolo nel palmo della mano. Ha l'odore di una matita appena temperata.",
-      "Il ruscello trasporta minuscole schegge di cedro. I cedri più vicini crescono oltre una cresta calcarea. Un vecchio mulino su quel crinale smise di girare la settimana in cui il villaggio riempì il lago.",
-      "Presso il mulino la vecchia corsa termina contro un muro di pietra calcarea. Alcuni frammenti di legno rosso girano in una pozza alla base e svaniscono uno dopo l'altro. Dall'altra parte del crinale una nuotatrice ha trovato una macchia d'acqua abbastanza fredda da farle male ai denti.",
-      "Una telecamera galleggiante segue l'acqua fredda fino a un arco di pietra sommerso. Dietro di esso una ruota di legno gira lentamente. C'è abbastanza luce del giorno per ispezionare entrambe le estremità del passaggio."
+      "La nuotatrice apre la mano. Una striatura color ruggine attraversa il ghiaccio che si è tolta dai capelli. «Dietro l’orecchio sinistro non sento ancora niente.» A metà bracciata si è girata su un fianco. «L’acqua era così bassa che ho battuto il ginocchio contro una pietra.»",
+      "Cali un termometro in dieci punti lungo la riva. Nove volte segna ventidue gradi. Alla decima il filo si tende sotto il pontile. Sei gradi. Tiri su la sonda di una spanna. Di nuovo ventidue.",
+      "Nella custodia di metallo è rimasta incastrata una scheggia rossiccia. Al secondo tentativo ne peschi un’altra con lo stesso taglio obliquo. Il pescatore sul pontile ne stacca un ricciolo col temperino. Sa di matita appena temperata. Sul palmo della nuotatrice ormai c’è solo un pizzico di segatura di cedro.",
+      "I cedri più vicini crescono oltre un crinale calcareo. Telefoni al nipote del mugnaio. Da che ha memoria, giù per quel pendio non è mai arrivata al lago una goccia d’acqua. «Sali a vedere. In mezzo alla ruota ci cresce un ginepro.»",
+      "È vero. Al piano di sopra del mulino hanno teso un filo per il bucato fra due pale rotte. Percorri il vecchio canale fino alla parete di roccia. Tre trucioli rossi girano in una pozza grande come la tua mano. Sotto i tuoi occhi uno viene risucchiato sul fondo.",
+      "Più in alto risuonano colpi d’accetta. Due uomini preparano per il mercato del pesce i blocchi di ghiaccio tagliati d’inverno. Spalano via la segatura dal pavimento della ghiacciaia. Un blocco si spacca. Alcune schegge scivolano con la segatura in uno scolo di pietra. Un minuto dopo, un pezzetto di ghiaccio affiora ai tuoi piedi.",
+      "Il nipote del mugnaio stacca dalla parete un disegno del mulino in sezione. In basso, a filo del vetro, si intravede un arco marrone. Sfili il foglio dalla cornice. Spunta una seconda ruota. Al posto dell’ottava pala il nonno ha scritto a matita «ordinata».",
+      "Al pontile la nuotatrice ha legato una pietra a una cuffia gialla per segnare il punto in cui ha battuto il ginocchio. Cali la telecamera. Sullo schermo appare una macchia gialla, poi un arco di pietre squadrate. Dalle fessure schizzano fuori scaglie di ghiaccio. «Ecco dove mi si è gelato l’orecchio.»",
+      "Oltre l’arco gira lenta una ruota. Conti sette pale, poi una lunga pausa. All’altro capo del telefono il nipote del mugnaio batte un colpo sul tavolo all’ottavo tempo. «Da piccoli riempivamo il vuoto così.» Prima che il sole sparisca dietro il crinale fai in tempo a esplorare una sola estremità del passaggio."
     ],
-    "mechanic": "Segna il limite della temperatura.",
+    "mechanic": "Traccia sulla carta il percorso del ghiaccio e della segatura.",
     "tasks": [
-      "Confronta la ruota con i disegni del mulino."
+      "Misura lo spessore dello strato d’acqua fredda sotto il pontile.",
+      "Segui lo scolo della ghiacciaia fino ai piedi della parete.",
+      "Confronta le pale sullo schermo con quelle del disegno."
     ],
-    "dialogue": "Quale fine esplorerai?",
+    "dialogue": "Da che parte vuoi esplorare il passaggio?",
     "choices": [
       {
-        "action": "Salita al mulino",
-        "ending": "Dietro un muro crollato si trova una sorgente alimentata dalla neve estiva. La sua acqua muove ancora la ruota inferiore. Il nipote del mugnaio apre uno sportello panoramico e sente i meccanismi della sua infanzia."
+        "action": "Torna su al mulino",
+        "ending": "Il nipote del mugnaio ritira le lenzuola. Tra le assi del pavimento spunta un anello di ferro. Sollevate insieme la botola. Un ruscello alimentato dal disgelo muove la ruota di sotto. All’interno della botola ci sono sette tacche. Lui fruga in tasca, tira fuori una moneta e batte l’ottavo colpo. Al telefono senti il pescatore che gli risponde battendo il remo sul pontile."
       },
       {
-        "action": "Segui la telecamera",
-        "ending": "L'arco conduce a un deposito di legname allagato. Le date scolpite mostrano quanto si è alzato il lago. Le tue fotografie aiutano il villaggio a recuperare i nomi dei lavoratori scomparsi dai registri della fabbrica."
+        "action": "Guida la telecamera oltre l’arco",
+        "ending": "Nel deposito di legname sommerso ogni pilastro porta una tacca con il livello dell’acqua, una data e una firma. Le ultime due firme, col salire del lago, sono finite sulle travi del tetto. L’indomani appendi le foto al mercato del pesce. Uno degli uomini della ghiacciaia indica il nome di sua madre. «Diceva sempre di averci lavorato tre inverni.» Sul libro paga non compare mai. Trova la sua firma per tutti e tre gli inverni e ti chiede una stampa di ciascuna."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Trova la fonte sotto la superficie",
-      "action": "Una telecamera si allontana dal punto più freddo. In che modo la prossima indagine dovrebbe seguire la corrente per trovare la sua origine?",
+      "goal": "Scopri dove lo scolo sbocca nel ruscello.",
+      "action": "A motore spento, la telecamera si allontana dall’arco e la temperatura sale. Da che parte devi dirigerla per trovare il punto d’incontro?",
       "investigation": {
-        "clue": "Il nuotatore lascia una ciocca di capelli sul molo. Il ghiaccio si scioglie prima su entrambe le estremità, lasciando una chiara goccia d'acqua attorno a un singolo granello di segatura.",
+        "clue": "Una scaglia di ghiaccio sbuca da sotto l’arco e sfila davanti all’obiettivo. Sullo schermo la temperatura passa da sei a dodici gradi.",
         "options": [
-          "A valle nel lago caldo",
-          "A monte verso l'acqua più fredda"
+          "Verso il largo, seguendo la corrente",
+          "Verso l’arco, controcorrente"
         ],
         "answer": 1
       },
-      "discovery": "Una sottile linea di bollicine gira sotto l'arco prima di raggiungere la ruota. La nuotatrice indica la curva esatta in cui il ghiaccio le si è impigliato per la prima volta nei capelli.",
+      "discovery": "Poco prima della ruota, una fila di bollicine devia di lato. Ogni volta che lo scolo si svuota salgono tre grosse bolle seguite da una manciata di bollicine.",
       "consequences": [
-        "Uno stretto foro dietro la parete del mulino rilascia bolle allo stesso ritmo. Lo fai risalire alla sorgente nascosta.",
-        "La telecamera trova un vecchio metro accanto al legname. In corrispondenza della stagione più fredda si è formato un nuovo strato di ghiaccio."
+        "Le tre bolle affiorano a sinistra della botola. Il nipote del mugnaio sbarra lo scolo con un’asse. Le bolle spariscono. La ruota continua a girare. Sulla carta disegni due corsi d’acqua distinti.",
+        "Le bolle ti portano a uno scivolo sulla parete laterale del deposito. Sulla pietra c’è ancora la sua firma. Ora l’uomo della ghiacciaia sa cosa faceva sua madre d’inverno. Sullo sportello ha scritto di suo pugno «Consegna del ghiaccio qui»."
       ]
     }
   },
