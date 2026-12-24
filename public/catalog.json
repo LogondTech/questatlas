@@ -6947,46 +6947,52 @@
     "genre": "Keşif",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Demiryolunun altındaki mağarada baş aşağı büyüyen bir çayır keşfettin.",
-    "cast": "Mağara rehberi",
+    "summary": "Demiryolunun altındaki mağarada baş aşağı bir çayır var. Yukarıda bir kamyon, çiçeklere ışık taşıyan bacayı doldurmak için bekliyor.",
+    "cast": "Mağara rehberisin. Demiryolu ekibi, rayların altındaki eski havalandırma bacasının nereye açıldığını öğrenmek istiyor.",
     "scenes": [
+      "Girişte sana bir tebeşirle eski bir anahtar veriyorlar. Plana göre geçit, demir kapının altı adım ötesinde bitiyor. Altıncı adımda ayağını uzatıp duvarı yokluyorsun. Botunun burnuna bir yaprak sürtünüyor.",
       "Baş lambanın ışığı bir çatlaktan sarkan sarı çiçeğe vurdu. Biraz ileride yüzlerce sap, zemindeki soluk bir şeride doğru eğilmiş. Giriş çok geride kaldı.",
       "Sarı çiçekten bir güve kalkıp ışıklı çizgiye konuyor. Gölgesi, girişten gelen ışığa göre ters yönde duvara tırmanıyor. Tavana yakın üçe ayrılıyor. Güve kanatlarını açtıkça üçü de titriyor.",
-      "Lambayı söndürdün. Dar bir bacadan süzülen güneş ışığı beyaz bir kayaya çarpıp tavana yayılıyor. Yansımanın çevresine biri küçük aynalar dizmiş.",
-      "Paslı pullar bir aynadan ötekine uzanıyor. Sonuncunun altında kuru tozun koruduğu bir kare yeşil keçe var. Üzerinde kayıp bir aletin izi ve demiryolu atölyesinin silik damgası kalmış.",
-      "Bir aynanın arkasında köy kayıtlarından silinmiş demiryolu bahçıvanının baş harfleri var. Dışarıda işçiler bacayı çakılla doldurmaya hazırlanıyor."
+      "Lambayı söndürünce ilk gölge kayboluyor. Diğer ikisi yerinde. Yukarıdaki dar bir bacadan süzülen gün ışığı beyaz bir taşa vuruyor. Birisi taşın çevresine küçük aynalar yerleştirmiş. Önlerine sırayla defterini tutunca duvardaki gölgeleri birer birer silebiliyorsun.",
+      "İlk aynanın altından sonuncuya kadar paslı metal pullar dizilmiş. Son aynanın dibinde bir parça yeşil keçe var. Üzerinde yarım ay biçiminde, kenarı ince dişli bir aletin izi kalmış. Demiryolu atölyesinin damgasını başparmağınla örtebiliyorsun.",
+      "Telsizden işçilere aleti tarif ediyorsun. Bir kadın gülüyor. «Babamın açıölçeri. Pazar sabahları onunla istasyonun güllerini ölçtüğünü sanırdım.» Ekibe öğle yemeği getirmiş. Alet yıllardır evinde, mutfağın yamuk penceresini açık tutuyormuş.",
+      "Son aynanın arkasında babasının adının baş harflerini okuyorsun. Demiryolunun son bahçıvanıymış. Kadın, eski fotoğraflarda rayların yanında hep aynı dikdörtgen toprağın boş kaldığını söylüyor. «Annem oraya bastığımda kızardı. Bir şey ekili olduğunu hiç görmedim.»",
+      "Yukarıdan kuru bir takırtı geliyor. Kamyonun arka kapağını açmışlar. Telsizden beklemelerini isteyince ses kesiliyor. Elini koyduğun taşta sarı bir çiçek tozu birikmiş. Beyaz taşın üstündeki ışık, içeri girdiğinden beri bir karış ilerlemiş.",
+      "Öğle trenine kadar bacanın açık kalması için bir gerekçe göstermelisin. Bahçıvanın kızı yukarıda o boş toprak parçasının başında bekliyor. Aşağıda ise son aynanın üzerindeki ışık, keçedeki yarım ayın ucuna yaklaşıyor."
     ],
-    "mechanic": "Işığın geliş yolunu çiz.",
+    "mechanic": "Aynaları oynatmadan ışığın hangi yoldan tavana vardığını göster.",
     "tasks": [
-      "Kışın güneş alçaldığında aynaların işlevini düşün."
+      "Lambanı söndürüp güvenin duvarda kalan gölgelerini say.",
+      "Keçedeki izi bahçıvanın aletiyle eşleştir.",
+      "Tren gelmeden ekim yerini ya da ışığın yolunu belgele."
     ],
-    "dialogue": "Çayırı nasıl koruyacaksın?",
+    "dialogue": "Ekibe ne göstereceksin?",
     "choices": [
       {
-        "action": "Kökleri izle",
-        "ending": "Kökler tünelin üstündeki eski bir fide yatağına çıkıyor. Bahçıvanın kızı ekim defterini getirdi. Birlikte demiryolu idaresini bacaya şeffaf bir kapak takmaya ikna ettiniz."
+        "action": "Köklerin çıktığı yeri ara",
+        "ending": "Kadının yere sapladığı tebeşirin beyaz ucu, aşağıdaki bir kök demetinin yanında beliriyor. Yukarıda ot bile bitmeyen dikdörtgen, mağaranın tavanında sapsarı. Kadın öğle trenini kaçırıp babasının defterini getiriyor. Her ekim tarihinin yanında kaç basamak indiği yazılı. Ekip bacanın ağzına ışığı kesmeyen bir ızgara takıyor. Ertesi pazar kadın seni istasyonda bekliyor. Elinde iki dizlik var. «Bugün ot ayıklayacağız.»"
       },
       {
-        "action": "Aynaları incele",
-        "ending": "Öğleden sonra her aynanın yakaladığı ışığı ayrı ayrı kaydettin. Müze bu ölçülerle çalışan bir maket yaptı. Artık çiçeklerin dönüşünü mağaraya girmeden izlemek mümkün."
+        "action": "Aynaların aydınlattığı yerleri kaydet",
+        "ending": "Açıölçerin kâğıttan bir kopyasını kesiyorsun. Bir gölge tavandaki son çiçeğe ulaşana kadar geçen dakikaları kopyanın kenarına yazıyorsun. Ekip, dolgu sınırını bacanın dışına alıyor. Kışın istasyon müzesine aynı açılarla bir maket kuruyorsunuz. Bir çocuk ışığı yanlış taraftan tutunca çiçekler kararıyor. Kendi elini araya sokup ışığı yeniden tavana sektiriyor. Maketin en çok o kısmını anlatıyor eve gidince."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Kış ışığını yeniden oluştur",
-      "action": "Aynı saatte kış güneşinin açısını yakalamak için lambayı nasıl oynatırsın?",
+      "goal": "Kışın son sıraya ışık götür",
+      "action": "Aynı saatte kış güneşini taklit etmek için lambayı nereye taşırsın?",
       "investigation": {
-        "clue": "Aynalardan birinin eski pirinç menteşesi iki konumda kilitleniyor. En yakın yeşillikten hayli uzakta, alt çentiğe kuru bir ot sıkışmış.",
+        "clue": "Pirinç menteşenin iki çentiği var. Alttakinde kuru bir ot sıkışmış. Üsttekinin içindeki toza hiç dokunulmamış.",
         "options": [
-          "Ufka doğru indir",
-          "Tam tepeye kaldır"
+          "Ufka yakın, daha alçak bir noktaya",
+          "Aynanın tam tepesine"
         ],
         "answer": 0
       },
-      "discovery": "Alçalan ışık yaz aynasını aşıp köklerin arkasındaki ince gümüş şeride vuruyor. Yansıma bir sıra solgun yaprağı aydınlatıyor.",
+      "discovery": "Alçak ışık yazın kullanılan aynanın üzerinden geçip köklerin arkasındaki ince gümüş şeride çarpıyor. Soluk yaprakların arasında belli belirsiz ikinci bir sıra beliriyor.",
       "consequences": [
-        "Mağaranın üstünde ikinci bir fide yastığı buluyorsun. Buraya yalnızca alttaki ayna kullanıldığında ışık düşüyor.",
-        "Kış ışığında iki ayrı çift baş harf okunuyor. İkinci çiftin sahibini demiryolunun ücret defterinde buluyorsun. O zamanlar çırakmış."
+        "Yukarı çıkıp ikinci sıranın yerini de işaretliyorsunuz. Defterde o bölüme ayrılan sayfaları bulunca kadın ilk kez babasının kışın neden her pazar iki kez aşağı indiğini anlıyor.",
+        "Gümüş şeritte bir çift baş harf daha okunuyor. Ücret defterinde o yıl işe giren çırağı buluyorsunuz. Makette iki isme yer açmak için müze görevlisi kendi etiketini söküyor."
       ]
     }
   },
@@ -6999,45 +7005,50 @@
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
     "summary": "Turnuvaya sayılı gün kala atölyede eksiksiz on satranç takımı var. Açılışta yirmi dört masaya taş dizmen gerek.",
-    "cast": "Atölye sorumlusu",
+    "cast": "Satranç taşı atölyesini yönetiyorsun. Çırağın Ece ile oyma ustası, cuma sabahına kadar yirmi dört masayı yetiştirmeye çalışıyor.",
     "scenes": [
-      "Otuz tahta hazır. On takımın birer atı, on takımın birer fili eksik. En iyi ustan cumaya kadar on iki taş yontabilir. Düzenleyici açılışta yirmi dört masada birden oyun başlamasını istiyor.",
-      "Düzenleyici oturma planını tezgâha yayıyor. Zil çaldığında işaretli her masaya iki oyuncu birlikte oturacak. Arka sıradaki tek boş kare, komşu masalarda saatler işlerken iki oyuncuyu birden bekletecek.",
-      "Çırağın eksik atların beyaz, eksik fillerin siyah olduğunu fark ediyor. Tam renk takımlarını bir araya getirerek tek taş yontmadan yirmi masayı hazır edebilirsiniz. Kalan keresteyse ince işçilik için fazla yaş.",
-      "Çırak tam takımları kapıya taşırken usta kalan ağaçtan bir parça yarıyor. Liflerin arasındaki koyu nem çizgisi tam bir atın ince boynunu yontacağı yerden geçiyor.",
-      "Komşu okul altı plastik takım ödünç verebilir. Öğrenciler karşılığında turnuvaya katılmak istiyor. Sponsor bütün takımların ahşap görüneceği fotoğraflar için peşin ödeme yapmış."
+      "Perşembe sabahı çalan ilk telefon turnuva salonundan geliyor. «Kutuların dibindeki şu küçük yeşil yuvarlakları da taş sayıyor musunuz?» Söyleneni anlayana kadar elinde ahizeyle bekliyorsun. Yeşil keçe tabanlar kutuya yapışmış. Taşlar üstlerinden kopmuş.",
+      "Otuz kutuyu geri alıp kapaklarını açıyorsunuz. On kutu eksiksiz. On kutuda birer beyaz at, kalan on kutuda birer siyah fil eksik. Nemli depoda kapaklar şişmiş, zorla açarken taşları kırmışlar. Usta atların boynuna bakıp başını sallıyor. «İlk hamlede oyuncunun elinde kalır.»",
+      "Düzenleyici oturma planını tezgâha yayıyor. Kırk iki adın altı çizili, altı kişilik yer de ev sahibi kulübe ayrılmış. Yarın ilk zil çaldığında kırk sekiz oyuncunun saati aynı anda başlayacak. Yedek oyuncu bulabilirsin. Yedek tahta bol. Taşı eksik masada saati başlatamazsın.",
+      "Ece iki bozuk kutuyu masanın üzerine boşaltıyor. Birinden eksiksiz siyahları, ötekinden eksiksiz beyazları çekip alıyor. Geriye hem atı hem fili eksik tek bir takım kalıyor. Bunu dokuz kez daha yapıyor. Kapının yanında gönderilmeye hazır yirmi kutu var artık.",
+      "Usta, elindeki son gürgen parçasını ortadan yarıyor. Atın boynunu çıkaracağı yerden koyu renkli bir nem damarı geçiyor. «Sabaha altı at, altı fil çıkarırım. Salonda kalorifer yanınca ne olur, onu bilemem.» Ece en kötü ihtimali soruyor. Usta cevap vermek yerine geçen yıl çatlamış bir atı önüne koyuyor.",
+      "Karşı okulun satranç öğretmeni altı plastik takım getirmiş. Her kutunun içinde bir öğrencinin adı var. «Kulübün altı davetiyesini bizim çocuklara verin, takımlar pazar akşamına kadar sizde kalsın.» Kızlardan biri haftalardır okul çıkışı uğrayıp ördüğü yuları vitrindeki ahşap ata deniyor.",
+      "Sponsor fotoğraflar için avans ödedi. Sözleşmeyi ışığa kaldırıp tekrar okuyorsun. «Tanıtım fotoğraflarında yalnızca ahşap taşlar görünecektir.» Hakemin kuralları başka bir kâğıtta. İki tarafın taşları boyutça uyumlu, renkleri uzaktan seçilebilir olmalı.",
+      "Ece duvardaki saati indirip çalışma masasının başına kuruyor. Ustaya gece mesaisi yazacaksan şimdi söylemelisin. Öğretmen de arkasında altı çocukla okulun son servisini bekliyor."
     ],
-    "mechanic": "Her takastan sonra eksiksiz satranç takımlarını say.",
+    "mechanic": "Yirmi dört eksiksiz takım ayır. Her masada iki renk de tam olmalı.",
     "tasks": [
-      "Turnuvanın zorunlu kurallarını sponsorun isteklerinden ayır."
+      "Karşılıklı renkleri eşleştirince kaç kutunun kurtulduğunu hesapla.",
+      "İki beyaz at daha kırılırsa kaç takım çıkaracağını bul.",
+      "Fotoğraf şartıyla hakemin oyun şartını ayrı değerlendir."
     ],
-    "dialogue": "Açılışa hangi takımları yetiştireceksin?",
+    "dialogue": "Açılışa kalan dört masayı nasıl yetiştireceksin?",
     "choices": [
       {
-        "action": "Okuldan takım ödünç al",
-        "ending": "Sponsor ön sıralardaki ahşap takımları fotoğraflıyor. Altı öğrenci turnuvaya katılıyor. Finale çıkan öğrenci ilk turu geçmesini sağlayan plastik atın kendisinde kalıp kalamayacağını soruyor."
+        "action": "Okuldan altı takım ödünç al",
+        "ending": "Arka sıraya dört plastik takım diziyor, ikisini hakeme yedek veriyorsun. Altı davetiye okulun. Fotoğrafçı ön sıraları çekerken vitrinin önünden tanıdığın kız en arkada atıyla hem şahı hem kaleyi tehdit ediyor. İlk turu o hamleyle geçiyor. Pazar akşamı finalden sonra elinde plastik atla geliyor. «Bunu alsam yerine yenisini koyabilir miyim?» Öğretmen yuları da getirmesini istiyor. Pazartesi okulun kupalarına küçük bir çivi daha çakıyorlar."
       },
       {
-        "action": "Eksik taşları çiftler hâlinde oy",
-        "ending": "Usta eksik taşları çift çift yontup altı takımı daha tamamlıyor. Kuru salonda iki taş çatlıyor. Tam yirmi dört masada oyun başlıyor. Pazartesi günü yeni kurutma odasının anahtarını çırağa veriyorlar."
+        "action": "Ustaya altı çift sipariş et",
+        "ending": "Tan ağarırken Ece altı kutunun daha kapağını kapatıyor. Salona giren yirmi altı takımdan ikisinin beyaz atı, öğlene kalmadan aynı yerden çatlıyor. O iki kutuyu kenara alıyorsun. Zil çaldığında yirmi dört masanın her birinde oyun başlıyor. Usta, en arkadaki oyuncu ata her uzandığında gözünü kapatıyor. Pazartesi ilk iş kurutma odasının anahtarını Ece’ye veriyor. Anahtarlıkta ikiye ayrılmış atın başı var."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Her masaya iki ayrı renk ver",
-      "action": "Hangi değiş tokuştan sonra her masada yine bir beyaz, bir siyah takım kalır?",
+      "goal": "Son kontrolde renkleri karıştırma",
+      "action": "İki masanın da birer beyaz ve birer siyah tarafı kalması için neyi değiş tokuş edersin?",
       "investigation": {
-        "clue": "Tezgâhın ucunda birbirinin eşi iki tahta şah boş bir tahtada karşı karşıya. Turnuva görevlisi sessizce birini ters çevirip tabanının rengine bakıyor.",
+        "clue": "Vernik kurumadan taşların tabanlarına keçe takılmamış. Ece beyaz şahın altına küçük bir güneş, siyahın altına bir ay çizmiş.",
         "options": [
-          "İki beyaz takımı aynı masaya koy",
-          "İki masanın siyah taşlarını takım hâlinde değiştir"
+          "Bir masanın beyazlarını ötekinin siyahlarıyla",
+          "İki masanın siyah taşlarını birbiriyle"
         ],
         "answer": 1
       },
-      "discovery": "Çırak siyah taşların altına koyu bir örtü seriyor. Bir tahtada at, diğerinde fil eksik. İkisini de eksik takımların yanına ayırıyor.",
+      "discovery": "Ece ay işaretli taşları açık renk beze, güneşlileri koyu renk beze diziyor. Çapraz değişimde aynı masada iki güneş kalıyor. Siyahları birbiriyle değiştirince her masaya bir ay, bir güneş düşüyor.",
       "consequences": [
-        "Çocuklar artan taşlarla okulda bir alıştırma masası kuruyor. En genç finalist orada öğrendiği ilk hamleyi ustaya gösteriyor.",
-        "Çırak örtüyü saklıyor. Yeni takımları üzerine dizdiğinde boşlukları bir bakışta görüyor, henüz cila kurumadan hatayı yakalıyor."
+        "Öğrenciler iki bezi okula götürüyor. En küçükleri her cuma taşları kendisi sayıp dizerse öğretmen antrenmanın ilk hamlesini ona bırakıyor.",
+        "Son kutuda yan yana iki ay gören Ece, yanlış paketlenen yedek şahı kamyon kalkmadan değiştiriyor. Ertesi hafta bezlerin köşesine ayla güneşi işliyor."
       ]
     }
   },

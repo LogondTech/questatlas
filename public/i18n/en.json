@@ -6947,46 +6947,52 @@
     "genre": "Exploration",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "A cave explorer discovers a meadow growing upside down beneath a railway cutting.",
-    "cast": "Cave guide",
+    "summary": "A meadow grows upside down beneath the railway. A truck is waiting to fill the shaft that lets the sunlight in.",
+    "cast": "You guide visitors through caves. A railway crew needs to know where an old ventilation shaft leads.",
     "scenes": [
+      "At the entrance they give you a stick of chalk and an old key. On the plan, the passage ends six paces beyond the iron gate. Six paces in, you put out a foot to feel for the wall. A leaf brushes the toe of your boot.",
       "Your headlamp catches a yellow flower hanging from a crack. Farther inside, hundreds of stems lean towards a pale stripe on the cave floor. The nearest entrance is far behind you.",
       "A moth leaves the yellow flower and settles on the stripe. Its shadow travels up the wall in the wrong direction for a light coming from the entrance. Near the ceiling the shadow divides into three, each trembling as the moth opens its wings.",
-      "You switch off the lamp. Sunlight pours through a narrow shaft, strikes a sheet of white stone and spreads across the ceiling. Near the reflection someone has arranged small mirrors in the dust.",
-      "A trail of rusty washers leads from one mirror to the next. Under the last one a square of green felt has survived in the dry dust. It bears the outline of a missing tool and the faint stamp of a railway workshop.",
-      "One mirror carries the initials of a railway gardener who disappeared from the village records. Outside, workers are preparing to fill the shaft with gravel."
+      "You switch off your lamp. One shadow vanishes. The other two stay put. Daylight from a narrow shaft strikes a slab of white rock. Someone has set small mirrors around it. With your notebook held in front of each in turn, you can wipe the shadows off the wall one by one.",
+      "A trail of rusty washers runs from the first mirror to the last. At the foot of the last one lies a square of green felt. A half-moon tool with a finely notched rim has left its imprint. Your thumb covers the little stamp of the railway workshop.",
+      "You describe the tool over the radio. A woman laughs. “Dad’s protractor. On Sunday mornings I thought he was measuring the station roses with it.” She’s brought the crew their lunch. For years the tool has been propping open a crooked kitchen window at her house.",
+      "On the back of the last mirror you find her father’s initials. He was the railway’s last gardener. In old photographs, she tells you, the same rectangle of earth beside the tracks is always bare. “Mum would tell me off for stepping there. I never saw a thing growing in it.”",
+      "A dry clatter overhead. They’ve unlatched the tailgate. You ask them to wait and the noise stops. Beside your palm is a dusting of yellow pollen. The light on the white slab has moved a handspan since you came in.",
+      "You have until the noon train to make a case for keeping the shaft open. The gardener’s daughter is waiting by the bare patch. Down here the light on the last mirror is edging towards the tip of the half-moon in the felt."
     ],
-    "mechanic": "Trace the path of the sunlight.",
+    "mechanic": "Show how light reaches the ceiling without moving the mirrors.",
     "tasks": [
-      "Identify the object that keeps the flowers alive in winter."
+      "Switch off your lamp and count the shadows the moth still casts.",
+      "Match the imprint in the felt to the gardener’s tool.",
+      "Document the planting site or the path of the light before the train arrives."
     ],
-    "dialogue": "How will you protect the meadow?",
+    "dialogue": "What will you show the crew?",
     "choices": [
       {
-        "action": "Follow the roots",
-        "ending": "The roots lead to an abandoned seed bed above the tunnel. The gardener’s daughter brings his planting notes. Together you persuade the railway to cover the shaft with a transparent grate."
+        "action": "Find where the roots begin",
+        "ending": "The white tip of the chalk she pushes into the soil appears beside a tuft of roots below. The bare rectangle is a blaze of yellow on the cave ceiling. She misses the noon train to fetch her father’s notebook. Beside each planting date he wrote the number of steps he walked down. The crew fits a grating that lets light through. Next Sunday she meets you at the station with a pair of knee pads. “We’re weeding today.”"
       },
       {
-        "action": "Study the mirrors",
-        "ending": "You record how each mirror catches a different afternoon ray. A local museum builds a working model. Visitors can now watch the flowers turn without disturbing the cave."
+        "action": "Record where the mirrors cast their light",
+        "ending": "You cut a paper copy of the protractor. Along the edge you mark the minutes it takes a shadow to reach the last flower. The crew moves the fill line clear of the shaft. In winter you build a model at the station museum using the same angles. A child points the light the wrong way. The flowers go dark. She slips her hand in and bounces the light back to the ceiling. That’s the bit she tells everyone about at home."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Recreate the winter beam",
-      "action": "Which adjustment imitates the winter sun at the same hour?",
+      "goal": "Light the back row in winter",
+      "action": "Where would you move the lamp to imitate winter sunlight at the same hour?",
       "investigation": {
-        "clue": "An old brass hinge on one mirror has two stops. A scrap of dried grass is trapped in the lower notch, far from the nearest patch of green.",
+        "clue": "The brass hinge has two stops. A dry blade of grass is caught in the lower notch. The dust in the upper one is undisturbed.",
         "options": [
-          "Lower the lamp toward the horizon",
-          "Raise the lamp directly overhead"
+          "Lower it towards the horizon",
+          "Hold it directly above the mirror"
         ],
         "answer": 0
       },
-      "discovery": "At a lower angle the light skips the summer mirror and strikes a small strip of silver behind the roots. A row of pale leaves catches the reflection.",
+      "discovery": "The low beam passes over the summer mirror and strikes a thin silver strip behind the roots. A faint second row emerges among the pale leaves.",
       "consequences": [
-        "Above the cave you uncover a second seed bed. It receives light only when the lower mirror is in use.",
-        "The initials appear twice in the winter reflection. The second set belongs to an apprentice whose name survives in the railway wage book."
+        "You mark the second row on the surface too. Finding its pages in the notebook, she finally understands why her father made two trips down every Sunday in winter.",
+        "A second set of initials shows up on the silver strip. The payroll gives you the name of the apprentice hired that year. The curator removes his own label to fit both names on the model."
       ]
     }
   },
@@ -6998,46 +7004,51 @@
     "genre": "Strategy",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "A toy maker must finish a tournament order with a workshop full of mismatched chess pieces.",
-    "cast": "Workshop supervisor",
+    "summary": "Ten sets of chessmen are intact. Tomorrow you need twenty-four games to start on the same bell.",
+    "cast": "You run a chess workshop. Ece, your apprentice, and the master carver have until Friday morning.",
     "scenes": [
-      "Thirty boards are ready. Ten sets lack a knight and ten lack a bishop. Your best carver can finish twelve pieces by Friday. The organiser needs twenty-four playable boards at the opening ceremony.",
-      "The organiser unrolls the seating plan across the workbench. At each marked table two players will sit down together at the sound of a bell. A single empty square among the back ranks would leave both players waiting while the clocks at neighbouring tables began to run.",
-      "An apprentice notices that the missing pieces belong to opposite colours. By exchanging complete armies between sets she can assemble twenty finished boards without carving anything. The leftover wood is too green for delicate work.",
-      "The apprentice carries the complete sets to the door. On the bench the carver splits a sample of the remaining timber. A dark band of moisture follows the grain straight through the place where the slender neck of a knight would have to go.",
-      "A neighbouring school offers six plastic sets. Its pupils want places in the tournament in return. The sponsor has paid for photographs of an entirely wooden event."
+      "Thursday’s first phone call comes from the tournament hall. “Do you count the little green circles stuck to the bottom of the boxes as pieces?” It takes you a moment. The felt pads have stuck to the boxes. The pieces have snapped off them.",
+      "Back come thirty boxes. Ten are complete. Ten lack a white knight each, the other ten a black bishop each. The damage was done forcing lids swollen shut in the damp store. The carver examines a broken neck. “Glue that and it’ll come off in someone’s hand on the first move.”",
+      "The organiser spreads a seating plan on the bench. Forty-two names underlined, six places reserved for the host club. Tomorrow forty-eight players start their clocks at the bell. You can find reserves. Boards are plentiful. You can’t start a clock with a piece missing.",
+      "Ece empties two damaged boxes onto the bench. She takes a full set of black pieces from one and a full set of white from the other. What’s left is a single set short of both knight and bishop. She does it nine more times. Twenty boxes are ready by the door.",
+      "The carver splits his last block of hornbeam. A dark streak of moisture runs through the place where the knight’s neck will be. “Six knights and six bishops by morning. What happens when they turn on the radiators is anyone’s guess.” Ece asks how bad it could be. He puts a knight that split last year in front of her.",
+      "The chess teacher from across the road brings six plastic sets, a pupil’s name inside each lid. “Give our kids the six club invitations and keep these till Sunday night.” One girl has spent weeks coming by after school to try a little halter she knitted on the wooden knight in your window.",
+      "The sponsor paid for photographs in advance. You hold the contract to the light and read it again. “Only wooden pieces shall appear in publicity photographs.” The arbiter’s rules are on another sheet. Opposing pieces must match in size and their colours be distinct across a room.",
+      "Ece takes the wall clock down and stands it on the bench. If the carver is to work the night you need to tell him now. The teacher and six children are waiting for the last school bus."
     ],
-    "mechanic": "Count complete boards after each exchange.",
+    "mechanic": "Set aside twenty-four complete sets. Each board needs both colours in full.",
     "tasks": [
-      "Separate the sponsor’s request from the rules of play."
+      "Count the boxes saved by matching opposite colours.",
+      "What if two more white knights split?",
+      "Separate the photo contract from the arbiter’s conditions."
     ],
-    "dialogue": "How will you fill the hall?",
+    "dialogue": "How will you supply the last four tables?",
     "choices": [
       {
-        "action": "Borrow the school sets",
-        "ending": "The sponsor photographs the wooden boards in the front rows. Six pupils join the tournament. One reaches the final and asks to keep the plastic knight that brought her through the first round."
+        "action": "Borrow six school sets",
+        "ending": "You put four plastic sets at the back and give the arbiter two spares. The school gets six invitations. While the photographer works the front rows, the girl from the shop window forks king and rook with her knight at the back. That move wins her first round. After Sunday’s final she comes to you with the plastic knight. “If I buy a replacement, could I keep this one?” The teacher asks her to bring the halter too. On Monday one more nail goes up beside the school trophies."
       },
       {
-        "action": "Carve matching pairs",
-        "ending": "The carver completes six more boards by pairing the missing pieces. Two split in the dry hall. Exactly twenty-four games begin. On Monday the apprentice takes charge of the new drying room."
+        "action": "Order six pairs from the carver",
+        "ending": "At first light Ece shuts six more lids. Twenty-six sets go into the hall. Before noon two white knights from different boxes split in exactly the same place. You set those boxes aside. Twenty-four games begin at the bell. Every time the player at the last table reaches for a knight the carver shuts his eyes. On Monday he hands Ece the drying room key. A split knight’s head hangs from the ring."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Find the missing colours",
-      "action": "Which pieces can be exchanged without leaving a player with two armies of the same colour?",
+      "goal": "Keep the colours straight at the last check",
+      "action": "Which swap leaves each board with a white side and a black side?",
       "investigation": {
-        "clue": "At the end of the bench two identical wooden kings face each other across an empty board. A tournament official quietly turns one over to check the colour of its base.",
+        "clue": "The fresh varnish needs to dry before the felt goes on. Ece has drawn a sun under the white king and a moon under the black.",
         "options": [
-          "Two white armies for one board",
-          "Complete armies of the same colour"
+          "One board’s white pieces for the other’s black",
+          "One board’s black pieces for the other’s black"
         ],
         "answer": 1
       },
-      "discovery": "The apprentice lays dark cloth beneath the black pieces. A missing knight on one board and a missing bishop on another can be grouped among the incomplete sets.",
+      "discovery": "Ece sets the moon pieces on pale cloth and the sun pieces on dark. A cross-colour swap leaves two suns together. Swap black for black and every board gets one sun and one moon.",
       "consequences": [
-        "The schoolchildren use the spare pieces to set up a practice table. The youngest finalist shows the carver the first move she learned there.",
-        "The apprentice keeps the cloth and checks every new set on it. One glance at the empty spaces catches a mistake before the varnish dries."
+        "The pupils take the cloths back to school. The youngest gets to make the first move at practice every Friday if she counts out the pieces and sets them up herself.",
+        "Ece spots two moons in the last box and swaps out a misplaced spare king before the lorry leaves. Next week she stitches the sun and moon into the corners of the cloths."
       ]
     }
   },

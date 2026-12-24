@@ -6941,103 +6941,114 @@
   },
   {
     "id": "ceiling-garden",
-    "title": "Fleurs au plafond",
+    "title": "Les fleurs de la voûte",
     "category": "exploration",
     "genres": [],
     "genre": "Exploration",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Un spéléologue découvre une prairie qui pousse à l’envers sous une tranchée ferroviaire.",
-    "cast": "Guide de la grotte",
+    "summary": "Sous la voie ferrée, une prairie pousse à l’envers. Un camion attend pour combler le puits par lequel le soleil arrive jusqu’aux fleurs.",
+    "cast": "Tu guides des visites de grottes. Les cheminots veulent savoir où débouche un ancien puits d’aération.",
     "scenes": [
-      "Votre lampe frontale attrape une fleur jaune suspendue à une fissure. Plus loin à l’intérieur, des centaines de tiges se penchent vers une bande pâle sur le sol de la grotte. L'entrée la plus proche est loin derrière vous.",
-      "Un papillon quitte la fleur jaune et s'installe sur la bande. Son ombre remonte le mur dans la mauvaise direction pour une lumière venant de l'entrée. Près du plafond, l'ombre se divise en trois, chacune tremblant lorsque le papillon ouvre ses ailes.",
-      "Vous éteignez la lampe. La lumière du soleil pénètre à travers un puits étroit, frappe une feuille de pierre blanche et se propage sur le plafond. Près du reflet, quelqu'un a disposé des petits miroirs dans la poussière.",
-      "Une traînée de rondelles rouillées mène d'un miroir à l'autre. Sous la dernière, un carré de feutre vert a survécu dans la poussière sèche. Il porte les contours d'un outil manquant et le léger cachet d'un atelier ferroviaire.",
-      "Un miroir porte les initiales d'un jardinier ferroviaire disparu des registres du village. Dehors, les ouvriers s’apprêtent à remplir le puits de gravier."
+      "À l’entrée on te donne une craie et une vieille clé. D’après le plan, la galerie s’arrête six pas après la grille de fer. Au sixième pas, tu avances le pied pour tâter la paroi. Une feuille effleure le bout de ta botte.",
+      "Ta frontale éclaire une fleur jaune qui pend d’une fissure. Plus loin, des centaines de tiges s’inclinent vers une bande claire au sol. L’entrée est loin derrière toi.",
+      "Un papillon de nuit quitte la fleur et se pose sur la bande. Son ombre grimpe le long de la paroi à contresens de la lumière de l’entrée. Près de la voûte, elle se divise en trois. Les trois ombres frémissent quand le papillon ouvre les ailes.",
+      "Tu éteins ta lampe. Une ombre disparaît. Il en reste deux. La lumière du jour descend par un puits étroit et frappe une dalle blanche. Quelqu’un a disposé de petits miroirs autour. En passant ton carnet devant chacun à tour de rôle, tu effaces les ombres une à une.",
+      "Une traînée de rondelles rouillées relie le premier miroir au dernier. Au pied du dernier repose un carré de feutre vert. Un instrument en demi-lune au bord finement cranté y a laissé son empreinte. Ton pouce suffit à couvrir le cachet de l’atelier ferroviaire.",
+      "Tu décris l’instrument à la radio. Une femme rit. « Le rapporteur de papa. Je croyais que le dimanche matin il s’en servait pour mesurer les roses de la gare. » Elle a apporté leur déjeuner aux ouvriers. Chez elle, depuis des années, le rapporteur tient ouverte la fenêtre de la cuisine dont le cadre a travaillé.",
+      "Au dos du dernier miroir, tu lis les initiales de son père. C’était le dernier jardinier de la compagnie. Sur les vieilles photos, dit-elle, le même rectangle de terre reste toujours nu au bord des rails. « Maman me grondait si je marchais dessus. Je n’y ai jamais rien vu pousser. »",
+      "Un claquement sec au-dessus de toi. On a déverrouillé la benne. Tu demandes par radio qu’on attende. Le bruit cesse. Près de ta main, un peu de pollen jaune. Sur la dalle, la tache de lumière a avancé d’une largeur de main depuis ton arrivée.",
+      "Tu as jusqu’au train de midi pour justifier le maintien du puits. La fille du jardinier t’attend près du rectangle de terre. Ici, le reflet du dernier miroir approche de la pointe de la demi-lune dans le feutre."
     ],
-    "mechanic": "Tracez le chemin de la lumière du soleil.",
+    "mechanic": "Montre comment la lumière atteint la voûte sans déplacer les miroirs.",
     "tasks": [
-      "Identifiez l'objet qui maintient les fleurs en vie en hiver."
+      "Éteins ta lampe et compte les ombres du papillon qui restent.",
+      "Compare l’empreinte au rapporteur du jardinier.",
+      "Avant le train, relève l’emplacement des semis ou le trajet de la lumière."
     ],
-    "dialogue": "Comment allez-vous protéger la prairie ?",
+    "dialogue": "Que montreras-tu aux cheminots ?",
     "choices": [
       {
-        "action": "Suivez les racines",
-        "ending": "Les racines mènent à un lit de semence abandonné au-dessus du tunnel. La fille du jardinier apporte ses notes de plantation. Ensemble, vous persuadez la compagnie ferroviaire de recouvrir le puits d'une grille transparente."
+        "action": "Remonter jusqu’aux racines",
+        "ending": "La pointe blanche de la craie qu’elle enfonce dans la terre apparaît près d’une touffe de racines. Le rectangle nu est tout jaune sur la voûte. Elle laisse passer le train de midi pour aller chercher le carnet de son père. À côté de chaque date de semis, il notait le nombre de marches descendues. Les ouvriers posent une grille qui laisse passer le jour. Le dimanche suivant elle t’attend à la gare, une paire de genouillères à la main. « Aujourd’hui, on désherbe. »"
       },
       {
-        "action": "Étudiez les miroirs",
-        "ending": "Vous enregistrez comment chaque miroir capte un rayon différent de l'après-midi. Un musée local construit un modèle fonctionnel. Les visiteurs peuvent désormais regarder les fleurs tourner sans perturber la grotte."
+        "action": "Relever les zones éclairées par les miroirs",
+        "ending": "Tu découpes une copie du rapporteur dans du papier. Sur le bord tu notes les minutes que met une ombre à atteindre la dernière fleur. Les ouvriers décalent le remblai pour dégager le puits. L’hiver venu, vous reproduisez les angles sur une maquette au musée de la gare. Une enfant éclaire du mauvais côté. Les fleurs s’éteignent. Elle interpose la main et renvoie la lumière vers la voûte. C’est surtout ça qu’elle raconte en rentrant."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Recréer la poutre d'hiver",
-      "action": "Quel réglage imite le soleil d'hiver à la même heure ?",
+      "goal": "Éclaire le dernier rang en hiver",
+      "action": "Où places-tu la lampe pour imiter le soleil d’hiver à la même heure ?",
       "investigation": {
-        "clue": "Une vieille charnière en laiton sur un miroir comporte deux butées. Un morceau d’herbe séchée est coincé dans l’encoche inférieure, loin de la parcelle de verdure la plus proche.",
+        "clue": "La charnière en laiton a deux crans. Un brin d’herbe sèche est coincé dans celui du bas. Dans celui du haut, la poussière est intacte.",
         "options": [
-          "Baissez la lampe vers l'horizon",
-          "Soulevez la lampe directement au-dessus de votre tête"
+          "Plus bas, vers l’horizon",
+          "Juste au-dessus du miroir"
         ],
         "answer": 0
       },
-      "discovery": "À un angle inférieur, la lumière saute le miroir d'été et frappe une petite bande argentée derrière les racines. Une rangée de feuilles pâles capte le reflet.",
+      "discovery": "Le rayon rasant passe par-dessus le miroir d’été et frappe une mince bande argentée derrière les racines. Un second rang se dessine parmi les feuilles pâles.",
       "consequences": [
-        "Au-dessus de la grotte, vous découvrez un deuxième lit de semence. Il ne reçoit la lumière que lorsque le miroir inférieur est utilisé.",
-        "Les initiales apparaissent deux fois dans le reflet hivernal. Le deuxième ensemble appartient à un apprenti dont le nom survit dans le livret de salaire des chemins de fer."
+        "Vous marquez aussi ce second rang en surface. En trouvant les pages qui lui sont consacrées, elle comprend enfin pourquoi son père descendait deux fois chaque dimanche d’hiver.",
+        "D’autres initiales se lisent sur la bande argentée. Le registre de paie vous donne le nom de l’apprenti embauché cette année-là. Pour afficher les deux noms sur la maquette, le conservateur retire sa propre étiquette."
       ]
     }
   },
   {
     "id": "chess-factory",
-    "title": "Le dernier cavalier en bois",
+    "title": "Le dernier cavalier de bois",
     "category": "strategy",
     "genres": [],
     "genre": "Stratégie",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Un fabricant de jouets doit terminer une commande de tournoi avec un atelier rempli de pièces d'échecs dépareillées.",
-    "cast": "Superviseur d'atelier",
+    "summary": "Dix jeux d’échecs sont complets. Demain, vingt-quatre parties doivent commencer au même coup de cloche.",
+    "cast": "Tu diriges l’atelier. Ece, ton apprentie, et le maître sculpteur ont jusqu’à vendredi matin.",
     "scenes": [
-      "Trente échiquiers sont prêts. Dix sets manquent de cavalier et dix manquent de fou. Votre meilleur sculpteur peut terminer douze pièces d’ici vendredi. L'organisateur a besoin de vingt-quatre jeux complets lors de la cérémonie d'ouverture.",
-      "L'organisateur déroule le plan de table sur l'établi. A chaque table marquée, deux joueurs s'assoiront ensemble au son d'une cloche. Une seule case vide parmi les derniers rangs faisait attendre les deux joueurs pendant que les horloges des tables voisines commençaient à fonctionner.",
-      "Une apprentie remarque que les pièces manquantes appartiennent à des couleurs opposées. En échangeant des armées complètes entre les sets, elle peut assembler vingt jeux complets sans rien sculpter. Les restes de bois sont trop verts pour des travaux délicats.",
-      "L'apprenti porte les ensembles complets jusqu'à la porte. Sur le banc, le sculpteur fend un échantillon du bois restant. Une bande sombre d'humidité suit le grain jusqu'à l'endroit où devrait passer le cou mince d'un chevalier.",
-      "Une école voisine propose six sets en plastique. Ses élèves veulent en échange des places dans le tournoi. Le sponsor a payé des photographies d'un événement entièrement en bois."
+      "Jeudi, le premier appel vient de la salle du tournoi. « Les petits ronds verts collés au fond des boîtes, vous les comptez comme des pièces ? » Tu mets un instant à comprendre. Les pastilles de feutre sont restées collées. Les pièces ont cassé.",
+      "Trente boîtes reviennent. Dix sont complètes. Dans dix il manque un cavalier blanc, dans les dix autres un fou noir. Les couvercles avaient gonflé dans le dépôt humide. Les pièces ont cassé quand on a forcé l’ouverture. Le sculpteur examine une encolure. « Si je la recolle, la tête restera dans la main du joueur au premier coup. »",
+      "L’organisateur étale le plan de salle sur l’établi. Quarante-deux noms soulignés, six places pour le club qui reçoit. Demain, au coup de cloche, les pendules de quarante-huit joueurs se mettront en marche. Tu peux trouver des remplaçants. Tu as des échiquiers à revendre. Mais s’il manque une pièce, la pendule ne démarre pas.",
+      "Ece vide deux boîtes abîmées. Elle prend les noirs au complet dans l’une, les blancs au complet dans l’autre. Il reste un seul jeu auquel manquent un cavalier et un fou. Elle recommence neuf fois. Vingt boîtes sont prêtes à partir.",
+      "Le maître fend le dernier bloc de charme. Une veine sombre d’humidité passe en plein dans la future encolure du cavalier. « Six cavaliers et six fous d’ici demain matin. Ce que ça donnera quand on allumera les radiateurs, va savoir. » Ece lui demande ce qu’on risque. Il pose devant elle un cavalier fendu l’an dernier.",
+      "Le professeur d’échecs de l’école d’en face apporte six jeux en plastique. Un prénom sous chaque couvercle. « Donnez à nos élèves les six invitations du club et gardez les jeux jusqu’à dimanche soir. » Depuis des semaines, une des filles passe après la classe essayer un petit licol de son tricot au cavalier en bois de la vitrine.",
+      "Le sponsor a payé les photos d’avance. Tu relis le contrat à la lumière. « Seules des pièces en bois doivent figurer sur les photos publicitaires. » Le règlement de l’arbitre tient sur une autre feuille. Les pièces des deux camps doivent être de taille comparable et leurs couleurs se distinguer de loin.",
+      "Ece décroche l’horloge et la pose sur l’établi. Si le maître doit travailler de nuit, c’est maintenant qu’il faut le lui dire. Le professeur et six enfants attendent le dernier car scolaire."
     ],
-    "mechanic": "Comptez les jeux complets après chaque échange.",
+    "mechanic": "Prépare vingt-quatre jeux complets. Il faut les deux couleurs au complet sur chaque échiquier.",
     "tasks": [
-      "Séparez la demande du sponsor des règles du jeu."
+      "Compte les jeux récupérés en réunissant les deux couleurs.",
+      "Combien en restera-t-il si deux autres cavaliers blancs se fendent ?",
+      "Distingue les exigences du photographe de celles de l’arbitre."
     ],
-    "dialogue": "Comment allez-vous remplir la salle ?",
+    "dialogue": "Comment équiperas-tu les quatre dernières tables ?",
     "choices": [
       {
-        "action": "Emprunter les sets scolaires",
-        "ending": "Le sponsor photographie les échiquiers en bois des premiers rangs. Six élèves participent au tournoi. L'une d'entre elles atteint la finale et demande à conserver le cavalier en plastique qui lui a permis de passer le premier tour."
+        "action": "Emprunter les six jeux de l’école",
+        "ending": "Tu installes quatre jeux en plastique au fond et en confies deux de réserve à l’arbitre. L’école reçoit six invitations. Pendant que le photographe s’occupe des premiers rangs, la fille de la vitrine prend le roi et la tour en fourchette avec son cavalier. Ce coup lui vaut la première ronde. Dimanche après la finale, elle t’apporte le cavalier en plastique. « Si j’en achète un autre, je peux garder celui-là ? » Le professeur lui demande d’apporter aussi le licol. Lundi un clou de plus apparaît à côté des coupes de l’école."
       },
       {
-        "action": "Sculpter des paires assorties",
-        "ending": "Le sculpteur complète six autres jeux en associant les pièces manquantes. Deux pièces se fendent dans la salle trop sèche. Exactement vingt-quatre matchs commencent. Lundi, l’apprentie prend en charge la nouvelle salle de séchage."
+        "action": "Commander six paires au sculpteur",
+        "ending": "À l’aube Ece ferme six boîtes de plus. Sur les vingt-six jeux livrés, deux ont chacun un cavalier blanc qui se fend avant midi, au même endroit. Tu écartes ces boîtes. À la cloche, vingt-quatre parties commencent. Chaque fois que le joueur du fond approche la main du cavalier, le maître ferme les yeux. Lundi il confie à Ece la clé du séchoir. Une tête de cheval fendue pend à l’anneau."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Trouver les couleurs manquantes",
-      "action": "Quelles pièces peuvent être échangées sans laisser au joueur deux armées de la même couleur ?",
+      "goal": "Vérifie les couleurs une dernière fois",
+      "action": "Quel échange laisse un camp blanc et un camp noir sur chaque échiquier ?",
       "investigation": {
-        "clue": "Au bout du banc, deux rois en bois identiques se font face sur un plateau vide. Un officiel du tournoi en retourne un en silence pour vérifier la couleur de sa base.",
+        "clue": "Le vernis doit sécher avant la pose du feutre. Ece a dessiné un soleil sous le roi blanc et une lune sous le roi noir.",
         "options": [
-          "Deux armées blanches pour un plateau",
-          "Armées complètes de la même couleur"
+          "Les blancs du premier contre les noirs du second",
+          "Les noirs du premier contre les noirs du second"
         ],
         "answer": 1
       },
-      "discovery": "L'apprenti place un tissu sombre sous les pièces noires. Un chevalier manquant sur un plateau et un fou manquant sur un autre peuvent être regroupés parmi les ensembles incomplets.",
+      "discovery": "Ece pose les pièces à la lune sur du tissu clair et celles au soleil sur du tissu foncé. L’échange croisé réunit deux soleils. En échangeant les noirs entre eux, chaque table garde une lune et un soleil.",
       "consequences": [
-        "Les écoliers utilisent les pièces de rechange pour installer une table de pratique. La plus jeune finaliste montre au sculpteur le premier geste qu'elle y a appris.",
-        "L'apprenti garde le tissu et vérifie chaque nouvel ensemble. Un coup d'œil sur les espaces vides permet de détecter une erreur avant que le vernis ne sèche."
+        "Les enfants emportent les tissus à l’école. Chaque vendredi la plus jeune joue le premier coup à l’entraînement si elle compte et installe elle-même les pièces.",
+        "Ece repère deux lunes dans la dernière boîte et remplace le roi de réserve mal rangé avant le départ du camion. La semaine suivante elle brode le soleil et la lune aux coins des tissus."
       ]
     }
   },

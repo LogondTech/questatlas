@@ -6941,52 +6941,58 @@
   },
   {
     "id": "ceiling-garden",
-    "title": "Flores en el techo",
+    "title": "Flores en la bóveda",
     "category": "exploration",
     "genres": [],
     "genre": "Exploración",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Un explorador de cuevas descubre una pradera que crece al revés debajo de un corte de ferrocarril.",
-    "cast": "guía de cuevas",
+    "summary": "Bajo la vía del tren hay un prado que crece boca abajo. Un camión espera para rellenar el pozo por el que llega el sol a las flores.",
+    "cast": "Guías visitas a cuevas. Una cuadrilla de ferroviarios quiere saber adónde da un antiguo pozo de ventilación.",
     "scenes": [
-      "Su faro capta una flor amarilla que cuelga de una grieta. Más adentro, cientos de tallos se inclinan hacia una franja pálida en el suelo de la cueva. La entrada más cercana está muy detrás de ti.",
-      "Una polilla deja la flor amarilla y se posa sobre la raya. Su sombra sube por la pared en la dirección equivocada para una luz que viene de la entrada. Cerca del techo, la sombra se divide en tres, cada uno de los cuales tiembla cuando la polilla abre sus alas.",
-      "Apagas la lámpara. La luz del sol se cuela a través de un estrecho conducto, incide sobre una lámina de piedra blanca y se extiende por el techo. Cerca del reflejo alguien ha dispuesto pequeños espejos en el polvo.",
-      "Un rastro de arandelas oxidadas va de un espejo a otro. Debajo de este último ha sobrevivido entre el polvo seco un cuadrado de fieltro verde. Tiene el contorno de una herramienta perdida y el débil sello de un taller ferroviario.",
-      "Un espejo lleva las iniciales de un jardinero ferroviario que desapareció de los registros del pueblo. Afuera, los trabajadores se preparan para llenar el pozo con grava."
+      "En la entrada te dan una tiza y una llave vieja. Según el plano, la galería acaba seis pasos después de la verja de hierro. Al sexto paso adelantas el pie en busca de la pared. Una hoja te roza la punta de la bota.",
+      "La luz del frontal ilumina una flor amarilla que cuelga de una grieta. Más adentro, cientos de tallos se inclinan hacia una franja clara en el suelo de la cueva. La entrada queda muy atrás.",
+      "Una polilla deja la flor y se posa en la franja. Su sombra sube por la pared en sentido contrario al que cabría esperar de la luz de la entrada. Cerca de la bóveda se divide en tres. Al abrir la polilla las alas, tiemblan las tres sombras.",
+      "Apagas el frontal. Desaparece una sombra. Quedan dos. La luz del día baja por un pozo estrecho y da en una losa blanca. Alguien ha dispuesto unos espejos pequeños alrededor. Pasando el cuaderno por delante de cada uno puedes borrar las sombras de la pared una a una.",
+      "Una hilera de arandelas oxidadas va del primer espejo al último. Al pie del último hay un cuadrado de fieltro verde con la huella de un instrumento en forma de media luna con diminutas muescas en el borde. El sello del taller ferroviario cabe bajo tu pulgar.",
+      "Describes el instrumento por radio. Una mujer se ríe. «El transportador de ángulos de papá. Yo creía que los domingos por la mañana medía con él las rosas de la estación». Ha traído el almuerzo a la cuadrilla. El transportador lleva años sujetando la ventana torcida de su cocina.",
+      "En el dorso del último espejo encuentras las iniciales de su padre. Fue el último jardinero del ferrocarril. En las fotos antiguas, te cuenta, siempre aparece el mismo rectángulo de tierra pelada junto a la vía. «Mamá me reñía si lo pisaba. Nunca vi que creciera nada allí».",
+      "Un chasquido seco sobre tu cabeza. Han soltado el cierre del volquete. Pides por radio que esperen y cesa el ruido. Junto a tu mano hay un polvillo de polen amarillo. Desde que entraste, la mancha de luz de la losa ha avanzado un palmo.",
+      "Tienes hasta el tren de mediodía para explicar por qué debe quedar abierto el pozo. La hija del jardinero espera junto al rectángulo de tierra. Aquí abajo el reflejo del último espejo se acerca a la punta de la media luna en el fieltro."
     ],
-    "mechanic": "Traza el camino de la luz del sol.",
+    "mechanic": "Muestra cómo llega la luz a la bóveda sin mover los espejos.",
     "tasks": [
-      "Identifica el objeto que mantiene vivas las flores en invierno."
+      "Apaga el frontal y cuenta cuántas sombras le quedan a la polilla.",
+      "Compara la huella del fieltro con el instrumento del jardinero.",
+      "Documenta la siembra o el recorrido de la luz antes de que llegue el tren."
     ],
-    "dialogue": "¿Cómo protegerás el prado?",
+    "dialogue": "¿Qué le enseñarás a la cuadrilla?",
     "choices": [
       {
-        "action": "Sigue las raíces",
-        "ending": "Las raíces conducen a un semillero abandonado encima del túnel. La hija del jardinero trae sus notas sobre la plantación. Juntos convenceréis al ferrocarril para que cubra el pozo con una rejilla transparente."
+        "action": "Busca el origen de las raíces",
+        "ending": "La punta blanca de la tiza que ella clava en la tierra asoma junto a un manojo de raíces. En la bóveda, el rectángulo pelado es de un amarillo intenso. Ella pierde el tren de mediodía por ir a buscar el cuaderno de su padre. Junto a cada fecha de siembra él apuntaba cuántos escalones había bajado. La cuadrilla coloca una reja que deja pasar la luz. El domingo siguiente ella te espera en la estación con un par de rodilleras. «Hoy toca quitar malas hierbas»."
       },
       {
-        "action": "Estudia los espejos",
-        "ending": "Registras cómo cada espejo capta un rayo de tarde diferente. Un museo local construye un modelo funcional. Los visitantes ahora pueden ver cómo cambian las flores sin perturbar la cueva."
+        "action": "Anota qué ilumina cada espejo",
+        "ending": "Recortas una copia de papel del transportador. En el borde anotas los minutos que tarda una sombra en llegar a la última flor. La cuadrilla desplaza el límite del relleno para dejar libre el pozo. En invierno montáis una maqueta en el museo de la estación con los mismos ángulos. Una niña apunta la linterna desde el lado equivocado. Las flores se apagan. Interpone la mano y devuelve la luz a la bóveda. Eso es lo que más cuenta al llegar a casa."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Recrea el rayo de invierno.",
-      "action": "¿Qué ajuste imita el sol de invierno a la misma hora?",
+      "goal": "Lleva la luz de invierno a la última fila",
+      "action": "¿Adónde mueves la linterna para imitar el sol de invierno a la misma hora?",
       "investigation": {
-        "clue": "Una vieja bisagra de latón en un espejo tiene dos topes. Un trozo de hierba seca está atrapado en la muesca inferior, lejos de la zona verde más cercana.",
+        "clue": "La bisagra de latón tiene dos topes. En la muesca de abajo hay una brizna de hierba seca. En la de arriba el polvo está intacto.",
         "options": [
-          "Baja la lámpara hacia el horizonte.",
-          "Levante la lámpara directamente sobre su cabeza."
+          "Más abajo, hacia el horizonte",
+          "Justo encima del espejo"
         ],
         "answer": 0
       },
-      "discovery": "En un ángulo más bajo, la luz salta el espejo de verano e incide en una pequeña franja plateada detrás de las raíces. Una hilera de hojas pálidas capta el reflejo.",
+      "discovery": "El rayo rasante pasa por encima del espejo de verano y da en una fina franja plateada detrás de las raíces. Entre las hojas pálidas se distingue una segunda fila.",
       "consequences": [
-        "Encima de la cueva se descubre un segundo semillero. Recibe luz sólo cuando el espejo inferior está en uso.",
-        "Las iniciales aparecen dos veces en el reflejo invernal. El segundo grupo pertenece a un aprendiz cuyo nombre sobrevive en el libro de salarios del ferrocarril."
+        "Marcáis también la segunda fila en la superficie. Al encontrar las páginas que le corresponden, ella entiende por qué en invierno su padre bajaba dos veces cada domingo.",
+        "En la franja plateada se leen otras dos iniciales. En la nómina figura el nombre del aprendiz contratado aquel año. Para que quepan ambos nombres en la maqueta, el conservador quita su propia placa."
       ]
     }
   },
@@ -6998,46 +7004,51 @@
     "genre": "Estrategia",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Un fabricante de juguetes debe finalizar el encargo de un torneo con un taller lleno de piezas de ajedrez que no coinciden.",
-    "cast": "supervisor de taller",
+    "summary": "Tienes diez juegos de ajedrez completos. Mañana deben empezar veinticuatro partidas al mismo toque de campana.",
+    "cast": "Diriges el taller. Tu aprendiza Ece y el maestro tallista tienen hasta el viernes por la mañana.",
     "scenes": [
-      "Treinta tableros están listos. Diez conjuntos carecen de caballo y diez de alfil. Tu mejor tallador puede terminar doce piezas antes del viernes. El organizador necesita veinticuatro tableros jugables en la ceremonia de apertura.",
-      "El organizador desenrolla el plano de asientos sobre el banco de trabajo. En cada mesa marcada dos jugadores se sentarán juntos al sonido de una campana. Una sola casilla vacía entre las últimas filas dejaría a ambos jugadores esperando mientras los relojes de las mesas vecinas comenzaban a correr.",
-      "Un aprendiz se da cuenta de que las piezas que faltan pertenecen a colores opuestos. Al intercambiar ejércitos completos entre conjuntos, puede ensamblar veinte tableros terminados sin tallar nada. La madera sobrante está demasiado verde para trabajos delicados.",
-      "El aprendiz lleva los juegos completos hasta la puerta. En el banco, el tallador parte una muestra de la madera restante. Una franja oscura de humedad sigue la veta directamente a través del lugar donde debería ir el esbelto cuello de un caballero.",
-      "Una escuela vecina ofrece seis juegos de plástico. Sus alumnos quieren a cambio plazas en el torneo. El patrocinador ha pagado las fotografías de un evento íntegramente de madera."
+      "La primera llamada del jueves llega de la sala del torneo. «¿Los circulitos verdes pegados al fondo de las cajas también los contáis como piezas?» Tardas un momento en entenderlo. Los discos de fieltro se han quedado pegados. Las piezas se han partido.",
+      "Vuelven treinta cajas. Diez están completas. En diez falta un caballo blanco y en las otras diez un alfil negro. Las tapas se hincharon en el almacén húmedo y al forzarlas rompieron las piezas. El maestro examina el cuello de un caballo. «Si lo pego, al jugador se le queda la cabeza en la mano en cuanto lo mueva».",
+      "El organizador despliega en el banco el plano de la sala. Cuarenta y dos nombres subrayados y seis plazas para el club anfitrión. Mañana, al tocar la campana, se pondrán en marcha los relojes de cuarenta y ocho jugadores. Puedes buscar suplentes. Tableros sobran. Si falta una pieza, el reloj no arranca.",
+      "Ece vacía dos cajas dañadas. De una saca las negras completas y de la otra las blancas completas. Queda un solo juego al que le faltan un caballo y un alfil. Repite la operación nueve veces más. Junto a la puerta hay veinte cajas listas.",
+      "El maestro abre el último bloque de madera de carpe. Una franja oscura de humedad cruza justo por donde ha de tallar el cuello del caballo. «Seis caballos y seis alfiles para mañana. Cuando enciendan la calefacción en la sala, a saber». Ece le pregunta qué puede pasar. Le pone delante un caballo que se agrietó el año pasado.",
+      "El profesor de ajedrez del colegio de enfrente trae seis juegos de plástico. Un nombre bajo cada tapa. «Dadles a nuestros alumnos las seis invitaciones del club y quedaos con los juegos hasta el domingo por la noche». Una de las niñas lleva semanas pasando después de clase para probarle al caballo de madera del escaparate una cabezada que ha tejido ella misma.",
+      "El patrocinador ha pagado las fotos por adelantado. Vuelves a leer el contrato al trasluz. «En las fotografías publicitarias solo aparecerán piezas de madera». El reglamento del árbitro está en otra hoja. Los dos bandos deben tener piezas de tamaño similar y los colores han de distinguirse desde lejos.",
+      "Ece descuelga el reloj de la pared y lo coloca en el banco. Si el maestro tiene que trabajar de noche, hay que decírselo ya. El profesor espera el último autobús escolar con los seis niños."
     ],
-    "mechanic": "Cuente los tableros completos después de cada intercambio.",
+    "mechanic": "Aparta veinticuatro juegos completos. En cada tablero deben estar todas las blancas y todas las negras.",
     "tasks": [
-      "Separar la petición del patrocinador de las reglas de juego."
+      "Cuenta los juegos recuperados al combinar los colores.",
+      "¿Cuántos quedarían si se agrietasen otros dos caballos blancos?",
+      "Distingue las condiciones del contrato de las normas del árbitro."
     ],
-    "dialogue": "¿Cómo llenarás el salón?",
+    "dialogue": "¿Cómo equiparás las cuatro últimas mesas?",
     "choices": [
       {
-        "action": "Tomar prestados los juegos escolares",
-        "ending": "El patrocinador fotografía las tablas de madera de las primeras filas. Seis alumnos se unen al torneo. Una llega a la final y pide conservar el caballo de plástico que la llevó a pasar la primera ronda."
+        "action": "Pide prestados los seis juegos del colegio",
+        "ending": "Pones cuatro juegos de plástico al fondo y le das dos de reserva al árbitro. El colegio recibe las seis invitaciones. Mientras el fotógrafo se ocupa de las primeras filas, la niña del escaparate hace un doble de caballo al rey y a la torre. Con esa jugada pasa la primera ronda. El domingo después de la final se acerca con el caballo de plástico. «Si compro uno nuevo, ¿me puedo quedar con este?» El profesor le pide que traiga también la cabezada. El lunes hay un clavo más junto a los trofeos del colegio."
       },
       {
-        "action": "Tallar pares iguales",
-        "ending": "El tallador completa seis tablas más emparejando las piezas que faltan. Dos se dividieron en el pasillo seco. Comienzan exactamente veinticuatro juegos. El lunes el aprendiz se hace cargo del nuevo secadero."
+        "action": "Encarga seis parejas al maestro",
+        "ending": "Al amanecer Ece cierra otras seis cajas. De los veintiséis juegos que llegan a la sala, dos tienen antes del mediodía un caballo blanco agrietado por el mismo sitio. Apartas esas cajas. Suena la campana y empiezan veinticuatro partidas. Cada vez que el jugador de la última mesa acerca la mano al caballo, el maestro cierra los ojos. El lunes le entrega a Ece la llave del secadero. De la anilla cuelga una cabeza de caballo partida."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Encuentra los colores que faltan",
-      "action": "¿Qué piezas se pueden intercambiar sin dejar a un jugador con dos ejércitos del mismo color?",
+      "goal": "Comprueba los colores por última vez",
+      "action": "¿Qué intercambio deja un bando blanco y otro negro en cada tablero?",
       "investigation": {
-        "clue": "Al final del banco, dos reyes de madera idénticos se enfrentan en un tablero vacío. Un oficial del torneo le da vuelta silenciosamente a uno para comprobar el color de su base.",
+        "clue": "Antes de pegar el fieltro hay que dejar secar el barniz. Ece ha dibujado un sol bajo el rey blanco y una luna bajo el negro.",
         "options": [
-          "Dos ejércitos blancos para un tablero",
-          "Ejércitos completos del mismo color."
+          "Las blancas del primero por las negras del segundo",
+          "Las negras del primero por las negras del segundo"
         ],
         "answer": 1
       },
-      "discovery": "El aprendiz coloca una tela oscura debajo de las piezas negras. Un caballo que falta en un tablero y un alfil que falta en otro se pueden agrupar entre los conjuntos incompletos.",
+      "discovery": "Ece coloca las piezas con luna sobre un paño claro y las del sol sobre otro oscuro. El intercambio cruzado deja dos soles juntos. Si cambias negras por negras, cada tablero tiene un sol y una luna.",
       "consequences": [
-        "Los escolares utilizan las piezas sobrantes para montar una mesa de práctica. La finalista más joven le muestra al tallador el primer movimiento que aprendió allí.",
-        "El aprendiz guarda la tela y revisa cada nuevo conjunto que se le pone. Una mirada a los espacios vacíos detecta un error antes de que se seque el barniz."
+        "Los niños llevan los paños al colegio. Los viernes la más pequeña hace la primera jugada del entrenamiento si cuenta y coloca las piezas ella sola.",
+        "Ece detecta dos lunas en la última caja y cambia el rey de reserva mal guardado antes de que salga el camión. A la semana siguiente borda el sol y la luna en las esquinas de los paños."
       ]
     }
   },

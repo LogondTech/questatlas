@@ -6941,52 +6941,58 @@
   },
   {
     "id": "ceiling-garden",
-    "title": "Fiori sul soffitto",
+    "title": "Fiori sulla volta",
     "category": "exploration",
     "genres": [],
     "genre": "Esplorazione",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Uno speleologo scopre un prato che cresce sottosopra sotto una trincea della ferrovia.",
-    "cast": "Guida alla grotta",
+    "summary": "Sotto i binari cresce un prato a testa in giù. Un camion aspetta di riempire il pozzo che porta la luce fino ai fiori.",
+    "cast": "Accompagni i visitatori nelle grotte. Una squadra di ferrovieri vuole sapere dove sbuca un vecchio pozzo di ventilazione.",
     "scenes": [
-      "La tua lampada frontale cattura un fiore giallo che pende da una fessura. Più all'interno, centinaia di steli si protendono verso una striscia chiara sul pavimento della grotta. L'ingresso più vicino è molto indietro.",
-      "Una falena lascia il fiore giallo e si posa sulla striscia. La sua ombra viaggia lungo il muro nella direzione sbagliata per una luce proveniente dall'ingresso. Vicino al soffitto l'ombra si divide in tre, ciascuna tremante mentre la falena apre le ali.",
-      "Spegni la lampada. La luce del sole penetra attraverso uno stretto condotto, colpisce una lastra di pietra bianca e si diffonde sul soffitto. Vicino al riflesso qualcuno ha sistemato nella polvere degli specchietti.",
-      "Una scia di rondelle arrugginite conduce da uno specchio all'altro. Sotto quest'ultimo è sopravvissuto nella polvere secca un quadrato di feltro verde. Porta la sagoma di uno strumento mancante e il debole timbro di un'officina ferroviaria.",
-      "Uno specchio porta le iniziali di un giardiniere ferroviario scomparso dai registri del villaggio. All'esterno, gli operai si preparano a riempire il pozzo di ghiaia."
+      "All’ingresso ti danno un gesso e una vecchia chiave. Sulla pianta il cunicolo finisce sei passi dopo il cancello di ferro. Al sesto passo allunghi il piede per cercare la parete. Una foglia ti sfiora la punta dello stivale.",
+      "La lampada frontale illumina un fiore giallo che pende da una fessura. Più avanti centinaia di steli si chinano verso una striscia chiara sul pavimento della grotta. L’ingresso ormai è lontano.",
+      "Una falena lascia il fiore e si posa sulla striscia. La sua ombra risale la parete in una direzione che non torna con la luce dell’ingresso. Vicino alla volta si divide in tre. Quando la falena apre le ali tutte e tre le ombre tremano.",
+      "Spegni la lampada. Un’ombra scompare, le altre due restano. La luce del giorno scende per uno stretto pozzo e colpisce una lastra di pietra bianca. Qualcuno ci ha disposto intorno degli specchietti. Passando il taccuino davanti a ciascuno puoi cancellare le ombre una per volta.",
+      "Una fila di rondelle arrugginite va dal primo specchio all’ultimo. Ai piedi dell’ultimo c’è un quadrato di feltro verde. Uno strumento a mezzaluna dal bordo finemente inciso vi ha lasciato l’impronta. Con il pollice copri il piccolo timbro dell’officina ferroviaria.",
+      "Descrivi lo strumento alla radio. Una donna ride. «Il goniometro di papà. Credevo che la domenica mattina ci misurasse le rose della stazione». Ha portato il pranzo agli operai. A casa sua da anni il goniometro tiene aperta la finestra storta della cucina.",
+      "Sul retro dell’ultimo specchio trovi le iniziali del padre. Era l’ultimo giardiniere delle ferrovie. Nelle vecchie foto, ti racconta, accanto ai binari c’è sempre lo stesso rettangolo di terra nuda. «Mamma mi sgridava se ci mettevo i piedi. Non ci ho mai visto crescere niente».",
+      "Uno schiocco secco sopra la testa. Hanno sganciato la sponda del cassone. Chiedi alla radio di aspettare. Silenzio. Accanto alla tua mano un velo di polline giallo. La macchia di luce sulla lastra si è spostata di una spanna dal tuo arrivo.",
+      "Hai tempo fino al treno di mezzogiorno per spiegare perché il pozzo deve restare aperto. La figlia del giardiniere aspetta vicino al rettangolo di terra. Quaggiù il riflesso dell’ultimo specchio si avvicina alla punta della mezzaluna sul feltro."
     ],
-    "mechanic": "Traccia il percorso della luce solare.",
+    "mechanic": "Mostra come la luce raggiunge la volta senza spostare gli specchi.",
     "tasks": [
-      "Identifica l'oggetto che mantiene vivi i fiori in inverno."
+      "Spegni la lampada e conta le ombre rimaste alla falena.",
+      "Confronta l’impronta con lo strumento del giardiniere.",
+      "Prima del treno documenta la posizione delle semine o il percorso della luce."
     ],
-    "dialogue": "Come proteggerai il prato?",
+    "dialogue": "Cosa mostrerai ai ferrovieri?",
     "choices": [
       {
-        "action": "Segui le radici",
-        "ending": "Le radici conducono ad un letto di semina abbandonato sopra il tunnel. La figlia del giardiniere porta i suoi appunti sulla semina. Insieme convinci la ferrovia a coprire il pozzo con una griglia trasparente."
+        "action": "Risali all’origine delle radici",
+        "ending": "La punta bianca del gesso che lei infila nella terra spunta accanto a un ciuffo di radici. Il rettangolo spoglio sulla volta è tutto giallo. Lei perde il treno di mezzogiorno per andare a prendere il quaderno del padre. Accanto a ogni data di semina lui annotava quanti gradini aveva sceso. Gli operai mettono sul pozzo una grata che lascia passare la luce. La domenica dopo lei ti aspetta in stazione con un paio di ginocchiere. «Oggi si strappano le erbacce»."
       },
       {
-        "action": "Studia gli specchi",
-        "ending": "Registra come ogni specchio cattura un raggio pomeridiano diverso. Un museo locale costruisce un modello funzionante. I visitatori ora possono osservare i fiori girare senza disturbare la grotta."
+        "action": "Segna i punti illuminati dagli specchi",
+        "ending": "Ritagli una copia del goniometro nella carta. Sul bordo annoti i minuti che impiega un’ombra a raggiungere l’ultimo fiore. La squadra sposta il limite del riporto per lasciare libero il pozzo. D’inverno costruite un plastico al museo della stazione rispettando gli stessi angoli. Una bambina punta la luce dalla parte sbagliata. I fiori si spengono. Lei ci mette una mano e rimanda la luce sulla volta. È soprattutto questo che racconta a casa."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Ricrea la trave invernale",
-      "action": "Quale regolazione imita il sole invernale alla stessa ora?",
+      "goal": "Porta la luce all’ultima fila in inverno",
+      "action": "Dove sposti la lampada per imitare il sole invernale alla stessa ora?",
       "investigation": {
-        "clue": "Una vecchia cerniera di ottone su uno specchio ha due fermi. Un pezzo di erba secca è intrappolato nella tacca inferiore, lontano dalla macchia verde più vicina.",
+        "clue": "La cerniera d’ottone ha due scatti. Nella tacca in basso è incastrato un filo d’erba secca. In quella in alto la polvere è intatta.",
         "options": [
-          "Abbassare la lampada verso l'orizzonte",
-          "Sollevare la lampada direttamente sopra la testa"
+          "Più in basso, verso l’orizzonte",
+          "Dritta sopra lo specchio"
         ],
         "answer": 0
       },
-      "discovery": "Ad un angolo più basso la luce salta lo specchio estivo e colpisce una piccola striscia argentata dietro le radici. Una fila di foglie pallide cattura il riflesso.",
+      "discovery": "Il raggio radente passa sopra lo specchio estivo e colpisce una sottile striscia argentata dietro le radici. Fra le foglie pallide si distingue una seconda fila.",
       "consequences": [
-        "Sopra la grotta scopri un secondo letto di semina. Riceve luce solo quando è in uso lo specchio inferiore.",
-        "Le iniziali compaiono due volte nel riflesso invernale. Il secondo set appartiene ad un apprendista il cui nome sopravvive nel libro paga delle ferrovie."
+        "Ne segnate la posizione anche in superficie. Quando trova le pagine dedicate a quella fila, lei capisce perché d’inverno suo padre scendeva due volte ogni domenica.",
+        "Sulla striscia argentata si leggono altre due iniziali. Nel libro paga trovate il nome dell’apprendista assunto quell’anno. Per far posto a entrambi i nomi il curatore stacca dal plastico la propria targhetta."
       ]
     }
   },
@@ -6998,46 +7004,51 @@
     "genre": "Strategia",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Un produttore di giocattoli deve completare l'ordine di un torneo con un laboratorio pieno di pezzi degli scacchi non corrispondenti.",
-    "cast": "Supervisore dell'officina",
+    "summary": "Hai dieci giochi di scacchi completi. Domani devono cominciare ventiquattro partite al suono della stessa campana.",
+    "cast": "Dirigi la bottega. La tua apprendista Ece e il maestro intagliatore hanno tempo fino a venerdì mattina.",
     "scenes": [
-      "Sono pronte trenta scacchiere. Dieci set mancano di un cavallo e dieci mancano di un alfiere. Il tuo miglior intagliatore potrà finire dodici pezzi entro venerdì. L'organizzatore ha bisogno di ventiquattro tabelloni giocabili alla cerimonia di apertura.",
-      "L'organizzatore srotola la disposizione dei posti a sedere sul banco di lavoro. Ad ogni tavolo segnato due giocatori si siederanno insieme al suono di una campanella. Un singolo quadrato vuoto tra le ultime file lascerebbe entrambi i giocatori in attesa mentre gli orologi dei tavoli vicini iniziavano a scorrere.",
-      "Un apprendista nota che i pezzi mancanti appartengono a colori opposti. Scambiando eserciti completi tra i set può assemblare venti scacchiere finite senza intagliare nulla. Il legno rimasto è troppo verde per lavori delicati.",
-      "L'apprendista porta i set completi alla porta. Sul banco l'intagliatore spacca un campione del legno rimanente. Una fascia scura di umidità segue il grano attraverso il punto in cui dovrebbe andare il collo sottile di un cavaliere.",
-      "Una scuola vicina offre sei set di plastica. I suoi allievi vogliono in cambio un posto nel torneo. Lo sponsor ha pagato le fotografie di un evento interamente in legno."
+      "La prima telefonata di giovedì arriva dalla sala del torneo. «Contate come pezzi anche i dischetti verdi attaccati al fondo delle scatole?» Ci metti un attimo a capire. I feltrini sono rimasti incollati. I pezzi si sono spezzati.",
+      "Tornano trenta scatole. Dieci sono complete. In dieci manca un cavallo bianco, nelle altre dieci un alfiere nero. Nel magazzino umido i coperchi si erano gonfiati. Per aprirli hanno fatto leva e rotto i pezzi. Il maestro esamina il collo di un cavallo. «Se lo incollo, alla prima mossa al giocatore resta in mano la testa».",
+      "L’organizzatore stende sul banco la pianta della sala. Quarantadue nomi sottolineati, sei posti riservati al circolo ospitante. Domani alla campana partiranno gli orologi per quarantotto giocatori. Puoi trovare riserve. Di scacchiere ne hai fin troppe. Se manca un pezzo però l’orologio resta fermo.",
+      "Ece svuota due scatole danneggiate. Da una prende tutti i neri, dall’altra tutti i bianchi. Resta un solo gioco a cui mancano un cavallo e un alfiere. Ripete l’operazione altre nove volte. Accanto alla porta ci sono venti scatole pronte.",
+      "Il maestro spacca l’ultimo blocco di carpino. Una striscia scura di umidità attraversa il punto in cui dovrà intagliare il collo del cavallo. «Sei cavalli e sei alfieri entro domattina. Quando accendono i termosifoni in sala non so come andrà». Ece gli chiede cosa può succedere. Lui le mette davanti un cavallo che si è crepato l’anno scorso.",
+      "L’insegnante di scacchi della scuola di fronte porta sei giochi di plastica. Un nome sotto ogni coperchio. «Date ai nostri ragazzi i sei inviti del circolo e tenetevi i giochi fino a domenica sera». Da settimane una delle bambine passa dopo scuola a provare sul cavallo di legno in vetrina una cavezza che ha fatto a maglia.",
+      "Lo sponsor ha pagato in anticipo le foto. Rileggi il contratto controluce. «Nelle fotografie pubblicitarie dovranno comparire solo pezzi di legno». Il regolamento dell’arbitro è su un altro foglio. I pezzi dei due colori devono avere dimensioni analoghe e distinguersi da lontano.",
+      "Ece stacca l’orologio dalla parete e lo posa sul banco. Se il maestro deve lavorare di notte glielo devi dire adesso. L’insegnante e i sei bambini aspettano l’ultimo scuolabus."
     ],
-    "mechanic": "Contare le scacchiere complete dopo ogni scambio.",
+    "mechanic": "Metti da parte ventiquattro giochi completi. Su ogni scacchiera servono tutti i bianchi e tutti i neri.",
     "tasks": [
-      "Separare la richiesta dello sponsor dalle regole del gioco."
+      "Conta i giochi recuperati abbinando i colori.",
+      "Quanti ne restano se si spaccano altri due cavalli bianchi?",
+      "Distingui i vincoli del contratto fotografico dalle regole dell’arbitro."
     ],
-    "dialogue": "Come riempirai la sala?",
+    "dialogue": "Come preparerai gli ultimi quattro tavoli?",
     "choices": [
       {
-        "action": "Prendi in prestito i set scolastici",
-        "ending": "Lo sponsor fotografa le scacchiere di legno nelle prime file. Al torneo partecipano sei alunni. Una arriva in finale e chiede di tenere il cavallo di plastica che l'ha portata a superare il primo round."
+        "action": "Prendi in prestito i sei giochi della scuola",
+        "ending": "Sistemi quattro giochi di plastica in fondo e ne dai due di riserva all’arbitro. La scuola ha i sei inviti. Mentre il fotografo riprende le prime file, la bambina della vetrina fa un doppio di cavallo a re e torre. Con quella mossa passa il primo turno. Domenica dopo la finale viene da te con il cavallo di plastica. «Se ne compro uno nuovo posso tenere questo?» L’insegnante le dice di portare anche la cavezza. Lunedì accanto alle coppe della scuola c’è un chiodo in più."
       },
       {
-        "action": "Intaglia le coppie corrispondenti",
-        "ending": "L'intagliatore completa altre sei scacchiere accoppiando i pezzi mancanti. Due si divisero nella sala asciutta. Iniziano esattamente ventiquattro partite. Lunedì l'apprendista si occupa del nuovo essiccatoio."
+        "action": "Ordina sei coppie al maestro",
+        "ending": "All’alba Ece chiude altre sei scatole. Dei ventisei giochi consegnati, due si ritrovano prima di mezzogiorno con un cavallo bianco crepato nello stesso punto. Li metti da parte. Alla campana cominciano ventiquattro partite. Ogni volta che il giocatore in fondo allunga la mano verso il cavallo il maestro chiude gli occhi. Lunedì consegna a Ece la chiave dell’essiccatoio. All’anello è appesa una testa di cavallo spaccata in due."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Trova i colori mancanti",
-      "action": "Quali pezzi possono essere scambiati senza lasciare al giocatore due armate dello stesso colore?",
+      "goal": "Controlla i colori un’ultima volta",
+      "action": "Quale scambio lascia una parte bianca e una nera su entrambe le scacchiere?",
       "investigation": {
-        "clue": "All'estremità della panchina due re di legno identici si fronteggiano su una scacchiera vuota. Un arbitro del torneo ne gira silenziosamente uno per controllare il colore della sua base.",
+        "clue": "Prima di attaccare il feltro bisogna far asciugare la vernice. Ece ha disegnato un sole sotto il re bianco e una luna sotto quello nero.",
         "options": [
-          "Due eserciti bianchi per una tavola",
-          "Completa eserciti dello stesso colore"
+          "I bianchi della prima con i neri della seconda",
+          "I neri della prima con i neri della seconda"
         ],
         "answer": 1
       },
-      "discovery": "L'apprendista stende un panno scuro sotto i pezzi neri. Un cavallo mancante su una scacchiera e un alfiere mancante su un'altra possono essere raggruppati tra i set incompleti.",
+      "discovery": "Ece posa i pezzi con la luna su un panno chiaro e quelli col sole su un panno scuro. Lo scambio incrociato lascia due soli insieme. Scambiando i neri fra loro resta un sole e una luna su ogni tavolo.",
       "consequences": [
-        "Gli scolari utilizzano i pezzi di ricambio per allestire un tavolo pratica. La finalista più giovane mostra all'intagliatore la prima mossa che ha imparato lì.",
-        "L'apprendista conserva la stoffa e controlla ogni nuovo set su di essa. Uno sguardo agli spazi vuoti coglie un errore prima che la vernice si asciughi."
+        "I bambini portano i panni a scuola. Il venerdì la più piccola fa la prima mossa in allenamento se conta e dispone i pezzi da sola.",
+        "Ece nota due lune nell’ultima scatola e sostituisce il re di riserva finito lì per sbaglio prima che parta il camion. La settimana dopo ricama il sole e la luna agli angoli dei panni."
       ]
     }
   },

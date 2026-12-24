@@ -6941,103 +6941,114 @@
   },
   {
     "id": "ceiling-garden",
-    "title": "Blumen an der Decke",
+    "title": "Blumen an der Höhlendecke",
     "category": "exploration",
     "genres": [],
     "genre": "Entdeckungen",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Ein Höhlenforscher entdeckt eine kopfüber wachsende Wiese unter einem Eisenbahndurchschnitt.",
-    "cast": "Höhlenführer",
+    "summary": "Unter den Gleisen wächst eine Wiese kopfüber. Oben wartet ein Lastwagen mit Schotter für den Schacht, durch den die Sonne hereinfällt.",
+    "cast": "Du führst Gruppen durch Höhlen. Der Bautrupp der Bahn will wissen, wohin ein alter Lüftungsschacht führt.",
     "scenes": [
-      "Ihr Scheinwerfer fängt eine gelbe Blume ein, die aus einer Ritze hängt. Weiter im Inneren neigen sich Hunderte von Stängeln zu einem hellen Streifen auf dem Höhlenboden. Der nächste Eingang liegt weit hinter Ihnen.",
-      "Eine Motte verlässt die gelbe Blüte und lässt sich auf dem Streifen nieder. Sein Schatten wandert an der Wand in die falsche Richtung für ein vom Eingang kommendes Licht. In der Nähe der Decke teilt sich der Schatten in drei Teile, und jeder zittert, während die Motte ihre Flügel öffnet.",
-      "Sie schalten die Lampe aus. Sonnenlicht strömt durch einen schmalen Schacht, trifft auf eine weiße Steinplatte und breitet sich über die Decke aus. In der Nähe des Spiegelbildes hat jemand kleine Spiegel im Staub angebracht.",
-      "Eine Spur rostiger Unterlegscheiben führt von einem Spiegel zum nächsten. Unter dem letzten ist im trockenen Staub ein Quadrat aus grünem Filz erhalten geblieben. Es trägt die Umrisse eines fehlenden Werkzeugs und den schwachen Stempel einer Eisenbahnwerkstatt.",
-      "Ein Spiegel trägt die Initialen eines Eisenbahngärtners, der aus den Aufzeichnungen des Dorfes verschwunden ist. Draußen bereiten sich Arbeiter darauf vor, den Schacht mit Kies zu füllen."
+      "Am Eingang geben sie dir ein Stück Kreide und einen alten Schlüssel. Laut Plan endet der Gang sechs Schritte hinter dem Eisentor. Beim sechsten Schritt tastest du mit dem Fuß nach der Wand. Ein Blatt streift deine Stiefelspitze.",
+      "Das Licht deiner Stirnlampe fällt auf eine gelbe Blüte, die aus einem Riss hängt. Weiter hinten neigen sich Hunderte von Stängeln einem hellen Streifen am Boden zu. Der Eingang liegt weit hinter dir.",
+      "Ein Nachtfalter fliegt von der Blüte auf den Streifen. Sein Schatten wandert die Wand hoch, in die falsche Richtung für Licht vom Eingang. Kurz vor der Decke teilt er sich in drei Schatten. Wenn der Falter die Flügel ausbreitet, zittern alle drei.",
+      "Du schaltest die Lampe aus. Ein Schatten verschwindet. Die beiden anderen bleiben. Tageslicht fällt durch einen engen Schacht auf eine weiße Steinplatte. Jemand hat kleine Spiegel darum aufgestellt. Hältst du nacheinander dein Notizbuch davor, kannst du die Schatten einzeln von der Wand wischen.",
+      "Vom ersten bis zum letzten Spiegel zieht sich eine Spur rostiger Unterlegscheiben. Am Fuß des letzten liegt ein Stück grüner Filz. Ein halbmondförmiges Werkzeug mit feinen Kerben am Rand hat einen Abdruck hinterlassen. Dein Daumen verdeckt den kleinen Stempel der Bahnwerkstatt.",
+      "Du beschreibst das Werkzeug über Funk. Eine Frau lacht. »Papas Winkelmesser. Ich dachte früher, er misst damit sonntagmorgens die Rosen am Bahnhof.« Sie hat dem Bautrupp das Mittagessen gebracht. Bei ihr zu Hause hält das Werkzeug seit Jahren das verzogene Küchenfenster offen.",
+      "Hinten auf dem letzten Spiegel findest du die Initialen ihres Vaters. Er war der letzte Gärtner der Bahn. Auf alten Fotos sei neben den Gleisen immer dasselbe Rechteck kahl, erzählt sie. »Wenn ich da drauftrat, schimpfte Mama. Ich hab da nie was wachsen sehen.«",
+      "Über dir klappert es. Sie haben die Heckklappe entriegelt. Du bittest über Funk um Aufschub. Es wird still. Neben deiner Hand liegt gelber Blütenstaub. Seit du hier bist, ist der Lichtfleck auf dem weißen Stein eine Handbreit gewandert.",
+      "Bis der Mittagszug kommt, musst du zeigen, warum der Schacht offen bleiben soll. Die Tochter des Gärtners wartet oben am kahlen Fleck. Hier unten nähert sich das Licht vom letzten Spiegel der Spitze des Halbmonds im Filz."
     ],
-    "mechanic": "Verfolgen Sie den Weg des Sonnenlichts.",
+    "mechanic": "Zeige den Weg des Lichts zur Decke, ohne die Spiegel zu bewegen.",
     "tasks": [
-      "Identifizieren Sie den Gegenstand, der die Blumen im Winter am Leben hält."
+      "Schalte die Lampe aus und zähle die übrigen Schatten des Falters.",
+      "Vergleiche den Abdruck mit dem Werkzeug des Gärtners.",
+      "Dokumentiere vor dem Mittagszug das Beet oder den Lichtweg."
     ],
-    "dialogue": "Wie schützen Sie die Wiese?",
+    "dialogue": "Was zeigst du dem Bautrupp?",
     "choices": [
       {
-        "action": "Folgen Sie den Wurzeln",
-        "ending": "Die Wurzeln führen zu einem verlassenen Saatbeet oberhalb des Tunnels. Die Tochter des Gärtners bringt seine Pflanznotizen. Gemeinsam überzeugen Sie die Bahn, den Schacht mit einem transparenten Gitter abzudecken."
+        "action": "Den Ursprung der Wurzeln suchen",
+        "ending": "Neben einem Wurzelbüschel erscheint die weiße Spitze der Kreide, die sie oben in die Erde schiebt. Das kahle Rechteck leuchtet an der Höhlendecke gelb. Sie lässt den Mittagszug fahren und holt das Heft ihres Vaters. Neben jedem Pflanzdatum steht, wie viele Stufen er hinabgestiegen ist. Der Bautrupp sichert den Schacht mit einem lichtdurchlässigen Gitter. Am nächsten Sonntag erwartet sie dich am Bahnhof. Sie hat zwei Knieschoner dabei. »Heute jäten wir.«"
       },
       {
-        "action": "Studieren Sie die Spiegel",
-        "ending": "Sie zeichnen auf, wie jeder Spiegel einen anderen Nachmittagsstrahl einfängt. Ein örtliches Museum baut ein funktionierendes Modell. Besucher können jetzt zusehen, wie sich die Blumen verwandeln, ohne die Höhle zu stören."
+        "action": "Die Lichtflecken der Spiegel einzeichnen",
+        "ending": "Du schneidest einen Winkelmesser aus Papier aus. Am Rand vermerkst du, wie viele Minuten der Schatten bis zur letzten Blüte braucht. Der Bautrupp spart den Schacht beim Aufschütten aus. Im Winter baut ihr im Bahnhofsmuseum ein Modell mit denselben Winkeln. Ein Kind hält die Lampe von der falschen Seite hin. Die Blumen werden dunkel. Es schiebt eine Hand dazwischen und lenkt das Licht wieder an die Decke. Davon erzählt es zu Hause am längsten."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Erstellen Sie den Winterstrahl neu",
-      "action": "Welche Einstellung imitiert die Wintersonne zur gleichen Stunde?",
+      "goal": "Bring im Winter Licht in die hintere Reihe",
+      "action": "Wohin bewegst du die Lampe, um den Sonnenstand im Winter zur selben Stunde nachzustellen?",
       "investigation": {
-        "clue": "Ein altes Messingscharnier an einem Spiegel hat zwei Anschläge. In der unteren Kerbe, weit entfernt vom nächsten grünen Fleck, ist ein Stück getrocknetes Gras eingeklemmt.",
+        "clue": "Das Messingscharnier hat zwei Raststellungen. In der unteren Kerbe steckt ein trockener Grashalm. In der oberen ist die Staubschicht unberührt.",
         "options": [
-          "Senken Sie die Lampe in Richtung Horizont",
-          "Heben Sie die Lampe direkt über den Kopf"
+          "Tiefer, zum Horizont hin",
+          "Senkrecht über den Spiegel"
         ],
         "answer": 0
       },
-      "discovery": "In einem niedrigeren Winkel überspringt das Licht den Sommerspiegel und trifft auf einen kleinen silbernen Streifen hinter den Wurzeln. Eine Reihe heller Blätter fängt das Spiegelbild ein.",
+      "discovery": "Der flache Strahl geht über den Sommerspiegel hinweg und trifft einen schmalen Silberstreifen hinter den Wurzeln. Zwischen den blassen Blättern zeichnet sich eine zweite Reihe ab.",
       "consequences": [
-        "Oberhalb der Höhle entdecken Sie ein zweites Saatbett. Es erhält nur dann Licht, wenn der untere Spiegel verwendet wird.",
-        "Die Initialen tauchen in der winterlichen Spiegelung zweimal auf. Der zweite Satz gehört einem Lehrling, dessen Name im Lohnbuch der Eisenbahn überliefert ist."
+        "Auch die zweite Reihe markiert ihr oben. Als sie die zugehörigen Seiten findet, versteht sie, warum ihr Vater im Winter jeden Sonntag zweimal hinunterging.",
+        "Auf dem Silberstreifen werden zwei weitere Anfangsbuchstaben sichtbar. Im Lohnbuch findet ihr den Lehrling, der in jenem Jahr anfing. Für beide Namen nimmt der Museumsleiter sein eigenes Schild vom Modell."
       ]
     }
   },
   {
     "id": "chess-factory",
-    "title": "Der letzte Holzspringer",
+    "title": "Der letzte Springer aus Holz",
     "category": "strategy",
     "genres": [],
     "genre": "Strategie",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Ein Spielzeughersteller muss einen Turnierauftrag mit einer Werkstatt voller nicht übereinstimmender Schachfiguren abschließen.",
-    "cast": "Werkstattleiter",
+    "summary": "Zehn Schachspiele sind vollständig. Morgen sollen auf ein Glockenzeichen vierundzwanzig Partien beginnen.",
+    "cast": "Du leitest die Werkstatt. Dein Lehrling Ece und der Schnitzmeister haben bis Freitagmorgen Zeit.",
     "scenes": [
-      "Dreißig Bretter sind fertig. In zehn Sätzen fehlt ein Springer und in zehn Sätzen fehlt ein Läufer. Ihr bester Schnitzer kann bis Freitag zwölf Stücke fertigstellen. Der Veranstalter benötigt zur Eröffnungsfeier 24 spielbare Spielbretter.",
-      "Der Organisator rollt den Sitzplan über die Werkbank. An jedem markierten Tisch setzen sich beim Klang einer Glocke zwei Spieler gemeinsam hin. Ein einziges leeres Feld in den hinteren Reihen würde beide Spieler warten lassen, während die Uhren an den Nachbartischen zu laufen begannen.",
-      "Ein Lehrling bemerkt, dass die fehlenden Teile zu entgegengesetzten Farben gehören. Durch den Austausch kompletter Armeen zwischen den Sets kann sie zwanzig fertige Bretter zusammenbauen, ohne etwas zu schnitzen. Das übrig gebliebene Holz ist zu grün für feine Arbeiten.",
-      "Der Lehrling trägt die kompletten Sets zur Tür. Auf der Bank spaltet der Schnitzer eine Probe des verbleibenden Holzes. Ein dunkler Feuchtigkeitsstreifen folgt dem Korn direkt durch die Stelle, wo der schlanke Hals eines Ritters hin müsste.",
-      "Eine benachbarte Schule bietet sechs Plastiksets an. Die Schüler verlangen im Gegenzug Plätze im Turnier. Der Sponsor hat die Fotos einer komplett aus Holz gefertigten Veranstaltung bezahlt."
+      "Am Donnerstag ruft als Erstes jemand aus dem Turniersaal an. »Zählen die grünen Kreise unten in den Kästen bei euch auch als Figuren?« Du brauchst einen Moment. Die Filzfüße kleben am Kastenboden. Die Figuren sind abgebrochen.",
+      "Dreißig Kästen kommen zurück. Zehn sind vollständig. In zehn fehlt je ein weißer Springer, in den übrigen zehn je ein schwarzer Läufer. Im feuchten Lager waren die Deckel aufgequollen. Beim Aufhebeln ging das Holz zu Bruch. Der Meister betrachtet einen Hals. »Wenn ich den leime, hat einer beim ersten Zug den Kopf in der Hand.«",
+      "Der Turnierleiter breitet den Sitzplan auf der Werkbank aus. Zweiundvierzig Namen sind unterstrichen, sechs Plätze für den gastgebenden Verein reserviert. Morgen laufen auf das Glockenzeichen die Uhren für achtundvierzig Spieler an. Ersatzspieler findest du. Bretter gibt es genug. Fehlt eine Figur, bleibt die Uhr stehen.",
+      "Ece leert zwei beschädigte Kästen aus. Aus einem nimmt sie alle schwarzen Figuren, aus dem anderen alle weißen. Zurück bleibt ein Spiel, dem ein Springer und ein Läufer fehlen. Neunmal wiederholt sie das Ganze. An der Tür stehen jetzt zwanzig fertige Kästen.",
+      "Der Meister spaltet den letzten Block Hainbuche. Ein dunkler Feuchtigkeitsstreifen läuft genau durch den künftigen Hals des Springers. »Bis morgen früh schaffe ich sechs Springer und sechs Läufer. Was passiert, wenn im Saal die Heizung angeht, weiß ich nicht.« Ece fragt, wie schlimm es kommen kann. Er legt ihr einen Springer hin, der letzten Winter gerissen ist.",
+      "Der Schachlehrer von gegenüber bringt sechs Kunststoffspiele. In jedem Deckel steht ein Kindername. »Gebt unserer Schule die sechs Einladungen des Vereins. Dann könnt ihr die Spiele bis Sonntagabend behalten.« Ein Mädchen kommt seit Wochen nach der Schule vorbei, um dem Holzspringer im Schaufenster ein selbst gestricktes Halfter anzuprobieren.",
+      "Der Sponsor hat die Fotos im Voraus bezahlt. Du hältst den Vertrag ans Licht. »Auf Werbeaufnahmen dürfen nur Holzfiguren zu sehen sein.« Auf einem anderen Blatt stehen die Turnierregeln. Die Figuren beider Seiten müssen in der Größe zusammenpassen und auch von weitem farblich zu unterscheiden sein.",
+      "Ece nimmt die Wanduhr ab und stellt sie auf die Werkbank. Wenn der Meister die Nacht durcharbeiten soll, musst du es ihm jetzt sagen. Der Lehrer wartet mit sechs Kindern auf den letzten Schulbus."
     ],
-    "mechanic": "Zählen Sie nach jedem Austausch komplette Bretter.",
+    "mechanic": "Stell vierundzwanzig Spiele bereit. Auf jedem Brett müssen beide Farben vollständig sein.",
     "tasks": [
-      "Trennen Sie die Anfrage des Sponsors von den Spielregeln."
+      "Zähl, wie viele Spiele sich durch die neue Zuordnung retten lassen.",
+      "Wie viele bleiben, wenn zwei weitere weiße Springer reißen?",
+      "Unterscheide den Fotovertrag von den Turnierregeln."
     ],
-    "dialogue": "Wie füllen Sie die Halle?",
+    "dialogue": "Wie bestückst du die letzten vier Tische?",
     "choices": [
       {
-        "action": "Leihen Sie sich die Schulsets aus",
-        "ending": "Der Sponsor fotografiert die Holzbretter in den ersten Reihen. Sechs Schüler nehmen am Turnier teil. Eine erreicht das Finale und bittet darum, den Plastikritter zu behalten, der sie durch die erste Runde gebracht hat."
+        "action": "Sechs Spiele von der Schule leihen",
+        "ending": "Vier Kunststoffspiele kommen nach hinten, zwei zum Schiedsrichter als Ersatz. Die Schule erhält sechs Einladungen. Während der Fotograf vorn arbeitet, nimmt das Mädchen vom Schaufenster hinten mit dem Springer König und Turm in die Gabel. Damit gewinnt sie die erste Runde. Nach dem Finale am Sonntag kommt sie mit dem Plastikspringer zu dir. »Wenn ich einen neuen kaufe, darf ich den hier behalten?« Der Lehrer bittet sie, das Halfter mitzubringen. Am Montag kommt ein weiterer Nagel neben die Schulpokale."
       },
       {
-        "action": "Schnitze passende Paare",
-        "ending": "Der Schnitzer vervollständigt sechs weitere Bretter, indem er die fehlenden Teile paart. Zwei trennten sich in der Trockenhalle. Es beginnen genau vierundzwanzig Spiele. Am Montag übernimmt der Azubi die Leitung des neuen Trockenraums."
+        "action": "Sechs Paare schnitzen lassen",
+        "ending": "Bei Tagesanbruch schließt Ece sechs weitere Deckel. Von den sechsundzwanzig Spielen im Saal haben vor Mittag zwei einen Riss am weißen Springer, beide an derselben Stelle. Du stellst die zwei Kästen beiseite. Die Glocke läutet und vierundzwanzig Partien beginnen. Bei jedem Griff zum Springer am letzten Tisch kneift der Meister die Augen zu. Am Montag gibt er Ece den Schlüssel zum Trockenraum. Am Ring hängt ein gespaltener Pferdekopf."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Finden Sie die fehlenden Farben",
-      "action": "Welche Teile können ausgetauscht werden, ohne dass ein Spieler zwei gleichfarbige Armeen hat?",
+      "goal": "Prüfe zum Schluss die Farben",
+      "action": "Bei welchem Tausch bleibt auf beiden Brettern je eine weiße und eine schwarze Seite?",
       "investigation": {
-        "clue": "Am Ende der Bank stehen sich zwei identische Holzkönige auf einem leeren Brett gegenüber. Ein Turnierfunktionär dreht eines davon leise um, um die Farbe seiner Basis zu überprüfen.",
+        "clue": "Bevor der Filz draufkommt, muss der Lack trocknen. Ece hat unter den weißen König eine Sonne gemalt und unter den schwarzen einen Mond.",
         "options": [
-          "Zwei weiße Armeen für ein Spielbrett",
-          "Komplette Armeen derselben Farbe"
+          "Weiß vom ersten Brett gegen Schwarz vom zweiten",
+          "Schwarz vom ersten Brett gegen Schwarz vom zweiten"
         ],
         "answer": 1
       },
-      "discovery": "Der Lehrling legt dunkles Tuch unter die schwarzen Stücke. Ein fehlender Springer auf einem Brett und ein fehlender Läufer auf einem anderen können den unvollständigen Sätzen zugeordnet werden.",
+      "discovery": "Ece stellt die Mondfiguren auf helles Tuch, die Sonnenfiguren auf dunkles. Beim Tausch über Kreuz stehen zwei Sonnen zusammen. Bei Schwarz gegen Schwarz hat jedes Brett eine Sonne und einen Mond.",
       "consequences": [
-        "Aus den Ersatzteilen bauen die Schüler einen Übungstisch auf. Die jüngste Finalistin zeigt der Schnitzerin den ersten Zug, den sie dort gelernt hat.",
-        "Der Lehrling behält das Tuch und überprüft jedes neue Set darauf. Ein Blick auf die leeren Stellen erkennt einen Fehler, bevor der Lack trocknet."
+        "Die Kinder nehmen die Tücher mit zur Schule. Wenn die Jüngste freitags selbst nachzählt und aufbaut, darf sie beim Training den ersten Zug machen.",
+        "Im letzten Kasten entdeckt Ece zwei Monde. Noch vor der Abfahrt tauscht sie den falsch verpackten Ersatzkönig aus. Nächste Woche stickt sie Sonne und Mond in die Tuchecken."
       ]
     }
   },
