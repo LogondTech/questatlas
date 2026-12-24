@@ -7460,45 +7460,51 @@
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
     "summary": "Bir müzisyen mazgala diyapazonunu düşürüyor. Ses pazarın karşı ucundan geliyor.",
-    "cast": "Kent kâşifi",
+    "cast": "Eski pazar yerinin rölövesini çıkarıyorsun. Sabah eline tutuşturulan kayıp eşya tarifinde bir sesin nasıl tanınacağı yazıyor.",
     "scenes": [
-      "Balık tezgâhlarının altından aynı notayı duydun. Satıcılardan biri gevşek bir döşeme taşını kaldırdı. Altında her basamağında aynı kavisli yara olan bir merdiven çıktı.",
-      "Balıkçı, sepetin kıvrık sapını ilk oyuğa sürüyor. Biraz bol geliyor. Sonraki basamakta oyuk duvara yakın yerde derinleşmiş. Sanki aşağıdan her çekilişinde ağır bir yük içeri savrulmuş.",
-      "Pazar bekçisiyle tonozlu bir odaya indin. Duvar boyunca omuz hizasında demir halkalar var. Meydanın taşlarını üstlerine gemi adları kazınmış kirişler taşıyor.",
+      "Diyapazonun bir dişinde kırmızı bir iplik, sapında iki çentik varmış. «Onu düşürdüğümde köprü tarafında duruyordum» diyor müzisyen. «Eğilip mazgala baktım. Ses arkamdan geldi. Ta balıkçıların oradan.»",
+      "Balıkçı kadının tezgâhında buz daha yeni erimeye başlamış. Ablası fiyat yazdığı tahtayla döşemeye iki kere vuruyor. Meydanın öte ucundaki müzisyen iki parmağını havaya kaldırıyor. Bu kez yanındaki balık kasasına vuruyor. Adamın eli inmiyor, başı başka tarafa dönüyor.",
+      "Tezgâhı yana çekince altından bir kapak çıkıyor. Kulpu taşa gömülü. Pazar bekçisi anahtarları arasından üçgen uçlu olanı seçiyor. Çevirmeden önce kâğıdına bakıyor. «Senin çizimde buradan ne geçiyor?» Çizimde orası dümdüz toprak.",
+      "Belediye ekibi geçidi kontrol ettikten sonra bekçiyle birlikte ilk sahanlığa iniyorsun. Her basamağın kenarında kavisli bir oyuk var. Balıkçının sana uzattığı sepetin sapı ilk oyuğun içinde oynuyor. Aşağı indikçe iz duvara sokuluyor, daralıp derinleşiyor.",
+      "Sahanlığın karşısında tonozlu bir boşluk açılıyor. Omuz hizanda demir halkalar sıralı. Başının üstündeki kirişlerin birinde «Seher» yazıyor. Yanındakinde «Seher II». Bu adları taşıyan iki teknenin fotoğrafı pazar kahvesinin duvarında asılı.",
       "Kirişler arasından sığ bir taş oluğa su sızıyor. Suyla birlikte merdivenden gelen ışıkta para gibi parlayan bir balık pulu düşüyor. Oluk pulu bir elden biraz geniş bir kemerin altına taşıyor.",
-      "Dar bir açıklıktan tuzlu hava geliyor. Suyun eriştiği en yüksek çizginin hemen üstünde kil tabletler yığılmış. Zeminden su sızmaya başladı."
+      "Pulu fenerin ışığında izlerken kırmızı bir iplik görüyorsun. Diyapazon, mazgaldan aşağı inen eğimli oluğun sonunda taşla demir arasına sıkışmış. Bekçi onu çıkarıp sana veriyor. Sapındaki iki çentiği başparmağınla yokluyorsun. Taşa yakın konuşunca kendi sesini bile merdivenin başından duyuyorsun.",
+      "Son halkayla duvar arasında küçük bir raf var. Üst üste dizilmiş pişmiş toprak levhaların kenarlarında balık, sepet ve el biçimleri seçiliyor. En üsttekinin bir köşesi eksik. Bekçi okuma yazma bilmeyen hamalların eskiden yüklerini böyle saydıklarını annesinden duymuş.",
+      "Taşların arasından su sızmaya başlayınca yukarı çıkıyorsunuz. Ekip, girişe bıraktığı kamerayı birazdan toplayacak. Görüntüyü geniş tutarsan halkaların hepsini aynı kareye sığdırabilirsin. Kamerayı levhalara odaklarsan yazıları okuyabilirsin. Yukarıda balıkçı kadın elindeki tebeşirle tezgâhına bugünkü fiyatları yazıyor."
     ],
-    "mechanic": "Halkalar arasındaki mesafeyi ölç.",
+    "mechanic": "Meydanın altında sesin nasıl yol aldığını ve burada kimlerin çalıştığını araştır.",
     "tasks": [
-      "Basamakların neden tek yandan aşındığını düşün."
+      "Döşemeye ve kasaya vurulduğunda müzisyenin verdiği tepkileri karşılaştır.",
+      "Sepet sapının neden oyuklara tam oturmadığını incele.",
+      "Halkaların yerini Seher’in fotoğrafıyla karşılaştır."
     ],
     "dialogue": "Önce neyi kayda alacaksın?",
     "choices": [
       {
-        "action": "Odanın planını çiz",
-        "ending": "Halkaların arası eski balıkçı teknelerinin enine uyuyor. Meydan korunaklı bir limanın üzerine kurulmuş. Şimdi alışverişe gelenler cam bir döşemeden, dedelerinin balıkları boşalttığı merdiveni görebiliyor."
+        "action": "Tonozun altını tek karede çek",
+        "ending": "Kahvedeki fotoğrafta Seher ile Seher II yan yana, başları rıhtıma dönük. İki teknenin arasındaki bağlama halkası bugünkü merdivenin tam hizasında. Çiziminde düz toprağı silip küçük bir liman çiziyorsun. Aylar sonra pazarın zeminine merdiveni gösteren bir cam yerleştiriliyor. Müzisyen ilk sabah diyapazonunu cebine koyup avucunu cama dayıyor. Aşağıdaki rehber onun avucuna denk gelen taşı iki kere tıklatıyor."
       },
       {
-        "action": "Tabletleri fotoğrafla",
-        "ending": "Tabletlerde tekneleri merdivenden çeken kadınların ücretleri yazıyor. İsimleri pazarın tabelalarına döndü. Müzisyen diyapazonunu yüz yıldır halatların sürtündüğü bir olukta buldu."
+        "action": "Levhalardaki hesapları yakınlaştır",
+        "ending": "Bir sepetin yanında üç çentik ve bir ad var. Balıkçı kadın, büyükannesinin ücret defterini getiriyor. Üç sepetlik taşıma ücretiyle adı aynı satırda. İki kız kardeş, teknelerden sepetleri halatla yukarı çeken kadınların adlarını tek tek buluyor. Ertesi sabah fiyat tahtasının altında yeni bir satır açılmış. «Bu tezgâha ilk balığı getirenler.» Listenin ilk sırasında büyükanneleri var."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Eski su seviyesini belirle",
-      "action": "Yanaşan tekneler duvarda nasıl bir iz bırakmış olabilir?",
+      "goal": "Teknelerin bordasının değdiği yeri bul",
+      "action": "Hangi iz, teknelerin yanaşıp kalkarken aynı duvara sürtündüğünü düşündürüyor?",
       "investigation": {
-        "clue": "Diyapazon öyle bir yere düşmüş ki her nota ayak bileği hizasından geri dönüyor. Diz çökünce taşların arasından soğuk bir esinti geliyor.",
+        "clue": "Bir duvar kireçle kaplı. Öbüründe, demir halkaların hemen altında taşların yalnızca çıkıntılı yüzleri parlıyor. Her iki duvarın da dibinde ince bir tuz çizgisi var.",
         "options": [
-          "Bağlama halkalarının yanındaki aşınmış şerit",
-          "Pazar tezgâhlarının yeni boyası"
+          "Halkaların altındaki kesik kesik parlayan şerit",
+          "İki duvarın dibinde de görülen tuz çizgisi"
         ],
         "answer": 0
       },
-      "discovery": "Duvar boyunca ahşap küpeşte yüksekliğinde koyu bir şerit uzanıyor. Diyapazon halkaya değince ses bütün şerit boyunca ilerliyor.",
+      "discovery": "Eski fotoğrafta Seher’in bordası, parlayan şeridin tam hizasında. Tekneyle duvarın arasına asılmış eski bir lastik, şeritteki ilk boşluğa denk geliyor.",
       "consequences": [
-        "Kesit çiziminde eski su çizgisi pazarın zemininin altında kalıyor. Balıkçılar rıhtımın eski kıvrımını hemen tanıyor.",
-        "Tabletlerdeki ödemeleri artık halkalarla eşleştirebiliyorsun. Duvarın en çok aşındığı yerlerde aynı isimler tekrar tekrar karşına çıkıyor."
+        "Çizdiğin kesite lastiğin çapını da ekliyorsun. Balıkçılar, rıhtımın tam nerede kıvrıldığını camın üstünde diz çöküp parmaklarıyla gösteriyor.",
+        "En parlak iki bölümün üstündeki halkalarla levhalarda aynı işaretler var. Kız kardeşler, büyükannelerinin hangi iki tekneden yük aldığını da tahtaya yazıyor."
       ]
     }
   },

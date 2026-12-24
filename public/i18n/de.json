@@ -7459,46 +7459,52 @@
     "genre": "Entdeckungen",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Ein Straßenmusiker lässt eine Stimmgabel durch einen Abfluss fallen und hört sie über den Markt klingeln.",
-    "cast": "Stadtforscher",
+    "summary": "Einem Straßenmusiker fällt die Stimmgabel durch ein Abflussgitter. Er hört sie am anderen Ende des Marktes klingen.",
+    "cast": "Du zeichnest einen maßgenauen Plan des alten Marktes. Heute Morgen drückt man dir eine Verlustanzeige in die Hand. Darin steht, woran du einen Ton erkennst.",
     "scenes": [
-      "Der Zettel kommt unter den Fischständen hervor. Ein Verkäufer hebt einen losen Pflasterstein hoch und bringt eine Treppe zum Vorschein. Jedes trägt am Rand die gleiche gebogene Narbe.",
-      "Der Verkäufer führt den gebogenen Griff eines Fischkorbs entlang der ersten Narbe. Es sitzt locker. Auf der nächsten Stufe ist die Rille auf der der Wand zugewandten Seite tiefer, als ob eine schwere Last jedes Mal nach innen geschwungen wäre, wenn sie von unten hochgezogen würde.",
-      "Mit dem Marktwärter steigen Sie in eine gewölbte Kammer hinab. Eisenringe säumen die Wände auf Schulterhöhe. Das darüber liegende Pflaster ruht auf Holzbalken, auf denen Schiffsnamen angebracht sind.",
-      "Zwischen den Balken fällt ein Rinnsal Wasser in einen flachen Steinkanal. Eine Fischschuppe kommt mit ihr herab, hell wie eine Münze im Licht der Treppe. Der Kanal führt es unter einem Bogen, der kaum breiter als eine Hand ist, außer Sichtweite.",
-      "Am anderen Ende lässt eine schmale Öffnung salzige Luft einatmen. Ein Stapel Tontafeln liegt knapp über der Hochwassermarke. Die Flut steigt durch den Boden."
+      "Ein roter Faden an einer Zinke, zwei Kerben im Griff. „Ich stand drüben an der Brücke, als sie mir runterfiel“, sagt der Musiker. „Ich bücke mich, schaue durchs Gitter. Da hör ich sie hinter mir. Ganz da hinten bei den Fischständen.“",
+      "Das Eis auf der Theke der Fischhändlerin hat kaum zu schmelzen begonnen. Ihre Schwester klopft mit der Kante der Preistafel zweimal aufs Pflaster. Am anderen Ende des Platzes hält der Musiker zwei Finger hoch. Sie klopft auf die Fischkiste. Die Finger bleiben oben, er schaut schon woandershin.",
+      "Ihr schiebt den Stand zur Seite. Unter der Theke liegt eine Klappe mit einem im Stein versenkten Griff. Der Marktwärter sucht einen Dreikantschlüssel heraus. Bevor er ihn dreht, schaut er auf deine Zeichnung. „Was verläuft denn da unten?“ Auf deinem Plan ist da fester Boden.",
+      "Nachdem die Leute von der Stadt den Zugang geprüft haben, steigst du mit dem Wärter bis zum ersten Absatz hinab. In jede Stufenkante hat sich eine gebogene Rille gegraben. Der Korbhenkel, den dir die Fischhändlerin reicht, hat in der obersten Rille Spiel. Weiter unten rücken die Rillen näher an die Wand, werden schmaler und tiefer.",
+      "Vom Absatz aus blickst du in ein Gewölbe. An der Wand sitzen eiserne Ringe in Schulterhöhe. Auf dem Balken über dir steht Seher. Auf dem nächsten Seher II. Ein Foto von zwei Booten mit diesen Namen hängt im Marktcafé.",
+      "Zwischen den Balken tröpfelt Wasser in eine flache Steinrinne. Eine Fischschuppe fällt mit hinunter und glänzt im Licht von der Treppe wie eine Münze. Das Wasser trägt sie unter einen kaum handbreiten Bogen.",
+      "Du folgst ihr mit der Lampe und siehst einen roten Faden aufblitzen. Am Ende der Rinne, die vom Gitter herabführt, steckt die Stimmgabel zwischen Stein und Eisen. Der Wärter löst sie. Du fährst mit dem Daumen über die beiden Kerben. Wenn du dicht am Stein sprichst, kommt deine eigene Stimme von oben an der Treppe zurück.",
+      "Hinter dem letzten Ring ist ein schmaler Sims. Auf den Kanten der gestapelten gebrannten Tontafeln erkennst du Fische, Körbe und Hände. Der obersten fehlt eine Ecke. Die Mutter des Wärters hat ihm erzählt, dass die Lastenträger, die nicht lesen konnten, so ihre Fuhren zählten.",
+      "Als Wasser durch die Fugen sickert, geht ihr wieder hinauf. Gleich holt die Stadt ihre Kamera am Eingang ab. Mit dem Weitwinkel bekommst du alle Ringe aufs Bild. Zoomst du heran, kannst du die Schrift auf den Tafeln lesen. Oben schreibt die Fischhändlerin mit Kreide die Tagespreise an."
     ],
-    "mechanic": "Messen Sie den Abstand der Ringe.",
+    "mechanic": "Finde heraus, wie der Ton den Platz überquert und wer früher darunter gearbeitet hat.",
     "tasks": [
-      "Finden Sie heraus, warum die Stufen einseitig abgenutzt sind."
+      "Vergleiche die Reaktion auf das Klopfen auf Stein und Holz.",
+      "Prüfe, wie der Korbhenkel in die Rillen passt.",
+      "Vergleiche die Lage der Ringe mit dem Foto der Seher."
     ],
-    "dialogue": "Was werden Sie zuerst dokumentieren?",
+    "dialogue": "Was hältst du zuerst fest?",
     "choices": [
       {
-        "action": "Zeichne die Kammer",
-        "ending": "Die Ringe entsprechen der Breite alter Fischerboote. Der Platz wurde über einem geschützten Hafen errichtet. Durch eine Glasscheibe können Käufer jetzt die Stufen sehen, auf denen ihre Großeltern den Morgenfang abgeladen haben."
+        "action": "Das ganze Gewölbe aufnehmen",
+        "ending": "Auf dem Foto im Café liegen Seher und Seher II nebeneinander, den Bug zum Kai. Der Ring zwischen ihnen liegt genau in der Flucht der Treppe. Du radierst den festen Boden weg und zeichnest einen kleinen Hafen. Monate später gibt eine Glasplatte im Pflaster den Blick auf die Treppe frei. Am ersten Morgen steckt der Musiker die Stimmgabel ein und legt die Hand aufs Glas. Der Mann, der unten die Führung macht, klopft zweimal auf den Stein unter der Handfläche."
       },
       {
-        "action": "Fotografieren Sie die Tabletten",
-        "ending": "Auf den Tafeln sind Zahlungen an Frauen verzeichnet, die Boote die Stufen hinaufschleppten. Ihre Namen kehren auf die Marktschilder zurück. Der Musiker findet seine Stimmgabel aus einer Rille, die ein hundert Jahre altes Seil hinterlassen hat."
+        "action": "Die Abrechnungen heranzoomen",
+        "ending": "Neben einem Korb stehen drei Striche und ein Name. Die Fischhändlerin holt das Lohnbuch ihrer Großmutter. Derselbe Name neben dem Lohn für drei Körbe. Die Schwestern ermitteln die Namen der Frauen, die den Fang an Seilen aus den Booten hochzogen. Am nächsten Morgen steht unter den Preisen eine neue Überschrift. „Die ersten Frauen, die Fisch an diesen Stand brachten.“ Oben auf der Liste steht ihre Großmutter."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Finden Sie die ursprüngliche Höhe des Wassers",
-      "action": "Welche Spur an der Wand weist auf wiederholten Kontakt mit fahrenden Booten hin?",
+      "goal": "Finde die Stelle, an der die Boote die Wand berührten.",
+      "action": "Welche Spur deutet darauf hin, dass beim Anlegen und Ablegen immer wieder Boote an derselben Wand scheuerten?",
       "investigation": {
-        "clue": "Die Stimmgabel ist an eine Stelle gefallen, an der jeder Ton auf Knöchelhöhe zurückzukehren scheint. Sie knien sich hin und spüren, wie ein kalter Luftzug durch die Zwischenräume zwischen den Steinen strömt.",
+        "clue": "Eine Wand ist gekalkt. An der anderen glänzen unter den Ringen nur die vorstehenden Steinflächen. Am Fuß beider Wände verläuft ein schmaler Salzrand.",
         "options": [
-          "Ein abgenutztes Band neben den Festmacherringen",
-          "Die neueste Farbe auf den Marktständen"
+          "Der unterbrochene Streifen blanker Steine unter den Ringen",
+          "Der Salzrand unten an beiden Wänden"
         ],
         "answer": 0
       },
-      "discovery": "Auf Höhe eines hölzernen Dollbords verläuft ein dunkles Band entlang der Wand. Wenn die Gabel einen Ring berührt, wandert die Note über die Länge dieses Bandes.",
+      "discovery": "Auf dem Foto liegt die Bordkante der Seher genau auf Höhe des blanken Streifens. Wo ein alter Reifen zwischen Boot und Wand hängt, hat der Streifen seine erste Lücke.",
       "consequences": [
-        "Ihre Schnittzeichnung platziert die alte Wasserlinie unter dem Marktboden. Die Fischverkäufer erkennen die Kurve des ehemaligen Kais.",
-        "Die Zahlungen auf den Tablets können nun einer Ringreihe zugeordnet werden. Neben den Stellen, an denen die Mauer am stärksten beansprucht wird, erscheinen mehrere Namen."
+        "Du trägst den Durchmesser des Reifens in deine Schnittzeichnung ein. Die Fischhändler knien auf dem Glas und zeichnen mit den Fingern die alte Kaibiegung nach.",
+        "Auf den Ringen über den beiden blanksten Stellen findest du Zeichen von den Tontafeln wieder. Die Schwestern schreiben auch die Namen der beiden Boote an, die ihre Großmutter entladen hat."
       ]
     }
   },

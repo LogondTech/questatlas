@@ -7460,45 +7460,51 @@
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
     "summary": "A street musician drops a tuning fork through a drain and hears it ring across the market.",
-    "cast": "Urban explorer",
+    "cast": "You’re drawing a measured plan of the old market. This morning the lost property slip in your hand tells you how to recognise a sound.",
     "scenes": [
-      "The note comes back from under the fish stalls. A vendor lifts a loose paving stone and reveals a flight of steps. Each one bears the same curved scar along its edge.",
-      "The vendor runs the curved handle of a fish basket along the first scar. It fits loosely. On the next step the groove is deeper on the side nearest the wall, as if a heavy load had swung inwards each time it was hauled up from below.",
-      "With the market keeper you descend into a vaulted chamber. Iron rings line the walls at shoulder height. The paving above rests on wooden beams marked with the names of ships.",
+      "The tuning fork has red thread tied round one prong and two nicks in the stem. “I was over by the bridge when I dropped it,” the musician says. “Bent down to look through the grating. Then I heard it behind me. All the way over by the fish stalls.”",
+      "The ice on the fishmonger’s counter has barely begun to melt. Her sister taps the paving twice with the edge of the price board. Across the square the musician holds up two fingers. She taps the fish crate instead. He keeps his fingers up, looking away now.",
+      "You slide the counter aside to reveal a hatch with a handle recessed into the stone. The market keeper picks out a triangular key. Before turning it he glances at your drawing. “What runs under here, then?” On your plan it’s solid ground.",
+      "Once the municipal crew has checked the passage, you go down with the keeper to the first landing. A curved groove cuts into the edge of every step. The basket handle the fishmonger hands you rattles in the first groove. Further down, the marks run closer to the wall, narrower and deeper.",
+      "A vaulted chamber opens off the landing. Iron rings line the wall at shoulder height. One beam overhead bears the name Seher. The next one reads Seher II. A photograph of two boats with those names hangs in the market café.",
       "Between the beams a trickle of water falls into a shallow stone channel. A fish scale comes down with it, bright as a coin in the light from the stairway. The channel takes it out of sight beneath an arch barely wider than a hand.",
-      "At the far end a narrow opening admits a breath of salt air. A stack of clay tablets sits just above the high water mark. The tide is rising through the floor."
+      "You follow the glint with your torch and catch a flash of red thread. At the end of a sloping channel from the grating, the fork is wedged between stone and iron. The keeper works it free. You run your thumb over the two nicks. Speak close to the stone and even your own voice comes back from the head of the stairs.",
+      "A little shelf fills the space behind the last ring. You can make out fish, baskets and hands on the edges of a stack of fired clay tablets. One corner of the top tablet is missing. The keeper’s mother used to tell him that porters who couldn’t read kept count of loads this way.",
+      "When water begins to seep through the joints you both go back up. The crew are about to retrieve the camera they left at the entrance. A wide shot will put every ring in the same frame. Zoom in and you’ll be able to read the writing on the tablets. Upstairs the fishmonger picks up her chalk to put up today’s prices."
     ],
-    "mechanic": "Measure the spacing of the rings.",
+    "mechanic": "Find out how the sound crossed the square and who worked beneath it.",
     "tasks": [
-      "Work out why the steps are worn on one side."
+      "Compare the response to the taps on stone and wood.",
+      "Check how the basket handle fits the worn steps.",
+      "Compare the position of the rings with the photograph of Seher."
     ],
     "dialogue": "What will you document first?",
     "choices": [
       {
-        "action": "Draw the chamber",
-        "ending": "The rings match the width of old fishing boats. The square was built over a sheltered harbour. A glass panel now lets shoppers see the steps where their grandparents unloaded the morning catch."
+        "action": "Take a wide shot of the vault",
+        "ending": "In the café photograph Seher and Seher II lie side by side, bows to the quay. The ring between them lines up with the steps. You rub out the solid ground and draw a small harbour. Months later a glass panel opens onto the steps. On the first morning the musician pockets his tuning fork and presses a hand to the glass. The guide below taps the stone beneath his palm twice."
       },
       {
-        "action": "Photograph the tablets",
-        "ending": "The tablets record payments to women who hauled boats up the steps. Their names return to the market signs. The musician recovers his tuning fork from a groove worn by a hundred years of rope."
+        "action": "Zoom in on the accounts",
+        "ending": "Three strokes and a name beside a basket. The fishmonger fetches her grandmother’s pay book. There’s the name beside the fee for hauling three baskets. The sisters trace the women who hauled the catch up from the boats on ropes. Next morning a heading has appeared below the prices. “The first women to bring fish to this stall.” Their grandmother tops the list."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Find the original height of the water",
-      "action": "Which trace on the wall marks repeated contact with moving boats?",
+      "goal": "Find where the boats touched the wall",
+      "action": "Which trace suggests that boats rubbed against the same wall as they came and went?",
       "investigation": {
-        "clue": "The tuning fork has fallen into a place where every note seems to return at ankle height. You kneel down and feel a cold draught pass through the spaces between the stones.",
+        "clue": "One wall is whitewashed. On the other, only the projecting faces of the stones shine just below the iron rings. A fine line of salt runs along the foot of both walls.",
         "options": [
-          "A worn band beside the mooring rings",
-          "The newest paint on the market stalls"
+          "The broken band of polished stone below the rings",
+          "The salt line at the foot of both walls"
         ],
         "answer": 0
       },
-      "discovery": "A dark band runs along the wall at the height of a wooden gunwale. When the fork touches a ring the note travels the length of that band.",
+      "discovery": "In the photograph Seher’s gunwale is level with the polished band. An old tyre hung between boat and wall accounts for the first gap in the shine.",
       "consequences": [
-        "Your section drawing places the old waterline beneath the market floor. The fish sellers recognise the curve of the former quay.",
-        "The payments on the tablets can now be matched to a row of rings. Several names appear beside the places where the wall is most worn."
+        "You add the diameter of the tyre to your cross section. The fish sellers kneel on the glass to trace the exact bend of the old quay with their fingers.",
+        "The rings above the two brightest patches bear marks that recur on the tablets. The sisters add the names of the two boats their grandmother unloaded."
       ]
     }
   },

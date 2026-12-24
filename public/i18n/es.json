@@ -7459,46 +7459,52 @@
     "genre": "Exploración",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Un músico callejero deja caer un diapasón por un desagüe y lo oye sonar en todo el mercado.",
-    "cast": "explorador urbano",
+    "summary": "A un músico callejero se le cae el diapasón por una rejilla. Lo oye sonar al otro extremo del mercado.",
+    "cast": "Estás levantando el plano del antiguo mercado. Esta mañana te han entregado una ficha de objetos perdidos en la que se explica cómo reconocer un sonido.",
     "scenes": [
-      "La nota vuelve de debajo de los puestos de pescado. Un vendedor levanta un adoquín suelto y revela un tramo de escaleras. Cada uno lleva la misma cicatriz curva a lo largo de su borde.",
-      "El vendedor pasa el mango curvo de una cesta de pescado por la primera cicatriz. Se ajusta holgadamente. En el siguiente escalón, la ranura es más profunda en el lado más cercano a la pared, como si una carga pesada se hubiera balanceado hacia adentro cada vez que se subía desde abajo.",
-      "Con el encargado del mercado desciendes a una cámara abovedada. Anillos de hierro se alinean en las paredes a la altura de los hombros. El pavimento de arriba descansa sobre vigas de madera marcadas con los nombres de los barcos.",
-      "Entre las vigas un hilo de agua cae en un canal de piedra poco profundo. Con él cae una escama de pez, brillante como una moneda a la luz de la escalera. El canal lo oculta bajo un arco apenas más ancho que una mano.",
-      "En el otro extremo, una estrecha abertura deja entrar una bocanada de aire salado. Una pila de tablillas de arcilla se encuentra justo encima de la marca del nivel máximo del agua. La marea está subiendo por el suelo."
+      "Un hilo rojo atado a una de las dos puntas y dos muescas en el mango. «Estaba junto al puente cuando se me cayó», dice el músico. «Me agaché a mirar por la rejilla y oí el sonido a mi espalda. Allá lejos, en los puestos de pescado».",
+      "Apenas ha empezado a derretirse el hielo en el mostrador de la pescadera. Su hermana da dos golpes en el empedrado con el canto de la pizarra de los precios. Al otro lado de la plaza el músico levanta dos dedos. Ella golpea la caja del pescado. El hombre sigue con los dedos en alto y ya mira hacia otro lado.",
+      "Al apartar el puesto encontráis una trampilla con el asa empotrada en la piedra. El guarda del mercado escoge una llave triangular. Antes de girarla mira tu dibujo. «Según esto, ¿qué pasa por aquí debajo?» En tu plano solo hay tierra firme.",
+      "Cuando los técnicos municipales terminan de revisar el acceso, bajas con el guarda hasta el primer rellano. En el borde de cada escalón hay un surco curvo. El asa de la cesta que te tiende la pescadera baila en el primero. Más abajo los surcos se acercan a la pared, se estrechan y se hacen más profundos.",
+      "Frente al rellano se abre una sala abovedada. Una hilera de argollas de hierro recorre la pared a la altura de los hombros. En una viga sobre tu cabeza lees Seher. En la siguiente, Seher II. En el café del mercado hay una foto de dos barcos con esos nombres.",
+      "Entre las vigas cae un hilo de agua en una canaleta de piedra. Con él cae una escama de pescado que brilla como una moneda a la luz de la escalera. El agua se la lleva bajo un arco de apenas un palmo de ancho.",
+      "La sigues con la linterna y ves un hilo rojo. Al final de la canaleta que baja de la rejilla, el diapasón ha quedado encajado entre la piedra y el hierro. El guarda lo saca. Pasas el pulgar por las dos muescas. Si hablas cerca de la piedra, oyes tu propia voz en lo alto de la escalera.",
+      "Detrás de la última argolla hay un estante con una pila de tablillas de barro cocido. En los cantos distingues peces, cestas y manos. A la de arriba le falta una esquina. La madre del guarda le contaba que así llevaban la cuenta de los portes los mozos que no sabían leer.",
+      "Subís en cuanto empieza a filtrarse agua por las juntas de las losas. Los técnicos están a punto de retirar la cámara que dejaron en la entrada. En un plano general caben todas las argollas. Si cierras el encuadre podrás leer las inscripciones de las tablillas. Arriba, la pescadera coge la tiza para apuntar los precios del día."
     ],
-    "mechanic": "Mida el espaciado de los anillos.",
+    "mechanic": "Averigua cómo cruzó el sonido la plaza y quién trabajaba debajo del mercado.",
     "tasks": [
-      "Descubre por qué los escalones están desgastados en un lado."
+      "Compara la respuesta a los golpes en la piedra y en la madera.",
+      "Comprueba cómo encaja el asa de la cesta en los surcos.",
+      "Compara la posición de las argollas con la foto del Seher."
     ],
-    "dialogue": "¿Qué documentarás primero?",
+    "dialogue": "¿Qué vas a documentar primero?",
     "choices": [
       {
-        "action": "dibujar la cámara",
-        "ending": "Los anillos coinciden con el ancho de los viejos barcos de pesca. La plaza fue construida sobre un puerto protegido. Un panel de vidrio ahora permite a los compradores ver los escalones donde sus abuelos descargaban la pesca de la mañana."
+        "action": "Sacar un plano general de la bóveda",
+        "ending": "En la foto del café el Seher y el Seher II están uno al lado del otro, de proa al muelle. La argolla que los separa queda justo en línea con la escalera. Borras la tierra del plano y dibujas un pequeño puerto. Meses después, una losa de cristal permite ver los escalones. La primera mañana el músico se guarda el diapasón en el bolsillo y posa la mano en el cristal. Desde abajo el guía da dos golpes en la piedra que queda bajo la palma."
       },
       {
-        "action": "Fotografiar las tabletas",
-        "ending": "Las tablillas registran los pagos a las mujeres que subían los barcos por las escaleras. Sus nombres vuelven a los carteles del mercado. El músico recupera su diapasón de una ranura desgastada por cien años de cuerda."
+        "action": "Acercar la imagen a las cuentas",
+        "ending": "Junto a una cesta hay tres muescas y un nombre. La pescadera trae la libreta de jornales de su abuela. Allí está el nombre junto al importe de subir tres cestas. Las hermanas identifican una a una a las mujeres que izaban las cestas desde los barcos con cuerdas. A la mañana siguiente hay un nuevo encabezado debajo de los precios. «Las primeras mujeres que trajeron pescado a este puesto». Su abuela encabeza la lista."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Encuentra la altura original del agua.",
-      "action": "¿Qué huella en la pared marca el contacto repetido con barcos en movimiento?",
+      "goal": "Encuentra dónde rozaban los barcos con la pared.",
+      "action": "¿Qué huella indica que los barcos rozaban una y otra vez con el mismo muro al atracar y desatracar?",
       "investigation": {
-        "clue": "El diapasón ha caído en un lugar donde cada nota parece regresar a la altura del tobillo. Te arrodillas y sientes una corriente fría pasar por los espacios entre las piedras.",
+        "clue": "Una pared está encalada. En la otra solo brillan las caras salientes de las piedras bajo las argollas. Al pie de ambas paredes hay una línea fina de sal.",
         "options": [
-          "Una banda desgastada al lado de las anillas de amarre.",
-          "La pintura más nueva en los puestos del mercado."
+          "La franja discontinua de piedra pulida bajo las argollas",
+          "La línea de sal al pie de las dos paredes"
         ],
         "answer": 0
       },
-      "discovery": "Una franja oscura recorre la pared a la altura de una borda de madera. Cuando el tenedor toca un anillo, la nota viaja a lo largo de esa banda.",
+      "discovery": "En la foto la borda del Seher queda a la altura de la franja pulida. El primer hueco de la franja coincide con un neumático viejo colgado entre el barco y el muro.",
       "consequences": [
-        "Su dibujo de sección coloca la antigua línea de flotación debajo del piso del mercado. Los vendedores de pescado reconocen la curva del antiguo muelle.",
-        "Los pagos en las tabletas ahora se pueden asociar a una fila de anillos. Varios nombres aparecen junto a los lugares donde el muro está más desgastado."
+        "Añades el diámetro del neumático al dibujo en sección. Los pescaderos se arrodillan en el cristal y trazan con el dedo la curva exacta del antiguo muelle.",
+        "Las argollas sobre las dos zonas más brillantes llevan marcas que se repiten en las tablillas. Las hermanas añaden en la pizarra los nombres de los dos barcos que descargaba su abuela."
       ]
     }
   },

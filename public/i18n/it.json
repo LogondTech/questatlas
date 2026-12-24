@@ -7459,46 +7459,52 @@
     "genre": "Esplorazione",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Un musicista di strada lascia cadere un diapason in uno scarico e lo sente risuonare attraverso il mercato.",
-    "cast": "Esploratore urbano",
+    "summary": "A un musicista di strada cade il diapason in un tombino. Lo sente risuonare all’altro capo del mercato.",
+    "cast": "Stai facendo il rilievo del vecchio mercato. Stamattina sul modulo degli oggetti smarriti che ti mettono in mano c’è scritto come riconoscere un suono.",
     "scenes": [
-      "Il biglietto ritorna da sotto i banchi del pesce. Un venditore solleva una pietra del selciato e rivela una scalinata. Ognuno porta la stessa cicatrice curva lungo il bordo.",
-      "Il venditore fa scorrere il manico ricurvo di un cesto da pesce lungo la prima cicatrice. Veste liberamente. Al gradino successivo il solco è più profondo sul lato più vicino al muro, come se un carico pesante fosse oscillato verso l'interno ogni volta che veniva tirato su dal basso.",
-      "Con il custode del mercato scendi in una camera a volta. Anelli di ferro rivestono le pareti all'altezza delle spalle. La pavimentazione sovrastante poggia su travi di legno contrassegnate con i nomi delle navi.",
-      "Tra le travi un rivolo d'acqua cade in un canale di pietra poco profondo. Insieme a lui scende una squama di pesce, luminosa come una moneta nella luce della scala. Il canale lo nasconde alla vista sotto un arco appena più largo di una mano.",
-      "In fondo una stretta apertura lascia entrare una boccata d'aria salmastra. Una pila di tavolette di argilla si trova appena sopra il livello di alta marea. La marea sta salendo attraverso il pavimento."
+      "Un filo rosso legato a un rebbo, due tacche sul manico. «Quando mi è caduto ero dalla parte del ponte» dice il musicista. «Mi sono chinato sulla grata e ho sentito il suono alle mie spalle. Fin laggiù, ai banchi del pesce.»",
+      "Sul banco della pescivendola il ghiaccio ha appena cominciato a sciogliersi. Sua sorella batte due colpi sul selciato col bordo della lavagnetta dei prezzi. Dall’altra parte della piazza il musicista alza due dita. Lei batte sulla cassetta del pesce. Le dita restano alzate, lui guarda già altrove.",
+      "Spostando il banco trovate una botola con la maniglia incassata nella pietra. Il custode del mercato sceglie una chiave a sezione triangolare. Prima di girarla dà un’occhiata al tuo disegno. «Cosa passa qui sotto, secondo te?» Sulla pianta c’è solo terra.",
+      "Dopo il sopralluogo dei tecnici comunali scendi col custode fino al primo pianerottolo. Sul bordo di ogni gradino c’è un solco curvo. Il manico della cesta che ti porge la pescivendola balla nel primo solco. Più in basso i solchi si avvicinano al muro, si stringono e diventano più profondi.",
+      "Sul pianerottolo si apre una sala a volta. Una fila di anelli di ferro corre lungo la parete all’altezza delle spalle. Su una trave sopra la tua testa leggi Seher. Sulla successiva Seher II. Al bar del mercato è appesa la foto di due barche con quei nomi.",
+      "Fra le travi un filo d’acqua cade in un canaletto di pietra. Scende anche una squama di pesce che nella luce delle scale brilla come una moneta. L’acqua la porta sotto un arco largo poco più di una mano.",
+      "La segui con la torcia e intravedi un filo rosso. In fondo al canaletto che scende dalla grata, fra il ferro e la pietra, si è incastrato il diapason. Il custode lo libera. Passi il pollice sulle due tacche. Quando parli vicino alla pietra la tua stessa voce ti torna dalla cima delle scale.",
+      "Dietro l’ultimo anello, su una mensola, sono impilate delle tavolette di terracotta. Sui bordi distingui pesci, ceste e mani. Alla prima manca un angolo. La madre del custode gli raccontava che i facchini che non sapevano leggere tenevano così il conto dei carichi.",
+      "Appena l’acqua comincia a filtrare tra le lastre risalite. I tecnici stanno per ritirare la telecamera lasciata all’ingresso. In campo largo puoi far entrare tutti gli anelli nell’inquadratura. Se stringi sulle tavolette riuscirai a leggere le scritte. Al piano di sopra la pescivendola prende il gesso e segna i prezzi del giorno."
     ],
-    "mechanic": "Misurare la spaziatura degli anelli.",
+    "mechanic": "Scopri come il suono attraversa la piazza e chi lavorava sotto il mercato.",
     "tasks": [
-      "Scopri perché i gradini sono usurati su un lato."
+      "Confronta le reazioni ai colpi sulla pietra e sul legno.",
+      "Prova il manico della cesta nei solchi dei gradini.",
+      "Confronta la posizione degli anelli con la foto della Seher."
     ],
-    "dialogue": "Cosa documenterai per primo?",
+    "dialogue": "Da dove cominci il rilievo?",
     "choices": [
       {
-        "action": "Disegna la camera",
-        "ending": "Gli anelli corrispondono alla larghezza delle vecchie barche da pesca. La piazza è stata costruita sopra un porto riparato. Un pannello di vetro ora consente agli acquirenti di vedere i gradini dove i nonni scaricavano il pescato mattutino."
+        "action": "Riprendi tutta la volta",
+        "ending": "Nella foto del bar la Seher e la Seher II sono affiancate, con le prue verso il molo. L’anello fra le due è in asse con la scala. Cancelli la terra sulla pianta e disegni un porto. Mesi dopo, una lastra di vetro nel selciato lascia vedere i gradini. La prima mattina il musicista intasca il diapason e posa la mano sul vetro. Sotto, la guida batte due colpi sulla pietra all’altezza del palmo."
       },
       {
-        "action": "Fotografa le tavolette",
-        "ending": "Le tavolette registrano i pagamenti alle donne che trasportavano le barche su per i gradini. I loro nomi ritornano nei segnali del mercato. Il musicista recupera il suo diapason da un solco consumato da cento anni di corda."
+        "action": "Ingrandisci i conti sulle tavolette",
+        "ending": "Accanto a una cesta ci sono tre tacche e un nome. La pescivendola va a prendere il libretto delle paghe di sua nonna. Stesso nome a fianco del compenso per tre ceste. Le sorelle rintracciano una per una le donne che issavano il pescato dalle barche con le funi. Il mattino dopo sotto i prezzi compare un titolo. «Le prime donne che portarono il pesce a questo banco.» In cima alla lista c’è la nonna."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Trova l'altezza originale dell'acqua",
-      "action": "Quale traccia sul muro segna il contatto ripetuto con imbarcazioni in movimento?",
+      "goal": "Trova il punto di contatto fra le barche e la parete.",
+      "action": "Quale traccia suggerisce che le barche sfregassero sempre contro la stessa parete durante le manovre?",
       "investigation": {
-        "clue": "Il diapason è caduto in un punto dove ogni nota sembra ritornare all'altezza delle caviglie. Ti inginocchi e senti una corrente fredda passare attraverso gli spazi tra le pietre.",
+        "clue": "Un muro è imbiancato a calce. Sull’altro, sotto gli anelli, brillano solo le facce sporgenti delle pietre. Ai piedi di entrambi i muri corre un filo di sale.",
         "options": [
-          "Una fascia consumata accanto agli anelli di ormeggio",
-          "La vernice più recente sulle bancarelle del mercato"
+          "La fascia discontinua di pietra levigata sotto gli anelli",
+          "Il filo di sale alla base di entrambe le pareti"
         ],
         "answer": 0
       },
-      "discovery": "Una fascia scura corre lungo la murata all'altezza di una falchetta in legno. Quando la forchetta tocca un anello, la nota percorre la lunghezza di quella fascia.",
+      "discovery": "Nella foto il bordo della Seher è all’altezza della fascia lucida. Dove la fascia si interrompe per la prima volta c’è un vecchio pneumatico appeso fra la barca e il muro.",
       "consequences": [
-        "Il disegno della sezione colloca la vecchia linea di galleggiamento sotto il pavimento del mercato. I venditori di pesce riconoscono la curva dell'ex molo.",
-        "I pagamenti sui tablet ora possono essere abbinati ad una fila di anelli. Accanto ai luoghi in cui il muro è più usurato compaiono diversi nomi."
+        "Aggiungi alla sezione il diametro dello pneumatico. I pescivendoli si inginocchiano sul vetro per seguire con il dito la curva precisa del vecchio molo.",
+        "Sugli anelli sopra le due zone più lucide riconosci gli stessi segni delle tavolette. Le sorelle scrivono sulla lavagna anche i nomi delle due barche da cui la nonna scaricava il pesce."
       ]
     }
   },

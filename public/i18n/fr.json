@@ -7459,46 +7459,52 @@
     "genre": "Exploration",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Un musicien de rue laisse tomber un diapason dans un égout et l'entend sonner à travers le marché.",
-    "cast": "Explorateur urbain",
+    "summary": "Le diapason d’un musicien de rue tombe à travers une grille. Il l’entend résonner à l’autre bout du marché.",
+    "cast": "Tu fais le relevé de l’ancien marché. Ce matin, sur la fiche des objets perdus qu’on te tend, on t’explique comment reconnaître un son.",
     "scenes": [
-      "Le message revient de sous les étals de poisson. Un vendeur soulève un pavé en vrac et révèle une volée de marches. Chacun porte la même cicatrice incurvée le long de son bord.",
-      "Le vendeur fait passer la poignée incurvée d'un panier à poisson le long de la première cicatrice. Il s'ajuste lâchement. À l'étape suivante, la rainure est plus profonde du côté le plus proche du mur, comme si une lourde charge avait basculé vers l'intérieur à chaque fois qu'elle était remontée par le bas.",
-      "Avec le marchand du marché vous descendez dans une salle voûtée. Des anneaux de fer bordent les murs à hauteur d’épaule. Le pavage au-dessus repose sur des poutres en bois marquées des noms de navires.",
-      "Entre les poutres, un filet d'eau tombe dans un canal de pierre peu profond. Une écaille de poisson descend avec lui, brillante comme une pièce de monnaie dans la lumière de l'escalier. Le canal le fait disparaître sous une arche à peine plus large qu'une main.",
-      "Au fond, une ouverture étroite laisse entrer un souffle d'air salin. Une pile de tablettes d’argile se trouve juste au-dessus de la ligne des hautes eaux. La marée monte à travers le sol."
+      "Un fil rouge noué à l’une des branches, deux encoches sur la tige. « J’étais du côté du pont quand il m’a échappé, dit le musicien. Je me penche sur la grille et j’entends le son derrière moi. Là-bas, chez les poissonniers. »",
+      "Sur l’étal de la poissonnière, la glace a tout juste commencé à fondre. Sa sœur frappe deux fois le pavé du bord de l’ardoise des prix. À l’autre bout de la place, le musicien lève deux doigts. Elle frappe la caisse à poisson. Les doigts restent en l’air. Il regarde déjà ailleurs.",
+      "En décalant l’étal vous découvrez une trappe dont la poignée est encastrée dans la pierre. Le gardien du marché choisit une clé triangulaire. Avant de la tourner, il jette un coup d’œil à ton dessin. « D’après toi, qu’est-ce qui passe là-dessous ? » Sur ton plan, c’est de la terre pleine.",
+      "Une fois le passage contrôlé par les agents de la ville, tu descends avec le gardien jusqu’au premier palier. Une rainure courbe entaille le bord de chaque marche. L’anse du panier que te tend la poissonnière a du jeu dans la première rainure. Plus bas, les sillons se rapprochent du mur, se resserrent et se creusent.",
+      "Du palier on découvre une salle voûtée. Des anneaux de fer s’alignent à hauteur d’épaule. Tu lis Seher sur une poutre au-dessus de ta tête. Sur la suivante, Seher II. La photo de deux bateaux qui portent ces noms est accrochée au café du marché.",
+      "Entre les poutres, un filet d’eau tombe dans une rigole en pierre. Une écaille de poisson tombe avec lui. Elle brille comme une pièce dans la lumière de l’escalier. L’eau l’emporte sous une arche à peine plus large que ta main.",
+      "En la suivant du faisceau de ta lampe tu aperçois un fil rouge. Au bout de la rigole qui descend de la grille, le diapason est coincé entre fer et pierre. Le gardien le dégage. Tu passes le pouce sur les deux encoches. Quand tu parles tout près de la pierre, ta propre voix te revient du haut de l’escalier.",
+      "Derrière le dernier anneau, une petite tablette de pierre porte une pile de plaques en terre cuite. Sur la tranche, des poissons, des paniers, des mains. Il manque un coin à la première plaque. La mère du gardien lui racontait que les porteurs qui ne savaient pas lire comptaient ainsi leurs charges.",
+      "Quand l’eau commence à suinter entre les dalles, vous remontez. Les agents vont récupérer la caméra laissée à l’entrée. En plan large, tu auras tous les anneaux. En resserrant le cadre tu pourras lire les inscriptions sur les plaques. En haut, la poissonnière prend sa craie pour annoncer les prix du jour."
     ],
-    "mechanic": "Mesurez l'espacement des anneaux.",
+    "mechanic": "Découvre comment le son traverse la place et qui travaillait sous le marché.",
     "tasks": [
-      "Déterminez pourquoi les marches sont usées d’un côté."
+      "Compare les réactions aux coups sur la pierre et sur le bois.",
+      "Vérifie comment l’anse du panier se loge dans les rainures.",
+      "Compare la position des anneaux à la photo du Seher."
     ],
-    "dialogue": "Que documenterez-vous en premier ?",
+    "dialogue": "Que vas-tu photographier en premier ?",
     "choices": [
       {
-        "action": "Dessine la chambre",
-        "ending": "Les anneaux correspondent à la largeur des vieux bateaux de pêche. La place a été construite sur un port abrité. Un panneau de verre permet désormais aux acheteurs de voir les marches où leurs grands-parents déchargeaient les prises du matin."
+        "action": "Prendre toute la voûte en plan large",
+        "ending": "Sur la photo du café, le Seher et le Seher II sont côte à côte, l’étrave tournée vers le quai. L’anneau entre les deux est dans l’axe de l’escalier. Sur ton plan, tu gommes la terre et tu dessines un petit port. Des mois plus tard, une dalle de verre donne à voir les marches. Le premier matin, le musicien empoche son diapason et pose la paume sur la vitre. En bas, le guide frappe deux coups sur la pierre juste sous sa main."
       },
       {
-        "action": "Photographiez les tablettes",
-        "ending": "Les tablettes enregistrent les paiements versés aux femmes qui hissaient les bateaux sur les marches. Leurs noms reviennent sur les enseignes du marché. Le musicien récupère son diapason dans un sillon usé par cent ans de corde."
+        "action": "Cadrer les comptes de près",
+        "ending": "À côté d’un panier, trois traits et un nom. La poissonnière va chercher le carnet de paie de sa grand-mère. Le même nom en face de la somme versée pour trois paniers. Les sœurs retrouvent une à une les femmes qui hissaient les paniers à la corde depuis les bateaux. Le lendemain matin, sous les prix, un nouveau titre. « Les premières femmes à avoir livré du poisson à cet étal. » Leur grand-mère ouvre la liste."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Trouver la hauteur d'origine de l'eau",
-      "action": "Quelle trace sur le mur marque des contacts répétés avec des bateaux en mouvement ?",
+      "goal": "Repère les points de contact des bateaux.",
+      "action": "Quelle trace laisse penser que les bateaux frottaient toujours contre le même mur en accostant et en repartant ?",
       "investigation": {
-        "clue": "Le diapason est tombé à un endroit où chaque note semble revenir à hauteur de cheville. Vous vous agenouillez et sentez un courant d'air froid traverser les espaces entre les pierres.",
+        "clue": "Un mur est blanchi à la chaux. Sur l’autre, seules les pierres en saillie brillent sous les anneaux. Un liseré de sel court au pied des deux murs.",
         "options": [
-          "Une bande usée à côté des anneaux d'amarrage",
-          "La nouvelle peinture sur les étals du marché"
+          "La bande discontinue de pierres polies sous les anneaux",
+          "Le liseré de sel au pied des deux murs"
         ],
         "answer": 0
       },
-      "discovery": "Une bande sombre longe le mur à hauteur d'un plat-bord en bois. Lorsque la fourchette touche un anneau, la note parcourt toute la longueur de cette bande.",
+      "discovery": "Sur la photo, le plat-bord du Seher arrive au niveau de la bande polie. La première interruption correspond à un vieux pneu suspendu entre le bateau et le mur.",
       "consequences": [
-        "Votre dessin en coupe place l'ancienne ligne de flottaison sous le sol du marché. Les poissonniers reconnaissent la courbe de l'ancien quai.",
-        "Les paiements sur les tablettes peuvent désormais être associés à une rangée d'anneaux. Plusieurs noms apparaissent à côté des endroits où le mur est le plus usé."
+        "Tu ajoutes le diamètre du pneu à ton dessin en coupe. À genoux sur la vitre, les poissonniers suivent du doigt la courbe exacte de l’ancien quai.",
+        "Les anneaux qui surmontent les deux zones les plus brillantes portent des signes que tu retrouves sur les plaques. Les sœurs ajoutent sur l’ardoise les noms des deux bateaux que déchargeait leur grand-mère."
       ]
     }
   },
