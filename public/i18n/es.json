@@ -225,42 +225,55 @@
     "genre": "Espacio",
     "year": 1957,
     "minutes": 20,
-    "summary": "En octubre de 1957, los radioaficionados podían seguir un satélite con sus oídos. Una esfera de metal pulido cruzaba el cielo más rápido de lo que cualquiera podría viajar en la Tierra.",
-    "cast": "Sergey Korolyov",
-    "mechanic": "Deteneos después de cada escena. Anotad lo que sabéis y debatid el siguiente paso antes de leer el desenlace.",
+    "summary": "El 4 de octubre de 1957 despega el primer satélite artificial. Los primeros impulsos de radio demuestran que su transmisor funciona. Los equipos en tierra esperan a captar otra señal para comprobar que está en órbita.",
+    "cast": "El equipo soviético de lanzamiento en Tiuratam y un radioaficionado. El oyente es un personaje ficticio que observa en las condiciones de la época.",
+    "mechanic": "Llevad dos registros del mismo vuelo, uno en el lugar del lanzamiento y otro junto a la radio. Los registros del juego son una reconstrucción. Las fechas y las mediciones proceden de archivos.",
     "scenes": [
-      "El equipo soviético había planeado un laboratorio mucho más pesado. Sus instrumentos estaban tardando demasiado en prepararse. Sergei Korolev propuso un satélite más simple que podría volar antes. Dentro de dos hemisferios metálicos los ingenieros colocaron baterías, un ventilador y transmisores de radio. Cuatro antenas plegadas contra el cohete.",
-      "Un transmisor funcionó cerca de 20 megahercios, el otro cerca de 40. Un cambio en la presión o la temperatura dentro de la esfera podría alterar la sincronización de los pulsos. Incluso un oyente que pudiera oír sólo los pitidos estaría recibiendo información sobre las condiciones dentro de una nave sellada muy por encima de la Tierra.",
-      "El 4 de octubre, un cohete despegó de Tyuratam. Después de la separación, las antenas se abrieron de golpe. Las primeras señales demostraron que la radio funcionaba, pero los ingenieros aún necesitaban saber si la esfera había alcanzado la órbita. Esperaron a que volviera a aparecer.",
-      "Un receptor de radio podría captar un objeto en caída tan fácilmente como uno en órbita. Para una estación en tierra, la entrada útil en el registro era la hora del siguiente paso. Mientras tanto, la Tierra seguía girando bajo la trayectoria que había seguido el cohete.",
-      "Aproximadamente 96 minutos después del lanzamiento, la señal regresó. Los oyentes de lugares lejanos a la Unión Soviética podían sintonizarlo. Las baterías duraron tres semanas. La esfera silenciosa siguió dando vueltas hasta que se quemó en la atmósfera el 4 de enero de 1958."
+      "Al principio, el equipo de lanzamiento intentaba tener listo un satélite mucho más pesado y cargado de instrumentos. El Año Geofísico Internacional ya había empezado y los equipos de medición llevaban retraso. Serguéi Koroliov propuso enviar primero una esfera más pequeña. Su tarea más visible sería emitir impulsos de radio a intervalos regulares para que se recibieran en tierra.",
+      "El Sputnik 1 se compone de dos hemisferios metálicos y mide apenas 58 centímetros de diámetro. Dentro lleva baterías y dos transmisores. Por fuera sobresalen cuatro antenas. El satélite pesa 83,6 kilos y es mucho más pequeño que la etapa del cohete que lo ha llevado hasta allí. En las noches siguientes, la mayoría de quienes escudriñan el cielo ven esa etapa más brillante, que ha entrado en órbita junto con la esfera.",
+      "La noche del 4 de octubre, hora de Moscú, un cohete despega de Tiuratam. La esfera se separa de la etapa que la llevaba. Desde la estación de Kamchatka avisan de que han captado una señal. El equipo en tierra debe distinguir dos posibilidades. El transmisor funciona. También podría funcionar durante un vuelo breve, antes de que el objeto cayera de nuevo hacia la Tierra.",
+      "Koroliov espera a que se reciba otra señal después de la primera vuelta. Cuando regresan los impulsos, el equipo tiene dos observaciones que comparar. En Moscú calculan un período de 96,17 minutos. En su punto más cercano, el satélite está a unos 228 kilómetros sobre la Tierra. En el más lejano, a 947. Ya se pueden escribir en el cuaderno un tiempo y una altura.",
+      "Al día siguiente, el comunicado de TASS publicado en Pravda da las dos frecuencias, 20,005 y 40,002 megahercios. En una de ellas, tras un impulso de unas tres décimas de segundo hay una pausa de la misma duración. El otro transmisor emite en esa pausa. Quien maneja el dial del receptor puede comprobar en dos frecuencias si el ritmo de los impulsos se ajusta al descrito en el periódico.",
+      "El comunicado prevé dos pasos cerca de Moscú para el 5 de octubre, a la 1:46 y a las 6:42. Casi cinco horas de diferencia. Si tomáis ese intervalo por el período orbital, las cifras parecen contradecirse. La Tierra gira bajo la trayectoria y su proyección sobre el suelo cambia en cada vuelta. La hora a la que el satélite asoma sobre el horizonte depende de dónde esté el receptor.",
+      "Pasad a la mesa del radioaficionado. Tenéis auriculares y el reloj en hora, pero el cielo está cubierto. Podéis apuntar la frecuencia y cuánto dura la señal. En el registro del juego, una estación anota las 6:42, hora de Moscú. La otra anota las 3:42, hora de Greenwich. Moscú va tres horas por delante. Convertid las dos anotaciones a la misma hora y usad la tabla de pasos para discutir desde dónde se podría captar el siguiente impulso.",
+      "A finales de octubre dejan de llegar los impulsos que distinguíais entre el siseo del receptor. Trazad una raya en el registro de escucha. El seguimiento de la órbita sigue. El Sputnik 1 continúa dando vueltas a la Tierra tras el fin de las emisiones. El 4 de enero de 1958 reentra en la atmósfera."
     ],
     "tasks": [
-      "¿Por qué la segunda pasada les dijo a los ingenieros más que la primera señal?"
+      "Ordenad las pruebas desde la primera recepción hasta el cálculo de la órbita.",
+      "Comparad los dos pasos de TASS con el período de 96,17 minutos.",
+      "Anotad por separado el fin de las emisiones y la reentrada."
     ],
-    "dialogue": "¿Por qué la segunda pasada les dijo a los ingenieros más que la primera señal?",
+    "dialogue": "Alguien afirma que anoche vio y oyó el Sputnik. ¿Qué dos observaciones podéis comprobar?",
     "choices": [
       {
-        "action": "De cerca",
-        "ending": "En tierra, una señal repetida separaba una órbita exitosa de un breve vuelo que podría haber terminado en el horizonte."
+        "action": "Contarlo desde el lugar del lanzamiento",
+        "ending": "Releéis el primer apunte de Kamchatka. Señal recibida. Al lado ponéis la recepción posterior y el cálculo de Moscú. Juntos permiten establecer una órbita y prever sus pasos. La esfera permanece poco tiempo al alcance de una sola estación. Si un receptor deja de oírla, buscáis la observación de otra estación."
       },
       {
-        "action": "En perspectiva",
-        "ending": "Para un oyente con un receptor de onda corta, un acontecimiento anunciado por un gobierno se había convertido en algo que podía comprobarse en casa."
+        "action": "Contarlo desde la mesa del radioaficionado",
+        "ending": "En el cuaderno hay dos líneas para las frecuencias. En una figuran el comienzo y el final de los impulsos. En la otra, la hora a la que oísteis la misma cadencia en la segunda frecuencia. En una tercera línea anotáis el punto luminoso que cruzó el cielo. El sonido viene de la esfera metálica. La luz, probablemente de la etapa del cohete, mucho mayor. Dejáis un signo de interrogación junto a esa anotación."
       }
     ],
-    "source": "https://en.wikipedia.org/wiki/Sputnik_1",
+    "source": "https://www.nasa.gov/wp-content/uploads/static/history/sputnik/14.html",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
     "genres": [],
     "sideQuest": {
-      "goal": "Distingue emisión y vuelo",
-      "action": "Compara la duración de las baterías con la fecha de reentrada en la atmósfera",
-      "discovery": "Las tres semanas de emisión solo cubren parte del vuelo que duró hasta enero.",
+      "goal": "Separad el último impulso del fin del vuelo",
+      "action": "Cuando el receptor queda en silencio tras tres semanas, ¿qué registro ayuda a saber si el satélite sigue volando?",
+      "discovery": "La historia de la misión publicada por la NASA sitúa el agotamiento de las baterías el 26 de octubre y la reentrada el 4 de enero.",
       "consequences": [
-        "El silencio de radio no demuestra la reentrada.",
-        "El registro del oyente acaba antes que el vuelo."
-      ]
+        "Añadís al registro orbital los pasos observados después del último impulso. Al lado del 26 de octubre escribís «Fin de las emisiones». Al lado del 4 de enero, «Fin del vuelo».",
+        "Cerráis el cuaderno tras el último impulso que habéis oído. En la tapa escribís «Registro de escucha» y sujetáis debajo una nota. «El vuelo duró más»."
+      ],
+      "investigation": {
+        "answer": 0,
+        "clue": "El registro de frecuencias termina a finales de octubre. El de las mediciones de posición se prolonga hasta enero.",
+        "options": [
+          "Las observaciones de la órbita desde tierra",
+          "Solo la hora del último impulso radioeléctrico"
+        ]
+      }
     }
   },
   {

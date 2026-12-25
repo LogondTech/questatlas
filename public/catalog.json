@@ -225,42 +225,55 @@
     "genre": "Uzay",
     "year": 1957,
     "minutes": 20,
-    "summary": "1957 sonbaharında gökyüzündeki metal bir küreyi izlemek için teleskop gerekmiyordu. Kısa dalga bir radyo ve biraz sabır yeterliydi.",
-    "cast": "Sergey Korolyov",
-    "mechanic": "Her sahneden sonra durun. O anda bildiklerinizi yazın ve sonucu okumadan önce bir sonraki adımı tartışın.",
+    "summary": "4 Ekim 1957’de dünyanın ilk yapay uydusu fırlatıldı. İlk radyo darbeleri vericinin çalıştığını gösterdi. Uydunun yörüngede olduğunu sınamak için yerdeki ekipler ikinci bir kayıt bekledi.",
+    "cast": "Tyuratam’daki Sovyet fırlatma ekibi ve bir amatör radyo dinleyicisi. Dinleyici, dönemin gözlem koşullarını canlandıran kurmaca bir roldür.",
+    "mechanic": "Fırlatma ekibi ve amatör dinleyici olarak aynı uçuş için iki ayrı kayıt tutun. Oyun kayıtları canlandırmadır. Tarih ve ölçüler arşiv belgelerine dayanır.",
     "scenes": [
-      "Sovyet ekibi çok daha ağır bir laboratuvar tasarlamıştı. Ölçüm cihazları bir türlü yetişmeyince Sergey Korolyov daha erken fırlatılabilecek basit bir uydu önerdi. Mühendisler iki metal yarım kürenin içine piller, bir fan ve radyo vericileri yerleştirdi. Dört anten roketin gövdesine doğru katlandı.",
-      "Vericilerden biri 20, öteki 40 megahertz dolayında çalışıyordu. Kürenin içindeki basınç ya da sıcaklık değiştiğinde sinyallerin aralığı da değişebiliyordu. Yeryüzünde duyulan o kısa bipler, kapalı bir kabın içinde olup bitenleri haber veriyordu.",
-      "4 Ekim’de Tyuratam’dan bir roket havalandı. Ayrıldıktan sonra antenler açıldı. İlk sinyaller radyonun çalıştığını kanıtladı ancak mühendislerin hâlâ kürenin yörüngeye ulaşıp ulaşmadığını bilmeleri gerekiyordu. Tekrar gelmesini beklediler.",
-      "Düşmekte olan bir cisimden de radyo sinyali alınabilirdi. İstasyondaki kayıt defterine düşülecek asıl önemli bilgi ikinci geçişin saatiydi. Bu arada Dünya roketin izlediği yolun altında dönmeyi sürdürüyordu.",
-      "Fırlatmadan yaklaşık 96 dakika sonra sinyal geri döndü. Sovyetler Birliği’nin çok ötesindeki dinleyiciler de dinleyebiliyordu. Piller üç hafta dayandı. Sessiz küre, 4 Ocak 1958’de atmosferde yanana kadar dönmeye devam etti."
+      "Fırlatma ekibinin başlangıçta yetiştirmeye çalıştığı araç, ölçüm cihazlarıyla dolu ağır bir uyduydu. Uluslararası Jeofizik Yılı başlamıştı ama aletler hazır değildi. Sergey Korolyov, önce daha küçük bir küreyi göndermeyi önerdi. Kürenin yaptığı en görünür iş, yerdeki alıcılara belli aralıklarla radyo darbeleri göndermek olacaktı.",
+      "Sputnik 1, 58 santimetre çapında bir küreydi. İki metal yarım kürenin birleşiminden oluşuyordu. İçine piller ve iki verici yerleştirildi. Dört anteni de dışarıdaydı. 83,6 kiloluk uydu, onu taşıyan roket kademesinden çok küçüktü. Sonraki gecelerde göğe bakanların çoğunun gördüğü parlak cisim, uyduyla birlikte yörüngeye giren bu daha büyük kademeydi.",
+      "Moskova saatiyle 4 Ekim gecesi Tyuratam’dan taşıyıcı roket fırlatıldı. İşi biten roket kademesiyle küre ayrıldı. Kamçatka istasyonundan sinyal alındığı haberi geldi. Ekip iki olasılığı birbirinden ayırmaya çalışıyordu. Alıcının yakaladığı ses çalışan bir vericiden geliyordu, ama çalışır hâldeki bir verici kısa bir uçuşta da yerden duyulabilirdi.",
+      "Korolyov, ilk turun ardından sinyalin yeniden alınmasını bekledi. Darbeler geri geldiğinde yerdeki ekibin elinde iki ayrı alım vardı. Moskova’daki hesap ekibi yörüngenin bir turunu 96,17 dakika buldu. Uydu yere en çok yaklaştığı noktada yaklaşık 228 kilometre, en uzak noktada 947 kilometre yüksekteydi. Aynı anda deftere hem bir saat hem bir yükseklik yazılabiliyordu.",
+      "Ertesi gün Pravda’da yayımlanan TASS duyurusu, iki frekansı da verdi. 20,005 ve 40,002 megahertz. Bir kanalda yaklaşık üçte bir saniyelik darbeyi aynı uzunlukta bir boşluk izliyordu. Öteki verici o boşlukta çalışıyordu. Alıcının düğmesini çeviren biri, basit bir önermeyi iki kanaldan sınayabilirdi. Kısa aralıklarla duyduğu ritim, gazetede tarif edilen ritme uyuyor muydu?",
+      "Duyurunun başka bir satırı Moskova yakınından 5 Ekim için iki geçiş saati veriyordu. 01.46 ve 06.42. Aralarında yaklaşık beş saat vardı. Bunu uydunun bir turu sanırsanız iki kayıt çelişir. Oysa Dünya dönüyor, yörüngenin yere izdüşümü her turda kayıyor. Bir uydu geçişinin başlangıcı, gözlemcinin bulunduğu yerde ufkun üstüne çıkmasına bağlıydı.",
+      "Şimdi amatör dinleyicinin masasına geçin. Kulaklığınız var, saati ayarladınız, ama gökyüzü tamamen bulutlu. İlk kayda hangi frekansta kaç dakika ses duyduğunuzu yazabilirsiniz. Öteki istasyondan gelecek bir notsa aynı saat dilimine çevrilmeden işe yaramaz. Oyun kaydında bir gözlem 06.42 Moskova saatiyle, öteki 03.42 Greenwich saatiyle yazılmış. Moskova saati üç saat ileride. İkisini aynı saat dilimine çevirin. Sonraki izleme için başka bir istasyonun kaydına neden ihtiyaç duyacağınızı tartışın.",
+      "Ekim sonunda alıcının uğultusundan ayırdığınız darbeler bir daha gelmedi. Bu tarihe çizelgede bir çizgi çekin. Yörünge takibi sonlanmadı. Sputnik 1, pilleri sustuktan sonra da Dünya çevresinde döndü. 4 Ocak 1958’de atmosfere girdi."
     ],
     "tasks": [
-      "Neden ikinci geçiş mühendislere ilk sinyalden daha fazlasını anlattı?"
+      "İlk sinyalden yörünge hesabına dek elde edilen kanıtları sırala.",
+      "TASS’ın iki geçiş saatiyle 96,17 dakikalık turu karşılaştır.",
+      "Vericilerin susmasını ve atmosfere dönüşü kendi çizelgende ayrı işaretle."
     ],
-    "dialogue": "Neden ikinci geçiş mühendislere ilk sinyalden daha fazlasını anlattı?",
+    "dialogue": "Biri «Dün gece Sputnik’i hem gördüm hem duydum» derse, hangi iki ayrı gözlemi doğrularsın?",
     "choices": [
       {
-        "action": "Yakından",
-        "ending": "Yerde tekrarlanan bir sinyal, başarılı bir yörüngeyi ufukta sona erebilecek kısa bir uçuştan ayırdı."
+        "action": "Fırlatma masasından anlat",
+        "ending": "Kamçatka’dan gelen ilk notu yeniden okuyorsun. Sinyal alındı. Kâğıdın yanına sonraki alımı ve Moskova’nın hesabını koyunca artık bir vericinin çalışmasından fazlasını gösterebiliyorsun. Geçişleri tahmin edebileceğin bir yörünge var. Kutup ve ekvator arasında dönen kürenin yolu tek bir alıcının menzilini defalarca aşıyor. Bu yüzden bir istasyondaki sessizliği, öteki istasyonun tuttuğu kayıtla sınamak gerekiyor."
       },
       {
-        "action": "Geniş açıdan",
-        "ending": "Kısa dalga alıcısı olan bir dinleyici için hükümetin duyurduğu bir olay, evde kontrol edilebilecek bir şey haline gelmişti."
+        "action": "Dinleyicinin masasından anlat",
+        "ending": "Frekans defterinde iki ayrı satır var. Birinde darbenin başladığı ve sustuğu anlar, ötekinde diğer kanalda aynı ritmi duyduğun saat. Gökyüzünde hareket eden parlak noktayı üçüncü satıra yazıyorsun. Biri metal küreden alınan sinyal, öbürü muhtemelen daha iri roket kademesinden yansıyan ışık. Üçüncü satırın başına soru işareti koyuyorsun."
       }
     ],
-    "source": "https://en.wikipedia.org/wiki/Sputnik_1",
+    "source": "https://www.nasa.gov/wp-content/uploads/static/history/sputnik/14.html",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
     "genres": [],
     "sideQuest": {
-      "goal": "Yayın süresiyle uçuş süresini ayır",
-      "action": "Pillerin ömrünü son tarihle karşılaştır",
-      "discovery": "Üç haftalık yayın, ocak ayına dek süren yörünge uçuşunun yalnızca bir bölümüydü.",
+      "goal": "Son duyulan darbeyle son yörünge kaydını ayır",
+      "action": "Alıcı üç haftanın sonunda sustuğunda hangi kayıt uydunun uçmayı sürdürüp sürdürmediğini sınamana yardım eder?",
+      "discovery": "NASA’nın tarih kaydı vericilerin pillerinin 26 Ekim’de tükendiğini, uydunun 4 Ocak’ta atmosfere girdiğini ayrı ayrı tarihlendiriyor.",
       "consequences": [
-        "Sinyalin kesilmesi uydunun düştüğünü kanıtlamaz.",
-        "Radyo dinleyicisinin kaydı uydunun ömründen önce biter."
-      ]
+        "Son sinyalden sonra tamamlandığı belirlenen geçişleri yörünge defterine ekliyorsun. 26 Ekim’in yanına «yayın sonu», 4 Ocak’ın yanına «uçuş sonu» yazıyorsun.",
+        "Defterini son duyduğun darbeyle kapatabilirsin. Kapağa «Dinleme kaydı» yazıyorsun. Altına ayrı bir kâğıt iliştiriyorsun. «Uçuş, bu defterden daha uzun sürdü.»"
+      ],
+      "investigation": {
+        "answer": 0,
+        "clue": "İki çizelge yan yana. Frekans çizelgesi ekim sonunda kesiliyor. Yerden ölçülen konumlara ayrılan çizelge ocak ayına kadar uzanıyor.",
+        "options": [
+          "Yerden yapılan yörünge gözlemleri",
+          "Yalnızca radyo darbelerinin son işitildiği saat"
+        ]
+      }
     }
   },
   {

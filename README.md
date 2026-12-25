@@ -83,10 +83,11 @@ Her senaryoda en az beş sahne, ana görevler, bir yan görev ve iki sonuç vard
 
 ### Uzun senaryoların dil incelemesi
 
-Aşağıdaki öykülerde Türkçe, İngilizce, Almanca, Fransızca, İtalyanca, İspanyolca ve Arapça metinler sahne sahne karşılaştırıldı. Her öykünün üç ana görevi, yan görevin sonucu ve iki finali birlikte ele alındı. Kalan 109 öykünün uzun sürümleri ve dil incelemeleri henüz tamamlanmadı. Bağımsız ana dil editörü onayı alınmadı.
+Aşağıdaki öykülerde Türkçe, İngilizce, Almanca, Fransızca, İtalyanca, İspanyolca ve Arapça metinler sahne sahne karşılaştırıldı. Her öykünün üç ana görevi, yan görevin sonucu ve iki finali birlikte ele alındı. Kalan 108 öykünün uzun sürümleri ve dil incelemeleri henüz tamamlanmadı. Bağımsız ana dil editörü onayı alınmadı.
 
 | Öykü | İncelemede izlenen ayrıntı |
 | --- | --- |
+| [Sputnik 1 · İkinci sinyal](https://questatlas.pages.dev/tr/stories/sputnik-1/) | 1957 tarihli duyuru, 96,17 dakikalık yörünge periyodu ve 26 Ekim ile 4 Ocak arasındaki ayrım |
 | [Kırmızı iplik](https://questatlas.pages.dev/tr/stories/red-thread/) | Çift hasta kaydı, dört ve altı saniyelik iki ışık, Ela’nın eli ve robotun gölgesi |
 | [Çan dalgıcı](https://questatlas.pages.dev/tr/stories/bell-diver/) | Dört dalgıçla üç çıkışın karşılaştırılması, 08.15’e dönen saat ve vitrindeki yansıma |
 | [Balina yolu](https://questatlas.pages.dev/tr/stories/whale-road/) | Kırk saniyelik yayın döngüsü, eski kıyının koordinatları ve şamandıra dizisindeki boşluk |
@@ -132,11 +133,12 @@ Aşağıdaki öykülerde Türkçe, İngilizce, Almanca, Fransızca, İtalyanca, 
 
 ### Editoryal kaynaklar
 
-Uzay, hayatta kalma, arkeoloji, tarih ve spor için eklenen 50 anlatının kaynakları her kaydın `source` alanındadır. Bu sürümde bu bağlantılar İngilizce Vikipedi maddelerine gider. Bunlar ikincil derlemelerdir. Birincil belgelerle çapraz kontrol ve altı çeviri taslağının ana dil editörlerince incelenmesi sürüm sonrası yapılacak işlerdir. Yeni metinlerin çeviri taslakları için Google Translate kullanıldı. Dakikalar tartışmalı oyun oturumları için tahmindir.
+Uzay, hayatta kalma, arkeoloji, tarih ve spor için eklenen 50 anlatının kaynakları her kaydın `source` alanındadır. İncelemesi bekleyen tarihsel kayıtların kaynakları çoğunlukla İngilizce Vikipedi maddeleridir. Bu kayıtların birincil kaynak taraması ve çeviri incelemesi sürüyor. İlk çeviri taslaklarında Google Translate kullanıldı. Dakikalar tartışmalı oyun oturumları için tahmindir.
 
 Gizlilik ve çerez sayfaları geliştirme aşamasındaki uygulamayı açıklar. İşletmeci, özel başvuru kanalı ve hedef ülkelerin bildirim gereklilikleri ayrıca doğrulanmalıdır.
 
 
+- Sputnik 1 için NASA arşivindeki [5 Ekim 1957 tarihli TASS duyurusu](https://www.nasa.gov/wp-content/uploads/static/history/sputnik/14.html), Asif A. Siddiqi’nin [yörünge hesabını aktaran çalışması](https://www.nasa.gov/wp-content/uploads/static/history/sputnik/siddiqi.html) ve [NASA’nın pil ve yeniden giriş kronolojisi](https://www.nasa.gov/history/65-years-ago-sputnik-ushers-in-the-space-age/) karşılaştırıldı. Radyo dinleyicisi ile oyundaki gözlem notları canlandırmadır.
 - [NASA görev kaydı](https://www.nasa.gov/mission/apollo-13/) ve [görev ayrıntıları](https://www.nasa.gov/missions/apollo/apollo-13-mission-details/) Apollo 13 anlatısının tarihleri ve filtre uyarlaması için kullanıldı.
 - Bilim kurgu için [The Time Machine](https://www.gutenberg.org/ebooks/35) içindeki küçük fiziksel belirtiler ve [Outer Wilds](https://www.mobiusdigitalgames.com/outer-wilds.html) tanıtımındaki zaman döngüsü incelendi. Yankı İstasyonu'nda saatin camına vurmak kimliğe dair bir ipucu verir.
 - Korku için [The Tell-Tale Heart](https://www.gutenberg.org/ebooks/2148) içindeki ses tekrarları ve [DREDGE](https://www.dredge.game/) tanıtımındaki denizcilik işleri incelendi. Sis Nöbeti’nde çay kaşığının sesi gerçeküstü bir konuşmayı başlatır.

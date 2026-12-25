@@ -225,42 +225,55 @@
     "genre": "Spazio",
     "year": 1957,
     "minutes": 20,
-    "summary": "Nell'ottobre del 1957 i radioamatori potevano seguire un satellite con le orecchie. Una sfera di metallo lucido attraversava il cielo più velocemente di quanto chiunque potesse viaggiare sulla Terra.",
-    "cast": "Sergey Korolyov",
-    "mechanic": "Fermatevi dopo ogni scena. Annotate ciò che sapete e discutete il passo successivo prima di leggere l’esito.",
+    "summary": "Il 4 ottobre 1957 parte il primo satellite artificiale. I primi impulsi radio dimostrano che il trasmettitore funziona. Per verificare che sia in orbita, le squadre a terra aspettano di ricevere un secondo segnale.",
+    "cast": "La squadra sovietica di lancio a Tjuratam e un radioamatore. Il radioamatore è un personaggio inventato che opera nelle condizioni dell’epoca.",
+    "mechanic": "Tenete due registri dello stesso volo, uno dal sito di lancio e uno dal ricevitore. Le annotazioni dei giocatori sono una ricostruzione. Date e misure provengono dagli archivi.",
     "scenes": [
-      "La squadra sovietica aveva progettato un laboratorio molto più pesante. I suoi strumenti impiegavano troppo tempo per prepararsi. Sergei Korolev ha proposto un satellite più semplice che potrebbe volare prima. All'interno di due emisferi metallici gli ingegneri hanno inserito batterie, un ventilatore e trasmettitori radio. Quattro antenne ripiegate contro il razzo.",
-      "Un trasmettitore funzionava a circa 20 megahertz, l'altro a 40. Un cambiamento di pressione o temperatura all'interno della sfera potrebbe alterare la tempistica degli impulsi. Anche un ascoltatore che potesse sentire solo i segnali acustici riceverebbe informazioni sulle condizioni all'interno di una nave sigillata alta sopra la Terra.",
-      "Il 4 ottobre un razzo è decollato da Tyuratam. Dopo la separazione le antenne si aprirono. I primi segnali dimostrarono che la radio funzionava, ma gli ingegneri avevano ancora bisogno di sapere se la sfera avesse raggiunto l'orbita. Aspettavano che si ripresentasse.",
-      "Un ricevitore radio potrebbe rilevare un oggetto in caduta con la stessa facilità di uno in orbita. Per una stazione a terra l'annotazione utile nel registro era l'ora del passaggio successivo. Nel frattempo la Terra continuava a girare seguendo la traiettoria seguita dal razzo.",
-      "Circa 96 minuti dopo il lancio il segnale è tornato. Gli ascoltatori ben oltre l'Unione Sovietica potevano sintonizzarsi. Le batterie duravano tre settimane. La sfera silenziosa continuò a girare finché non bruciò nell'atmosfera il 4 gennaio 1958."
+      "All’inizio la squadra sta cercando di preparare un satellite molto più pesante, pieno di strumenti. L’Anno geofisico internazionale è già cominciato e le apparecchiature sono in ritardo. Sergej Korolëv propone di mandare prima una sfera più piccola. Il suo compito più evidente sarà trasmettere una serie regolare di impulsi radio ai ricevitori sulla Terra.",
+      "Lo Sputnik 1, di appena 58 centimetri di diametro, è formato da due emisferi metallici. Dentro ci sono batterie e due trasmettitori, fuori sporgono quattro antenne. Il satellite pesa 83,6 chili ed è molto più piccolo dello stadio del razzo che l’ha portato lassù. Nelle notti successive quasi tutti quelli che scrutano il cielo vedono quello stadio più luminoso, entrato in orbita insieme alla sfera.",
+      "La sera del 4 ottobre, ora di Mosca, da Tjuratam si alza un razzo. La sfera si separa dallo stadio esaurito. Dalla stazione della Kamčatka arriva la notizia che è stato ricevuto un segnale. Alla squadra a terra restano due possibilità. Quel trasmettitore lassù funziona. Lo si potrebbe sentire anche durante un volo breve, destinato a finire con una caduta verso la Terra.",
+      "Korolëv aspetta una seconda ricezione dopo il primo giro. Quando gli impulsi tornano, la squadra può mettere a confronto due osservazioni. A Mosca il gruppo di calcolo ricava un periodo di 96,17 minuti. Il punto più vicino si trova a circa 228 chilometri dalla superficie terrestre, quello più lontano a 947. Sul registro si possono finalmente annotare un tempo e una quota.",
+      "Il giorno dopo, il comunicato della TASS pubblicato sulla Pravda indica le due frequenze, 20,005 e 40,002 megahertz. Su una frequenza, a un impulso di circa tre decimi di secondo segue un intervallo della stessa durata. L’altro trasmettitore emette proprio in quell’intervallo. Girando la manopola del ricevitore, un ascoltatore può controllare su due frequenze se la cadenza corrisponde alla descrizione sul giornale.",
+      "Nello stesso comunicato sono previsti due passaggi nei pressi di Mosca il 5 ottobre, all’1.46 e alle 6.42. Quasi cinque ore di distanza. Se le prendi per il periodo orbitale, i conti sembrano contraddirsi. La Terra ruota sotto la traiettoria e la traccia al suolo si sposta a ogni giro. Il punto in cui il satellite supera l’orizzonte dipende da dove si trova il ricevitore.",
+      "Passate al tavolo del radioamatore. Avete le cuffie e l’orologio regolato, ma il cielo è coperto. Potete annotare frequenza e durata del segnale. Nella ricostruzione del gioco un osservatore scrive 6.42, ora di Mosca. L’altro scrive 3.42, ora di Greenwich. Mosca è tre ore avanti. Mettete le due annotazioni sullo stesso orario e usate la tabella dei passaggi per discutere da dove potrebbe arrivare il segnale al giro successivo.",
+      "Verso la fine di ottobre gli impulsi che riuscivate a distinguere nel fruscio del ricevitore non tornano più. Tirate una riga a quella data sul quaderno. Le osservazioni dell’orbita continuano. Lo Sputnik 1 gira intorno alla Terra anche dopo la fine delle trasmissioni. Rientra nell’atmosfera il 4 gennaio 1958."
     ],
     "tasks": [
-      "Perché il secondo passaggio ha detto agli ingegneri più del primo segnale?"
+      "Mettete in fila le prove dal primo segnale al calcolo dell’orbita.",
+      "Confrontate i due passaggi del comunicato con il periodo di 96,17 minuti.",
+      "Segnate separatamente la fine delle trasmissioni e il rientro."
     ],
-    "dialogue": "Perché il secondo passaggio ha detto agli ingegneri più del primo segnale?",
+    "dialogue": "Qualcuno dice di aver visto e sentito lo Sputnik la sera prima. Quali due osservazioni potete verificare?",
     "choices": [
       {
-        "action": "Da vicino",
-        "ending": "A terra, un segnale ripetuto separava un'orbita riuscita da un breve volo che avrebbe potuto concludersi oltre l'orizzonte."
+        "action": "Raccontare dal sito di lancio",
+        "ending": "Rileggete la prima annotazione della Kamčatka. Segnale ricevuto. Ora le mettete accanto la ricezione successiva e il calcolo di Mosca. Insieme indicano un’orbita con passaggi prevedibili. La sfera rimane a portata di una singola stazione solo per poco tempo. Se un ricevitore tace, confrontate la sua scheda con quelle degli altri."
       },
       {
-        "action": "In prospettiva",
-        "ending": "Per un ascoltatore con un ricevitore a onde corte, un evento annunciato da un governo era diventato qualcosa che poteva essere controllato a casa."
+        "action": "Raccontare dal tavolo del radioamatore",
+        "ending": "Nel quaderno ci sono due righe per le frequenze. Nella prima avete scritto quando sono iniziati e finiti gli impulsi. Nella seconda, quando avete sentito lo stesso ritmo sull’altra frequenza. Al punto luminoso che ha attraversato il cielo riservate una terza riga. Il suono veniva dalla piccola sfera. La luce, con ogni probabilità, dallo stadio del razzo, ben più grande. Accanto alla terza riga mettete un punto interrogativo."
       }
     ],
-    "source": "https://en.wikipedia.org/wiki/Sputnik_1",
+    "source": "https://www.nasa.gov/wp-content/uploads/static/history/sputnik/14.html",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
     "genres": [],
     "sideQuest": {
-      "goal": "Distingui trasmissione e volo",
-      "action": "Confronta la durata delle batterie con la data del rientro in atmosfera",
-      "discovery": "Le tre settimane di trasmissioni coprono solo parte del volo durato fino a gennaio.",
+      "goal": "Distinguete l’ultimo segnale dalla fine del volo",
+      "action": "Quando il ricevitore tace dopo tre settimane, quali misure vi aiutano a capire se il satellite continua a volare?",
+      "discovery": "La ricostruzione storica della NASA data l’esaurimento delle batterie al 26 ottobre e il rientro nell’atmosfera al 4 gennaio.",
       "consequences": [
-        "Il silenzio radio non dimostra il rientro.",
-        "Il registro di ascolto finisce prima del volo."
-      ]
+        "Aggiungete al registro orbitale i passaggi osservati dopo l’ultimo impulso. Al 26 ottobre scrivete «Fine delle trasmissioni». Al 4 gennaio, «Fine del volo».",
+        "Chiudete il quaderno dopo l’ultimo impulso che avete sentito. Sulla copertina scrivete «Registro di ascolto» e sotto aggiungete un biglietto. «Il volo è durato di più.»"
+      ],
+      "investigation": {
+        "answer": 0,
+        "clue": "Il quaderno delle frequenze si interrompe verso la fine di ottobre. Le misure di posizione continuano fino a gennaio.",
+        "options": [
+          "Le osservazioni dell’orbita da terra",
+          "Soltanto l’ora dell’ultimo impulso radio"
+        ]
+      }
     }
   },
   {

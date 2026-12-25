@@ -225,42 +225,55 @@
     "genre": "Space",
     "year": 1957,
     "minutes": 20,
-    "summary": "In October 1957, amateur radio operators could follow a satellite with their ears. A polished metal sphere was crossing the sky faster than anyone could travel on Earth.",
-    "cast": "Sergey Korolyov",
-    "mechanic": "Pause after each scene. Record what you know at that point and discuss the next step before reading the outcome.",
+    "summary": "On 4 October 1957 the first artificial satellite lifted off. The first radio pulses showed that its transmitter worked. The teams on the ground waited for a second reception to test whether it was in orbit.",
+    "cast": "The Soviet launch team at Tyuratam and an amateur radio listener. The listener is a fictional role based on the conditions of the time.",
+    "mechanic": "Keep separate records of the same flight as the launch team and as the listener. The player’s logs are a reconstruction. The dates and measurements come from archival sources.",
     "scenes": [
-      "The Soviet team had planned a much heavier laboratory. Its instruments were taking too long to prepare. Sergei Korolev proposed a simpler satellite that could fly sooner. Inside two metal hemispheres the engineers fitted batteries, a fan and radio transmitters. Four antennas folded back against the rocket.",
-      "One transmitter worked near 20 megahertz, the other near 40. A change in pressure or temperature inside the sphere could alter the timing of the pulses. Even a listener who could hear only the beeps would be receiving information about conditions inside a sealed vessel high above Earth.",
-      "On 4 October a rocket lifted off from Tyuratam. After separation the antennas sprang open. The first signals proved that the radio worked, but the engineers still needed to know if the sphere had reached orbit. They waited for it to come around again.",
-      "A radio receiver could pick up a falling object as easily as an orbiting one. For a station on the ground the useful entry in the log was the time of the next pass. Meanwhile the Earth kept turning beneath the path the rocket had taken.",
-      "About 96 minutes after launch the signal returned. Listeners far beyond the Soviet Union could tune in. The batteries lasted three weeks. The silent sphere kept circling until it burned up in the atmosphere on 4 January 1958."
+      "The launch team had been trying to get a much heavier satellite full of instruments ready. The International Geophysical Year had begun and the instruments were still behind schedule. Sergei Korolev proposed sending a smaller sphere first. Its most conspicuous job would be to broadcast a regular series of radio pulses to receivers on Earth.",
+      "At just 58 centimetres across, Sputnik 1 was made of two metal hemispheres. Inside were batteries and two transmitters. Four antennas extended from the outside. The 83.6-kilogram satellite was much smaller than the rocket stage that carried it. On the nights that followed, most people watching the sky saw that brighter stage, which entered orbit along with the satellite.",
+      "On the night of 4 October, Moscow time, a rocket lifted off from Tyuratam. The sphere separated from the spent stage. Word came from the Kamchatka station that it had picked up a signal. The ground team had two possibilities to tell apart. The signal came from a working transmitter, and a working transmitter could also be heard during a short flight that fell back to Earth.",
+      "Korolev waited for another reception after the first circuit. When the pulses came back, there were two observations to put side by side. In Moscow, the computing team obtained a period of 96.17 minutes. The satellite was about 228 kilometres above Earth at its closest point and 947 at its farthest. Now there was a time and an altitude to write in the log.",
+      "The next day, Pravda carried a TASS announcement giving both frequencies. 20.005 and 40.002 megahertz. On one channel, a pulse about a third of a second long was followed by a gap of the same length. The other transmitter sent its pulse in that gap. A listener turning the dial could test a simple proposition on two channels. Did the short repeating pulses fit the pattern described in the paper?",
+      "Another line gave two predicted passes near Moscow on 5 October, at 01:46 and 06:42. The gap was almost five hours. Mistake it for the orbital period and the figures seem to contradict each other. Earth turns while the satellite orbits, shifting the path traced over the ground. For a station following the satellite directly, the pass began when it came above the local horizon.",
+      "Move to the amateur listener’s desk. Your headphones are on and you’ve set your clock, but the sky is completely overcast. You can log the frequency and how long the signal lasts. A note sent by a different station is hard to compare until you put both times on the same clock. In the game, one entry says 06:42 Moscow time and the other says 03:42 Greenwich time. Moscow is three hours ahead. Convert both to the same time zone. Use the pass schedule to discuss why another station’s observations might help you follow the next orbit.",
+      "Near the end of October the pulses you used to pick out of the receiver’s hiss failed to return. Draw a line at that date on the reception log. The tracking continued. Sputnik 1 circled Earth after its batteries went quiet. It reentered the atmosphere on 4 January 1958."
     ],
     "tasks": [
-      "Why did the second pass tell the engineers more than the first signal?"
+      "Put the evidence in order from first reception to orbital calculation.",
+      "Compare the two TASS pass times with the 96.17-minute period.",
+      "Mark the end of transmission and reentry as separate dates."
     ],
-    "dialogue": "Why did the second pass tell the engineers more than the first signal?",
+    "dialogue": "Someone says, ‘Last night I saw and heard Sputnik.’ Which two observations can you check?",
     "choices": [
       {
-        "action": "Up close",
-        "ending": "On the ground, a repeated signal separated a successful orbit from a brief flight that might have ended over the horizon."
+        "action": "Report from the launch station",
+        "ending": "Read the first note from Kamchatka again. Signal received. Put the later reception and Moscow’s calculation beside it. Together they establish an orbit with passes you can predict. Over any one station the sphere spends a short time within range. When the airwaves fall quiet at one receiver, compare the log with observations from other stations."
       },
       {
-        "action": "In perspective",
-        "ending": "For a listener with a shortwave receiver, an event announced by a government had become something that could be checked at home."
+        "action": "Report from the listener’s desk",
+        "ending": "You have two lines in the frequency log. One shows where the pulses started and stopped, the other when the same rhythm came through on the second channel. Put the bright object you saw moving across the sky on a third line. The sound came from the little metal sphere. The light most likely came from the much larger rocket stage. You leave a question mark beside that third line."
       }
     ],
-    "source": "https://en.wikipedia.org/wiki/Sputnik_1",
+    "source": "https://www.nasa.gov/wp-content/uploads/static/history/sputnik/14.html",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
     "genres": [],
     "sideQuest": {
-      "goal": "Separate airtime from flight time",
-      "action": "Compare battery life with reentry",
-      "discovery": "Three weeks of broadcasts covered only part of the flight into January.",
+      "goal": "Separate the last pulse from the last orbit",
+      "action": "When the receiver falls quiet after three weeks, which record can help you tell whether the satellite is still in flight?",
+      "discovery": "NASA’s historical account dates the end of the batteries to 26 October and the satellite’s reentry to 4 January.",
       "consequences": [
-        "Silence alone cannot establish reentry.",
-        "A listener’s log ends before the satellite’s journey."
-      ]
+        "You add the passes observed after the last pulse to the orbital log. Beside 26 October you write ‘transmission ends’. Beside 4 January, ‘flight ends’.",
+        "You close your notebook after the last pulse you heard. On the cover you write ‘Reception log’. You clip another slip underneath. ‘The flight outlasted this book.’"
+      ],
+      "investigation": {
+        "answer": 0,
+        "clue": "The two logs end at different dates. The frequency log stops near the end of October. Observations of the satellite’s position continue into January.",
+        "options": [
+          "Measurements from ground tracking",
+          "Only the time of the last radio pulse"
+        ]
+      }
     }
   },
   {
