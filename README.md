@@ -83,10 +83,12 @@ Her senaryoda en az beş sahne, ana görevler, bir yan görev ve iki sonuç vard
 
 ### Uzun senaryoların dil incelemesi
 
-Aşağıdaki öykülerde Türkçe, İngilizce, Almanca, Fransızca, İtalyanca, İspanyolca ve Arapça metinler sahne sahne karşılaştırıldı. Her öykünün üç ana görevi, yan görevin sonucu ve iki finali birlikte ele alındı. Kalan 111 öykünün uzun sürümleri ve dil incelemeleri henüz tamamlanmadı. Bağımsız ana dil editörü onayı alınmadı.
+Aşağıdaki öykülerde Türkçe, İngilizce, Almanca, Fransızca, İtalyanca, İspanyolca ve Arapça metinler sahne sahne karşılaştırıldı. Her öykünün üç ana görevi, yan görevin sonucu ve iki finali birlikte ele alındı. Kalan 109 öykünün uzun sürümleri ve dil incelemeleri henüz tamamlanmadı. Bağımsız ana dil editörü onayı alınmadı.
 
 | Öykü | İncelemede izlenen ayrıntı |
 | --- | --- |
+| [Kırmızı iplik](https://questatlas.pages.dev/tr/stories/red-thread/) | Çift hasta kaydı, dört ve altı saniyelik iki ışık, Ela’nın eli ve robotun gölgesi |
+| [Çan dalgıcı](https://questatlas.pages.dev/tr/stories/bell-diver/) | Dört dalgıçla üç çıkışın karşılaştırılması, 08.15’e dönen saat ve vitrindeki yansıma |
 | [Balina yolu](https://questatlas.pages.dev/tr/stories/whale-road/) | Kırk saniyelik yayın döngüsü, eski kıyının koordinatları ve şamandıra dizisindeki boşluk |
 | [Mavinin dört saniyesi](https://questatlas.pages.dev/tr/stories/blue-hour/) | Dört karenin çekim aralığı, cam döşemenin altındaki sıra ve Mina’nın iki farklı sınıf fotoğrafı yorumu |
 | [Tuz korosu](https://questatlas.pages.dev/tr/stories/salt-choir/) | Yoklamadaki on iki ses, altı tuz öbeği, kafes kapasitesi ve yedinci sandalyedeki baret |

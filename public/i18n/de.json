@@ -3150,52 +3150,56 @@
     "title": "Der rote Faden",
     "genre": "Horror",
     "minutes": 10,
-    "summary": "Der Operationsroboter einer Bergklinik hat damit begonnen, jedem, der ihn betritt, die Taschen zuzunähen.",
+    "summary": "Der Nähroboter einer Bergklinik näht allen die Taschen zu, die hereinkommen. Im Mantel der letzten Patientin in der Reihe schlagen zwei verschiedene Pulse.",
     "scenes": [
-      "Sie kommen, um eine verklemmte Nadel zu reparieren. Das Wartezimmer ist voller Patienten, die an sauberen roten Nähten zupfen. Ein kleines Mädchen bietet dir mit der linken Hand eine stumpfe Schere an. Ihre rechte Hand ist in ihren Mantel eingenäht.",
-      "An der Schere ist mit einem Wattestück eine Papiernummer befestigt. Auf der Termintafel erscheint diese Nummer zweimal. Der erste Patient wurde bereits entlassen. Neben dem zweiten Eintrag hat eine Krankenschwester den Zeitpunkt des nächsten Verbandwechsels notiert.",
-      "Die Maschine protokolliert für jeden erkannten Herzschlag einen Vorgang. Ihr tragbarer Monitor erkennt zwei Pulse im Ärmel des Mädchens. Eine wird langsamer, wenn sie den Atem anhält. Der andere beschleunigt.",
-      "Das Mädchen bittet um ein Glas Wasser. Während sie trinkt, bildet sich an der Außenseite des Ärmels ein kleiner feuchter Kreis, genau dort, wo ein Mund wäre. Sie wischt es mit einem Taschentuch ab und entschuldigt sich für die Art, wie ihre Schwester isst.",
-      "Sie stecken ein Licht hinter das Tuch. Fünf Finger werfen fünf Schatten. Dann legt sich ein sechster Finger um den Griff der Schere."
+      "Die Empfangsdame hält dich an der Haustür auf und zeigt auf das offene Fach deiner Werkzeugtasche. Eine wulstige rote Naht hält die Seiten des Reißverschlusses zusammen. Du hast noch keinen Fuß über die Schwelle gesetzt.",
+      "Im Wartezimmer sind alle Taschen mit demselben Faden zugenäht. Ein alter Mann tastet durchs Futter nach seinem Hausschlüssel. Am Ende der Reihe hält dir ein Mädchen mit links eine stumpfe Schere hin. Die rechte Hand ist vom Handgelenk bis zur Manteltasche festgenäht. »Wenn ich rauskomme, kommt sie dann auch raus?«",
+      "An der Schere hängt ein Zettel mit der Nummer 27. Auf der Tafel steht sie zweimal. Über der oberen Zeile steht der Stempel »Entlassen«. Direkt darunter hat eine Pflegerin die Uhrzeit für den abendlichen Verbandwechsel notiert. In der Mappe, die das Mädchen mitgebracht hat, steht ein Name in zwei Handschriften. »Ela.«",
+      "Du richtest die Wartungsleuchte auf den Roboter. Am Gehäuse geht ein grünes Licht an. Das kennst du. Alle vier Sekunden blinkt es für den nächsten Stich. Ein zweites Licht kommt aus Elas Manteltasche. Alle sechs Sekunden. Wenn beide zugleich aufleuchten, zuckt ihr rechter Arm ein Stück nach vorn.",
+      "Ela bittet um ein Glas Wasser. Sie trinkt mit links. Auf dem Ärmel zeichnen sich zwei nasse Lippen ab. Sie tupft sie mit einem Taschentuch ab. »Entschuldigung. Meine Schwester hat gerade erst gelernt, aus einem Glas zu trinken.« Du fragst die Pflegerin, die die zweite Zeile geschrieben hat. »Wo ist ihre Schwester?« Die Pflegerin schaut zum unteren Griffring der Schere. Er steht offen und regt sich nicht.",
+      "Du hältst die Wartungsleuchte hinter den Ärmel, um durch den Stoff zu sehen. Fünf Finger an der Wand. Dann schiebt sich ein sechster zwischen ihnen vor und krümmt sich um den Griff. Ela öffnet die linke Hand. Die Schere fällt nicht.",
+      "Die Pflegerin kratzt mit dem Fingernagel am Stempel. Sie will sich erinnern, wen sie am Morgen entlassen hat. Darunter steht Elas Name. Das Mädchen liest mit. »Bin ich heute dran?« Ihr Arm ruckt wieder nach vorn. Diesmal hustet jemand leise in ihrer Manteltasche.",
+      "Du rückst die Lampe zurück. Der sechste Finger wird schmal und zieht sich in den Stoff zurück. Der Arm des Roboters bleibt auf halber Höhe stehen. Du rückst die Lampe wieder näher und die Hand umklammert die Schere. Die Pflegerin hat die anderen schon auf den Flur gebracht. Sie hält die Tür auf. »Kommt Ela auch raus?« Als du die Tasche abstellst, klirren darin Schlüssel. Vor dem Aufbruch hast du dein Werkzeug bis zum letzten Bit durchgezählt. Ein Schlüssel war nicht dabei."
     ],
-    "cast": "Medizintechniker",
-    "mechanic": "Bleiben Sie in Ihrer Rolle. Begründen Sie Ihre Wahl mit einem Hinweis.",
+    "cast": "Du wartest medizinische Geräte. Die Klinik hat dich wegen eines klemmenden Nahtarms gerufen.",
+    "mechanic": "Finde heraus, worauf der sechste Schatten reagiert, bevor du Elas Hand befreist.",
     "tasks": [
-      "Vergleichen Sie die beiden Pulse, während das Mädchen den Atem anhält.",
-      "Wählen Sie eine Möglichkeit, die Schatten zu trennen, ohne den Ärmel zu berühren."
+      "Ordne das Schild an der Schere den beiden Einträgen zu.",
+      "Zähle die Signale an der Maschine und an der Tasche getrennt.",
+      "Zieh die Lampe zurück und beobachte den Schatten am Griff."
     ],
-    "dialogue": "Wessen Hand hält jetzt die Schere?",
+    "dialogue": "Die Schere ist einen Fingerbreit vom Stoff entfernt. Was tust du zuerst?",
     "choices": [
       {
-        "action": "Schalten Sie die Lampe aus",
-        "ending": "Der zusätzliche Puls stoppt. Das Mädchen zieht ihre Hand durch eine leere Manschette frei. Unter der Tür führt ein dünner roter Faden bis zum sonnendurchfluteten Wartezimmer."
+        "action": "Die Wartungsleuchte ausschalten",
+        "ending": "Die rote Naht um Elas Handgelenk wird locker. Sie zieht die Hand heraus. Die Finger sind trocken und warm. Die Pflegerin trägt nur in eine Zeile die Entlassungszeit ein. Du könntest schwören, dass Ela den Namen in der anderen mit links geschrieben hat. Als sie durch die Tür geht, winkt ein leerer Mantel am Haken. Ela winkt zurück, ohne sich umzudrehen."
       },
       {
-        "action": "Schneiden Sie die Naht ab",
-        "ending": "Eine zweite Hand fällt auf die Fliesen und huscht unter dem Roboter hindurch. Die Maschine fädelt den Faden in die Nadel ein. Diesmal geht es los mit dem Zusammennähen der Vorhänge."
+        "action": "Die rote Naht durchschneiden",
+        "ending": "Die Schere schnappt von allein zu. Eine zweite Hand fällt auf die Fliesen und huscht unter den Roboter. Die Maschine hebt den Arm und der Vorhang zum Flur zieht sich langsam in Falten. Du zeigst Ela die Tür. Als sie am Vorhang vorbeischlüpft, greift sie nach deiner Tasche. Aus einem Spalt im Futter fallen ihr ein paar Schlüssel in die Hand. »Geben wir sie einzeln zurück«, sagt sie. Hinter euch zeichnet sich im Vorhang eine Tür ab, genau so groß wie sie."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "puzzle": {
-      "question": "Ein Licht blinkt alle 4 Sekunden, das andere alle 6. Jetzt blinken beide. Nach wie vielen Sekunden blinken sie wieder zusammen?",
+      "question": "Die Wartungsleuchte blinkt alle 4 Sekunden, das Licht in der Manteltasche alle 6. Beide haben gerade zugleich geblinkt. Nach wie vielen Sekunden blinken sie wieder gemeinsam?",
       "answer": 12,
       "solution": "4 × 3 = 6 × 2 = 12"
     },
     "sideQuest": {
-      "goal": "Identifizieren Sie den zweiten Impuls",
-      "action": "Das Mädchen tippt im Takt ihres Herzschlags mit dem Finger. Was kann zeigen, ob die andere Hand einem anderen Rhythmus folgt?",
+      "goal": "Beobachte den zusätzlichen Finger",
+      "action": "Woran erkennst du, ob er sich im Takt der Maschine bewegt, ohne den Stoff anzufassen?",
       "investigation": {
-        "clue": "Das Mädchen kennt die Melodie, die ihre Mutter bei Blutuntersuchungen summte. Sie fängt langsam an. Mitten in der ersten Zeile beginnt etwas in der Manschette die Harmonie zu summen.",
+        "clue": "Als Ela aufhört zu zählen und die Luft anhält, bewegt sich die Schere weiter. Die Pflegerin hängt weißes Papier zwischen Leuchte und Wand. Alle vier Sekunden erreicht der sechste Finger den Rand.",
         "options": [
-          "Der Schatten des sechsten Fingers",
-          "Die Farbe des Vorhangs"
+          "Am Schatten des sechsten Fingers",
+          "An der Farbe des Vorhangs"
         ],
         "answer": 0
       },
-      "discovery": "Der sechste Finger tippt nur, wenn der Roboter seine Nadel anhebt. Die Maschine hat einen Impuls von ihrem eigenen Motor empfangen.",
+      "discovery": "Zuerst geht jedes Mal das Licht am Roboter an. Dann bewegt sich der Schatten. Am Griff sind fünf Fingerabdrücke, kleiner als die von Ela.",
       "consequences": [
-        "Im Wartezimmer lockert sich der rote Faden. Das Mädchen wickelt es um den Finger und der Motor startet erneut.",
-        "In kurzen Sprüngen kriecht die Hand auf den Vorhang zu. Jeder Sprung erfolgt kurz bevor die Nadel fällt."
+        "Ela hält auf der Schwelle an und wartet auf das Licht. Als der leere Ärmel winkt, tauchen zwei Schatten an der Wand auf. Einer zieht sich hinter den Roboter zurück. Der andere geht mit Ela auf den Flur.",
+        "Du wickelst den roten Faden vom Griff und folgst ihm bis zum Vorhang. An der Tür erscheint eine kleine Hand. Sie lässt den Schlüssel in die Hand des alten Mannes fallen und zieht sich am Faden wieder hinein."
       ]
     }
   },
@@ -3207,52 +3211,56 @@
     "title": "Der Glockentaucher",
     "genre": "Horror",
     "minutes": 10,
-    "summary": "Sie reparieren Uhren in einer von einem Damm überfluteten Stadt. Bei Niedrigwasser läutet die Kirchenglocke einmal für jeden Taucher, der zurückkommt.",
+    "summary": "Die Kirchturmuhr unter dem Stausee ist um 08:15 Uhr stehen geblieben. Vier Taucher sind hinunter. Als die anderen auftauchen, bist du noch unten, doch die Glocke schlägt viermal.",
     "scenes": [
-      "Zu viert steigen Sie durch das Dach hinab. An dem Tag, als das Tal überschwemmt wurde, blieb die Turmuhr um Viertel nach acht stehen. Im Inneren des Gehäuses schwimmt ein silberner Fisch um den Minutenzeiger.",
-      "Der Fisch schnüffelt eine Luftblase hinter dem Zifferblatt hervor. Es erhebt sich über die vier Masken hinaus und bleibt unter dem Dach verborgen. In seiner geschwungenen Fläche liegt der Platz trocken in der Nachmittagssonne. Ein Ladenbesitzer zieht eine gestreifte Markise über den Bürgersteig.",
-      "Drei Taucher tauchen auf. Sie hören vier Schläge durch Ihren Helm. Ihre Luftanzeige zeigt immer noch „Voll“ an. Von dem Platz unten blinkt eine Lampe mit dem Signal, das Sie zu verwenden bereit waren, falls jemand eingeklemmt wird.",
-      "Eine gestreifte Markise entfaltet sich in der Strömung. Darunter steht eine Ladentür offen, die kleine Messingglocke über dem Türsturz dreht sich lautlos. Während die Kunden warten, bleibt der Strahl der Lampe an einem Messingschild stehen, das für Uhrenreparaturen wirbt.",
-      "Sie schwimmen hinunter zu einem Schaufenster. Im Spiegelbild sitzen bereits vier Taucher im Boot. Einer zieht Ihre Ersatzuhr auf. Seine Zeiger bewegen sich rückwärts in Richtung Viertel nach acht."
+      "Beim Eintragen in die Liste im Boot liest du den Ortsnamen zweimal. Derselbe Name steht auf dem Werkstattstempel im Werkzeugkasten deines Vaters. Die Turmuhr lief zuletzt an dem Morgen, als das Wasser stieg. Dein Vater hat damals den Werkzeugkasten und seine Ersatzuhr aus dem Tal mitgenommen.",
+      "An der Öffnung im Turm hebt einer aus dem Team die Hand. Ihr steigt zu viert nacheinander ein. Die Sicherungsperson bleibt oben. »Vier«, sagt sie über die Sprechleitung. Beim Abstieg siehst du den Klöppel in der Strömung pendeln. Er berührt die Glocke nicht.",
+      "Als du das Uhrengehäuse öffnest, schwimmt ein silberner Fisch bis zur Spitze des Minutenzeigers. Beim Wenden löst er eine Luftblase hinter dem Zifferblatt. Die Blase steigt an vier Masken vorbei und bleibt unter dem Dach hängen. In ihrer gewölbten Oberfläche ist der Platz trocken. Unter einer gestreiften Markise stellt ein Mann nummerierte Uhrenschachteln vor sein Fenster.",
+      "Mit dem Finger reibst du den Rost vom Gehäuse. Darunter der Stempel deines Vaters. Du rechnest damit, dass die anderen zurückkommen und beim Ausbau helfen. Wenig später spricht die Frau im Boot über die Leitung. »Einer oben. Der Zweite ist oben. Drei …« Die Leitung verstummt. Du siehst den Klöppel. Er schlägt viermal an die Glocke.",
+      "Nach dem vierten Schlag leuchtet am anderen Ende des Platzes eine Lampe auf. Zweimal kurz, einmal lang. Das Signal, das ihr im Boot für den Fall vereinbart habt, dass jemand feststeckt. Außer dir ist niemand aus dem Team hier unten. Vor der Lampe steht ein Stuhl, am Pflaster festgeschraubt und zum Schaufenster gedreht.",
+      "Die Strömung rollt die gestreifte Markise aus. Im Lampenlicht glänzt ein Messingschild. »Uhrenreparaturen, während Sie warten.« Das hat dein Vater selbst nach der Schließung seiner Werkstatt noch gesagt. Er hat die Küchenuhr geöffnet. Sobald du aufgestanden bist, weil du dachtest, er sei fertig, hat er mit dem Schraubenzieher auf den Tisch geklopft und gewartet, bis du wieder saßt.",
+      "Du kommst ans Schaufenster. Im Spiegelbild sitzen schon vier Taucher im Boot. Am Handgelenk des vierten erkennst du den Sprung im Glas der Ersatzuhr deines Vaters. Deine Anzeige steht auf 08:36 Uhr. Der Minutenzeiger der Ersatzuhr läuft rückwärts. Eine Minute nach der anderen, ohne Halt.",
+      "Der Mann hinter dem Glas zieht den Stuhl herein und macht dir Platz. Der vierte Taucher hört auf, die Uhr aufzuziehen. Er schaut über den Bootsrand. Als der Zeiger bei 08:15 Uhr ankommt, beginnt der Klöppel wieder zu schwingen. Das Wasser steht ganz still."
     ],
-    "cast": "Unterwasser-Uhrmacher",
-    "mechanic": "Bleiben Sie in Ihrer Rolle. Begründen Sie Ihre Wahl mit einem Hinweis.",
+    "cast": "Du reparierst Uhren. Als der Pegel sinkt und der Turm zum Vorschein kommt, schließt du dich dem Tauchteam an, um die Uhr zu bergen.",
+    "mechanic": "Finde heraus, wer der vierte Taucher im Boot ist, bevor die Glocke erneut schlägt.",
     "tasks": [
-      "Führen Sie eine Liste der Taucher und Glockenschläge.",
-      "Identifizieren Sie den ersten Moment, in dem die beiden Zahlen nicht übereinstimmen."
+      "Vergleiche die vier Taucher unten mit den drei, die oben angekommen sind.",
+      "Finde heraus, wann die Glocke der Zählung im Boot zuvorkam.",
+      "Vergleiche die stehende Turmuhr mit der rückwärts laufenden Ersatzuhr."
     ],
-    "dialogue": "Wer wartet auf den fünften Schlag?",
+    "dialogue": "Lässt du die Glocke noch einmal schlagen?",
     "choices": [
       {
-        "action": "Geben Sie den Minutenzeiger frei",
-        "ending": "Der Fisch flitzt durch die Zahnräder. Die Uhr stellt eine Minute vor und der Platz füllt sich mit Morgenverkehr. Ein Ladenbesitzer winkt Sie herein, um eine Uhr zu reparieren, die rückwärts läuft."
+        "action": "Den Minutenzeiger lösen",
+        "ending": "Der Fisch schießt aus dem Gehäuse. Als die Uhr auf 08:16 springt, öffnen am Platz die ersten Läden. Der Schatten der Markise fällt dir aufs Gesicht. Der Mann lässt dich herein und legt eine Uhr auf die Werkbank. Das Glas deiner Ersatzuhr ist noch heil. »Kannst du die deinem Vater bringen? Er fährt gleich aus dem Tal.« Du drehst dich um. Auf dem Stuhl sitzt ein leerer Taucheranzug mit deinem Namen auf dem Rücken."
       },
       {
-        "action": "Den Klöppel ausbauen",
-        "ending": "Sie tauchen schweigend auf. Am Boden des Bootes liegt ein Neoprenanzug mit Ihrem Namen darauf. Die anderen zählen Sie zweimal, bevor sie sich bereit erklären, zurückzurudern."
+        "action": "Den Klöppel herausnehmen",
+        "ending": "Fern von der Glocke zittert der Klöppel in deiner Hand, als wollte er selber läuten. Der fünfte Schlag bleibt aus. Im Boot reichen dir die anderen die Hände. Die Frau oben sagt »Vier«. Dann sieht sie auf den Ersatzanzug am Boden und zählt noch einmal. Der Anzug ist klatschnass. In seiner Tasche steckt die Uhr deines Vaters. Diesmal läuft sie von 08:36 Uhr vorwärts."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "puzzle": {
-      "question": "Die Ersatzuhr zeigt 08:36 Uhr. Wie viele Minuten muss sie zurücklaufen, bis sie die Zeit der Turmuhr zeigt?",
+      "question": "Eine Uhr zeigt 08:36 Uhr, die stehen gebliebene Turmuhr 08:15 Uhr. Wie viele Minuten liegen dazwischen?",
       "answer": 21,
       "solution": "8:36 − 8:15 = 21"
     },
     "sideQuest": {
-      "goal": "Überprüfen Sie das Schaufenster",
-      "action": "Mit welcher Uhr können Sie testen, ob das Bild im Glas Ihre Zeit anzeigt?",
+      "goal": "Vergleiche die Uhr im Schaufenster mit deiner",
+      "action": "Mit welcher Uhr kannst du prüfen, ob der Taucher im Glas in derselben Minute ist wie du?",
       "investigation": {
-        "clue": "Während Sie warten, wirbt die überflutete Werkstatt immer noch für Reparaturen. Draußen ist ein Holzstuhl am Gehsteig festgeschraubt, der zum Fenster und nicht zur Straße zeigt.",
+        "clue": "Der Zeiger hinter dem Glas läuft rückwärts. Deine Armbanduhr hast du vor dem Tauchgang nach der Uhr im Boot gestellt. Der Taucher im Spiegelbild hebt gleichzeitig mit dir das Handgelenk.",
         "options": [
-          "Die Uhr an Ihrem Handgelenk",
-          "Die Uhr im Inneren der Reflexion allein"
+          "Mit deiner Armbanduhr",
+          "Nur mit der Uhr im Spiegelbild"
         ],
         "answer": 0
       },
-      "discovery": "Sie drehen die Krone um eine Minute nach vorne. Der Taucher im Spiegelbild dreht es um zwei zurück. Zwischen euren Gesichtern öffnet sich ein Haarriss.",
+      "discovery": "Du stellst deine Uhr eine Minute vor. Der andere stellt seine um zwei zurück. Zwischen euren Gesichtern öffnet sich ein haarfeiner Riss.",
       "consequences": [
-        "Im Laden bittet Sie der Besitzer, zunächst den Riss zu reparieren. Durch sie hindurch kann man immer noch das Boot über sich sehen.",
-        "Der Ersatzanzug enthält eine Glasscherbe. Darin hält Ihnen ein fünfter Passagier geduldig ein Ruder entgegen."
+        "Der Uhrmacher reicht dir eine saubere Glasscheibe für den Sprung. Durch den Spalt siehst du, wie die Frau im Boot drei Schultern berührt. Als du winkst, setzt sie den Stift für den vierten Namen an.",
+        "In einer Scherbe aus der Anzugtasche sitzt ein fünfter Fahrgast. Er rückt sein Ruder zur Seite und du siehst den Werkzeugkasten deines Vaters. Du hältst das Glas an die Bordwand. Den nächsten Ruderschlag spürst du in deiner eigenen Hand."
       ]
     }
   },

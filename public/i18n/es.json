@@ -3150,52 +3150,56 @@
     "title": "El hilo rojo",
     "genre": "Terror",
     "minutes": 10,
-    "summary": "El robot quirúrgico de una clínica de montaña ha comenzado a coser los bolsillos de todos los que entran.",
+    "summary": "El robot de sutura de la clínica de montaña cose y cierra los bolsillos de todo el que entra. En el abrigo de la última paciente de la fila detectas dos pulsos distintos.",
     "scenes": [
-      "Llegas para reparar una aguja atascada. La sala de espera está llena de pacientes tirando de pulcras costuras rojas. Una niña te ofrece unas tijeras sin filo con la mano izquierda. Su mano derecha está cosida a su abrigo.",
-      "Hay un número de papel atado a las tijeras con un trozo de algodón. En el tablero de citas ese número aparece dos veces. El primer paciente ya ha sido dado de alta. Al lado de la segunda entrada, una enfermera ha escrito la hora del próximo cambio de vendaje.",
-      "La máquina registra una operación por cada latido que detecta. Su monitor portátil encuentra dos pulsos en la manga de la niña. Uno reduce la velocidad cuando contiene la respiración. El otro acelera.",
-      "La niña pide un vaso de agua. Mientras bebe, se forma un pequeño círculo húmedo en el exterior de la manga, justo donde estaría la boca. Se lo limpia con un pañuelo y se disculpa por la forma en que come su hermana.",
-      "Deslizas una luz detrás de la tela. Cinco dedos proyectan cinco sombras. Luego, un sexto dedo se enrosca alrededor del mango de las tijeras."
+      "La recepcionista te para en el umbral y te señala el bolsillo abierto de la bolsa de herramientas. Una costura roja en relieve une los dos lados de la cremallera. Todavía no has entrado.",
+      "En la sala de espera todos los bolsillos están cosidos con el mismo hilo. Un anciano busca la llave de casa palpando el forro. Al fondo de la fila, una niña te ofrece unas tijeras de punta roma con la mano izquierda. La derecha está cosida al abrigo desde la muñeca hasta el bolsillo. «Cuando salga yo, ¿saldrá ella también?»",
+      "De las tijeras cuelga una etiqueta con el número 27. El número figura dos veces en la pizarra. En la primera línea hay un sello de alta. Justo debajo, una enfermera ha anotado la hora de la cura de esta tarde. En la carpeta que ha traído la niña hay un solo nombre escrito con dos caligrafías distintas. «Ela».",
+      "Apuntas la lámpara de trabajo al robot. En la carcasa se enciende un piloto verde. Conoces esa luz. Parpadea cada cuatro segundos para anunciar la siguiente puntada. Del bolsillo de Ela sale otro destello cada seis segundos. Cuando coinciden los dos, su brazo derecho da una sacudida hacia delante.",
+      "Ela pide un vaso de agua. Lo coge con la izquierda y bebe. En la manga aparecen dos labios mojados. Los seca con un pañuelo. «Perdón. Mi hermana acaba de aprender a beber en vaso». Le preguntas a la enfermera que rellenó la segunda línea dónde está su hermana. La enfermera mira la anilla de abajo de las tijeras. Está abierta e inmóvil.",
+      "Colocas la lámpara detrás de la tela para ver a través de la manga. Cinco dedos en la pared. Un sexto dedo sale de entre los demás y se curva en torno al mango. Ela abre la mano izquierda. Las tijeras no caen.",
+      "La enfermera rasca con la uña el sello. Intenta acordarse de a quién han dado el alta esta mañana. Debajo está el nombre de Ela. La niña lo lee por encima de su hombro. «Entonces, ¿hoy me toca a mí?». Su brazo da otra sacudida. Esta vez se oye una tos breve en el bolsillo. Al dejar tu bolsa en el suelo oyes tintinear unas llaves. Antes de salir has contado hasta la última punta de destornillador. No llevabas ni una llave.",
+      "Alejas la lámpara. El sexto dedo se afina y se retira hacia la tela. El brazo del robot se para a mitad de camino. Vuelves a acercar la luz y la mano aprieta las tijeras otra vez. La enfermera ha hecho salir al pasillo a todos los demás. Sujeta la puerta. «¿Ela también puede salir?»"
     ],
-    "cast": "Técnico de equipos médicos",
-    "mechanic": "Interpreta tu papel. Justifica tu decisión con una pista.",
+    "cast": "Te ocupas del mantenimiento de equipos médicos. Te han llamado porque se ha atascado el brazo del robot.",
+    "mechanic": "Averigua a qué reacciona la sexta sombra antes de soltar la mano de Ela.",
     "tasks": [
-      "Compara los dos pulsos mientras la niña contiene la respiración.",
-      "Elige una forma de separar las sombras sin tocar la manga."
+      "Busca el número de las tijeras en las dos anotaciones.",
+      "Cuenta por separado los destellos del robot y del bolsillo.",
+      "Aleja la lámpara y fíjate en la sombra que sujeta las tijeras."
     ],
-    "dialogue": "¿De quién es la mano que sostiene ahora las tijeras?",
+    "dialogue": "Entre las hojas de las tijeras y la tela queda un dedo de espacio. ¿Qué haces primero?",
     "choices": [
       {
-        "action": "Apagar la lámpara",
-        "ending": "El pulso extra se detiene. La niña libera su mano a través de un brazalete vacío. Debajo de la puerta, un fino hilo rojo conduce hasta la sala de espera iluminada por el sol."
+        "action": "Apagar la lámpara de trabajo",
+        "ending": "La costura roja se afloja alrededor de la muñeca. Ela saca la mano. Tiene los dedos secos y calientes. La enfermera anota la hora del alta en una sola línea. Jurarías que el nombre de la otra lo ha escrito Ela con la izquierda. Al pasar la niña por la puerta, un abrigo vacío en el perchero levanta una manga para despedirse. Ela lo saluda sin volverse."
       },
       {
-        "action": "Cortar la costura",
-        "ending": "Una segunda mano cae sobre las baldosas y se escabulle debajo del robot. La máquina enhebra su aguja. Esta vez empieza a coser las cortinas."
+        "action": "Cortar la costura roja",
+        "ending": "Las tijeras se cierran solas. Una segunda mano cae a las baldosas y se escabulle bajo el robot. La máquina alza el brazo y la cortina entre la sala y el pasillo se va frunciendo. Le señalas la salida a Ela. Al pasar bajo la cortina, ella se estira hacia tu bolsa. Por una abertura del forro le caen unas llaves en la palma. «Vamos a devolverlas una por una». A tu espalda toma forma en la cortina una puerta de su misma altura."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "puzzle": {
-      "question": "Una luz parpadea cada 4 segundos y la otra cada 6. Ahora coinciden. ¿Cuántos segundos faltan para la siguiente coincidencia?",
+      "question": "El piloto del robot parpadea cada 4 segundos y la luz del abrigo cada 6. Acaban de encenderse a la vez. ¿Cuántos segundos faltan para que vuelvan a coincidir?",
       "answer": 12,
       "solution": "4 × 3 = 6 × 2 = 12"
     },
     "sideQuest": {
-      "goal": "Identificar el segundo pulso.",
-      "action": "La niña golpea con un dedo al ritmo de los latidos de su corazón. ¿Qué puede mostrar si la otra mano sigue un ritmo diferente?",
+      "goal": "Observa el dedo que sobra",
+      "action": "¿Cómo averiguas si se mueve al ritmo del robot sin tocar la tela?",
       "investigation": {
-        "clue": "La niña conoce la melodía que tarareaba su madre durante los análisis de sangre. Lo empieza lentamente. A mitad de la primera línea, algo dentro del brazalete comienza a tararear la armonía.",
+        "clue": "Ela deja de contar y contiene el aliento. Las tijeras se siguen moviendo. La enfermera cuelga un papel blanco entre la lámpara y la pared. Cada cuatro segundos el sexto dedo alcanza el borde.",
         "options": [
-          "La sombra del sexto dedo.",
-          "El color de la cortina"
+          "Siguiendo la sombra del sexto dedo",
+          "Mirando el color de la cortina"
         ],
         "answer": 0
       },
-      "discovery": "El sexto dedo golpea sólo cuando el robot levanta la aguja. La máquina ha estado tomando impulso de su propio motor.",
+      "discovery": "Cada vez se enciende primero el piloto del robot y luego se mueve la sombra. En las tijeras hay cinco huellas más pequeñas que los dedos de Ela.",
       "consequences": [
-        "En la sala de espera el hilo rojo se afloja. La niña lo enrolla alrededor de su dedo y el motor arranca de nuevo.",
-        "La mano se arrastra hacia la cortina con saltos cortos. Cada salto se produce justo antes de que caiga la aguja."
+        "Ela se detiene en el umbral y espera a que vuelva la luz. Cuando la manga vacía saluda, aparecen dos sombras en la pared. Una retrocede detrás del robot. La otra sale al pasillo con Ela.",
+        "Sacas el hilo rojo del mango y lo sigues hasta la cortina. Asoma una mano pequeña por el borde de la puerta. Le deja la llave al anciano en la palma y se mete dentro tirando del hilo."
       ]
     }
   },
@@ -3207,52 +3211,56 @@
     "title": "El buzo de campana",
     "genre": "Terror",
     "minutes": 10,
-    "summary": "Reparas relojes en un pueblo sumergido por una presa. Cuando hay poca agua, la campana de la iglesia suena una vez por cada buceador que regresa.",
+    "summary": "El reloj del campanario bajo el embalse se paró a las 8:15. Bajasteis cuatro buzos. Cuando tus compañeros salen, tú sigues abajo, pero la campana da cuatro golpes.",
     "scenes": [
-      "Cuatro de ustedes descienden por el techo. El reloj del campanario se detuvo a las ocho y cuarto del día en que el valle se inundó. En el interior de la caja, un pez plateado nada alrededor del minutero.",
-      "El pez olfatea una burbuja de aire detrás del dial. Se eleva más allá de las cuatro máscaras y se aloja bajo el techo. En su superficie curva, la plaza yace seca bajo el sol de la tarde. Un comerciante baja un toldo a rayas sobre la acera.",
-      "Tres buzos salen a la superficie. Escuchas cuatro golpes a través de tu casco. Su indicador de aire todavía indica lleno. Desde el cuadrado de abajo, una lámpara emite la señal que aceptaste usar si alguien queda atrapado.",
-      "Un toldo rayado se desenrolla con la corriente. Debajo, la puerta de una tienda está abierta y la campanilla de latón situada sobre el dintel gira silenciosamente. El haz de luz de la lámpara se detiene en una placa de latón que anuncia reparaciones de relojes mientras los clientes esperan.",
-      "Nadas hasta un escaparate. En el reflejo ya hay cuatro buceadores sentados en el barco. Uno está dándole cuerda a su reloj de repuesto. Sus manecillas se mueven hacia atrás, hacia las ocho y cuarto."
+      "Lees dos veces el nombre del pueblo antes de firmar la lista en la barca. Es el mismo que figura en el sello de taller en la caja de herramientas de tu padre. El reloj de la iglesia funcionó por última vez la mañana en que subió el agua. Aquel día tu padre se fue del valle con la caja y su reloj de repuesto.",
+      "Un compañero levanta la mano al llegar a la abertura del campanario. Entráis los cuatro, uno detrás de otro. La encargada de superficie se queda arriba. «Cuatro», dice por la línea antes de que bajéis. Al descender ves el badajo oscilar con la corriente. No toca la campana.",
+      "Al abrir la caja del reloj, un pez plateado nada hasta la punta del minutero. Cuando gira, se desprende una burbuja de detrás de la esfera. Sube por delante de las cuatro máscaras y se queda bajo el techo. En su superficie curva, la plaza está seca. Debajo de un toldo de rayas, un hombre coloca cajas de relojes numeradas delante del escaparate.",
+      "Con el dedo quitas una película de óxido de la caja. Debajo está el sello del taller de tu padre. Esperas que los demás vuelvan a ayudarte a desmontar el reloj. Al rato habla la encargada por la línea. «Uno en superficie. Ha salido el segundo. Tres…» La línea enmudece. Ves el badajo golpear cuatro veces la campana.",
+      "Después del cuarto golpe se enciende una lámpara en el otro extremo de la plaza. Dos destellos cortos y uno largo. La señal que acordasteis en la barca por si alguien quedaba atrapado. Del equipo solo quedas tú abajo. Delante de la lámpara hay una silla atornillada a la acera y orientada hacia el escaparate.",
+      "La corriente despliega el toldo de rayas. A la luz de la lámpara reluce una placa de latón. «Reparamos su reloj en el acto». Tu padre siguió diciendo eso después de cerrar el taller. Abría el reloj de la cocina y, cuando te levantabas creyendo que ya había terminado, daba un golpecito en la mesa con el destornillador y esperaba a que volvieras a sentarte.",
+      "Llegas al escaparate. En el reflejo ya hay cuatro buzos en la barca. En la muñeca del cuarto reconoces la grieta del cristal del reloj de repuesto de tu padre. En tu pantalla son las 8:36. El minutero del otro reloj marcha hacia atrás. Un minuto cada vez, sin detenerse.",
+      "El hombre tras el cristal mete la silla dentro para hacerte sitio. El cuarto buzo deja de dar cuerda al reloj y se asoma por la borda. Cuando la aguja llega a las 8:15, ves que el badajo vuelve a oscilar. El agua está quieta."
     ],
-    "cast": "Relojero submarino",
-    "mechanic": "Interpreta tu papel. Justifica tu decisión con una pista.",
+    "cast": "Reparas relojes. Ha bajado el nivel del embalse y te has unido al equipo de buceo para rescatar el reloj de la torre.",
+    "mechanic": "Averigua quién es el cuarto buzo en la barca antes de que vuelva a sonar la campana.",
     "tasks": [
-      "Lleve un recuento de los buceadores y las campanadas.",
-      "Identifique el primer momento en el que los dos cargos no están de acuerdo."
+      "Compara a los cuatro que bajaron con los tres que salieron a la superficie.",
+      "Identifica cuándo las campanadas se adelantaron al recuento desde la barca.",
+      "Compara el reloj parado de la torre con el que marcha hacia atrás."
     ],
-    "dialogue": "¿Quién espera el quinto golpe?",
+    "dialogue": "¿Dejarás que la campana vuelva a sonar?",
     "choices": [
       {
-        "action": "Libera el minutero",
-        "ending": "El pez se lanza entre los engranajes. El reloj avanza un minuto y la plaza se llena de tráfico matutino. Un comerciante le hace señas para que arregle un reloj que funciona al revés."
+        "action": "Liberar el minutero",
+        "ending": "El pez sale disparado de la caja. Al marcar las 8:16 abren los primeros comercios de la plaza. La sombra del toldo te cae en la cara. El hombre te deja pasar y pone un reloj sobre el banco de trabajo. El cristal del reloj de repuesto todavía está intacto. «¿Se lo llevas a tu padre? Está a punto de irse del valle». Te vuelves. En la silla hay un traje de buceo vacío con tu nombre en la espalda."
       },
       {
         "action": "Quitar el badajo",
-        "ending": "Sales a la superficie en silencio. En el fondo del barco hay un traje de neopreno con su nombre. Los demás te cuentan dos veces antes de aceptar remar de regreso."
+        "ending": "Fuera de la campana, el badajo tiembla en tu palma como si quisiera sonar por su cuenta. El quinto golpe no llega. En la barca, tus compañeros te tienden las manos. La encargada dice «Cuatro». Luego mira el traje de repuesto en el fondo de la barca y cuenta otra vez. El traje está empapado. En el bolsillo está el reloj de tu padre. Esta vez avanza desde las 8:36."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "puzzle": {
-      "question": "El reloj de repuesto marca las 8:36. ¿Cuántos minutos debe retroceder para coincidir con el reloj de la torre?",
+      "question": "Un reloj marca las 8:36 y el de la torre está parado a las 8:15. ¿Cuántos minutos los separan?",
       "answer": 21,
       "solution": "8:36 − 8:15 = 21"
     },
     "sideQuest": {
-      "goal": "Mira el escaparate",
-      "action": "¿Qué reloj te permite comprobar si la imagen en el cristal marca tu tiempo?",
+      "goal": "Comprueba el reloj del escaparate con el tuyo",
+      "action": "¿Qué reloj te permite saber si el buzo del cristal está en el mismo minuto que tú?",
       "investigation": {
-        "clue": "La tienda sumergida todavía anuncia reparaciones mientras espera. Una silla de madera está atornillada al pavimento afuera, de cara a la ventana en lugar de a la calle.",
+        "clue": "La aguja en el cristal sigue retrocediendo. Antes de bajar pusiste tu reloj de pulsera en hora con el de la encargada. El buzo del reflejo levanta la muñeca a la vez que tú.",
         "options": [
-          "El reloj en tu muñeca",
-          "El reloj dentro del reflejo solo."
+          "Tu reloj de pulsera",
+          "Solo el reloj del reflejo"
         ],
         "answer": 0
       },
-      "discovery": "Giras la corona un minuto hacia adelante. El buceador en el reflejo lo hace retroceder dos. Una fina grieta se abre entre vuestras caras.",
+      "discovery": "Adelantas tu reloj un minuto. El otro buzo retrasa el suyo dos. Se abre entre vuestras caras una grieta tan fina como un arañazo.",
       "consequences": [
-        "En la tienda, el dueño te pide que repares la grieta primero. A través de él todavía se puede ver el barco en lo alto.",
-        "El traje de repuesto contiene un fragmento de vidrio. En él, un quinto pasajero te tiende pacientemente un remo."
+        "El relojero te da un cristal limpio para tapar la grieta. Por la abertura ves a la encargada tocar tres hombros en la barca. Cuando la saludas con la mano, levanta el lápiz para apuntar un cuarto nombre.",
+        "En una esquirla de cristal en el bolsillo del traje aparece un quinto pasajero. Aparta un poco el remo y ves la caja de herramientas de tu padre. Apoyas el cristal en la borda. Sientes la siguiente remada en tu propia mano."
       ]
     }
   },

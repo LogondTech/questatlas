@@ -3150,52 +3150,56 @@
     "title": "The red thread",
     "genre": "Horror",
     "minutes": 10,
-    "summary": "The surgical robot at a mountain clinic has begun stitching shut the pockets of everyone who enters.",
+    "summary": "The suturing robot at a mountain clinic has begun stitching shut the pockets of everyone who comes in. The last patient in the queue has two pulses in her coat.",
     "scenes": [
-      "You arrive to repair a jammed needle. The waiting room is full of patients tugging at neat red seams. A little girl offers you a pair of blunt scissors with her left hand. Her right hand is sewn into her coat.",
-      "There is a paper number tied to the scissors with a length of cotton. On the appointment board that number appears twice. The first patient has already been discharged. Beside the second entry a nurse has written the time of the next change of dressing.",
-      "The machine logs one operation for every heartbeat it detects. Your portable monitor finds two pulses in the girl’s sleeve. One slows when she holds her breath. The other speeds up.",
-      "The girl asks for a glass of water. As she drinks, a little damp circle forms on the outside of the sleeve, just where a mouth would be. She wipes it with a handkerchief and apologises for the way her sister eats.",
-      "You slip a light behind the cloth. Five fingers cast five shadows. Then a sixth finger curls around the handle of the scissors."
+      "The receptionist stops you at the front door and points to the open pocket of your tool bag. A raised red seam pins the sides of the zip together. You haven’t even gone inside.",
+      "Inside, every pocket in the waiting room has been closed with the same thread. An old man feels for his house key through the lining. At the end of the row a girl holds out blunt scissors in her left hand. Her right hand is stitched to her coat from wrist to pocket. ‘When I come out, will she come out too?’",
+      "A paper tag on the scissors says 27. The number appears twice on the board. The top line bears a discharge stamp. Just underneath, a nurse has written the time of this evening’s dressing change. In the file the girl brought there’s the same name written in two different hands. ‘Ela.’",
+      "You turn the service lamp on the robot and a green light comes on against the casing. You know that light. It gives one blink every four seconds to mark the next stitch. A second light comes from Ela’s pocket, once every six seconds. When both blink together her right arm jerks forward an inch.",
+      "Ela asks for a glass of water. She holds it in her left hand and drinks. Two wet lips appear on her sleeve. She dabs them with a handkerchief and says she’s sorry. ‘My sister’s only just learnt to drink from a glass.’ You turn to the nurse who wrote the second line. ‘Where’s her sister?’ The nurse looks at the bottom loop of the scissors. It’s hanging open without moving.",
+      "You put the service lamp behind the fabric to see through the sleeve. Five fingers on the wall. Then a sixth comes out from between them and curls round the handle. Ela opens her left hand. The scissors don’t fall.",
+      "The nurse scrapes at the stamp with a fingernail, trying to remember who was discharged this morning. Ela’s name is underneath. The girl reads it over her shoulder. ‘Is it my turn today, then?’ Her arm makes another jump. A little cough comes from the coat pocket.",
+      "You move the lamp back. The sixth finger thins and retreats into the cloth. The robot’s arm stops halfway down. You bring the light closer and the hand closes on the scissors again. By now the nurse has got everyone else into the corridor. She holds the door. ‘Is Ela coming out too?’ When you set your bag down, keys jingle inside. You counted everything down to the last screwdriver bit before leaving. There wasn’t a single key in there."
     ],
-    "cast": "Medical technician",
-    "mechanic": "Stay in character. Cite a clue before you choose.",
+    "cast": "You service medical equipment. You’ve been called to look at a jammed suturing arm.",
+    "mechanic": "Find out what the sixth shadow is reacting to before you free Ela’s hand.",
     "tasks": [
-      "Compare the two pulses while the girl holds her breath.",
-      "Choose a way to separate the shadows without touching the sleeve."
+      "Match the tag on the scissors to both entries.",
+      "Count the stitch light and the light from the pocket separately.",
+      "Move the lamp back and watch the shadow gripping the scissors."
     ],
-    "dialogue": "Whose hand is holding the scissors now?",
+    "dialogue": "The blades are a finger’s width from the fabric. What do you do first?",
     "choices": [
       {
-        "action": "Switch off the lamp",
-        "ending": "The extra pulse stops. The girl pulls her hand free through an empty cuff. Under the door a thin red thread leads all the way to the sunlit waiting room."
+        "action": "Switch off the service lamp",
+        "ending": "The red seam round Ela’s wrist goes slack. She draws out her hand. The fingers are dry and warm. The nurse writes the discharge time on one line only. You could swear the name on the other line was written with Ela’s left hand. As the girl passes the door, an empty coat on a hook waves once. Ela waves back without turning."
       },
       {
-        "action": "Cut the seam",
-        "ending": "A second hand drops to the tiles and scuttles beneath the robot. The machine threads its needle. This time it starts sewing the curtains together."
+        "action": "Cut the red seam",
+        "ending": "The scissors close by themselves. A second hand falls to the tiles and scuttles beneath the robot. The machine raises its arm and the curtain between the waiting room and the corridor slowly puckers. You show Ela the door. As she ducks past the curtain, she reaches for your bag. A few keys tumble out of a gap in the lining into her hand. ‘Let’s give them back one at a time,’ she says. Behind you, a door just her height takes shape in the curtain."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "puzzle": {
-      "question": "One light flashes every 4 seconds and the other every 6. They flash together now. How many seconds until the next coincidence?",
+      "question": "The service light blinks every 4 seconds. The light in the coat blinks every 6. They’re together now. How many seconds until they next blink together?",
       "answer": 12,
       "solution": "4 × 3 = 6 × 2 = 12"
     },
     "sideQuest": {
-      "goal": "Identify the second pulse",
-      "action": "The girl taps a finger in time with her heartbeat. What can show whether the other hand follows a different rhythm?",
+      "goal": "Watch the extra finger",
+      "action": "How can you tell whether it moves in the robot’s rhythm without touching the cloth?",
       "investigation": {
-        "clue": "The girl knows the tune her mother used to hum during blood tests. She starts it slowly. Halfway through the first line something inside the cuff begins humming the harmony.",
+        "clue": "When Ela stops counting and holds her breath, the scissors still move. The nurse hangs white paper between the lamp and the wall. Every four seconds the extra finger reaches its edge.",
         "options": [
-          "The shadow of the sixth finger",
-          "The colour of the curtain"
+          "By following the sixth finger’s shadow",
+          "By looking at the colour of the curtain"
         ],
         "answer": 0
       },
-      "discovery": "The sixth finger taps only when the robot lifts its needle. The machine has been taking a pulse from its own motor.",
+      "discovery": "Each time the robot’s light comes on first. Then the shadow moves. Five fingerprints on the scissors are smaller than Ela’s.",
       "consequences": [
-        "In the waiting room the red thread slackens. The girl winds it around her finger and the motor starts again.",
-        "The hand crawls toward the curtain in short jumps. Each jump comes just before the needle falls."
+        "Ela stops at the threshold and waits for the light. When the empty sleeve waves, two shadows appear on the wall. One retreats behind the robot. The other goes into the corridor with Ela.",
+        "You unwind the red thread from the handle and follow it to the curtain. A little hand comes round the door. It drops the old man’s key into his palm and draws itself back in by the thread."
       ]
     }
   },
@@ -3207,52 +3211,56 @@
     "title": "The bell diver",
     "genre": "Horror",
     "minutes": 10,
-    "summary": "You repair clocks in a town submerged by a dam. At low water the church bell rings once for every diver who comes back.",
+    "summary": "The church clock under the reservoir stopped at 08:15. Four divers went down. When your colleagues surface, you’re still below, but the bell rings four times.",
     "scenes": [
-      "Four of you descend through the roof. The steeple clock stopped at a quarter past eight on the day the valley flooded. Inside the case, a silver fish swims around the minute hand.",
-      "The fish noses a bubble of air out from behind the dial. It rises past the four masks and lodges beneath the roof. In its curved surface the square lies dry in the afternoon sun. A shopkeeper is pulling a striped awning down over the pavement.",
-      "Three divers surface. You hear four strokes through your helmet. Your air gauge still reads full. From the square below, a lamp flashes the signal you agreed to use if anyone got trapped.",
-      "A striped awning unrolls in the current. Underneath it a shop door stands open, the little brass bell over the lintel turning without a sound. The beam from the lamp stops at a brass plate advertising watch repairs while customers wait.",
-      "You swim down to a shop window. In the reflection four divers are already sitting in the boat. One is winding your spare watch. Its hands move backwards towards a quarter past eight."
+      "You read the name of the town twice before signing the roster in the boat. The same name is on the shop stamp in your father’s toolbox. The church clock last ran on the morning the water rose. Your father took his toolbox and his spare watch out of the valley that day.",
+      "One of the team raises a hand at the opening in the tower. All four of you file through. The tender stays above. ‘Four,’ she says into the comms before you drop. As you go down, you see the clapper sway in the current. It doesn’t touch the bell.",
+      "As you open the clock case, a silver fish swims to the tip of the minute hand. When it turns, a bubble slips from behind the dial. The bubble passes four masks and stops under the roof. In its curved surface the square is dry. A man under a striped awning is putting numbered watch boxes outside his window.",
+      "With a finger you clear a film of rust off the case. Your father’s shop stamp is underneath. You expect the team to come back and help take down the clock. A little later the tender speaks over the line. ‘One up. Second up. Three…’ The line goes dead. You can see the clapper. It strikes the bell four times.",
+      "After the fourth stroke a lamp comes on at the far end of the square. Two short flashes and one long. The signal you agreed on in the boat if somebody got trapped. There’s nobody from the team down here. A chair stands in front of the light, its legs bolted to the paving, facing the shop window.",
+      "The current unrolls the striped awning. The lamplight catches a brass sign below it. ‘Watches repaired while you wait.’ Your father used to say that even after he closed his shop. He’d open the kitchen clock. When you got up thinking he’d finished, he’d tap the table with his screwdriver and wait for you to sit again.",
+      "You reach the window. In the reflection four divers are already in the boat. On the fourth one’s wrist you recognise the crack in the glass of your father’s spare watch. Your own display reads 08:36. The minute hand on the spare is moving backwards. One minute at a time, without a pause.",
+      "The man behind the glass pulls the chair inside to make room for you. The fourth diver stops winding the watch and looks over the side of the boat. As the hand reaches 08:15 you notice the clapper beginning to swing again. The water is quite still."
     ],
-    "cast": "Underwater clockmaker",
-    "mechanic": "Stay in character. Cite a clue before you choose.",
+    "cast": "You repair clocks. As the reservoir drops and the tower comes into view, you join the dive team to recover the clock.",
+    "mechanic": "Find out who the fourth diver in the boat is before the bell strikes again.",
     "tasks": [
-      "Keep a tally of divers and bell strokes.",
-      "Identify the first moment when the two counts disagree."
+      "Compare the four who went down with the three who came up.",
+      "Find the point where the bell overtook the tender’s count.",
+      "Compare the stopped tower clock with the reversing watch."
     ],
-    "dialogue": "Who is waiting for the fifth stroke?",
+    "dialogue": "Will you let the bell ring again?",
     "choices": [
       {
         "action": "Free the minute hand",
-        "ending": "The fish darts through the gears. The clock advances a minute and the square fills with morning traffic. A shopkeeper waves you in to fix a watch that runs backwards."
+        "ending": "The fish darts out of the case. As the clock reaches 08:16 the first shops open in the square. The shade of the awning falls across your face. The man lets you in and puts a watch on the bench. The glass of your spare is still unbroken. ‘Can you get this to your father? He’ll be leaving the valley soon.’ You turn. On the chair is an empty diving suit with your name across the back."
       },
       {
-        "action": "Remove the clapper",
-        "ending": "You surface in silence. At the bottom of the boat lies a wet suit with your name on it. The others count you twice before they agree to row back."
+        "action": "Take out the clapper",
+        "ending": "Away from the bell, the clapper trembles in your palm as if it’s trying to ring on its own. The fifth stroke never comes. In the boat your colleagues hold out their hands. The tender says ‘Four.’ Then she looks down at the spare suit and counts again. It’s soaking wet. In the pocket is your father’s watch. This time it’s moving forwards from 08:36."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "puzzle": {
-      "question": "The spare watch reads 08:36. How many minutes must it run backwards to match the tower clock?",
+      "question": "One watch reads 08:36. The stopped tower clock reads 08:15. How many minutes apart are they?",
       "answer": 21,
       "solution": "8:36 − 8:15 = 21"
     },
     "sideQuest": {
-      "goal": "Check the shop window",
-      "action": "Which clock lets you test whether the image in the glass is keeping your time?",
+      "goal": "Test the watch in the window against yours",
+      "action": "Which watch lets you test whether the diver in the glass is in the same minute as you?",
       "investigation": {
-        "clue": "The submerged shop still advertises repairs while you wait. A wooden chair is bolted to the pavement outside, facing the window rather than the road.",
+        "clue": "The hand in the glass keeps going backwards. You set your wristwatch to match the tender’s before the dive. The reflected diver lifts a wrist as you lift yours.",
         "options": [
           "The watch on your wrist",
-          "The watch inside the reflection alone"
+          "The watch in the reflection alone"
         ],
         "answer": 0
       },
-      "discovery": "You turn the crown forward by one minute. The diver in the reflection turns it back by two. A hairline crack opens between your faces.",
+      "discovery": "You advance your watch by one minute. The other diver sets theirs back by two. A crack fine as a scratch on metal opens between your faces.",
       "consequences": [
-        "In the shop the owner asks you to repair the crack first. Through it you can still see the boat overhead.",
-        "The spare suit contains a shard of glass. In it a fifth passenger is patiently holding an oar out to you."
+        "The watchmaker hands you a clean piece of glass to mend the crack. Through the slit you can see the tender tap three shoulders in the boat. When you wave, she lifts her pencil to write a fourth name.",
+        "A shard in the spare suit’s pocket shows a fifth passenger. He moves the oar in his hands and you see your father’s toolbox. You hold the glass to the side of the boat. The next stroke of the oar pulls at your own hand."
       ]
     }
   },

@@ -3150,52 +3150,56 @@
     "title": "Kırmızı iplik",
     "genre": "Korku",
     "minutes": 10,
-    "summary": "Dağ kliniğindeki ameliyat robotu içeri giren herkesin ceplerini dikerek kapatıyor.",
+    "summary": "Dağ kliniğinin dikiş robotu içeri girenlerin ceplerini kapatıyor. Bekleyen son hastanın paltosunda iki ayrı nabız var.",
     "scenes": [
-      "Sıkışmış bir iğneyi onarmaya geldin. Bekleme salonunda hastalar düzgün kırmızı dikişleri çekiştiriyor. Küçük bir kız sol eliyle sana küt uçlu bir makas uzatıyor. Sağ eli paltosunun içine dikilmiş.",
-      "Makasa pamuk ipliğiyle bir sıra numarası bağlamışlar. Numarayı randevu levhasında iki kez görüyorsun. İlk hastayı taburcu etmişler. İkinci satıra hemşire bir sonraki pansumanın saatini yazmış.",
-      "Makine algıladığı her kalp atışını bir ameliyat olarak kaydediyor. Taşınabilir monitörün kızın yeninde iki nabız buluyor. Kız nefesini tuttuğunda biri yavaşlıyor. Öteki hızlanıyor.",
-      "Kız bir bardak su istiyor. İçerken kolunun dışı bir ağız hizasında yuvarlak yuvarlak ıslanıyor. Mendiliyle kuruluyor. Kız kardeşinin sofra adabı için özür diliyor.",
-      "Kumaşın arkasına bir ışık tutuyorsun. Beş parmaktan beş gölge düşüyor. Sonra altıncı bir parmak makasın sapına dolanıyor."
+      "Sekreter seni ön kapıda durduruyor. Alet çantanın yarı açık cebini gösteriyor. Kabartılı kırmızı bir dikiş, fermuarın iki yanını birbirine tutturmuş. Daha içeri adım atmadın.",
+      "İçeride bekleyen herkesin cepleri aynı iplikle kapatılmış. Yaşlı bir adam evinin anahtarını kumaşın üstünden yokluyor. Sıranın en ucundaki kız sana sol eliyle küt uçlu bir makas uzatıyor. Sağ eli, bileğinden cebine kadar paltosuna dikilmiş. «Ben çıkınca o da çıkacak mı?»",
+      "Makasın sapına pamuk iple bağlanan kâğıtta 27 yazıyor. Duvardaki listede 27 iki kez geçiyor. Üstteki satıra «taburcu» damgası vurulmuş. Hemen altına bir hemşire bu akşamki pansuman saatini yazmış. Kızın getirdiği dosyada ise iki farklı el yazısıyla yazılmış tek bir ad var. «Ela.»",
+      "Robota bakım ışığını tuttuğunda metal gövdede yeşil bir ışık yanıyor. Bu ışığı tanıyorsun. Bu cihaz, sıradaki dikişi göstermek için lambasını dört saniyede bir yakar. İkinci ışık ise Ela’nın paltosunun cebinden geliyor. Altı saniyede bir. İkisi birlikte yanınca kızın sağ kolu bir parmak öne atılıyor.",
+      "Ela bir bardak su istiyor. Bardağı sol eliyle tutup içiyor. Paltosunun kolunda ıslak iki dudak beliriyor. Mendille bastırıp senden özür diliyor. «Kardeşim bardaktan içmeyi yeni öğrendi.» Duvarda sıra numarasının ikinci satırını yazan hemşireye dönüyorsun. «Kardeşi nerede?» Hemşire makasa, daha doğrusu hiç oynamadan açık duran alt halkasına bakıyor.",
+      "Kızın kolunu açmadan görmek için bakım lambasını kumaşın arkasına alıyorsun. Duvara beş parmak düşüyor. Sonra gölgelerin arasından altıncı bir parmak çıkıp makasın sapında kıvrılıyor. Ela sol elini açtığında makas yere düşmüyor.",
+      "Hemşire, sabah taburcu olanı hatırlamak için kayıt kâğıdındaki damgayı tırnağıyla kazıyor. Damganın altında Ela’nın adı var. Kız, kendi adını okuyunca «O zaman bugün benim sıram mı?» diye soruyor. Kolu bir kez daha ileri atılıyor. Bu sefer ceketinin cebinden ufak bir öksürük geliyor.",
+      "Lambayı duvardan uzaklaştırınca altıncı parmak incelip kumaşa sığınıyor. Robotun dikiş kolu da yarıda duruyor. Lambayı yaklaştırınca el yeniden makasa sarılıyor. Hemşire bekleme odasındaki herkesi koridora çıkarmış. Kapıyı tutup «Ela da çıkacak mı?» diye soruyor. Çantanı yere bırakınca içinden anahtar sesi geliyor. Aletlerini en küçük uca kadar sayıp çıkmıştın. İçinde tek bir anahtar yoktu."
     ],
-    "cast": "Tıbbi cihaz teknisyeni",
-    "mechanic": "Rolüne gir. Karar vermeden önce ipuçlarından birini gerekçe göster.",
+    "cast": "Tıbbi cihaz teknisyenisin. Kliniğe sıkışan dikiş koluna bakmak için geldin.",
+    "mechanic": "Ela’nın elini serbest bırakmadan önce duvardaki altıncı gölgenin neye tepki verdiğini bul.",
     "tasks": [
-      "Kız nefesini tutarken iki nabzı karşılaştır.",
-      "Kumaşa dokunmadan gölgeleri ayırmanın yolunu bul."
+      "Makasın sıra numarasını iki kayıtla eşleştir.",
+      "Dikiş ışığıyla paltodan gelen ışığı ayrı ayrı say.",
+      "Lambayı geri çekip makası tutan gölgeye bak."
     ],
-    "dialogue": "Makas şimdi kimin elinde?",
+    "dialogue": "Makasın ağzıyla kumaş arasında bir parmak var. Önce neyi yapacaksın?",
     "choices": [
       {
-        "action": "Lambayı söndür",
-        "ending": "Fazladan nabız kesiliyor. Kız elini boş manşetten çekip çıkarıyor. Kapının altından ince kırmızı bir iplik güneşli bekleme salonuna uzanıyor."
+        "action": "Bakım lambasını söndür",
+        "ending": "Ela’nın bileğindeki kırmızı dikiş baştan sona gevşiyor. Sağ elini çekiyor. Parmakları kuru ve sıcak. Hemşire iki satırdan yalnız birine çıkış saati yazıyor. Öteki satırdaki adı Ela’nın sol eliyle yazdığına yemin edebilirsin. Kız kapıdan geçince askıdaki boş bir ceket ona el sallıyor. Ela arkasını dönmeden el sallıyor."
       },
       {
-        "action": "Dikişi kes",
-        "ending": "İkinci bir el fayanslara düşüp robotun altına kaçıyor. Makine iğnesine iplik geçiriyor. Bu kez perdeleri birbirine dikmeye başlıyor."
+        "action": "Kırmızı dikişi kes",
+        "ending": "Makas kendi kendine kapanıyor. İkinci bir el fayanslara düşüp robotun altına kaçıyor. Makine kolunu kaldırıp bekleme odasıyla koridor arasındaki perdeyi yavaşça büzüyor. Ela’ya kapıyı gösteriyorsun. Perdenin altından geçerken çantana uzanıyor. Çantanın astarındaki bir yarıktan eline birkaç anahtar dökülüyor. «Bunları teker teker sahiplerine verelim» diyor. Arkadaki perdeye bir çocuk boyunda kapı dikiliyor."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "puzzle": {
-      "question": "Bir nabız 4, öbürü 6 saniyede bir monitörü yakıyor. Şimdi birlikte yandılar. Kaç saniye sonra ilk kez tekrar çakışırlar?",
+      "question": "Bakım ışığı 4 saniyede bir, paltodan gelen ışık 6 saniyede bir yanıyor. İkisi şimdi birlikte yandı. İlk kez kaç saniye sonra yine birlikte yanarlar?",
       "answer": 12,
       "solution": "4 × 3 = 6 × 2 = 12"
     },
     "sideQuest": {
-      "goal": "İkinci nabzı ayırt et",
-      "action": "Kız parmağıyla kalp atışına tempo tutuyor. Öbür elin ritmini nereden izlersin?",
+      "goal": "Fazladan parmağın hareketini izle",
+      "action": "Kumaşa dokunmadan robotla aynı ritmi takip edip etmediğini nereden anlarsın?",
       "investigation": {
-        "clue": "Kız, kan alınırken annesinin mırıldandığı şarkıya başlıyor. Daha ilk dizenin ortasında manşetin içinden bir ses ona katılıyor.",
+        "clue": "Ela saymayı bırakıp nefesini tutunca makas hâlâ kıpırdıyor. Hemşire lamba ile duvar arasına beyaz bir kâğıt asıyor. Fazladan parmak her dört saniyede kâğıdın kenarına ulaşıyor.",
         "options": [
           "Altıncı parmağın gölgesinden",
           "Perdenin renginden"
         ],
         "answer": 0
       },
-      "discovery": "Altıncı parmak yalnızca robot iğneyi kaldırınca kıpırdıyor. Makine kendi motorunun nabzını alıyormuş.",
+      "discovery": "Her seferinde önce robotun ışığı yanıyor, sonra gölge kımıldıyor. Makasın sapında kızınkilerden daha küçük beş parmak izi var.",
       "consequences": [
-        "Bekleme odasında kırmızı ip gevşiyor. Kız ipi parmağına dolayınca motor yeniden çalışıyor.",
-        "El kısa sıçrayışlarla perdeye doğru gidiyor. Her sıçrayıştan hemen sonra iğne iniyor."
+        "Ela eşikte durup ışık yeniden yanana kadar bekliyor. Askıdaki boş kol el salladığında duvarda iki gölge beliriyor. Biri robotun arkasına çekiliyor. Diğeri Ela’yla birlikte koridora çıkıyor.",
+        "Kırmızı ipliğin ucunu makastan çözüp perdeye kadar izliyorsun. Küçük el kapının kenarından görünüyor. Yaşlı adamın anahtarını onun avucuna bırakıp kendini iplikle yeniden içeri çekiyor."
       ]
     }
   },
@@ -3207,52 +3211,56 @@
     "title": "Çan dalgıcı",
     "genre": "Korku",
     "minutes": 10,
-    "summary": "Barajın altında kalmış bir kasabada saatleri onarıyorsun. Su çekildiğinde kilise çanı dönen her dalgıç için bir kez çalıyor.",
+    "summary": "Baraj gölünün altındaki kilisenin saati 08.15’te durmuş. Dört dalgıç indiniz. Arkadaşların yüzeye çıktığında sen hâlâ aşağıdasın, ama çan dört kez çalıyor.",
     "scenes": [
-      "Dört kişi çatıdan içeri dalıyorsunuz. Kule saati vadinin sular altında kaldığı gün sekizi çeyrek geçe durmuş. Kasanın içinde gümüş bir balık yelkovanın etrafında dönüyor.",
-      "Balık burnuyla kadranın arkasından bir hava kabarcığı çıkarıyor. Kabarcık dört maskenin önünden yükselip çatının altında kalıyor. Yuvarlak yüzeyinde meydan kupkuru, ikindi güneşi altında. Bir esnaf kaldırıma doğru çizgili tentesini açıyor.",
-      "Üç dalgıç yüzeye çıkıyor. Başlığının içinden dört çan sesi duyuyorsun. Hava göstergen hâlâ dolu. Aşağıdaki meydanda bir fener, mahsur kalırsanız kullanacağınız işareti veriyor.",
-      "Akıntıda çizgili bir tente açılıyor. Altında dükkânın kapısı aralık. Kapının üstündeki pirinç çan sessizce dönüyor. Işık küçük bir levhada duruyor. «Saatiniz siz beklerken onarılır.»",
-      "Bir dükkânın vitrinine yüzüyorsun. Yansımada teknede çoktan dört dalgıç oturuyor. Biri yedek saatini kuruyor. İbreler geriye, sekizi çeyrek geçeye doğru dönüyor."
+      "Teknedeki listeyi imzalarken kasabanın adını iki kere okuyorsun. Babanın alet sandığındaki dükkân mühründe aynı ad var. Kilise, su yükseldiği sabah son kez çalışmış. Baban o gün sandığını ve yedek saatini yanına alıp vadiden ayrılmış.",
+      "Ekipten biri kuledeki açıklığı görünce elini kaldırıyor. Dördünüz de peş peşe içeri giriyorsunuz. Gözcü yukarıda kalıyor. Ses hattından sana son kez «Dört» diyor. Aşağı inerken yanınızdaki çanın dili akıntıda sallanıyor. Ağzına değmiyor.",
+      "Saatin kasası açılınca gümüş bir balık yelkovanın tepesine kadar yüzüyor. Sağa döndüğünde kadranın arkasından bir hava kabarcığı kurtuluyor. Kabarcık dört maskenin önünden geçip tavanın altında duruyor. Yuvarlak yüzeyinde meydan kupkuru. Çizgili tentenin altında oturan adam penceresinden dışarıya numaralı saat kutuları diziyor.",
+      "Kasanın üstündeki ince pası parmağınla siliyorsun. Pasın altında babanın dükkân mührü. Saati sökmek için ekibin geri döneceğini sanıyorsun. Bir süre sonra ses hattında gözcü konuşuyor. «Bir kişi çıktı. İkinci çıktı. Üç…» Sonrası kesiliyor. Çanın dilini görüyorsun. Çana dört kez vuruyor.",
+      "Dördüncü sesten sonra meydanın ucunda bir lamba yanıyor. İki kısa, bir uzun. Teknede, içeride kalan olursa kullanmaya söz verdiğiniz işaret. Ekipten kimse aşağıda değil. Lambanın önünde bir sandalye var. Ayakları kaldırıma vidalanmış, yüzü yola değil vitrine dönük.",
+      "Çizgili tente akıntıda açıldığında lambadan gelen ışık dükkânın küçük pirinç levhasına düşüyor. «Saatiniz siz beklerken onarılır.» Baban bu cümleyi dükkânı kapattıktan sonra da söylerdi. Evdeki mutfak saatini açar, sen işin bittiğini sanıp kalkınca tornavidayla masaya hafifçe vurur, sandalyeye dönmeni beklerdi.",
+      "Vitrine yaklaşıyorsun. Yansımada teknede dört dalgıç var. Dördüncünün bileğindeki saatte, babandan kalma yedek saatin çatlak camını tanıyorsun. Seninkinin ekranı 08.36. Yedek saatin yelkovanı geriye gidiyor. Birer dakika, hiç durmadan.",
+      "Camın arkasındaki adam sandalyeyi içeri çekip eşikte sana yer açıyor. Dördüncü dalgıç yedek saati kurmayı bırakıp teknenin kenarına bakıyor. Saat 08.15’e geldiğinde çanın dilinin akıntı olmasa da sallandığını fark ediyorsun."
     ],
-    "cast": "Sualtı saatçisi",
-    "mechanic": "Rolüne gir. Karar vermeden önce ipuçlarından birini gerekçe göster.",
+    "cast": "Saat tamircisisin. Sular çekilince ortaya çıkan kulede saati sökmek için dalış ekibine katıldın.",
+    "mechanic": "Beşinci vuruştan önce teknedeki dördüncü dalgıcın kim olduğunu öğren.",
     "tasks": [
-      "Dalgıç sayısıyla çan seslerini ayrı ayrı kaydet.",
-      "İki sayının ilk kez nerede ayrıldığını bul."
+      "Kuleye inen dört kişiyi yüzeye çıkan üç kişiyle karşılaştır.",
+      "Kayıt hattında çanın sesiyle gözcünün sayımının ayrıldığı anı bul.",
+      "Kule saatini yedek saatin geri giden yelkovanıyla karşılaştır."
     ],
-    "dialogue": "Beşinci vuruşu kim bekliyor?",
+    "dialogue": "Çanın bir daha çalmasına izin verecek misin?",
     "choices": [
       {
-        "action": "Yelkovanı kurtar",
-        "ending": "Balık dişlilerin arasından fırlıyor. Saat bir dakika ilerliyor ve meydan sabah trafiğiyle doluyor. Bir dükkân sahibi ters işleyen saatini tamir etmen için seni içeri çağırıyor."
+        "action": "Yelkovanı serbest bırak",
+        "ending": "Balık kasadan çıkıyor. Saat 08.16’yı gösterdiği anda meydandaki ilk dükkânlar açılıyor. Tente gölgesi yüzüne vuruyor. Vitrindeki adam seni içeri alıp tezgâha bir saat bırakıyor. Yedek saatin camı henüz çatlamamış. «Bunu babana yetiştirir misin? Birazdan vadiden çıkacak.» Arkanı dönüyorsun. Sandalyede sırtına senin adın yazılmış boş bir dalgıç giysisi oturuyor."
       },
       {
         "action": "Çanın dilini sök",
-        "ending": "Sessizce yüzeye çıkıyorsun. Teknenin dibinde üzerinde adın yazan ıslak bir dalgıç giysisi var. Diğerleri kıyıya dönmeye razı olmadan önce seni iki kez sayıyor."
+        "ending": "Ağızdan ayrılan dil kendi kendine çalmaya çalışır gibi avucunda titriyor. Beşinci vuruş gelmiyor. Teknede arkadaşların sana el uzatıyor. Gözcü «Dört» diyor. Sonra teknenin dibine bakıp bir daha sayıyor. Yedek giysi sırılsıklam. Cebinde babanın saati duruyor. Bu defa 08.36’dan ileri gidiyor."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "puzzle": {
-      "question": "Yedek saat 08.36’yı gösteriyor. Kule saatine ulaşması için kaç dakika geriye gitmeli?",
+      "question": "Saatlerden biri 08.36’yı, duran kule saati 08.15’i gösteriyor. İki saat arasında kaç dakika var?",
       "answer": 21,
       "solution": "8:36 − 8:15 = 21"
     },
     "sideQuest": {
-      "goal": "Vitrindeki saati karşılaştır",
-      "action": "Camdaki görüntünün seninle aynı zamanda olup olmadığını neyle sınarsın?",
+      "goal": "Vitrindeki saati kendi saatinle sına",
+      "action": "Camdaki dalgıcın aynı dakikada olup olmadığını neyle kontrol edersin?",
       "investigation": {
-        "clue": "Sular altındaki dükkânın tabelasında hâlâ «Beklerken tamir edilir» yazıyor. Kaldırıma vidalanmış sandalye yola değil vitrine dönük.",
+        "clue": "Camın içindeki saatin ibresi geriye gidiyor. Bileğindeki saat ise teknede gözcünün saatiyle eşitlenmiş. Camdaki adam seninle aynı anda bileğini kaldırıyor.",
         "options": [
           "Kendi kol saatinle",
           "Yalnızca yansımadaki saatle"
         ],
         "answer": 0
       },
-      "discovery": "Saatini bir dakika ileri alıyorsun. Camdaki dalgıç iki dakika geri alıyor. Yüzlerinizin arasında kıl kadar ince bir çatlak beliriyor.",
+      "discovery": "Saati bir dakika ileri alıyorsun. Yansımadaki dalgıç kendi saatini iki dakika geri alıyor. Yüzlerinizin arasında metalin üstündeki çizik kadar ince bir çatlak beliriyor.",
       "consequences": [
-        "Dükkân sahibi önce çatlağı onarmanı istiyor. O ince aralıktan tepedeki tekne hâlâ görünüyor.",
-        "Yedek giysinin cebinde bir cam kırığı buluyorsun. İçinde beşinci bir yolcu sabırla sana kürek uzatıyor."
+        "Tamirci vitrindeki çatlağı kapatman için sana bir parça temiz cam uzatıyor. Aralıktan yukarıdaki gözcünün sırayla üç omza dokunduğunu görüyorsun. Ona el salladığında dördüncü ismi yazmak için kalemi kaldırıyor.",
+        "Yedek giysinin cebindeki cam parçasında beşinci bir yolcu var. Elinde tuttuğu küreği biraz yana kaydırınca babanın alet sandığı görünüyor. Camı teknenin bordasına dayıyorsun. Bir sonraki kürek çekişini kendi elinle hissediyorsun."
       ]
     }
   },

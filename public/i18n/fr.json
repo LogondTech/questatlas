@@ -3150,52 +3150,56 @@
     "title": "Le fil rouge",
     "genre": "Horreur",
     "minutes": 10,
-    "summary": "Le robot chirurgical d’une clinique de montagne a commencé à recoudre les poches de tous ceux qui entrent.",
+    "summary": "À la clinique de montagne, le robot de suture coud les poches de tous ceux qui entrent. Dans le manteau de la dernière patiente, tu repères deux pulsations distinctes.",
     "scenes": [
-      "Vous arrivez pour réparer une aiguille coincée. La salle d'attente est pleine de patients qui tirent sur des coutures rouges soignées. Une petite fille vous offre une paire de ciseaux émoussés avec sa main gauche. Sa main droite est cousue dans son manteau.",
-      "Il y a un numéro de papier attaché aux ciseaux avec une longueur de coton. Sur le tableau des nominations, ce numéro apparaît deux fois. Le premier patient est déjà sorti. À côté de la deuxième entrée, une infirmière a inscrit l'heure du prochain changement de pansement.",
-      "La machine enregistre une opération pour chaque battement de cœur détecté. Votre moniteur portable détecte deux impulsions dans la manche de la jeune fille. On ralentit quand elle retient son souffle. L'autre accélère.",
-      "La fille demande un verre d'eau. Pendant qu'elle boit, un petit cercle humide se forme à l'extérieur de la manche, juste à l'endroit où se trouverait une bouche. Elle l'essuie avec un mouchoir et s'excuse pour la façon dont sa sœur mange.",
-      "Vous glissez une lumière derrière le tissu. Cinq doigts projettent cinq ombres. Ensuite, un sixième doigt s’enroule autour du manche des ciseaux."
+      "La secrétaire t’arrête sur le seuil. Elle te montre la poche ouverte de ta sacoche à outils. Une couture rouge en relief réunit les deux côtés de la fermeture. Tu n’as pas encore mis un pied à l’intérieur.",
+      "Dans la salle d’attente, les poches de tous les patients sont cousues avec le même fil. Un vieil homme cherche sa clé à travers la doublure. Au bout de la rangée, une fillette te tend des ciseaux à bouts ronds de la main gauche. La droite est cousue à son manteau, du poignet jusqu’à la poche. « Quand je sortirai, elle sortira aussi ? »",
+      "Un numéro est attaché aux ciseaux par un fil de coton. 27. Il figure deux fois au tableau. Sur la ligne du haut, un tampon indique que la patiente est sortie. Juste en dessous, une infirmière a noté l’heure du pansement de ce soir. Dans le dossier de la fillette, le même prénom a été écrit de deux mains différentes. « Ela. »",
+      "Tu braques ta lampe d’entretien sur le robot. Une lumière verte s’allume sur le boîtier. Tu la connais. Elle clignote toutes les quatre secondes pour annoncer le point suivant. Une autre lueur vient de la poche d’Ela, toutes les six secondes. Quand les deux s’allument ensemble, son bras droit fait un petit bond en avant.",
+      "Ela demande un verre d’eau. Elle le tient de la main gauche et boit. Deux lèvres humides apparaissent sur sa manche. Elle les tamponne avec un mouchoir. « Pardon. Ma sœur vient d’apprendre à boire au verre. » Tu demandes à l’infirmière qui a rempli la deuxième ligne où est sa sœur. Elle fixe l’anneau inférieur des ciseaux. Il reste ouvert, immobile.",
+      "Tu éclaires la manche par derrière pour voir à travers le tissu. Cinq doigts sur le mur. Un sixième se glisse entre eux et se referme sur les ciseaux. Ela ouvre la main gauche. Les ciseaux ne tombent pas.",
+      "L’infirmière gratte le tampon avec son ongle pour se rappeler qui est parti ce matin. Le prénom d’Ela est dessous. La fillette lit par-dessus son épaule. « Alors aujourd’hui, c’est mon tour ? » Son bras tressaute. Cette fois, une petite toux s’échappe de sa poche.",
+      "Tu recules la lampe. Le sixième doigt s’amincit et rentre dans le tissu. Le bras du robot s’arrête à mi-course. Tu rapproches la lampe et la main se referme sur les ciseaux. L’infirmière a fait sortir tout le monde dans le couloir. Elle tient la porte. « Ela peut sortir aussi ? » Quand tu poses la sacoche, des clés tintent à l’intérieur. Tu avais compté tous les outils au départ, jusqu’au dernier embout. Il n’y avait aucune clé."
     ],
-    "cast": "Technicien médical",
-    "mechanic": "Restez dans votre rôle. Justifiez votre choix par un indice.",
+    "cast": "Tu entretiens le matériel médical. On t’a appelé parce que le bras du robot est bloqué.",
+    "mechanic": "Découvre ce qui fait bouger la sixième ombre avant de libérer la main d’Ela.",
     "tasks": [
-      "Comparez les deux pouls pendant que la fille retient sa respiration.",
-      "Choisissez une façon de séparer les ombres sans toucher la manche."
+      "Retrouve les deux entrées qui portent le numéro des ciseaux.",
+      "Compte séparément les éclats du robot et ceux de la poche.",
+      "Recule la lampe et regarde l’ombre qui tient les ciseaux."
     ],
-    "dialogue": "Quelle main tient les ciseaux maintenant ?",
+    "dialogue": "Il reste un doigt entre les lames et le tissu. Par quoi commences-tu ?",
     "choices": [
       {
-        "action": "Éteignez la lampe",
-        "ending": "Le pouls supplémentaire s'arrête. La jeune fille libère sa main à travers un brassard vide. Sous la porte, un mince fil rouge mène jusqu'à la salle d'attente ensoleillée."
+        "action": "Éteindre la lampe d’entretien",
+        "ending": "Toute la couture rouge se détend autour du poignet d’Ela. Elle retire sa main. Ses doigts sont secs et chauds. L’infirmière n’inscrit l’heure de sortie que sur une ligne. Tu jurerais qu’Ela a écrit le prénom sur l’autre ligne de la main gauche. Au passage de la fillette, un manteau vide accroché à la patère lui fait un signe de la main. Ela lui répond sans se retourner."
       },
       {
-        "action": "Couper la couture",
-        "ending": "Une trotteuse tombe sur les carreaux et se faufile sous le robot. La machine enfile son aiguille. Cette fois, il commence à coudre les rideaux ensemble."
+        "action": "Couper le fil rouge",
+        "ending": "Les ciseaux se ferment tout seuls. Une autre main tombe sur le carrelage et file sous le robot. La machine lève le bras et le rideau qui sépare la salle du couloir se plisse lentement. Tu montres la sortie à Ela. En passant sous le rideau, elle tend la main vers ta sacoche. Des clés tombent dans sa paume par une fente de la doublure. « On va les rendre une par une. » Derrière toi, une porte à sa taille se dessine dans le rideau."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "puzzle": {
-      "question": "Un voyant clignote toutes les 4 secondes, l’autre toutes les 6. Ils s’allument ensemble. Dans combien de secondes cela se reproduira-t-il ?",
+      "question": "Le voyant du robot s’allume toutes les 4 secondes, celui du manteau toutes les 6. Ils viennent de s’allumer ensemble. Dans combien de secondes cela se reproduira-t-il ?",
       "answer": 12,
       "solution": "4 × 3 = 6 × 2 = 12"
     },
     "sideQuest": {
-      "goal": "Identifiez la deuxième impulsion",
-      "action": "La jeune fille tape du doigt au rythme de son rythme cardiaque. Qu’est-ce qui peut montrer si l’autre main suit un rythme différent ?",
+      "goal": "Observe le doigt supplémentaire",
+      "action": "Comment savoir s’il suit le rythme du robot sans toucher le tissu ?",
       "investigation": {
-        "clue": "La jeune fille connaît la mélodie que fredonnait sa mère lors des analyses de sang. Elle commence lentement. Au milieu de la première ligne, quelque chose à l’intérieur du brassard commence à fredonner l’harmonie.",
+        "clue": "Ela cesse de compter et retient son souffle. Les ciseaux bougent toujours. L’infirmière accroche une feuille blanche entre la lampe et le mur. Toutes les quatre secondes, le sixième doigt atteint le bord.",
         "options": [
-          "L'ombre du sixième doigt",
-          "La couleur du rideau"
+          "En suivant l’ombre du sixième doigt",
+          "En regardant la couleur du rideau"
         ],
         "answer": 0
       },
-      "discovery": "Le sixième doigt ne tape que lorsque le robot soulève son aiguille. La machine prend une impulsion de son propre moteur.",
+      "discovery": "Chaque fois, le voyant du robot s’allume avant que l’ombre bouge. Sur les anneaux des ciseaux, cinq empreintes de doigts plus petits que ceux d’Ela.",
       "consequences": [
-        "Dans la salle d’attente le fil rouge se détend. La jeune fille l'enroule autour de son doigt et le moteur redémarre.",
-        "La main rampe vers le rideau par petits sauts. Chaque saut intervient juste avant que l'aiguille ne tombe."
+        "Sur le seuil Ela attend que le voyant se rallume. Quand la manche vide salue, deux ombres apparaissent sur le mur. L’une se retire derrière le robot. L’autre sort avec Ela dans le couloir.",
+        "Tu défais le fil rouge des ciseaux et le suis jusqu’au rideau. Une petite main se montre au bord de la porte. Elle dépose la clé du vieil homme dans sa paume puis se retire en tirant sur le fil."
       ]
     }
   },
@@ -3207,52 +3211,56 @@
     "title": "Le plongeur de cloche",
     "genre": "Horreur",
     "minutes": 10,
-    "summary": "Vous réparez des horloges dans une ville submergée par un barrage. À marée basse, la cloche de l'église sonne une fois pour chaque plongeur qui revient.",
+    "summary": "L’horloge du clocher sous la retenue s’est arrêtée à 8 h 15. Vous êtes quatre à avoir plongé. Tes collègues remontent et tu es encore en bas, pourtant la cloche sonne quatre coups.",
     "scenes": [
-      "Vous êtes quatre à descendre par le toit. L'horloge du clocher s'est arrêtée à huit heures et quart le jour de l'inondation de la vallée. À l’intérieur du boîtier, un poisson argenté nage autour de l’aiguille des minutes.",
-      "Le poisson renifle une bulle d’air derrière le cadran. Il dépasse les quatre masques et se loge sous le toit. Dans sa surface incurvée, la place reste sèche sous le soleil de l'après-midi. Un commerçant tire un auvent rayé sur le trottoir.",
-      "Trois plongeurs font surface. Vous entendez quatre coups dans votre casque. Votre jauge à air indique toujours pleine. Depuis la place en contrebas, une lampe fait clignoter le signal que vous avez accepté d'utiliser si quelqu'un était piégé.",
-      "Un auvent rayé se déroule dans le courant. En dessous, une porte de magasin est ouverte, la petite cloche de cuivre au-dessus du linteau tourne sans bruit. Le faisceau de la lampe s’arrête sur une plaque en laiton annonçant la réparation d’une montre pendant que les clients attendent.",
-      "Vous nagez jusqu'à une vitrine. Dans le reflet, quatre plongeurs sont déjà assis dans le bateau. L’une consiste à remonter votre montre de rechange. Ses aiguilles reculent vers huit heures et quart."
+      "Avant de signer la feuille dans la barque, tu relis le nom du village. C’est le même que sur le tampon rangé dans la caisse à outils de ton père. L’horloge a marché pour la dernière fois le matin où l’eau est montée. Ce jour-là ton père a quitté la vallée avec ses outils et sa montre de rechange.",
+      "Un plongeur lève la main devant une ouverture dans le clocher. Vous y passez tous les quatre à la file. La surveillante reste en haut. « Quatre », dit-elle à l’interphone avant que vous descendiez. Au passage tu vois le battant de la cloche osciller dans le courant, sans toucher le bronze.",
+      "Quand tu ouvres le boîtier de l’horloge, un poisson argenté nage jusqu’au bout de la grande aiguille. En virant, il libère une bulle coincée derrière le cadran. La bulle passe devant les quatre masques et s’arrête sous le toit. À sa surface bombée, la place est sèche. Sous un store rayé un homme dépose des boîtes de montres numérotées devant sa vitrine.",
+      "Tu enlèves du doigt une pellicule de rouille sur le boîtier. Dessous, le tampon de l’atelier de ton père. Tu t’attends à voir revenir les autres pour décrocher l’horloge. Au bout d’un moment la voix de la surveillante grésille. « Un en surface. Deux. Trois… » L’interphone se tait. Tu vois le battant frapper quatre fois.",
+      "Après le quatrième coup une lampe s’allume au bout de la place. Deux éclats courts, un long. Le signal convenu à bord si quelqu’un restait coincé. De ton équipe il ne reste que toi au fond. Devant la lampe, une chaise est boulonnée au trottoir et tournée vers la vitrine.",
+      "Le courant déroule le store rayé. La lumière frappe une plaque de laiton. « Vos montres réparées pendant que vous attendez. » Ton père disait encore ça après avoir fermé son atelier. Il ouvrait l’horloge de la cuisine. Dès que tu te levais en croyant qu’il avait fini, il tapotait la table avec son tournevis et attendait que tu te rassoies.",
+      "Tu arrives à la vitrine. Dans le reflet, quatre plongeurs sont déjà dans la barque. Au poignet du quatrième tu reconnais le verre fendu de la montre de rechange de ton père. L’écran de la tienne affiche 8 h 36. La grande aiguille de l’autre recule, minute après minute, sans pause.",
+      "L’homme derrière la vitre rentre la chaise pour te faire de la place. Le quatrième plongeur cesse de remonter la montre et se penche par-dessus le bord de la barque. À 8 h 15 tu remarques que le battant se remet à osciller. L’eau est parfaitement immobile."
     ],
-    "cast": "Horloger sous-marin",
-    "mechanic": "Restez dans votre rôle. Justifiez votre choix par un indice.",
+    "cast": "Tu répares des horloges. La baisse de l’eau a dégagé le clocher et tu accompagnes l’équipe de plongée pour récupérer son horloge.",
+    "mechanic": "Découvre qui est le quatrième plongeur dans la barque avant que la cloche sonne de nouveau.",
     "tasks": [
-      "Gardez un compte des plongeurs et des coups de cloche.",
-      "Identifiez le premier moment où les deux comptes ne sont pas d’accord."
+      "Compare les quatre qui sont descendus et les trois qui sont remontés.",
+      "Repère le moment où le nombre de coups dépasse le compte de la surveillante.",
+      "Compare l’horloge arrêtée et la montre qui recule."
     ],
-    "dialogue": "Qui attend le cinquième coup ?",
+    "dialogue": "Vas-tu laisser la cloche sonner encore une fois ?",
     "choices": [
       {
-        "action": "Libérez l'aiguille des minutes",
-        "ending": "Le poisson fonce à travers les engrenages. L'horloge avance d'une minute et la place se remplit de circulation matinale. Un commerçant vous fait signe de réparer une montre qui tourne à l'envers."
+        "action": "Libérer la grande aiguille",
+        "ending": "Le poisson file hors du boîtier. L’horloge passe à 8 h 16 et les premières boutiques de la place ouvrent. L’ombre du store te tombe sur le visage. L’homme te fait entrer et pose une montre sur l’établi. Le verre de ta montre de rechange est encore intact. « Tu peux la porter à ton père ? Il va bientôt quitter la vallée. » Tu te retournes. Sur la chaise, une combinaison de plongée vide porte ton nom dans le dos."
       },
       {
-        "action": "Retirez le battant",
-        "ending": "Vous faites surface en silence. Au fond du bateau se trouve une combinaison de plongée portant votre nom. Les autres vous comptent deux fois avant d'accepter de ramer."
+        "action": "Retirer le battant",
+        "ending": "Détaché de la cloche, le battant tremble dans ta paume comme s’il cherchait à sonner tout seul. Le cinquième coup ne vient pas. Dans la barque tes collègues te tendent la main. La surveillante dit « Quatre », puis elle regarde la combinaison de rechange au fond de l’embarcation et recompte. Elle est trempée. Dans la poche, la montre de ton père avance cette fois à partir de 8 h 36."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "puzzle": {
-      "question": "La montre indique 8 h 36. De combien de minutes doit-elle reculer pour marquer la même heure que l’horloge du clocher ?",
+      "question": "Une montre indique 8 h 36 et l’horloge du clocher est arrêtée à 8 h 15. Combien de minutes les séparent ?",
       "answer": 21,
       "solution": "8:36 − 8:15 = 21"
     },
     "sideQuest": {
-      "goal": "Vérifiez la vitrine",
-      "action": "Quelle horloge vous permet de tester si l’image dans le verre indique l’heure ?",
+      "goal": "Vérifie la montre du reflet avec la tienne",
+      "action": "Quelle montre permet de vérifier si le plongeur dans la vitre est à la même minute que toi ?",
       "investigation": {
-        "clue": "Le magasin submergé annonce toujours des réparations pendant que vous attendez. Une chaise en bois est boulonnée au trottoir à l’extérieur, face à la fenêtre plutôt qu’à la route.",
+        "clue": "L’aiguille dans la vitre recule toujours. Avant la plongée tu as réglé ta montre sur celle de la surveillante. Le plongeur dans le reflet lève son poignet en même temps que toi.",
         "options": [
-          "La montre à votre poignet",
-          "La montre à l'intérieur du reflet seul"
+          "Ta montre-bracelet",
+          "La montre du reflet seule"
         ],
         "answer": 0
       },
-      "discovery": "Vous avancez la couronne d'une minute. Le plongeur dans le reflet le retourne par deux. Une fissure capillaire s’ouvre entre vos visages.",
+      "discovery": "Tu avances ta montre d’une minute. Le plongeur du reflet recule la sienne de deux minutes. Une fêlure fine comme une rayure s’ouvre entre vos visages.",
       "consequences": [
-        "Dans le magasin, le propriétaire vous demande de réparer d'abord la fissure. À travers celui-ci, vous pouvez toujours voir le bateau au-dessus de vous.",
-        "La combinaison de rechange contient un éclat de verre. Dans celui-ci, un cinquième passager vous tend patiemment une rame."
+        "L’horloger te tend un morceau de verre propre pour réparer la fêlure. Par la mince ouverture tu vois la surveillante toucher trois épaules dans la barque. Quand tu lui fais signe, elle lève le crayon pour noter un quatrième nom.",
+        "Dans la poche de la combinaison, un éclat de verre montre un cinquième passager. Il décale sa rame et tu aperçois la caisse à outils de ton père. Tu poses le verre contre le bord de la barque. Le coup de rame suivant tire sur ta propre main."
       ]
     }
   },

@@ -3150,52 +3150,56 @@
     "title": "Il filo rosso",
     "genre": "Horror",
     "minutes": 10,
-    "summary": "Il robot chirurgico di una clinica di montagna ha iniziato a cucire le tasche di chiunque entri.",
+    "summary": "Il robot per le suture della clinica di montagna cuce le tasche di chi entra. Nel cappotto dell’ultima paziente in fila avverti due pulsazioni distinte.",
     "scenes": [
-      "Arrivi per riparare un ago inceppato. La sala d'attesa è piena di pazienti che tirano le cuciture rosse e ordinate. Una bambina ti offre un paio di forbici smussate con la mano sinistra. La sua mano destra è cucita nel cappotto.",
-      "C'è un numero di carta legato alle forbici con un pezzo di cotone. Sulla bacheca degli appuntamenti quel numero appare due volte. Il primo paziente è già stato dimesso. Accanto alla seconda annotazione un'infermiera ha scritto l'orario del prossimo cambio di medicazione.",
-      "La macchina registra un'operazione per ogni battito cardiaco rilevato. Il tuo monitor portatile rileva due impulsi nella manica della ragazza. Uno rallenta quando trattiene il respiro. L'altro accelera.",
-      "La ragazza chiede un bicchiere d'acqua. Mentre beve, si forma un piccolo cerchio umido all'esterno della manica, proprio dove ci sarebbe la bocca. Lo asciuga con un fazzoletto e si scusa per come mangia sua sorella.",
-      "Fai scivolare una luce dietro la stoffa. Cinque dita proiettano cinque ombre. Quindi un sesto dito si avvolge attorno al manico delle forbici."
+      "L’addetta all’accettazione ti ferma sulla soglia. Ti indica la tasca aperta della borsa degli attrezzi. Una cucitura rossa in rilievo tiene insieme i lati della cerniera. Non hai ancora messo piede dentro.",
+      "Nella sala d’attesa tutte le tasche sono cucite con lo stesso filo. Un anziano cerca le chiavi di casa attraverso la fodera. In fondo alla fila una bambina ti porge con la sinistra delle forbici a punta tonda. La destra è cucita al cappotto dal polso fino alla tasca. «Quando esco io, esce anche lei?»",
+      "Alle forbici è legato un bigliettino col numero 27. Sulla lavagna il numero compare due volte. Sulla prima riga c’è il timbro di dimissione. Subito sotto un’infermiera ha scritto l’ora della medicazione di stasera. Nella cartella che ha portato la bambina c’è un solo nome, scritto con due grafie diverse. «Ela.»",
+      "Punti la lampada da lavoro verso il robot. Sul rivestimento si accende una spia verde. La conosci. Lampeggia ogni quattro secondi per segnalare il punto successivo. Un altro bagliore viene dalla tasca di Ela, ogni sei secondi. Quando le luci si accendono insieme, il braccio destro della bambina scatta in avanti.",
+      "Ela chiede un bicchiere d’acqua. Lo regge con la sinistra e beve. Sulla manica affiorano due labbra bagnate. Le tampona con un fazzoletto. «Scusate. Mia sorella ha appena imparato a bere dal bicchiere.» Chiedi all’infermiera che ha scritto la seconda riga dove sia la sorella. Lei fissa l’anello inferiore delle forbici. È spalancato e immobile.",
+      "Metti la lampada dietro la stoffa per vedere attraverso la manica. Cinque dita sulla parete. In mezzo alle altre si allunga un sesto dito e si chiude sul manico. Ela apre la sinistra. Le forbici restano sospese.",
+      "L’infermiera gratta il timbro con l’unghia. Cerca di ricordare chi è stata dimessa stamattina. Sotto c’è il nome di Ela. La bambina lo legge sopra la sua spalla. «Allora oggi tocca a me?» Il braccio scatta ancora. Stavolta dalla tasca del cappotto arriva un colpetto di tosse. Appoggi la borsa a terra e dentro tintinnano delle chiavi. Prima di uscire avevi contato gli attrezzi fino all’ultima punta. Di chiavi non ce n’era nemmeno una.",
+      "Allontani la lampada. Il sesto dito si assottiglia e si ritira nella stoffa. Il braccio del robot si ferma a metà corsa. Riavvicini la luce e la mano stringe di nuovo le forbici. L’infermiera ha fatto uscire tutti gli altri in corridoio. Tiene aperta la porta. «Esce anche Ela?»"
     ],
-    "cast": "Tecnico medico",
-    "mechanic": "Resta nel personaggio. Motiva la scelta con un indizio.",
+    "cast": "Ti occupi della manutenzione delle apparecchiature mediche. Ti hanno chiamato perché il braccio del robot si è bloccato.",
+    "mechanic": "Scopri a cosa reagisce la sesta ombra prima di liberare la mano di Ela.",
     "tasks": [
-      "Confronta i due impulsi mentre la ragazza trattiene il respiro.",
-      "Scegli un modo per separare le ombre senza toccare la manica."
+      "Ritrova il numero delle forbici sulle due righe del registro.",
+      "Conta a parte i lampi del robot e quelli che vengono dalla tasca.",
+      "Allontana la lampada e osserva l’ombra che tiene le forbici."
     ],
-    "dialogue": "Di chi è la mano che tiene le forbici adesso?",
+    "dialogue": "Tra le lame e la stoffa c’è lo spazio di un dito. Da dove cominci?",
     "choices": [
       {
-        "action": "Spegnere la lampada",
-        "ending": "L'impulso extra si ferma. La ragazza libera la mano dal polsino vuoto. Sotto la porta un sottile filo rosso conduce fino alla soleggiata sala d'attesa."
+        "action": "Spegni la lampada da lavoro",
+        "ending": "La cucitura rossa attorno al polso di Ela si allenta da un capo all’altro. Lei sfila la mano. Le dita sono asciutte e calde. L’infermiera annota l’ora delle dimissioni su una riga sola. Giureresti che il nome sull’altra l’abbia scritto Ela con la sinistra. Quando la bambina attraversa la soglia, un cappotto vuoto appeso all’attaccapanni la saluta una volta. Ela ricambia senza voltarsi."
       },
       {
-        "action": "Taglia la cucitura",
-        "ending": "Una lancetta dei secondi cade sulle piastrelle e corre sotto il robot. La macchina infila l'ago. Questa volta inizia a cucire insieme le tende."
+        "action": "Taglia la cucitura rossa",
+        "ending": "Le forbici si chiudono da sole. Una seconda mano cade sulle piastrelle e sgattaiola sotto il robot. La macchina alza il braccio e la tenda fra la sala e il corridoio si arriccia piano. Indichi a Ela l’uscita. Mentre passa sotto la tenda, allunga la mano verso la tua borsa. Da uno strappo nella fodera le cadono nel palmo alcune chiavi. «Restituiamole una alla volta.» Alle tue spalle nella tenda prende forma una porta alta quanto lei."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "puzzle": {
-      "question": "Una spia lampeggia ogni 4 secondi, l’altra ogni 6. Ora lampeggiano insieme. Fra quanti secondi accadrà di nuovo?",
+      "question": "La spia del robot lampeggia ogni 4 secondi, quella nel cappotto ogni 6. Si sono appena accese insieme. Fra quanti secondi si accenderanno di nuovo insieme?",
       "answer": 12,
       "solution": "4 × 3 = 6 × 2 = 12"
     },
     "sideQuest": {
-      "goal": "Identificare il secondo impulso",
-      "action": "La ragazza batte un dito a tempo con il battito del cuore. Cosa può mostrare se l'altra mano segue un ritmo diverso?",
+      "goal": "Osserva il dito in più",
+      "action": "Come fai a capire se segue il ritmo del robot senza toccare la stoffa?",
       "investigation": {
-        "clue": "La ragazza conosce la melodia che sua madre canticchiava durante le analisi del sangue. Lo inizia lentamente. A metà del primo verso qualcosa all'interno del polsino inizia a canticchiare l'armonia.",
+        "clue": "Ela smette di contare e trattiene il fiato. Le forbici continuano a muoversi. L’infermiera appende un foglio bianco fra la lampada e il muro. Ogni quattro secondi il sesto dito raggiunge il bordo.",
         "options": [
-          "L'ombra del sesto dito",
-          "Il colore della tenda"
+          "Seguendo l’ombra del sesto dito",
+          "Guardando il colore della tenda"
         ],
         "answer": 0
       },
-      "discovery": "Il sesto dito tocca solo quando il robot solleva l'ago. La macchina ha ricevuto un impulso dal proprio motore.",
+      "discovery": "La spia del robot si accende per prima. Solo allora si muove l’ombra. Sulle forbici ci sono cinque impronte di dita più piccole di quelle di Ela.",
       "consequences": [
-        "Nella sala d'attesa il filo rosso si allenta. La ragazza se lo avvolge attorno al dito e il motore riparte.",
-        "La mano striscia verso la tenda con brevi salti. Ogni salto avviene appena prima che l'ago cada."
+        "Sulla soglia Ela aspetta che la spia si riaccenda. Quando la manica vuota la saluta, sulla parete appaiono due ombre. Una si ritira dietro il robot. L’altra esce in corridoio con Ela.",
+        "Sciogli il filo rosso dal manico delle forbici e lo segui fino alla tenda. Una manina spunta sul bordo della porta. Lascia al vecchio la chiave nel palmo e si ritira tirando il filo."
       ]
     }
   },
@@ -3207,52 +3211,56 @@
     "title": "Il sommozzatore di campane",
     "genre": "Horror",
     "minutes": 10,
-    "summary": "Ripari gli orologi in una città sommersa da una diga. Con l'acqua bassa la campana della chiesa suona una volta per ogni sub che ritorna.",
+    "summary": "L’orologio del campanile sotto il lago artificiale si è fermato alle 8.15. Siete scesi in quattro. Quando gli altri riemergono sei ancora sott’acqua, eppure la campana batte quattro colpi.",
     "scenes": [
-      "Quattro di voi scendono dal tetto. L'orologio del campanile si fermò alle otto e un quarto del giorno in cui la valle fu allagata. All'interno della cassa, un pesce d'argento nuota attorno alla lancetta dei minuti.",
-      "Il pesce emette una bolla d'aria da dietro il quadrante. Sale oltre le quattro maschere e alloggia sotto il tetto. Nella sua superficie curva la piazza giace asciutta al sole pomeridiano. Un negoziante abbassa una tenda a strisce sul marciapiede.",
-      "Tre subacquei emergono. Senti quattro colpi attraverso il tuo casco. L'indicatore dell'aria è ancora pieno. Dalla piazza sottostante, una lampada lampeggia il segnale che hai accettato di utilizzare se qualcuno fosse rimasto intrappolato.",
-      "Una tenda a strisce si srotola nella corrente. Sotto c'è la porta di un negozio aperta, la campanella di ottone sopra l'architrave gira senza rumore. Il raggio della lampada si ferma su una targa di ottone che pubblicizza le riparazioni degli orologi mentre i clienti aspettano.",
-      "Nuoti fino alla vetrina di un negozio. Nel riflesso quattro subacquei sono già seduti sulla barca. Uno sta caricando il tuo orologio di riserva. Le sue lancette si muovono all'indietro verso le otto e un quarto."
+      "Rileggi il nome del paese prima di firmare il registro in barca. È lo stesso che c’è sul timbro nella cassetta degli attrezzi di tuo padre. L’orologio ha funzionato per l’ultima volta la mattina in cui l’acqua ha invaso la valle. Quel giorno tuo padre è partito con la cassetta e il suo orologio di scorta.",
+      "Un sub alza una mano davanti a un’apertura del campanile. Entrate tutti e quattro in fila. L’assistente resta in superficie. «Quattro», dice all’interfono prima di vedervi scendere. Mentre passi accanto alla campana vedi il batacchio oscillare nella corrente. Non tocca il bronzo.",
+      "Quando apri la cassa dell’orologio, un pesce d’argento nuota fino alla punta della lancetta dei minuti. Nel voltarsi libera una bolla da dietro il quadrante. Supera le quattro maschere e si ferma sotto il tetto. Nella superficie curva della bolla la piazza è asciutta. Sotto un tendone a righe un uomo allinea scatole numerate di orologi davanti alla vetrina.",
+      "Con un dito togli un velo di ruggine dalla cassa. Sotto c’è il timbro della bottega di tuo padre. Ti aspetti che gli altri tornino per aiutarti a staccare l’orologio. Dopo un po’ parla l’assistente. «Uno fuori. Il secondo è fuori. Tre…» Si interrompe il collegamento. Vedi il batacchio. Colpisce la campana quattro volte.",
+      "Dopo il quarto colpo si accende una lampada in fondo alla piazza. Due lampi brevi e uno lungo. Il segnale concordato sulla barca per chi fosse rimasto bloccato. Quaggiù della squadra ci sei solo tu. Davanti alla luce c’è una sedia imbullonata al marciapiede, rivolta verso la vetrina.",
+      "La corrente srotola il tendone. La luce si posa su una targa di ottone. «Ripariamo orologi sul momento.» Tuo padre lo diceva ancora dopo aver chiuso bottega. Apriva l’orologio della cucina. Quando ti alzavi pensando che avesse finito, batteva piano il cacciavite sul tavolo e aspettava che tornassi a sederti.",
+      "Arrivi alla vetrina. Nel riflesso ci sono già quattro sub in barca. Al polso del quarto riconosci la crepa nel vetro dell’orologio di scorta di tuo padre. Sul tuo display sono le 8.36. La lancetta dell’altro va all’indietro. Un minuto per volta, senza fermarsi.",
+      "L’uomo dietro il vetro tira dentro la sedia per farti posto. Il quarto sub smette di caricare l’orologio e si sporge dalla barca. Alle 8.15 ti accorgi che il batacchio ha ricominciato a oscillare. L’acqua è ferma."
     ],
-    "cast": "Orologiaio subacqueo",
-    "mechanic": "Resta nel personaggio. Motiva la scelta con un indizio.",
+    "cast": "Ripari orologi. L’acqua è calata, il campanile è riemerso e sei con la squadra che deve recuperare l’orologio.",
+    "mechanic": "Scopri chi è il quarto sub in barca prima del prossimo rintocco.",
     "tasks": [
-      "Tieni il conto dei tuffatori e dei colpi di campana.",
-      "Individua il primo momento in cui i due conteggi non sono d'accordo."
+      "Confronta i quattro che sono scesi con i tre che sono risaliti.",
+      "Individua quando i rintocchi superano il conto dalla superficie.",
+      "Confronta l’orologio fermo del campanile con quello che va all’indietro."
     ],
-    "dialogue": "Chi aspetta il quinto colpo?",
+    "dialogue": "Lascerai che la campana suoni di nuovo?",
     "choices": [
       {
         "action": "Libera la lancetta dei minuti",
-        "ending": "Il pesce sfreccia attraverso gli ingranaggi. L'orologio avanza di un minuto e la piazza si riempie del traffico mattutino. Un negoziante ti fa cenno di aggiustare un orologio che gira al contrario."
+        "ending": "Il pesce guizza fuori dalla cassa. Quando l’orologio segna le 8.16, nella piazza aprono le prime botteghe. L’ombra del tendone ti cade sul viso. L’uomo ti fa entrare e posa un orologio sul banco. Il vetro di quello di scorta è ancora intatto. «Lo porti a tuo padre? Tra poco lascia la valle.» Ti volti. Sulla sedia c’è una muta vuota con il tuo nome sulla schiena."
       },
       {
-        "action": "Rimuovere il batacchio",
-        "ending": "Emergi in silenzio. Sul fondo della barca c'è una muta con sopra il tuo nome. Gli altri ti contano due volte prima di accettare di remare indietro."
+        "action": "Togli il batacchio",
+        "ending": "Staccato dalla campana, il batacchio trema nel palmo come se cercasse di suonare da solo. Il quinto colpo non arriva. In barca i compagni ti tendono le mani. L’assistente dice «Quattro», poi guarda la muta di scorta sul fondo della barca e ricomincia a contare. È zuppa d’acqua. In tasca c’è l’orologio di tuo padre. Stavolta dalle 8.36 va avanti."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "puzzle": {
-      "question": "L’orologio di riserva segna le 8:36. Di quanti minuti deve tornare indietro per segnare l’ora del campanile?",
+      "question": "Un orologio segna le 8.36. Quello del campanile è fermo alle 8.15. Quanti minuti li separano?",
       "answer": 21,
       "solution": "8:36 − 8:15 = 21"
     },
     "sideQuest": {
-      "goal": "Controlla la vetrina",
-      "action": "Con quale orologio puoi verificare se l'immagine nel vetro mantiene il tuo tempo?",
+      "goal": "Controlla l’orologio nella vetrina col tuo",
+      "action": "Con quale orologio puoi verificare se il sub nel vetro è nel tuo stesso minuto?",
       "investigation": {
-        "clue": "Il negozio sommerso pubblicizza ancora le riparazioni mentre aspetti. Una sedia di legno è imbullonata al marciapiede esterno, rivolta verso la finestra anziché verso la strada.",
+        "clue": "La lancetta nel vetro continua a tornare indietro. Prima della discesa hai sincronizzato l’orologio al polso con quello dell’assistente. Il sub nel riflesso solleva il polso insieme a te.",
         "options": [
-          "L'orologio al polso",
-          "L'orologio all'interno del riflesso da solo"
+          "L’orologio al tuo polso",
+          "Soltanto l’orologio nel riflesso"
         ],
         "answer": 0
       },
-      "discovery": "Giri la corona in avanti di un minuto. Il tuffatore nel riflesso la gira indietro di due. Una fessura sottile si apre tra i vostri volti.",
+      "discovery": "Porti avanti il tuo orologio di un minuto. L’altro sub porta indietro il suo di due. Fra i vostri volti si apre una crepa sottile come un graffio.",
       "consequences": [
-        "Nel negozio il proprietario ti chiede prima di riparare la crepa. Attraverso di esso puoi ancora vedere la barca in alto.",
-        "La tuta di riserva contiene un frammento di vetro. In esso un quinto passeggero ti tende pazientemente un remo."
+        "L’orologiaio ti porge un pezzo di vetro pulito per riparare la crepa. Dalla fessura vedi l’assistente toccare tre spalle in barca. Quando la saluti, lei solleva la matita per scrivere un quarto nome.",
+        "In una scheggia nella tasca della muta appare un quinto passeggero. Sposta di lato il remo e vedi la cassetta di tuo padre. Appoggi il vetro al bordo della barca. La remata successiva fa presa nella tua stessa mano."
       ]
     }
   },
