@@ -2905,52 +2905,56 @@
     "title": "Son bilet",
     "genre": "Korku",
     "minutes": 10,
-    "summary": "Raylar kapanmasın diye her gece sular altındaki mahalleden boş bir tramvay geçiriyorsun. Bu gece biri tam ücret ödedi.",
+    "summary": "Suyun altında kalan mahalleden her gece boş bir tramvay geçiriyorsun. Bu gece bilet kutusuna üç madeni para düştü. Üçü de yıllardır cüzdanında taşıdığın paranın aynısı.",
     "scenes": [
-      "Bozuk paraları bir tabağa topluyorsun. Hâlâ sıcaklar. Sayaç üç yolcu gösteriyor ama bütün koltuklar katlı. Ön camın iç yüzünde ıslak bir el izi beliriyor.",
-      "Şoför fren kolunun yanına bir bez bırakmış. Camdaki iz tek seferde çıkıyor. Bezin altından beş parmak ucunun eline bastığını hissediyorsun. Virajda pazarın ışıkları görünüyor. Kapılar uzun bir soluk vererek açılıyor.",
-      "Eski pazarda elinde hava dolu bir kavanozla bir çocuk biniyor. Bir sonraki durağı atlaman için yalvarıyor. Haritaya göre sırada yolculuğa başladığın depo var.",
-      "Çocuk kavanozu biletçinin koltuğuna bırakıyor. Camın dışında su boncukları, içinde havada ağır ağır dönen bir bilet parçası var. Bilet her dönüşünde üstünde biraz daha yüksek bir ücret yazıyor.",
-      "Sayaç üç parayı geri veriyor. Çocuk kavanozu kulağına dayıyor. İçeride bozuk para sayan kendi sesini duyuyorsun. Her sayışında biraz daha hızlanıyor."
+      "Depodan çıkmadan önce camdaki buğuya parmağınla vardiyanın başlama saatini yazıyorsun. 23.40. Amir, suyun eski yüzme havuzunun basamaklarına kadar çekildiğini söylüyor. «Pazarı dön, beklemeden geri gel. Sakın yolcu alma.»",
+      "Virajda tramvayın altından çakıl sesi geliyor. Sonra bilet kutusundan üç ayrı tık. Para sayacı sıfırdan üçe çıkıyor. Arkana baktığında bütün koltuklar katlı. Ön camın iç yüzünde, yazdığın saatin hemen yanında ıslak bir el izi var.",
+      "Paraları iade gözünden avucuna alıyorsun. Hâlâ sıcaklar. Üçünün de kenarı aynı yerden eğri. Sekiz yaşında rayın üstüne bırakıp yamulttuğun, o günden beri cüzdanında taşıdığın parayı çıkarıyorsun. Eğri kenarları yan yana getirince tırnağın dört paranın üstünden tek seferde kayıyor.",
+      "Frenin yanındaki bezle izi siliyorsun. Alttan beş parmak avucuna bastırıyor. Kapılar uzun bir soluk veriyor. Dışarıda pazarın tenteleri suyun altında, ama bir çocuk kuru bir kaldırımdan vagona adım atıyor. Elinde kapağını sımsıkı vidaladığı bir kavanoz var.",
+      "«Depoda durma» diyor. «Seni sayıyorlar.» Kavanozun içinde kopuk bir bilet havada dönüyor. Çocuk kavanozu senin kulağına dayıyor. İçinden kendi sesin geliyor. «Bir, iki, üç.» Son kelimeyi söylerken nefesin tükeniyor.",
+      "Depoyu durmadan geçiyorsun. Pazar tabelası ikinci kez göründüğünde sayacın üç parayı yeniden yuttuğunu görüyorsun. Avucun boş. Cüzdanına bakmaya cesaret edemiyorsun. Şimdi altı yazıyor. Ön camdaki ilk elin yanına kırışık, iri bir el daha basılıyor.",
+      "Üçüncü turda sayaç dokuzda duruyor. Bu kez iz küçük. Başparmağın dibinde, çocukken avucuna batan camın bıraktığı yarayı görüyorsun. Dikiz aynasında arka sırada oturan üç vatman seçiliyor. Yaşlı olanın başı dizlerine düşmüş.",
+      "Çocuk kavanozu uzatıyor. «İçine son nefesimi ben koydum. İçerideki ses ne zamandır senin?» Dördüncü kez depoya yaklaşırken camdaki saati yeniden okumaya çalışıyorsun. Rakamları içeriden göremiyorsun. Camın iki tarafı da parmaklarla kaplı."
     ],
-    "cast": "Vatman",
-    "mechanic": "Rolüne gir. Karar vermeden önce ipuçlarından birini gerekçe göster.",
+    "cast": "Gece vardiyasının tek vatmanısın. Son seferden sonra hattı açık tutmak sana düşüyor.",
+    "mechanic": "Depo peronuna varmadan sayacın kimi kaydettiğini bul.",
     "tasks": [
-      "Geçtiğin durakları sırayla çiz.",
-      "Aynı biletin kaç kez ödendiğini hesapla."
+      "Üç paranın eğri kenarlarını cüzdanındakiyle karşılaştır.",
+      "Pazar tabelasını her gördüğünde sayacı oku.",
+      "Avucundaki yara izini ön camdaki küçük elle karşılaştır."
     ],
-    "dialogue": "Depoya varınca zili çalacak mısın?",
+    "dialogue": "Dördüncü turun sonunda çocuk nefesini tutuyor. Ne yapacaksın?",
     "choices": [
       {
-        "action": "Kapıları aç",
-        "ending": "Perona senden üç tane iniyor. En yaşlın paltonu alıyor, en gencin koltuğuna oturuyor. Yıllar sonra ilk kez eve gün ışığında yürüyorsun."
+        "action": "Depoda durup kapıları aç",
+        "ending": "Üç vatman perona iniyor. En yaşlısı çizelgeye senin imzanı atıyor. Ortanca, paltonu omuzlarından sıyırıp en küçük olana giydiriyor. Çocuk yaştaki hâlin vagona dönüp ayakları pedala yetişsin diye koltuğu öne çekiyor. Sen kavanozlu çocukla birlikte son anda dışarı atlıyorsun. Sabah eve dönerken amirin defterine attığın imzayı hatırlıyorsun. Daha sekiz yaşındasın. Adını yazmayı yeni öğrenmişsin."
       },
       {
-        "action": "Kavanozu kır",
-        "ending": "Tek bir soluk bütün vagonu dolduruyor. Dışarıdaki su sokak hizasına iniyor. Çocuk pazarda inerken koltuğa kuru bir bilet bırakıyor. Üzerinde yarının tarihi var."
+        "action": "Kavanozu zemine çarp",
+        "ending": "Tek bir soluk bütün vagonu dolduruyor. Çocuk göğsünü tutup uzun uzun öksürüyor. Dışarıdaki su tentelerin altına çekiliyor. Pazara geri döndüğünde kaldırımda onu bekleyen kadın annenin gençliği. Sana adınla seslenip «Eve geç kalma» diyor. Çocuğun bıraktığı kuru bilette yarının tarihi var. Cüzdanında paranın durduğu yerde bu kez küçücük bir süt dişi var."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "puzzle": {
-      "question": "Sayaç 3 yolcu gösteriyor. Her turda aynı 3 para yeniden sayılıyor. Üç tur daha sonra sayaç kaç gösterir?",
+      "question": "İlk turdan sonra sayaç 3 gösteriyor. Her turda aynı 3 parayı yeniden sayıyor. Üç tur daha tamamlandığında kaç gösterir?",
       "answer": 12,
       "solution": "3 + 3 × 3 = 12"
     },
     "sideQuest": {
-      "goal": "Dördüncü sesi izle",
-      "action": "Üç para tabağa düşüyor. Dördüncü tık alttan geldi. Kavanozu boşaltmadan nereye bakabilirsin?",
+      "goal": "Dördüncü tıkırtının kaynağını bul",
+      "action": "Üç para düştükten sonra gelen sesi kavanozu açmadan nerede ararsın?",
       "investigation": {
-        "clue": "Haritada eski yüzme havuzunun önündeki durak hâlâ yerinde. Biri mavi kalemle duraktan tramvayın tavanına uzanan bir merdiven çizmiş.",
+        "clue": "Çocuk kavanozla arka sıraya geçiyor. «Sırada neresi var?» diye sorduğunda iade gözünün altındaki metal kapak içten dışa doğru kabarıyor.",
         "options": [
-          "Kavanozun mühürlü iç kısmına",
-          "Para iade kanalına"
+          "Kavanozun kapağının altında",
+          "Para iade kanalında"
         ],
         "answer": 1
       },
-      "discovery": "Kanala bir bilet delgeci sıkışmış. Çocuk sonraki durağı her sorduğunda delgeç yeninden bir parça koparıyor.",
+      "discovery": "Kanala bir bilet delgeci sıkışmış. Çocuk aynı soruyu her sorduğunda paltonun kolundan yuvarlak bir parça koparıyor. Üçüncüde delgecin ağzından ıslak yün yerine bir damla kan düşüyor.",
       "consequences": [
-        "Ertesi gece en genç vatman işe senin paltonla geliyor. Kolunda şimdiden üç düzgün delik var.",
-        "Sabah bileti koluna dayadığında delikler üst üste geliyor. Deliklerden su basmadan önceki son seferin saati okunuyor."
+        "Ertesi gece küçük vatman senin paltonla geçiyor. Koldaki deliklerin üçü de bileğine kadar işlemiş. Perondan el sallıyorsun. O da el sallayınca senin bileğinde üç damla kan birikiyor.",
+        "Sabah bileti koluna sarıyorsun. Üç delik biletin arkasındaki çizelgede üç sayıya denk geliyor. Hat numaran, 23 ve 40. Mahalleye su bastığı geceki son seferin saati. Çizelgenin altında annenin yazısı var. «İnerken çocuğu uyandırın.»"
       ]
     }
   },

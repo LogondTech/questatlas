@@ -2905,52 +2905,56 @@
     "title": "Le dernier ticket",
     "genre": "Horreur",
     "minutes": 10,
-    "summary": "La ville fait circuler chaque nuit un tramway vide dans le quartier inondé pour maintenir les rails dégagés. Ce soir, quelqu'un a fait l’appoint.",
+    "summary": "Chaque nuit tu conduis un tram vide à travers le quartier inondé. Ce soir trois pièces sont tombées dans le monnayeur. Trois fois la même pièce, celle que tu gardes dans ton portefeuille.",
     "scenes": [
-      "Vous récupérez les pièces dans une soucoupe. Elles sont encore chaudes. Le compteur indique trois passagers, mais chaque siège est rabattu. Une empreinte de main mouillée apparaît à l’intérieur du pare-brise.",
-      "Le conducteur a laissé un chiffon à côté de la poignée de frein. Une seule lingette enlève l'impression du verre. Sous le chiffon, cinq doigts repoussent. Les lumières du marché tournent au tournant et les portes s'ouvrent avec un long soupir d'air qui s'échappe.",
-      "Au vieux marché, un garçon monte à bord avec un pot d'air. Il vous supplie de sauter le prochain arrêt. Sur la carte de l'itinéraire, le prochain arrêt est le dépôt d'où vous avez commencé.",
-      "Le garçon pose le pot sur le siège réservé au conducteur. Perles d'eau à l'extérieur du verre. A l’intérieur, un morceau de billet tourne lentement dans les airs. Chaque fois qu'il arrive, le tarif imprimé augmente.",
-      "Trois pièces glissent hors du compteur. Le garçon tient le pot contre votre oreille. Vous reconnaissez votre voix qui compte les pièces, un peu plus vite à chaque fois."
+      "Avant de sortir du dépôt, tu traces du doigt l’heure de ta prise de service dans la buée du pare-brise. 23 h 40. Le chef de ligne te dit que l’eau est redescendue jusqu’aux marches de l’ancienne piscine. « Le tour du marché et tu rentres direct. Tu ne prends personne. »",
+      "Dans le virage tu entends du gravier cogner sous le plancher. Puis trois déclics bien distincts dans le monnayeur. Le compteur de pièces passe de zéro à trois. Derrière toi, tous les sièges sont relevés. Une empreinte de main mouillée apparaît à l’intérieur du pare-brise, juste à côté de l’heure.",
+      "Tu recueilles les pièces dans le creux de ta main. Elles sont encore chaudes. Toutes les trois ont la tranche déformée au même endroit. Tu sors de ton portefeuille la pièce que tu avais posée sur le rail à huit ans. Elle ne te quitte plus depuis. Une fois les bords alignés, ton ongle glisse d’une traite sur les quatre.",
+      "Avec le chiffon posé près du frein tu effaces l’empreinte. Cinq bouts de doigts pressent ta paume à travers le tissu. Les portes s’ouvrent dans un long soupir. Dehors, les auvents du marché sont sous l’eau. Un garçon monte dans le tram depuis un trottoir parfaitement sec. Il tient un bocal au couvercle bien vissé.",
+      "« Ne t’arrête pas au dépôt, dit-il. C’est toi qu’ils comptent. » Un morceau de ticket tournoie en l’air à l’intérieur du bocal. Le garçon te colle le verre contre l’oreille. Tu entends ta propre voix. « Un, deux, trois. » Au dernier mot, tu manques de souffle.",
+      "Tu passes devant le dépôt sans t’arrêter. Quand le panneau du marché revient pour la deuxième fois, tu vois le monnayeur avaler de nouveau les pièces. Ta main est vide. Tu n’oses pas regarder dans ton portefeuille. Le compteur affiche six. Une grande main ridée se plaque contre la vitre à côté de la première empreinte.",
+      "Au troisième tour le compteur s’arrête à neuf. Cette fois l’empreinte est petite. À la base du pouce tu reconnais la cicatrice qu’un éclat de verre t’a laissée dans la paume quand tu étais enfant. Dans le rétroviseur, trois conducteurs sont assis au dernier rang. Le plus vieux a la tête entre les genoux.",
+      "Le garçon te tend le bocal. « J’ai mis mon dernier souffle là-dedans. Depuis quand c’est ta voix ? » À la quatrième approche du dépôt, tu cherches l’heure tracée sur le pare-brise. De l’intérieur impossible de lire les chiffres. Des doigts couvrent les deux faces de la vitre."
     ],
-    "cast": "Conducteur de tramway",
-    "mechanic": "Restez dans votre rôle. Justifiez votre choix par un indice.",
+    "cast": "Tu es le seul conducteur de nuit. Après le dernier service, tu dois maintenir la ligne praticable.",
+    "mechanic": "Découvre qui est compté avant d’atteindre le quai du dépôt.",
     "tasks": [
-      "Tracez l'itinéraire lorsque vous passez chaque arrêt.",
-      "Calculez combien de fois le même tarif a été payé."
+      "Compare la tranche des pièces à celle que tu gardes dans ton portefeuille.",
+      "Relève le compteur à chaque passage devant le panneau du marché.",
+      "Compare la cicatrice dans ta paume à la petite empreinte."
     ],
-    "dialogue": "Allez-vous sonner au dépôt ?",
+    "dialogue": "Au terme du quatrième tour le garçon retient son souffle. Que fais-tu ?",
     "choices": [
       {
-        "action": "Ouvrir les portes",
-        "ending": "Trois doubles de vous-même descendent sur le quai. Le plus âgé prend votre manteau, le plus jeune prend votre place. Pour la première fois depuis des années, vous rentrez chez vous à la lumière du jour."
+        "action": "S’arrêter au dépôt et ouvrir les portes",
+        "ending": "Trois conducteurs descendent sur le quai. Le plus vieux signe la feuille de service à ton nom. Celui du milieu t’ôte ton manteau et le passe au plus jeune. Tu te vois enfant remonter dans le tram et avancer le siège pour atteindre la pédale. Le garçon serre son bocal contre lui. Vous sautez sur le quai juste à temps. Au matin, en rentrant chez toi, tu te souviens d’avoir signé cette feuille. Tu as huit ans. Tu viens d’apprendre à écrire ton nom."
       },
       {
-        "action": "Casser le pot",
-        "ending": "Un seul souffle remplit la voiture. L'eau à l'extérieur tombe jusqu'au niveau de la rue. Le garçon descend au marché et vous laisse un ticket sec daté de demain."
+        "action": "Briser le bocal sur le plancher",
+        "ending": "Un seul souffle emplit la rame. Le garçon se tient la poitrine et tousse longuement. L’eau descend sous les auvents. De retour au marché, tu reconnais la femme qui l’attend. C’est ta mère, jeune. Elle t’appelle par ton prénom. « Ne rentre pas trop tard ! » Le garçon laisse un ticket sec daté du lendemain. Dans ton portefeuille, à la place de la pièce, une minuscule dent de lait."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "puzzle": {
-      "question": "Le compteur indique 3. À chaque tour il recompte les 3 mêmes pièces. Quel nombre affichera-t-il après trois tours de plus ?",
+      "question": "Le compteur affiche 3 après le premier tour. À chaque tour il recompte les 3 mêmes pièces. Combien affichera-t-il après trois tours de plus ?",
       "answer": 12,
       "solution": "3 + 3 × 3 = 12"
     },
     "sideQuest": {
-      "goal": "Tracez le quatrième son",
-      "action": "Trois pièces atterrissent dans le plateau. Un quatrième clic vient du dessous. Quelle pièce peut-on inspecter sans vider le pot ?",
+      "goal": "Trouve l’origine du quatrième déclic",
+      "action": "Après la chute des trois pièces tu entends encore un déclic. Où peux-tu chercher sans ouvrir le bocal ?",
       "investigation": {
-        "clue": "La carte du parcours indique encore un arrêt au bord de l'ancienne piscine. Quelqu’un a dessiné une échelle à l’encre bleue depuis cet arrêt jusqu’au toit du tramway.",
+        "clue": "Le garçon emporte le bocal au dernier rang. Quand il demande « C’est quoi le prochain arrêt ? », le volet métallique sous le bac de monnaie se bombe vers l’extérieur.",
         "options": [
-          "L'intérieur scellé du pot",
-          "La goulotte de retour"
+          "Sous le couvercle du bocal",
+          "Dans la goulotte de retour des pièces"
         ],
         "answer": 1
       },
-      "discovery": "Un poinçon à ticket est coincé dans la goulotte. Il fait un trou dans le coin de votre manche chaque fois que le garçon demande le prochain arrêt.",
+      "discovery": "Une pince à poinçonner les tickets est coincée dans la goulotte. À chaque fois que le garçon repose sa question, elle découpe une pastille dans ta manche. La troisième fois une goutte de sang tombe de la pince à la place du rond de laine mouillée.",
       "consequences": [
-        "Le plus jeune conducteur porte votre manteau pour travailler la nuit suivante. Trois trous bien nets marquent déjà la manche.",
-        "Le matin, le ticket passe par les trous de votre manche. Grâce à eux, vous pouvez lire l'heure de la dernière traversée à sec."
+        "La nuit suivante, le petit conducteur passe avec ton manteau sur le dos. Les trois trous se prolongent dans son poignet. Tu lui fais signe du quai. Quand il te répond, trois gouttes de sang perlent sur ton propre poignet.",
+        "Le matin tu enroules le ticket autour de ton bras. Trois nombres du tableau des horaires au dos correspondent aux trous. Ton numéro de ligne, 23 et 40. Le dernier départ la nuit de la crue. Dessous, de la main de ta mère, « Réveillez le petit en descendant. »"
       ]
     }
   },

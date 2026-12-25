@@ -2905,52 +2905,56 @@
     "title": "El último billete",
     "genre": "Terror",
     "minutes": 10,
-    "summary": "La ciudad hace circular un tranvía vacío por el distrito inundado todas las noches para mantener las vías despejadas. Esta noche alguien ha pagado el importe exacto.",
+    "summary": "Cada noche cruzas el barrio inundado con un tranvía vacío. Hoy han caído tres monedas en la máquina de billetes. Tres veces la misma moneda, la que llevas en la cartera.",
     "scenes": [
-      "Recoges las monedas en un platillo. Todavía están calientes. El contador marca tres pasajeros, pero todos los asientos están abatidos. Aparece una huella de una mano mojada en el interior del parabrisas.",
-      "El conductor dejó un trapo al lado de la palanca del freno. Una pasada elimina la impresión del cristal. Debajo del trapo, cinco dedos presionan hacia atrás. Las luces del mercado aparecen en la curva y las puertas se abren con un largo suspiro de aire que se escapa.",
-      "En el antiguo mercado sube un niño con un bote de aire. Te ruega que te saltes la siguiente parada. En el mapa de ruta, la siguiente parada es el depósito donde comenzaste.",
-      "El niño coloca el frasco en el asiento reservado al director. Gotas de agua en el exterior del vaso. En el interior, un trozo de billete gira lentamente en el aire. Cada vez que llega, la tarifa impresa en él ha subido.",
-      "Tres monedas salen del medidor. El niño sostiene el frasco contra tu oreja. En su interior se oye contar el cambio, cada vez un poco más rápido."
+      "Antes de salir de las cocheras escribes con el dedo la hora de entrada en el parabrisas empañado. Las 23:40. El jefe de línea dice que el agua ha bajado hasta los escalones de la antigua piscina. «Rodea el mercado y vuelve sin parar. No dejes subir a nadie».",
+      "En la curva oyes la gravilla golpear los bajos del tranvía. Luego tres chasquidos distintos en la máquina. El contador de monedas pasa de cero a tres. Detrás de ti todos los asientos están plegados. En la cara interior del parabrisas, justo al lado de la hora, aparece la huella de una mano mojada.",
+      "Recoges las monedas de la bandeja del cambio. Aún están calientes. Las tres tienen el canto doblado por el mismo sitio. Sacas de la cartera la moneda que pusiste en el raíl a los ocho años. Desde entonces la llevas siempre encima. Juntas los cantos torcidos y la uña se desliza por los cuatro de una pasada.",
+      "Borras la huella con el trapo que hay junto al freno. A través de la tela notas la presión de cinco dedos contra la palma. Las puertas se abren con un largo suspiro. Fuera los toldos del mercado están bajo el agua. Un niño sube desde una acera completamente seca. Lleva un tarro de cristal con la tapa bien enroscada.",
+      "«No pares en las cocheras», dice. «Te están contando a ti». Dentro del tarro gira en el aire un trozo de billete. El niño te acerca el cristal al oído. De dentro sale tu propia voz. «Una, dos, tres». En la última palabra te quedas sin aire.",
+      "Pasas de largo por las cocheras. La segunda vez que aparece el cartel del mercado ves que la máquina vuelve a tragarse las monedas. Tienes la mano vacía. No te atreves a mirar en la cartera. El contador marca seis. Una mano grande y arrugada se aprieta contra el cristal junto a la primera huella.",
+      "En la tercera vuelta el contador se para en nueve. Esta vez la huella es pequeña. En la base del pulgar reconoces la cicatriz que te dejó en la palma una esquirla de vidrio cuando eras niño. Por el retrovisor ves a tres conductores sentados en la última fila. El mayor tiene la cabeza entre las rodillas.",
+      "El niño te ofrece el tarro. «Ahí metí mi último aliento. ¿Desde cuándo es tuya la voz de dentro?» Al acercarte por cuarta vez a las cocheras buscas la hora en el parabrisas. Desde dentro ya no se distinguen los números. Hay dedos por las dos caras del cristal."
     ],
-    "cast": "Conductor de tranvía",
-    "mechanic": "Interpreta tu papel. Justifica tu decisión con una pista.",
+    "cast": "Eres el único conductor del turno de noche. Después del último servicio te toca mantener la línea abierta.",
+    "mechanic": "Descubre a quién cuenta la máquina antes de llegar al andén de las cocheras.",
     "tasks": [
-      "Dibuja la ruta al pasar por cada parada.",
-      "Calcula cuántas veces se ha pagado la misma tarifa."
+      "Compara los cantos doblados con la moneda de tu cartera.",
+      "Mira el contador cada vez que pases ante el cartel del mercado.",
+      "Compara la cicatriz de tu palma con la huella pequeña."
     ],
-    "dialogue": "¿Tocarás el timbre en la estación?",
+    "dialogue": "Al terminar la cuarta vuelta el niño contiene el aliento. ¿Qué haces?",
     "choices": [
       {
-        "action": "Abre las puertas",
-        "ending": "Tres versiones de ti bajan al andén. El mayor toma tu abrigo, el menor ocupa tu lugar. Por primera vez en años caminas a casa a la luz del día."
+        "action": "Parar en las cocheras y abrir las puertas",
+        "ending": "Tres conductores bajan al andén. El mayor firma el parte de servicio con tu nombre. El de en medio te quita el abrigo y se lo pone al más pequeño. Te ves de niño subiendo al tranvía y adelantando el asiento para llegar al pedal. El niño del tarro y tú saltáis al andén justo a tiempo. Por la mañana, camino de casa, recuerdas haber firmado ese parte. Tienes ocho años. Acabas de aprender a escribir tu nombre."
       },
       {
-        "action": "Rompe el frasco",
-        "ending": "Un solo aliento llena el vagón. El agua de afuera cae al nivel de la calle. El chico se baja en el mercado y te deja un billete seco con fecha de mañana."
+        "action": "Estrellar el tarro contra el suelo",
+        "ending": "Un solo aliento llena el vagón. El niño se agarra el pecho y tose un buen rato. El agua baja por debajo de los toldos. Al volver al mercado reconoces a la mujer que lo espera. Es tu madre de joven. Te llama por tu nombre. «No llegues tarde a casa». El niño deja un billete seco con la fecha de mañana. En la cartera, donde guardabas la moneda, hay un diminuto diente de leche."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "puzzle": {
-      "question": "El contador marca 3. En cada vuelta cuenta de nuevo las mismas 3 monedas. ¿Qué marcará tras otras tres vueltas?",
+      "question": "Después de la primera vuelta el contador marca 3. En cada vuelta cuenta otra vez las mismas 3 monedas. ¿Qué marcará después de tres vueltas más?",
       "answer": 12,
       "solution": "3 + 3 × 3 = 12"
     },
     "sideQuest": {
-      "goal": "Traza el cuarto sonido",
-      "action": "Tres monedas caen en la bandeja. Un cuarto clic proviene de abajo. ¿Qué parte puedes inspeccionar sin vaciar el frasco?",
+      "goal": "Localiza el cuarto chasquido",
+      "action": "Tras caer las tres monedas se oye otro chasquido. ¿Dónde puedes buscar su origen sin abrir el tarro?",
       "investigation": {
-        "clue": "En el mapa de ruta todavía figura una parada junto a la antigua piscina. Alguien ha dibujado con tinta azul una escalera desde esa parada hasta el techo del tranvía.",
+        "clue": "El niño se lleva el tarro a la última fila. Cuando pregunta «¿Cuál es la próxima parada?», la tapa metálica que hay bajo la bandeja del cambio se abomba hacia fuera.",
         "options": [
-          "El interior sellado del frasco.",
-          "El tobogán de regreso"
+          "Debajo de la tapa del tarro",
+          "En el conducto de devolución de monedas"
         ],
         "answer": 1
       },
-      "discovery": "Un punzón para billetes está encajado en el paracaídas. Muerde un agujero en la esquina de tu manga cada vez que el chico pregunta por la siguiente parada.",
+      "discovery": "En el conducto hay una tenaza de picar billetes atascada. Cada vez que el niño repite la pregunta, la tenaza recorta un círculo en la manga de tu abrigo. A la tercera cae una gota de sangre en vez de un disco de lana mojada.",
       "consequences": [
-        "El conductor más joven se pone su abrigo para ir a trabajar la noche siguiente. Tres bonitos agujeros ya marcan la manga.",
-        "Por la mañana el billete cabe en los agujeros de la manga. A través de ellos se puede leer la hora del último cruce en seco."
+        "La noche siguiente ves pasar al pequeño conductor con tu abrigo. Los tres agujeros le llegan hasta la muñeca. Lo saludas desde el andén. Cuando te devuelve el saludo, en tu muñeca asoman tres gotas de sangre.",
+        "Por la mañana te enrollas el billete en el brazo. Tres números del horario impreso al dorso coinciden con los agujeros. El de tu línea, el 23 y el 40. La última salida de la noche de la inundación. Debajo, con la letra de tu madre, «Despierten al niño al bajar»."
       ]
     }
   },

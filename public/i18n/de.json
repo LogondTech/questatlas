@@ -2902,55 +2902,59 @@
     "category": "horror",
     "genres": [],
     "addedAt": "2026-12-24T00:47:00+03:00",
-    "title": "Der letzte Fahrpreis",
+    "title": "Der letzte Fahrschein",
     "genre": "Horror",
     "minutes": 10,
-    "summary": "Die Stadt fährt jede Nacht eine leere Straßenbahn durch das überschwemmte Viertel, um die Schienen freizuhalten. Heute Abend hat jemand passend bezahlt.",
+    "summary": "Nacht für Nacht fährst du mit einer leeren Straßenbahn durchs überschwemmte Viertel. Heute sind drei Münzen in die Zahlbox gefallen. Jede ist genau die Münze, die du im Geldbeutel trägst.",
     "scenes": [
-      "Sie sammeln die Münzen in einer Untertasse. Sie sind warm. Der Fahrpreiszähler zählt drei Passagiere, aber alle Sitze sind hochgeklappt. Auf der Innenseite der Windschutzscheibe erscheint ein nasser Handabdruck.",
-      "Der Fahrer ließ einen Lappen neben dem Bremsgriff liegen. Mit nur einem Wischvorgang wird der Druck vom Glas entfernt. Unter dem Lappen drücken fünf Fingerspitzen nach hinten. Die Lichter des Marktes leuchten hinter der Kurve auf und die Türen öffnen sich mit einem langen Seufzer entweichender Luft.",
-      "Auf dem alten Markt steigt ein Junge mit einem Glas Luft in der Hand an Bord. Er bittet Sie, die nächste Haltestelle zu überspringen. Auf der Streckenkarte ist die nächste Haltestelle das Depot, von dem aus Sie gestartet sind.",
-      "Der Junge stellt das Glas auf den für den Schaffner reservierten Sitzplatz. Wasserperlen auf der Außenseite des Glases. Drinnen dreht sich ein Ticketfetzen langsam in der Luft. Jedes Mal, wenn es vorbeikommt, ist der aufgedruckte Fahrpreis gestiegen.",
-      "Drei Münzen rutschen aus dem Zähler zurück. Der Junge hält das Glas an Ihr Ohr. Darin hören Sie sich selbst Münzen zählen, jedes Mal etwas schneller."
+      "Vor der Ausfahrt aus dem Depot schreibst du mit dem Finger den Dienstbeginn auf die beschlagene Frontscheibe. 23.40 Uhr. Laut Fahrdienstleiter ist das Wasser bis auf die Stufen des alten Schwimmbads zurückgegangen. »Einmal um den Markt und gleich zurück. Niemanden mitnehmen.«",
+      "In der Kurve prasselt Kies gegen den Wagenboden. Dann klickt es dreimal in der Zahlbox. Der Münzzähler springt von null auf drei. Hinter dir sind sämtliche Sitze hochgeklappt. Auf der Innenseite der Frontscheibe erscheint ein nasser Handabdruck, gleich neben der Uhrzeit.",
+      "Du lässt die Münzen aus dem Rückgabefach in deine Hand kullern. Noch warm. Alle drei haben an derselben Stelle eine Delle im Rand. Du holst die Münze aus dem Geldbeutel, die du mit acht Jahren auf die Schiene gelegt hast. Seitdem trägst du sie bei dir. Legst du die Dellen nebeneinander, gleitet dein Fingernagel glatt über alle vier.",
+      "Mit dem Lappen neben der Bremse wischst du den Abdruck weg. Fünf Fingerkuppen drücken durch den Stoff zurück. Mit einem langen Seufzer öffnen sich die Türen. Die Markisen der Marktstände stehen unter Wasser. Ein Junge steigt vom trockenen Gehweg ein. In den Händen hält er ein fest zugeschraubtes Einmachglas.",
+      "»Halt nicht am Depot«, sagt er. »Die zählen dich.« Im Glas dreht sich ein Stück Fahrschein in der Luft. Der Junge hält dir das Glas ans Ohr. Du hörst deine eigene Stimme. »Eins, zwei, drei.« Beim letzten Wort geht dir die Luft aus.",
+      "Du fährst am Depot durch. Als das Marktschild zum zweiten Mal auftaucht, siehst du, wie der Zähler die Münzen wieder schluckt. Deine Hand ist leer. Du traust dich nicht, im Geldbeutel nachzusehen. Auf der Anzeige steht eine Sechs. Neben dem ersten Abdruck presst sich eine große, faltige Hand gegen die Scheibe.",
+      "In der dritten Runde bleibt der Zähler bei neun stehen. Diesmal ist der Abdruck klein. Am Daumenballen erkennst du die Narbe, die eine Glasscherbe in deiner Kindheit hinterlassen hat. Im Rückspiegel siehst du drei Straßenbahnfahrer in der letzten Reihe sitzen. Der Älteste hat den Kopf zwischen den Knien.",
+      "Der Junge reicht dir das Glas. »Da hab ich meinen letzten Atemzug reingetan. Seit wann ist das da drin deine Stimme?« Als du zum vierten Mal aufs Depot zufährst, suchst du die Uhrzeit an der Scheibe. Von innen erkennst du keine Ziffer mehr. Auf beiden Seiten ist das Glas voller Finger."
     ],
-    "cast": "Straßenbahnfahrer",
-    "mechanic": "Bleiben Sie in Ihrer Rolle. Begründen Sie Ihre Wahl mit einem Hinweis.",
+    "cast": "Du bist der einzige Fahrer in der Nachtschicht. Nach Betriebsschluss hältst du die Strecke frei.",
+    "mechanic": "Finde vor der Einfahrt ins Depot heraus, wen der Zähler erfasst.",
     "tasks": [
-      "Zeichnen Sie die Route ein, während Sie an jeder Haltestelle vorbeikommen.",
-      "Berechnen Sie, wie oft derselbe Fahrpreis bezahlt wurde."
+      "Vergleiche die Dellen mit der Münze im Geldbeutel.",
+      "Lies bei jeder Fahrt am Markt vorbei den Zähler ab.",
+      "Vergleiche deine Narbe mit dem kleinen Handabdruck."
     ],
-    "dialogue": "Würden Sie im Depot klingeln?",
+    "dialogue": "Am Ende der vierten Runde hält der Junge die Luft an. Was tust du?",
     "choices": [
       {
-        "action": "Die Türen öffnen",
-        "ending": "Drei Versionen von Ihnen steigen auf den Bahnsteig. Der Älteste nimmt Ihren Mantel, der Jüngste nimmt Ihren Platz ein. Zum ersten Mal seit Jahren gehen Sie bei Tageslicht nach Hause."
+        "action": "Am Depot halten und die Türen öffnen",
+        "ending": "Drei Fahrer steigen auf den Bahnsteig. Der Älteste unterschreibt den Dienstplan mit deinem Namen. Der Mittlere zieht dir den Mantel aus und legt ihn dem Jüngsten um. Du siehst dich als Kind wieder einsteigen und den Sitz vorschieben, um ans Pedal zu kommen. Der Junge packt sein Glas. Ihr springt gerade noch rechtzeitig ab. Auf dem Heimweg am Morgen fällt dir ein, wie du selbst den Dienstplan unterschrieben hast. Du bist acht. Du kannst gerade deinen Namen schreiben."
       },
       {
-        "action": "Das Glas zerschlagen",
-        "ending": "Ein einziger Atemzug füllt den Wagen. Das Wasser draußen fällt auf Straßenniveau. Der Junge steigt am Markt aus und hinterlässt Ihnen einen trockenen Fahrschein, der auf morgen datiert ist."
+        "action": "Das Glas auf den Boden werfen",
+        "ending": "Ein einziger Atemzug füllt den Wagen. Der Junge hält sich die Brust und hustet lange. Draußen sinkt das Wasser unter die Markisen. Am Markt wartet eine Frau auf ihn. Es ist deine Mutter in jungen Jahren. Sie ruft deinen Namen. »Komm nicht zu spät nach Hause!« Der Junge lässt einen trockenen Fahrschein mit dem morgigen Datum zurück. Im Geldbeutel liegt anstelle der Münze ein winziger Milchzahn."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "puzzle": {
-      "question": "Der Zähler steht auf 3. Jede Runde zählt er dieselben 3 Münzen erneut. Was zeigt er nach drei weiteren Runden an?",
+      "question": "Nach der ersten Runde steht der Zähler auf 3. In jeder Runde zählt er dieselben 3 Münzen erneut. Was zeigt er nach drei weiteren Runden an?",
       "answer": 12,
       "solution": "3 + 3 × 3 = 12"
     },
     "sideQuest": {
-      "goal": "Verfolgen Sie den vierten Ton",
-      "action": "Drei Münzen landen im Tablett. Ein vierter Klick kommt von unten. Welchen Teil können Sie inspizieren, ohne den Behälter zu leeren?",
+      "goal": "Geh dem vierten Klicken nach",
+      "action": "Nach den drei Münzen klickt es noch einmal. Wo kannst du nachsehen, ohne das Glas zu öffnen?",
       "investigation": {
-        "clue": "Auf dem Streckenplan ist noch eine Haltestelle neben dem alten Schwimmbad verzeichnet. Jemand hat mit blauer Tinte eine Leiter von dieser Haltestelle auf das Dach der Straßenbahn gezeichnet.",
+        "clue": "Der Junge nimmt das Glas mit in die letzte Reihe. Als er fragt »Was ist die nächste Haltestelle?«, wölbt sich die Metallklappe unter dem Rückgabefach nach außen.",
         "options": [
-          "Das versiegelte Innere des Glases",
-          "Der Rücklaufschacht"
+          "Unter dem Schraubdeckel",
+          "Im Schacht der Münzrückgabe"
         ],
         "answer": 1
       },
-      "discovery": "Ein Ticketlocher ist im Schacht eingeklemmt. Es beißt einem jedes Mal ein Loch in den Ärmel, wenn der Junge nach dem nächsten Halt fragt.",
+      "discovery": "Im Schacht klemmt eine Lochzange. Jedes Mal, wenn der Junge die Frage wiederholt, beißt sie einen Kreis aus deinem Mantelärmel. Beim dritten Mal fällt ein Tropfen Blut aus der Zange, wo eben noch nasse Wolle hing.",
       "consequences": [
-        "Der jüngste Fahrer trägt Ihren Mantel am nächsten Abend zur Arbeit. Drei ordentliche Löcher markieren bereits den Ärmel.",
-        "Am Morgen passt das Ticket über die Löcher im Ärmel. Durch sie kann man die Zeit der letzten Trockenüberfahrt ablesen."
+        "In der nächsten Nacht fährt der kleine Fahrer in deinem Mantel vorbei. Die drei Löcher reichen bis in sein Handgelenk. Du winkst vom Bahnsteig. Als er zurückwinkt, treten an deinem Handgelenk drei Blutstropfen hervor.",
+        "Morgens wickelst du den Fahrschein um den Arm. Drei Zahlen aus dem Fahrplan auf der Rückseite passen auf die Löcher. Deine Liniennummer, 23 und 40. Die letzte Fahrt in der Nacht der Flut. Darunter in der Schrift deiner Mutter »Beim Aussteigen den Jungen wecken.«"
       ]
     }
   },

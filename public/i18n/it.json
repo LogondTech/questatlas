@@ -2902,55 +2902,59 @@
     "category": "horror",
     "genres": [],
     "addedAt": "2026-12-24T00:47:00+03:00",
-    "title": "L'ultima tariffa",
+    "title": "L’ultimo biglietto",
     "genre": "Horror",
     "minutes": 10,
-    "summary": "Ogni notte la città fa circolare un tram vuoto attraverso il quartiere allagato per mantenere i binari liberi. Stasera qualcuno ha pagato l’importo esatto.",
+    "summary": "Ogni notte attraversi il quartiere allagato con un tram vuoto. Stasera nella gettoniera sono cadute tre monete. Tre volte la stessa, quella che tieni nel portafoglio.",
     "scenes": [
-      "Raccogli le monete in un piattino. Sono ancora calde. Il contatore conta tre passeggeri, ma ogni posto è ripiegato. All'interno del parabrezza appare l'impronta di una mano bagnata.",
-      "L'autista ha lasciato uno straccio accanto alla maniglia del freno. Una passata rimuove l'impronta dal vetro. Sotto lo straccio, cinque punte delle dita premono all'indietro. Le luci del mercato arrivano dietro la curva e le porte si aprono con un lungo sospiro d'aria che fuoriesce.",
-      "Al vecchio mercato sale un ragazzo con un barattolo d'aria. Ti implora di saltare la fermata successiva. Sulla mappa del percorso la fermata successiva è il deposito da cui sei partito.",
-      "Il ragazzo appoggia il barattolo sul posto riservato al capotreno. Perle d'acqua all'esterno del vetro. All'interno, un frammento di biglietto gira lentamente nell'aria. Ogni volta che ritorna, la tariffa stampata su di esso è aumentata.",
-      "Tre monete scivolano fuori dal contatore. Il ragazzo ti tiene il barattolo contro l'orecchio. Al suo interno ti senti contare il resto, ogni volta un po' più velocemente."
+      "Prima di uscire dal deposito scrivi col dito sul parabrezza appannato l’ora d’inizio turno. Le 23.40. Il caposervizio dice che l’acqua è scesa fino ai gradini della vecchia piscina. «Giri intorno al mercato e torni dritto qui. Non far salire nessuno.»",
+      "In curva senti la ghiaia battere sotto il pavimento. Poi tre scatti distinti nella gettoniera. Il contatore delle monete passa da zero a tre. Alle tue spalle i sedili sono tutti alzati. All’interno del parabrezza, accanto all’ora, compare l’impronta di una mano bagnata.",
+      "Raccogli nel palmo le monete dalla vaschetta del resto. Sono ancora calde. Tutte e tre hanno il bordo piegato nello stesso punto. Tiri fuori dal portafoglio la moneta che a otto anni hai posato sul binario. Da allora la porti sempre con te. Allinei i bordi storti e l’unghia scorre senza intoppi su tutte e quattro.",
+      "Cancelli l’impronta con lo straccio accanto al freno. Attraverso la stoffa cinque polpastrelli ti premono contro il palmo. Le porte si aprono con un lungo sospiro. Fuori i tendoni del mercato sono sott’acqua. Un bambino sale da un marciapiede perfettamente asciutto. Ha in mano un barattolo di vetro col coperchio avvitato stretto.",
+      "«Non fermarti al deposito», dice. «Stanno contando te.» Nel barattolo una striscia di biglietto gira a mezz’aria. Il bambino ti accosta il vetro all’orecchio. Da dentro arriva la tua voce. «Uno, due, tre.» All’ultima parola ti manca il fiato.",
+      "Passi davanti al deposito senza fermarti. Quando rivedi il cartello del mercato, la gettoniera inghiotte di nuovo le monete. Hai la mano vuota. Non hai il coraggio di controllare il portafoglio. Il contatore segna sei. Una grossa mano rugosa si schiaccia sul vetro accanto alla prima impronta.",
+      "Al terzo giro il contatore si ferma a nove. Stavolta l’impronta è piccola. Alla base del pollice riconosci la cicatrice che una scheggia di vetro ti ha lasciato nel palmo da bambino. Nello specchietto vedi tre tranvieri seduti in ultima fila. Il più vecchio ha la testa fra le ginocchia.",
+      "Il bambino ti porge il barattolo. «Ci ho messo il mio ultimo respiro. Da quant’è che la voce lì dentro è la tua?» Avvicinandoti al deposito per la quarta volta cerchi di leggere l’ora sul parabrezza. Da dentro non distingui più le cifre. Il vetro è coperto di dita da entrambe le parti."
     ],
-    "cast": "Tranviere",
-    "mechanic": "Resta nel personaggio. Motiva la scelta con un indizio.",
+    "cast": "Sei l’unico tranviere del turno di notte. Dopo l’ultima corsa devi tenere libera la linea.",
+    "mechanic": "Scopri chi viene contato dalla macchina prima di arrivare alla banchina del deposito.",
     "tasks": [
-      "Disegna il percorso man mano che superi ogni fermata.",
-      "Calcola quante volte è stata pagata la stessa tariffa."
+      "Confronta i bordi piegati con la moneta nel portafoglio.",
+      "Leggi il contatore ogni volta che passi davanti al cartello del mercato.",
+      "Confronta la cicatrice sul palmo con l’impronta più piccola."
     ],
-    "dialogue": "Suonerai il campanello al deposito?",
+    "dialogue": "Alla fine del quarto giro il bambino trattiene il respiro. Che fai?",
     "choices": [
       {
-        "action": "Apri le porte",
-        "ending": "Tre versioni di te scendono sulla banchina. Il più grande prende il tuo cappotto, il più giovane prende il tuo posto. Per la prima volta dopo anni torni a casa alla luce del giorno."
+        "action": "Fermati al deposito e apri le porte",
+        "ending": "Tre tranvieri scendono sulla banchina. Il più vecchio firma il foglio di servizio col tuo nome. Quello di mezzo ti sfila il cappotto e lo mette al più piccolo. Ti vedi bambino risalire e spostare avanti il sedile per arrivare al pedale. Tu e il bambino col barattolo saltate giù appena in tempo. La mattina, tornando a casa, ricordi di aver firmato quel foglio. Hai otto anni. Hai appena imparato a scrivere il tuo nome."
       },
       {
-        "action": "Rompi il barattolo",
-        "ending": "Un solo respiro riempie la carrozza. L'acqua fuori cade al livello della strada. Il ragazzo scende al mercato e ti lascia un biglietto asciutto con la data di domani."
+        "action": "Spacca il barattolo sul pavimento",
+        "ending": "Un solo respiro riempie la vettura. Il bambino si stringe il petto e tossisce a lungo. L’acqua scende sotto i tendoni. Quando torni al mercato riconosci la donna che lo aspetta. È tua madre da giovane. Ti chiama per nome. «Non fare tardi!» Il bambino lascia un biglietto asciutto con la data di domani. Nel portafoglio al posto della moneta trovi un minuscolo dente da latte."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "puzzle": {
-      "question": "Il contatore segna 3. A ogni giro conta di nuovo le stesse 3 monete. Quanto segnerà dopo altri tre giri?",
+      "question": "Dopo il primo giro il contatore segna 3. A ogni giro conta di nuovo le stesse 3 monete. Quanto segnerà dopo altri tre giri?",
       "answer": 12,
       "solution": "3 + 3 × 3 = 12"
     },
     "sideQuest": {
-      "goal": "Traccia il quarto suono",
-      "action": "Tre monete finiscono nel vassoio. Un quarto clic proviene da sotto. Quale parte puoi ispezionare senza svuotare il barattolo?",
+      "goal": "Individua il quarto scatto",
+      "action": "Dopo la caduta delle tre monete senti un altro scatto. Dove puoi cercarne la causa senza aprire il barattolo?",
       "investigation": {
-        "clue": "La mappa del percorso riporta ancora una sosta accanto alla vecchia piscina. Qualcuno ha disegnato una scala con inchiostro blu da quella fermata al tetto del tram.",
+        "clue": "Il bambino porta il barattolo in fondo al tram. Quando chiede «Qual è la prossima fermata?», lo sportellino metallico sotto la vaschetta del resto si gonfia verso l’esterno.",
         "options": [
-          "L'interno sigillato del barattolo",
-          "Lo scivolo di ritorno"
+          "Sotto il coperchio del barattolo",
+          "Nel canale di restituzione delle monete"
         ],
         "answer": 1
       },
-      "discovery": "Nello scivolo è incastrata una perforatrice per biglietti. Ti fa un buco nell'angolo della manica ogni volta che il ragazzo ti chiede la fermata successiva.",
+      "discovery": "Nel canale è incastrata una pinza obliteratrice. Ogni volta che il bambino ripete la domanda, la pinza stacca un dischetto dalla manica del cappotto. La terza volta, al posto della lana bagnata, cade una goccia di sangue.",
       "consequences": [
-        "L'autista più giovane indosserà il tuo cappotto per andare al lavoro la notte successiva. Tre fori netti segnano già la manica.",
-        "Al mattino il biglietto entra nei buchi della manica. Attraverso di essi puoi leggere l'ora dell'ultima traversata a secco."
+        "La notte dopo passa il piccolo tranviere con il tuo cappotto. I tre fori gli arrivano fin dentro il polso. Lo saluti dalla banchina. Quando ricambia il saluto, sul tuo polso affiorano tre gocce di sangue.",
+        "Al mattino avvolgi il biglietto intorno al braccio. Tre numeri dell’orario sul retro combaciano con i fori. Il numero della tua linea, 23 e 40. L’ultima corsa la notte dell’alluvione. Sotto, con la grafia di tua madre, «Scendendo svegliate il bambino»."
       ]
     }
   },

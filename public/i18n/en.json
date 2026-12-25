@@ -2905,52 +2905,56 @@
     "title": "The last fare",
     "genre": "Horror",
     "minutes": 10,
-    "summary": "The city runs an empty tram through the flooded district every night to keep the rails clear. Tonight someone has paid in exact change.",
+    "summary": "Every night you drive an empty tram through the flooded district. Tonight three coins dropped into the farebox. Each is the very coin you keep in your wallet.",
     "scenes": [
-      "You collect the coins in a saucer. They are warm. The fare meter counts three passengers, but every seat is folded up. A wet handprint appears on the inside of the windscreen.",
-      "The driver left a rag beside the brake handle. One wipe takes the print off the glass. Beneath the rag, five fingertips press back. The market lights come round the bend and the doors fold open with a long sigh of escaping air.",
-      "At the old market a boy climbs aboard carrying a jar of air. He begs you to skip the next stop. On the route map the next stop is the depot where you started.",
-      "The boy sets the jar on the seat reserved for the conductor. Water beads on the outside of the glass. Inside, a scrap of a ticket turns slowly in the air. Each time it comes round the fare printed on it has gone up.",
-      "Three coins slide back out of the meter. The boy holds the jar against your ear. Inside it you hear yourself counting change, a little faster each time."
+      "Before you leave the depot you wipe a finger through the mist on the windscreen to write your starting time. 23:40. The inspector says the water is down to the steps of the old swimming baths. ‘Round the market and straight back. No passengers.’",
+      "On the bend you hear gravel rattling under the tram. Then three distinct clicks in the farebox. The coin counter goes from zero to three. Every seat behind you is folded up. A wet handprint appears on the inside of the windscreen, right beside the time.",
+      "You tip the coins out of the return tray into your palm. They’re still warm. Each has a kink in the rim at the same spot. Out of your wallet you take the coin you put on the rail when you were eight. You’ve carried it ever since. Line the bent edges up and your nail slides straight across all four.",
+      "You wipe the print with the rag beside the brake. Five fingertips push back through the cloth. The doors let out a long sigh. Outside, the market awnings are under water, yet a boy steps aboard from a perfectly dry pavement. He’s carrying a jar with the lid screwed down tight.",
+      "‘Don’t stop at the depot,’ he says. ‘They’re counting you.’ Inside the jar a scrap of ticket spins in mid-air. The boy holds the glass against your ear. Your own voice comes out of it. ‘One, two, three.’ On the last word you run out of breath.",
+      "You drive straight through the depot. The second time the market sign comes round you see the counter swallow the coins again. Your hand is empty. You daren’t check your wallet. The display reads six. A big wrinkled hand presses against the glass beside the first print.",
+      "On the third circuit the counter stops at nine. This print is small. At the base of the thumb is the scar a shard of glass left in your palm as a child. In the rear-view mirror three drivers sit in the back row. The oldest has his head between his knees.",
+      "The boy offers you the jar. ‘I put my last breath in there. How long has that voice been yours?’ Approaching the depot for the fourth time, you try to read the time on the windscreen. You can’t see the numbers from inside any more. There are fingers all over both sides of the glass."
     ],
-    "cast": "Tram driver",
-    "mechanic": "Stay in character. Cite a clue before you choose.",
+    "cast": "You’re the only driver on nights. After the last passenger service it’s your job to keep the line open.",
+    "mechanic": "Find out who the meter is counting before you reach the depot platform.",
     "tasks": [
-      "Draw the route as you pass each stop.",
-      "Work out how many times the same fare has been paid."
+      "Compare the bent rims with the coin in your wallet.",
+      "Read the counter each time you pass the market sign.",
+      "Check the scar on your palm against the small handprint."
     ],
-    "dialogue": "Will you ring the bell at the depot?",
+    "dialogue": "At the end of the fourth circuit the boy holds his breath. What do you do?",
     "choices": [
       {
-        "action": "Open the doors",
-        "ending": "Three versions of you step onto the platform. The oldest takes your coat, the youngest takes your place. For the first time in years you walk home in daylight."
+        "action": "Stop at the depot and open the doors",
+        "ending": "Three drivers step onto the platform. The oldest signs your name on the roster. The middle one slips the coat off your shoulders and puts it on the youngest. Your childhood self gets back aboard and slides the seat forward to reach the pedal. You and the boy with the jar jump clear just in time. Walking home in the morning you remember signing that roster yourself. You’re eight years old. You’ve just learnt to write your name."
       },
       {
-        "action": "Break the jar",
-        "ending": "A single breath fills the carriage. The water outside falls to street level. The boy gets off at the market and leaves you a dry ticket dated tomorrow."
+        "action": "Smash the jar on the floor",
+        "ending": "One breath fills the carriage. The boy clutches his chest and coughs for a long time. The water outside drops below the awnings. Back at the market the woman waiting for him is your mother as a young woman. She calls you by name. ‘Don’t be late home.’ The boy leaves a dry ticket dated tomorrow. In your wallet a tiny milk tooth sits where the coin used to be."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "puzzle": {
-      "question": "The meter reads 3. It counts the same 3 coins again on each lap. What will it read after three more laps?",
+      "question": "At the end of the first circuit the counter reads 3. It counts the same 3 coins on each circuit. What will it show after three more circuits?",
       "answer": 12,
       "solution": "3 + 3 × 3 = 12"
     },
     "sideQuest": {
-      "goal": "Trace the fourth sound",
-      "action": "Three coins land in the tray. A fourth click comes from underneath. Which part can you inspect without emptying the jar?",
+      "goal": "Trace the fourth click",
+      "action": "After the three coins drop, where can you look for the extra click without opening the jar?",
       "investigation": {
-        "clue": "The route map still lists a stop beside the old swimming pool. Someone has drawn a ladder in blue ink from that stop to the roof of the tram.",
+        "clue": "The boy takes the jar to the back row. When he asks, ‘What’s the next stop?’ the metal flap below the return tray bulges outwards.",
         "options": [
-          "The sealed inside of the jar",
-          "The return chute"
+          "Under the lid of the jar",
+          "In the coin return chute"
         ],
         "answer": 1
       },
-      "discovery": "A ticket punch is wedged in the chute. It bites a hole in the corner of your sleeve every time the boy asks for the next stop.",
+      "discovery": "A ticket punch is wedged in the chute. Each time the boy asks the question it bites a circle out of your coat sleeve. The third time a drop of blood falls from its jaws instead of wet wool.",
       "consequences": [
-        "The youngest driver wears your coat to work the next night. Three neat holes already mark the sleeve.",
-        "In the morning the ticket fits over the holes in your sleeve. Through them you can read the time of the last dry crossing."
+        "Next night the little driver goes by in your coat. All three holes have gone through to his wrist. You wave from the platform. When he waves back, three drops of blood well up on your own wrist.",
+        "In the morning you wrap the ticket round your arm. Three numbers on the timetable on the back line up with the holes. Your route number, 23 and 40. The last run on the night of the flood. Underneath, in your mother’s hand, ‘Wake the boy before you get off.’"
       ]
     }
   },
