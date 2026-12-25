@@ -7737,52 +7737,58 @@
   },
   {
     "id": "weather-book",
-    "title": "The weather book",
+    "title": "The weather diary",
     "category": "fiction",
     "genres": [],
     "genre": "Fiction",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "A daughter must choose the final entry in the weather diary her mother kept for fifty years.",
-    "cast": "Radio presenter",
+    "summary": "Your mother kept a weather diary for fifty years. On the last page there’s a temperature, a drawing of a bird and more time than you know how to fill before the news.",
+    "cast": "You present the breakfast show on local radio.",
     "scenes": [
-      "Your mother recorded the temperature at seven every morning. Beside each reading she wrote a sentence about a neighbour. The local radio station wants to broadcast the last week of entries after her funeral.",
-      "The producer has pencilled a running time beside every sentence. The last page comes up short, leaving a gap before the morning news. In the old recordings that gap is filled by the sound of a chair moving and a window being pushed open against a stiff catch.",
-      "On Tuesday she recorded heavy snow and a wedding. On Wednesday the snow melted and the couple returned a borrowed ladder. Thursday contains only a temperature and a tiny drawing of a bird.",
-      "The bird has only one foot on the pencilled line. Below it a few grains of yellow seed have stuck to a stain left by a cup. When the studio window opens, a familiar whistle comes up from the pavement outside.",
-      "The neighbour who lent the ladder brings a cage to the studio. Inside is a canary that whistles the opening notes of your programme. Your mother had been teaching it the tune for months."
+      "Three days after the funeral you make tea alone in your mother’s kitchen for the first time. You’ve poured a second glass. As you reach to tip it back into the pot, a finger mark shows up on the steamed-up window. Every morning she rubbed the same spot clear to read the thermometer outside.",
+      "You find her first notebook in the flour bin. You were seven that year. First entry, ‘Minus two. My daughter went to school wearing two left gloves.’ You can still feel the thumb of the other glove tucked into your palm. You kept it hidden all day.",
+      "For fifty years, a reading at seven and a scrap of news from the street alongside it. When you got the radio job you had a phone line put into her kitchen. She did the weather live from home. She never once read out a sentence from the right-hand column.",
+      "Your producer suggested reading the last week on air. He’s pencilled eight seconds beside Monday. Tuesday, heavy snow and a wedding. Wednesday, the newlyweds brought back a ladder they’d borrowed. Thursday, three degrees. At first glance the rest is blank.",
+      "In the studio, as you slip your headphones on, you spot a bird at the far end of Thursday’s line. One foot rests on the pencilled line. A grain of millet is stuck where the other foot should be. You start to pick it off with a nail and think better of it.",
+      "Mr Nuri, who owns the ladder, is at the door. He sets a cage on the desk and tells you about the wedding. The couple climbed up to clear the snow away from your mother’s kitchen window. ‘She asked us that morning if she could mention the wedding on air. The bride hadn’t told her father yet.’",
+      "You have no idea what the bride would want now. You turn the producer’s sheet of eight-second slots face down. Mr Nuri takes the cover off the cage. A canary whistles the opening of your show. It breaks off just where you swallow every morning before your first word.",
+      "‘Your mother used to open the window. I’d put the cage in mine across the way. They’d been trying for months to get the ending right.’ As you lean in towards the microphone the way your mother used to lean in towards the phone, Mr Nuri eases his chair back.",
+      "The red light comes on. You tell the story of the gloves. A sentence from the second column goes out on air for the first time. By Thursday you can see the newsreader putting on her headphones behind the glass. You still have time."
     ],
-    "mechanic": "Match the diary entries with the neighbour’s account.",
+    "mechanic": "Finish your mother’s last weather report without giving away the neighbours’ secrets.",
     "tasks": [
-      "Decide how much of a private diary belongs on the air."
+      "Find an entry about yourself in the first book.",
+      "Ask Mr Nuri what the ladder was for.",
+      "Decide where to stop reading Thursday’s entry."
     ],
-    "dialogue": "How will you close the broadcast?",
+    "dialogue": "‘Thursday morning, three degrees.’ What comes next?",
     "choices": [
       {
-        "action": "Open the microphone",
-        "ending": "The bird refuses to sing. After eleven seconds of silence you laugh, and the canary answers perfectly. Listeners send recordings of the moment for years. You keep the shortest one."
+        "action": "Turn the microphone towards the canary",
+        "ending": "The bird tilts its head. So does Mr Nuri. The sight of the two of them makes you laugh. For the first time the canary gets all the way to the end. The last two sounds are your laugh. Years later, when you leave the station, your colleagues give you a recording of that morning. You play it in the kitchen. Mr Nuri’s chair squeaks at exactly the same pitch as your mother’s."
       },
       {
-        "action": "Read the temperature",
-        "ending": "You give the final reading in your mother’s precise voice. The neighbour takes the canary home. Every morning at seven you hear the tune through the open window before you leave for work."
+        "action": "Close the book and hand over to the newsreader",
+        "ending": "The news starts. Before he covers the cage Mr Nuri asks, ‘Which window will you be at tomorrow?’ At seven the next morning you open your mother’s kitchen window. Half a whistle comes across the street. This time you finish it. In the first empty space in the book you write, ‘Four degrees. Turns out Mr Nuri likes his tea weak.’"
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Identify the silence on the tape",
-      "action": "Which recording can tell you how long your mother waited between a reading and the bird’s call?",
+      "goal": "Find out how long she gave the bird",
+      "action": "Which recording will let you time the wait?",
       "investigation": {
-        "clue": "The neighbour sets the cage where your mother kept the thermometer. A narrow strip of worn wood on the desk shows exactly how far she used to move it from the microphone.",
+        "clue": "There are two files for the same morning. One ends on the last syllable of the reading. On the longer one a chair creaks, the window catch sticks and then there’s a whistle.",
         "options": [
-          "An unedited morning broadcast",
-          "The printed list of temperatures"
+          "The uncut phone feed",
+          "The weather clip edited for the bulletin"
         ],
         "answer": 0
       },
-      "discovery": "On the tape she leaves eleven seconds for the bird. In the margin of the diary eleven short strokes sit beside the temperature on mornings when it stayed silent.",
+      "discovery": "Eleven seconds from the last syllable to the whistle. You go back to the book. Tucked into the fold of each page where she drew a bird are eleven little pencil strokes.",
       "consequences": [
-        "You count to eleven before touching the microphone. The neighbour recognises the pause and smiles before anyone in the studio speaks.",
-        "You leave the same eleven seconds after the number. A listener phones to say she used to time the tea by that little silence."
+        "Those eleven seconds gave Mr Nuri time to start recording on his phone. At the very beginning of the clip he sends you, two voices are counting in a whisper. It takes three listens to recognise one as your own.",
+        "A listener recognises the eleven seconds you left before the news. ‘That’s when I used to ring my mum,’ she tells you. ‘As soon as she picked up, we’d listen to the news together.’"
       ]
     }
   },

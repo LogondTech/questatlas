@@ -7743,46 +7743,52 @@
     "genre": "Kurgu",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Annenin elli yıllık hava günlüğü önünde açık. Sabah yayınında okuyacağın son satırı seçmen gerek.",
-    "cast": "Radyo sunucusu",
+    "summary": "Annenin elli yıl tuttuğu hava günlüğünü radyoda okuyacaksın. Son sayfada bir sıcaklık, bir kuş resmi ve haberler başlayana kadar ne yapacağını bilemediğin bir boşluk var.",
+    "cast": "Yerel radyonun sabah programını sunuyorsun.",
     "scenes": [
-      "Annen her sabah yedide hava sıcaklığını yazardı. Derecenin yanına da bir komşu hakkında bir cümle. Cenazeden sonra yerel radyo senden günlüğün son haftasını okumanı istiyor.",
-      "Yapımcı her cümlenin yanına süresini yazmış. Son sayfa kısa kalıyor. Sabah haberlerine kadar bir boşluk var. Eski kayıtlarda o arayı sandalye gıcırtısıyla sıkışmış mandalından kurtulup açılan bir pencerenin sesi dolduruyor.",
-      "Salı günü yoğun kar ve bir düğün. Çarşamba kar erimiş, yeni evliler ödünç aldıkları merdiveni geri getirmiş. Perşembenin karşısında yalnızca bir sayı ve küçücük bir kuş resmi var.",
-      "Kuşun tek ayağı kalem çizgisine basıyor. Altında, fincanın bıraktığı lekeye birkaç sarı yem tanesi yapışmış. Stüdyo penceresi açılınca aşağıdaki kaldırımdan tanıdık bir ıslık yükseliyor.",
-      "Merdiveni ödünç veren komşu stüdyoya bir kafes getiriyor. İçindeki kanarya programının açılışındaki ilk notaları ıslıkla çalıyor. Meğer annen aylardır ona bu ezgiyi öğretiyormuş."
+      "Cenazeden üç gün sonra annenin mutfağında ilk defa tek başına çay demliyorsun. İkinci bardağı da doldurmuşsun. Çayı tekrar demliğe dökmek için elini uzatınca camın buğusunda bir parmak izi beliriyor. Annen dışarıdaki termometreyi okuyabilmek için her sabah parmağıyla aynı yeri silerdi.",
+      "Un tenekesinde annenin ilk defterini buluyorsun. O yıl yedi yaşındaydın. İlk satır «Eksi iki. Kızım okula iki sol eldivenle gitti.» Birinin başparmağını avcunun içine kıvırıp bütün gün kimseye göstermediğin hâlâ aklında.",
+      "Elli yıl boyunca sabah yedide bir ölçüm, yanına da sokaktan bir haber yazmış. Sen radyoda işe başlayınca mutfağa sabit bir telefon bağlatmıştınız. Hava durumunu evden canlı verirdi. Sağ sütundaki cümlelerden birini bile yayında okumadı.",
+      "Yapımcın son haftayı yayında okumanı önerdi. Pazartesinin yanına kurşun kalemle sekiz saniye yazmış. Salı, yoğun kar ve bir düğün. Çarşamba, yeni evliler ödünç aldıkları merdiveni geri getirmişler. Perşembe, üç derece. Sonrası ilk bakışta bomboş.",
+      "Stüdyoda kulaklığı takarken perşembe satırının en ucunda bir kuş görüyorsun. Tek ayağı çizgiye basıyor. Öbür ayağının duracağı yere bir darı tanesi yapışmış. Tırnağınla kaldırmaya çalışıp vazgeçiyorsun.",
+      "Merdivenin sahibi Nuri Bey kapıda. Elindeki kafesi masaya bırakıp düğünü anlatıyor. Gelinle damat annenin mutfak penceresinin önüne yığılan karı temizlemek için merdivene çıkmışlar. «O sabah bize de sormuştu. Düğünü radyoda söyleyeyim mi diye. Kız, babasına daha haber vermemiş.»",
+      "Gelin şimdi ne ister, bilmiyorsun. Yapımcının sekizer saniyeye böldüğü kâğıdı ters çeviriyorsun. Nuri Bey kafesin örtüsünü kaldırınca kanarya programının açılışını ıslıkla çalıyor. Tam her sabah ilk kelimenden önce yutkunduğun yerde duruyor.",
+      "«Annen pencereyi açardı. Ben de kafesi karşı cama koyardım. Aylardır şu sonunu bir getiremediler.» Annenin telefona doğru eğildiği gibi mikrofona eğiliyorsun. Nuri Bey sandalyesini usulca geri çekiyor.",
+      "Kırmızı ışık yanıyor. Eldivenleri anlatıyorsun. İlk kez sağ sütundan bir cümle radyoda okunuyor. Perşembeye gelince haber spikerinin camın arkasında kulaklığını taktığını görüyorsun. Hâlâ vaktin var."
     ],
-    "mechanic": "Günlükte yazanları komşunun anlattıklarıyla karşılaştır.",
+    "mechanic": "Komşuların özel hayatını anlatmadan annenin son hava raporunu tamamla.",
     "tasks": [
-      "Annenin günlüğünden ne kadarını dinleyicilerle paylaşacağına karar ver."
+      "İlk defterde kendinle ilgili bir satır bul.",
+      "Merdivenin neden ödünç alındığını Nuri Bey’den dinle.",
+      "Perşembe satırını yayında nerede bitireceğini seç."
     ],
-    "dialogue": "Yayını nasıl kapatacaksın?",
+    "dialogue": "«Perşembe sabahı, üç derece.» Sonra?",
     "choices": [
       {
-        "action": "Mikrofonu aç",
-        "ending": "Kuş ötmüyor. On bir saniye bekleyip gülüyorsun. Kanarya eksiksiz bir karşılık veriyor. Yıllarca dinleyiciler o anın kayıtlarını yolluyor. Sen en kısasını saklıyorsun."
+        "action": "Mikrofonu kanaryaya çevir",
+        "ending": "Kuş başını yana eğiyor. Nuri Bey de. İkisine birden bakınca gülüyorsun. Kanarya ilk kez açılışın sonuna kadar gidiyor. Son iki ses senin gülüşün. Yıllar sonra radyodan ayrıldığında arkadaşların sana o sabahın kaydını veriyor. Mutfakta açıp dinliyorsun. Nuri Bey’in sandalyesi anneninkiyle aynı perdeden gıcırdıyor."
       },
       {
-        "action": "Sıcaklığı oku",
-        "ending": "Son ölçümü annenin sesini birebir taklit ederek okuyorsun. Komşu kanaryayı eve götürüyor. Her sabah yedide, işe çıkmadan hemen önce açık pencereden o ezgiyi duyuyorsun."
+        "action": "Defteri kapatıp sözü spikere bırak",
+        "ending": "Haberler başlıyor. Nuri Bey kafesi örtmeden önce sana «Yarın sen hangi pencerede olursun?» diye soruyor. Ertesi sabah yedide annenin mutfağında camı açıyorsun. Karşı pencereden yarım bir ıslık geliyor. Bu defa sonunu sen getiriyorsun. Defterin ilk boş satırına «Dört derece. Nuri Bey çayı açık içermiş» yazıyorsun."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Banttaki sessizliği ölç",
-      "action": "Annenin sıcaklığı okuduktan sonra kuşu ne kadar beklediğini nereden öğrenebilirsin?",
+      "goal": "Annenin kuşa ne kadar zaman bıraktığını bul",
+      "action": "Hangi kayıttan bekleme süresini ölçebilirsin?",
       "investigation": {
-        "clue": "Komşu kafesi annenin termometreyi koyduğu yere bırakıyor. Masadaki dar aşınma izi onu mikrofondan ne kadar uzaklaştırdığını gösteriyor.",
+        "clue": "Arşivde aynı sabaha ait iki dosya var. Kısa olanı sıcaklığın son hecesinde bitiyor. Uzun olanında sandalye gıcırdıyor, pencerenin mandalı takılıyor, sonra bir ıslık duyuluyor.",
         "options": [
-          "Kesilmemiş bir sabah yayınından",
-          "Basılı sıcaklık listesinden"
+          "Kesilmemiş telefon bağlantısından",
+          "Bülten için kısaltılmış hava raporundan"
         ],
         "answer": 0
       },
-      "discovery": "Bantta kuşa on bir saniye bırakıyor. Kuşun ötmediği sabahlarda günlüğün kenarında sıcaklığın yanında on bir kısa çizgi var.",
+      "discovery": "Son heceyle ıslık arasında on bir saniye var. Deftere dönüyorsun. Kuşun çizili olduğu satırlarda sayfanın kıvrımına saklanmış on bir küçük çizgi buluyorsun.",
       "consequences": [
-        "Mikrofona dokunmadan önce on bire kadar sayıyorsun. Komşu o susuşu tanıyor. Daha stüdyoda kimse konuşmadan yüzü gülüyor.",
-        "Sayıdan sonra yine on bir saniye bekliyorsun. Bir dinleyici telefon edip eskiden çayını bu sessizliğe göre demlediğini anlatıyor."
+        "Sen yayında on bir saniye beklerken Nuri Bey telefonunun kayıt tuşuna basmayı başarmış. Sana gönderdiği kaydın en başında fısıltıyla sayan iki ses var. Birinin seninki olduğunu ancak üçüncü dinleyişte anlıyorsun.",
+        "Spikere geçmeden bıraktığın on bir saniyeyi bir dinleyici tanıyor. «Tam o arada annemi arardım» diyor telefonda. «O açınca da haberleri beraber dinlerdik.»"
       ]
     }
   },

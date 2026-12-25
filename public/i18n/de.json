@@ -7737,52 +7737,58 @@
   },
   {
     "id": "weather-book",
-    "title": "Das Wetterbuch",
+    "title": "Das Wettertagebuch",
     "category": "fiction",
     "genres": [],
     "genre": "Fiktion",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Eine Tochter muss den letzten Eintrag im Wettertagebuch auswählen, das ihre Mutter fünfzig Jahre lang geführt hat.",
-    "cast": "Radiomoderator",
+    "summary": "Fünfzig Jahre lang hat deine Mutter ein Wettertagebuch geführt. Auf der letzten Seite stehen eine Temperatur und ein kleiner Vogel. Bis zu den Nachrichten ist noch viel zu viel Zeit.",
+    "cast": "Du moderierst die Morgensendung beim Lokalradio.",
     "scenes": [
-      "Deine Mutter hat jeden Morgen um sieben Uhr die Temperatur gemessen. Neben jeder Lesung schrieb sie einen Satz über einen Nachbarn. Der örtliche Radiosender will die Einträge der letzten Woche nach ihrer Beerdigung übertragen.",
-      "Der Produzent hat neben jedem Satz eine Laufzeit angegeben. Die letzte Seite ist zu kurz und hinterlässt eine Lücke vor den Morgennachrichten. In den alten Aufnahmen wird diese Lücke durch das Geräusch eines Stuhls, der sich bewegt, und eines Fensters, das gegen einen steifen Riegel aufgestoßen wird, gefüllt.",
-      "Am Dienstag verzeichnete sie starken Schneefall und eine Hochzeit. Am Mittwoch schmolz der Schnee und das Paar gab eine geliehene Leiter zurück. Der Donnerstag enthält nur eine Temperatur und eine winzige Zeichnung eines Vogels.",
-      "Der Vogel steht nur mit einem Fuß auf der Bleistiftlinie. Darunter klebten ein paar Körner gelber Samen an einem Fleck, den eine Tasse hinterlassen hatte. Als sich das Atelierfenster öffnet, erklingt draußen auf dem Bürgersteig ein vertrauter Pfiff.",
-      "Der Nachbar, der die Leiter geliehen hat, bringt einen Käfig mit ins Studio. Darin befindet sich ein Kanarienvogel, der die Eröffnungsnoten Ihrer Sendung pfeift. Deine Mutter hatte ihm die Melodie monatelang beigebracht."
+      "Drei Tage nach der Beerdigung kochst du zum ersten Mal allein in der Küche deiner Mutter Tee. Du hast auch das zweite Glas gefüllt. Als du den Tee in die Kanne zurückgießen willst, zeichnet sich auf der beschlagenen Scheibe eine Fingerspur ab. Jeden Morgen hat sie dieselbe Stelle frei gewischt, um draußen das Thermometer abzulesen.",
+      "Im Mehlbehälter findest du ihr erstes Heft. Damals warst du sieben. Gleich in der ersten Zeile steht »Minus zwei. Meine Tochter ist mit zwei linken Handschuhen zur Schule gegangen.« Du spürst noch den überzähligen Daumen, den du in die Handfläche geklappt hast. Den ganzen Tag hat ihn keiner zu sehen bekommen.",
+      "Fünfzig Jahre lang hat sie morgens um sieben die Temperatur notiert und daneben eine Neuigkeit aus der Straße. Als du beim Radio angefangen hast, habt ihr ein Telefon in ihre Küche legen lassen. Von dort aus hat sie live den Wetterbericht durchgegeben. Aus der rechten Spalte hat sie nie einen Satz vorgelesen.",
+      "Dein Redakteur hat vorgeschlagen, die letzte Woche in der Sendung vorzulesen. Neben Montag steht in Bleistift »acht Sekunden«. Dienstag, dichter Schneefall und eine Hochzeit. Mittwoch, das Brautpaar hat die geliehene Leiter zurückgebracht. Donnerstag, drei Grad. Auf den ersten Blick war’s das.",
+      "Im Studio setzt du gerade den Kopfhörer auf, da entdeckst du am Ende der Donnerstagszeile einen Vogel. Ein Fuß steht auf der Linie. Wo der zweite hingehört, klebt ein Hirsekorn. Du setzt schon den Fingernagel an und lässt es dann doch.",
+      "In der Tür steht Herr Nuri, dem die Leiter gehört. Er stellt einen Käfig auf den Tisch und erzählt von der Hochzeit. Die beiden sind auf die Leiter gestiegen, um den Schnee vor dem Küchenfenster deiner Mutter wegzuräumen. »Sie hat uns an dem Morgen noch gefragt, ob sie die Hochzeit im Radio erwähnen darf. Die Braut hatte ihrem Vater noch gar nichts gesagt.«",
+      "Was die Braut heute davon hielte, weißt du nicht. Du drehst den Sendeplan mit seinen Achtsekundenblöcken um. Herr Nuri zieht das Tuch vom Käfig. Ein Kanarienvogel pfeift die Erkennungsmelodie deiner Sendung. Genau da, wo du jeden Morgen vor dem ersten Wort schluckst, hört er auf.",
+      "»Deine Mutter hat ihr Fenster aufgemacht. Ich hab den Käfig bei mir gegenüber aufs Fensterbrett gestellt. Seit Monaten üben die beiden den Schluss.« Du beugst dich zum Mikrofon wie früher deine Mutter zum Telefon. Herr Nuri rückt leise mit dem Stuhl zurück.",
+      "Das rote Licht geht an. Du erzählst von den Handschuhen. Zum ersten Mal geht ein Satz aus der rechten Spalte über den Sender. Als du beim Donnerstag ankommst, setzt die Nachrichtensprecherin hinter der Scheibe ihren Kopfhörer auf. Du hast immer noch Zeit."
     ],
-    "mechanic": "Ordnen Sie die Tagebucheinträge dem Konto des Nachbarn zu.",
+    "mechanic": "Bring den letzten Wetterbericht deiner Mutter zu Ende und behalte die Geheimnisse der Nachbarn für dich.",
     "tasks": [
-      "Entscheiden Sie, wie viel von einem privaten Tagebuch in die Luft gehört."
+      "Such im ersten Heft eine Zeile über dich.",
+      "Frag Herrn Nuri, wozu das Paar die Leiter brauchte.",
+      "Überleg dir, wo du beim Donnerstag aufhören willst."
     ],
-    "dialogue": "Wie werden Sie die Übertragung beenden?",
+    "dialogue": "»Donnerstagmorgen, drei Grad.« Und dann?",
     "choices": [
       {
-        "action": "Öffnen Sie das Mikrofon",
-        "ending": "Der Vogel weigert sich zu singen. Nach elf Sekunden Stille lachst du und der Kanarienvogel antwortet perfekt. Hörer senden über Jahre hinweg Aufnahmen des Augenblicks. Sie behalten den kürzesten."
+        "action": "Das Mikrofon zum Käfig drehen",
+        "ending": "Der Vogel legt den Kopf schief. Herr Nuri auch. Beim Anblick der beiden musst du lachen. Zum ersten Mal kommt der Vogel bis zum Schluss. Die letzten beiden Töne sind dein Lachen. Jahre später, als du den Sender verlässt, schenken dir die Kollegen einen Mitschnitt von diesem Morgen. Du hörst ihn in der Küche an. Herrn Nuris Stuhl quietscht in genau derselben Tonlage wie der deiner Mutter."
       },
       {
-        "action": "Lesen Sie die Temperatur ab",
-        "ending": "Die letzte Lesung halten Sie mit der präzisen Stimme Ihrer Mutter. Der Nachbar nimmt den Kanarienvogel mit nach Hause. Jeden Morgen um sieben hört man die Melodie durch das offene Fenster, bevor man zur Arbeit geht."
+        "action": "Das Heft schließen und zu den Nachrichten übergeben",
+        "ending": "Die Nachrichten beginnen. Ehe Herr Nuri das Tuch über den Käfig legt, fragt er dich: »An welchem Fenster bist du morgen?« Am nächsten Morgen um sieben öffnest du das Küchenfenster deiner Mutter. Von gegenüber kommt eine halbe Melodie. Diesmal pfeifst du sie zu Ende. In die erste freie Zeile schreibst du »Vier Grad. Herr Nuri trinkt seinen Tee am liebsten dünn.«"
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Identifizieren Sie die Stille auf dem Band",
-      "action": "Welche Aufnahme kann Ihnen sagen, wie lange Ihre Mutter zwischen einer Lesung und dem Vogelruf gewartet hat?",
+      "goal": "Finde heraus, wie viel Zeit deine Mutter dem Vogel ließ",
+      "action": "An welcher Aufnahme kannst du die Pause abmessen?",
       "investigation": {
-        "clue": "Der Nachbar stellt den Käfig auf, in dem deine Mutter das Thermometer aufbewahrt hat. Ein schmaler Streifen abgenutzten Holzes auf dem Schreibtisch zeigt genau, wie weit sie ihn früher vom Mikrofon entfernt hatte.",
+        "clue": "Im Archiv liegen zwei Dateien vom selben Morgen. Die kurze endet auf der letzten Silbe der Temperaturansage. In der langen knarrt ein Stuhl, der Fensterriegel klemmt, dann pfeift es.",
         "options": [
-          "Eine unbearbeitete Morgensendung",
-          "Die gedruckte Temperaturliste"
+          "Am ungekürzten Mitschnitt der Telefonschaltung",
+          "Am gekürzten Wetterbericht für die Nachrichten"
         ],
         "answer": 0
       },
-      "discovery": "Auf dem Band lässt sie dem Vogel elf Sekunden Zeit. Am Rand des Tagebuchs stehen elf kurze Striche neben der Temperatur an jenen Morgen, an denen es still blieb.",
+      "discovery": "Von der letzten Silbe bis zum Pfiff vergehen elf Sekunden. Du schlägst das Heft wieder auf. In jeder Zeile mit einem Vogel findest du ganz innen im Falz elf kleine Bleistiftstriche.",
       "consequences": [
-        "Sie zählen bis elf, bevor Sie das Mikrofon berühren. Der Nachbar erkennt die Pause und lächelt, bevor jemand im Studio spricht.",
-        "Sie verlassen dieselben elf Sekunden nach der Nummer. Eine Zuhörerin ruft an und erzählt, dass sie den Tee immer nach dieser kleinen Stille getaktet hat."
+        "In den elf Sekunden hat Herr Nuri es noch geschafft, die Aufnahme auf seinem Handy zu starten. Gleich am Anfang der Datei, die er dir schickt, zählen zwei Stimmen flüsternd mit. Erst beim dritten Hören erkennst du deine eigene.",
+        "Eine Hörerin erkennt die elf Sekunden vor den Nachrichten wieder. »Da hab ich immer meine Mutter angerufen«, erzählt sie dir am Telefon. »Sobald sie dranging, haben wir zusammen die Nachrichten gehört.«"
       ]
     }
   },

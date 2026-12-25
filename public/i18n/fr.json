@@ -7737,52 +7737,58 @@
   },
   {
     "id": "weather-book",
-    "title": "Le livre météo",
+    "title": "Le carnet météo",
     "category": "fiction",
     "genres": [],
     "genre": "Fiction",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Une fille doit choisir la dernière entrée du journal météorologique que sa mère a tenu pendant cinquante ans.",
-    "cast": "Animateur radio",
+    "summary": "Ta mère a tenu un carnet météo pendant cinquante ans. Sur la dernière page, une température, un oiseau au crayon et bien trop de temps à meubler avant le journal.",
+    "cast": "Tu présentes la matinale de la radio locale.",
     "scenes": [
-      "Votre mère enregistrait la température à sept heures chaque matin. À côté de chaque lecture, elle écrivait une phrase sur un voisin. La radio locale souhaite diffuser la dernière semaine d'entrées après ses funérailles.",
-      "Le producteur a inscrit une durée au crayon à côté de chaque phrase. La dernière page est courte, laissant un vide avant le journal télévisé du matin. Dans les anciens enregistrements, cette lacune est comblée par le bruit d'une chaise qui bouge et d'une fenêtre qui s'ouvre contre un loquet rigide.",
-      "Mardi, elle a enregistré de fortes chutes de neige et un mariage. Mercredi, la neige a fondu et le couple a restitué une échelle empruntée. Jeudi ne contient qu'une température et un petit dessin d'un oiseau.",
-      "L'oiseau n'a qu'une patte sur la ligne tracée au crayon. En dessous, quelques grains de graines jaunes sont collés à une tache laissée par une tasse. Lorsque la fenêtre du studio s'ouvre, un sifflement familier retentit du trottoir à l'extérieur.",
-      "Le voisin qui a prêté l'échelle apporte une cage au studio. À l’intérieur se trouve un canari qui siffle les notes d’ouverture de votre programme. Votre mère lui enseignait cet air depuis des mois."
+      "Trois jours après l’enterrement, tu te fais du thé pour la première fois toute seule dans la cuisine de ta mère. Tu as rempli le deuxième verre aussi. Au moment de reverser le thé dans la théière, tu distingues la trace d’un doigt dans la buée. Tous les matins, elle essuyait la vitre au même endroit pour lire le thermomètre dehors.",
+      "Tu retrouves son premier cahier dans la boîte à farine. Tu avais sept ans cette année-là. Première ligne, « Moins deux. Ma fille est partie à l’école avec deux gants gauches. » Tu sens encore le pouce en trop replié dans ta paume. Tu as réussi à le cacher toute la journée.",
+      "Pendant cinquante ans, à sept heures du matin, elle a noté la température et, en regard, une nouvelle de la rue. Quand tu as débuté à la radio, vous avez fait installer le téléphone dans sa cuisine. C’est de là qu’elle donnait la météo en direct. Jamais elle n’a lu à l’antenne une seule phrase de la colonne de droite.",
+      "Ton réalisateur t’a proposé de lire la dernière semaine à l’antenne. Au crayon, il a inscrit huit secondes en face du lundi. Mardi, neige abondante et mariage. Mercredi, les jeunes mariés ont rapporté l’échelle empruntée. Jeudi, trois degrés. À première vue, c’est tout.",
+      "Au studio, en mettant ton casque, tu aperçois un oiseau tout au bout de la ligne du jeudi. Il a une patte posée sur le trait. À la place de l’autre, un grain de millet est resté collé. Tu glisses un ongle dessous et tu te ravises.",
+      "Monsieur Nuri, le propriétaire de l’échelle, est à la porte. Il pose une cage sur la table et te raconte le mariage. Les jeunes mariés étaient montés dégager la neige devant la fenêtre de la cuisine. « Ce matin-là, ta mère nous a demandé si elle pouvait parler du mariage à la radio. La mariée n’avait pas encore prévenu son père. »",
+      "Ce qu’en penserait la mariée aujourd’hui, tu l’ignores. Tu retournes la feuille que le réalisateur a découpée en tranches de huit secondes. Monsieur Nuri retire le tissu qui couvre la cage. Un canari siffle le générique de ton émission. Il s’arrête pile à l’endroit où, chaque matin, tu déglutis avant ton premier mot.",
+      "« Ta mère ouvrait la fenêtre. Moi, je mettais la cage à la mienne, juste en face. Ça faisait des mois que ces deux-là s’exerçaient à finir le morceau. » Tu te penches vers le micro comme ta mère vers le téléphone. Monsieur Nuri recule doucement sa chaise.",
+      "Le voyant rouge s’allume. Tu racontes l’histoire des gants. Pour la première fois, une phrase de la colonne de droite passe à la radio. Quand tu arrives au jeudi, la journaliste derrière la vitre met son casque. Il te reste encore du temps."
     ],
-    "mechanic": "Faites correspondre les entrées du journal avec le compte du voisin.",
+    "mechanic": "Termine le dernier bulletin de ta mère en gardant pour toi les confidences du voisinage.",
     "tasks": [
-      "Décidez dans quelle mesure un journal intime doit être diffusé à l'antenne."
+      "Retrouve une phrase sur toi dans le premier cahier.",
+      "Demande à monsieur Nuri à quoi a servi l’échelle.",
+      "Choisis où t’arrêter à la ligne du jeudi."
     ],
-    "dialogue": "Comment allez-vous clôturer la diffusion ?",
+    "dialogue": "« Jeudi matin, trois degrés. » Et maintenant ?",
     "choices": [
       {
-        "action": "Ouvrez le micro",
-        "ending": "L'oiseau refuse de chanter. Après onze secondes de silence, vous riez et le canari répond parfaitement. Les auditeurs envoient des enregistrements du moment depuis des années. Vous gardez le plus court."
+        "action": "Tourner le micro vers la cage",
+        "ending": "Le canari penche la tête. Monsieur Nuri aussi. À les voir tous les deux, tu éclates de rire. Pour la première fois, l’oiseau va jusqu’au bout du générique. Les deux dernières notes, c’est ton rire. Des années plus tard, quand tu quittes la station, tes collègues t’offrent l’enregistrement de cette matinée. Tu l’écoutes dans la cuisine. La chaise de monsieur Nuri grince exactement sur la même note que celle de ta mère."
       },
       {
-        "action": "Lire la température",
-        "ending": "Vous donnez la lecture finale avec la voix précise de votre mère. Le voisin ramène le canari chez lui. Chaque matin, à sept heures, vous entendez la mélodie par la fenêtre ouverte avant de partir travailler."
+        "action": "Refermer le cahier et lancer le journal",
+        "ending": "Le journal commence. Avant de recouvrir la cage, monsieur Nuri te demande « Demain, tu seras à quelle fenêtre ? » Le lendemain à sept heures, tu ouvres la fenêtre de la cuisine de ta mère. D’en face, on te siffle la moitié d’un air. Cette fois, c’est toi qui le termines. À la première ligne libre du cahier, tu écris « Quatre degrés. J’ai appris que monsieur Nuri aime le thé léger. »"
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Identifiez le silence sur la bande",
-      "action": "Quel enregistrement peut vous indiquer combien de temps votre mère a attendu entre une lecture et le chant de l’oiseau ?",
+      "goal": "Retrouver le temps que ta mère laissait à l’oiseau",
+      "action": "Sur quel enregistrement peux-tu mesurer l’attente ?",
       "investigation": {
-        "clue": "Le voisin installe la cage où ta mère gardait le thermomètre. Une étroite bande de bois usé sur le bureau montre exactement à quelle distance elle l'éloignait du microphone.",
+        "clue": "Les archives contiennent deux fichiers du même matin. Le plus court s’arrête à la dernière syllabe du relevé. Sur l’autre, une chaise grince, le loquet de la fenêtre accroche, puis on entend un sifflement.",
         "options": [
-          "Une émission matinale inédite",
-          "La liste imprimée des températures"
+          "La liaison téléphonique dans son intégralité",
+          "Le bulletin raccourci pour le journal"
         ],
         "answer": 0
       },
-      "discovery": "Sur la cassette, elle laisse onze secondes à l'oiseau. En marge du journal, onze traits courts accompagnent la température des matins où elle restait silencieuse.",
+      "discovery": "Onze secondes entre la dernière syllabe et le sifflement. Tu rouvres le cahier. À chaque ligne où ta mère a dessiné un oiseau, tu découvres onze petits traits de crayon cachés dans le pli de la page.",
       "consequences": [
-        "Vous comptez jusqu'à onze avant de toucher le micro. Le voisin reconnaît la pause et sourit avant que quiconque dans le studio ne parle.",
-        "Vous repartez de même onze secondes après le numéro. Une auditrice téléphone pour dire qu'elle chronométrait le thé par ce petit silence."
+        "Ces onze secondes ont laissé à monsieur Nuri le temps de lancer l’enregistrement sur son téléphone. Au début du fichier qu’il t’envoie, on entend deux personnes compter tout bas. Il te faut trois écoutes pour reconnaître la tienne.",
+        "Une auditrice reconnaît les onze secondes que tu as laissées avant le journal. « C’est là que j’appelais ma mère, te dit-elle au téléphone. Dès qu’elle décrochait, on écoutait les infos ensemble. »"
       ]
     }
   },

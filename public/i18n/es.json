@@ -7737,52 +7737,58 @@
   },
   {
     "id": "weather-book",
-    "title": "El libro del tiempo",
+    "title": "El diario del tiempo",
     "category": "fiction",
     "genres": [],
     "genre": "Ficción",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Una hija debe elegir la última entrada en el diario meteorológico que su madre llevó durante cincuenta años.",
-    "cast": "presentador de radio",
+    "summary": "Tu madre llevó un diario del tiempo durante cincuenta años. En la última página hay una temperatura, un pájaro a lápiz y demasiado tiempo que llenar antes de las noticias.",
+    "cast": "Presentas el programa de la mañana en la radio local.",
     "scenes": [
-      "Tu madre registraba la temperatura a las siete de la mañana. Al lado de cada lectura escribió una frase sobre un vecino. La emisora de radio local quiere retransmitir la última semana de entradas tras su funeral.",
-      "El productor ha escrito un tiempo al lado de cada frase. La última página se queda corta, dejando un hueco antes de las noticias de la mañana. En las grabaciones antiguas, ese vacío se llena con el sonido de una silla moviéndose y una ventana al abrirse contra un pestillo rígido.",
-      "El martes grabó fuertes nevadas y una boda. El miércoles la nieve se derritió y la pareja devolvió una escalera prestada. El jueves contiene sólo una temperatura y un pequeño dibujo de un pájaro.",
-      "El pájaro tiene sólo un pie en la línea dibujada con lápiz. Debajo, unos cuantos granos de semilla amarilla se han pegado a una mancha dejada por una taza. Cuando se abre la ventana del estudio, se escucha un silbido familiar desde la acera.",
-      "El vecino que prestó la escalera trae una jaula al estudio. En su interior hay un canario que silba las notas iniciales de tu programa. Tu madre le había estado enseñando la melodía durante meses."
+      "Tres días después del entierro preparas té por primera vez a solas en la cocina de tu madre. Has llenado también el segundo vaso. Al ir a devolver el té a la tetera, ves la marca de un dedo en el cristal empañado. Todas las mañanas tu madre limpiaba el mismo punto para leer el termómetro de fuera.",
+      "Encuentras su primer cuaderno en la lata de la harina. Aquel año tenías siete años. La primera línea dice «Dos bajo cero. Mi hija ha ido al colegio con dos guantes de la mano izquierda». Todavía sientes en la palma el pulgar que te sobraba, doblado hacia dentro. Lograste esconderlo todo el día.",
+      "Durante cincuenta años, a las siete de la mañana, anotó la temperatura y al lado alguna novedad de la calle. Cuando empezaste a trabajar en la radio pusisteis un teléfono en su cocina. Desde allí daba el tiempo en directo. Jamás leyó en antena una sola frase de la columna de la derecha.",
+      "El productor te ha propuesto leer la última semana en el programa. Junto al lunes ha apuntado a lápiz ocho segundos. Martes, una gran nevada y una boda. Miércoles, los recién casados han devuelto la escalera que pidieron prestada. Jueves, tres grados. A primera vista, eso es todo.",
+      "En el estudio, al ponerte los auriculares, descubres un pájaro al final del renglón del jueves. Apoya una pata en la raya. Donde iría la otra hay un grano de mijo pegado al papel. Empiezas a despegarlo con la uña y lo dejas estar.",
+      "En la puerta está el señor Nuri, el dueño de la escalera. Deja una jaula en la mesa y te cuenta lo de la boda. Los novios se habían subido a la escalera para quitar la nieve de la ventana de la cocina de tu madre. «Aquella mañana nos preguntó si podía hablar de la boda en la radio. La novia aún no se lo había dicho a su padre».",
+      "No sabes qué querría la novia a día de hoy. Pones boca abajo la hoja que el productor ha dividido en tramos de ocho segundos. El señor Nuri destapa la jaula. Un canario silba la sintonía de tu programa. Se interrumpe justo donde cada mañana tragas saliva antes de decir la primera palabra.",
+      "«Tu madre abría la ventana y yo ponía la jaula en la mía, justo enfrente. Llevaban meses ensayando el final». Te inclinas hacia el micrófono como hacía tu madre con el teléfono. El señor Nuri retira la silla con cuidado.",
+      "Se enciende la luz roja. Cuentas lo de los guantes. Por primera vez se oye por la radio una frase de la columna de la derecha. Cuando llegas al jueves, ves al otro lado del cristal que la locutora de las noticias se pone los auriculares. Todavía tienes tiempo."
     ],
-    "mechanic": "Relaciona las entradas del diario con la cuenta del vecino.",
+    "mechanic": "Termina el último parte del tiempo de tu madre sin revelar los secretos de los vecinos.",
     "tasks": [
-      "Decide qué parte de un diario privado debe estar al aire."
+      "Busca en el primer cuaderno una frase sobre ti.",
+      "Pregúntale al señor Nuri para qué usaron la escalera.",
+      "Decide hasta dónde leerás el renglón del jueves."
     ],
-    "dialogue": "¿Cómo cerrarás la transmisión?",
+    "dialogue": "«Jueves por la mañana, tres grados». ¿Y ahora?",
     "choices": [
       {
-        "action": "abre el micrófono",
-        "ending": "El pájaro se niega a cantar. Después de once segundos de silencio te ríes, y el canario responde perfectamente. Los oyentes envían grabaciones del momento durante años. Te quedas con el más corto."
+        "action": "Acercar el micrófono a la jaula",
+        "ending": "El canario ladea la cabeza. El señor Nuri también. Verlos así te da risa. Por primera vez el canario llega al final de la sintonía. Las dos últimas notas son tu risa. Años después, cuando dejas la emisora, tus compañeros te regalan la grabación de aquella mañana. La escuchas en la cocina. La silla del señor Nuri chirría exactamente en el mismo tono que la de tu madre."
       },
       {
-        "action": "leer la temperatura",
-        "ending": "Das la lectura final con la voz precisa de tu madre. La vecina se lleva al canario a casa. Todas las mañanas, a las siete, escuchas la melodía a través de la ventana abierta antes de irte a trabajar."
+        "action": "Cerrar el cuaderno y dar paso a las noticias",
+        "ending": "Empiezan las noticias. Antes de tapar la jaula, el señor Nuri te pregunta «¿En qué ventana vas a estar mañana?». A las siete de la mañana siguiente abres la ventana de la cocina de tu madre. Desde la de enfrente te silban media melodía. Esta vez la terminas tú. En el primer renglón libre escribes «Cuatro grados. Resulta que al señor Nuri le gusta el té flojo»."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Identificar el silencio en la cinta.",
-      "action": "¿Qué grabación puede decirte cuánto tiempo esperó tu madre entre una lectura y el canto del pájaro?",
+      "goal": "Averigua cuánto tiempo le daba tu madre al canario",
+      "action": "¿En qué grabación puedes medir la espera?",
       "investigation": {
-        "clue": "La vecina coloca la jaula donde tu madre guardaba el termómetro. Una estrecha tira de madera desgastada sobre el escritorio muestra exactamente a qué distancia solía alejarla del micrófono.",
+        "clue": "En el archivo hay dos grabaciones de la misma mañana. La más corta acaba en la última sílaba de la temperatura. En la otra se oye crujir una silla, se atasca el pestillo de la ventana y luego suena un silbido.",
         "options": [
-          "Una emisión matutina inédita",
-          "La lista impresa de temperaturas."
+          "La conexión telefónica sin cortes",
+          "El parte abreviado para las noticias"
         ],
         "answer": 0
       },
-      "discovery": "En la cinta deja once segundos para el pájaro. En el margen del diario aparecen once breves pinceladas junto a la temperatura de las mañanas en las que permanecía en silencio.",
+      "discovery": "Desde la última sílaba hasta el silbido pasan once segundos. Vuelves al cuaderno. En cada renglón donde tu madre dibujó un pájaro encuentras once rayitas a lápiz escondidas en el pliegue de la página.",
       "consequences": [
-        "Cuentas hasta once antes de tocar el micrófono. El vecino reconoce la pausa y sonríe antes de que alguien en el estudio hable.",
-        "Dejas lo mismo once segundos después del número. Una oyente llama para decir que solía tomar el té en función de ese pequeño silencio."
+        "En esos once segundos el señor Nuri tuvo tiempo de poner el móvil a grabar. Al principio de la grabación que te envía se oyen dos voces contando en un susurro. A la tercera escucha reconoces la tuya.",
+        "Una oyente reconoce los once segundos de pausa antes de las noticias. «En ese momento llamaba yo a mi madre», te cuenta por teléfono. «En cuanto descolgaba, escuchábamos juntas las noticias»."
       ]
     }
   },

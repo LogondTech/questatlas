@@ -7737,52 +7737,58 @@
   },
   {
     "id": "weather-book",
-    "title": "Il libro del tempo",
+    "title": "Il diario del tempo",
     "category": "fiction",
     "genres": [],
     "genre": "Narrativa",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Una figlia deve scegliere l'ultima annotazione nel diario meteorologico che sua madre ha tenuto per cinquant'anni.",
-    "cast": "Presentatore radiofonico",
+    "summary": "Tua madre ha tenuto un diario del tempo per cinquant’anni. Sull’ultima pagina ci sono una temperatura, il disegno di un uccellino e fin troppo tempo da riempire prima del giornale radio.",
+    "cast": "Conduci il programma del mattino alla radio locale.",
     "scenes": [
-      "Tua madre registrava la temperatura ogni mattina alle sette. Accanto a ogni lettura scriveva una frase su un vicino. La radio locale vuole trasmettere l'ultima settimana di registrazioni dopo il suo funerale.",
-      "Il produttore ha scritto a matita un tempo di esecuzione accanto a ogni frase. L'ultima pagina è corta, lasciando un vuoto prima delle notizie del mattino. Nelle vecchie registrazioni quella lacuna viene colmata dal suono di una sedia che si muove e di una finestra che viene aperta contro una serratura rigida.",
-      "Martedì ha registrato forti nevicate e un matrimonio. Mercoledì la neve si è sciolta e la coppia ha restituito una scala presa in prestito. Giovedì contiene solo una temperatura e un minuscolo disegno di un uccello.",
-      "L'uccello ha solo un piede sulla linea tracciata a matita. Sotto di esso alcuni granelli di seme giallo sono rimasti attaccati a una macchia lasciata da una tazza. Quando la finestra dello studio si apre, dal marciapiede esterno arriva un fischio familiare.",
-      "Il vicino che ha prestato la scala porta una gabbia nello studio. All'interno c'è un canarino che fischia l'incipit del tuo programma. Tua madre gli stava insegnando la melodia da mesi."
+      "Tre giorni dopo il funerale, per la prima volta ti prepari il tè da sola nella cucina di tua madre. Hai riempito anche il secondo bicchiere. Mentre fai per riversare il tè nella teiera, sul vetro appannato compare la traccia di un dito. Ogni mattina tua madre puliva lo stesso punto per leggere il termometro fuori dalla finestra.",
+      "Trovi il suo primo quaderno nel barattolo della farina. Quell’anno avevi sette anni. In cima alla pagina leggi «Meno due. Mia figlia è andata a scuola con due guanti sinistri». Senti ancora il pollice di troppo ripiegato nel palmo. Per tutto il giorno sei riuscita a nasconderlo.",
+      "Per cinquant’anni, alle sette del mattino, ha annotato la temperatura e accanto una novità della via. Quando hai cominciato a lavorare in radio avete fatto mettere il telefono in cucina. Da lì dava il meteo in diretta. Non ha mai letto al microfono una sola frase della colonna di destra.",
+      "Il regista ti ha proposto di leggere in trasmissione le pagine dell’ultima settimana. Accanto a lunedì ha segnato a matita otto secondi. Martedì, neve fitta e un matrimonio. Mercoledì, gli sposi hanno restituito la scala presa in prestito. Giovedì, tre gradi. A prima vista finisce lì.",
+      "In studio, mentre infili le cuffie, scorgi un uccellino in fondo alla riga di giovedì. Ha una zampa appoggiata sulla riga. Al posto dell’altra è rimasto incollato un chicco di miglio. Provi a staccarlo con l’unghia, poi ci ripensi.",
+      "Sulla porta c’è il signor Nuri, il proprietario della scala. Posa una gabbia sul tavolo e ti racconta del matrimonio. Gli sposi erano saliti sulla scala per togliere la neve davanti alla finestra della cucina di tua madre. «Quella mattina ci ha chiesto se poteva parlare del matrimonio alla radio. La sposa non l’aveva ancora detto a suo padre.»",
+      "Non sai cosa ne penserebbe oggi la sposa. Giri a faccia in giù la scaletta che il regista ha suddiviso in blocchi da otto secondi. Il signor Nuri scopre la gabbia. Un canarino fischietta la sigla della tua trasmissione. Si interrompe proprio dove ogni mattina deglutisci prima di dire la prima parola.",
+      "«Tua madre apriva la finestra. Io mettevo la gabbia alla mia, qui di fronte. Erano mesi che quei due provavano il finale.» Ti chini sul microfono come faceva tua madre sul telefono. Il signor Nuri scosta piano la sedia.",
+      "Si accende la luce rossa. Racconti dei guanti. Per la prima volta una frase della colonna di destra va in onda. Quando arrivi a giovedì, oltre il vetro vedi la giornalista che si mette le cuffie. Hai ancora tempo."
     ],
-    "mechanic": "Abbina le annotazioni del diario al conto del vicino.",
+    "mechanic": "Porta a termine l’ultimo bollettino di tua madre tenendo per te i segreti dei vicini.",
     "tasks": [
-      "Decidi quanta parte del tuo diario privato deve essere trasmessa."
+      "Cerca nel primo quaderno una frase che ti riguarda.",
+      "Chiedi al signor Nuri a cosa serviva la scala.",
+      "Decidi dove fermarti alla riga di giovedì."
     ],
-    "dialogue": "Come chiuderete la trasmissione?",
+    "dialogue": "«Giovedì mattina, tre gradi.» E poi?",
     "choices": [
       {
-        "action": "Apri il microfono",
-        "ending": "L'uccello si rifiuta di cantare. Dopo undici secondi di silenzio ridi e il canarino risponde perfettamente. Gli ascoltatori inviano registrazioni del momento per anni. Tieni quello più corto."
+        "action": "Gira il microfono verso la gabbia",
+        "ending": "Il canarino inclina la testa. Il signor Nuri fa lo stesso. A vederli così ti viene da ridere. Per la prima volta il canarino arriva in fondo alla sigla. Le ultime due note sono la tua risata. Anni dopo, quando lasci la radio, i colleghi ti regalano la registrazione di quella mattina. L’ascolti in cucina. La sedia del signor Nuri cigola sulla stessa identica nota di quella di tua madre."
       },
       {
-        "action": "Leggi la temperatura",
-        "ending": "Dai la lettura finale con la voce precisa di tua madre. Il vicino porta a casa il canarino. Ogni mattina alle sette senti la melodia dalla finestra aperta prima di andare al lavoro."
+        "action": "Chiudi il quaderno e passa la linea al giornale radio",
+        "ending": "Comincia il notiziario. Prima di coprire la gabbia il signor Nuri ti chiede «A quale finestra ti trovo domani?» La mattina dopo alle sette apri la finestra della cucina di tua madre. Da quella di fronte arriva una melodia fischiettata a metà. Stavolta la finisci tu. Sulla prima riga libera scrivi «Quattro gradi. Ho scoperto che al signor Nuri piace il tè leggero»."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Identificare il silenzio sul nastro",
-      "action": "Quale registrazione può dirti quanto tempo tua madre ha aspettato tra una lettura e il canto degli uccelli?",
+      "goal": "Scopri quanto tempo tua madre lasciava al canarino",
+      "action": "Su quale registrazione puoi misurare l’attesa?",
       "investigation": {
-        "clue": "Il vicino sistema la gabbia dove tua madre teneva il termometro. Una sottile striscia di legno consumato sulla scrivania mostra esattamente la distanza che usava per spostarla dal microfono.",
+        "clue": "In archivio ci sono due file della stessa mattina. Il più breve finisce sull’ultima sillaba della temperatura. Nell’altro si sente una sedia che cigola, la maniglia della finestra che s’inceppa, poi un fischio.",
         "options": [
-          "Una trasmissione mattutina inedita",
-          "L'elenco stampato delle temperature"
+          "Il collegamento telefonico integrale",
+          "Il bollettino accorciato per il giornale radio"
         ],
         "answer": 0
       },
-      "discovery": "Sul nastro lascia undici secondi per l'uccello. A margine del diario undici brevi tratti si trovano accanto alla temperatura nelle mattine in cui rimaneva silenziosa.",
+      "discovery": "Tra l’ultima sillaba e il fischio passano undici secondi. Riapri il quaderno. In corrispondenza di ogni uccellino trovi undici trattini a matita nascosti nella piega della pagina.",
       "consequences": [
-        "Conti fino a undici prima di toccare il microfono. Il vicino riconosce la pausa e sorride prima che qualcuno nello studio parli.",
-        "Lasci gli stessi undici secondi dopo il numero. Un'ascoltatrice telefona per dire che era solita cronometrare il tè con quel breve silenzio."
+        "Quegli undici secondi hanno dato al signor Nuri il tempo di avviare la registrazione sul telefono. All’inizio del file che ti manda ci sono due persone che contano in un sussurro. Solo al terzo ascolto riconosci la tua.",
+        "Un’ascoltatrice riconosce gli undici secondi di pausa prima del notiziario. «Era il momento in cui telefonavo a mia madre», ti dice. «Appena rispondeva, ascoltavamo le notizie insieme.»"
       ]
     }
   },
