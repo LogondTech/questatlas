@@ -3027,52 +3027,57 @@
     "title": "Mavinin dört saniyesi",
     "genre": "Bilim kurgu",
     "minutes": 10,
-    "summary": "İki güneşli bir gezegende okulun panjurlarına bakıyorsun. Bir çocuk her sıranın altına üçüncü bir gölge çizmiş.",
+    "summary": "İki güneşli bir gezegenin tek okulunda panjurları onarıyorsun. İkinci sınıftan birinin bakım fişine çizdiği sıraların üçer gölgesi var.",
     "scenes": [
-      "Öğle vakti iki güneş dört saniye üst üste geliyor. Her sıranın tek gölgesi olmalı. Tahtanın yanına bir kamera kurup çocuklardan kıpırdamamalarını istiyorsun.",
-      "Biri parmak kaldırıyor. En arkada boş bir sıra sallanıyor. Çocuklar sabahtan beri kısa ayağın altına koymak için kâğıt katlamışlar. Hepsinde aynı çizim var. Dışarıdan bakıldığında sınıfın penceresi.",
-      "İlk karede bir sıranın altından ince mavi bir gölge süzülüyor. İkincide duvara tırmanıyor. Üçüncüde düğmeye ulaşıyor. Dördüncü kare kapkara.",
-      "Karanlıkta bir sandalye sürtünüyor. Tebeşir tahta boyunca yuvarlanıp karşı duvarda ikiye kırılıyor. Işık geldiğinde iki parça da yerine konmuş. Biri küçük bir avuçta sıkılmaktan hâlâ sıcak.",
-      "Yoklama defterinde fazladan bir isim var. Panjurun arkasından ince bir ses pencere kenarına oturup oturamayacağını soruyor. Çocuklar çoktan yer açmış."
+      "Öğretmen telefonda arızayı tarif ederken «Panjurlar kendiliğinden kapanıyor» dedi. Çantandan tornavidayı çıkarınca arka sıradaki kız başını sallıyor. «Açmayı biliyor. Sadece hangi düğme olduğunu karıştırıyor.»",
+      "Öğleye yirmi dakika var. Güneşlerden biri sınıfın doğu penceresinde, diğeri hemen yanında. İki gölge de tahta yönüne düşüyor. Bakım fişindeki üçüncü gölge ise pencereye dönük. Kızın mavi kalemini ödünç alıp çizginin başladığı yere bir çarpı koyuyorsun.",
+      "Çarpının olduğu yerde, gözlemevinden kalma cam döşemeyi çevreleyen metal bir bilezik var. Çocuklar üstüne boş bir sıra çekmiş. Sıranın kısa ayağını katlanmış kâğıtlarla beslemişler. Birini açınca sınıfın dışarıdan çizilmiş resmini görüyorsun. Pencerenin üstünde bir ayakkabı tabanı.",
+      "«Çatıdan mı baktın?» Kız tabandaki üçgen biçimli yarığı gösteriyor. «Orası sizin topuğunuz.» Ayağını kaldırıyorsun. Geçen hafta merdivenin açıkta kalan vidasına takıp kopardığın lastik parça tam o biçimde.",
+      "Her öğle iki güneş dört saniyeliğine üst üste geliyor. Tek gölge kaldığında mavi çizginin sahibini seçebilirsin. Tahtanın yanına bir fotoğraf makinesi kurup saniyede bir kareye ayarlıyorsun. Öğretmen yoklama alıyor. Daha son satıra gelmeden kız bir isim fısıldıyor. «Mina.»",
+      "İlk karede boş sıranın altından ince mavi bir gölge uzanıyor. İkinci karede duvara tırmanmış. Üçüncüde ucundaki beş parmak panjur düğmesine değiyor. Dördüncü kare kapkara.",
+      "Karanlıkta bir sandalye sürtünüyor. Tebeşirin ikiye kırıldığını duyuyorsun. Güneşler ayrılıp yedek aydınlatma yanınca bir parçayı cebinde buluyorsun. Öteki, cam döşemenin altında baş aşağı duran küçücük bir elin içinde.",
+      "Kız çantasından iki sandviç çıkarıyor. Birini bileziğin yanındaki eski gözlem fişi yuvasına sürüyor. Az sonra içinden bir ekmek kabuğu dönüyor. Kız kendi sandviçinden bir ısırık alıyor. «Artık herkes burada.»",
+      "Öğretmenin defterine eğiliyorsun. En son satır düne kadar boşmuş. Bugün orada maviyle Mina yazıyor. Panjurun arkasından bir ses geliyor. «Yarın pencere kenarına ben oturabilir miyim?» Çocuklar yer açarken camın altındaki el, tebeşirle bir dikdörtgen çiziyor."
     ],
-    "cast": "Okul görevlisi",
-    "mechanic": "Rolüne gir. Karar vermeden önce ipuçlarından birini gerekçe göster.",
+    "cast": "Okulun bakım işleri sende. Eski gözlemevi sınıflara bölünürken de burada çalışıyordun.",
+    "mechanic": "Mina’nın sınıfı hangi taraftan gördüğünü bul.",
     "tasks": [
-      "Her karede gölgenin konumunu çiz.",
-      "Gölgeyi pencereye doğru düşürebilecek ışığı bul."
+      "Üçüncü gölgenin yönünü iki güneşin gölgeleriyle karşılaştır.",
+      "Çizimdeki ayakkabıyla kendi topuğunu eşleştir.",
+      "Dört karede elin izlediği yolu takip et."
     ],
-    "dialogue": "Öğrenci panjurun hangi tarafında?",
+    "dialogue": "Ertesi öğle Mina düğmeyi bulduğunda ne yapacaksın?",
     "choices": [
       {
-        "action": "Objektifi kapat",
-        "ending": "Mavi şekil duvardan silinip kameranın içine kıvrılıyor. Akşam sınıf fotoğrafında gözlük takan her çocuğun camlarında fazladan bir yüz var."
+        "action": "Fotoğraf makinesinin kapağını tak",
+        "ending": "Panjur kapanıyor. Mavi gölge bu kez objektif kapağının çevresinden içeri sızıyor. Akşam sınıf fotoğrafını büyütüyorsun. Gözlüklü yedi çocuğun camlarında aynı yüz, yedi ayrı açıdan görülüyor. Fotoğrafları yan yana dizince Mina’nın elindeki dikdörtgenin sizin sınıfın fotoğrafı olduğunu anlıyorsun. En arkada, gözlüklerini düzeltirken yakalanmışsın."
       },
       {
-        "action": "Panjurları aç",
-        "ending": "Zeminden mavi bir ışık sütunu yükseliyor. Camın altında başka bir sınıf yukarı bakıyor. Öbür tarafta bir çocuk seni üç gölgeli çizmiş."
+        "action": "Panjuru elle açık tut",
+        "ending": "Güneş ışığı cam döşemeye vurunca alttan mavi bir ışık yükseliyor. Aşağıda bir sınıf dolusu çocuk başını kaldırıyor. Mina, tavana çizdiği pencerenin yanına bir sandalye çekmiş. Öğretmen oradaki yoklama defterini sana doğru çeviriyor. En son satırda adın, yanında küçük bir üçgen ve tam bir haftalık devamsızlık var."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "puzzle": {
-      "question": "Kamera saniyede bir kare çekiyor. İlk kareyle karanlık kare arasında kaç saniye geçer?",
+      "question": "Makine saniyede bir kare çekiyor. İlk kareyle karanlık çıkan dördüncü kare arasında kaç saniye geçti?",
       "answer": 3,
       "solution": "0 → 1 → 2 → 3"
     },
     "sideQuest": {
-      "goal": "Fazladan sıranın yerini bul",
-      "action": "Yerden gelen ışığı sıraya ulaşmadan kesmek için kâğıdı nereye koyarsın?",
+      "goal": "Boş sıraya gelen ışığı kes",
+      "action": "Mavi ışığı sıraya ulaşmadan kesmek için kâğıdı nereye serersin?",
       "investigation": {
-        "clue": "Öğrencilerden biri iki kişilik öğle yemeği getirmiş. Sandviçin birini sandalyesinin altına itiyor. Kendi yemeğine başlamak için ekmeğin kabuğunun geri gelmesini bekliyor.",
+        "clue": "Metal bileziğin arasından alttan yukarıya dar bir ışık demeti çıkıyor. Avucunu cama yaklaştırınca sıranın altındaki mavi parmaklar kayboluyor.",
         "options": [
           "Dolabın üstüne",
-          "Sıranın altına"
+          "Camla sıranın arasına"
         ],
         "answer": 1
       },
-      "discovery": "Aşağıdan mavi bir el kâğıdın çevresini çiziyor. Kâğıdı kaldırınca arkasını başka bir alfabeyle yazılmış bir ödevin kapladığını görüyorsun.",
+      "discovery": "Camın altından bir el kâğıdın çevresini tebeşirle çiziyor. Kâğıdı kaldırınca arka yüzünün yabancı bir alfabeyle doldurulduğunu görüyorsun. Her satırın başında aynı üçgen var.",
       "consequences": [
-        "Gözlüklerdeki yüz kâğıdın ilk sözcüğünü sessizce okuyor. Çocuklar hep bir ağızdan yanıtlıyor.",
-        "Ödevi camın altına kaydırıyorsun. Aralıktan bir kalem uzanıyor ve adındaki yanlışı düzeltiyor."
+        "Kâğıdı fotoğrafın yanına koyuyorsun. Yedi yansımada Mina’nın dudakları yedi farklı ses çıkaracak gibi aralanmış. Çocuklar kareleri sırayla okuyup ilk kez senin adını onun dilinde söylüyor.",
+        "Kâğıdı fiş yuvasından geri veriyorsun. Bir kalem uzanıp adının sonundaki noktayı siliyor. Üçgenin yanına küçük bir sandalye çiziyor. Ertesi gün o sıraya oturduğunda yoklama defterindeki ilk boş kareye bir işaret düşüyor."
       ]
     }
   },

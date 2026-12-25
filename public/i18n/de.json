@@ -3027,52 +3027,57 @@
     "title": "Vier Sekunden Blau",
     "genre": "Science-Fiction",
     "minutes": 10,
-    "summary": "Auf einem Planeten mit zwei Sonnen pflegen Sie die Fensterläden einer Schule. Unter jeden Schreibtisch hat ein Kind einen dritten Schatten gezeichnet.",
+    "summary": "Auf einem Planeten mit zwei Sonnen reparierst du die Rollläden der einzigen Schule. Auf dem Reparaturzettel hat ein Kind aus der zweiten Klasse unter jede Schulbank drei Schatten gezeichnet.",
     "scenes": [
-      "Zur Mittagszeit überlappen sich die beiden Sonnen für vier Sekunden. Jeder Schreibtisch sollte einen einzigen Schatten werfen. Sie stellen eine Kamera neben die Tafel und bitten die Kinder, vollkommen still zu stehen.",
-      "Ein Kind hebt die Hand. Hinten im Raum wackelt ein leerer Schreibtisch. Die Klasse hat den ganzen Vormittag damit verbracht, Papierfetzen zu falten, um sie unter das kurze Bein zu legen. Jedes Stück trägt die gleiche Zeichnung eines Fensters von außen.",
-      "Im ersten Bild kriecht ein dünner blauer Schatten unter einem Schreibtisch hervor. Im zweiten klettert es die Wand hoch. Im dritten kommt es zum Schalter. Der vierte Frame ist schwarz.",
-      "Im Dunkeln kratzt ein Stuhl über den Boden. Ein Stück Kreide rollt über den Sims und zerbricht an der gegenüberliegenden Wand. Als das Licht zurückkommt, liegen beide Stücke in der Kreideschale, eines davon warm aus einer kleinen, geballten Faust.",
-      "Das Klassenbuch enthält nun einen weiteren Namen. Eine leise Stimme hinter den Fensterläden fragt, ob es in der Nähe des Fensters sitzen kann. Die Kinder haben bereits Platz gemacht."
+      "»Die Rollläden gehen von allein runter«, hat die Lehrerin am Telefon gesagt. Als du den Schraubenzieher auspackst, schüttelt ein Mädchen in der letzten Reihe den Kopf. »Sie weiß schon, wie sie wieder hochgehen. Sie verwechselt bloß die Knöpfe.«",
+      "Zwanzig Minuten bis Mittag. Eine Sonne steht im Ostfenster, die andere gleich daneben. Beide Schatten fallen in Richtung Tafel. Der dritte auf dem Zettel zeigt zum Fenster. Du leihst dir den blauen Stift des Mädchens und machst ein Kreuz an den Anfang der Linie.",
+      "Das Kreuz liegt auf dem Metallring um eine Glasplatte im Boden, die noch aus der Zeit der Sternwarte stammt. Die Kinder haben eine leere Schulbank darübergeschoben. Unter dem kurzen Bein stecken gefaltete Zettel. Du faltest einen auf. Jemand hat das Klassenzimmer von außen gezeichnet. Über dem Fenster eine Schuhsohle.",
+      "»Warst du auf dem Dach?« Das Mädchen zeigt auf eine dreieckige Kerbe in der Sohle. »Das ist doch Ihr Absatz.« Du hebst den Fuß. Letzte Woche bist du an einer vorstehenden Schraube der Leiter hängen geblieben. Das Stück Gummi, das dabei abriss, hatte genau diese Form.",
+      "Jeden Mittag stehen die beiden Sonnen vier Sekunden lang genau hintereinander. Wenn nur ein Schatten übrig bleibt, kannst du vielleicht erkennen, zu wem der blaue gehört. Du stellst eine Kamera an die Tafel. Ein Bild pro Sekunde. Die Lehrerin ruft die Namen auf. Noch vor der letzten Zeile flüstert das Mädchen »Mina«.",
+      "Auf dem ersten Bild streckt sich ein dünner blauer Schatten unter der leeren Bank hervor. Auf dem zweiten ist er schon auf halber Höhe der Wand. Auf dem dritten berühren fünf Finger den Schalter für die Rollläden. Das vierte Bild ist schwarz.",
+      "Im Dunkeln scharrt ein Stuhl über den Boden. Du hörst ein Stück Kreide zerbrechen. Als die Sonnen auseinanderrücken und die Notbeleuchtung angeht, findest du eine Hälfte in deiner Tasche. Die andere hält eine winzige Hand unter der Glasplatte. Die Hand steht auf dem Kopf.",
+      "Das Mädchen holt zwei belegte Brote aus der Tasche. Eines schiebt es in den alten Schlitz für Beobachtungskarten neben dem Ring. Eine Brotrinde kommt zurück. Das Mädchen beißt in sein eigenes Brot. »Jetzt sind alle da.«",
+      "Du beugst dich über das Klassenbuch. Die letzte Zeile war gestern noch leer. Heute steht dort in Blau »Mina«. Hinter dem Rollladen fragt eine Stimme: »Darf ich morgen am Fenster sitzen?« Während die Kinder Platz machen, zeichnet die Hand unter dem Glas mit Kreide ein Rechteck."
     ],
-    "cast": "Schulwart",
-    "mechanic": "Bleiben Sie in Ihrer Rolle. Begründen Sie Ihre Wahl mit einem Hinweis.",
+    "cast": "Du kümmerst dich um das Schulhaus. Du warst schon dabei, als die alte Sternwarte in Klassenzimmer aufgeteilt wurde.",
+    "mechanic": "Finde heraus, von wo aus Mina das Klassenzimmer sieht.",
     "tasks": [
-      "Skizzieren Sie den Schatten in jedem Bild.",
-      "Suchen Sie das Licht, das einen Schatten zum Fenster werfen würde."
+      "Vergleiche den blauen Schatten mit den beiden Sonnenschatten.",
+      "Vergleiche die Sohle auf der Zeichnung mit deinem Absatz.",
+      "Verfolge den Weg der Hand auf den vier Bildern."
     ],
-    "dialogue": "Auf welcher Seite des Verschlusses befindet sich die Pupille?",
+    "dialogue": "Was tust du, wenn Mina morgen Mittag den Schalter findet?",
     "choices": [
       {
-        "action": "Decken Sie das Objektiv ab",
-        "ending": "Die blaue Gestalt verschwindet von der Wand und rollt sich in der Kamera zusammen. An diesem Abend hat das Klassenfoto in jeder Brille ein zusätzliches Gesicht."
+        "action": "Den Objektivdeckel aufsetzen",
+        "ending": "Die Rollläden schließen sich. Diesmal sickert der blaue Schatten am Rand des Deckels in die Kamera. Am Abend vergrößerst du das Klassenfoto. Sieben Kinder tragen Brillen. In den Gläsern siehst du dasselbe Gesicht aus sieben verschiedenen Blickwinkeln. Du legst die Vergrößerungen nebeneinander. Das Rechteck in Minas Händen ist ein Foto eurer Klasse. Ganz hinten hat sie dich erwischt, wie du deine Brille zurechtrückst."
       },
       {
-        "action": "Öffnen Sie die Fensterläden",
-        "ending": "Ein blauer Lichtstrahl steigt durch den Boden. Unterhalb der Glasscheibe schaut ein weiteres Klassenzimmer nach oben. Ein Kind auf der anderen Seite hat dich mit drei Schatten gezeichnet."
+        "action": "Die Rollläden mit der Hand oben halten",
+        "ending": "Als die Sonne auf die Glasplatte fällt, steigt ihr ein blauer Lichtstrahl entgegen. Eine ganze Schulklasse schaut von unten zu dir auf. Mina hat einen Stuhl an ein Fenster gerückt, das sie an die Decke gemalt hat. Die Lehrerin dort unten dreht das Klassenbuch zu dir. In der letzten Zeile stehen dein Name, ein kleines Dreieck und die Fehltage einer ganzen Woche."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "puzzle": {
-      "question": "Die Kamera macht ein Bild pro Sekunde. Wie viele Sekunden vergehen vom ersten bis zum schwarzen Bild?",
+      "question": "Die Kamera macht ein Bild pro Sekunde. Wie viele Sekunden vergehen vom ersten bis zum vierten, schwarzen Bild?",
       "answer": 3,
       "solution": "0 → 1 → 2 → 3"
     },
     "sideQuest": {
-      "goal": "Suchen Sie den zusätzlichen Schreibtisch",
-      "action": "Ein Blatt Papier blockiert das Licht vom Boden. Wohin muss es gehen, um den Strahl abzufangen, bevor er den Schreibtisch erreicht?",
+      "goal": "Fang das Licht vor der leeren Bank ab",
+      "action": "Wo legst du das Blatt hin, damit das blaue Licht die Bank nicht erreicht?",
       "investigation": {
-        "clue": "Ein Schüler hat zwei Mittagessen mitgebracht. Mittags schiebt sie ein Sandwich unter ihren Stuhl und wartet, bis die Kruste zurückkommt, um dann ihr eigenes zu essen.",
+        "clue": "Innerhalb des Rings steigt ein schmaler Lichtstrahl auf. Wenn du die Handfläche zum Glas senkst, verschwinden die blauen Finger unter der Bank.",
         "options": [
-          "Oben auf dem Schrank",
-          "Unter dem Schreibtisch"
+          "Oben auf den Schrank",
+          "Zwischen die Glasplatte und die Bank"
         ],
         "answer": 1
       },
-      "discovery": "Eine blaue Hand zeichnet von unten den Umriss des Papiers nach. Wenn man es anhebt, bedeckt eine Rechtschreibübung in einem anderen Alphabet die Unterseite.",
+      "discovery": "Von unten zieht eine Hand die Umrisse des Blattes mit Kreide nach. Du hebst es an. Die Rückseite ist in einer fremden Schrift beschrieben. Jede Zeile beginnt mit dem gleichen Dreieck.",
       "consequences": [
-        "Das Gesicht mit der Brille formt mit den Lippen das erste Wort auf dem Blatt. Die Kinder antworten vollkommen einstimmig.",
-        "Sie schieben die Übung unter das Glas. Ein Bleistift kommt durch die Naht und korrigiert Ihren Namen."
+        "Du legst das Blatt neben das Foto. In den sieben Spiegelungen formen Minas Lippen sieben verschiedene Laute. Die Kinder lesen sie der Reihe nach ab und sprechen zum ersten Mal deinen Namen in Minas Sprache aus.",
+        "Du schiebst das Blatt in den Schlitz zurück. Ein Bleistift kommt heraus, radiert den Punkt hinter deinem Namen weg und zeichnet einen kleinen Stuhl neben das Dreieck. Als du dich am nächsten Tag auf die Bank setzt, erscheint im ersten leeren Kästchen im Klassenbuch ein Häkchen."
       ]
     }
   },

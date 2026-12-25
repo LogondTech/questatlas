@@ -3027,52 +3027,57 @@
     "title": "Quattro secondi di azzurro",
     "genre": "Fantascienza",
     "minutes": 10,
-    "summary": "Su un pianeta con due soli mantieni le saracinesche di una scuola. Un bambino ha disegnato una terza ombra sotto ogni scrivania.",
+    "summary": "Ripari le tapparelle dell’unica scuola di un pianeta con due soli. Sul modulo per le riparazioni un bambino di seconda ha disegnato tre ombre sotto ogni banco.",
     "scenes": [
-      "A mezzogiorno i due soli si sovrappongono per quattro secondi. Ogni scrivania dovrebbe proiettare un'unica ombra. Metti una macchina fotografica accanto alla lavagna e chiedi ai bambini di rimanere perfettamente immobili.",
-      "Un bambino alza una mano. In fondo alla stanza traballa una scrivania vuota. La classe ha passato tutta la mattinata a piegare i pezzetti di carta da mettere sotto la gamba corta. Ogni ritaglio riporta lo stesso disegno di una finestra vista dall'esterno.",
-      "Nel primo fotogramma una sottile ombra blu striscia fuori da sotto una scrivania. Nella seconda si arrampica sul muro. Nella terza si raggiunge l'interruttore. Il quarto fotogramma è nero.",
-      "Nel buio una sedia raschia il pavimento. Un pezzo di gesso rotola lungo la sporgenza e si infrange contro la parete più lontana. Quando la luce ritorna, entrambi i pezzi sono nel vassoio del gesso, uno dei quali caldo da un piccolo pugno stretto.",
-      "Il registro della classe ora contiene un nome in più. Una vocina dietro le persiane chiede se può sedersi vicino alla finestra. I bambini hanno già fatto posto."
+      "«Le tapparelle si abbassano da sole», ha detto la maestra al telefono. Appena tiri fuori il cacciavite una bambina in fondo all’aula scuote la testa. «Lei sa come tirarle su. È solo che confonde i pulsanti.»",
+      "Mancano venti minuti a mezzogiorno. Dalla finestra a est si vede un sole, l’altro è lì accanto. Entrambe le ombre puntano verso la lavagna. Sul modulo la terza ombra va verso la finestra. Chiedi in prestito alla bambina la matita blu e metti una crocetta all’inizio della linea.",
+      "La crocetta cade sull’anello di metallo intorno a una lastra di vetro nel pavimento, un resto dell’osservatorio. I bambini ci hanno trascinato sopra un banco vuoto. Sotto la gamba corta hanno infilato dei foglietti ripiegati. Ne apri uno. C’è l’aula disegnata da fuori. Sopra la finestra, la suola di una scarpa.",
+      "«Sei salita sul tetto?» La bambina indica una tacca triangolare nella suola. «Quello è il suo tacco.» Alzi il piede. La settimana scorsa una vite sporgente della scala ha strappato via un triangolino di gomma. La forma è proprio quella.",
+      "Ogni giorno a mezzogiorno i due soli si sovrappongono per quattro secondi. Quando resterà un’ombra sola potrai forse capire di chi è quella blu. Metti una macchina fotografica accanto alla lavagna e la regoli su uno scatto al secondo. La maestra fa l’appello. Prima che arrivi all’ultima riga la bambina sussurra un nome. «Mina.»",
+      "Nella prima foto un’ombra blu sottile si allunga da sotto il banco vuoto. Nella seconda è già a metà parete. Nella terza cinque dita toccano l’interruttore delle tapparelle. La quarta foto è tutta nera.",
+      "Al buio una sedia striscia sul pavimento. Senti un gessetto spezzarsi in due. Quando i soli si separano e si accendono le luci di emergenza trovi una metà in tasca. L’altra è stretta in una manina capovolta sotto la lastra di vetro.",
+      "La bambina tira fuori dallo zaino due panini. Ne infila uno nella vecchia fessura per le schede di osservazione accanto all’anello. Poco dopo ne esce un pezzo di crosta. La bambina dà un morso al suo panino. «Adesso ci siamo tutti.»",
+      "Ti chini sul registro di classe. Ieri l’ultima riga era vuota. Oggi c’è scritto Mina in blu. Una voce dietro la tapparella domanda «Domani posso sedermi vicino alla finestra?» Mentre i bambini fanno posto, la mano sotto il vetro traccia un rettangolo col gesso."
     ],
-    "cast": "Custode della scuola",
-    "mechanic": "Resta nel personaggio. Motiva la scelta con un indizio.",
+    "cast": "Ti occupi della manutenzione della scuola. Eri qui già quando hanno ricavato le aule dal vecchio osservatorio.",
+    "mechanic": "Scopri da dove Mina vede l’aula.",
     "tasks": [
-      "Disegna l'ombra in ogni fotogramma.",
-      "Individua la luce che proietterebbe un'ombra verso la finestra."
+      "Confronta la direzione dell’ombra blu con quella delle ombre dei due soli.",
+      "Confronta la suola disegnata con il tuo tacco.",
+      "Segui il percorso della mano nelle quattro foto."
     ],
-    "dialogue": "Da quale lato della persiana si trova la pupilla?",
+    "dialogue": "Che farai domani a mezzogiorno quando Mina troverà l’interruttore?",
     "choices": [
       {
-        "action": "Coprire l'obiettivo",
-        "ending": "La forma blu scompare dal muro e si rannicchia all'interno della fotocamera. Quella sera la fotografia di classe ha un volto in più in ogni paio di occhiali."
+        "action": "Metti il tappo sull’obiettivo",
+        "ending": "Le tapparelle scendono. Stavolta l’ombra blu s’infiltra nella macchina lungo il bordo del tappo. La sera ingrandisci la foto di classe. Sette bambini portano gli occhiali. Nelle lenti si riflette lo stesso viso da sette angolazioni diverse. Allinei gli ingrandimenti. Il rettangolo che Mina tiene in mano è una foto della vostra classe. In fondo all’aula ci sei tu che ti sistemi gli occhiali."
       },
       {
-        "action": "Alzate le tapparelle",
-        "ending": "Un raggio di luce blu sale attraverso il pavimento. Sotto il vetro un'altra classe guarda in alto. Un bambino dall'altra parte ti ha disegnato con tre ombre."
+        "action": "Tieni alzate le tapparelle a mano",
+        "ending": "Quando la luce del sole colpisce la lastra, un fascio blu le sale incontro. Da sotto il vetro una classe intera alza gli occhi verso di te. Mina ha accostato una sedia alla finestra che ha disegnato sul soffitto. La maestra di sotto gira il registro verso di te. All’ultima riga ci sono il tuo nome, un triangolino e un’intera settimana di assenze."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "puzzle": {
-      "question": "La fotocamera scatta una foto al secondo. Quanti secondi passano dal primo scatto alla foto nera?",
+      "question": "La macchina fotografica scatta una foto al secondo. Quanti secondi passano dal primo scatto al quarto, quello tutto nero?",
       "answer": 3,
       "solution": "0 → 1 → 2 → 3"
     },
     "sideQuest": {
-      "goal": "Individua la scrivania extra",
-      "action": "Un foglio di carta blocca la luce proveniente dal pavimento. Dove deve andare per intercettare il raggio prima che raggiunga la scrivania?",
+      "goal": "Intercetta la luce diretta al banco vuoto",
+      "action": "Dove metti il foglio per fermare la luce blu prima che arrivi al banco?",
       "investigation": {
-        "clue": "Un alunno ha portato due pranzi. A mezzogiorno spinge un panino sotto la sedia e aspetta che ritorni la crosta per iniziare a mangiarlo.",
+        "clue": "Dall’interno dell’anello sale un sottile fascio di luce. Se avvicini il palmo al vetro, le dita blu sotto il banco scompaiono.",
         "options": [
-          "Sopra l'armadio",
-          "Sotto la scrivania"
+          "Sopra l’armadio",
+          "Tra la lastra di vetro e il banco"
         ],
         "answer": 1
       },
-      "discovery": "Una mano blu traccia il contorno della carta dal basso. Quando lo sollevi, un esercizio di ortografia in un altro alfabeto copre la parte inferiore.",
+      "discovery": "Da sotto, una mano traccia il contorno del foglio col gesso. Lo sollevi. Il retro è coperto di scritte in un alfabeto sconosciuto. Ogni riga comincia con lo stesso triangolo.",
       "consequences": [
-        "La faccia con gli occhiali pronuncia la prima parola sul foglio. I bambini rispondono in perfetta armonia.",
-        "Fai scivolare l'esercizio sotto il vetro. Una matita esce dalla cucitura e corregge il tuo nome."
+        "Metti il foglio accanto alla foto. In ogni riflesso le labbra di Mina articolano un suono diverso. Leggendoli in ordine i bambini pronunciano per la prima volta il tuo nome nella lingua di Mina.",
+        "Restituisci il foglio attraverso la fessura. Spunta una matita che cancella il punto dopo il tuo nome e disegna una seggiolina accanto al triangolo. Il giorno dopo, appena ti siedi al banco, nella prima casella vuota del registro compare un segno di spunta."
       ]
     }
   },

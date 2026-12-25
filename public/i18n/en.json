@@ -3027,52 +3027,57 @@
     "title": "Four seconds of blue",
     "genre": "Science fiction",
     "minutes": 10,
-    "summary": "On a planet with two suns you maintain the shutters of a school. A child has drawn a third shadow under every desk.",
+    "summary": "You look after the shutters at the only school on a planet with two suns. On the repair slip a child in the second year has drawn three shadows under every desk.",
     "scenes": [
-      "At noon the two suns overlap for four seconds. Every desk should cast a single shadow. You set a camera beside the blackboard and ask the children to stand perfectly still.",
-      "One child raises a hand. At the back of the room an empty desk is wobbling. The class has spent all morning folding scraps of paper to put under the short leg. Every scrap bears the same drawing of a window seen from the outside.",
-      "In the first frame a thin blue shadow crawls out from under a desk. In the second it climbs the wall. In the third it reaches the switch. The fourth frame is black.",
-      "In the dark a chair scrapes the floor. A piece of chalk rolls along the ledge and breaks against the far wall. When the light comes back both pieces are in the chalk tray, one of them warm from a small, tight fist.",
-      "The class register now contains one more name. A small voice behind the shutters asks if it can sit near the window. The children have already made room."
+      "‘The shutters keep coming down on their own,’ the teacher said on the phone. When you reach for a screwdriver, a girl in the back row shakes her head. ‘She knows how to open them. She just gets the buttons mixed up.’",
+      "Twenty minutes to noon. One sun hangs in the east window, the other right beside it. Both shadows point towards the blackboard. On the repair slip the third shadow points back at the window. You borrow the girl’s blue pencil and put a cross where the line begins.",
+      "The cross marks the metal ring round a glass panel left in the floor from the observatory days. The children have dragged an empty desk over it. Folded bits of paper prop up the short leg. You open one. It’s a drawing of the classroom from outside. Above the window is the sole of a shoe.",
+      "‘Were you up on the roof?’ She points to a triangular nick in the sole. ‘That’s your heel.’ You lift your foot. Last week you caught it on a screw sticking out of the ladder. A triangle of rubber came away just that shape.",
+      "Every noon the two suns overlap for four seconds. With just one shadow left, you might be able to pick out whoever made the blue one. You set a camera by the board to take one picture a second. The teacher takes the register. Before she reaches the last line the girl whispers a name. ‘Mina.’",
+      "In the first frame a thin blue shadow reaches out from under the empty desk. In the second it’s halfway up the wall. In the third five fingers touch the shutter switch. The fourth frame is black.",
+      "In the dark a chair scrapes. You hear a stick of chalk snap in two. When the suns part and the emergency lights come on, you find one half in your pocket. The other is clasped in a tiny upside-down hand under the glass floor.",
+      "The girl takes two sandwiches out of her bag. She slips one through the old slot for observation cards beside the metal ring. A crust comes back. She takes a bite of her own sandwich. ‘That’s everyone here now.’",
+      "You lean over the register. The last line was blank yesterday. Today it says Mina in blue. A voice behind the shutters asks, ‘Can I have the window seat tomorrow?’ As the children make room, the hand beneath the glass draws a rectangle in chalk."
     ],
-    "cast": "School caretaker",
-    "mechanic": "Stay in character. Cite a clue before you choose.",
+    "cast": "You take care of the school building. You were here when they divided the old observatory into classrooms.",
+    "mechanic": "Find out which way Mina sees the classroom.",
     "tasks": [
-      "Sketch the shadow in each frame.",
-      "Locate the light that would cast a shadow towards the window."
+      "Compare the blue shadow with the two cast by the suns.",
+      "Match the shoe in the drawing to your own heel.",
+      "Trace the hand’s path through the four frames."
     ],
-    "dialogue": "Which side of the shutter is the pupil on?",
+    "dialogue": "What will you do when Mina finds the switch tomorrow at noon?",
     "choices": [
       {
-        "action": "Cover the lens",
-        "ending": "The blue shape disappears from the wall and curls up inside the camera. That evening the class photograph has an extra face in every pair of spectacles."
+        "action": "Put the lens cap on",
+        "ending": "The shutters close. This time the shadow leaks into the camera round the rim of the cap. That evening you enlarge the class photo. Seven children wear glasses. In the lenses you see the same face from seven slightly different angles. You line up the enlargements. The rectangle Mina is holding is a picture of your class. Right at the back she’s caught you adjusting your glasses."
       },
       {
-        "action": "Raise the shutters",
-        "ending": "A shaft of blue light rises through the floor. Below the glass another classroom looks up. A child on the other side has drawn you with three shadows."
+        "action": "Hold the shutters open by hand",
+        "ending": "Sunlight hits the glass floor and a shaft of blue light comes up to meet it. A whole class looks up at you from below. Mina has pulled a chair up to a window she’s drawn on the ceiling. The teacher down there turns the register towards you. On the last line there’s your name, a small triangle and a whole week of absences."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "puzzle": {
-      "question": "The camera takes one frame per second. How many seconds pass from the first frame to the black frame?",
+      "question": "The camera takes one picture per second. How many seconds elapse between the first frame and the black fourth frame?",
       "answer": 3,
       "solution": "0 → 1 → 2 → 3"
     },
     "sideQuest": {
-      "goal": "Locate the extra desk",
-      "action": "A sheet of paper blocks the light from the floor. Where must it go to intercept the beam before it reaches the desk?",
+      "goal": "Block the light reaching the empty desk",
+      "action": "Where should the paper go to stop the blue light before it hits the desk?",
       "investigation": {
-        "clue": "One pupil has brought two lunches. She pushes a sandwich under her chair at noon and waits until the crust comes back to start eating her own.",
+        "clue": "A narrow beam shines upwards from inside the metal ring. As you lower your palm towards the glass the blue fingers under the desk disappear.",
         "options": [
           "On top of the cupboard",
-          "Beneath the desk"
+          "Between the glass and the desk"
         ],
         "answer": 1
       },
-      "discovery": "A blue hand traces the outline of the paper from below. When you lift it, a spelling exercise in another alphabet covers the underside.",
+      "discovery": "A hand outlines the sheet in chalk from below. You lift it. The back is covered in an unfamiliar script. Each line starts with the same triangle.",
       "consequences": [
-        "The face in the spectacles mouths the first word on the sheet. The children answer in perfect unison.",
-        "You slide the exercise under the glass. A pencil comes up through the seam and corrects your name."
+        "You lay the sheet beside the photograph. In each of the seven reflections Mina’s lips are forming a different sound. Reading them in order, the children say your name in her language for the first time.",
+        "You feed the paper back through the slot. A pencil pokes out, rubs away the full stop after your name and draws a little chair beside the triangle. Next day, as you sit at that desk, a tick appears in the first empty box in the register."
       ]
     }
   },

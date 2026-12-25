@@ -3027,52 +3027,57 @@
     "title": "Quatre secondes de bleu",
     "genre": "Science-fiction",
     "minutes": 10,
-    "summary": "Sur une planète à deux soleils, vous entretenez les volets d'une école. Un enfant a dessiné une troisième ombre sous chaque bureau.",
+    "summary": "Tu répares les volets de la seule école d’une planète à deux soleils. Sur la fiche de réparation, un enfant de deuxième année a dessiné trois ombres sous chaque pupitre.",
     "scenes": [
-      "A midi, les deux soleils se chevauchent pendant quatre secondes. Chaque bureau doit projeter une seule ombre. Vous placez une caméra à côté du tableau et demandez aux enfants de rester parfaitement immobiles.",
-      "Un enfant lève la main. Au fond de la pièce, un bureau vide vacille. La classe a passé toute la matinée à plier des bouts de papier pour les placer sous la jambe courte. Chaque morceau porte le même dessin d'une fenêtre vue de l'extérieur.",
-      "Dans la première image, une fine ombre bleue sort de sous un bureau. Dans la seconde, il escalade le mur. Dans le troisième, il atteint l'interrupteur. Le quatrième cadre est noir.",
-      "Dans le noir, une chaise gratte le sol. Un morceau de craie roule le long du rebord et se brise contre le mur du fond. Lorsque la lumière revient, les deux morceaux sont dans le bac à craie, l'un d'eux étant réchauffé par un petit poing serré.",
-      "Le registre de classe contient désormais un nom supplémentaire. Une petite voix derrière les volets demande si elle peut s'asseoir près de la fenêtre. Les enfants ont déjà fait de la place."
+      "« Les volets se baissent tout seuls », a dit la maîtresse au téléphone. Quand tu sors ton tournevis, une petite fille au dernier rang secoue la tête. « Elle sait les ouvrir. C’est juste qu’elle se trompe de bouton. »",
+      "Il est midi moins vingt. Un soleil apparaît à la fenêtre est, l’autre juste à côté. Les deux ombres s’allongent vers le tableau. La troisième sur la fiche remonte vers la fenêtre. Tu empruntes le crayon bleu de la fillette et tu fais une croix à l’endroit où commence le trait.",
+      "La croix tombe sur un cercle métallique qui entoure une dalle de verre dans le plancher, vestige de l’observatoire. Les enfants y ont poussé un pupitre vide. Des bouts de papier pliés calent le pied trop court. Tu en déplies un. C’est un dessin de la classe vue de l’extérieur. Au-dessus de la fenêtre, une semelle de chaussure.",
+      "« Tu es montée sur le toit ? » La fillette montre une entaille triangulaire dans la semelle. « C’est votre talon, là. » Tu lèves le pied. La semaine dernière, une vis qui dépassait de l’échelle a arraché un petit triangle de caoutchouc. Exactement cette forme.",
+      "Tous les midis les deux soleils se superposent pendant quatre secondes. Quand il ne restera qu’une ombre, tu verras peut-être à qui appartient la bleue. Tu installes un appareil photo près du tableau et tu le règles sur une prise par seconde. La maîtresse fait l’appel. Avant qu’elle arrive à la dernière ligne, la fillette murmure un prénom. « Mina. »",
+      "Sur la première photo, une fine ombre bleue s’étire sous le pupitre vide. Sur la deuxième, elle a grimpé jusqu’à mi-hauteur du mur. Sur la troisième, cinq doigts touchent l’interrupteur des volets. La quatrième est toute noire.",
+      "Dans le noir, une chaise racle le sol. Tu entends un bâton de craie se casser en deux. Les soleils s’écartent et l’éclairage de secours s’allume. Tu trouves une moitié dans ta poche. Sous la dalle de verre, une toute petite main à l’envers serre l’autre moitié.",
+      "La fillette tire deux sandwichs de son sac. Elle en glisse un dans l’ancienne fente réservée aux fiches d’observation à côté du cercle métallique. Un bout de croûte ressort. Elle mord dans son sandwich. « Ça y est, tout le monde est là. »",
+      "Tu te penches sur le registre d’appel. La dernière ligne était vide hier encore. Aujourd’hui on y lit « Mina » en bleu. Une voix derrière les volets demande « Demain, je pourrai m’asseoir près de la fenêtre ? » Les enfants font de la place. Sous le verre, la main trace un rectangle à la craie."
     ],
-    "cast": "Gardien d'école",
-    "mechanic": "Restez dans votre rôle. Justifiez votre choix par un indice.",
+    "cast": "Tu t’occupes de l’entretien de l’école. Tu étais déjà là quand on a découpé l’ancien observatoire en salles de classe.",
+    "mechanic": "Découvre d’où Mina voit la classe.",
     "tasks": [
-      "Esquissez l'ombre dans chaque image.",
-      "Localisez la lumière qui projetterait une ombre vers la fenêtre."
+      "Compare la direction de l’ombre bleue et celle des deux ombres des soleils.",
+      "Compare la semelle du dessin à ton talon.",
+      "Suis le trajet de la main sur les quatre photos."
     ],
-    "dialogue": "De quel côté du volet se trouve la pupille ?",
+    "dialogue": "Que feras-tu demain à midi, quand Mina trouvera l’interrupteur ?",
     "choices": [
       {
-        "action": "Couvrir l'objectif",
-        "ending": "La forme bleue disparaît du mur et se recroqueville à l’intérieur de la caméra. Ce soir-là, la photo de classe a un visage supplémentaire dans chaque paire de lunettes."
+        "action": "Mettre le bouchon sur l’objectif",
+        "ending": "Les volets se ferment. Cette fois l’ombre bleue s’infiltre dans l’appareil par le bord du bouchon. Le soir, tu agrandis la photo de classe. Sept enfants portent des lunettes. Dans leurs verres tu vois le même visage sous sept angles différents. Tu alignes les agrandissements. Le rectangle que tient Mina est une photo de ta classe. Tout au fond, on te voit en train de remonter tes lunettes."
       },
       {
-        "action": "Soulever les volets",
-        "ending": "Un rayon de lumière bleue traverse le sol. Sous la vitre, une autre classe lève les yeux. Un enfant de l’autre côté vous a dessiné avec trois ombres."
+        "action": "Retenir les volets à la main",
+        "ending": "Quand le soleil frappe la dalle, un faisceau bleu monte à sa rencontre. Une classe entière lève les yeux vers toi. Mina a tiré une chaise près d’une fenêtre qu’elle a dessinée au plafond. La maîtresse d’en bas tourne son registre vers toi. À la dernière ligne, ton nom, un petit triangle et une semaine entière d’absences."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "puzzle": {
-      "question": "La caméra prend une image par seconde. Combien de secondes séparent la première image de l’image noire ?",
+      "question": "L’appareil prend une photo par seconde. Combien de secondes séparent la première photo de la quatrième, celle qui est toute noire ?",
       "answer": 3,
       "solution": "0 → 1 → 2 → 3"
     },
     "sideQuest": {
-      "goal": "Localisez le bureau supplémentaire",
-      "action": "Une feuille de papier bloque la lumière du sol. Où doit-il aller pour intercepter le faisceau avant qu’il n’atteigne le bureau ?",
+      "goal": "Intercepte la lumière qui arrive au pupitre vide",
+      "action": "Où poser la feuille pour arrêter la lumière bleue avant qu’elle atteigne le pupitre ?",
       "investigation": {
-        "clue": "Un élève a apporté deux déjeuners. À midi, elle glisse un sandwich sous sa chaise et attend que la croûte revienne pour commencer à manger le sien.",
+        "clue": "Un mince faisceau monte de l’intérieur du cercle métallique. Quand tu approches la paume du verre, les doigts bleus disparaissent sous le pupitre.",
         "options": [
-          "Au dessus du placard",
-          "Sous le bureau"
+          "Sur le dessus de l’armoire",
+          "Entre la dalle de verre et le pupitre"
         ],
         "answer": 1
       },
-      "discovery": "Une main bleue trace le contour du papier par le bas. Lorsque vous le soulevez, un exercice d'orthographe dans un autre alphabet recouvre le dessous.",
+      "discovery": "Par en dessous, une main trace à la craie le contour de la feuille. Tu la soulèves. Le verso est couvert d’une écriture inconnue. Chaque ligne commence par le même triangle.",
       "consequences": [
-        "Le visage à lunettes prononce le premier mot sur la feuille. Les enfants répondent en parfaite unisson.",
-        "Vous glissez l’exercice sous la vitre. Un crayon passe par la couture et corrige votre nom."
+        "Tu poses la feuille à côté de la photo. Dans chaque reflet les lèvres de Mina forment un son différent. En les lisant dans l’ordre les enfants prononcent pour la première fois ton nom dans la langue de Mina.",
+        "Tu renvoies la feuille par la fente. Un crayon en sort, efface le point après ton nom et dessine une petite chaise à côté du triangle. Le lendemain, quand tu prends place au pupitre, une coche apparaît dans la première case vide du registre."
       ]
     }
   },

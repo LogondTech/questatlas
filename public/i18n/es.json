@@ -3027,52 +3027,57 @@
     "title": "Cuatro segundos de azul",
     "genre": "Ciencia ficción",
     "minutes": 10,
-    "summary": "En un planeta con dos soles mantienes las contraventanas de una escuela. Un niño ha dibujado una tercera sombra debajo de cada escritorio.",
+    "summary": "Reparas las persianas de la única escuela de un planeta con dos soles. En el parte de averías, alguien de segundo ha dibujado tres sombras debajo de cada pupitre.",
     "scenes": [
-      "Al mediodía los dos soles se superponen durante cuatro segundos. Cada escritorio debe proyectar una única sombra. Colocas una cámara al lado de la pizarra y pides a los niños que se queden completamente quietos.",
-      "Un niño levanta una mano. Al fondo de la sala se tambalea un escritorio vacío. La clase ha pasado toda la mañana doblando trozos de papel para ponerlos debajo de la pierna corta. Cada trozo lleva el mismo dibujo de una ventana vista desde el exterior.",
-      "En el primer cuadro, una fina sombra azul emerge de debajo de un escritorio. En el segundo sube la pared. En el tercero llega al interruptor. El cuarto cuadro es negro.",
-      "En la oscuridad, una silla raspa el suelo. Un trozo de tiza rueda por el borde y se rompe contra la pared del fondo. Cuando vuelve la luz, ambas piezas están en la bandeja de tiza, una de ellas caliente con un puño pequeño y apretado.",
-      "El registro de clase ahora contiene un nombre más. Una vocecita detrás de las contraventanas pregunta si puede sentarse cerca de la ventana. Los niños ya han hecho sitio."
+      "«Las persianas se bajan solas», te ha dicho la maestra por teléfono. En cuanto sacas el destornillador, una niña de la última fila niega con la cabeza. «Ella sabe subirlas. Lo que pasa es que confunde los botones».",
+      "Faltan veinte minutos para el mediodía. Por la ventana que da al este se ve un sol y, justo al lado, el otro. Las dos sombras apuntan a la pizarra. La tercera del dibujo apunta hacia la ventana. Le pides a la niña su lápiz azul y marcas con una cruz el comienzo de la línea.",
+      "La cruz cae sobre el aro de metal que rodea una losa de cristal en el suelo, un vestigio del observatorio. Los niños han arrastrado un pupitre vacío hasta colocarlo encima. Han calzado la pata corta con papelitos doblados. Desdoblas uno. Es un dibujo del aula vista desde fuera. Encima de la ventana, la suela de un zapato.",
+      "«¿Has subido al tejado?» La niña señala una muesca triangular en la suela. «Ese es su tacón». Levantas el pie. La semana pasada se te enganchó en un tornillo que sobresalía de la escalera. El trocito de goma que se desprendió tenía justo esa forma.",
+      "Todos los días a mediodía los soles se superponen durante cuatro segundos. Cuando solo quede una sombra quizá puedas averiguar de quién es la azul. Colocas una cámara junto a la pizarra y la programas para que haga una foto por segundo. La maestra pasa lista. Antes de que llegue a la última línea, la niña susurra un nombre. «Mina».",
+      "En la primera foto una sombra azul muy fina se alarga desde debajo del pupitre vacío. En la segunda ya ha subido hasta media pared. En la tercera cinco dedos tocan el interruptor de las persianas. La cuarta sale negra.",
+      "A oscuras oyes el arrastre de una silla y una tiza que se parte en dos. Cuando los soles se separan y se enciende el alumbrado de emergencia, encuentras media tiza en tu bolsillo. La otra mitad la aprieta una mano diminuta que asoma invertida al otro lado del cristal.",
+      "La niña saca dos bocadillos de la mochila. Mete uno por la vieja ranura para las fichas de observación que hay junto al aro. Al rato sale un trozo de corteza. La niña da un mordisco a su bocadillo. «Ya estamos todos».",
+      "Te inclinas sobre el registro de asistencia. Ayer la última línea estaba en blanco. Hoy pone Mina en azul. Detrás de la persiana una voz pregunta «¿Mañana puedo sentarme junto a la ventana?». Mientras los niños hacen sitio, la mano dibuja con tiza un rectángulo por debajo del cristal."
     ],
-    "cast": "Cuidador de la escuela",
-    "mechanic": "Interpreta tu papel. Justifica tu decisión con una pista.",
+    "cast": "Te encargas del mantenimiento de la escuela. Ya trabajabas aquí cuando dividieron el antiguo observatorio en aulas.",
+    "mechanic": "Descubre desde dónde ve Mina la clase.",
     "tasks": [
-      "Dibuja la sombra en cada cuadro.",
-      "Ubique la luz que proyectaría una sombra hacia la ventana."
+      "Compara la dirección de la sombra azul con la de las sombras de los dos soles.",
+      "Compara la suela del dibujo con tu tacón.",
+      "Sigue el recorrido de la mano en las cuatro fotos."
     ],
-    "dialogue": "¿De qué lado del obturador está la pupila?",
+    "dialogue": "¿Qué harás mañana a mediodía cuando Mina encuentre el interruptor?",
     "choices": [
       {
-        "action": "Cubrir la lente",
-        "ending": "La forma azul desaparece de la pared y se enrosca dentro de la cámara. Esa noche, la fotografía de la clase tiene una cara extra en cada par de gafas."
+        "action": "Ponerle la tapa al objetivo",
+        "ending": "Las persianas se cierran. Esta vez la sombra azul se cuela en la cámara por el borde de la tapa. Por la tarde amplías la foto de clase. Siete niños llevan gafas. En los cristales ves reflejada la misma cara desde siete ángulos distintos. Pones las ampliaciones en fila. El rectángulo que sostiene Mina es una foto de vuestra clase. Al fondo sales tú colocándote las gafas."
       },
       {
-        "action": "Levanta las contraventanas",
-        "ending": "Un rayo de luz azul se eleva a través del suelo. Debajo del cristal, otra clase mira hacia arriba. Un niño del otro lado te ha dibujado con tres sombras."
+        "action": "Sujetar las persianas en alto con las manos",
+        "ending": "Al dar el sol en el cristal del suelo, un haz de luz azul sube a su encuentro. Desde abajo toda una clase levanta la vista hacia ti. Mina ha arrimado una silla a una ventana que ha dibujado en el techo. La maestra de abajo vuelve el registro hacia ti. En la última línea figuran tu nombre, un triángulo pequeño y una semana entera de faltas de asistencia."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "puzzle": {
-      "question": "La cámara toma una foto por segundo. ¿Cuántos segundos pasan desde la primera foto hasta la foto negra?",
+      "question": "La cámara hace una foto por segundo. ¿Cuántos segundos pasan entre la primera y la cuarta, la que sale negra?",
       "answer": 3,
       "solution": "0 → 1 → 2 → 3"
     },
     "sideQuest": {
-      "goal": "Localiza el escritorio adicional",
-      "action": "Una hoja de papel bloquea la luz del suelo. ¿Adónde debe ir para interceptar el rayo antes de que llegue al escritorio?",
+      "goal": "Intercepta la luz que llega al pupitre vacío",
+      "action": "¿Dónde pones el papel para cortar el paso a la luz azul antes de que llegue al pupitre?",
       "investigation": {
-        "clue": "Un alumno ha traído dos almuerzos. Al mediodía, guarda un sándwich debajo de la silla y espera hasta que la corteza vuelva a formarse para empezar a comerse el suyo.",
+        "clue": "Del interior del aro sube un haz de luz estrecho. Si acercas la palma al cristal desaparecen los dedos azules de debajo del pupitre.",
         "options": [
-          "encima del armario",
-          "Debajo del escritorio"
+          "Encima del armario",
+          "Entre el cristal y el pupitre"
         ],
         "answer": 1
       },
-      "discovery": "Una mano azul traza el contorno del papel desde abajo. Al levantarlo, un ejercicio de ortografía en otro alfabeto cubre la parte inferior.",
+      "discovery": "Desde abajo una mano traza con tiza el contorno de la hoja. La levantas. Al dorso hay una página entera escrita en un alfabeto desconocido. Cada renglón empieza por el mismo triángulo.",
       "consequences": [
-        "El rostro de las gafas pronuncia la primera palabra de la hoja. Los niños responden al unísono.",
-        "Deslizas el ejercicio debajo del cristal. Un lápiz sale por la costura y corrige tu nombre."
+        "Pones la hoja junto a la foto. En cada reflejo los labios de Mina articulan un sonido distinto. Al leerlos por orden los niños pronuncian por primera vez tu nombre en la lengua de Mina.",
+        "Devuelves la hoja por la ranura. Asoma un lápiz, borra el punto al final de tu nombre y dibuja una silla junto al triángulo. Al día siguiente, en cuanto te sientas en ese pupitre, aparece una marca en la primera casilla vacía del registro."
       ]
     }
   },
