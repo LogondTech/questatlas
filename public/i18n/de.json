@@ -3089,52 +3089,56 @@
     "title": "Die Walstraße",
     "genre": "Science-Fiction",
     "minutes": 10,
-    "summary": "Ihre Fähre folgt dem aufgezeichneten Ruf eines ausgestorbenen Wals durch den Nebel. Ein zweiter Wal hat begonnen, vom Autodeck aus zu antworten.",
+    "summary": "Alle vierzig Sekunden spielt das Museum die letzte Aufnahme einer ausgestorbenen Walart ins Wasser. Noch vor der fünften Wiedergabe hörst du denselben Ruf vom Fahrzeugdeck.",
     "scenes": [
-      "Das Museum bezahlt Sie dafür, die Aufnahme auf See abzuspielen. Alle vierzig Sekunden ertönt ein tiefer Ton an der Windschutzscheibe. Heute Abend kommt der Antwortzettel bei jeder Wiederholung zehn Sekunden früher an.",
-      "Der Deckoffizier schaltet den Lautsprecher für einen Zyklus ab. In der Stille klopft eine Schnalle an die Tür des Fahrzeugdecks. Dann beginnt nacheinander jede Schnalle entlang der Reihe geparkter Lastwagen zu klopfen, vom Heck bis zum Bug.",
-      "Sie finden einen Kühlwagen mit ausgeschaltetem Motor. Im Inneren lagern Reihen von Glaszylindern Meerwasser, das auf der letzten Migrationsroute gesammelt wurde. Der nächstgelegene Zylinder vibriert stark genug, um über das Regal zu laufen.",
-      "Jedes Glasgefäß trägt ein Datum und eine Position. Die auf der Rückseite des Fährfahrplans eingezeichneten Positionen bilden eine Kurve, die an einem Küstenabschnitt endet, der jetzt vom Fährterminal abgedeckt wird. Die letzte Probe ist Frischwasser, das aus einem Wasserhahn an der Kasse entnommen wird.",
-      "Es verbleiben noch zehn Sekunden, bis die beiden Anrufe zusammenfallen. Durch das Bullauge sieht man einen dunklen Rücken aus dem Wasser aufsteigen. Es verläuft über die gesamte Länge der Fähre."
+      "Kurz vor dem Ablegen füllt dir die Frau am Fahrkartenschalter die Trinkflasche. Der Frau neben dir reicht sie ein Glas Leitungswasser. Die schreibt die Uhrzeit auf den Deckel und stellt das Glas in eine ausgepolsterte Kiste. Ihre Finger sind voller Tinte. »Das kommt ganz nach hinten ins Regal. Bloß nicht mit der ersten Reihe verwechseln.«",
+      "Du kennst sie vom Museumswagen. Letzte Woche war sie an Bord, um den Lautsprecher anzuschließen. Sie hat dir das Logbuch eines Boots gezeigt, das 1931 einem Wal gefolgt ist. Es hat auf dem Rückweg immer am selben Uferstück angelegt. Das liegt heute unter dem Fahrkartenschalter.",
+      "Als Nebel aufzieht, schaltest du den Lautsprecher ein. Alle vierzig Sekunden lässt ein tiefes Dröhnen die Brückenfenster vibrieren. Beim ersten Mal kommt dreißig Sekunden später eine Antwort vom Fahrzeugdeck. Der Decksmann bringt dir eine rostige Schnalle. Sie hat sich vom Gurt des hintersten Lastwagens gelöst. »Genau als der Ton kam.«",
+      "Beim nächsten Mal liegen nur zwanzig Sekunden zwischen Aufnahme und Antwort. Diesmal schlägt die Schnalle am mittleren Lastwagen gegen eine Stütze. Die dritte Antwort kommt zehn Sekunden später. Zuletzt siehst du die Kette der Bugrampe zittern.",
+      "Du findest die Frau vom Museum im Kühlwagen. Der Motor ist aus. Die Gläser stehen nach Datum sortiert. Darin ist Wasser von der damaligen Wanderroute. »Die sollten mit zurück in den Hafen. Seit einiger Zeit zittern sie schon, bevor der Ton vom Band kommt.« Sie stellt das Leitungswasser neben die Koordinaten der alten Anlegestelle. Als das Zittern dieses Glas erreicht, wird das Salzwasser ruhig.",
+      "Der Decksmann bittet dich, den nächsten Ruf auszusetzen. Kurz vor der nächsten Wiedergabe schaltest du den Lautsprecher ab. Die Schnallen schlagen wieder, diesmal alle zugleich. Draußen antworten die Bojen nacheinander. Mitten in der Reihe fehlt ein Ton. Aus der Lücke kommt ein dritter Ruf.",
+      "Die Frau vom Museum trägt die Fundorte der Proben auf der Rückseite eines Fahrplans ein. Der erste Punkt liegt draußen auf See. Die anderen ziehen im Bogen zur Küste. Das Leitungswasser markiert die alte Anlegestelle. Ein dunkler Rücken taucht im Wasser vor dem Bug auf. Die Frau schaut weiter aus dem Fenster. »Viel Wasser ist es ja nicht. Es kommt wohl darauf an, wo man es hineingießt.«",
+      "Noch zehn Sekunden bis zum fünften Ruf vom Band. Genau jetzt schlägt die vorderste Schnalle an. Die Antwort wartet nicht mehr auf die Aufnahme. Du blickst auf die Seekarte. Lässt du den Lautsprecher aus, hörst du den nächsten Ruf für sich. Gießt du die Gläser über dem alten Ufer aus, gelangt das Wasser bis an den letzten Punkt der Route."
     ],
-    "cast": "Fährkapitän",
-    "mechanic": "Bleiben Sie in Ihrer Rolle. Begründen Sie Ihre Wahl mit einem Hinweis.",
+    "cast": "Du führst die Nachtfähre. Unter dem Achterdeck sitzt der Unterwasserlautsprecher des Museums.",
+    "mechanic": "Folge den Rufen und bring die Fahrgäste sicher am alten Ufer vorbei.",
     "tasks": [
-      "Markieren Sie die Lücken zwischen den beiden Anrufen auf einer Uhr.",
-      "Sagen Sie voraus, wann das Deck zu vibrieren beginnt, bevor die Aufnahme abgespielt wird."
+      "Notiere den Abstand zwischen Ruf und erster Antwort.",
+      "Trag die Proben mit der Frau vom Museum in die Karte ein.",
+      "Vergleiche den Klang der Schnallen und der Bojen bei ausgeschaltetem Lautsprecher."
     ],
-    "dialogue": "Was machen Sie mit den letzten zehn Sekunden?",
+    "dialogue": "Zehn Sekunden bis zum fünften Ruf vom Band. Was tust du?",
     "choices": [
       {
-        "action": "Stoppen Sie die Aufnahme",
-        "ending": "Das Deck singt die nächste Note alleine. Eine Reihe entfernter Bojen antwortet nacheinander und markiert einen sicheren Weg zum Ufer. Du spielst die Museumskassette nie wieder ab."
+        "action": "Den Lautsprecher ausgeschaltet lassen",
+        "ending": "Ein einzelner tiefer Ruf kommt vom Deck. Im Nebel antworten die Bojen bis zum Ufer eine nach der anderen. Du zählst sie, bevor ihre Lichter zu sehen sind. Auf der Karte findest du die tiefe Durchfahrt zwischen den letzten zwei und drehst ein. Bei Tagesanbruch schreibt die Frau am Schalter »Neue Strecke bei Nebel« ins Fahrtenbuch. Du gibst dem Museum das Band zurück. Bei der nächsten Überfahrt kommt das Dröhnen aus dem Meer."
       },
       {
-        "action": "Entleeren Sie die Zylinder",
-        "ending": "Im Nebel öffnet sich ein schwarzer Kanal. Die Fähre dreht gegen das Ruder nach Süden. Im Morgengrauen beobachten die Passagiere durch die Fenster des überfluteten Decks, wie Kälber neben ihren Autos schwimmen."
+        "action": "Die Proben über dem alten Ufer ausgießen",
+        "ending": "Du gießt erst das Salzwasser hinein, dann das Leitungswasser. Ein Bogen aus Schaum bildet sich auf der Oberfläche. Du hältst die Fähre außerhalb der Ringe. Bei Tagesanbruch sehen die Fahrgäste durch die Fenster des Fahrzeugdecks drei Walkälber seewärts vorbeiziehen. Als das kleinste an der alten Anlegestelle vorbeikommt, stößt es einen kurzen Ruf aus, der in keinem Logbuch steht."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "puzzle": {
-      "question": "Die erste Antwort kommt 30 Sekunden zu spät. Welche Antwort kommt erstmals vor der Aufnahme? Geben Sie die Nummer an.",
+      "question": "Die erste Antwort kommt 30 Sekunden nach der Aufnahme. In jeder weiteren Runde kommt sie im Verhältnis zur Aufnahme 10 Sekunden früher. Welche Antwort kommt als erste vor der Aufnahme?",
       "answer": 5,
       "solution": "30 → 20 → 10 → 0 → −10"
     },
     "sideQuest": {
-      "goal": "Kartieren Sie die stille Boje",
-      "action": "Die Antwortzettel verlaufen vom Bug bis zum Heck. Welcher Rekord wird eine Lücke zwischen ihnen offenbaren?",
+      "goal": "Finde die stumme Boje",
+      "action": "An welcher Aufzeichnung erkennst du die Lücke in der Reihe?",
       "investigation": {
-        "clue": "Ein Fahrer beschwert sich darüber, dass ein tiefer Ton immer wieder die Alarmanlage seines Autos auslöst. Wenn er die Batterie abklemmt, vibriert das Lenkrad weiter.",
+        "clue": "Bei ausgeschaltetem Lautsprecher hat der Decksmann die Töne vom Bug aus notiert. Ein Fahrer hatte seine Autoalarmanlage abgeklemmt. Die Reihenfolge der Töne blieb gleich.",
         "options": [
-          "Die Gesamtzahl der Passagiere",
-          "Die Zeit jeder Antwort"
+          "An der Zahl der Fahrgäste auf dem Fahrzeugdeck",
+          "An der Uhrzeit jeder Antwort der Bojen"
         ],
         "answer": 1
       },
-      "discovery": "Ein Intervall dauert doppelt so lange wie die anderen. Die Karte zeigt eine Boje, die bei einem Sturm genau an dieser Position verloren gegangen ist. Ein dritter Ruf kommt von unten.",
+      "discovery": "Eine Pause ist doppelt so lang wie die anderen. Dort lag eine Boje, bis sie bei einem Sturm verloren ging. Der Decksmann markiert die Stelle, an der der dritte Ruf aus dem Wasser kam.",
       "consequences": [
-        "Bei der Rückfahrt lässt man eine neue Boje in die Lücke sinken. In der Abenddämmerung beginnt es vor den anderen zu singen.",
-        "Das kleinste Kalb trägt die fehlende Boje an einer Seilschlaufe. Eine Beifahrerin öffnet den Kofferraum ihres Autos und holt ein Messer heraus."
+        "Auf der Rückfahrt setzt du dort eine nummerierte Boje aus. Am nächsten Abend erreichen drei Rufe die Brücke. Der kürzeste kommt von der neuen Boje.",
+        "Neben der Schwanzflosse des kleinsten Kalbs siehst du den Lack der alten Boje. Eine Passagierin zeigt dem Decksmann die Leine. Du hältst die Fähre an, bis die Leute vom Hafen da sind. Das Kalb schwimmt davon. Hinter ihm treibt die leere Boje auf."
       ]
     }
   },

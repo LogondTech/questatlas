@@ -3089,52 +3089,56 @@
     "title": "The whale road",
     "genre": "Science fiction",
     "minutes": 10,
-    "summary": "Your ferry follows an extinct whale’s recorded call through the fog. A second whale has started answering from the car deck.",
+    "summary": "Every forty seconds the museum broadcasts the last recording of an extinct whale into the water. While you wait for the fifth playback, the same call comes from the car deck.",
     "scenes": [
-      "The museum pays you to play the recording at sea. Every forty seconds a low note rattles the windscreen. Tonight the answering note arrives ten seconds earlier on each repetition.",
-      "The deck officer cuts the loudspeaker for one cycle. In the silence a buckle taps against the door of the vehicle deck. Then every buckle along the row of parked lorries begins tapping in turn, from the stern all the way to the bow.",
-      "You find a refrigerated truck with its engine off. Inside, rows of glass cylinders hold seawater collected along the last migration route. The nearest cylinder is vibrating hard enough to walk across the shelf.",
-      "Each glass vessel carries a date and a position. Plotted on the back of the ferry timetable, the positions form a curve ending at a stretch of coast now covered by the ferry terminal. The last sample is fresh water drawn from a tap in the ticket office.",
-      "There are ten seconds left before the two calls coincide. Through the porthole you see a dark back rise out of the water. It runs the entire length of the ferry."
+      "Just before you cast off, the woman at the ticket window fills your water bottle. She hands a jar of tap water to the woman next to you, who writes the time on the lid and settles it into a foam-lined box. Her fingers are stained with ink. ‘That goes on the last shelf. We don’t want it getting mixed up with the first lot.’",
+      "You know her from the museum truck. Last week she came aboard to connect the underwater speaker. She showed you the log of a boat that followed a whale in 1931. At the end of every trip it landed at the same stretch of shore. That shoreline is under the ticket office wall now.",
+      "When the fog comes down you turn the speaker on. Every forty seconds a low hum rattles the bridge windows. The first time, an answering call comes from the car deck thirty seconds later. The deckhand brings up a rusty buckle in his palm. It fell off a strap on the rearmost lorry. ‘Went just as that sound came through.’",
+      "On the next playback the gap is twenty seconds. This time a buckle on the lorry parked in the middle hits a stanchion. The third answer comes ten seconds late. You see a last shiver run through the chain on the bow ramp.",
+      "You find the museum worker in the refrigerated truck with the motor off. She’s put the jars in date order. They hold water collected along the old migration route. ‘We were taking these back to port. Only lately they’ve been shaking before the tape even comes on.’ She puts the tap water by the coordinates for the old landing. The vibration reaches that jar. The salt water goes still.",
+      "The deckhand asks you to mute the next playback. Just before it’s due you cut the speaker. The buckles strike again, all at once. The buoys outside answer one after another. Halfway along, one sound is missing. Out in the gap a third call hangs on its own.",
+      "The museum worker marks the jars’ coordinates on the back of a timetable. The first point is out at sea. The others curve in to shore. The tap water sits at the old landing. A dark back rises in the water the bow splits. She keeps her eyes on the window. ‘There’s hardly any water in those jars. I think it matters where it goes in.’",
+      "Ten seconds to the fifth playback. Right then the forward buckle rings. The answer has stopped waiting for the tape. You look down at the chart. If you keep the speaker off, you’ll hear the next call on its own. If you pour the jars out over the old shore, you’ll return the water to the last point marked on the route."
     ],
-    "cast": "Ferry captain",
-    "mechanic": "Stay in character. Cite a clue before you choose.",
+    "cast": "You captain the night ferry. The museum’s underwater speaker is mounted beneath the stern deck.",
+    "mechanic": "Follow the answering calls and get the passengers past the old shore.",
     "tasks": [
-      "Mark the gaps between the two calls on a clock.",
-      "Predict when the deck will start to vibrate before the recording plays."
+      "Write down the delay after the first call.",
+      "Plot the water samples with the museum worker.",
+      "Compare the buckles and the buoys while the speaker is off."
     ],
-    "dialogue": "What do you do with the last ten seconds?",
+    "dialogue": "Ten seconds to the fifth playback. What do you do?",
     "choices": [
       {
-        "action": "Stop the recording",
-        "ending": "The deck sings the next note alone. A line of distant buoys answers in sequence, tracing a safe passage to shore. You never play the museum tape again."
+        "action": "Keep the speaker off",
+        "ending": "A single low call comes from the deck. The line of buoys in the fog answers all the way to shore. You count them before you see their lights. On the chart you find the deep passage between the last two and turn into it. At dawn the woman in the ticket office writes ‘New route in fog’ at the top of the log. You return the tape to the museum. Next crossing, the hum comes from the sea."
       },
       {
-        "action": "Empty the cylinders",
-        "ending": "A black channel opens in the fog. The ferry turns south against the rudder. By dawn the passengers are watching calves swim beside their cars through the windows of the flooded deck."
+        "action": "Pour the water samples over the old shore",
+        "ending": "You pour in the salt water first, then the tap water. A curve of foam rises on the surface. You keep the ferry outside the rings. At dawn the passengers watch through the deck windows as three whale calves swim past on the seaward side. When the smallest reaches the old landing, she makes a short sound that isn’t in the log."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "puzzle": {
-      "question": "The first reply is 30 seconds late. Which reply number is the first to arrive before the recording?",
+      "question": "The first reply comes 30 seconds after the recording. On every subsequent cycle the reply moves 10 seconds earlier relative to the recording. Which reply is the first to arrive before the recording?",
       "answer": 5,
       "solution": "30 → 20 → 10 → 0 → −10"
     },
     "sideQuest": {
-      "goal": "Chart the silent buoy",
-      "action": "The answering notes run from the bow to the stern. Which record will reveal a gap between them?",
+      "goal": "Locate the buoy that stays silent",
+      "action": "Which record tells you where there’s a gap in the line of buoys?",
       "investigation": {
-        "clue": "A driver complains that a low note keeps setting off the alarm on his car. When he disconnects the battery, the steering wheel keeps vibrating.",
+        "clue": "With the speaker off, the deckhand marked each sound from the bow. A driver had disconnected his car alarm. It made no difference to the order of calls.",
         "options": [
-          "The total passenger count",
-          "The time of each reply"
+          "The total number of passengers on the car deck",
+          "The time of each buoy’s reply"
         ],
         "answer": 1
       },
-      "discovery": "One interval lasts twice as long as the others. The chart shows a buoy lost in a storm at that exact position. A third call comes from beneath it.",
+      "discovery": "One interval lasts twice as long as the others. A buoy stood there until a storm took it off the chart. The deckhand marks the point where the third call came out of the water.",
       "consequences": [
-        "On the return crossing you lower a new buoy into the gap. At dusk it begins to sing before the others.",
-        "The smallest calf carries the missing buoy on a loop of rope. A passenger opens the boot of her car and takes out a knife."
+        "On the return crossing you leave a numbered buoy at that point. The next evening three calls reach the bridge. The shortest comes from the buoy you left.",
+        "You spot the buoy’s paint beside the smallest calf’s tail. The passenger who noticed the line shows the deckhand where it is. You hold the ferry still until the harbour crew arrives. The calf heads out to sea and the empty buoy bobs to the surface."
       ]
     }
   },

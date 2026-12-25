@@ -3089,52 +3089,56 @@
     "title": "La route des baleines",
     "genre": "Science-fiction",
     "minutes": 10,
-    "summary": "Votre ferry suit l’appel enregistré d’une baleine disparue à travers le brouillard. Une deuxième baleine a commencé à répondre depuis le pont des voitures.",
+    "summary": "Toutes les quarante secondes, le musée diffuse sous l’eau le dernier enregistrement d’une baleine disparue. Avant la cinquième diffusion, le même cri monte du pont-garage.",
     "scenes": [
-      "Le musée vous paie pour diffuser l'enregistrement en mer. Toutes les quarante secondes, une note grave fait vibrer le pare-brise. Ce soir, la note de réponse arrive dix secondes plus tôt à chaque répétition.",
-      "L'officier de pont coupe le haut-parleur pendant un cycle. Dans le silence, une boucle claque contre la porte du pont-garage. Puis chaque boucle le long de la rangée de camions stationnés commence à taper à tour de rôle, de la poupe jusqu'à la proue.",
-      "Vous trouvez un camion frigorifique moteur éteint. À l’intérieur, des rangées de cylindres en verre contiennent de l’eau de mer collectée le long de la dernière route de migration. Le cylindre le plus proche vibre suffisamment fort pour traverser l’étagère.",
-      "Chaque récipient en verre porte une date et une position. Reportées au dos des horaires du ferry, les positions forment une courbe se terminant sur une partie de la côte désormais couverte par le terminal du ferry. Le dernier échantillon est de l’eau fraîche prélevée au robinet de la billetterie.",
-      "Il reste dix secondes avant que les deux appels coïncident. Par le hublot, vous voyez un dos sombre sortir de l’eau. Il s'étend sur toute la longueur du ferry."
+      "Avant le départ, la guichetière remplit ta gourde. Elle donne un bocal d’eau du robinet à la femme à côté de toi. Celle-ci note l’heure sur le couvercle et cale le bocal dans une caisse garnie de mousse. Elle a les doigts tachés d’encre. « Celui-là va sur la dernière étagère. Il ne faut pas le mélanger avec les premiers. »",
+      "Tu la connais. Elle conduit le camion du musée et la semaine dernière elle est montée à bord pour brancher le haut-parleur. Elle t’a montré le journal d’un bateau qui suivait une baleine en 1931. Au retour il accostait toujours au même endroit. Ce bout de rivage est aujourd’hui sous le mur de la billetterie.",
+      "Quand le brouillard tombe, tu mets le haut-parleur en marche. Toutes les quarante secondes, un grondement fait trembler les vitres de la passerelle. À la première diffusion, le pont-garage renvoie le même cri trente secondes plus tard. Le matelot remonte avec une boucle rouillée dans le creux de la main. Elle est tombée de la sangle du camion le plus en arrière. « Au moment précis où ça a résonné. »",
+      "À la diffusion suivante, l’écart tombe à vingt secondes. Cette fois, la boucle du camion du milieu cogne contre un montant. La troisième réponse suit dix secondes après le cri. Une dernière vibration parcourt la chaîne de la rampe avant.",
+      "Tu retrouves la femme du musée dans le camion frigorifique, moteur arrêté. Elle a rangé les bocaux par date. Ils contiennent de l’eau prélevée le long de l’ancienne route migratoire. « On devait les ramener au port. Depuis quelque temps, ils vibrent avant même que la bande démarre. » Elle pose l’eau du robinet près des coordonnées du vieux débarcadère. Quand la vibration atteint ce bocal, l’eau de mer s’apaise.",
+      "Le matelot te demande de sauter la diffusion suivante. Tu coupes le haut-parleur juste avant l’heure. Les boucles cognent encore, cette fois toutes ensemble. Dehors les bouées leur répondent une à une. Au milieu de la série, il manque un son. Du vide monte un troisième cri.",
+      "La femme du musée reporte les lieux de prélèvement au dos d’une fiche d’horaires. Le premier point est au large, les autres dessinent une courbe qui ramène à la côte. L’eau du robinet marque le vieux débarcadère. Un dos sombre émerge de l’eau fendue par l’étrave. Elle garde les yeux rivés à la vitre. « Il n’y a presque pas d’eau dans ces bocaux. Mais l’endroit où on la verse doit compter. »",
+      "Dix secondes avant la cinquième diffusion. C’est alors que la boucle la plus en avant tinte. La réponse n’attend plus la bande. Tu baisses les yeux vers la carte. En laissant le haut-parleur coupé, tu entendras le prochain cri seul. Si tu vides les bocaux à l’aplomb de l’ancien rivage, l’eau rejoindra le dernier point de la route."
     ],
-    "cast": "Capitaine du ferry",
-    "mechanic": "Restez dans votre rôle. Justifiez votre choix par un indice.",
+    "cast": "Tu commandes le ferry de nuit. Le haut-parleur sous-marin du musée est fixé sous le pont arrière.",
+    "mechanic": "Suis les appels et fais passer les passagers au large de l’ancien rivage.",
     "tasks": [
-      "Marquez les écarts entre les deux appels sur une horloge.",
-      "Prédisez quand la platine commencera à vibrer avant la lecture de l'enregistrement."
+      "Note le délai entre le premier cri et la première réponse.",
+      "Reporte les lieux de prélèvement avec la femme du musée.",
+      "Compare les boucles et les bouées quand le haut-parleur est coupé."
     ],
-    "dialogue": "Que faites-vous des dix dernières secondes ?",
+    "dialogue": "Il reste dix secondes avant la cinquième diffusion. Que fais-tu ?",
     "choices": [
       {
-        "action": "Arrêter l'enregistrement",
-        "ending": "Le deck chante seul la note suivante. Une ligne de bouées lointaines répond en séquence, traçant un passage sûr vers le rivage. Vous ne passerez plus jamais la cassette du musée."
+        "action": "Laisser le haut-parleur coupé",
+        "ending": "Un seul cri grave monte du pont. Dans le brouillard les bouées répondent l’une après l’autre jusqu’au rivage. Tu les comptes avant de voir leurs feux. Sur la carte, tu repères le chenal profond entre les deux dernières et tu t’y engages. À l’aube la guichetière écrit « Nouvel itinéraire par temps de brouillard » dans le journal. Tu rends la bande au musée. À la traversée suivante, le grondement vient de la mer."
       },
       {
-        "action": "Vider les cylindres",
-        "ending": "Un canal noir s'ouvre dans le brouillard. Le ferry tourne vers le sud contre le gouvernail. À l'aube, les passagers regardent les veaux nager à côté de leurs voitures à travers les fenêtres du pont inondé."
+        "action": "Verser les prélèvements au-dessus de l’ancien rivage",
+        "ending": "Tu verses d’abord l’eau de mer, puis celle du robinet. Un arc d’écume se forme à la surface. Tu maintiens le ferry à l’extérieur des cercles. À l’aube les passagers voient, derrière les vitres du pont-garage, trois baleineaux passer côté large. À la hauteur du vieux débarcadère, le plus petit pousse un cri bref absent du journal de bord."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "puzzle": {
-      "question": "La première réponse a 30 secondes de retard. Quel est le numéro de la première réponse qui devance l’enregistrement ?",
+      "question": "La première réponse survient 30 secondes après l’enregistrement. À chaque cycle suivant, elle arrive 10 secondes plus tôt par rapport à l’enregistrement. Laquelle est la première à le précéder ?",
       "answer": 5,
       "solution": "30 → 20 → 10 → 0 → −10"
     },
     "sideQuest": {
-      "goal": "Cartographier la bouée silencieuse",
-      "action": "Les notes de réponse vont de la proue à la poupe. Quel disque révélera un écart entre eux ?",
+      "goal": "Repère la bouée qui ne répond pas",
+      "action": "Quel relevé te permet de trouver le trou dans la série ?",
       "investigation": {
-        "clue": "Un conducteur se plaint qu'une note faible ne cesse de déclencher l'alarme de sa voiture. Lorsqu'il débranche la batterie, le volant continue de vibrer.",
+        "clue": "Le haut-parleur coupé, le matelot a noté chaque son depuis la proue. Un conducteur avait débranché son alarme. L’ordre des réponses n’a pas changé.",
         "options": [
-          "Le nombre total de passagers",
-          "L'heure de chaque réponse"
+          "Le nombre total de passagers sur le pont-garage",
+          "L’heure à laquelle chaque bouée répond"
         ],
         "answer": 1
       },
-      "discovery": "Un intervalle dure deux fois plus longtemps que les autres. La carte montre une bouée perdue dans une tempête à cette position exacte. Un troisième appel vient d'en dessous.",
+      "discovery": "Un intervalle dure deux fois plus longtemps que les autres. Une bouée se trouvait là avant d’être emportée par une tempête. Le matelot marque le point d’où est sorti le troisième cri.",
       "consequences": [
-        "Au retour, vous descendez une nouvelle bouée dans la brèche. Au crépuscule, il commence à chanter avant les autres.",
-        "Le plus petit veau porte la bouée manquante sur une boucle de corde. Une passagère ouvre le coffre de sa voiture et sort un couteau."
+        "Au retour tu mouilles une bouée numérotée à cet endroit. Le lendemain soir, trois cris parviennent à la passerelle. Le plus bref vient de la bouée que tu as laissée.",
+        "Près de la queue du plus petit baleineau tu reconnais la peinture de la bouée. La passagère qui a repéré le cordage le montre au matelot. Tu maintiens le ferry à l’arrêt jusqu’à l’arrivée de l’équipe du port. Le petit regagne le large. Derrière lui, la bouée remonte, libre."
       ]
     }
   },

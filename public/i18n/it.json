@@ -3089,52 +3089,56 @@
     "title": "La strada delle balene",
     "genre": "Fantascienza",
     "minutes": 10,
-    "summary": "Il tuo traghetto segue il richiamo registrato di una balena estinta attraverso la nebbia. Una seconda balena ha cominciato a rispondere dal ponte auto.",
+    "summary": "Ogni quaranta secondi il museo diffonde sott’acqua l’ultima registrazione di una balena estinta. Prima che parta la quinta, lo stesso richiamo sale dal ponte auto.",
     "scenes": [
-      "Il museo ti paga per riprodurre la registrazione in mare. Ogni quaranta secondi una nota bassa fa tremare il parabrezza. Stasera la nota di risposta arriva dieci secondi prima ad ogni ripetizione.",
-      "L'ufficiale di coperta spegne l'altoparlante per un ciclo. Nel silenzio una fibbia picchietta contro la porta del ponte del veicolo. Poi ogni fibbia lungo la fila di camion parcheggiati comincia a battere a turno, da poppa fino a prua.",
-      "Trovi un camion frigorifero con il motore spento. All'interno, file di cilindri di vetro contengono l'acqua di mare raccolta lungo l'ultima rotta migratoria. Il cilindro più vicino vibra abbastanza forte da poter attraversare lo scaffale.",
-      "Ogni vaso di vetro porta una data e una posizione. Tracciate sul retro dell'orario dei traghetti, le posizioni formano una curva che termina in un tratto di costa ora coperto dal terminal dei traghetti. L'ultimo prelievo è l'acqua dolce prelevata da un rubinetto della biglietteria.",
-      "Mancano dieci secondi alla coincidenza delle due chiamate. Attraverso l'oblò si vede emergere dall'acqua un dorso scuro. Percorre l'intera lunghezza del traghetto."
+      "Prima di mollare gli ormeggi, la bigliettaia ti riempie la borraccia. Alla donna accanto a te passa un barattolo d’acqua del rubinetto. Lei segna l’ora sul coperchio e sistema il barattolo in una scatola imbottita. Ha le dita sporche d’inchiostro. «Questo va sull’ultimo ripiano. Non deve finire insieme ai primi.»",
+      "La conosci dal camion del museo. La settimana scorsa è salita a bordo per collegare l’altoparlante. Ti ha mostrato il giornale di una barca che nel 1931 seguiva una balena. A ogni ritorno approdava nello stesso punto. Quel tratto di costa adesso è sotto il muro della biglietteria.",
+      "Quando scende la nebbia, accendi l’altoparlante. Ogni quaranta secondi un rombo basso fa tremare i vetri della plancia. La prima volta, trenta secondi dopo, dal ponte auto arriva una risposta. Il marinaio sale con una fibbia arrugginita nel palmo. Si è staccata dalla cinghia dell’ultimo camion. «Proprio quando è arrivato quel suono.»",
+      "Alla riproduzione seguente passano venti secondi prima della risposta. Stavolta una fibbia del camion in mezzo batte contro un montante. La terza risposta tarda di dieci secondi. Vedi l’ultimo tremito percorrere la catena della rampa di prua.",
+      "Trovi la donna del museo nel camion frigo, a motore spento. Ha messo i barattoli in ordine di data. Contengono acqua raccolta lungo la vecchia rotta migratoria. «Dovevamo riportarli in porto. Da un po’ vibrano ancora prima che parta il nastro.» Mette l’acqua del rubinetto accanto alle coordinate del vecchio approdo. La vibrazione raggiunge quel barattolo. L’acqua salata torna immobile.",
+      "Il marinaio ti chiede di saltare la riproduzione successiva. Spegni l’altoparlante appena prima che parta. Le fibbie battono lo stesso, tutte insieme. Fuori, le boe rispondono una dopo l’altra. A metà della fila manca un suono. Da quel vuoto sale un terzo richiamo.",
+      "La donna del museo segna sul retro dell’orario i punti dei prelievi. Il primo è al largo. Gli altri formano un arco verso riva. L’acqua del rubinetto segna il vecchio approdo. Un dorso scuro affiora nell’acqua fenduta dalla prua. La donna non stacca gli occhi dal vetro. «In quei barattoli c’è ben poca acqua. Forse conta dove la versiamo.»",
+      "Mancano dieci secondi alla quinta riproduzione. Proprio allora la fibbia più a prua risuona. La risposta è già arrivata. Guardi la carta nautica. Se lasci spento l’altoparlante sentirai il prossimo richiamo da solo. Se versi i campioni sul vecchio approdo, l’acqua arriverà all’ultimo punto della rotta."
     ],
-    "cast": "Capitano del traghetto",
-    "mechanic": "Resta nel personaggio. Motiva la scelta con un indizio.",
+    "cast": "Comandi il traghetto notturno. L’altoparlante subacqueo del museo è montato sotto il ponte di poppa.",
+    "mechanic": "Segui i richiami e porta i passeggeri oltre la riva sommersa.",
     "tasks": [
-      "Segna gli intervalli tra le due chiamate su un orologio.",
-      "Prevedi quando il deck inizierà a vibrare prima che la registrazione venga riprodotta."
+      "Annota l’intervallo fra il primo richiamo e la risposta.",
+      "Segna sulla carta i prelievi con la donna del museo.",
+      "Confronta il suono delle fibbie con quello delle boe ad altoparlante spento."
     ],
-    "dialogue": "Cosa fare con gli ultimi dieci secondi?",
+    "dialogue": "Dieci secondi alla quinta riproduzione. Che fai?",
     "choices": [
       {
-        "action": "Interrompe la registrazione",
-        "ending": "Il mazzo canta da solo la nota successiva. Una linea di boe distanti risponde in sequenza, tracciando un passaggio sicuro verso riva. Non ascolterai mai più la cassetta del museo."
+        "action": "Lascia spento l’altoparlante",
+        "ending": "Dal ponte sale un solo richiamo grave. Nella nebbia le boe rispondono in fila fino a riva. Le conti prima di vederne le luci. Sulla carta trovi il passaggio profondo fra le ultime due e ci entri. All’alba la bigliettaia scrive «Nuova rotta con la nebbia» sul registro. Restituisci il nastro al museo. Alla traversata successiva il rombo viene dal mare."
       },
       {
-        "action": "Svuotare le bombole",
-        "ending": "Un canale nero si apre nella nebbia. Il traghetto gira a sud contro il timone. All'alba i passeggeri guardano i vitelli nuotare accanto alle loro auto attraverso i finestrini del ponte allagato."
+        "action": "Versa i campioni sopra la vecchia riva",
+        "ending": "Versi prima l’acqua salata, poi quella del rubinetto. In superficie si disegna un arco di schiuma. Tieni il traghetto fuori dai cerchi. All’alba i passeggeri vedono dai finestrini del ponte auto tre piccoli di balena passare al largo. All’altezza del vecchio approdo il più piccolo emette un richiamo breve che nel registro non c’è."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "puzzle": {
-      "question": "La prima risposta arriva con 30 secondi di ritardo. Qual è il numero della prima risposta che precede la registrazione?",
+      "question": "La prima risposta arriva 30 secondi dopo la registrazione. A ogni ciclo successivo si anticipa di 10 secondi rispetto alla registrazione. Qual è la prima risposta che la precede?",
       "answer": 5,
       "solution": "30 → 20 → 10 → 0 → −10"
     },
     "sideQuest": {
-      "goal": "Traccia la boa silenziosa",
-      "action": "Le note di risposta corrono da prua a poppa. Quale disco rivelerà un divario tra loro?",
+      "goal": "Trova la boa rimasta muta",
+      "action": "Quale annotazione rivela un vuoto nella fila delle boe?",
       "investigation": {
-        "clue": "Un automobilista si lamenta perché una nota bassa continua a far scattare l'allarme della sua auto. Quando scollega la batteria, il volante continua a vibrare.",
+        "clue": "Ad altoparlante spento il marinaio ha segnato i suoni dalla prua. Un automobilista ha staccato l’allarme della macchina. L’ordine dei richiami non è cambiato.",
         "options": [
-          "Il conteggio totale dei passeggeri",
-          "L'ora di ciascuna risposta"
+          "Il totale dei passeggeri sul ponte auto",
+          "L’ora di ciascuna risposta delle boe"
         ],
         "answer": 1
       },
-      "discovery": "Un intervallo dura il doppio degli altri. La carta mostra una boa persa durante una tempesta in quella posizione esatta. Da sotto arriva un terzo richiamo.",
+      "discovery": "Un intervallo dura il doppio degli altri. In quel punto c’era una boa che una tempesta ha strappato via. Il marinaio segna il punto da cui è salito il terzo richiamo.",
       "consequences": [
-        "Durante la traversata di ritorno si abbassa una nuova boa nel divario. All'imbrunire comincia a cantare prima degli altri.",
-        "Il vitello più piccolo trasporta la boa mancante su un anello di corda. Una passeggera apre il bagagliaio della sua auto ed estrae un coltello."
+        "Durante il ritorno lasci lì una boa numerata. La sera dopo arrivano in plancia tre richiami. Il più breve viene dalla boa che hai lasciato tu.",
+        "Accanto alla coda della balena più piccola vedi la vernice della vecchia boa. La passeggera che ha notato la cima la indica al marinaio. Tieni fermo il traghetto finché arriva la squadra del porto. Il piccolo si allontana verso il largo e la boa ormai libera torna a galla."
       ]
     }
   },

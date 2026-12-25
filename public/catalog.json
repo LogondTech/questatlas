@@ -3089,52 +3089,56 @@
     "title": "Balina yolu",
     "genre": "Bilim kurgu",
     "minutes": 10,
-    "summary": "Vapurun siste soyu tükenmiş bir balinanın ses kaydını izliyor. Araç güvertesinden ikinci bir balina cevap vermeye başladı.",
+    "summary": "Müze, artık soyu tükenmiş bir balina türünün son ses kaydını kırk saniyede bir suyun altında çalıyor. Beşinci kaydı beklerken araç güvertesinden onunla aynı sesi duyuyorsun.",
     "scenes": [
-      "Müze bu kaydı denizde çalman için sana para ödüyor. Kırk saniyede bir pes bir nota camı titretiyor. Bu gece cevap her tekrarda on saniye daha erken geliyor.",
-      "Güverte görevlisi bir seferliğine hoparlörü kapatıyor. Sessizlikte bir toka araç güvertesinin kapısına vuruyor. Ardından park etmiş kamyonların bütün tokaları kıçtan başa doğru sırayla vurmaya başlıyor.",
-      "Motoru durmuş bir soğutuculu kamyon buluyorsun. Sıra sıra cam tüplerde son göç yolundan toplanmış deniz suyu var. En yakındaki tüp titreşerek rafın kenarına ilerliyor.",
-      "Her kabın üstünde tarih ve koordinatlar var. Vapur tarifesinin arkasına noktaları işleyince iskele binasının altında kalan eski kıyıda biten bir yay çıkıyor. Son örnek tatlı su. Bilet gişesindeki musluktan alınmış.",
-      "İki sesin çakışmasına on saniye kaldı. Lombardan koyu renkli bir sırtın sudan yükseldiğini görüyorsun. Vapurun bir ucundan öbürüne uzanıyor."
+      "İskeleden ayrılmadan önce gişe memuru su şişeni doldururken yanındaki kadına da bir kavanoz su veriyor. Kadın kapağa saati yazıyor, sonra kavanozu köpüklü bir kutuya yerleştiriyor. Parmaklarının arası mürekkep içinde. «Bu son rafa gidecek. Musluk suyunu en baştakilerle karıştırma.»",
+      "Kadını müzenin kamyonundan tanıyorsun. Sualtı hoparlörünü bağlamak için önceki hafta vapura binmişti. Geçen sefer sana kayıt defterini göstermişti. 1931’de bir balinanın peşinden giden tekne, her dönüşte kıyıya aynı yerden yanaşmış. O kıyı şimdi gişe duvarının altında.",
+      "Sis başlayınca hoparlörü açıyorsun. Her kırk saniyede bir köprüüstünün camı kalın bir uğultuyla titriyor. İlkinden otuz saniye sonra güverteden cevabı geliyor. Görevli yukarıya, avucunda paslı bir toka getiriyor. En arkadaki kamyonun kayışından kendi kendine çıkmış. «Tam bu ses geldiğinde koptu.»",
+      "Kırk saniye sonraki kayıtla cevap arasında yirmi saniye var. Bu defa ortaya park etmiş kamyonun tokası yanındaki dikmeye vuruyor. Üçüncü cevap on saniye geriden geliyor. Son titreşimi ön rampanın zincirinde görüyorsun.",
+      "Müzenin görevlisini motoru durmuş soğutuculu kamyonda buluyorsun. Kavanozları tarih sırasına dizmiş. İçlerinde eski göç yolu boyunca alınmış su var. «Bunları limana götürecektik. Bir süredir kavanozlar kayıt başlamadan önce bile titriyor.» Musluk suyunun üstüne eski iskelenin koordinatlarını yazıyor. Sonra kavanozu sıranın sonuna koyuyor. Titreşim o kavanoza geldiğinde tuzlu suyun durulduğunu görüyorsun.",
+      "Güverte görevlisi bir sonraki sesi hoparlörü kapatarak dinlemeni istiyor. Dördüncü kayıt çalmadan az önce hoparlörü kapatıyorsun. Tokalar yine vuruyor. Üstelik bu defa aynı anda. Tokalardan hemen sonra kıyıdaki şamandıralar sırayla çınlıyor. Dizinin ortasında bir ses eksik. Tam o boşluktan üçüncü bir ses yükseliyor.",
+      "Müze görevlisi vapur tarifesinin arkasına kavanozların yerlerini işliyor. İlk nokta açıkta. Öbürleri sırayla kıyıya dönüyor. Musluk suyu eski kıyının son noktasında kalıyor. Pruvanın yardığı suda koyu renk bir sırt beliriyor. Müze görevlisi gözünü vapurun camından ayırmadan «O kavanozlarda bir avuç su var. Belki de döktüğümüz yer miktarından daha önemli» diyor.",
+      "Beşinci kayıt için on saniye daha var. Tam o anda en öndeki toka çalıyor. Artık cevap kaydı beklemiyor. Köprüüstündeki çizelgeye bakıp iki yol görüyorsun. Kaydı kesersen canlının bir sonraki sesini tek başına duyacaksın. Kavanozları eski kıyının üstünde denize bırakırsan çizginin son noktasına suyu da ulaştıracaksın."
     ],
-    "cast": "Vapur kaptanı",
-    "mechanic": "Rolüne gir. Karar vermeden önce ipuçlarından birini gerekçe göster.",
+    "cast": "Gece vapurunun kaptanısın. Müzenin deniz altı hoparlörü kıç güvertenin altında.",
+    "mechanic": "Sesin yönünü bulup yolcuları eski kıyının açığından güvenle geçir.",
     "tasks": [
-      "İki çağrı arasındaki süreleri kadrana işle.",
-      "Güvertenin kayıttan önce titreşeceği anı hesapla."
+      "İlk cevapla kayıt arasındaki süreyi yaz.",
+      "Müze görevlisiyle su örneklerini eski kıyı haritasına yerleştir.",
+      "Hoparlör kapalıyken tokaların ve şamandıraların sesini karşılaştır."
     ],
-    "dialogue": "Son on saniyeyi nasıl kullanacaksın?",
+    "dialogue": "Beşinci kayda on saniye var. Hangisini yapacaksın?",
     "choices": [
       {
-        "action": "Kaydı durdur",
-        "ending": "Bir sonraki notayı güverte tek başına söylüyor. Uzaktaki şamandıralar sırayla cevap verip kıyıya güvenli bir yol çiziyor. Müzenin bandını bir daha çalmıyorsun."
+        "action": "Hoparlörü kapalı tut",
+        "ending": "Güverteden gelen tek kalın sesin ardından sisin içindeki şamandıralar kıyıya doğru sırayla ötmeye başlıyor. Işıkları görmeden seslerini sayıyorsun. Haritada son iki şamandıranın arasındaki derin geçidi bulup oraya dönüyorsun. Sabah gişe memuru ilk sayfaya «Siste yeni güzergâh» yazıyor. Sen de müzeye bandı geri veriyorsun. Uğultuyu bir sonraki seferde ilk kez denizden duyuyorsun."
       },
       {
-        "action": "Tüpleri boşalt",
-        "ending": "Siste kara bir geçit açılıyor. Dümeni zorlayan vapur güneye dönüyor. Şafakta yolcular su basan güvertenin camlarından arabalarının yanında yüzen balina yavrularını seyrediyor."
+        "action": "Su örneklerini eski kıyının üstünde boşalt",
+        "ending": "Önce tuzlu örnekleri, en son musluktan alınan suyu bırakıyorsun. Su yüzünde bir yay boyunca köpük kalkıyor. Halkaların dışında bekliyorsun. Şafakta yolcular kapalı güvertenin camından üç yavrunun vapurun açığından yüzerek geçtiğini görüyor. En küçük olan eski gişenin hizasına gelince, kayıt defterinde karşılığı olmayan kısa bir ses çıkarıyor."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "puzzle": {
-      "question": "İlk cevap kayıttan 30 saniye sonra geliyor. İlk kez kaçıncı cevap kayıttan önce gelir?",
+      "question": "İlk cevap kayıttan 30 saniye sonra geliyor. Cevap her seferinde kayda göre 10 saniye erkene kayıyor. İlk kez kaçıncı cevap kayıttan önce duyulur?",
       "answer": 5,
       "solution": "30 → 20 → 10 → 0 → −10"
     },
     "sideQuest": {
-      "goal": "Sessiz şamandırayı bul",
-      "action": "Sesler baştan kıça doğru ilerliyor. Hangisini kaydedersen aradaki boşluğu fark edersin?",
+      "goal": "Cevap vermeyen şamandıranın yerini bul",
+      "action": "Şamandıra dizisinde bir boşluk olduğunu hangi kayıttan anlayabilirsin?",
       "investigation": {
-        "clue": "Bir sürücü kalın sesin arabasının alarmını çalıştırdığından yakınıyor. Akünün bağlantısını kestiğinde bile direksiyon titriyor.",
+        "clue": "Hoparlör susarken görevli pruvadan duyduğu her şamandıranın saatini not etti. Bir sürücü alarmın aküsünü ayırmıştı. Seslerin sırası değişmedi.",
         "options": [
-          "Toplam yolcu sayısını",
-          "Her cevabın geldiği anı"
+          "Araç güvertesindeki toplam yolcu sayısını",
+          "Her şamandıranın cevap verdiği anı"
         ],
         "answer": 1
       },
-      "discovery": "Bir aralık diğerlerinin iki katı sürüyor. Haritaya göre tam orada fırtınada kopan bir şamandıra varmış. Altından üçüncü bir çağrı geliyor.",
+      "discovery": "Bir bekleme aralığı ötekilerin iki katı. Orada fırtınadan sonra haritadan üstü çizilmiş bir şamandıra var. Görevli sudan üçüncü çağrıyı aldığı noktayı işaretliyor.",
       "consequences": [
-        "Dönüşte boşluğa yeni bir şamandıra bırakıyorsun. Akşam olunca ötekilerden önce o ötmeye başlıyor.",
-        "En küçük yavrunun çevresine dolanan halatın ucunda kayıp şamandıra var. Bir yolcu bagajından bıçak çıkarıyor."
+        "Dönüşte o noktaya numaralı bir şamandıra bırakıyorsun. Ertesi akşam köprüüstüne bu kez üç ayrı ses ulaşıyor. En kısası tam senin bıraktığın şamandıradan.",
+        "En küçük yavrunun kuyruğunun yanında şamandıranın boyası görünüyor. İpi ilk fark eden yolcu yerini güvertedeki görevliye gösteriyor. Limandaki ekip yetişene kadar vapuru hareketsiz tutuyorsun. Açığa dönen yavrunun ardından boş şamandıra yüzeye çıkıyor."
       ]
     }
   },

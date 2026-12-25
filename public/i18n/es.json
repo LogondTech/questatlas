@@ -3089,52 +3089,56 @@
     "title": "El camino de las ballenas",
     "genre": "Ciencia ficción",
     "minutes": 10,
-    "summary": "Su ferry sigue la llamada grabada de una ballena extinta a través de la niebla. Una segunda ballena ha empezado a responder desde la cubierta del coche.",
+    "summary": "Cada cuarenta segundos el museo emite bajo el agua la última grabación de una ballena extinta. Antes de la quinta emisión, el mismo canto sube de la cubierta de vehículos.",
     "scenes": [
-      "El museo te paga por reproducir la grabación en el mar. Cada cuarenta segundos una nota grave hace vibrar el parabrisas. Esta noche la nota de respuesta llega diez segundos antes en cada repetición.",
-      "El oficial de cubierta corta el altavoz durante un ciclo. En el silencio, una hebilla golpea la puerta de la plataforma de vehículos. Luego, cada hebilla a lo largo de la fila de camiones estacionados comienza a sonar una por una, desde la popa hasta la proa.",
-      "Encuentra un camión frigorífico con el motor apagado. En el interior, hileras de cilindros de vidrio contienen agua de mar recolectada a lo largo de la última ruta migratoria. El cilindro más cercano vibra lo suficientemente fuerte como para cruzar el estante.",
-      "Cada vaso de cristal lleva una fecha y una posición. Trazadas en la parte posterior del horario del ferry, las posiciones forman una curva que termina en un tramo de costa ahora cubierto por la terminal del ferry. La última muestra es agua fresca extraída del grifo de la taquilla.",
-      "Faltan diez segundos para que coincidan las dos llamadas. A través del ojo de buey se ve una espalda oscura que emerge del agua. Recorre toda la longitud del ferry."
+      "Antes de soltar amarras, la mujer de la taquilla te llena la cantimplora y le da un tarro de agua del grifo a la mujer que tienes al lado. Ella escribe la hora en la tapa y lo encaja en una caja acolchada. Tiene los dedos manchados de tinta. «Este va en el último estante. Que no se mezcle con los primeros».",
+      "La conoces del camión del museo. La semana pasada subió a bordo para conectar el altavoz submarino. Te enseñó el cuaderno de un barco que en 1931 siguió a una ballena. A la vuelta siempre atracaba en el mismo punto. Esa orilla queda ahora bajo el muro de la taquilla.",
+      "Cuando cae la niebla, enciendes el altavoz. Cada cuarenta segundos un zumbido grave hace temblar los cristales del puente. La primera vez llega una respuesta de la cubierta treinta segundos después. El marinero sube con una hebilla oxidada en la palma. Se ha soltado de la correa del camión de más atrás. «Justo cuando ha sonado eso».",
+      "Entre la siguiente emisión y la respuesta pasan veinte segundos. Esta vez una hebilla del camión del medio golpea un puntal. La tercera respuesta llega con diez segundos de retraso. Ves la última vibración recorrer la cadena de la rampa de proa.",
+      "Encuentras a la mujer del museo en el camión frigorífico, con el motor apagado. Ha ordenado los tarros por fecha. Contienen agua recogida a lo largo de la antigua ruta migratoria. «Íbamos a llevarlos de vuelta al puerto. Llevan un tiempo vibrando incluso antes de que arranque la cinta». Coloca el agua del grifo junto a las coordenadas del antiguo embarcadero. Cuando la vibración alcanza ese tarro, el agua salada se queda quieta.",
+      "El marinero te pide que te saltes la siguiente emisión. Apagas el altavoz poco antes de que empiece. Las hebillas vuelven a sonar, todas a la vez. Fuera, las boyas responden de una en una. A mitad de la serie falta un sonido. De ese hueco sale un tercer canto.",
+      "La mujer del museo señala los puntos de muestreo al dorso de un horario. El primero está mar adentro. Los demás trazan una curva hacia la orilla. El agua del grifo marca el antiguo embarcadero. Un lomo oscuro asoma en el agua que parte la proa. Ella no aparta los ojos del cristal. «No hay casi agua en esos tarros. Lo que importa será dónde la echamos».",
+      "Quedan diez segundos para la quinta emisión. Justo entonces repica la hebilla de más a proa. La respuesta ya se ha adelantado a la cinta. Miras la carta náutica. Si dejas el altavoz apagado, oirás el próximo canto sin interferencias. Si vacías los tarros sobre la orilla sumergida, el agua llegará al último punto de la ruta."
     ],
-    "cast": "Capitán del ferry",
-    "mechanic": "Interpreta tu papel. Justifica tu decisión con una pista.",
+    "cast": "Capitaneas el ferri nocturno. El altavoz submarino del museo está montado bajo la cubierta de popa.",
+    "mechanic": "Sigue los cantos y lleva a los pasajeros más allá de la antigua orilla.",
     "tasks": [
-      "Marca los espacios entre las dos llamadas en un reloj.",
-      "Predice cuándo comenzará a vibrar la plataforma antes de que se reproduzca la grabación."
+      "Anota cuánto tarda la primera respuesta tras el canto.",
+      "Marca en la carta dónde se recogieron las muestras.",
+      "Compara el sonido de las hebillas con el de las boyas sin el altavoz."
     ],
-    "dialogue": "¿Qué haces con los últimos diez segundos?",
+    "dialogue": "Faltan diez segundos para la quinta emisión. ¿Qué haces?",
     "choices": [
       {
-        "action": "Detener la grabación",
-        "ending": "La baraja canta sola la siguiente nota. Una línea de boyas distantes responde en secuencia, trazando un paso seguro hacia la costa. Nunca volverás a reproducir la cinta del museo."
+        "action": "Dejar el altavoz apagado",
+        "ending": "De la cubierta sube un solo canto grave. Entre la niebla las boyas responden una tras otra hasta la orilla. Las cuentas antes de ver sus luces. En la carta encuentras el paso profundo entre las dos últimas y enfilas por ahí. Al amanecer la mujer de la taquilla escribe «Nueva ruta con niebla» en el cuaderno de bitácora. Devuelves la cinta al museo. En la siguiente travesía el zumbido viene del mar."
       },
       {
-        "action": "Vaciar los cilindros",
-        "ending": "Un canal negro se abre en la niebla. El ferry gira hacia el sur contra el timón. Al amanecer, los pasajeros ven a los terneros nadar junto a sus coches a través de las ventanas de la cubierta inundada."
+        "action": "Verter las muestras sobre la antigua orilla",
+        "ending": "Echas primero el agua salada y al final la del grifo. Se forma un arco de espuma en la superficie. Mantienes el ferri fuera de los círculos. Al amanecer los pasajeros ven desde la cubierta de vehículos a tres crías de ballena que pasan por el costado de mar abierto. A la altura del antiguo embarcadero la más pequeña lanza un canto breve que no figura en el cuaderno."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "puzzle": {
-      "question": "La primera respuesta tarda 30 segundos. ¿Qué número tiene la primera respuesta que se adelanta a la grabación?",
+      "question": "La primera respuesta llega 30 segundos después de la grabación. En cada ciclo posterior la respuesta se adelanta 10 segundos con respecto a la grabación. ¿Qué número tiene la primera respuesta que precede a la grabación?",
       "answer": 5,
       "solution": "30 → 20 → 10 → 0 → −10"
     },
     "sideQuest": {
-      "goal": "Traza la boya silenciosa",
-      "action": "Las notas de respuesta van desde la proa hasta la popa. ¿Qué registro revelará una brecha entre ellos?",
+      "goal": "Localiza la boya que no responde",
+      "action": "¿Qué registro revela el hueco en la fila de boyas?",
       "investigation": {
-        "clue": "Un conductor se queja de que una nota baja sigue haciendo sonar la alarma de su coche. Cuando desconecta la batería, el volante sigue vibrando.",
+        "clue": "Con el altavoz apagado, el marinero ha anotado los sonidos que oye desde la proa. Un conductor ha desconectado la alarma del coche. El orden de las respuestas se mantiene.",
         "options": [
-          "El número total de pasajeros",
-          "El tiempo de cada respuesta."
+          "El total de pasajeros en la cubierta de vehículos",
+          "La hora a la que responde cada boya"
         ],
         "answer": 1
       },
-      "discovery": "Un intervalo dura el doble que los demás. El gráfico muestra una boya perdida en una tormenta en esa posición exacta. Una tercera llamada proviene de debajo.",
+      "discovery": "Un intervalo dura el doble que los demás. Allí había una boya que se llevó una tormenta. El marinero marca el punto del que ha salido el tercer canto.",
       "consequences": [
-        "En el cruce de regreso se baja una nueva boya al hueco. Al anochecer empieza a cantar antes que los demás.",
-        "El ternero más pequeño lleva la boya perdida atada a un lazo de cuerda. Una pasajera abre el maletero de su coche y saca un cuchillo."
+        "En la travesía de vuelta dejas allí una boya numerada. La noche siguiente llegan tres cantos al puente. El más breve viene de tu boya.",
+        "Junto a la cola de la cría más pequeña reconoces la pintura de la boya. Una pasajera que ha visto el cabo se lo señala al marinero. Mantienes el ferri quieto hasta que llega el equipo del puerto. La cría se aleja hacia mar abierto y la boya sale a flote detrás de ella."
       ]
     }
   },
