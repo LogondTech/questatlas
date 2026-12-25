@@ -283,49 +283,54 @@
     "genre": "Space",
     "year": 1961,
     "minutes": 25,
-    "summary": "Yuri Gagarin became the first human to orbit Earth. The last part of his journey took place outside the capsule.",
-    "cast": "Yuri Gagarin",
-    "mechanic": "Pause after each scene. Record what you know at that point and discuss the next step before reading the outcome.",
+    "summary": "On 12 April 1961 Yuri Gagarin went into Earth orbit. He and his spacecraft came down at separate places under separate parachutes. For the recovery teams, that meant two reports.",
+    "cast": "Vostok 1 pilot Yuri Gagarin and the teams tracking his flight from the ground. The radio and landing notes made by the players are a reconstruction.",
+    "mechanic": "Have one player follow the flight from the cabin and another keep the ground log. Record what each side can know at the time. Retell the documented outcome from both viewpoints.",
     "scenes": [
-      "At Baikonur on 12 April 1961, technicians had already strapped Gagarin into Vostok 1 when a sensor failed to confirm that the hatch was sealed. They removed the bolts and fitted the hatch again. The rocket lifted off at 06:07 universal time.",
-      "The route took the capsule beyond the reach of one ground station after another. In the cabin a small mechanical globe turned beneath a fixed pointer. While a paper map on the ground showed the intended route, the globe gave the pilot an estimate of the land passing beneath him.",
-      "Automatic controls guided the craft over the Pacific. During the return, the equipment module failed to separate cleanly. Wires still joined the two sections and the capsule spun as it encountered thicker air. The connections finally broke and the heat shield turned into the airflow.",
-      "The descent module was a sphere with its weight distributed unevenly. Once free to turn on its own, it could settle with the heavy side forward. Inside, Gagarin still had to make the transition from passenger in a sealed spacecraft to parachutist in the open air.",
-      "At an altitude of about seven kilometres Gagarin ejected. The capsule and its passenger came down under separate parachutes near the Volga. The flight lasted 108 minutes. A woman and a young girl were among the first people to see the man in the orange suit."
+      "The hatch was shut and Yuri Gagarin was strapped into his seat in Vostok 1. At Baikonur a contact indicator failed to confirm that the hatch had seated properly. Technicians removed the screws and fitted it again. While he waited, Gagarin asked for music over the radio. For the ground team the most important thing was what happened to the indicator.",
+      "On 12 April 1961 the rocket rose at 06:07 Universal Time. After the last stage separated, Gagarin was in orbit. In the radio log his call sign was Kedr, meaning cedar. As one ground station lost him over the horizon, the next began its record with a new time.",
+      "Gagarin could eat and drink while weightless. In his debrief he recalled letting go of his notebook and pencil. Both floated in the cabin, but the little fastening on the pencil came loose. When he needed to write the next entry he found the book. The pencil was gone. From then on the radio and the tape recorder would matter more.",
+      "The two parts of the spacecraft were nearing the end of a shared journey. One was the spherical descent capsule with Gagarin inside. The other was the equipment module. Off the west coast of Africa the automatic system turned the spacecraft to brake. The equipment module was due to separate after the burn.",
+      "The connection stayed in place. A bundle of wires held the two sections together. Gagarin recalled seeing Earth, the horizon and the sky in turn through the window. As the craft spun he recorded what he was seeing. The operator on Earth couldn’t hear him at that point. In the ground log there was a time for the next event, and little else to go on.",
+      "On reentry the remaining wires parted. Once the modules were free of each other, the capsule swung into its reentry attitude with its heat-protected side towards the oncoming air. About seven kilometres above the ground, the hatch came away. Gagarin left the craft in the ejection seat and then descended on his own parachute. The capsule kept coming down under a separate canopy.",
+      "On the way down Gagarin recognised the Volga, the railway bridge and the spit jutting into the river. He’d trained with a parachute in the area. A person watching the capsule fall couldn’t know what the pilot was looking at. On a search map there were two lines now, one for the capsule and one for Gagarin.",
+      "Gagarin landed in the fields near Smelovka in the Saratov region. He saw a woman approaching with a girl. He wanted to find a telephone and tell the people waiting for him that he had landed safely. People at the nearby field camp had already heard about the flight on the radio. About 108 minutes had passed between liftoff and the pilot’s landing."
     ],
     "tasks": [
-      "Why would a search party need to look for two landing sites?"
+      "Separate the hatch check before launch from the hatch release on descent.",
+      "Put the braking burn, module separation and pilot’s exit in order.",
+      "Log the location of the capsule separately from the location of the pilot."
     ],
-    "dialogue": "Why would a search party need to look for two landing sites?",
+    "dialogue": "Recovery gets word that the capsule is down. What would let you report that the pilot is safe?",
     "choices": [
       {
-        "action": "Up close",
-        "ending": "The empty seat in the capsule was part of the landing plan. Vostok could not cushion the impact sufficiently for a person inside."
+        "action": "Follow the pilot from cabin to field",
+        "ending": "One of the first useful landmarks after Gagarin left the capsule was the railway bridge. Mark it and the bend of the river on your sketch. Put the spacecraft on a separate line. When you tell the story, end the last paragraph with a message. Gagarin looked for a telephone because the people who could see him from the fields and the team awaiting him in Moscow didn’t yet know the same things."
       },
       {
-        "action": "In perspective",
-        "ending": "From the fields near the village of Smelovka the historic flight ended with an unfamiliar visitor who needed a telephone to report his arrival."
+        "action": "Complete both landing entries at the recovery desk",
+        "ending": "Assume you have the position of the capsule. Write ‘spacecraft located’ on the map. Leave the second line blank. When the ground party confirms the pilot’s safety, enter his name and the location on that line. The empty seat makes sense when you look back at the planned descent. The two reports together let your recovery team call the search complete."
       }
     ],
-    "source": "https://en.wikipedia.org/wiki/Vostok_1",
+    "source": "https://www.nasa.gov/wp-content/uploads/static/history/SP-4408pt1.pdf#page=299",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
     "genres": [],
     "sideQuest": {
-      "goal": "Separate the two landing reports",
-      "action": "What carried Gagarin through the last part of his descent?",
+      "goal": "Find out what the empty seat means",
+      "action": "If the capsule is empty, which evidence can confirm how the pilot reached the ground?",
       "investigation": {
-        "clue": "On the way down, the paths of the passenger and the vehicle diverged. A report that the capsule had reached the ground could no longer answer the question everyone at home was asking.",
+        "clue": "The landing plan shows two separate parachutes. Gagarin later described the bridge over the Volga he saw on the way down and his search for a telephone after landing.",
         "options": [
-          "His own parachute",
-          "The seat inside the capsule"
+          "Field reports and the pilot’s account of his own parachute descent",
+          "Only the deployment of the capsule’s parachute"
         ],
         "answer": 0
       },
-      "discovery": "The capsule landed under its own canopy. Gagarin had already left it. A recovery team could find an empty spacecraft even after a successful flight.",
+      "discovery": "The flight record describes the exit at about seven kilometres, Gagarin’s parachute landing and the separate landing of the capsule. Your search form needs a box for each of them.",
       "consequences": [
-        "A search radius drawn around the capsule alone would have left the pilot outside the centre of the search.",
-        "A single dot on a museum map conceals two journeys. The label now distinguishes the landing of the pilot from that of Vostok."
+        "You describe the river and bridge from Gagarin’s account to the ground team. A second search point goes on the map beside the landing point of the empty capsule.",
+        "You make two labels for the exhibition. The one for the pilot mentions the telephone he needed. The one for the capsule identifies the empty seat and the separate parachute."
       ]
     }
   },

@@ -283,49 +283,54 @@
     "genre": "Espace",
     "year": 1961,
     "minutes": 25,
-    "summary": "Youri Gagarine est devenu le premier humain à orbiter autour de la Terre. La dernière partie de son voyage s'est déroulée à l'extérieur de la capsule.",
-    "cast": "Yuri Gagarin",
-    "mechanic": "Après chaque scène, notez ce que vous savez et discutez de la suite avant de lire le dénouement.",
+    "summary": "Le 12 avril 1961, Youri Gagarine se place en orbite autour de la Terre. Au retour, la capsule et le pilote touchent terre à deux endroits sous deux parachutes. Les équipes de récupération doivent donc attendre deux nouvelles distinctes.",
+    "cast": "Youri Gagarine, pilote de Vostok 1, et les équipes qui suivent le vol depuis le sol. Les relevés radio et les rapports d’atterrissage rédigés par les joueurs sont des reconstitutions.",
+    "mechanic": "Un joueur suit le vol depuis la cabine, l’autre tient le journal au sol. Inscrivez ce que chacun peut savoir au moment où la scène se déroule. Racontez l’issue documentée des deux points de vue.",
     "scenes": [
-      "À Baïkonour, le 12 avril 1961, les techniciens avaient déjà attaché Gagarine dans Vostok 1 lorsqu'un capteur n'a pas réussi à confirmer que l'écoutille était scellée. Ils ont retiré les boulons et remonté la trappe. La fusée a décollé à 06h07, temps universel.",
-      "L’itinéraire a amené la capsule hors de portée d’une station au sol après l’autre. Dans la cabine, un petit globe mécanique tournait sous une aiguille fixe. Tandis qu'une carte papier au sol indiquait l'itinéraire prévu, le globe donnait au pilote une estimation du terrain passant sous lui.",
-      "Des commandes automatiques guidaient l'engin au-dessus du Pacifique. Lors du retour, le module d'équipement ne s'est pas séparé proprement. Des fils reliaient toujours les deux sections et la capsule tournait lorsqu'elle rencontrait de l'air plus épais. Les connexions ont finalement rompu et le bouclier thermique s'est transformé en flux d'air.",
-      "Le module de descente était une sphère dont le poids était inégalement réparti. Une fois libre de tourner tout seul, il pourrait s'installer avec le côté lourd vers l'avant. À l’intérieur, Gagarine devait encore passer du statut de passager dans un vaisseau spatial scellé à celui de parachutiste en plein air.",
-      "À une altitude d'environ sept kilomètres, Gagarine s'est éjecté. La capsule et son passager sont descendus sous parachutes séparés près de la Volga. Le vol a duré 108 minutes. Une femme et une jeune fille ont été parmi les premières personnes à apercevoir l’homme au costume orange."
+      "L’écoutille de Vostok 1 est fermée et Youri Gagarine est sanglé à son siège. À Baïkonour, un contact ne confirme pas que l’écoutille est bien en place. Les techniciens retirent les vis et la remettent en place. Pendant qu’il attend, Gagarine demande de la musique à la radio. Pour les équipes au sol, c’est le changement d’état du voyant qui compte.",
+      "Le 12 avril 1961, la fusée décolle à 6 h 07, temps universel. Une fois le dernier étage largué, Gagarine est en orbite. Dans le journal des transmissions son indicatif est Kedr, qui signifie cèdre. Quand il disparaît sous l’horizon d’une station, la suivante ouvre son relevé à une nouvelle heure.",
+      "En apesanteur, Gagarine arrive à manger et à boire. Dans son récit après le vol, il explique qu’il a lâché son cahier et son crayon. Les deux ont flotté dans la cabine, mais l’attache du crayon s’est desserrée. Pour l’observation suivante, il retrouve le cahier. Le crayon a disparu. La radio et le magnétophone vont désormais prendre le relais.",
+      "Les deux parties du vaisseau approchent de la fin de leur trajet commun. D’un côté, la capsule sphérique dans laquelle se trouve Gagarine. De l’autre, le module d’équipement. Au large de la côte occidentale de l’Afrique, l’automatisme oriente le vaisseau pour le freinage. Après cette manœuvre, le module d’équipement doit se séparer.",
+      "Un faisceau de câbles maintient les deux parties ensemble. Gagarine racontera qu’il a vu tour à tour la Terre, l’horizon puis le ciel par le hublot. Alors que le vaisseau tourne, il enregistre ses observations sur bande. L’opérateur au sol ne l’entend pas à cet instant. Il a dans son journal l’heure prévue du prochain événement et très peu d’informations sur ce qui se passe à bord.",
+      "À la rentrée dans l’atmosphère, les derniers câbles cèdent. Libérée, la capsule s’oriente avec son côté protégé contre la chaleur face à l’écoulement de l’air. À environ sept kilomètres du sol, l’écoutille est larguée. Gagarine quitte la capsule sur son siège éjectable puis descend sous son propre parachute. La capsule poursuit la descente sous une voilure distincte.",
+      "En descendant, Gagarine reconnaît la Volga, le pont ferroviaire et une langue de terre qui s’avance dans le fleuve. Il s’est entraîné au saut en parachute dans cette région. Une personne qui suit des yeux la capsule ne peut pas savoir quels repères le pilote vient de reconnaître. Sur le plan des recherches il faut maintenant deux tracés, un pour la capsule et un pour son passager.",
+      "Gagarine atterrit dans les champs près de Smelovka, dans la région de Saratov. Il voit s’approcher une femme avec une fillette. Il cherche un téléphone pour annoncer qu’il est sain et sauf. Dans le camp agricole voisin, la nouvelle du vol est déjà passée à la radio. Environ 108 minutes se sont écoulées depuis le décollage."
     ],
     "tasks": [
-      "Pourquoi une équipe de recherche devrait-elle rechercher deux sites d'atterrissage ?"
+      "Distinguez la vérification de l’écoutille avant le départ de son largage à la descente.",
+      "Classez le freinage, la séparation du module et l’éjection du pilote dans l’ordre.",
+      "Inscrivez le lieu d’atterrissage de la capsule séparément de celui du pilote."
     ],
-    "dialogue": "Pourquoi une équipe de recherche devrait-elle rechercher deux sites d'atterrissage ?",
+    "dialogue": "On vient de signaler que la capsule est au sol. De quelle information avez-vous besoin pour annoncer que le pilote est sain et sauf ?",
     "choices": [
       {
-        "action": "Au premier plan",
-        "ending": "Le siège vide dans la capsule faisait partie du plan d’atterrissage. Vostok n'a pas pu amortir suffisamment l'impact pour une personne à l'intérieur."
+        "action": "Suivre le pilote de la cabine au champ",
+        "ending": "Après sa sortie, le pont ferroviaire est l’un des premiers repères utiles à Gagarine. Placez-le sur votre croquis avec le méandre de la Volga. Gardez le trajet de la capsule à part. Terminez votre récit par un message. Gagarine cherchait un téléphone parce que les gens qui pouvaient le voir dans les champs et ceux qui l’attendaient à Moscou ne savaient pas encore la même chose."
       },
       {
-        "action": "Avec du recul",
-        "ending": "Depuis les champs près du village de Smelovka, le vol historique s'est terminé avec un visiteur inconnu qui avait besoin d'un téléphone pour signaler son arrivée."
+        "action": "Compléter les deux rapports au sol",
+        "ending": "Supposez que vous connaissez la position de la capsule. Inscrivez « Capsule retrouvée » sur votre carte. Laissez la deuxième ligne vide. Quand les secours confirment que le pilote est en sécurité, ajoutez son nom et sa position. Le siège vide figurait dans le déroulement prévu de la descente. Les deux rapports réunis permettent de clore les recherches."
       }
     ],
-    "source": "https://en.wikipedia.org/wiki/Vostok_1",
+    "source": "https://www.nasa.gov/wp-content/uploads/static/history/SP-4408pt1.pdf#page=299",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
     "genres": [],
     "sideQuest": {
-      "goal": "Séparez les deux rapports d'atterrissage",
-      "action": "Qu’est-ce qui a porté Gagarine jusqu’à la fin de sa descente ?",
+      "goal": "Vérifiez ce que signifie le siège vide",
+      "action": "La capsule est vide. Quelle observation peut confirmer comment le pilote a touché terre ?",
       "investigation": {
-        "clue": "Lors de la descente, les chemins du passager et du véhicule ont divergé. L’annonce selon laquelle la capsule avait atteint le sol ne pouvait plus répondre à la question que tout le monde se posait à la maison.",
+        "clue": "Le plan d’atterrissage prévoit deux parachutes. Gagarine a décrit après son vol le pont sur la Volga vu en descendant et sa recherche d’un téléphone au sol.",
         "options": [
-          "Son propre parachute",
-          "Le siège à l'intérieur de la capsule"
+          "Les observations au sol et le récit du pilote sur sa descente en parachute",
+          "La seule ouverture du parachute de la capsule"
         ],
         "answer": 0
       },
-      "discovery": "La capsule a atterri sous sa propre verrière. Gagarine l'avait déjà quitté. Une équipe de récupération pourrait retrouver un vaisseau spatial vide même après un vol réussi.",
+      "discovery": "Les relevés du vol indiquent la sortie à environ sept kilomètres du sol, l’atterrissage du pilote en parachute et l’arrivée séparée de la capsule. Prévoyez deux cases sur la fiche de recherche.",
       "consequences": [
-        "Un rayon de recherche tracé autour de la capsule seule aurait laissé le pilote en dehors du centre de la recherche.",
-        "Un seul point sur un plan de musée cache deux voyages. L'étiquette distingue désormais l'atterrissage du pilote de celui du Vostok."
+        "Vous décrivez le fleuve et le pont d’après le récit de Gagarine. Sur le croquis des secours un deuxième point apparaît à côté de la capsule vide.",
+        "Vous préparez deux cartons pour l’exposition. Celui du pilote évoque le téléphone qu’il cherchait. Celui de la capsule signale le siège vide et le parachute séparé."
       ]
     }
   },

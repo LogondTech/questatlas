@@ -283,49 +283,54 @@
     "genre": "Espacio",
     "year": 1961,
     "minutes": 25,
-    "summary": "Yuri Gagarin se convirtió en el primer ser humano en orbitar la Tierra. La última parte de su viaje transcurrió fuera de la cápsula.",
-    "cast": "Yuri Gagarin",
-    "mechanic": "Deteneos después de cada escena. Anotad lo que sabéis y debatid el siguiente paso antes de leer el desenlace.",
+    "summary": "El 12 de abril de 1961 Yuri Gagarin entra en órbita terrestre. Al regresar, la cápsula y el piloto tocan tierra en lugares distintos bajo dos paracaídas. Para los equipos de rescate, eso supone dos avisos por separado.",
+    "cast": "Yuri Gagarin, piloto de la Vostok 1, y los equipos de seguimiento en tierra. Las notas de radio y de aterrizaje que toman los jugadores son una reconstrucción.",
+    "mechanic": "Un jugador sigue el vuelo desde la cabina y otro lleva el registro en tierra. Apuntad lo que cada parte puede saber en cada escena. Contad el desenlace documentado desde los dos puntos de vista.",
     "scenes": [
-      "En Baikonur, el 12 de abril de 1961, los técnicos ya habían amarrado a Gagarin al Vostok 1 cuando un sensor no pudo confirmar que la escotilla estaba sellada. Quitaron los tornillos y volvieron a colocar la trampilla. El cohete despegó a las 06:07 hora universal.",
-      "La ruta llevó a la cápsula fuera del alcance de una estación terrestre tras otra. En la cabina, un pequeño globo mecánico giraba bajo una aguja fija. Mientras que un mapa de papel en tierra mostraba la ruta prevista, el globo le daba al piloto una estimación de la tierra que pasaba debajo de él.",
-      "Los controles automáticos guiaron la nave sobre el Pacífico. Durante el regreso, el módulo del equipo no logró separarse limpiamente. Los cables todavía unían las dos secciones y la cápsula giraba al encontrar aire más denso. Las conexiones finalmente se rompieron y el escudo térmico se convirtió en flujo de aire.",
-      "El módulo de descenso era una esfera con su peso distribuido de manera desigual. Una vez libre para girar por sí solo, podría asentarse con el lado pesado hacia adelante. En el interior, Gagarin todavía tenía que hacer la transición de pasajero en una nave espacial sellada a paracaidista al aire libre.",
-      "A una altitud de unos siete kilómetros Gagarin fue expulsado. La cápsula y su pasajero cayeron en paracaídas separados cerca del Volga. El vuelo duró 108 minutos. Una mujer y una joven estuvieron entre las primeras personas en ver al hombre del traje naranja."
+      "La escotilla de la Vostok 1 está cerrada y Yuri Gagarin, sujeto al asiento. En Baikonur, un contacto no confirma que la escotilla haya encajado. Los técnicos quitan los tornillos y la vuelven a colocar. Mientras espera, Gagarin pide música por radio. El equipo de tierra está pendiente de que el indicador confirme el cierre.",
+      "El 12 de abril de 1961 el cohete despega a las 6:07, tiempo universal. Al separarse la última etapa, Gagarin está en órbita. En el registro de radio su indicativo es Kedr, que significa cedro. En cuanto una estación de tierra lo pierde por el horizonte, la siguiente inicia su registro con una hora nueva.",
+      "En ingravidez, Gagarin puede comer y beber. En su relato posterior cuenta que soltó el cuaderno y el lápiz. Los dos quedaron flotando en la cabina, pero se aflojó la pequeña sujeción del lápiz. Para el siguiente apunte encuentra el cuaderno. El lápiz no aparece. A partir de entonces la radio y la grabadora cobran más importancia.",
+      "Las dos partes de la nave están a punto de llegar al final del trayecto que comparten. Por un lado está la cápsula esférica de descenso, con Gagarin dentro. Por otro, el módulo de servicio. Frente a la costa occidental de África el sistema automático orienta la nave para el frenado. Tras la maniobra, el módulo debería separarse.",
+      "Un haz de cables mantiene unidas las dos secciones. Gagarin contará después que vio pasar por la ventanilla la Tierra, el horizonte y el cielo. Mientras la nave gira, graba lo que está viendo. El operador en tierra no puede oírlo en ese momento. En el registro tiene la hora prevista del siguiente paso y poco más para saber qué ocurre a bordo.",
+      "Al entrar en la atmósfera se rompen los cables que quedan. Una vez libre del módulo, la cápsula se orienta con el lado protegido del calor de cara al aire. A unos siete kilómetros de altura se desprende la escotilla. Gagarin sale en el asiento eyectable y luego baja con su propio paracaídas. La cápsula sigue cayendo bajo un paracaídas aparte.",
+      "En el descenso Gagarin reconoce el Volga, un puente ferroviario y una lengua de tierra que se adentra en el río. Se había entrenado en paracaídas en esa región. Quien ve bajar la cápsula no sabe qué referencias acaba de reconocer el piloto. Ahora hay que poner dos trayectos en el mapa de búsqueda.",
+      "Gagarin aterriza en los campos de Smelovka, en la región de Sarátov. Ve acercarse a una mujer con una niña. Busca un teléfono para avisar de que ha llegado sano y salvo. En el campamento agrícola cercano ya han oído por radio la noticia del vuelo. Entre el despegue y el aterrizaje del piloto han pasado unos 108 minutos."
     ],
     "tasks": [
-      "¿Por qué un grupo de búsqueda necesitaría buscar dos sitios de destino?"
+      "Distinguid la comprobación de la escotilla antes del despegue de su apertura en el descenso.",
+      "Ordenad el frenado, la separación del módulo y la salida del piloto.",
+      "Anotad por separado dónde ha caído la cápsula y dónde ha aterrizado Gagarin."
     ],
-    "dialogue": "¿Por qué un grupo de búsqueda necesitaría buscar dos sitios de destino?",
+    "dialogue": "Los equipos de rescate reciben el aviso de que la cápsula ha tocado tierra. ¿Qué información falta para anunciar que el piloto está a salvo?",
     "choices": [
       {
-        "action": "De cerca",
-        "ending": "El asiento vacío en la cápsula formaba parte del plan de aterrizaje. Vostok no pudo amortiguar el impacto lo suficiente para una persona dentro."
+        "action": "Seguir al piloto de la cabina al campo",
+        "ending": "Al salir de la cápsula, una de las primeras referencias que le sirvieron a Gagarin fue el puente ferroviario. Marcad en el croquis el puente y la curva del río. Dejad la cápsula en un trayecto aparte. Terminad vuestro relato con un mensaje. Gagarin buscaba un teléfono porque quienes lo veían en el campo y quienes esperaban su llegada en Moscú no tenían todavía la misma noticia."
       },
       {
-        "action": "En perspectiva",
-        "ending": "Desde los campos cercanos al pueblo de Smelovka, el histórico vuelo terminó con un visitante desconocido que necesitaba un teléfono para informar de su llegada."
+        "action": "Completar los dos avisos en tierra",
+        "ending": "Imaginad que ya tenéis la posición de la cápsula. Escribid «Cápsula localizada» en el mapa. Dejad en blanco la segunda línea. Cuando el equipo de rescate confirme que el piloto está a salvo, anotad su nombre y el lugar. En el procedimiento de descenso estaba previsto que el asiento terminara vacío. Con ambos avisos podéis dar por terminada la búsqueda."
       }
     ],
-    "source": "https://en.wikipedia.org/wiki/Vostok_1",
+    "source": "https://www.nasa.gov/wp-content/uploads/static/history/SP-4408pt1.pdf#page=299",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
     "genres": [],
     "sideQuest": {
-      "goal": "Separe los dos informes de aterrizaje.",
-      "action": "¿Qué impulsó a Gagarin durante la última parte de su descenso?",
+      "goal": "Aclarad qué significa el asiento vacío",
+      "action": "Si la cápsula está vacía, ¿qué prueba puede confirmar cómo llegó a tierra el piloto?",
       "investigation": {
-        "clue": "Durante el descenso, los caminos del pasajero y del vehículo se separaron. Un informe de que la cápsula había llegado al suelo ya no podía responder a la pregunta que todos se hacían en casa.",
+        "clue": "El plan de descenso incluía dos paracaídas. Más tarde Gagarin describió el puente que vio sobre el Volga y la búsqueda de un teléfono al aterrizar.",
         "options": [
-          "Su propio paracaídas",
-          "El asiento dentro de la cápsula."
+          "Los informes en tierra y el relato del descenso con su propio paracaídas",
+          "Solo la apertura del paracaídas de la cápsula"
         ],
         "answer": 0
       },
-      "discovery": "La cápsula aterrizó bajo su propia cubierta. Gagarin ya lo había abandonado. Un equipo de recuperación podría encontrar una nave espacial vacía incluso después de un vuelo exitoso.",
+      "discovery": "En los registros del vuelo constan la salida a unos siete kilómetros de altura, el descenso de Gagarin en paracaídas y el aterrizaje separado de la cápsula. En el formulario de búsqueda hacen falta dos casillas.",
       "consequences": [
-        "Un radio de búsqueda trazado alrededor de la cápsula habría dejado al piloto fuera del centro de la búsqueda.",
-        "Un solo punto en el mapa de un museo esconde dos viajes. La etiqueta distingue ahora el aterrizaje del piloto del de Vostok."
+        "Describís al equipo de tierra el río y el puente del relato de Gagarin. Junto a la posición de la cápsula vacía, marcáis un segundo punto de búsqueda.",
+        "Para la exposición preparáis dos cartelas. En la del piloto mencionáis que buscó un teléfono. En la de la cápsula, el asiento vacío y su paracaídas independiente."
       ]
     }
   },

@@ -283,49 +283,54 @@
     "genre": "Spazio",
     "year": 1961,
     "minutes": 25,
-    "summary": "Yuri Gagarin è diventato il primo essere umano a orbitare attorno alla Terra. L'ultima parte del suo viaggio si è svolta fuori dalla capsula.",
-    "cast": "Yuri Gagarin",
-    "mechanic": "Fermatevi dopo ogni scena. Annotate ciò che sapete e discutete il passo successivo prima di leggere l’esito.",
+    "summary": "Il 12 aprile 1961 Jurij Gagarin entra in orbita attorno alla Terra. Al ritorno, pilota e capsula atterrano in due punti diversi con due paracadute. Per la squadra di recupero sono due notizie distinte.",
+    "cast": "Jurij Gagarin, pilota della Vostok 1, e le stazioni che ne seguono il volo. Le annotazioni radio e i rapporti di atterraggio dei giocatori sono una ricostruzione.",
+    "mechanic": "Un giocatore segue il volo dalla capsula, un altro tiene il registro a terra. Annotate ciò che ciascuno può sapere durante la scena. Raccontate l’esito documentato da entrambi i punti di vista.",
     "scenes": [
-      "A Baikonur il 12 aprile 1961, i tecnici avevano già legato Gagarin alla Vostok 1 quando un sensore non riuscì a confermare che il portello fosse sigillato. Hanno tolto i bulloni e rimontato il portello. Il razzo è decollato alle 06:07 ora universale.",
-      "Il percorso ha portato la capsula oltre la portata di una stazione terrestre dopo l'altra. Nella cabina un piccolo globo meccanico girava sotto un puntatore fisso. Mentre una mappa cartacea a terra mostrava il percorso previsto, il globo dava al pilota una stima del territorio che passava sotto di lui.",
-      "I controlli automatici guidarono l'imbarcazione sul Pacifico. Durante la restituzione l'equipment tecnico non si è separato in modo netto. I fili univano ancora le due sezioni e la capsula girava quando incontrava aria più densa. Alla fine i collegamenti si sono interrotti e lo scudo termico si è trasformato nel flusso d'aria.",
-      "Il modulo di discesa era una sfera con il peso distribuito in modo non uniforme. Una volta libero di girare da solo, potrebbe assestarsi con il lato pesante in avanti. All'interno, Gagarin doveva ancora compiere il passaggio da passeggero su un'astronave sigillata a paracadutista all'aria aperta.",
-      "Ad un'altitudine di circa sette chilometri Gagarin fu espulso. La capsula e il suo passeggero scesero con paracadute separati vicino al Volga. Il volo è durato 108 minuti. Una donna e una ragazza furono tra le prime a vedere l'uomo vestito di arancione."
+      "Il portello della Vostok 1 è chiuso e Jurij Gagarin è legato al sedile. A Bajkonur un contatto non conferma che il portello sia al suo posto. I tecnici rimuovono le viti e lo rimontano. Mentre aspetta, Gagarin chiede un po’ di musica via radio. La squadra a terra, invece, aspetta che la spia confermi la chiusura.",
+      "Il 12 aprile 1961 il razzo decolla alle 6.07, tempo universale. Con la separazione dell’ultimo stadio Gagarin è in orbita. Sul registro radio il suo nominativo è Kedr, che significa cedro. Quando una stazione lo perde oltre l’orizzonte, la successiva apre il proprio registro a un’ora diversa.",
+      "Gagarin riesce a mangiare e a bere in assenza di peso. Nel resoconto dopo il volo ricorda di aver lasciato andare il taccuino e la matita. Tutti e due si sono messi a galleggiare nella cabina, ma il piccolo attacco della matita ha ceduto. Quando gli serve per la nota successiva, ritrova il taccuino. La matita è sparita. Per le osservazioni da quel punto in poi contano di più la radio e il registratore.",
+      "I due pezzi del veicolo si avvicinano alla fine del viaggio insieme. Da una parte la capsula sferica di discesa, con Gagarin dentro. Dall’altra il modulo di servizio. Al largo della costa occidentale dell’Africa il sistema automatico orienta il veicolo per la frenata. Dopo la manovra il modulo dovrebbe staccarsi.",
+      "Un fascio di cavi tiene ancora uniti i due pezzi. Gagarin racconterà di aver visto dall’oblò la Terra, l’orizzonte e il cielo uno dopo l’altro. Mentre il veicolo ruota, registra a voce le osservazioni. L’operatore a terra, in quel momento, non può sentirlo. Sul suo registro ha l’orario previsto per l’evento successivo e pochissime notizie su quello che sta accadendo in cabina.",
+      "Al rientro nell’atmosfera i cavi rimasti si spezzano. Libera dal modulo, la capsula si orienta col lato protetto dal calore verso l’aria in arrivo. A circa sette chilometri dal terreno si sgancia il portello. Gagarin lascia la capsula sul sedile eiettabile e scende col proprio paracadute. La capsula continua a scendere con un paracadute a parte.",
+      "Durante la discesa Gagarin riconosce il Volga, il ponte ferroviario e una lingua di terra che sporge nel fiume. In quella zona si era addestrato a lanciarsi col paracadute. Chi vede scendere solo la capsula non può sapere quali punti di riferimento ha riconosciuto il pilota. Sulla mappa delle ricerche ci sono ora due tracciati.",
+      "Gagarin atterra nei campi vicino a Smelovka, nella regione di Saratov. Vede avvicinarsi una donna con una bambina. Cerca un telefono per comunicare che è arrivato sano e salvo. Al vicino accampamento agricolo hanno già saputo del volo per radio. Dal decollo all’atterraggio del pilota sono passati circa 108 minuti."
     ],
     "tasks": [
-      "Perché una squadra di ricerca dovrebbe cercare due siti di atterraggio?"
+      "Distinguete il controllo del portello prima del lancio dallo sgancio in discesa.",
+      "Mettete in ordine la frenata, la separazione del modulo e l’uscita del pilota.",
+      "Segnate il punto di arrivo della capsula e quello del pilota su righe diverse."
     ],
-    "dialogue": "Perché una squadra di ricerca dovrebbe cercare due siti di atterraggio?",
+    "dialogue": "Dicono alla squadra di recupero che la capsula è a terra. Che cosa vi serve per dire che il pilota è al sicuro?",
     "choices": [
       {
-        "action": "Da vicino",
-        "ending": "Il posto vuoto nella capsula faceva parte del piano di atterraggio. Vostok non è riuscito ad attutire sufficientemente l'impatto per una persona all'interno."
+        "action": "Seguire il pilota dalla capsula al campo",
+        "ending": "Uscito dalla capsula, uno dei primi riferimenti utili per Gagarin è stato il ponte ferroviario. Segnatelo sullo schizzo con l’ansa del fiume. Tenete su un’altra linea il tragitto della capsula. Chiudete il vostro racconto con un messaggio. Gagarin cercava il telefono perché chi lo vedeva nei campi e chi lo aspettava a Mosca non aveva ancora le stesse informazioni."
       },
       {
-        "action": "In prospettiva",
-        "ending": "Dai campi vicino al villaggio di Smelovka lo storico volo si è concluso con un visitatore sconosciuto che aveva bisogno di un telefono per segnalare il suo arrivo."
+        "action": "Completare i due rapporti di atterraggio",
+        "ending": "Supponete di avere la posizione della capsula. Scrivete «Capsula ritrovata» sulla carta. Lasciate libera la seconda riga. Quando i soccorsi confermano che il pilota è al sicuro, scriveteci il suo nome e la posizione. Il sedile vuoto era previsto dalla procedura di discesa. Con i due rapporti riuniti potete dichiarare chiuse le ricerche."
       }
     ],
-    "source": "https://en.wikipedia.org/wiki/Vostok_1",
+    "source": "https://www.nasa.gov/wp-content/uploads/static/history/SP-4408pt1.pdf#page=299",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
     "genres": [],
     "sideQuest": {
-      "goal": "Separare i due rapporti di atterraggio",
-      "action": "Cosa ha portato Gagarin nell'ultima parte della sua discesa?",
+      "goal": "Chiarite perché il sedile è vuoto",
+      "action": "Se nella capsula non c’è nessuno, quale prova può confermare come il pilota ha raggiunto terra?",
       "investigation": {
-        "clue": "Durante la discesa le strade del passeggero e del veicolo si sono separate. La notizia che la capsula aveva toccato terra non poteva più rispondere alla domanda che tutti a casa si ponevano.",
+        "clue": "Il piano di atterraggio prevede due paracadute. Dopo il volo Gagarin ha parlato del ponte sul Volga visto durante la discesa e della ricerca di un telefono.",
         "options": [
-          "Il suo paracadute",
-          "Il sedile all'interno della capsula"
+          "I riscontri sul posto e il racconto del pilota sulla discesa col proprio paracadute",
+          "La sola apertura del paracadute della capsula"
         ],
         "answer": 0
       },
-      "discovery": "La capsula è atterrata sotto la propria tettoia. Gagarin l'aveva già lasciato. Una squadra di recupero potrebbe trovare un veicolo spaziale vuoto anche dopo un volo riuscito.",
+      "discovery": "I documenti del volo riportano l’uscita a circa sette chilometri, l’atterraggio di Gagarin in paracadute e quello separato della capsula. Fate due caselle sulla scheda delle ricerche.",
       "consequences": [
-        "Un raggio di ricerca tracciato soltanto attorno alla capsula avrebbe lasciato il pilota fuori dal centro della ricerca.",
-        "Un solo punto sulla mappa di un museo nasconde due viaggi. L'etichetta ora distingue l'atterraggio del pilota da quello della Vostok."
+        "Descrivete ai soccorsi il fiume e il ponte del racconto di Gagarin. Accanto alla posizione della capsula vuota, segnate un secondo punto di ricerca.",
+        "Per la mostra preparate due cartellini. Quello del pilota ricorda il telefono che cercava. Quello della capsula indica il sedile vuoto e il paracadute separato."
       ]
     }
   },
