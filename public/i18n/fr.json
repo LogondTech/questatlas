@@ -399,49 +399,54 @@
     "genre": "Espace",
     "year": 1969,
     "minutes": 35,
-    "summary": "Un champ de rochers s’étendait devant le module lunaire Eagle. L’équipage a eu quelques secondes pour trouver un meilleur endroit pour atterrir sur la Lune.",
-    "cast": "Neil Armstrong, Buzz Aldrin, Michael Collins",
-    "mechanic": "Après chaque scène, notez ce que vous savez et discutez de la suite avant de lire le dénouement.",
+    "summary": "Le 20 juillet 1969, le module lunaire Eagle descend vers un cratère bordé de gros blocs. Armstrong cherche par le hublot un moyen de le dépasser. Aldrin continue de lui annoncer l’altitude et la vitesse.",
+    "cast": "Neil Armstrong et Buzz Aldrin dans Eagle, Michael Collins dans Columbia et l’équipe de contrôle à Houston. Les relevés des joueurs sont reconstitués à partir des archives de la NASA.",
+    "mechanic": "Consignez séparément ce qu’Armstrong voit par le hublot, les chiffres lus par Aldrin et les décisions de Houston. Gardez l’issue historique décrite dans le journal de la NASA.",
     "scenes": [
-      "Apollo 11 quitte la Floride le 16 juillet 1969. Quatre jours plus tard, Michael Collins reste en orbite lunaire à bord de Columbia tandis que Neil Armstrong et Buzz Aldrin entament leur descente. Sur Terre, les contrôleurs de vol surveillaient un flux inégal d’informations provenant de l’ordinateur de guidage.",
-      "La vue à travers les petites fenêtres triangulaires changeait à mesure que l'atterrisseur se renversait. Sur la vitre devant Armstrong, une échelle graduée lui permettait de faire correspondre un nombre provenant de l'ordinateur à une parcelle de terrain réelle. L'échelle a pris en compte le terrain qui s'approchait dans la décision.",
-      "Les alarmes numérotées 1201 et 1202 interrompent l'approche. L'ordinateur supprimait des tâches moins urgentes mais gérait toujours les conseils. Houston a autorisé l'équipage à continuer. Armstrong a vu un cratère entouré de rochers et l'a survolé pendant qu'Aldrin lisait leur hauteur et leur vitesse.",
-      "Près de la surface, les gaz d’échappement balayaient la poussière vers l’extérieur en fines feuilles. Un pilote jugeant le mouvement latéral par le sol qui passait pouvait maintenant voir le sol lui-même apparemment glisser. Sous les repose-pieds, de longues sondes de contact donneraient à l'équipage une indication distincte des derniers pieds.",
-      "Eagle a atterri dans la mer de la tranquillité le 20 juillet. Les astronautes ont collecté des échantillons et déployé des instruments avant de décoller pour rejoindre Collins. Le 24 juillet, tous les trois sont revenus sur Terre en Colombie et ont amerri dans le Pacifique."
+      "Apollo 11 décolle de Floride le 16 juillet 1969. Quatre jours plus tard, Eagle se sépare de Columbia. Armstrong et Aldrin entament la descente, tandis que Collins reste en orbite lunaire. Les trois noms de la liste de départ sont désormais répartis entre deux véhicules. Les deux journaux de vol resteront ouverts encore un moment.",
+      "Au cours de la descente, le radar d’atterrissage accroche la surface. L’altitude mesurée diffère de celle que calcule l’ordinateur. Aldrin annonce l’écart. Depuis Houston, les contrôleurs le voient diminuer. Par son hublot triangulaire, Armstrong distingue d’abord l’horizon et la Terre. Quand le module se redresse, le sol remplit davantage son champ de vision.",
+      "À 102 h 38 min 26 s de vol, l’équipage signale la première alarme du programme. Armstrong lit le code, 1202. L’alarme revient. Plus bas, le code 1201 apparaît aussi. L’ordinateur a trop de tâches à exécuter. Il abandonne celles qui sont les moins urgentes et poursuit le guidage. À Houston les contrôleurs jugent les mesures suffisantes et autorisent la poursuite de la descente.",
+      "L’échelle gravée sur la vitre permet à Armstrong d’associer un angle calculé à un point sur le terrain. Alors qu’Aldrin lui donne l’angle, Armstrong examine les blocs autour du cratère qu’on identifiera ensuite comme West Crater. Certains peuvent gêner un pied du train d’atterrissage. Il continue d’avancer à la recherche d’une zone plus dégagée. Aldrin voit une autre partie du terrain. Ses indications donnent à Armstrong la vitesse de descente et la vitesse vers l’avant.",
+      "À 102 h 43 min 26 s, le relevé indique 400 pieds d’altitude. Eagle descend à 9 pieds par seconde et avance à 58 pieds par seconde. Répartissez ces mesures et leurs unités sur trois lignes. La descente ralentit alors que le module avance encore. Armstrong peut ainsi chercher une aire de pose au-delà des blocs.",
+      "Au ras du sol, les gaz du moteur chassent la poussière en nappes fines. Ce mouvement gêne l’appréciation de la dérive du module. Aldrin continue de lire ses instruments. À 102 h 45 min 31 s, Houston annonce pour la dernière fois le temps restant. Les trente secondes indiquent un délai estimé jusqu’à la décision d’interrompre l’atterrissage, calculé à partir du carburant disponible et d’une marge de sécurité.",
+      "À 102 h 45 min 40 s, Aldrin signale le voyant de contact. Une sonde sous une des semelles du train a touché la surface. L’arrêt du moteur apparaît ensuite dans le relevé. Le 20 juillet, Eagle atteint le sol de la mer de la Tranquillité. Houston passe des contrôles de la descente au suivi des vérifications au sol.",
+      "Pour Collins, cette nouvelle marque une étape du voyage. Il continue de piloter Columbia seul en orbite. Armstrong et Aldrin prélèvent des échantillons, installent des instruments et décollent de la Lune le 21 juillet dans l’étage supérieur d’Eagle. Après l’amarrage, ils rejoignent Collins dans Columbia. Le 24 juillet, ce module de commande ramène les trois hommes dans le Pacifique."
     ],
     "tasks": [
-      "Quelles informations devaient parvenir à Armstrong même lorsque l'ordinateur était surchargé ?"
+      "Identifiez la tâche maintenue malgré les alarmes 1202 et 1201.",
+      "À 400 pieds, relevez à part l’altitude, la vitesse de descente et la vitesse vers l’avant.",
+      "Distinguez le voyant de contact de l’arrêt du moteur."
     ],
-    "dialogue": "Quelles informations devaient parvenir à Armstrong même lorsque l'ordinateur était surchargé ?",
+    "dialogue": "Un visiteur pourra suivre l’atterrissage depuis un seul siège. L’installerez-vous au hublot d’Eagle ou dans Columbia, en orbite ?",
     "choices": [
       {
-        "action": "Au premier plan",
-        "ending": "Pour l’équipage descendant vers les rochers, le carburant restant a permis de gagner du temps pour se déplacer latéralement. Chaque seconde supplémentaire de vol réduisait cette marge."
+        "action": "Suivre l’approche finale dans Eagle",
+        "ending": "Vous marquez le bord du cratère et le champ de blocs qu’Armstrong a survolé. Vous inscrivez les chiffres d’Aldrin à côté, dans l’ordre. La vitesse vers l’avant diminue à l’approche d’un endroit dégagé. La poussière rend le mouvement qui reste plus difficile à apprécier. Vous marquez d’abord le voyant de contact, puis l’arrêt du moteur."
       },
       {
-        "action": "Avec du recul",
-        "ending": "Pour Collins, un atterrissage réussi signifiait le début d’une nouvelle attente. L'étape d'ascension devait encore trouver son vaisseau spatial en mouvement avant que quiconque puisse rentrer chez lui."
+        "action": "Attendre la nouvelle dans Columbia",
+        "ending": "Inscrivez trois événements dans le journal de Collins. La séparation, l’annonce de l’atterrissage et l’amarrage. Pour les deux premiers, ajoutez la position d’Eagle. Au troisième, les deux engins se rejoignent. Un visiteur vous demande pourquoi il n’y a que deux noms sur la surface. Vos deux tracés montrent le vaisseau que les astronautes devaient retrouver en orbite après leur départ du sol."
       }
     ],
-    "source": "https://en.wikipedia.org/wiki/Apollo_11",
+    "source": "https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/a11.landing.html",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
     "genres": [],
     "sideQuest": {
-      "goal": "Recover the missing seconds",
-      "action": "Qui n'arrêtait pas d'annoncer l'altitude pendant qu'Armstrong cherchait un terrain dégagé ?",
+      "goal": "Reconstituez les neuf dernières secondes",
+      "action": "Qui annonçait les altitudes pendant qu’Armstrong observait le terrain ?",
       "investigation": {
-        "clue": "Les chiffres des instruments et les ombres au sol racontaient différentes parties de la même histoire. A level patch might be too far away. A nearer one might hide a boulder.",
+        "clue": "À 102 h 45 min 31 s, le relevé donne l’annonce des trente secondes depuis Houston. À 102 h 45 min 40 s, l’équipage d’Eagle signale le voyant de contact. L’astronaute qui le voit vient de lire les mesures de descente à bord du même module.",
         "options": [
           "Buzz Aldrin",
           "Michael Collins"
         ],
         "answer": 0
       },
-      "discovery": "Aldrin pouvait observer les instruments pendant qu'Armstrong regardait dehors. Collins faisait le tour de la Lune dans un vaisseau spatial séparé.",
+      "discovery": "Neuf secondes séparent les deux annonces. Aldrin a donné l’altitude puis signalé le voyant. Ces neuf secondes mesurent l’intervalle du dialogue. Le carburant fait l’objet d’une estimation distincte.",
       "consequences": [
-        "Le dernier tronçon de la descente se lit différemment avec les deux voix présentes. Chaque appel donnait à Armstrong une nouvelle limite sur la distance qu'il pouvait parcourir.",
-        "Sur un schéma de l'atterrissage, l'orbite au-dessus du site porte désormais un nom. Collins devait encore ramener les deux autres hommes à la maison."
+        "Placez l’annonce des 400 pieds et le voyant de contact sur votre croquis. Entre les deux, les indications d’Aldrin montrent la baisse de l’altitude pendant qu’Armstrong s’éloigne des rochers.",
+        "Marquez séparément l’heure de l’atterrissage et le jour de l’amarrage. La ligne de Collins se poursuit au-dessus de la surface. Quand Eagle remonte vers Columbia, les deux autres noms la rejoignent."
       ]
     }
   },

@@ -399,49 +399,54 @@
     "genre": "Espacio",
     "year": 1969,
     "minutes": 35,
-    "summary": "Delante del módulo lunar Eagle se encontraba un campo de rocas. La tripulación tuvo unos segundos para encontrar un mejor lugar para aterrizar en la Luna.",
-    "cast": "Neil Armstrong, Buzz Aldrin, Michael Collins",
-    "mechanic": "Deteneos después de cada escena. Anotad lo que sabéis y debatid el siguiente paso antes de leer el desenlace.",
+    "summary": "El 20 de julio de 1969, el módulo lunar Eagle baja hacia un cráter rodeado de grandes rocas. Armstrong busca por la ventanilla un sitio al otro lado mientras Aldrin sigue leyéndole la altura y la velocidad.",
+    "cast": "Neil Armstrong y Buzz Aldrin en el Eagle, Michael Collins en el Columbia y los controladores de Houston. Las notas de los jugadores reconstruyen los registros de la misión de la NASA.",
+    "mechanic": "Separad lo que ve Armstrong, lo que lee Aldrin y lo que decide Houston. Seguid el desenlace documentado por la NASA.",
     "scenes": [
-      "El Apolo 11 partió de Florida el 16 de julio de 1969. Cuatro días después, Michael Collins permaneció en órbita lunar a bordo del Columbia mientras Neil Armstrong y Buzz Aldrin iniciaban su descenso. En la Tierra, los controladores de vuelo observaron un flujo desigual de información proveniente de la computadora de guía.",
-      "La vista a través de las pequeñas ventanas triangulares cambió cuando el módulo de aterrizaje se inclinó. En el cristal frente a Armstrong, una escala graduada le permitió hacer coincidir un número de la computadora con un trozo de terreno real. La escala influyó en la decisión sobre el terreno que se aproximaba.",
-      "Las alarmas numeradas 1201 y 1202 interrumpieron la aproximación. La computadora estaba dejando trabajos menos urgentes pero aún manejaba la orientación. Houston autorizó a la tripulación a continuar. Armstrong vio un cráter rodeado de rocas y pasó volando junto a él mientras Aldrin leía su altura y velocidad.",
-      "Cerca de la superficie, los gases de escape arrastraban el polvo en finas láminas. Un piloto que juzgara el movimiento lateral por el terreno que pasaba ahora podría ver que el terreno mismo aparentemente se alejaba. Debajo de las plataformas, largas sondas de contacto darían a la tripulación una indicación separada de los últimos metros.",
-      "Eagle aterrizó en el Mar de la Tranquilidad el 20 de julio. Los astronautas recogieron muestras y desplegaron instrumentos antes de despegar para reunirse con Collins. El 24 de julio, los tres regresaron a la Tierra en Columbia y aterrizaron en el Pacífico."
+      "El Apolo 11 despega de Florida el 16 de julio de 1969. Cuatro días después, el Eagle se separa del Columbia. Armstrong y Aldrin descienden a la Luna y Collins se queda en órbita. Los tres nombres de la lista de tripulantes están ahora repartidos entre dos vehículos. Quedan muchas anotaciones antes de que puedan cerrar sus cuadernos.",
+      "Durante el descenso, el radar de alunizaje detecta la superficie. La altura que mide no coincide con la estimación del ordenador. Aldrin lee la diferencia. En Houston los controladores ven cómo se reduce. Armstrong distingue el horizonte y la Tierra por su ventanilla triangular. A medida que el módulo se endereza, ve cada vez más superficie.",
+      "A las 102 horas, 38 minutos y 26 segundos de misión, la tripulación comunica la primera alarma del programa. Armstrong lee el código. 1202. Se repite el aviso y, más abajo, aparece también el 1201. El ordenador no puede procesar todas sus tareas a la vez. Deja las menos urgentes y mantiene el guiado. Los datos que sigue recibiendo Houston permiten autorizar la continuación del descenso.",
+      "La escala grabada en la ventanilla permite a Armstrong asociar un ángulo del ordenador con un punto del suelo. Mientras Aldrin anuncia el ángulo, Armstrong examina las rocas que rodean el cráter identificado luego como West. Algunas son lo bastante grandes para estorbar una pata del módulo. Sigue avanzando para buscar un claro. Aldrin tiene otra vista del terreno. Su tarea es comunicar a qué velocidad baja el Eagle y a qué velocidad sigue adelante.",
+      "El apunte de las 102:43:26 da una altura de 400 pies. El Eagle baja a 9 pies por segundo y avanza a 58 pies por segundo. Apuntad las tres cifras con sus unidades en renglones separados. El descenso se hace más lento mientras el módulo deja atrás las rocas. Así Armstrong gana tiempo para localizar un lugar donde posarse.",
+      "Cerca del suelo, los gases del motor barren hacia fuera una capa fina de polvo. El movimiento del polvo dificulta estimar cuánto deriva el módulo. Aldrin sigue leyendo los instrumentos. A las 102:45:31, Houston anuncia por última vez el tiempo restante. Los treinta segundos son una estimación hasta el momento previsto para decidir si se aborta el alunizaje. Incluyen un margen de seguridad.",
+      "A las 102:45:40, Aldrin anuncia la luz de contacto. Una sonda bajo la zapata de una pata ha tocado la superficie. En el registro viene después el apagado del motor. El 20 de julio el Eagle se posa en el mar de la Tranquilidad. En Houston pasan de seguir el descenso a supervisar las comprobaciones sobre el suelo lunar.",
+      "Para Collins, el aviso marca una etapa del viaje. Sigue pilotando solo el Columbia alrededor de la Luna. Armstrong y Aldrin recogen muestras, instalan instrumentos y el 21 de julio despegan en la etapa de ascenso del Eagle. Después del acoplamiento regresan al Columbia con Collins. El 24 de julio ameriza en el Pacífico el módulo de mando con los tres a bordo."
     ],
     "tasks": [
-      "¿Qué información tuvo que llegar a Armstrong incluso cuando la computadora estaba sobrecargada?"
+      "Identificad qué tarea siguió ejecutándose durante las alarmas 1202 y 1201.",
+      "En la línea de los 400 pies, anotad por separado altura, velocidad de descenso y velocidad de avance.",
+      "Distinguid el aviso de contacto del apagado del motor."
     ],
-    "dialogue": "¿Qué información tuvo que llegar a Armstrong incluso cuando la computadora estaba sobrecargada?",
+    "dialogue": "Un visitante seguirá el alunizaje desde un solo asiento. ¿Lo situáis junto a la ventanilla del Eagle o en la órbita del Columbia?",
     "choices": [
       {
-        "action": "De cerca",
-        "ending": "Para la tripulación que descendía hacia las rocas, el combustible restante ganó tiempo para moverse hacia los lados. Cada segundo extra de vuelo reducía ese margen."
+        "action": "Seguir el tramo final en el Eagle",
+        "ending": "Marcáis en el mapa el borde del cráter y la zona de rocas que sobrevoló Armstrong. Al lado escribís por orden las lecturas de Aldrin. Al llegar a un claro, el movimiento de avance va disminuyendo. El polvo dificulta ver cuánto movimiento queda. Marcáis primero la luz de contacto y, un poco después, el apagado del motor."
       },
       {
-        "action": "En perspectiva",
-        "ending": "Para Collins, un aterrizaje exitoso significó el comienzo de otra espera. La etapa de ascenso aún tenía que encontrar su nave espacial en movimiento antes de que alguien pudiera regresar a casa."
+        "action": "Esperar en el Columbia",
+        "ending": "Anotáis tres sucesos en la línea de Collins. La separación, el aviso de alunizaje y el acoplamiento. En los dos primeros, indicad dónde estaba el Eagle. En el tercero los vehículos vuelven a juntarse. Un visitante pregunta por qué hay solo dos nombres sobre la superficie. Los dos trazos indican qué nave esperaba en órbita para recoger a los otros tras el despegue."
       }
     ],
-    "source": "https://en.wikipedia.org/wiki/Apollo_11",
+    "source": "https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/a11.landing.html",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
     "genres": [],
     "sideQuest": {
-      "goal": "Recuperar los segundos perdidos",
-      "action": "¿Quién seguía indicando la altitud mientras Armstrong buscaba terreno despejado?",
+      "goal": "Reconstruid los últimos nueve segundos",
+      "action": "¿Quién leía la altura mientras Armstrong miraba el terreno?",
       "investigation": {
-        "clue": "Los números de los instrumentos y las sombras en el suelo contaban diferentes partes de la misma historia. Es posible que un parche de nivel esté demasiado lejos. Uno más cercano podría esconder una roca.",
+        "clue": "El registro sitúa el aviso de treinta segundos desde Houston a las 102:45:31 y el aviso de la luz de contacto desde el Eagle a las 102:45:40. El astronauta que vio esa luz había leído las medidas de descenso unos segundos antes desde el mismo módulo.",
         "options": [
           "Buzz Aldrin",
-          "michael collins"
+          "Michael Collins"
         ],
         "answer": 0
       },
-      "discovery": "Aldrin podía observar los instrumentos mientras Armstrong miraba hacia afuera. Collins estaba orbitando la Luna en una nave espacial separada.",
+      "discovery": "Hay nueve segundos entre las dos llamadas. Aldrin leyó la altura y anunció el contacto. Los nueve segundos corresponden al intervalo entre los dos avisos. La cantidad de combustible se estimaba por separado.",
       "consequences": [
-        "El último tramo del descenso se lee de forma diferente con ambas voces presentes. Cada llamada le dio a Armstrong un nuevo límite sobre qué tan lejos podía volar.",
-        "En un diagrama del aterrizaje, la órbita sobre el lugar ahora tiene un nombre. Collins todavía tenía que traer a los otros dos hombres a casa."
+        "Marcáis en vuestro croquis la llamada de los 400 pies y la luz de contacto. Las lecturas intermedias de Aldrin muestran cómo baja la altura a medida que Armstrong deja atrás las rocas.",
+        "Separáis la hora del alunizaje de la fecha del acoplamiento. La línea de Collins sigue por encima de la superficie. Cuando el Eagle sube hasta el Columbia, los otros dos nombres se incorporan a esa línea."
       ]
     }
   },

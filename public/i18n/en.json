@@ -399,49 +399,54 @@
     "genre": "Space",
     "year": 1969,
     "minutes": 35,
-    "summary": "A field of rocks lay ahead of the lunar module Eagle. The crew had seconds to find a better place to land on the Moon.",
-    "cast": "Neil Armstrong, Buzz Aldrin, Michael Collins",
-    "mechanic": "Pause after each scene. Record what you know at that point and discuss the next step before reading the outcome.",
+    "summary": "On 20 July 1969 the lunar module Eagle was descending towards a crater littered with boulders. While Armstrong looked for a way past it, Aldrin kept calling out their height and speed.",
+    "cast": "Neil Armstrong and Buzz Aldrin in Eagle, Michael Collins in Columbia and the flight controllers in Houston. The players’ notes reconstruct the mission from NASA’s records.",
+    "mechanic": "Keep Armstrong’s view, Aldrin’s instrument calls and Houston’s decisions in separate columns. Follow the historical outcome in NASA’s mission record.",
     "scenes": [
-      "Apollo 11 left Florida on 16 July 1969. Four days later Michael Collins stayed in lunar orbit aboard Columbia while Neil Armstrong and Buzz Aldrin began their descent. On Earth, the flight controllers watched an uneven stream of information from the guidance computer.",
-      "The view through the small triangular windows changed as the lander pitched over. On the glass in front of Armstrong a graduated scale gave him a way to match a number from the computer to a patch of actual ground. The scale brought the approaching terrain into the decision.",
-      "Alarms numbered 1201 and 1202 interrupted the approach. The computer was dropping less urgent work but still handling guidance. Houston cleared the crew to continue. Armstrong saw a crater surrounded by boulders and flew past it while Aldrin read out their height and speed.",
-      "Close to the surface, exhaust swept dust outwards in thin sheets. A pilot judging sideways motion by the passing ground could now see the ground itself apparently sliding away. Below the footpads, long contact probes would give the crew a separate indication of the last few feet.",
-      "Eagle touched down in the Sea of Tranquility on 20 July. The astronauts collected samples and deployed instruments before lifting off to rejoin Collins. On 24 July all three returned to Earth in Columbia, splashing down in the Pacific."
+      "Apollo 11 left Florida on 16 July 1969. Four days later, Eagle separated from Columbia. Armstrong and Aldrin would descend to the Moon while Collins stayed in orbit. The original three names on the crew list now belonged to two spacecraft. Both flight logs had a long way to go before the journey was over.",
+      "As Eagle descended, the landing radar locked onto the surface. Its altitude reading differed from the computer’s estimate. Aldrin read out the difference. In Houston the controllers watched it narrow. Armstrong caught sight of the horizon and Earth through his triangular window. More of the ground came into view as the module pitched upright.",
+      "The first reported program alarm came at mission time 102:38:26. Armstrong read the code aloud. 1202. The warning came back and later, at a lower altitude, 1201 appeared. The computer had more work than it could handle. It dropped lower-priority work and kept guidance running. In Houston the readings still looked good enough to continue, and the ground team cleared the descent.",
+      "The scale etched into the window let Armstrong match an angle from the computer to a point on the surface. As Aldrin called the angle, Armstrong looked at the broken ground around the crater later identified as West Crater. Some rocks were large enough to get in the way of a landing leg. He kept moving forward to find a usable patch. Aldrin could see a different part of the surface. His readings told Armstrong how quickly Eagle was moving ahead and how quickly it was dropping.",
+      "The line at 102:43:26 gives an altitude of 400 feet. Eagle is going down at 9 feet per second and forward at 58. Put these in three columns and keep the units. The drop was slowing while the module was still moving forward. Armstrong was buying time to look for ground beyond the rocks.",
+      "As Eagle came lower, the exhaust swept dust outwards in a fine sheet. The sliding dust could make it hard to judge whether the module itself was drifting. Aldrin continued to read the instruments. Houston gave its last time warning at 102:45:31. The thirty seconds counted towards a prearranged decision to abort. It was an estimate based on fuel, with a safety margin.",
+      "At 102:45:40 Aldrin called the contact light. A probe extending below a landing pad had touched the surface. The engine shutdown came after that in the record. On 20 July Eagle reached the Sea of Tranquility. In Houston the controllers could move from watching the descent to keeping track of the checks on the surface.",
+      "For Collins that news was a stop halfway through the journey. He continued flying Columbia alone in lunar orbit. Armstrong and Aldrin gathered samples, deployed instruments and lifted off in Eagle’s ascent stage on 21 July. After docking, they transferred back into Columbia with Collins. On 24 July, that command module brought all three down in the Pacific."
     ],
     "tasks": [
-      "Which information had to reach Armstrong even while the computer was overloaded?"
+      "Identify what continued through the 1202 and 1201 alarms.",
+      "Make three entries at 400 feet, for altitude, descent speed and forward speed.",
+      "Separate the contact light from the engine shutdown."
     ],
-    "dialogue": "Which information had to reach Armstrong even while the computer was overloaded?",
+    "dialogue": "A visitor can experience the landing from one seat. Will you tell it through Eagle’s window or from Columbia in orbit?",
     "choices": [
       {
-        "action": "Up close",
-        "ending": "For the crew descending toward the rocks, the remaining fuel bought time to move sideways. Every extra second in flight reduced that margin."
+        "action": "Follow the last approach inside Eagle",
+        "ending": "You mark the crater’s rim on the map and then the boulder field Armstrong crossed. Write Aldrin’s calls next to it in order. The forward motion eases as Armstrong reaches a clearer patch. There the dust makes it harder to judge the remaining drift. You mark the contact light first. The engine shutdown gets its own mark just after it."
       },
       {
-        "action": "In perspective",
-        "ending": "For Collins, a successful landing meant the start of another wait. The ascent stage still had to find his moving spacecraft before anyone could go home."
+        "action": "Wait in Columbia",
+        "ending": "Put three events on Collins’s timeline. Separation, word of the landing, and docking. For the first two, add where Eagle was at the time. At the third the two vehicles come together again. A visitor asks why only two names are on the surface. Your two lines show how Collins’s spacecraft stayed in orbit for the others to reach after liftoff."
       }
     ],
-    "source": "https://en.wikipedia.org/wiki/Apollo_11",
+    "source": "https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/a11.landing.html",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
     "genres": [],
     "sideQuest": {
-      "goal": "Recover the missing seconds",
-      "action": "Who kept calling out the altitude while Armstrong looked for clear ground?",
+      "goal": "Reconstruct the last nine seconds",
+      "action": "Who was calling out the height while Armstrong looked at the terrain?",
       "investigation": {
-        "clue": "The numbers from the instruments and the shadows on the ground told different parts of the same story. A level patch might be too far away. A nearer one might hide a boulder.",
+        "clue": "The transcript puts the thirty-second call from Houston at 102:45:31 and the contact light call from Eagle at 102:45:40. The astronaut who saw the light had been reading the descent figures from inside Eagle seconds earlier.",
         "options": [
           "Buzz Aldrin",
           "Michael Collins"
         ],
         "answer": 0
       },
-      "discovery": "Aldrin could watch the instruments while Armstrong looked outside. Collins was circling the Moon in a separate spacecraft.",
+      "discovery": "Nine seconds separate those entries. Aldrin read the height and called the final light. The nine seconds measure the gap between reports. The fuel clock drew on a separate estimate.",
       "consequences": [
-        "The last stretch of the descent reads differently with both voices present. Each call gave Armstrong a new limit on how far he could fly.",
-        "On a diagram of the landing, the orbit above the site now has a name. Collins still had to bring the other two men home."
+        "Mark the 400-foot call and the contact light on your sketch. The Aldrin readings in between show how the height fell as Armstrong moved away from the rocks.",
+        "Mark the time of the landing and the date of the docking separately. Collins’s line continues above the surface. The other two names return to it when Eagle climbs to meet Columbia."
       ]
     }
   },

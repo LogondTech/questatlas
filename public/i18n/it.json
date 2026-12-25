@@ -399,49 +399,54 @@
     "genre": "Spazio",
     "year": 1969,
     "minutes": 35,
-    "summary": "Davanti al modulo lunare Eagle si trovava un campo di rocce. L'equipaggio aveva pochi secondi per trovare un posto migliore per atterrare sulla Luna.",
-    "cast": "Neil Armstrong, Buzz Aldrin, Michael Collins",
-    "mechanic": "Fermatevi dopo ogni scena. Annotate ciò che sapete e discutete il passo successivo prima di leggere l’esito.",
+    "summary": "Il 20 luglio 1969 il modulo lunare Eagle scende verso un cratere circondato da grossi massi. Armstrong cerca dall’oblò un punto dove passare oltre. Aldrin continua a leggergli quota e velocità.",
+    "cast": "Neil Armstrong e Buzz Aldrin nell’Eagle, Michael Collins nella Columbia e i controllori di volo a Houston. Le annotazioni dei giocatori ricostruiscono i dati della missione NASA.",
+    "mechanic": "Registrate a parte ciò che Armstrong vede, le letture di Aldrin e le decisioni di Houston. L’esito resta quello documentato dalla NASA.",
     "scenes": [
-      "L'Apollo 11 lasciò la Florida il 16 luglio 1969. Quattro giorni dopo Michael Collins rimase in orbita lunare a bordo della Columbia mentre Neil Armstrong e Buzz Aldrin iniziarono la discesa. Sulla Terra, i controllori di volo osservavano un flusso irregolare di informazioni dal computer di guida.",
-      "La vista attraverso le piccole finestre triangolari cambiò quando il lander si inclinava. Sul vetro di fronte ad Armstrong una scala graduata gli permetteva di abbinare un numero proveniente dal computer a un pezzo di terreno reale. La scala ha portato nella decisione il terreno in avvicinamento.",
-      "Gli allarmi numerati 1201 e 1202 hanno interrotto l'avvicinamento. Il computer stava abbandonando il lavoro meno urgente ma continuava a gestire la guida. Houston autorizzò l'equipaggio a continuare. Armstrong vide un cratere circondato da massi e lo sorpassò mentre Aldrin ne leggeva l'altezza e la velocità.",
-      "In prossimità della superficie, i gas di scarico spazzavano la polvere verso l'esterno in fogli sottili. Un pilota che giudicasse il movimento laterale dal terreno che passava ora poteva vedere il terreno stesso apparentemente scivolare via. Sotto i poggiapiedi, lunghe sonde di contatto darebbero all'equipaggio un'indicazione separata degli ultimi metri.",
-      "L'Aquila atterrò nel Mare della Tranquillità il 20 luglio. Gli astronauti raccolsero campioni e dispiegarono strumenti prima di decollare per raggiungere Collins. Il 24 luglio tutti e tre tornarono sulla Terra in Columbia, ammarando nel Pacifico."
+      "L’Apollo 11 parte dalla Florida il 16 luglio 1969. Quattro giorni dopo l’Eagle si separa dalla Columbia. Armstrong e Aldrin scenderanno sulla Luna, Collins resterà in orbita. I tre nomi dell’equipaggio sono ora distribuiti su due veicoli. Per tutti e tre il viaggio è ancora lungo.",
+      "Durante la discesa il radar di atterraggio aggancia la superficie. Fra la quota rilevata dal radar e quella calcolata dal computer c’è uno scarto. Aldrin legge la differenza. A Houston la vedono diminuire. Dal finestrino triangolare Armstrong vede l’orizzonte e la Terra. Mentre il modulo si raddrizza, entra in vista una parte sempre più ampia del suolo.",
+      "A 102 ore, 38 minuti e 26 secondi di missione, l’equipaggio segnala il primo allarme del programma. Armstrong legge il codice ad alta voce. 1202. L’allarme si ripete e più in basso compare anche il 1201. Al computer sono stati assegnati più compiti di quanti riesca a svolgerne. Interrompe quelli meno urgenti e continua a guidare il modulo. A Houston i dati rimangono abbastanza affidabili da dare il via libera alla discesa.",
+      "La scala incisa sul vetro permette ad Armstrong di associare un angolo calcolato dal computer a un punto sul terreno. Mentre Aldrin gli legge l’angolo, Armstrong osserva i massi che circondano quello che verrà identificato come il cratere West. Alcuni sono tanto grandi da ostacolare una zampa del modulo. Decide di continuare ad avanzare per trovare un punto libero. Aldrin ha una visuale diversa. Le letture degli strumenti dicono ad Armstrong quanto velocemente l’Eagle avanza e scende.",
+      "Alle 102 ore, 43 minuti e 26 secondi, il registro indica una quota di 400 piedi. L’Eagle scende a 9 piedi al secondo e avanza a 58 piedi al secondo. Scrivete i tre valori e le unità su righe diverse. La discesa rallenta mentre il modulo continua ad avanzare. Armstrong può così cercare una zona oltre il campo di massi.",
+      "Vicino al suolo i gas di scarico spingono all’esterno uno strato sottile di polvere. Quel movimento rende meno evidente la deriva del modulo. Aldrin continua a leggere gli strumenti. Alle 102 ore, 45 minuti e 31 secondi da Houston arriva l’ultimo conto del tempo. I trenta secondi indicano la stima del tempo prima della decisione di interrompere l’atterraggio. Il calcolo tiene conto del carburante e di un margine di sicurezza.",
+      "Alle 102 ore, 45 minuti e 40 secondi Aldrin annuncia la spia di contatto. Una sonda sotto un piede del modulo ha toccato la superficie. Lo spegnimento del motore viene registrato subito dopo. Il 20 luglio l’Eagle è a terra nel Mare della Tranquillità. A Houston, finita la discesa, si seguono le verifiche sul suolo lunare.",
+      "Per Collins quella notizia segna una tappa del viaggio. Continua a pilotare da solo la Columbia in orbita lunare. Armstrong e Aldrin raccolgono campioni, installano gli strumenti e il 21 luglio decollano con lo stadio di ascesa dell’Eagle. Dopo l’aggancio raggiungono Collins nella Columbia. Il 24 luglio il modulo di comando con tutti e tre a bordo ammara nel Pacifico."
     ],
     "tasks": [
-      "Quali informazioni dovevano arrivare ad Armstrong anche se il computer era sovraccarico?"
+      "Individuate il compito che prosegue durante gli allarmi 1202 e 1201.",
+      "A 400 piedi, dividete i dati in quota, velocità di discesa e velocità in avanti.",
+      "Distinguete l’accensione della spia di contatto dallo spegnimento del motore."
     ],
-    "dialogue": "Quali informazioni dovevano arrivare ad Armstrong anche se il computer era sovraccarico?",
+    "dialogue": "Un visitatore seguirà l’atterraggio da un solo posto. Lo metterete all’oblò dell’Eagle o nella Columbia in orbita?",
     "choices": [
       {
-        "action": "Da vicino",
-        "ending": "Per l'equipaggio che scendeva verso le rocce, il carburante rimanente ha fatto guadagnare tempo per spostarsi lateralmente. Ogni secondo in più in volo riduceva quel margine."
+        "action": "Seguire l’ultimo avvicinamento nell’Eagle",
+        "ending": "Segnate il bordo del cratere sulla mappa e il campo di massi sorvolato da Armstrong. A fianco, trascrivete le letture di Aldrin nell’ordine in cui arrivano. L’Eagle rallenta in avanti man mano che raggiunge un punto libero. Ora la polvere rende difficile valutare lo spostamento residuo. Mettete sulla carta prima la spia di contatto, poi lo spegnimento del motore."
       },
       {
-        "action": "In prospettiva",
-        "ending": "Per Collins, un atterraggio riuscito significava l’inizio di un’altra attesa. La fase di ascesa doveva ancora trovare la sua navicella spaziale in movimento prima che qualcuno potesse tornare a casa."
+        "action": "Aspettare nella Columbia",
+        "ending": "Sulla linea di Collins segnate la separazione, la notizia dell’atterraggio e l’aggancio. Per i primi due eventi indicate anche dove si trovava l’Eagle. Al terzo i due veicoli si riuniscono. Un visitatore chiede perché sulla superficie ci siano soltanto due nomi. Le vostre linee mostrano quale veicolo ha aspettato in orbita la risalita degli altri."
       }
     ],
-    "source": "https://en.wikipedia.org/wiki/Apollo_11",
+    "source": "https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/a11.landing.html",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
     "genres": [],
     "sideQuest": {
-      "goal": "Recupera i secondi mancanti",
-      "action": "Chi continuava a gridare l'altitudine mentre Armstrong cercava il terreno libero?",
+      "goal": "Ricostruite gli ultimi nove secondi",
+      "action": "Chi leggeva l’altitudine mentre Armstrong osservava il terreno?",
       "investigation": {
-        "clue": "I numeri degli strumenti e le ombre sul terreno raccontavano parti diverse della stessa storia. Una patch di livello potrebbe essere troppo lontana. Uno più vicino potrebbe nascondere un masso.",
+        "clue": "Il registro mette la chiamata dei trenta secondi da Houston a 102:45:31 e la spia di contatto dall’Eagle a 102:45:40. L’astronauta che vede la spia è quello che pochi secondi prima leggeva i valori della discesa a bordo dello stesso modulo.",
         "options": [
           "Buzz Aldrin",
           "Michael Collins"
         ],
         "answer": 0
       },
-      "discovery": "Aldrin poteva osservare gli strumenti mentre Armstrong guardava fuori. Collins stava girando intorno alla Luna a bordo di una navicella spaziale separata.",
+      "discovery": "I due annunci sono separati da nove secondi. Aldrin ha letto la quota e poi ha comunicato l’accensione della spia. I nove secondi si ricavano dalla sequenza delle voci. Il carburante residuo aveva una stima propria.",
       "consequences": [
-        "L'ultimo tratto della discesa si legge diversamente con entrambe le voci presenti. Ogni chiamata dava ad Armstrong un nuovo limite sulla distanza che poteva volare.",
-        "Su un diagramma dell'atterraggio, l'orbita sopra il sito ora ha un nome. Collins doveva ancora riportare a casa gli altri due uomini."
+        "Segnate sullo schizzo i 400 piedi e il contatto. In mezzo, le letture di Aldrin mostrano la quota che diminuisce mentre Armstrong si allontana dai massi.",
+        "Separate l’ora dell’allunaggio dal giorno dell’aggancio. La linea di Collins continua sopra la superficie. Quando l’Eagle risale verso la Columbia, i due nomi tornano su quella linea."
       ]
     }
   },

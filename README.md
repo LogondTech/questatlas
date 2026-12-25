@@ -83,10 +83,11 @@ Her senaryoda en az beş sahne, ana görevler, bir yan görev ve iki sonuç vard
 
 ### Uzun senaryoların dil incelemesi
 
-Aşağıdaki öykülerde Türkçe, İngilizce, Almanca, Fransızca, İtalyanca, İspanyolca ve Arapça metinler sahne sahne karşılaştırıldı. Her öykünün üç ana görevi, yan görevin sonucu ve iki finali birlikte ele alındı. Kalan 106 öykünün uzun sürümleri ve dil incelemeleri henüz tamamlanmadı. Bağımsız ana dil editörü onayı alınmadı.
+Aşağıdaki öykülerde Türkçe, İngilizce, Almanca, Fransızca, İtalyanca, İspanyolca ve Arapça metinler sahne sahne karşılaştırıldı. Her öykünün üç ana görevi, yan görevin sonucu ve iki finali birlikte ele alındı. Kalan 105 öykünün uzun sürümleri ve dil incelemeleri henüz tamamlanmadı. Bağımsız ana dil editörü onayı alınmadı.
 
 | Öykü | İncelemede izlenen ayrıntı |
 | --- | --- |
+| [Apollo 11 · Kayaların ötesi](https://questatlas.pages.dev/tr/stories/apollo-11/) | 1201 ve 1202, 400 fitteki iki hız, dokuz saniye ve Collins’in yörünge çizgisi |
 | [Tereşkova ile 48 tur](https://questatlas.pages.dev/tr/stories/vostok-6/) | Yaklaşık beş kilometrelik geçiş, iki pilotun görsel raporları ve kabindeki film çalışması |
 | [Gagarin’in iki paraşütü](https://questatlas.pages.dev/tr/stories/yuri-gagarin/) | Kapak göstergesi, donanım bölümünün ayrılması ve pilotla kapsül için tutulan iki iniş kaydı |
 | [Sputnik 1 · İkinci sinyal](https://questatlas.pages.dev/tr/stories/sputnik-1/) | 1957 tarihli duyuru, 96,17 dakikalık yörünge periyodu ve 26 Ekim ile 4 Ocak arasındaki ayrım |
@@ -143,6 +144,7 @@ Gizlilik ve çerez sayfaları geliştirme aşamasındaki uygulamayı açıklar. 
 - Sputnik 1 için NASA arşivindeki [5 Ekim 1957 tarihli TASS duyurusu](https://www.nasa.gov/wp-content/uploads/static/history/sputnik/14.html), Asif A. Siddiqi’nin [yörünge hesabını aktaran çalışması](https://www.nasa.gov/wp-content/uploads/static/history/sputnik/siddiqi.html) ve [NASA’nın pil ve yeniden giriş kronolojisi](https://www.nasa.gov/history/65-years-ago-sputnik-ushers-in-the-space-age/) karşılaştırıldı. Radyo dinleyicisi ile oyundaki gözlem notları canlandırmadır.
 - Vostok 1 için Gagarin’in uçuş sonrası anlatımını aktaran NASA yayını [Challenge to Apollo, s. 277–281](https://www.nasa.gov/wp-content/uploads/static/history/SP-4408pt1.pdf#page=295) ve [ESA görev kronolojisi](https://www.esa.int/About_Us/ESA_history/50_years_of_humans_in_space/The_flight_of_Vostok_1) karşılaştırıldı. Oyundaki iniş notları canlandırmadır.
 - Vostok 6 için [Challenge to Apollo, s. 369–372](https://www.nasa.gov/wp-content/uploads/static/history/SP-4408pt1.pdf#page=387) içindeki iki aracın yakın geçişi ve Tereşkova’nın uçuş sonrası gözlem raporu kullanıldı. Sergi düzeni ve oyun kayıtları canlandırmadır.
+- Apollo 11 için [NASA iniş telsiz dökümü](https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/a11.landing.html), [Ay’dan kalkış kaydı](https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/a11.launch.html) ve [görev özeti](https://www.nasa.gov/mission/apollo-11/) kullanıldı. Oyundaki son dokuz saniye iki telsiz çağrısı arasındaki farktır.
 - [NASA görev kaydı](https://www.nasa.gov/mission/apollo-13/) ve [görev ayrıntıları](https://www.nasa.gov/missions/apollo/apollo-13-mission-details/) Apollo 13 anlatısının tarihleri ve filtre uyarlaması için kullanıldı.
 - Bilim kurgu için [The Time Machine](https://www.gutenberg.org/ebooks/35) içindeki küçük fiziksel belirtiler ve [Outer Wilds](https://www.mobiusdigitalgames.com/outer-wilds.html) tanıtımındaki zaman döngüsü incelendi. Yankı İstasyonu'nda saatin camına vurmak kimliğe dair bir ipucu verir.
 - Korku için [The Tell-Tale Heart](https://www.gutenberg.org/ebooks/2148) içindeki ses tekrarları ve [DREDGE](https://www.dredge.game/) tanıtımındaki denizcilik işleri incelendi. Sis Nöbeti’nde çay kaşığının sesi gerçeküstü bir konuşmayı başlatır.
