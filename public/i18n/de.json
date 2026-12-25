@@ -2966,52 +2966,56 @@
     "title": "Der Salzchor",
     "genre": "Horror",
     "minutes": 10,
-    "summary": "Eine Minenrettungsübung erreicht eine seit achtzig Jahren verschlossene Kammer. Die Arbeiter unten singen den Schichtplan.",
+    "summary": "Der Bohrer bricht in einen vor achtzig Jahren verschlossenen Salzstollen durch. Unten werden die Namen der Bergleute aufgerufen. Du weißt, wer nach dem zwölften Mann an der Reihe ist.",
     "scenes": [
-      "Sie senken ein Mikrofon. Zwölf Stimmen singen zwölf Namen. Der dreizehnte Name gehört dir. Ihr Vater sang diese Melodie immer, während er seine Küchenmesser schärfte, wobei er den letzten Takt immer unvollendet ließ.",
-      "Im heimischen Küchenregal steht noch ein kurzes Messer, in dessen Klinge eine Rille eingearbeitet ist. Als Kind bestand die einzige Möglichkeit, das Schärfen zu beenden, darin, die fehlenden Noten zu singen. Unten im Schacht hängt der letzte Ton in der Luft, bis sich das Kabel zu bewegen beginnt.",
-      "Der Käfig bietet Platz für sechs Personen. Du schickst es leer nach unten. Es kommt mit sechs ordentlichen Häufchen Salz zurück, von denen jeder das Gewicht eines erwachsenen Mannes hat. Unten setzen sich sechs Stimmen fort.",
-      "Die Waage unter dem Käfig bleibt stabil, während jeder Stapel in einen Sack gefegt wird. Erst wenn die Säcke außer Hörweite getragen werden, fällt die Nadel. Der letzte Sack hinterlässt auf dem Beton einen feuchten Fleck in Form eines gebeugten Knies.",
-      "Bei der zweiten Abfahrt fährt man hinein. Im Lampenstrahl glitzert eine Reihe offener Münder im Fels. Dein Vater singt die erste Hälfte deines Namens und wartet."
+      "Am Schacht steht ein Tisch. Darauf liegt ein Lohnbuch mit den Namen der Vermissten, ihrem letzten Lohn und den Vorschüssen, die sie noch schuldeten. »Eine andere Liste haben wir nicht gefunden«, sagt der Einsatzleiter. Hinten im Buch entdeckst du das kleine Einmaleins. Dein Vater hat es als Junge dort hineingeschrieben.",
+      "Du lässt ein Mikrofon ins Bohrloch hinab. Eine Stimme singt den ersten Namen in zwei Silben. Der zweite Mann nimmt die letzte Silbe auf und hängt seinen Namen daran. Du zählst zwölf verschiedene Stimmen. Als die letzte verstummt, legt sich deine Zunge von selbst an die oberen Zähne. So beginnt dein Name.",
+      "Das Spiel hast du früher mit deinem Vater in der Küche gespielt. Beim Messerschärfen reihte er die Namen aneinander. Wartetest du mit deinem eigenen Namen zu lange, kreischte die Klinge so auf dem Stein, dass die Katze rückwärts aus der Küche schlich. Lange hast du geglaubt, das wären die Namen eurer Verwandten.",
+      "Du lässt den leeren Förderkorb für sechs Personen in den alten Betriebsschacht hinunter. Er kommt mit sechs säuberlichen Salzhaufen zurück. In jedem ist oben eine Mulde, groß genug für einen Grubenhelm. Der Mann am Mikrofon schiebt den Kopfhörer von einem Ohr. »Sechs sind verstummt.«",
+      "Die Mannschaft fegt das Salz in Säcke. Die Waage am Korb zeigt immer noch vierhundertdreißig Kilo an. Erst als der erste Sack hinter der Betonwand verschwindet, sinkt der Zeiger. Du holst ihn zurück. Der Zeiger steigt. »Hörst du hier den Gesang?«, fragst du den Träger. »Hier schon. Hinter der Ecke ist Schluss.«",
+      "Unter das Einmaleins deines Vaters zeichnest du drei Kästchen. Bei jeder Fahrt nach oben bist du selbst im Korb. Bleibt Platz für je fünf Bergleute. Fünf Striche ins erste Kästchen, fünf ins zweite. Als du die letzten beiden Striche machst, klopft es zweimal unter dem Lohnbuch. Das Klopfen kommt aus dem Tisch.",
+      "Der Einsatzleiter gibt dir die Steuerung. Bei der zweiten Fahrt nach unten nimmst du einen Ersatzhelm mit. Als der Korb hält, siehst du im Lampenschein sechs offene Münder in der Wand. Salz glitzert zwischen den Zähnen. Die anderen sechs Stimmen dringen aus den Säcken oben über Funk zu dir.",
+      "Direkt neben deinem rechten Ohr schleift jemand ein Messer. Dein Vater singt die erste Silbe deines Namens. Jetzt weißt du, warum die letzte Zeile im Buch frei geblieben ist. Du erinnerst dich, wie schnell du früher geantwortet hast, damit dieses Geräusch aufhörte."
     ],
-    "cast": "Aufzugsbetreiber",
-    "mechanic": "Bleiben Sie in Ihrer Rolle. Begründen Sie Ihre Wahl mit einem Hinweis.",
+    "cast": "Du bedienst den Rettungskorb im Salzbergwerk. Dein Vater hat jahrelang an diesem Schacht gearbeitet.",
+    "mechanic": "Finde heraus, wer einen Platz im Korb bekommt, sobald du den Appell beendest.",
     "tasks": [
-      "Zählen Sie die Stimmen nach jeder Fahrt.",
-      "Entscheiden Sie, ob der Käfig Personen oder deren Gewicht trägt."
+      "Zähle die Stimmen unten, nachdem das Salz oben angekommen ist.",
+      "Beobachte die Waage mit dem Sack auf beiden Seiten der Mauer.",
+      "Plane die Fahrten für zwölf Bergleute und rechne jedes Mal deinen eigenen Platz mit ein."
     ],
-    "dialogue": "Wie endet das Lied?",
+    "dialogue": "Dein Vater hält die erste Silbe. Wen lässt du als Nächstes zu Wort kommen?",
     "choices": [
       {
-        "action": "Beende deinen Namen",
-        "ending": "Der Felsen öffnet sich in eine Küche. Dein Vater legt das Messer nieder. Oben wiegt das Rettungsteam einen siebten Stapel und streicht stillschweigend Ihren Namen von der Liste."
+        "action": "Den eigenen Namen zu Ende singen",
+        "ending": "Im Fels öffnet sich eure Küchentür. Dein Vater legt den Schleifstein ins Spülbecken und trocknet die Hände ab. Rückwärts kommt die Katze herein. Oben laden sie den siebten Haufen Salz aus. Der Einsatzleiter trägt deinen Namen in die letzte Zeile ein. Als er über Funk nach deinen Schulden fragt, antwortet dein Vater. »Für das Kind hab ich schon bezahlt.«"
       },
       {
-        "action": "Singen Sie die Namen rückwärts",
-        "ending": "Die Haufen lösen sich in Fußspuren auf, die aus der Mine führen. Zwölf Männer betreten die Umkleidekabine. Einer bittet um ein Messer, um die Schnürsenkel seiner Stiefel aufzuschneiden."
+        "action": "Die Liste von unten nach oben lesen",
+        "ending": "Mit jedem Namen schließt sich ein Mund. Oben platzen die Säcke. Sechs Reihen nasser Fußabdrücke führen aus dem Salz zum Schacht. Jetzt stehen unten zwölf Männer. Zweimal bringst du fünf nach oben. Der Einsatzleiter zählt die letzten beiden und klappt das Buch zu. In der Umkleide bittet einer um ein Messer für seine steifen Schnürsenkel. »Das mit den kleinen Zahnabdrücken im Griff.«"
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "puzzle": {
-      "question": "In den Korb passen sechs Personen. Der Bediener fährt immer mit. Wie viele Bergfahrten braucht man für zwölf Arbeiter?",
+      "question": "In den Förderkorb passen sechs Personen. Du fährst jedes Mal mit nach oben. Wie viele Fahrten nach oben sind für alle zwölf Bergleute mindestens nötig?",
       "answer": 3,
       "solution": "5 + 5 + 2 = 12"
     },
     "sideQuest": {
-      "goal": "Stellen Sie den fehlenden Vers wieder her",
-      "action": "Dein Vater hält mitten in deinem Namen inne. Wie kann man hören, was der Stein hinzufügt, ohne die fehlende Silbe selbst nachzufüllen?",
+      "goal": "Hör auf die Antwort im Stein",
+      "action": "Wie kannst du sie hören, ohne die zweite Silbe deines Namens zu sagen?",
       "investigation": {
-        "clue": "Im Käfig dringt der Gesang durch die Sohlen deiner Stiefel. Die höheren Stimmen wandern über das Kabel. Eine tiefe Stimme bleibt genau auf Höhe Ihres Ohrs.",
+        "clue": "Die hohen Stimmen wandern am Seil nach oben. Die tiefe bleibt auf Ohrhöhe. Als der Rand des Ersatzhelms die Wand berührt, spürst du ein Zittern in der Handfläche.",
         "options": [
-          "Rufen Sie den Rest des Namens",
-          "Halten Sie den leeren Helm an die Wand"
+          "Den Rest deines Namens gegen die Wand rufen",
+          "Den leeren Helm an die Wand drücken und das Ohr hineinhalten"
         ],
         "answer": 1
       },
-      "discovery": "Im Helm schlägt ein Messer gegen ein Schneidebrett. Zwischen den Schlägen zählt dein Vater die Plätze am Küchentisch. Er bleibt um sieben stehen.",
+      "discovery": "Im Helm schlägt ein Messer auf ein Schneidebrett. Dazwischen zählt dein Vater die Plätze am Küchentisch. Bei sieben hört er auf. Zu Hause gab es immer nur drei Stühle.",
       "consequences": [
-        "Der siebte Platz hat eine Schüssel mit Salz und einen Helm auf dem Stuhl. Sie können hören, wie das Team oben zuruft.",
-        "Der letzte Bergmann, der durch die Tür kommt, gibt den Helm zurück. Darin klappert ein kleines Küchenmesser, noch warm aus der Spülmaschine."
+        "Auf dem siebten Stuhl liegt dein Ersatzhelm. Du hörst die Stimme des Einsatzleiters darin. »Steh auf. Du bist noch nicht dran.« Die sechs Männer am Tisch ziehen ihre Stühle gleichzeitig vor die Tür.",
+        "Der letzte Bergmann gibt dir den Helm zurück. Darin liegt ein kleines Küchenmesser. Als du den Griff anfasst, klebt Seifenschaum an deinen Fingern. Das Spülwasser ist noch warm."
       ]
     }
   },

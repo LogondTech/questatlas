@@ -2966,52 +2966,56 @@
     "title": "Tuz korosu",
     "genre": "Korku",
     "minutes": 10,
-    "summary": "Kurtarma sondajı seksen yıldır kapalı bir galeriye ulaşıyor. Aşağıda işçiler vardiya listesini şarkı gibi okuyor.",
+    "summary": "Sondaj ucu seksen yıl önce kapatılan tuz galerisine girdi. Aşağıdan bir yoklama sesi geliyor. On ikinci işçiden sonra sıranın sana geleceğini biliyorsun.",
     "scenes": [
-      "Bir mikrofon sarkıtıyorsun. On iki ses on iki isim söylüyor. On üçüncü isim seninki. Baban mutfak bıçaklarını bilerken bu ezgiyi mırıldanır, son ölçüyü hep yarım bırakırdı.",
-      "Evdeki mutfak rafında ağzı bilemekten oyulmuş kısa bir bıçak durur hâlâ. Çocukken bileme sesini kesmenin tek yolu eksik notaları söylemekti. Kuyunun dibinde son ses, halat kıpırdayana kadar asılı kalıyor.",
-      "Kafes altı kişilik. Boş yolluyorsun. Her biri yetişkin bir erkek ağırlığında altı düzgün tuz öbeğiyle dönüyor. Aşağıda altı ses hâlâ şarkı söylüyor.",
-      "Tuzu çuvallara süpürürken kafesin altındaki kantarın ibresi yerinden oynamıyor. Ancak çuvalları sesin ulaşamadığı yere götürünce düşüyor. Son çuval betonda bükülmüş bir dizin ıslak izini bırakıyor.",
-      "İkinci seferde kafese biniyorsun. Lambanın ışığında kayanın içinde bir sıra açık ağız parıldıyor. Baban adının ilk hecesini söylüyor ve bekliyor."
+      "Kuyunun ağzına bir masa kurmuşlar. Üstünde kayıp işçilerin isimleri, son aldıkları ücret ve avans borçları yazılı bir defter var. Kurtarma ekibinin şefi, «Başka liste kalmamış» diyor. Defterin arkasında babanın çocukken yaptığı çarpım tablosunu buluyorsun.",
+      "Sondaj deliğine mikrofon sarkıtıyorsun. Biri ilk ismi iki heceye bölüp söylüyor. İkinci ses son heceyi alıp kendi adına bağlıyor. On iki ayrı ses sayıyorsun. Sonuncusu sustuğunda dilin kendiliğinden üst dişlerine dayanıyor. Adın böyle başlıyor.",
+      "Bu oyunu babanla mutfakta oynardın. O bıçağı bilerken adları birbirine eklerdi. Kendi adını söylemeyi geciktirirsen taşın üstündeki bıçak öyle bir ses çıkarırdı ki kediniz mutfaktan geri geri çıkardı. Büyüyene kadar bunların akrabalarınızın adları olduğunu sandın.",
+      "Eski servis kuyusundan altı kişilik kafesi boş indiriyorsun. Yukarı çıktığında tabanda altı düzgün tuz öbeği var. Her birinin tepesinde bir baretin sığacağı kadar çukur var. Mikrofonu dinleyen görevli kulaklığı bir kulağından çekiyor. «Altısı sustu.»",
+      "Öbekleri tek tek torbalara süpürüyorlar. Kafesin kantarı hâlâ dört yüz otuz kilo gösteriyor. İlk torbayı beton duvarın arkasına geçirdiklerinde ibre düşüyor. Torbayı geri getiriyorsun. İbre yükseliyor. «Şarkı buraya kadar geliyor mu?» diye soruyorsun hamala. «Burada geliyor. Köşeyi dönünce kesiliyor.»",
+      "Babanın çarpım tablosunun altına üç kutu çiziyorsun. Yukarı çıkarken kafeste sen de olacaksın. Her seferinde beş işçiye yer kalıyor. İlk iki kutuya beşer çizik atıyorsun. Son iki çiziği atarken defterin altından, masanın içinden iki kez vuruyorlar.",
+      "Şef kumandayı sana veriyor. İkinci inişte yanında yedek bir baret var. Kafes durduğunda lambanın ışığıyla duvarda altı açık ağız beliriyor. Dişlerinin arasında tuz parlıyor. Öbür altı ses de yukarıdaki torbalardan telsize karışıyor.",
+      "Sağ kulağının dibinde bir bıçak bilenmeye başlıyor. Baban adının ilk hecesini söylüyor. Masadaki defterde son satırın niye boş bırakıldığını anlıyorsun. Çocukken o sesi susturmak için ne kadar çabuk cevap verdiğini hatırlıyorsun."
     ],
-    "cast": "Kuyu makinisti",
-    "mechanic": "Rolüne gir. Karar vermeden önce ipuçlarından birini gerekçe göster.",
+    "cast": "Tuz madeninde kurtarma kafesini kullanıyorsun. Baban da yıllarca bu kuyuda çalıştı.",
+    "mechanic": "Yoklama bitince kafese kimin bineceğini öğren.",
     "tasks": [
-      "Her seferden sonra sesleri say.",
-      "Kafesin insanları mı yoksa ağırlıklarını mı taşıdığına karar ver."
+      "Tuz öbekleri çıkınca aşağıda kaç ses kaldığını say.",
+      "Torbayı duvarın iki tarafına taşıyıp kantara bak.",
+      "Kafeste kendine de bir yer ayırarak on iki işçi için çıkış planı yap."
     ],
-    "dialogue": "Şarkı nasıl bitiyor?",
+    "dialogue": "Baban ilk heceyi uzatıyor. Sırayı kime vereceksin?",
     "choices": [
       {
-        "action": "Adını tamamla",
-        "ending": "Kaya bir mutfağa açılıyor. Baban bıçağı bırakıyor. Yukarıda kurtarma ekibi yedinci öbeği tartıp sessizce adının üstünü çiziyor."
+        "action": "Kendi adını tamamla",
+        "ending": "Kayanın içinde mutfağınızın kapısı açılıyor. Baban bileği taşını lavaboya bırakıp kuru bir bezle ellerini siliyor. Kedi geri geri içeri giriyor. Yukarıda kafesten yedinci bir tuz öbeği indiriyorlar. Şef son satıra adını yazıyor. Borcunu da yazacak. Miktarını telsizden sorunca babanın sesini duyuyor. «Çocuğun borcunu ben ödedim.»"
       },
       {
-        "action": "İsimleri tersten oku",
-        "ending": "Öbekler eriyip madenden dışarı uzanan ayak izlerine dönüşüyor. Soyunma odasına on iki adam giriyor. Biri çizmelerinin bağlarını kesmek için bıçak istiyor."
+        "action": "Son işçiden başlayıp adları geriye doğru oku",
+        "ending": "Her isimde bir ağız kapanıyor. Yukarıdaki torbalar patlıyor. Tuzun içinden çıkan altı çift ıslak ayak izi kuyuya kadar uzanıyor. Aşağıda artık on iki adam var. İlk iki seferde beşer kişiyi çıkarıyorsun. Şef son seferdeki iki kişiyi sayınca defteri kapatıyor. Soyunma odasında on iki adamdan biri kaskatı kesilen bağcıklarını gösterip bıçak istiyor. «Sapında çocuk dişlerinin izi olanı getir» diyor."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "puzzle": {
-      "question": "Kafes altı kişilik. Her çıkışta operatör de içindeyse on iki işçiyi çıkarmak en az kaç sefer sürer?",
+      "question": "Kafes altı kişilik ve her çıkışta sen de içindesin. On iki işçiyi yukarı taşımak için en az kaç çıkış yapman gerekir?",
       "answer": 3,
       "solution": "5 + 5 + 2 = 12"
     },
     "sideQuest": {
-      "goal": "Yarım kalan dizeyi tamamla",
-      "action": "Baban adının ortasında susuyor. Eksik heceyi söylemeden kayanın cevabını nasıl duyarsın?",
+      "goal": "Taşın içindeki cevabı dinle",
+      "action": "Adının ikinci hecesini söylemeden sesi nasıl duyarsın?",
       "investigation": {
-        "clue": "Kafeste şarkıyı ayak tabanlarından duyuyorsun. İnce sesler kablo boyunca yükselirken tek bir kalın ses kulağının hizasında kalıyor.",
+        "clue": "İnce sesler halattan yukarı çıkıyor. Kalın ses kulağının hizasında kalıyor. Elindeki boş baret duvara değince avucunda ince bir titreşim hissediyorsun.",
         "options": [
-          "Adının kalanını bağır",
-          "Boş bareti duvara daya"
+          "Adının kalanını duvara bağır",
+          "Yedek bareti duvara dayayıp kulağını içine yaklaştır"
         ],
         "answer": 1
       },
-      "discovery": "Baretin içinde bir bıçak kesme tahtasına vuruyor. Aralarda baban mutfak masasındaki yerleri sayıyor. Yedide duruyor.",
+      "discovery": "Baretin içinde bir bıçak kesme tahtasına vuruyor. Aralarda baban mutfak masasındaki yerleri sayıyor. Yedide duruyor. Evde hep üç sandalye vardı.",
       "consequences": [
-        "Yedinci sandalyede baret, önünde bir kâse tuz var. Yukarıdaki ekip baretin içinden sana sesleniyor.",
-        "Kapıdan son çıkan madenci bareti geri getiriyor. İçinde bulaşık suyundan hâlâ sıcak, küçük bir mutfak bıçağı tıkırdıyor."
+        "Yedinci sandalyede yedek baret duruyor. Baretin içinden şefin sesini duyuyorsun. «Kalk, sana daha sıra gelmedi.» Masadaki altı adam aynı anda sandalyelerini kapının önüne çekiyor.",
+        "Son işçi yedek bareti uzatıyor. İçinde küçük bir mutfak bıçağı var. Sapına dokunduğunda parmakların sabun köpüğüne bulanıyor. Bulaşık suyu hâlâ sıcak."
       ]
     }
   },

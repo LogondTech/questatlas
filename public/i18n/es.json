@@ -2966,52 +2966,56 @@
     "title": "El coro de sal",
     "genre": "Terror",
     "minutes": 10,
-    "summary": "Un simulacro de rescate en una mina llega a una cámara sellada durante ochenta años. Los trabajadores de abajo están cantando la lista de turnos.",
+    "summary": "La perforadora alcanza una galería de sal sellada hace ochenta años. Desde el fondo se oye cómo pasan lista cantando. Sabes a quién le toca después del duodécimo minero.",
     "scenes": [
-      "Bajas un micrófono. Doce voces cantan doce nombres. El decimotercer nombre es tuyo. Tu padre solía cantar esta melodía mientras afilaba sus cuchillos de cocina, dejando siempre el compás final sin terminar.",
-      "En el estante de la cocina de casa todavía hay un cuchillo corto con una ranura desgastada en la hoja. Cuando era niño, la única forma de detener el afilado era cantar las notas que faltaban. A lo largo del eje, la última nota queda suspendida en el aire hasta que el cable comienza a moverse.",
-      "La jaula tiene espacio para seis. Lo envías vacío. Regresa con seis ordenados montones de sal, cada uno del peso de un hombre adulto. Seis voces continúan abajo.",
-      "La báscula debajo de la jaula se mantiene firme mientras cada pila se mete en un saco. Sólo cuando los sacos se llevan fuera del alcance del oído cae la aguja. El último saco deja una marca de humedad en el hormigón en forma de rodilla doblada.",
-      "En el segundo descenso se conduce por el interior. A la luz de la lámpara brilla una hilera de bocas abiertas en la roca. Tu padre canta la primera mitad de tu nombre y espera."
+      "Han puesto una mesa en la boca del pozo. Encima hay un libro de cuentas con los nombres de los desaparecidos, su última paga y los anticipos que debían. «Es la única lista que hemos encontrado», dice el jefe de la brigada. En la última hoja descubres una tabla de multiplicar escrita por tu padre cuando era niño.",
+      "Bajas un micrófono por el orificio de la perforación. Una voz canta el primer nombre en dos sílabas. El segundo hombre recoge la última sílaba y le engancha su propio nombre. Cuentas doce voces distintas. Cuando calla la última, la lengua se te pega sola a los dientes de arriba. Así empieza tu nombre.",
+      "De niño jugabas a eso con tu padre en la cocina. Iba enlazando los nombres mientras afilaba el cuchillo. Si tardabas en decir el tuyo, la hoja chirriaba contra la piedra con tal fuerza que el gato salía de la cocina andando hacia atrás. Durante años pensaste que eran los nombres de vuestros parientes.",
+      "Bajas la jaula de seis plazas vacía por el antiguo pozo de servicio. Sube con seis montones de sal en perfecta formación. En lo alto de cada uno hay un hueco del tamaño de un casco de minero. El encargado del micrófono se aparta un auricular. «Se han callado seis».",
+      "Recogen la sal en sacos. La báscula de la jaula sigue marcando cuatrocientos treinta kilos. La aguja solo baja cuando se llevan el primer saco al otro lado del muro de hormigón. Lo traes de vuelta y la aguja sube. «¿Desde aquí los oyes cantar?», le preguntas al que llevaba el saco. «Aquí sí. En cuanto doblo la esquina, nada».",
+      "Debajo de las multiplicaciones de tu padre dibujas tres casillas. En cada subida irás tú en la jaula. Quedan cinco plazas por viaje. Haces cinco rayas en la primera casilla, cinco en la segunda. Al añadir las dos últimas oyes dos golpes debajo del libro. Vienen de dentro de la mesa.",
+      "El jefe te pasa el mando. En el segundo descenso llevas un casco de repuesto. Al pararse la jaula, tu lámpara ilumina seis bocas abiertas en la pared. Entre los dientes reluce la sal. Las otras seis voces llegan por la radio desde los sacos que se han quedado arriba.",
+      "Junto a tu oído derecho alguien empieza a afilar un cuchillo. Tu padre canta la primera sílaba de tu nombre. Comprendes por qué dejaron en blanco la última línea del libro. Recuerdas lo deprisa que contestabas de niño para que cesara aquel ruido."
     ],
-    "cast": "Operador de ascensor",
-    "mechanic": "Interpreta tu papel. Justifica tu decisión con una pista.",
+    "cast": "Manejas la jaula de rescate de la mina de sal. Tu padre trabajó años en este pozo.",
+    "mechanic": "Averigua para quién habrá sitio en la jaula cuando termines de pasar lista.",
     "tasks": [
-      "Cuente las voces después de cada viaje.",
-      "Decide si la jaula transporta personas o su peso."
+      "Cuenta las voces que quedan abajo tras subir la sal.",
+      "Observa la báscula con el saco a cada lado del muro.",
+      "Organiza las subidas de doce mineros contando tu propia plaza en cada viaje."
     ],
-    "dialogue": "¿Cómo termina la canción?",
+    "dialogue": "Tu padre alarga la primera sílaba. ¿A quién le das el turno?",
     "choices": [
       {
-        "action": "Termina tu nombre",
-        "ending": "La roca se abre a una cocina. Tu padre deja el cuchillo. Arriba, el equipo de rescate pesa una séptima pila y silenciosamente tacha tu nombre de la lista."
+        "action": "Terminar de cantar tu nombre",
+        "ending": "En la roca se abre la puerta de vuestra cocina. Tu padre deja la piedra de afilar en el fregadero y se seca las manos. El gato entra de espaldas. Arriba descargan de la jaula un séptimo montón de sal. El jefe escribe tu nombre en la última línea. Cuando pregunta por radio cuánto debes, contesta tu padre. «La deuda del crío ya la pagué yo»."
       },
       {
-        "action": "Canta los nombres al revés.",
-        "ending": "Los montones se disuelven en huellas que salen de la mina. Doce hombres entran al vestuario. Uno pide un cuchillo para cortar los cordones de sus botas."
+        "action": "Leer la lista empezando por el último minero",
+        "ending": "A cada nombre se cierra una boca. Arriba revientan los sacos. Seis rastros de pisadas húmedas van de la sal al pozo. Ahora hay doce hombres abajo. Subes a cinco en cada uno de los dos primeros viajes. El jefe cuenta a los dos últimos y cierra el libro. En el vestuario un hombre pide un cuchillo para cortar los cordones rígidos de las botas. «El que tiene marcas de dientes de niño en el mango»."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "puzzle": {
-      "question": "La jaula admite a seis personas, incluido el operador en cada subida. ¿Cuántas subidas hacen falta para doce mineros?",
+      "question": "En la jaula caben seis personas y en cada subida vas tú también. ¿Cuál es el número mínimo de subidas para sacar a los doce mineros?",
       "answer": 3,
       "solution": "5 + 5 + 2 = 12"
     },
     "sideQuest": {
-      "goal": "Recuperar el verso perdido",
-      "action": "Tu padre se detiene a mitad de tu nombre. ¿Cómo puedes oír lo que añade la piedra sin aportar tú mismo la sílaba que falta?",
+      "goal": "Escucha la respuesta de la roca",
+      "action": "¿Cómo puedes oírla sin pronunciar la segunda sílaba de tu nombre?",
       "investigation": {
-        "clue": "En la jaula el canto llega hasta las suelas de tus botas. Las voces más altas viajan a lo largo del cable. Una voz baja se mantiene exactamente al nivel de tu oído.",
+        "clue": "Las voces agudas suben por el cable. La grave se mantiene a la altura de tu oído. Al rozar la pared con el borde del casco de repuesto notas una vibración en la palma.",
         "options": [
-          "Grita el resto del nombre.",
-          "Sostén el casco vacío contra la pared."
+          "Gritar el resto de tu nombre contra la pared",
+          "Apoyar el casco vacío en la pared y acercar el oído al interior"
         ],
         "answer": 1
       },
-      "discovery": "Dentro del casco, un cuchillo golpea una tabla de cortar. Entre brazada y brazada tu padre cuenta los lugares en la mesa de la cocina. Se detiene a las siete.",
+      "discovery": "Dentro del casco un cuchillo golpea una tabla de cortar. Entre golpe y golpe tu padre cuenta los sitios en la mesa de la cocina. Llega a siete y se para. En casa solo hubo tres sillas.",
       "consequences": [
-        "El séptimo lugar tiene un cuenco de sal y un casco sobre la silla. Puedes escuchar al equipo de arriba llamándolo.",
-        "El último minero que cruza la puerta devuelve el casco. En su interior suena un pequeño cuchillo de cocina, todavía caliente del lavavajillas."
+        "En la séptima silla está el casco de repuesto. De dentro sale la voz del jefe. «Levántate. Todavía no te toca». Los seis hombres de la mesa arrastran a la vez sus sillas hasta bloquear la puerta.",
+        "El último minero te devuelve el casco. Dentro hay un cuchillo pequeño de cocina. Tocas el mango y se te llenan los dedos de espuma. El agua de fregar sigue caliente."
       ]
     }
   },

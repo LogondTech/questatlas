@@ -2966,52 +2966,56 @@
     "title": "The salt choir",
     "genre": "Horror",
     "minutes": 10,
-    "summary": "A mine rescue drill reaches a chamber sealed for eighty years. The workers below are singing the shift roster.",
+    "summary": "The drill breaks into a salt gallery sealed eighty years ago. A roll call drifts up the hole. You know whose turn comes after the twelfth miner. Yours.",
     "scenes": [
-      "You lower a microphone. Twelve voices sing twelve names. The thirteenth name is yours. Your father used to sing this tune while sharpening his kitchen knives, always leaving the final bar unfinished.",
-      "On the kitchen shelf at home there is still a short knife with a groove worn into its blade. As a child the only way to make the sharpening stop was to sing the missing notes. Down the shaft the last note hangs in the air until the cable starts to move.",
-      "The cage has room for six. You send it down empty. It comes back with six tidy piles of salt, each the weight of a grown man. Six voices continue below.",
-      "The scale under the cage holds steady as each pile is swept into a sack. Only when the sacks are carried out of earshot does the needle fall. The last sack leaves a damp mark on the concrete in the shape of a bent knee.",
-      "On the second descent you ride inside. In the lamp beam a row of open mouths glitters in the rock. Your father sings the first half of your name and waits."
+      "They’ve set up a table at the pithead. On it is a ledger listing the missing men, their last wages and the advances they owed. ‘Only list we could find,’ says the rescue chief. Inside the back cover you find a multiplication table your father wrote out as a boy.",
+      "You lower a microphone down the borehole. A voice sings the first name in two syllables. The second takes the last syllable into his mouth and joins it to his own name. You count twelve distinct voices. When the last falls silent your tongue presses against your upper teeth of its own accord. That’s how your name begins.",
+      "You used to play this game with your father in the kitchen. He’d string the names together while he sharpened a knife. If you held back your own name too long, the sound of the blade on the stone would send the cat backing out of the room. You grew up thinking these were the names of relatives.",
+      "You send the six-person cage down the old service shaft empty. It returns with six neat heaps of salt on the floor. In the top of each is a hollow big enough to fit a hard hat. The man on the microphone slips one ear free of his headphones. ‘Six of them have stopped.’",
+      "The crew sweeps the heaps into sacks. The cage scale still reads four hundred and thirty kilos. Only when the first sack goes round the concrete wall does the needle drop. You bring it back. The needle rises. ‘Can you hear the singing here?’ you ask the porter. ‘Here, yes. Round the corner it cuts out.’",
+      "You draw three boxes under your father’s multiplication table. You’ll be in the cage on the way up. Room for five men at a time. Five strokes in each of the first two boxes. As you add the last two strokes, something knocks twice under the ledger, from inside the table.",
+      "The chief hands you the controls. On the second descent you take a spare hard hat. As the cage stops, your lamp picks out six open mouths in the wall. Salt glitters between their teeth. The other six voices come over the radio from the sacks at the surface.",
+      "Somebody starts sharpening a knife beside your right ear. Your father sings the first syllable of your name. Now you know why they left the last line of the ledger blank. You remember how quickly you used to answer to make that noise stop."
     ],
-    "cast": "Lift operator",
-    "mechanic": "Stay in character. Cite a clue before you choose.",
+    "cast": "You operate the rescue cage at the salt mine. Your father worked this shaft for years.",
+    "mechanic": "Find out who gets a place in the cage when you finish the roll call.",
     "tasks": [
-      "Count the voices after each trip.",
-      "Decide whether the cage carries people or their weight."
+      "Count the voices left below once the salt comes up.",
+      "Check the scale with the sack on either side of the wall.",
+      "Plan the lifts for twelve men with a place for yourself each time."
     ],
-    "dialogue": "How does the song end?",
+    "dialogue": "Your father holds the first syllable. Who answers him?",
     "choices": [
       {
         "action": "Finish your name",
-        "ending": "The rock opens into a kitchen. Your father puts down the knife. Up above, the rescue team weighs a seventh pile and quietly crosses your name off the roster."
+        "ending": "Your kitchen door opens in the rock. Your father puts the whetstone in the sink and wipes his hands on a clean cloth. The cat backs into the room. At the surface they unload a seventh heap of salt. The chief writes your name on the last line. When he radios down to ask how much you owe, your father answers. ‘I paid the kid’s debt.’"
       },
       {
-        "action": "Sing the names backwards",
-        "ending": "The piles dissolve into footprints leading out of the mine. Twelve men walk into the changing room. One asks for a knife to cut the laces on his boots."
+        "action": "Read the names in reverse order, starting with the last man",
+        "ending": "A mouth closes with each name. The sacks split open above. Six trails of wet footprints lead out of the salt to the shaft. There are twelve men below now. You bring up five on each of the first two trips. The chief counts the last two and closes the book. In the changing room one man asks for a knife to cut his stiff bootlaces. ‘The one with the little teeth marks in the handle.’"
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "puzzle": {
-      "question": "The cage holds six, including the operator on every ascent. How many ascents are needed for twelve workers?",
+      "question": "The cage holds six people and you ride up with the miners every time. What’s the fewest trips up it will take to bring out all twelve?",
       "answer": 3,
       "solution": "5 + 5 + 2 = 12"
     },
     "sideQuest": {
-      "goal": "Recover the missing verse",
-      "action": "Your father stops halfway through your name. How can you hear what the stone adds without supplying the missing syllable yourself?",
+      "goal": "Listen for the answer in the rock",
+      "action": "How can you hear it without giving the second syllable of your name?",
       "investigation": {
-        "clue": "In the cage the singing comes up through the soles of your boots. The higher voices travel along the cable. One low voice stays exactly level with your ear.",
+        "clue": "The high voices run up the cable. The low one stays level with your ear. When the rim of the spare hard hat touches the wall, a tremor runs through your palm.",
         "options": [
-          "Shout the rest of the name",
-          "Hold the empty helmet against the wall"
+          "Shout the rest of your name at the wall",
+          "Hold the empty hard hat to the wall and put your ear inside"
         ],
         "answer": 1
       },
-      "discovery": "Inside the helmet a knife beats against a chopping board. Between strokes your father counts the places at the kitchen table. He stops at seven.",
+      "discovery": "Inside the hard hat a knife strikes a chopping board. Between strokes your father counts the places at the kitchen table. He stops at seven. There were only ever three chairs at home.",
       "consequences": [
-        "The seventh place has a bowl of salt and a helmet on the chair. You can hear the team above calling into it.",
-        "The last miner through the door returns the helmet. A small kitchen knife rattles inside it, still warm from the dishwasher."
+        "Your spare hard hat is on the seventh chair. The chief’s voice comes out of it. ‘Get up. It’s not your turn yet.’ The six men at the table all pull their chairs across the door at once.",
+        "The last man hands back your spare hard hat. There’s a little kitchen knife inside. When you touch the handle your fingers come away covered in suds. The washing-up water is still warm."
       ]
     }
   },

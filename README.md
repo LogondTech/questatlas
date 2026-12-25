@@ -83,10 +83,11 @@ Her senaryoda en az beş sahne, ana görevler, bir yan görev ve iki sonuç vard
 
 ### Uzun senaryoların dil incelemesi
 
-Aşağıdaki öykülerde Türkçe, İngilizce, Almanca, Fransızca, İtalyanca, İspanyolca ve Arapça metinler sahne sahne karşılaştırıldı. Her öykünün üç ana görevi, yan görevin sonucu ve iki finali birlikte ele alındı. Kalan 114 öykünün uzun sürümleri ve dil incelemeleri henüz tamamlanmadı. Bağımsız ana dil editörü onayı alınmadı.
+Aşağıdaki öykülerde Türkçe, İngilizce, Almanca, Fransızca, İtalyanca, İspanyolca ve Arapça metinler sahne sahne karşılaştırıldı. Her öykünün üç ana görevi, yan görevin sonucu ve iki finali birlikte ele alındı. Kalan 113 öykünün uzun sürümleri ve dil incelemeleri henüz tamamlanmadı. Bağımsız ana dil editörü onayı alınmadı.
 
 | Öykü | İncelemede izlenen ayrıntı |
 | --- | --- |
+| [Tuz korosu](https://questatlas.pages.dev/tr/stories/salt-choir/) | Yoklamadaki on iki ses, altı tuz öbeği, kafes kapasitesi ve yedinci sandalyedeki baret |
 | [Son bilet](https://questatlas.pages.dev/tr/stories/night-tram/) | Para sayacının dört turdaki artışı, farklı yaşlardaki vatmanlar ve delgecin bıraktığı izler |
 | [Altıncı negatif](https://questatlas.pages.dev/tr/stories/negative-six/) | İki saatin farkı, ışık alan üç kare, metal maşa ve ters yansımadaki çağrı adı |
 | [Keten perde](https://questatlas.pages.dev/tr/stories/linen-screen/) | Yamalı sol dirseğin yönü, iki farklı dönüş ve eski karelerle ailece çekilen yeni fotoğrafın ayrımı |

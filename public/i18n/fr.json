@@ -2966,52 +2966,56 @@
     "title": "Le chœur du sel",
     "genre": "Horreur",
     "minutes": 10,
-    "summary": "Un exercice de sauvetage minier atteint une chambre scellée pendant quatre-vingts ans. Les ouvriers ci-dessous chantent la liste des équipes.",
+    "summary": "Le foret débouche dans une galerie de sel condamnée depuis quatre-vingts ans. Du fond monte le chant de l’appel. Tu sais à qui viendra le tour après le douzième mineur.",
     "scenes": [
-      "Vous baissez un microphone. Douze voix chantent douze noms. Le treizième nom est le vôtre. Votre père chantait cet air en aiguisant ses couteaux de cuisine, laissant toujours la dernière mesure inachevée.",
-      "Sur l'étagère de la cuisine de la maison, il y a encore un petit couteau avec une rainure usée dans sa lame. En tant qu'enfant, la seule façon d'arrêter l'affûtage était de chanter les notes manquantes. En bas de la tige, la dernière note reste suspendue dans les airs jusqu'à ce que le câble commence à bouger.",
-      "La cage peut accueillir six personnes. Vous l'envoyez vide. Il revient avec six tas de sel bien rangés, chacun pesant le poids d’un homme adulte. Six voix continuent ci-dessous.",
-      "La balance sous la cage reste stable lorsque chaque tas est balayé dans un sac. Ce n’est que lorsque les sacs sont transportés hors de portée de voix que l’aiguille tombe. Le dernier sac laisse une marque humide sur le béton en forme de genou plié.",
-      "Lors de la deuxième descente, vous roulez à l'intérieur. Dans le faisceau de la lampe, une rangée de bouches ouvertes scintille dans le rocher. Ton père chante la première moitié de ton nom et attend."
+      "On a dressé une table au bord du puits. Un registre y donne les noms des disparus, leur dernière paie et les avances qu’ils devaient encore. « On n’a pas trouvé d’autre liste », dit le chef des secours. À la fin du registre tu découvres une table de multiplication que ton père a recopiée là quand il était petit.",
+      "Tu descends un micro dans le trou de forage. Une voix chante le premier nom en deux syllabes. Le deuxième homme reprend la dernière syllabe et y accroche son propre nom. Tu comptes douze voix distinctes. Quand la dernière se tait, ta langue vient d’elle-même se poser contre tes dents du haut. Ton nom commence ainsi.",
+      "Tu jouais à ce jeu avec ton père dans la cuisine. Il enchaînait les noms en aiguisant son couteau. Si tu tardais à dire le tien, la lame grinçait si fort sur la pierre que le chat sortait de la pièce à reculons. Longtemps tu as cru qu’il s’agissait de gens de votre famille.",
+      "La cage à six places descend à vide dans l’ancien puits de service. Elle remonte avec six petits tas de sel bien réguliers. Au sommet de chacun, un creux de la taille d’un casque de mineur. L’homme qui écoute le micro dégage une oreille de son casque. « Il y en a six qui se sont tus. »",
+      "On balaie le sel dans des sacs. La balance de la cage marque toujours quatre cent trente kilos. L’aiguille baisse quand le premier sac passe derrière le mur de béton. Tu le rapportes. L’aiguille remonte. « Tu les entends chanter d’ici ? » demandes-tu au porteur. « Ici, oui. Passé le coin, plus rien. »",
+      "Sous les multiplications de ton père, tu traces trois cases. À chaque remontée tu seras dans la cage. Il reste cinq places pour les mineurs. Cinq traits dans la première case, cinq dans la deuxième. Quand tu traces les deux derniers, ça cogne deux fois sous le registre. À l’intérieur de la table.",
+      "Le chef te passe le boîtier de commande. Pour la deuxième descente tu emportes un casque de rechange. À l’arrêt de la cage, ta lampe éclaire six bouches ouvertes dans la paroi. Du sel brille entre les dents. Les six autres voix grésillent à la radio. Elles viennent des sacs restés en surface.",
+      "Tout contre ton oreille droite quelqu’un aiguise un couteau. Ton père chante la première syllabe de ton nom. Tu comprends pourquoi la dernière ligne du registre est restée en blanc. Tu te rappelles à quelle vitesse tu répondais pour que cesse le grincement."
     ],
-    "cast": "Opérateur d'ascenseur",
-    "mechanic": "Restez dans votre rôle. Justifiez votre choix par un indice.",
+    "cast": "Tu manœuvres la cage de secours de la mine de sel. Ton père a travaillé des années à ce puits.",
+    "mechanic": "Découvre à qui reviendra une place dans la cage quand tu finiras l’appel.",
     "tasks": [
-      "Comptez les voix après chaque voyage.",
-      "Décidez si la cage transporte des personnes ou leur poids."
+      "Compte les voix qui restent au fond après la remontée du sel.",
+      "Observe l’aiguille en déplaçant le sac de part et d’autre du mur.",
+      "Prévois les remontées pour douze mineurs en comptant ta place à chaque voyage."
     ],
-    "dialogue": "Comment se termine la chanson ?",
+    "dialogue": "Ton père prolonge la première syllabe. À qui passes-tu le relais ?",
     "choices": [
       {
-        "action": "Terminez votre nom",
-        "ending": "Le rocher s'ouvre sur une cuisine. Ton père pose le couteau. Là-haut, l’équipe de secours pèse un septième tas et raye discrètement votre nom de la liste."
+        "action": "Finir de chanter ton nom",
+        "ending": "La porte de votre cuisine s’ouvre dans la roche. Ton père pose la pierre à aiguiser dans l’évier et s’essuie les mains. Le chat entre à reculons. En haut on sort de la cage un septième tas de sel. Le chef inscrit ton nom à la dernière ligne. Quand il demande par radio combien tu dois, c’est ton père qui répond. « La dette du petit, je l’ai payée. »"
       },
       {
-        "action": "Chantez les noms à l'envers",
-        "ending": "Les tas se dissolvent dans les empreintes de pas sortant de la mine. Douze hommes entrent dans le vestiaire. On demande un couteau pour couper les lacets de ses bottes."
+        "action": "Lire la liste en commençant par le dernier mineur",
+        "ending": "À chaque nom une bouche se ferme. En haut les sacs éclatent. Six rangées de traces de pas humides vont du sel au puits. Il y a maintenant douze hommes en bas. Tu en remontes cinq à chacun des deux premiers voyages. Le chef compte les deux derniers et referme le livre. Au vestiaire un mineur réclame un couteau pour couper ses lacets raidis. « Celui qui a des petites marques de dents sur le manche. »"
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "puzzle": {
-      "question": "La cage accueille six personnes, machiniste compris à chaque montée. Combien de montées faut-il pour douze mineurs ?",
+      "question": "La cage a six places et tu remontes avec les mineurs à chaque voyage. Combien de remontées faut-il au minimum pour ramener les douze hommes ?",
       "answer": 3,
       "solution": "5 + 5 + 2 = 12"
     },
     "sideQuest": {
-      "goal": "Récupérez le verset manquant",
-      "action": "Votre père s'arrête à mi-chemin de votre nom. Comment entendre ce que la pierre ajoute sans fournir soi-même la syllabe manquante ?",
+      "goal": "Écoute la réponse de la pierre",
+      "action": "Comment l’entendre sans prononcer la seconde syllabe de ton nom ?",
       "investigation": {
-        "clue": "Dans la cage, le chant monte à travers les semelles de vos bottes. Les voix les plus hautes voyagent le long du câble. Une voix basse reste exactement au niveau de votre oreille.",
+        "clue": "Les voix aiguës remontent le long du câble. La voix grave reste à hauteur de ton oreille. Quand le bord du casque de rechange touche le mur, tu sens une vibration dans ta paume.",
         "options": [
-          "Crie le reste du nom",
-          "Tenez le casque vide contre le mur"
+          "Crier la fin de ton nom contre la paroi",
+          "Plaquer le casque vide contre la paroi et y glisser l’oreille"
         ],
         "answer": 1
       },
-      "discovery": "À l’intérieur du casque, un couteau frappe contre une planche à découper. Entre deux coups, ton père compte les places à la table de la cuisine. Il s'arrête à sept heures.",
+      "discovery": "Dans le casque un couteau frappe une planche à découper. Entre les coups ton père compte les places à la table de la cuisine. Il s’arrête à sept. Chez vous il n’y a jamais eu que trois chaises.",
       "consequences": [
-        "La septième place a un bol de sel et un casque sur la chaise. Vous pouvez entendre l’équipe ci-dessus l’appeler.",
-        "Le dernier mineur franchissant la porte rend le casque. Un petit couteau de cuisine résonne à l’intérieur, encore chaud du lave-vaisselle."
+        "Sur la septième chaise il y a ton casque de rechange. La voix du chef en sort. « Lève-toi. Ce n’est pas encore ton tour. » D’un même mouvement les six hommes attablés tirent leurs chaises devant la porte.",
+        "Le dernier mineur te rend ton casque. Un petit couteau de cuisine repose au fond. Tu touches le manche et tes doigts se couvrent de mousse. L’eau de vaisselle est encore chaude."
       ]
     }
   },

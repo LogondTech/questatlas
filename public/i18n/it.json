@@ -2966,52 +2966,56 @@
     "title": "Il coro del sale",
     "genre": "Horror",
     "minutes": 10,
-    "summary": "Un'esercitazione di salvataggio in miniera raggiunge una camera sigillata da ottant'anni. I lavoratori sottostanti cantano l'elenco dei turni.",
+    "summary": "La punta della trivella sbuca in una galleria di sale chiusa da ottant’anni. Dal fondo sale una cantilena. Stanno facendo l’appello e sai a chi tocca dopo il dodicesimo minatore.",
     "scenes": [
-      "Abbassi un microfono. Dodici voci cantano dodici nomi. Il tredicesimo nome è tuo. Tuo padre cantava questa melodia mentre affilava i coltelli da cucina, lasciando sempre incompiuta la battuta finale.",
-      "Sullo scaffale della cucina di casa c'è ancora un coltello corto con una scanalatura consumata nella lama. Da bambino l'unico modo per fermare l'affilatura era cantare le note mancanti. Lungo l'asta l'ultima nota resta sospesa nell'aria finché il cavo non inizia a muoversi.",
-      "La gabbia può ospitare sei persone. Lo mandi vuoto. Ritorna con sei mucchi ordinati di sale, ciascuno del peso di un uomo adulto. Sei voci continuano di seguito.",
-      "La bilancia sotto la gabbia rimane stabile mentre ogni pila viene gettata in un sacco. Solo quando i sacchi vengono portati fuori portata d'orecchio l'ago cade. L'ultimo sacco lascia un segno umido sul cemento a forma di ginocchio piegato.",
-      "Nella seconda discesa si pedala all'interno. Nel raggio della lampada brilla nella roccia una fila di bocche aperte. Tuo padre canta la prima metà del tuo nome e aspetta."
+      "All’imbocco del pozzo hanno messo un tavolo. Sopra c’è un registro con i nomi dei dispersi, l’ultima paga e gli anticipi che dovevano ancora restituire. «È l’unico elenco che abbiamo trovato», dice il caposquadra. In fondo al registro scopri una tavola pitagorica che tuo padre ha copiato a mano da bambino.",
+      "Cali un microfono nel foro della trivella. Una voce canta il primo nome dividendolo in due sillabe. Il secondo uomo riprende l’ultima e ci attacca il suo nome. Conti dodici voci distinte. Quando l’ultima tace, la lingua ti va da sola contro i denti superiori. Il tuo nome comincia così.",
+      "Facevi questo gioco con tuo padre in cucina. Metteva i nomi in fila mentre affilava il coltello. Se tardavi a dire il tuo, la lama strideva sulla pietra così forte che il gatto usciva dalla cucina camminando all’indietro. Per anni hai creduto che fossero i nomi dei vostri parenti.",
+      "Fai scendere a vuoto la gabbia da sei posti nel vecchio pozzo di servizio. Torna su con sei mucchi di sale ben ordinati. In cima a ognuno c’è un incavo grande quanto un casco da minatore. L’uomo che ascolta il microfono si scosta la cuffia da un orecchio. «Sei hanno smesso di cantare.»",
+      "Raccolgono il sale nei sacchi. La bilancia della gabbia segna ancora quattrocentotrenta chili. Solo quando portano il primo sacco dietro il muro di cemento l’ago scende. Lo riporti indietro e l’ago risale. «Da qui li senti cantare?» chiedi all’uomo col sacco. «Da qui sì. Appena giro l’angolo, più niente.»",
+      "Sotto le moltiplicazioni di tuo padre disegni tre caselle. A ogni risalita ci sarai anche tu nella gabbia. Restano cinque posti per volta. Tracci cinque lineette nella prima casella, cinque nella seconda. Mentre aggiungi le ultime due senti due colpi sotto il registro. Vengono da dentro il tavolo.",
+      "Il caposquadra ti passa la pulsantiera. Alla seconda discesa porti con te un casco di riserva. Appena la gabbia si ferma, la tua lampada illumina sei bocche aperte nella parete. Fra i denti luccica il sale. Le altre sei voci gracchiano alla radio. Vengono dai sacchi rimasti in superficie.",
+      "Qualcuno comincia ad affilare un coltello accanto al tuo orecchio destro. Tuo padre canta la prima sillaba del tuo nome. Capisci perché sul registro hanno lasciato l’ultima riga in bianco. Ricordi quanto ti sbrigavi a rispondere da bambino per far cessare quel rumore."
     ],
-    "cast": "Operatore dell'ascensore",
-    "mechanic": "Resta nel personaggio. Motiva la scelta con un indizio.",
+    "cast": "Manovri la gabbia di soccorso della miniera di sale. Tuo padre ha lavorato per anni a questo pozzo.",
+    "mechanic": "Scopri a chi spetta un posto nella gabbia quando finisci l’appello.",
     "tasks": [
-      "Conta le voci dopo ogni viaggio.",
-      "Decidi se la gabbia trasporta le persone o il loro peso."
+      "Conta le voci rimaste in fondo dopo la risalita del sale.",
+      "Controlla la bilancia spostando il sacco da una parte all’altra del muro.",
+      "Pianifica le risalite per dodici uomini contando ogni volta anche il tuo posto."
     ],
-    "dialogue": "Come finisce la canzone?",
+    "dialogue": "Tuo padre tiene la prima sillaba. A chi cedi il turno?",
     "choices": [
       {
-        "action": "Finisci il tuo nome",
-        "ending": "La roccia si apre in una cucina. Tuo padre posa il coltello. In alto, la squadra di soccorso pesa una settima pila e cancella silenziosamente il tuo nome dalla lista."
+        "action": "Finisci di cantare il tuo nome",
+        "ending": "Nella roccia si apre la porta della vostra cucina. Tuo padre posa la pietra per affilare nel lavello e si asciuga le mani. Il gatto entra camminando all’indietro. In superficie scaricano dalla gabbia un settimo mucchio di sale. Il caposquadra scrive il tuo nome sull’ultima riga. Quando chiede per radio a quanto ammonti il tuo debito, risponde tuo padre. «Per il bambino ho pagato io.»"
       },
       {
-        "action": "Canta i nomi al contrario",
-        "ending": "I mucchi si dissolvono in impronte che conducono fuori dalla miniera. Dodici uomini entrano nello spogliatoio. Uno chiede un coltello per tagliare i lacci degli stivali."
+        "action": "Leggi l’elenco partendo dall’ultimo minatore",
+        "ending": "A ogni nome si chiude una bocca. In superficie i sacchi si squarciano. Sei file di impronte bagnate vanno dal sale al pozzo. Adesso in fondo ci sono dodici uomini. Fai salire cinque minatori per volta nei primi due viaggi. Il caposquadra conta gli ultimi due e chiude il registro. Nello spogliatoio un uomo chiede un coltello per tagliare le stringhe indurite degli scarponi. «Quello coi segni dei dentini sul manico.»"
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "puzzle": {
-      "question": "La cabina porta sei persone, compreso il manovratore a ogni salita. Quante salite servono per dodici minatori?",
+      "question": "La gabbia ha sei posti e a ogni risalita ci sei anche tu. Quante risalite occorrono come minimo per riportare in superficie dodici minatori?",
       "answer": 3,
       "solution": "5 + 5 + 2 = 12"
     },
     "sideQuest": {
-      "goal": "Recupera il verso mancante",
-      "action": "Tuo padre si ferma a metà del tuo nome. Come puoi sentire ciò che aggiunge la pietra senza fornire tu stesso la sillaba mancante?",
+      "goal": "Ascolta la risposta della roccia",
+      "action": "Come puoi sentirla senza pronunciare la seconda sillaba del tuo nome?",
       "investigation": {
-        "clue": "Nella gabbia il canto sale dalle suole degli stivali. Le voci più alte viaggiano lungo il cavo. Una voce bassa rimane esattamente all'altezza del tuo orecchio.",
+        "clue": "Le voci acute risalgono lungo il cavo. Quella grave resta all’altezza del tuo orecchio. Quando il bordo del casco di riserva sfiora la parete senti un tremito nel palmo.",
         "options": [
-          "Grida il resto del nome",
-          "Tieni il casco vuoto contro il muro"
+          "Grida il resto del nome verso la parete",
+          "Appoggia il casco vuoto alla parete e accosta l’orecchio all’interno"
         ],
         "answer": 1
       },
-      "discovery": "All'interno dell'elmo un coltello batte contro un tagliere. Tra una bracciata e l'altra tuo padre conta i posti sul tavolo della cucina. Si ferma alle sette.",
+      "discovery": "Nel casco un coltello batte su un tagliere. Tra un colpo e l’altro tuo padre conta i posti al tavolo della cucina. Si ferma a sette. In casa ci sono sempre state solo tre sedie.",
       "consequences": [
-        "Il settimo posto ha una ciotola di sale e un elmetto sulla sedia. Puoi sentire la squadra sopra che lo chiama.",
-        "L'ultimo minatore che attraversa la porta restituisce il casco. Al suo interno tintinna un piccolo coltello da cucina, ancora caldo di lavastoviglie."
+        "Sulla settima sedia c’è il casco di riserva. Ne esce la voce del caposquadra. «Alzati. Non è ancora il tuo turno.» Tutti e sei gli uomini seduti al tavolo trascinano insieme le sedie davanti alla porta.",
+        "L’ultimo minatore ti restituisce il casco. Dentro c’è un coltellino da cucina. Tocchi il manico e le dita si coprono di schiuma. L’acqua dei piatti è ancora calda."
       ]
     }
   },
