@@ -457,49 +457,54 @@
     "genre": "Espace",
     "year": 1989,
     "minutes": 40,
-    "summary": "Un vaisseau spatial lancé en 1977 a eu une chance d’observer Neptune de près. Le chemin parcouru par la planète a également déterminé ce qu'elle pouvait voir de la lune Triton.",
-    "cast": "Voyager 2 · JPL",
-    "mechanic": "Après chaque scène, notez ce que vous savez et discutez de la suite avant de lire le dénouement.",
+    "summary": "Le 25 août 1989, Voyager 2 passe au-dessus du pôle Nord de Neptune. Environ cinq heures plus tard, ses caméras visent Triton. Pour préparer les deux séries d’images, les équipes doivent tenir compte d’une trajectoire commune et de quatre heures de transmission.",
+    "cast": "Les équipes de navigation et d’imagerie du JPL et les opérateurs des antennes terrestres. Les chronologies des joueurs s’appuient sur les relevés et les images de la mission.",
+    "mechanic": "Une équipe tient le plan de vol, l’autre note les heures de réception. Séparez les deux horloges du jeu. Les dates et les observations sont tirées des archives de la NASA et du JPL.",
     "scenes": [
-      "Voyager 2 a utilisé la gravité de Jupiter et de Saturne pour atteindre Uranus. À chaque rencontre, un petit changement de direction décalait la prochaine destination de plusieurs millions de kilomètres. Après Uranus, l'équipe se prépara pour une dernière rencontre planétaire en août 1989.",
-      "Un examen attentif de Triton dépendait du point auquel le vaisseau spatial avait dépassé Neptune. L’équipe a dû choisir quelle face de la lune serait visible tant que la caméra avait encore suffisamment de lumière. Une fois la trajectoire fixée, il n’y aurait pas de seconde approche sous un autre angle.",
-      "Près de Neptune, la lumière du soleil était faible. De longues expositions de caméra pourraient brouiller la surface lorsque le vaisseau spatial passerait à toute vitesse. Les ingénieurs ont soigneusement programmé l'engin pour suivre ses cibles. Les commandes radio mettaient environ quatre heures pour arriver depuis la Terre, bien trop longtemps pour corriger une photo telle qu'elle était prise.",
-      "Sur Terre, des antennes distantes de plusieurs milliers de kilomètres se préparaient à collecter des portions de la même faible transmission. Les données arrivaient bien après que la caméra se soit détournée. Une photographie pouvait être assemblée ligne par ligne alors que le vaisseau spatial volait déjà vers sa prochaine cible.",
-      "Le 25 août, la sonde a survolé le pôle nord de Neptune. La gravité s'est dirigée vers Triton, où la caméra a enregistré des traînées sombres et des panaches s'élevant au-dessus de la surface gelée. Voyager 2 a continué au sud du plan des planètes et a atteint l'espace interstellaire en 2018."
+      "Lancée en 1977, Voyager 2 se dirige d’abord vers Jupiter et Saturne. En passant au bon endroit près d’une planète, la sonde peut être déviée vers la suivante. Après son départ d’Uranus en 1986, l’équipe prépare sa dernière rencontre avec une planète. Neptune et sa grande lune Triton doivent tenir dans un seul passage.",
+      "Les deux points n’ont pas le même rôle sur le tracé. Neptune, par sa masse, va dévier fortement la sonde. Triton est la petite cible dont la caméra doit s’approcher après le virage. Voyager passera au-dessus du pôle Nord puis à proximité de la lune. Si l’équipe découvre un problème le jour même, elle ne pourra pas revenir faire le passage sous un autre angle.",
+      "Avant les gros plans de Triton, Voyager observe Neptune de loin pendant des mois. Les premières images de juin 1989 révèlent des détails difficiles à distinguer depuis la Terre. L’atmosphère est parcourue de mouvements. On voit une grande tempête sombre et des bandes de nuages clairs. En s’approchant, l’équipe pourra aussi voir où la matière des anneaux se concentre.",
+      "Au voisinage de Neptune, la lumière solaire représente environ trois pour cent de celle du passage près de Jupiter. Certaines poses durent une quinzaine de secondes, les plus longues plusieurs minutes. Pendant la pose, la sonde avance et la cible dérive dans l’image. Les ingénieurs préparent des commandes pour compenser le mouvement. Il leur faut estimer à l’avance comment se déplacera un détail du relief pour le maintenir au même endroit dans le cadre.",
+      "La lumière et les ondes radio mettent environ quatre heures par trajet entre la Terre et la sonde. Imaginez que l’horloge sur Terre indique l’heure d’une prise de vue. Les dernières données reçues décrivent ce que faisait Voyager quatre heures auparavant. Si elles vous amènent à envoyer une correction, celle-ci met encore quatre heures à parvenir à la sonde. Environ huit heures séparent donc la photo de l’arrivée de votre réponse. Entre-temps Voyager a pu dépasser sa cible suivante.",
+      "Au sol, la NASA a amélioré les récepteurs du réseau d’espace lointain pour capter ce signal faible. Les grandes antennes recueillent les données. L’équipe consigne la direction de la caméra au moment de la prise de vue et l’heure de la réception sur Terre. Le journal a besoin des deux heures.",
+      "Le 25 août, Voyager 2 survole le nord de Neptune. Environ cinq heures après, la sonde passe à près de quarante mille kilomètres de Triton. Sur certaines images le Soleil est bas et les ombres révèlent de petites falaises. Dans le sud de la lune, des panaches sombres s’élèvent au-dessus de certaines traînées. L’équipe d’imagerie se pose une nouvelle question. Quelles traces sombres se trouvent au sol et lesquelles sont au-dessus ?",
+      "La sonde repart au sud du plan des orbites planétaires. Elle continue pendant un temps à observer Neptune en s’éloignant. En 2018, elle franchit la limite de la bulle formée par le vent solaire et entre dans le milieu interstellaire. À chaque image reçue sur Terre on revoit un endroit que la sonde a déjà quitté."
     ],
     "tasks": [
-      "Que seraient devenues les photographies si l’équipe avait attendu les instructions en direct ?"
+      "Tracez sur le même plan le passage au nord de Neptune et le passage près de Triton.",
+      "Notez séparément l’heure de prise de vue et l’heure de réception.",
+      "Discutez de la façon de distinguer une ombre sous un Soleil bas et un panache qui s’élève du sol."
     ],
-    "dialogue": "Que seraient devenues les photographies si l’équipe avait attendu les instructions en direct ?",
+    "dialogue": "Vous pouvez placer une seule pièce au centre de l’exposition. Choisissez-vous le plan de vol ou les détails des images de Triton ?",
     "choices": [
       {
-        "action": "Au premier plan",
-        "ending": "Pour l'équipe de navigation, l'approche la plus proche de Neptune était également un virage vers Triton. Les deux observations dépendaient d'une seule trajectoire."
+        "action": "Tracer la route de la sonde",
+        "ending": "Placez dans un coin de la carte le passage au-dessus du pôle Nord de Neptune. Ajoutez celui de Triton environ cinq heures plus tard. Pour le jeu, imaginez une image envoyée dès la prise de vue près de Neptune. Quand un opérateur vous la montre sur Terre, indiquez où la sonde se trouve probablement. Le signal a déjà mis presque autant de temps à vous parvenir que Voyager à rejoindre Triton."
       },
       {
-        "action": "Avec du recul",
-        "ending": "Pour l’équipe d’imagerie, un point lumineux lointain était devenu un paysage. Les panaches suggèrent des processus actifs sur une lune qui reçoit très peu de lumière solaire."
+        "action": "Comparer deux traces sur Triton",
+        "ending": "Prenez une image du nord où le Soleil est bas. Marquez le versant éclairé et l’ombre qui s’allonge. À côté, placez une vue du sud où un panache sombre monte au-dessus du sol. Donnez une légende à chacune. Sur la première la lumière rend le relief lisible. La seconde porte la trace de matière en mouvement au-dessus du sol."
       }
     ],
-    "source": "https://en.wikipedia.org/wiki/Voyager_2",
+    "source": "https://www.nasa.gov/history/30-years-ago-voyager-2-explores-neptune/",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
     "genres": [],
     "sideQuest": {
-      "goal": "Sauver une photo floue",
-      "action": "Quand les instructions de suivi de la caméra ont-elles dû quitter la Terre ?",
+      "goal": "Calculez le délai d’une correction",
+      "action": "Quand fallait-il envoyer les commandes qui compensent le mouvement de l’image ?",
       "investigation": {
-        "clue": "Essayez de suivre un visage qui passe à travers la fenêtre d'un train. Dans la faible lumière près de Neptune, la caméra devait maintenir ce visage en mouvement immobile beaucoup plus longtemps.",
+        "clue": "La première vue met quatre heures à vous parvenir. La commande envoyée en réponse en met encore quatre pour atteindre Voyager. Il y a environ cinq heures entre les passages près de Neptune et de Triton.",
         "options": [
-          "A l'instant où le volet s'ouvrit",
-          "Quelques heures avant l'exposition"
+          "À la réception de la première vue sur Terre",
+          "Des heures avant la prise de vue"
         ],
         "answer": 1
       },
-      "discovery": "Au moment où les ingénieurs ont pu voir une image floue, le vaisseau spatial avait déjà quitté l'endroit d'où il avait pris la photo.",
+      "discovery": "Attendre la photo puis envoyer la correction prend environ huit heures. Quand la première vue arrive, le programme visant la cible suivante est déjà en cours.",
       "consequences": [
-        "Les détails précis de la photographie enregistrent une prédiction sur le mouvement de la caméra ainsi qu'une caractéristique de Neptune.",
-        "La distance à la Terre appartient à la légende. Cela explique pourquoi une correction envoyée après une exposition test pourrait arriver trop tard."
+        "Vous placez la réception de l’image entre les deux passages, en supposant qu’elle est envoyée aussitôt. La commande arriverait après les deux rencontres. Un seul aller-retour du signal prend plus de temps que l’intervalle des passages.",
+        "Dans la légende, indiquez deux heures, la prise de vue et la réception. Les ombres font lire le relief. Les horaires expliquent pourquoi il a fallu préparer l’image longtemps à l’avance."
       ]
     }
   },

@@ -457,49 +457,54 @@
     "genre": "Spazio",
     "year": 1989,
     "minutes": 40,
-    "summary": "Una navicella spaziale lanciata nel 1977 ha avuto la possibilità di vedere Nettuno da vicino. Il percorso oltre il pianeta determinava anche ciò che si poteva vedere della luna Tritone.",
-    "cast": "Voyager 2 · JPL",
-    "mechanic": "Fermatevi dopo ogni scena. Annotate ciò che sapete e discutete il passo successivo prima di leggere l’esito.",
+    "summary": "Il 25 agosto 1989 Voyager 2 sorvola il polo nord di Nettuno. Circa cinque ore dopo punta le camere su Tritone. Per preparare le due serie di immagini occorre tener conto della stessa traiettoria e di un ritardo radio di quattro ore.",
+    "cast": "Le squadre di navigazione e di ripresa del JPL e gli operatori delle antenne a terra. Le tabelle dei giocatori derivano dai registri e dalle immagini della missione.",
+    "mechanic": "Una squadra tiene il piano di volo, l’altra gli orari di arrivo delle immagini. Tenete separati i due orologi del gioco. Date e osservazioni vengono dagli archivi della NASA e del JPL.",
     "scenes": [
-      "La Voyager 2 ha sfruttato la gravità di Giove e Saturno per raggiungere Urano. Ad ogni incontro, un piccolo cambio di direzione spostava di milioni di chilometri la destinazione successiva. Dopo Urano la squadra si preparò per un incontro planetario finale nell'agosto 1989.",
-      "Uno sguardo ravvicinato a Tritone dipendeva dal punto in cui la navicella spaziale ha superato Nettuno. Il team ha dovuto scegliere quale faccia della Luna sarebbe stata vista mentre la telecamera aveva ancora abbastanza luce. Una volta impostata la traiettoria, non ci sarebbe stato un secondo approccio da un’altra angolazione.",
-      "Vicino a Nettuno la luce solare era debole. Le lunghe esposizioni della fotocamera potrebbero sfocare la superficie mentre la navicella spaziale passa velocemente. Gli ingegneri hanno programmato attentamente il velivolo per tracciare i suoi obiettivi. I comandi radio impiegavano circa quattro ore per arrivare dalla Terra, troppo tempo per correggere una fotografia mentre veniva scattata.",
-      "Sulla Terra, antenne distanti migliaia di chilometri l’una dall’altra sono pronte a captare porzioni della stessa debole trasmissione. I dati sarebbero arrivati molto tempo dopo che la telecamera si era allontanata. Una fotografia potrebbe essere assemblata riga per riga mentre la navicella spaziale stava già volando verso il suo prossimo obiettivo.",
-      "Il 25 agosto la sonda ha sorvolato il polo nord di Nettuno. La gravità ha piegato il suo percorso verso Tritone, dove la telecamera ha registrato strisce scure e pennacchi che si innalzavano sopra la superficie ghiacciata. La Voyager 2 ha proseguito a sud del piano dei pianeti e ha raggiunto lo spazio interstellare nel 2018."
+      "Voyager 2 è partita nel 1977 con Giove e Saturno come prime mete. Passando vicino a un pianeta nel punto giusto, la sonda poteva cambiare rotta verso il successivo. Lasciato Urano nel 1986, la squadra prepara l’ultimo incontro planetario. In un solo passaggio devono rientrare sia Nettuno sia il suo grande satellite Tritone.",
+      "I due punti sulla carta hanno funzioni diverse. Il massiccio Nettuno piegherà la traiettoria della sonda. Tritone è il bersaglio più piccolo a cui la camera deve avvicinarsi dopo la curva. Voyager passerà sopra il polo nord e poi vicino alla luna. Se quel giorno si scopre un problema, non si può tornare a riprovare da un’altra angolazione.",
+      "Prima di fotografare Tritone da vicino, Voyager osserva Nettuno da lontano per mesi. Le prime immagini del giugno 1989 distinguono particolari che da Terra si vedono a fatica. L’atmosfera è in movimento. Si nota una grande tempesta scura e si vedono strisce di nubi chiare. Più vicino al pianeta, la squadra potrà distinguere anche le zone degli anelli dove si addensa il materiale.",
+      "Intorno a Nettuno la luce solare è circa il tre per cento di quella incontrata a Giove. Alcune esposizioni durano una quindicina di secondi, le più lunghe minuti. Durante la posa la sonda avanza e il bersaglio scorre nel fotogramma. I tecnici preparano in anticipo i comandi per compensare lo spostamento. Per tenere un particolare del terreno nello stesso punto dell’immagine bisogna prevederne il movimento.",
+      "Luce e segnali radio impiegano circa quattro ore in un solo senso fra la Terra e la sonda. Immaginate che in sala controllo l’orologio segni l’ora di uno scatto. L’ultimo dato disponibile descrive ciò che la Voyager faceva quattro ore prima. Se da quel dato ricavate una correzione, il comando impiega altre quattro ore ad arrivare. Tra lo scatto e l’arrivo della risposta passano circa otto ore. A quel punto la Voyager potrebbe aver già superato anche il bersaglio seguente.",
+      "A terra, la NASA ha potenziato i ricevitori della Deep Space Network per captare il segnale debole. Le grandi antenne raccolgono i dati. La squadra registra la direzione della camera allo scatto e l’ora in cui la Terra riceve l’immagine. Sul registro servono entrambi i tempi.",
+      "Il 25 agosto la Voyager 2 passa sopra il polo nord di Nettuno. Circa cinque ore dopo è a una quarantina di migliaia di chilometri da Tritone. In certe immagini il Sole è basso. Le ombre fanno emergere piccole scarpate. A sud, sopra alcune strisce scure, si distinguono pennacchi che si levano dal suolo. Per la squadra di ripresa c’è una domanda nuova. Quali tracce sono sul terreno e quali sopra di esso?",
+      "Dopo il passaggio la sonda prosegue a sud del piano delle orbite planetarie. Continua ancora per un po’ a osservare Nettuno mentre si allontana. Nel 2018 supera il confine della bolla formata dal vento solare ed entra nello spazio interstellare. Le fotografie che arrivano sulla Terra ritraggono sempre un luogo che la sonda ha già lasciato."
     ],
     "tasks": [
-      "Cosa sarebbe successo alle fotografie se la squadra avesse aspettato istruzioni dal vivo?"
+      "Tracciate sulla stessa rotta il passaggio sul polo nord di Nettuno e quello vicino a Tritone.",
+      "Annotate separatamente l’ora dello scatto e quella della ricezione.",
+      "Discutete come distinguere un’ombra prodotta dal Sole basso da un pennacchio che sale dal suolo."
     ],
-    "dialogue": "Cosa sarebbe successo alle fotografie se la squadra avesse aspettato istruzioni dal vivo?",
+    "dialogue": "Al centro della mostra c’è posto per una sola tavola. Quale scegliete, la rotta della sonda oppure i dettagli delle immagini di Tritone?",
     "choices": [
       {
-        "action": "Da vicino",
-        "ending": "Per la squadra di navigazione, l'avvicinamento più vicino a Nettuno è stato anche una virata verso Tritone. Le due osservazioni dipendevano da un'unica traiettoria."
+        "action": "Tracciare la rotta dal tavolo di navigazione",
+        "ending": "Segnate in un angolo il sorvolo del polo nord di Nettuno. Piazzate Tritone circa cinque ore più avanti. Per il gioco, immaginate che un’immagine di Nettuno parta al momento dello scatto. L’operatore ve la mostra a Terra. Indicate dove può essere la sonda a quell’ora. Il segnale ha impiegato quasi tutto il tempo disponibile tra i due incontri."
       },
       {
-        "action": "In prospettiva",
-        "ending": "Per il team di imaging, un lontano punto luminoso era diventato un paesaggio. I pennacchi suggerivano processi attivi su una luna che riceve pochissima luce solare."
+        "action": "Confrontare due tracce su Tritone",
+        "ending": "Scegliete un’immagine del nord col Sole vicino all’orizzonte. Segnate il lato illuminato di un pendio e la sua lunga ombra. Accanto, mettete una vista del sud in cui un pennacchio scuro si alza dalla superficie. Scrivete due didascalie. Nella prima immagine la luce rivela il terreno. Nell’altra si vedono segni di materia in movimento al di sopra del suolo."
       }
     ],
-    "source": "https://en.wikipedia.org/wiki/Voyager_2",
+    "source": "https://www.nasa.gov/history/30-years-ago-voyager-2-explores-neptune/",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
     "genres": [],
     "sideQuest": {
-      "goal": "Salva una fotografia sfocata",
-      "action": "Quando le istruzioni di tracciamento della telecamera hanno dovuto lasciare la Terra?",
+      "goal": "Calcolate quando arriverebbe una correzione",
+      "action": "Quando dovevano partire i comandi per compensare il moto dell’immagine?",
       "investigation": {
-        "clue": "Prova a seguire un volto che passa attraverso il finestrino di un treno. Nella penombra vicino a Nettuno la telecamera aveva bisogno di tenere fermo quel volto in movimento per molto più tempo.",
+        "clue": "Il primo fotogramma impiega quattro ore per arrivare. La risposta impiega altre quattro ore per raggiungere la sonda. Fra i passaggi ravvicinati di Nettuno e Tritone trascorrono circa cinque ore.",
         "options": [
-          "In quell'istante la persiana si aprì",
-          "Ore prima dell'esposizione"
+          "Quando sulla Terra compare la prima immagine",
+          "Ore prima dello scatto"
         ],
         "answer": 1
       },
-      "discovery": "Quando gli ingegneri riuscirono a vedere un'inquadratura sfocata, la navicella spaziale aveva già lasciato il luogo da cui aveva scattato la foto.",
+      "discovery": "Aspettando l’immagine e poi spedendo la correzione passano circa otto ore. Al ricevimento del primo fotogramma la sonda sta già eseguendo il piano per il bersaglio successivo.",
       "consequences": [
-        "I dettagli nitidi della fotografia registrano una previsione del movimento della fotocamera e una caratteristica di Nettuno.",
-        "La distanza dalla Terra appartiene alla didascalia. Spiega perché una correzione inviata dopo un'esposizione di prova potrebbe arrivare troppo tardi."
+        "Indicate sulla carta la ricezione fra i due passaggi, nel caso ideale in cui l’immagine parta subito. La risposta raggiungerebbe la sonda dopo entrambi gli incontri. Il solo viaggio di andata e ritorno dura più dell’intervallo disponibile.",
+        "Nella didascalia indicate l’ora dello scatto e quella di ricezione. Le ombre rivelano i particolari del terreno. Le due ore spiegano con quanto anticipo è stata organizzata la ripresa."
       ]
     }
   },

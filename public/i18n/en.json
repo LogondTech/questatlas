@@ -457,49 +457,54 @@
     "genre": "Space",
     "year": 1989,
     "minutes": 40,
-    "summary": "A spacecraft launched in 1977 had one chance to see Neptune up close. The path past the planet also determined what it could see of the moon Triton.",
-    "cast": "Voyager 2 · JPL",
-    "mechanic": "Pause after each scene. Record what you know at that point and discuss the next step before reading the outcome.",
+    "summary": "Voyager 2 passed over Neptune’s north pole on 25 August 1989. About five hours later its cameras were on Triton. To plan both sets of images from Earth, the teams had to account for one trajectory and a four-hour signal delay.",
+    "cast": "The navigation and imaging teams at JPL and the antenna operators on Earth. The players’ timelines are based on records and images from the mission.",
+    "mechanic": "Give one team the flight schedule and the other the arrival times of the images. Keep the clocks separate in the game. The dates and observations are from NASA and JPL records.",
     "scenes": [
-      "Voyager 2 used the gravity of Jupiter and Saturn to reach Uranus. At each encounter, a small change in direction shifted the next destination by millions of kilometres. After Uranus the team prepared for a final planetary encounter in August 1989.",
-      "A close look at Triton depended on the point at which the spacecraft passed Neptune. The team had to choose which face of the moon would come into view while the camera still had enough light. Once the trajectory was set, there would be no second approach from another angle.",
-      "Near Neptune, sunlight was weak. Long camera exposures could blur the surface as the spacecraft sped past. Engineers carefully programmed the craft to track its targets. Radio commands took about four hours to arrive from Earth, far too long to correct a photograph as it was taken.",
-      "On Earth, antennas thousands of kilometres apart prepared to collect portions of the same faint transmission. The data would arrive long after the camera had turned away. A photograph could be assembled line by line while the spacecraft was already flying towards its next target.",
-      "On 25 August the probe swept over Neptune’s north pole. Gravity bent its path toward Triton, where the camera recorded dark streaks and plumes rising above the frozen surface. Voyager 2 continued south of the plane of the planets and reached interstellar space in 2018."
+      "Launched in 1977, Voyager 2 was originally headed for Jupiter and Saturn. Passing a planet at the right point could bend the spacecraft’s path towards the next one. After leaving Uranus in 1986 the team began working towards its last planetary encounter. They now had to fit both Neptune and its large moon Triton into the same pass.",
+      "The two points on the chart had very different roles. Massive Neptune would make the big turn in the spacecraft’s path. Triton was the small target the camera had to come close to after that turn. Voyager would fly high over the north pole and swing past the moon. Seeing a problem on the day would leave no way to go back and try the sequence again from another angle.",
+      "Before taking close pictures of Triton, Voyager watched Neptune from a distance for months. Early images in June 1989 picked out details that were hard to distinguish from Earth. The atmosphere was in motion. A large dark storm and bands of bright clouds came into view. Closer to the planet the imaging team would also be able to see where its rings were more densely packed.",
+      "Near Neptune, the sunlight was about three per cent of what it had been at Jupiter. Some exposures took about fifteen seconds, others ran into minutes. While the shutter was open, the spacecraft kept moving and the target crept across the image. Engineers prepared commands in advance to compensate. Keeping a piece of terrain at the same place in the frame meant predicting how far it would move during the exposure.",
+      "Light and radio took about four hours one way between Earth and the spacecraft. Imagine the clock on Earth reaching the time of an exposure. The latest data describes something Voyager did four hours ago. If that data makes you write a correction, the command takes another four hours to arrive. An exposure and a correction sent in response can be separated by about eight hours. By then the spacecraft may already have passed its next target.",
+      "On Earth, NASA had upgraded the Deep Space Network receivers to collect the weak signal. The antennas received the spacecraft’s data as it came in. The team kept track of where the camera was pointed when an image was taken and when that image reached Earth. Both clocks belonged in the log.",
+      "On 25 August Voyager 2 swung over Neptune’s north pole. Roughly five hours later it passed within about forty thousand kilometres of Triton. In some of the images the Sun was low on the horizon. Shadows picked out low cliffs. In the south of the moon, dark plumes rose above some of the streaks. The imaging team had a new question to answer. Which of the dark marks lay on the ground, and which were above it?",
+      "After the encounter, Voyager headed south of the plane of the planets. It observed Neptune for a while on the way out. In 2018 it crossed the boundary of the bubble formed by the solar wind and entered the region between the stars. The pictures arriving on Earth always gave the team a view of a place the spacecraft had left."
     ],
     "tasks": [
-      "What would have happened to the photographs if the team had waited for live instructions?"
+      "Draw the north-pole pass at Neptune and the encounter with Triton on the same route.",
+      "Write down an exposure time and its reception time separately.",
+      "Discuss how a shadow from a low Sun differs from a plume rising above the surface."
     ],
-    "dialogue": "What would have happened to the photographs if the team had waited for live instructions?",
+    "dialogue": "You have room for one centrepiece in the exhibit. Will you show the flight path or the features in the images of Triton?",
     "choices": [
       {
-        "action": "Up close",
-        "ending": "For the navigation team, the closest approach to Neptune was also a turn toward Triton. The two observations depended on a single trajectory."
+        "action": "Draw the route from the navigation table",
+        "ending": "Mark the pass over Neptune’s north pole at one corner of the chart. Put the Triton pass about five hours later. For this exercise, send the Neptune frame the instant it is taken. An operator shows you the frame that has just come in. Point out where the spacecraft would be by the time the frame arrives. Most of the gap between encounters has already passed during the signal’s journey."
       },
       {
-        "action": "In perspective",
-        "ending": "For the imaging team, a distant point of light had become a landscape. The plumes suggested active processes on a moon that receives very little sunlight."
+        "action": "Compare two marks on Triton",
+        "ending": "Choose a northern image in which the Sun is low. Mark the bright side of a slope and the long shadow. Beside it place the image from the south in which a dark plume rises off the surface. Write a caption for each. In one, the lighting reveals the shape of the ground. The other gives you evidence of material moving above it."
       }
     ],
-    "source": "https://en.wikipedia.org/wiki/Voyager_2",
+    "source": "https://www.nasa.gov/history/30-years-ago-voyager-2-explores-neptune/",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
     "genres": [],
     "sideQuest": {
-      "goal": "Rescue a blurred photograph",
-      "action": "When did the camera tracking instructions have to leave Earth?",
+      "goal": "Work out when a correction would arrive",
+      "action": "When did the commands to compensate for image motion have to leave Earth?",
       "investigation": {
-        "clue": "Try following a passing face through a train window. In the dim light near Neptune the camera needed to hold that moving face still for much longer.",
+        "clue": "The first frame takes four hours to reach you. A command written in response takes another four hours to reach the spacecraft. The Neptune and Triton close passes are about five hours apart.",
         "options": [
-          "At the instant the shutter opened",
+          "Once the first frame appears on Earth",
           "Hours before the exposure"
         ],
         "answer": 1
       },
-      "discovery": "By the time engineers could see a blurred frame, the spacecraft had already left the place from which it took the picture.",
+      "discovery": "Waiting for the first picture and sending a correction takes about eight hours. As the first picture arrives, the spacecraft is already carrying out the plan for the next target.",
       "consequences": [
-        "The sharp detail in the photograph records a prediction about the motion of the camera as well as a feature on Neptune.",
-        "The distance to Earth belongs in the caption. It explains why a correction sent after a test exposure could arrive too late."
+        "Assuming it was sent immediately, you place receipt of the first frame between the Neptune and Triton passes. The return command arrives after both. A single round trip for a command is longer than the gap between the encounters.",
+        "Beside the image you give separate times for shutter and reception. The fine shadows tell the visitor about the terrain. The two times show how far ahead the image had to be planned."
       ]
     }
   },
