@@ -515,49 +515,55 @@
     "genre": "Raumfahrt",
     "year": 1993,
     "minutes": 20,
-    "summary": "Die ersten Bilder des Hubble-Weltraumteleskops zeigten eine Unschärfe. Ein Reparaturteam müsste das Licht reparieren, ohne den riesigen Spiegel auszutauschen.",
-    "cast": "STS-61 · Endeavour",
-    "mechanic": "Haltet nach jeder Szene inne. Notiert, was ihr bis dahin wisst, und besprecht den nächsten Schritt, bevor ihr den Ausgang lest.",
+    "summary": "Auf Hubbles ersten Bildern im Jahr 1990 breitete sich das Licht um die Sterne aus. Drei Jahre später flog die Endeavour zum Teleskop. Bei fünf Weltraumausstiegen baute die Besatzung zwei Systeme ein, um das Licht desselben Hauptspiegels zu korrigieren.",
+    "cast": "Die STS-61-Besatzung der Endeavour und die Kontrollmannschaft am Goddard Space Flight Center. Die Testnotizen der Spieler beruhen auf den Beobachtungen der Mission.",
+    "mechanic": "Führt getrennte Protokolle für das alte Bild, die neue Kamera und die übrigen Instrumente. Leitet aus den Missionsunterlagen ab, welche Reparatur welche Beobachtung verbesserte.",
     "scenes": [
-      "Nachdem das Teleskop 1990 die Umlaufbahn erreichte, erschienen Sterne mit schwachen Lichthöfen. Tests ergaben, dass der Hauptspiegel leicht in die falsche Form poliert worden war. Der Fehler war äußerst gering, aber so konsistent, dass die Ingenieure Optiken mit dem gegenteiligen Fehler entwerfen konnten.",
-      "Ein heller Stern erleichterte die Messung des Problems. Ein Teil seines Lichts bildete einen scharfen Punkt und der Rest breitete sich zu einem breiten Rock um ihn herum aus. In einem überfüllten Feld könnte dieser Rock einen benachbarten Stern bedecken. Ein schwacher Begleiter könnte im Licht seines helleren Nachbarn verschwinden.",
-      "Im Dezember 1993 holte die Raumfähre Endeavour Hubble ein. Ein Roboterarm brachte das Teleskop in den Frachtraum. Bei fünf Weltraumspaziergängen tauschten Astronauten Sonnenkollektoren aus, installierten eine neue Kamera und tauschten ein wissenschaftliches Instrument gegen ein Gerät namens COSTAR.",
-      "Zwei unterschiedliche Lösungen waren nun gemeinsam unterwegs. Die Ersatzkamera trug im Gehäuse eine eigene Korrektur. Bei den älteren Instrumenten mussten winzige Spiegel an beweglichen Armen in den Strahl geschwenkt werden. Ein gelungenes Kamerabild allein konnte dem Team nur sehr wenig über diese Arme verraten.",
-      "Nach der Freigabe öffneten die Kontrolleure das Teleskop und testeten die Ausrichtung. Im Januar 1994 sah die Öffentlichkeit scharf aufgelöste Sterne, bei denen die Originalfotos ausgebreitete Lichtflecken gezeigt hatten. Der Originalspiegel befand sich immer noch im Orbit und hatte genau den gleichen Fehler."
+      "Vergrößert eines der ersten Bilder. Der helle Stern hat noch einen scharfen Kern. Das Licht um ihn herum überlagert seinen Nachbarn. Wenn man den Fokus ändert, wird ein Teil des Bildes besser. Ein Teil des Lichts bleibt verteilt. Aufnahmen bei verschiedenen Fokuseinstellungen ergeben denselben Fehler. Das Team geht zurück zu den Messungen der Spiegelform.",
+      "Der Hauptspiegel war so geschliffen worden, dass er das Licht zu den Instrumenten lenken sollte. Durch einen Fehler bei der Prüfung während der Fertigung führten Rand und Mitte zu verschiedenen Brennpunkten. Der Spiegel sollte im Teleskop bleiben. Kleinere Spiegel konnten den Formfehler auf dem Weg zu den Instrumenten optisch ausgleichen. Dazu musste das Team für jedes Instrument den Lichtweg einzeln verfolgen.",
+      "Die ursprüngliche Weitwinkel- und Planetenkamera erhielt das Licht direkt aus Hubbles Hauptoptik. Ihr Ersatz, WFPC2, sollte die Korrektur eingebaut haben. Drei andere Instrumente sollten ein separates Gerät nutzen. Kleine Spiegel an den Enden der COSTAR-Arme würden in die Lichtwege schwenken. Ein scharfes Bild der Kamera konnte eine dieser Reparaturen bestätigen. Die drei anderen Lichtwege mussten einzeln getestet werden.",
+      "Am 2. Dezember 1993 startete die Endeavour. Am dritten Flugtag fing Claude Nicollier Hubble mit dem Roboterarm ein und stellte das Teleskop aufrecht in die Ladebucht. Es sah aus wie auf einer Werkbank. Aber alles, was die Astronauten lösten, konnte davonschweben, wenn es nicht gesichert war. Bei den Ausstiegen brachte der Arm mitunter einen Astronauten an die Arbeitsstelle.",
+      "Beim ersten Ausstieg wechselten Story Musgrave und Jeffrey Hoffman zwei Einheiten mit Kreiseln zur Lageerfassung aus. Danach klemmten die Klappen des Gerätefachs. Beim zweiten Ausstieg arbeiteten Kathryn Thornton und Tom Akers an den Solarpaneelen. Ein alter Flügel ließ sich wegen eines verbogenen Rahmens nicht vollständig aufrollen. Die Besatzung änderte den Ablauf und setzte ihn kontrolliert aus.",
+      "Beim dritten Ausstieg zogen Musgrave und Hoffman die alte Kamera aus dem Fach. Für den Wechsel zu WFPC2 waren rund vier Stunden eingeplant. Nach etwa vierzig Minuten war er erledigt. Die Leute in Goddard überprüften die elektrischen Verbindungen zum Teleskop. Damit wussten sie schon vor dem ersten scharfen Bild, dass sich die neue Kamera ansprechen ließ.",
+      "Beim vierten Ausstieg entfernten Thornton und Akers das Hochgeschwindigkeitsphotometer. COSTAR kam in das frei gewordene Fach. Das Photometer hatte schnelle Helligkeitsschwankungen gemessen. Diese Messung fiel aus dem Beobachtungsplan. Das von COSTAR umgelenkte Licht würde dafür drei Instrumente erreichen.",
+      "Beim fünften Ausstieg schloss die Besatzung die übrigen Reparaturen ab. Zusammen dauerten die Ausstiege 35 Stunden und 28 Minuten. Vor dem Aussetzen des Teleskops kamen unregelmäßige Messwerte aus seiner Überwachung an. Dafür nahm sich die Flugleitung zusätzliche Zeit. Am neunten Flugtag setzte die Endeavour Hubble wieder aus. Jetzt begann die Arbeit der Leute, die auf Bilder warteten.",
+      "Im Januar 1994 wurde unter anderem ein Vergleich für das Zentrum der Galaxie M100 veröffentlicht. Die Aufnahme der alten Kamera stand neben einem Bild von WFPC2. Darauf traten feine Strukturen der Spirale klarer hervor. Derselbe Hauptspiegel war weiter in Hubble. Für jeden optischen Weg ließ sich das Ergebnis nun einzeln prüfen."
     ],
     "tasks": [
-      "Wie könnte ein zweiter optischer Fehler ein Bild schärfer machen?"
+      "Zeichnet an zwei Lichtpunkten, wie Streulicht einen schwachen Stern überdeckt.",
+      "Unterscheidet die Korrektur in WFPC2 von den drei Lichtwegen über COSTAR.",
+      "Notiert, was vorher im COSTAR-Fach war und was der elektrische Test bestätigte."
     ],
-    "dialogue": "Wie könnte ein zweiter optischer Fehler ein Bild schärfer machen?",
+    "dialogue": "Neben dem ersten scharfen Bild ist Platz für eine Skizze. Zeigt ihr die Korrektur in der Kamera oder die drei Lichtwege durch COSTAR?",
     "choices": [
       {
-        "action": "Aus der Nähe",
-        "ending": "Die neue Kamera enthielt eine eigene Korrekturoptik. Es könnte das einfallende Licht fokussieren, ohne auf das separate Reparaturgerät angewiesen zu sein."
+        "action": "Den Lichtweg in WFPC2 zeigen",
+        "ending": "Markiert den Lichthof um den hellen Stern in der alten Aufnahme. Daneben zeigt ihr den Nachbarstern im Bild der neuen Kamera. Zeichnet in beiden Fällen denselben Hauptspiegel ein. In den neuen Lichtweg kommen die kleinen Korrekturspiegel der Kamera. An der Skizze können Besucher erkennen, welchen Lichtweg das Bild prüft."
       },
       {
-        "action": "Im Zusammenhang",
-        "ending": "Andere Instrumente erhielten durch COSTAR korrigiertes Licht. Um diesen Platz bereitzustellen, musste das Hochgeschwindigkeitsphotometer entfernt werden, ein wissenschaftliches Opfer, das die Besatzung nicht vermeiden konnte."
+        "action": "Die drei COSTAR-Wege zeigen",
+        "ending": "Beginnt beim Licht vom Hauptspiegel. Zeichnet drei Wege zu den jeweiligen Instrumenten und setzt die kleinen Spiegel hinein, die sich dort öffnen. Auf dem alten Geräteplan stand das Photometer an dieser Stelle. Lasst die Bezeichnung in der Ausstellung stehen. So sehen Besucher, welche Messungen besser wurden und welches Gerät dafür herauskam."
       }
     ],
-    "source": "https://en.wikipedia.org/wiki/STS-61",
+    "source": "https://www.nasa.gov/mission/sts-61/",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
     "genres": [],
     "sideQuest": {
-      "goal": "Berücksichtigen Sie das fehlende Instrument",
-      "action": "Was nahm den Platz ein, den COSTAR brauchte?",
+      "goal": "Findet heraus, welches Gerät herauskam",
+      "action": "Welches Instrument stand in dem für COSTAR vorgesehenen Fach?",
       "investigation": {
-        "clue": "Im Orbit gab es keinen Ersatzschrank für ein neues Instrument. Die Abmessungen des Geräteraums machten die Reparatur zu einer Entscheidung, auf die die Wissenschaft warten musste.",
+        "clue": "Beim vierten Ausstieg nahmen Thornton und Akers ein Messgerät heraus und schoben COSTAR in dasselbe Fach. Die neue Kamera war beim vorigen Ausstieg in ihr eigenes Fach gekommen.",
         "options": [
-          "Ein wissenschaftliches Instrument",
+          "Das Hochgeschwindigkeitsphotometer",
           "Der Hauptspiegel"
         ],
         "answer": 0
       },
-      "discovery": "Die Astronauten entfernten das Hochgeschwindigkeitsphotometer. Der defekte Hauptspiegel blieb im Teleskop. Die neue Optik korrigierte das Licht auf dem Weg zu anderen Instrumenten.",
+      "discovery": "Die Astronauten entfernten das Photometer. Aus demselben Fach streckte COSTAR kleine Spiegel in die Lichtwege von drei anderen Instrumenten. Der Hauptspiegel blieb in Hubble.",
       "consequences": [
-        "Ein Foto des offenen Geräteraums verrät Ihnen nun, wie viel die Reparatur gekostet hat. Eine Art der Messung musste mehreren anderen weichen.",
-        "Die wiederhergestellten Bilder gehören neben ein Diagramm des Lichtwegs. Ein Besucher kann die Korrektur verfolgen, ohne sich vorzustellen, dass die Crew den riesigen Spiegel ausgetauscht hat."
+        "Ihr notiert neben der Kameraskizze, welche Beobachtungen wieder möglich wurden. Bei schnellen Helligkeitsschwankungen mit dem alten Photometer lasst ihr eine Zeile frei und schreibt den Grund daneben.",
+        "Neben den drei korrigierten Wegen zeichnet ihr den alten Lichtweg zum Photometer. Besucher sehen, wie das Team Platz für COSTAR schuf und was dabei aus dem Beobachtungsplan fiel."
       ]
     }
   },
@@ -568,49 +574,55 @@
     "genre": "Raumfahrt",
     "year": 1997,
     "minutes": 25,
-    "summary": "Ein kleiner Roboter musste eine Landeplattform auf dem Mars verlassen. Ein teilweise entlüfteter Airbag blockierte einen der Ausgänge.",
-    "cast": "Pathfinder, Sojourner",
-    "mechanic": "Haltet nach jeder Szene inne. Notiert, was ihr bis dahin wisst, und besprecht den nächsten Schritt, bevor ihr den Ausgang lest.",
+    "summary": "Noch bevor Sojourner die Landestation Pathfinder verlassen hatte, zeigte ein Foto Rillen im Marsboden. Das Landeteam musste die Spuren erklären und prüfen, ob alle sechs Räder des Rovers sicher auf den Boden gelangen konnten.",
+    "cast": "Die Lande- und Kamerateams von Pathfinder, die Roversteuerung am JPL und der sechsrädrige Sojourner. Die Spieler stellen aus NASA-Bildern und Missionsdaten ein Fahrtenprotokoll zusammen.",
+    "mechanic": "Gebt dem Landeteam und der Roversteuerung verschiedene Bilder. Haltet für jedes Bild den Marstag und die Kamera fest. Entscheidet dann gemeinsam, welche Bilder ihr vor der Freigabe einer Fahrt sehen müsst.",
     "scenes": [
-      "Am 4. Juli 1997 landete Mars Pathfinder auf einer felsigen Ebene namens Ares Vallis. Ein Fallschirm und Raketen bremsten den Lander ab, bevor er in eine Ansammlung aufgeblasener Säcke fiel. Es prallte über den Boden und kam schließlich zum Stehen.",
-      "Der Lander könnte auf jeder seiner vier Seiten zur Ruhe kommen. Drei dreieckige Paneele öffneten sich wie Blütenblätter und hoben bei Bedarf die zentrale Plattform auf. Aber die aufgeblasenen Kissen, die die Instrumente gerettet hatten, lagen jetzt überall um sie herum und bedeckten Teile des Bodens, den der Rover überqueren musste.",
-      "Als sich die Plattform entfaltete, verfing sich der Stoff eines Airbags an einer Platte. Die Kontrolleure untersuchten die Bilder, hoben eine Tafel an und zogen weiteres Material ein. Sie mussten eine Rampe für Sojourner auswählen, einen sechsrädrigen Rover von der Größe eines Mikrowellenherds.",
-      "Ein Rad könnte auf einen kleinen Felsen klettern und auf der anderen Seite hinunterrollen. Ein anderes Problem stellte loses Gewebe dar. Es konnte mit dem Rad mitfahren und sich um die Achse wickeln. Die erste Reise auf einem anderen Planeten hing davon ab, zwei klare Spuren zu finden, die kaum eine Handspanne voneinander entfernt waren.",
-      "Sojourner rollte die hintere Rampe hinunter und begann, Steine zu untersuchen. Es platzierte einen Sensor an ihren Oberflächen, um die chemische Zusammensetzung zu messen. Der Rover war für einen einwöchigen Einsatz konzipiert und fast drei Monate lang im Einsatz. Die letzte erfolgreiche Kommunikation mit dem Lander erfolgte am 27. September."
+      "Auf dem Bild vom ersten Tag sind in einer Ecke der helle Stoff eines Airbags und der Rand eines dreieckigen Solarpaneels zu sehen. Ein Stück weiter ziehen sich Rillen durch den Staub. Auf einer anderen Aufnahme steht Sojourner noch auf dem Paneel. Prüft die Aufnahmedaten, bevor ihr eines der Bilder mit „erste Fahrt“ beschriftet.",
+      "Am 4. Juli 1997 öffnete Pathfinder über Ares Vallis in der dünnen Marsatmosphäre einen Fallschirm. Rund hundert Meter über dem Boden bliesen sich die Airbags um die Landestation auf. Bremsraketen verlangsamten den Abstieg, bevor der Lander freigegeben wurde. Zuerst berührte ein mehr als mannshoher Airbag den Marsboden.",
+      "Pathfinder sprang mehr als fünfzehnmal auf, rollte und blieb liegen. Drei dreieckige Segmente klappten um die Landestation auf. Als die Kamera die ersten Bilder machte, war Sojourner noch am Paneel befestigt. Damit der Rover hinunterfahren konnte, mussten sich beide Metallspuren der hinteren Rampe vollständig abrollen und fest auf dem Boden aufliegen.",
+      "Auf einer Nahaufnahme vom ersten Tag war die Rampe noch eingerollt. Zwischen der Rolle und dem Boden lag der Stoff eines teilweise entleerten Airbags. Wenn sich die Rampe auf der Falte abrollte, konnten ihre beiden Spuren ungleichmäßig aufliegen. Die Roversteuerung ließ Sojourner stehen. Zuerst musste der Stoff am Rand der Landestation weg.",
+      "Das Team zog die Airbags zurück. Die nächste Aufnahme zeigte freien Platz für die Rampe. Eine weitere zeigte die Rillen, die der Stoff in den Staub gezogen hatte. Das Landeteam konnte nun sehen, wo die Rampe aufliegen würde. Für die Geologen war die Aufnahme auch ein Hinweis darauf, an welchen Stellen die Landetechnik selbst den Boden um die Steine verändert hatte.",
+      "Am Ende des zweiten Marstages war die hintere Rampe vollständig ausgerollt. Sie lag in einem Winkel von ungefähr zwanzig Grad. Auf dem Kamerabild war der Boden am Ende beider Spuren zu sehen. Das Team wählte diesen Ausstieg. Sojourner richtete sich auf seine Fahrhöhe von rund dreißig Zentimetern auf, fuhr die Rampe hinunter und stand mit sechs Rädern auf dem Mars.",
+      "Das Bild vom dritten Tag stammte von einer Kamera am Rover. Sojourner war zuerst nach rechts im Bild gefahren und hatte danach nach links zu einem kleinen Felsen eingeschlagen, den das Team Barnacle Bill nannte. Die Radspuren zeigen die Kurve. Legt die beiden Aufnahmen nebeneinander und vergleicht Datum und Blickrichtung, bevor ihr die Rillen auf der Karte eintragt.",
+      "Barnacle Bill war Sojourners erstes Gesteinsziel. Der Rover brachte den Messkopf an seinem Heck an den Stein heran. Das Alpha-Proton-Röntgenspektrometer sollte zeigen, welche Elemente das Gestein enthielt. Zur Form, die auf dem Panorama zu sehen war, kam damit die Zusammensetzung. Zu jedem Messwert gehörte die Stelle am Felsen, an der der Kopf angesetzt worden war.",
+      "Sojourner war für eine Woche ausgelegt. Fast drei Monate lang sammelte er Bilder und Messdaten. Am 27. September kamen die letzten Daten von Pathfinder an. Danach erschien kein neues Bild mehr auf den Monitoren in der Leitstelle. Das Protokoll der ersten zwei Tage konnte einer späteren Mannschaft noch zeigen, welche Bilder sie vor der ersten Fahrt brauchen würde."
     ],
     "tasks": [
-      "Warum brauchte das Team ein Bild des Bodens, bevor es den Rover bewegte?"
+      "Zeigt auf der Nahaufnahme vom ersten Tag, wo der Stoff die beiden Rampenspuren behindern konnte.",
+      "Markiert auf der Aufnahme der offenen Rampe beide Spuren und ihre Auflagepunkte am Boden.",
+      "Verfolgt die Radspuren vom dritten Tag bis zu Barnacle Bill und vermerkt die Messstelle am Felsen."
     ],
-    "dialogue": "Warum brauchte das Team ein Bild des Bodens, bevor es den Rover bewegte?",
+    "dialogue": "Das nächste Landeteam bekommt eure Unterlagen. Haltet ihr fest, ab wann die hintere Rampe frei war, oder wie der Rover seinen ersten Messpunkt am Felsen erreichte?",
     "choices": [
       {
-        "action": "Aus der Nähe",
-        "ending": "Von der Plattform aus könnte eine Stofffalte genauso wichtig sein wie ein Felsbrocken. Beide könnten ein Rad erwischen, bevor die wissenschaftliche Arbeit begann."
+        "action": "Die Bilder zur Rampenfreigabe ordnen",
+        "ending": "Auf dem ersten Foto markiert ihr die aufgerollten Spuren, auf dem zweiten die beiden Auflagepunkte. Neben dem Marstag, an dem das Bild entstand, tragt ihr den Winkel der Rampe ein. Das nächste Team sieht, wo es unter der Rampe nachsehen muss, bevor es ein Rad bewegt."
       },
       {
-        "action": "Im Zusammenhang",
-        "ending": "Für Geologen zeigten Bilder aus zwei Höhen die Form und Verteilung runder Steine. Diese Merkmale stützten die Annahme, dass die Ebene einst von Überschwemmungen heimgesucht wurde."
+        "action": "Die Strecke zur ersten Gesteinsmessung zeichnen",
+        "ending": "Ihr übertragt die Kurve vom Roverfoto in eure Karte. Am Ende liegt Barnacle Bill. Ihr tragt die untersuchte Seite des Steins ein und markiert seine Lage im Panorama. Das nächste Team kann den Messwert genau dieser Oberfläche im Bild zuordnen."
       }
     ],
-    "source": "https://en.wikipedia.org/wiki/Mars_Pathfinder",
+    "source": "https://science.nasa.gov/mission/mars-pathfinder/",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
     "genres": [],
     "sideQuest": {
-      "goal": "Wählen Sie einen sicheren Ausgang für Sojourner",
-      "action": "Was drohte die Rampe vor der ersten Fahrt zu blockieren?",
+      "goal": "Die Rillen auf dem ersten Bild erklären",
+      "action": "Was hatte die Rillen in den Boden gezogen, bevor Sojourner die Rampe hinunterfuhr?",
       "investigation": {
-        "clue": "Die Räder waren noch sauber. Bevor jemand fragen konnte, was die Spuren im Marsboden verraten könnten, musste jemand herausfinden, wie man sechs kleine Räder durch eine Stofffalte hindurchbekommt.",
+        "clue": "Die Rillen sind auf einem Bild der Pathfinder-Kamera vom ersten Tag zu sehen. Sojourner blieb bis zum Ende des zweiten Tages auf dem Paneel. Die Kamera am Rover fotografierte die Radspuren der Kurve am dritten Tag.",
         "options": [
-          "Lockerer Airbagstoff",
-          "Ein kaputtes Roverrad"
+          "Stoff der Airbags, der beim Einziehen über den Boden schleifte",
+          "Sojourners Kurve zum ersten Felsen"
         ],
         "answer": 0
       },
-      "discovery": "Das gleiche Material, das die Landung abfederte, konnte ein Rad auffangen. Durch Bewegen eines Panels wurde die Route geändert, ohne dass eine einzige Umdrehung des Rovermotors erforderlich war.",
+      "discovery": "Beim Einziehen der Airbags entstanden die Rillen im ersten Bild. Sojourners Kurve wurde an einem späteren Tag von einer anderen Kamera aufgenommen. Marstag und Kamera unterscheiden die beiden Spuren.",
       "consequences": [
-        "Ihre Routenskizze beginnt auf dem Bahnsteig. Das erste Hindernis auf dem Mars war von der Erde dorthin gelangt.",
-        "Das Landefoto wird Bestandteil der Bedienungsanleitung. Ein späteres Team könnte damit fragen, wo die eigene Schutzausrüstung landen würde."
+        "Neben den Rampenbildern vermerkt ihr, dass schon vor der ersten Fahrt Rillen im Boden liegen können. Die ersten Radspuren verweist ihr im Fahrtenprotokoll auf die Aufnahme vom dritten Tag.",
+        "In der Karte schraffiert ihr den Boden, den die Airbags aufgewühlt haben. Damit findet das nächste Team die Messstelle am Felsen, ohne das Gelände darum mit dem bereits veränderten Boden zu verwechseln."
       ]
     }
   },

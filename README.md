@@ -83,10 +83,12 @@ Her senaryoda en az beş sahne, ana görevler, bir yan görev ve iki sonuç vard
 
 ### Uzun senaryoların dil incelemesi
 
-Aşağıdaki öykülerde Türkçe, İngilizce, Almanca, Fransızca, İtalyanca, İspanyolca ve Arapça metinler sahne sahne karşılaştırıldı. Her öykünün üç ana görevi, yan görevin sonucu ve iki finali birlikte ele alındı. Kalan 104 öykünün uzun sürümleri ve dil incelemeleri henüz tamamlanmadı. Bağımsız ana dil editörü onayı alınmadı.
+Aşağıdaki öykülerde Türkçe, İngilizce, Almanca, Fransızca, İtalyanca, İspanyolca ve Arapça metinler sahne sahne karşılaştırıldı. Her öykünün üç ana görevi, yan görevin sonucu ve iki finali birlikte ele alındı. Kalan 102 öykünün uzun sürümleri ve dil incelemeleri henüz tamamlanmadı. Bağımsız ana dil editörü onayı alınmadı.
 
 | Öykü | İncelemede izlenen ayrıntı |
 | --- | --- |
+| [Hubble’a gözlük](https://questatlas.pages.dev/tr/stories/hubble-repair/) | Beş uzay yürüyüşü, WFPC2 ve COSTAR’ın ayrı ışık yolları ve M100 karşılaştırması |
+| [Mars’ta ilk tekerlek izleri](https://questatlas.pages.dev/tr/stories/mars-pathfinder/) | Üç Mars gününün görüntüleri, hava yastığı olukları ve Barnacle Bill ölçümü |
 | [Voyager 2 · Neptün’den son dönüş](https://questatlas.pages.dev/tr/stories/voyager-2/) | Beş saat arayla iki geçiş, görüntülerin alım saati ve sekiz saatlik komut döngüsü |
 | [Apollo 11 · Kayaların ötesi](https://questatlas.pages.dev/tr/stories/apollo-11/) | 1201 ve 1202, 400 fitteki iki hız, dokuz saniye ve Collins’in yörünge çizgisi |
 | [Tereşkova ile 48 tur](https://questatlas.pages.dev/tr/stories/vostok-6/) | Yaklaşık beş kilometrelik geçiş, iki pilotun görsel raporları ve kabindeki film çalışması |
@@ -147,6 +149,8 @@ Gizlilik ve çerez sayfaları geliştirme aşamasındaki uygulamayı açıklar. 
 - Vostok 6 için [Challenge to Apollo, s. 369–372](https://www.nasa.gov/wp-content/uploads/static/history/SP-4408pt1.pdf#page=387) içindeki iki aracın yakın geçişi ve Tereşkova’nın uçuş sonrası gözlem raporu kullanıldı. Sergi düzeni ve oyun kayıtları canlandırmadır.
 - Apollo 11 için [NASA iniş telsiz dökümü](https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/a11.landing.html), [Ay’dan kalkış kaydı](https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/a11.launch.html) ve [görev özeti](https://www.nasa.gov/mission/apollo-11/) kullanıldı. Oyundaki son dokuz saniye iki telsiz çağrısı arasındaki farktır.
 - Voyager 2 için [NASA uçuş kronolojisi](https://www.nasa.gov/history/30-years-ago-voyager-2-explores-neptune/) ve [NASA/JPL Triton görüntüsü](https://science.nasa.gov/photojournal/triton/) kullanıldı. Oyun hesabında sinyalin bir yönde yaklaşık dört saat sürdüğü ve görüntünün çekilir çekilmez yollandığı varsayılır.
+- Hubble için [NASA STS-61 görev özeti](https://www.nasa.gov/mission/sts-61/) ve [M100 karşılaştırmasının ilk yayını](https://science.nasa.gov/missions/hubble/picture-perfect-hubbles-new-improved-optics-probe-the-core-of-a-distant-galaxy/) kullanıldı. Sergi çizimleri, kameranın kendi düzeltmesini ve COSTAR’ın üç ayrı ışık yolunu gösteren oyun görevleridir.
+- Pathfinder için [NASA görev kaydı](https://science.nasa.gov/mission/mars-pathfinder/), [kapalı rampa](https://science.nasa.gov/photojournal/airbags-and-sojourner-rover/), [hava yastıklarının oluşturduğu oluklar](https://science.nasa.gov/photojournal/lander-airbags-and-martian-terrain/), [açık arka rampa](https://science.nasa.gov/photojournal/pathfinder-rear-ramp/) ve [gezicinin tekerlek izleri](https://science.nasa.gov/photojournal/rover-tracks/) karşılaştırıldı.
 - [NASA görev kaydı](https://www.nasa.gov/mission/apollo-13/) ve [görev ayrıntıları](https://www.nasa.gov/missions/apollo/apollo-13-mission-details/) Apollo 13 anlatısının tarihleri ve filtre uyarlaması için kullanıldı.
 - Bilim kurgu için [The Time Machine](https://www.gutenberg.org/ebooks/35) içindeki küçük fiziksel belirtiler ve [Outer Wilds](https://www.mobiusdigitalgames.com/outer-wilds.html) tanıtımındaki zaman döngüsü incelendi. Yankı İstasyonu'nda saatin camına vurmak kimliğe dair bir ipucu verir.
 - Korku için [The Tell-Tale Heart](https://www.gutenberg.org/ebooks/2148) içindeki ses tekrarları ve [DREDGE](https://www.dredge.game/) tanıtımındaki denizcilik işleri incelendi. Sis Nöbeti’nde çay kaşığının sesi gerçeküstü bir konuşmayı başlatır.

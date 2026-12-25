@@ -515,49 +515,55 @@
     "genre": "Space",
     "year": 1993,
     "minutes": 20,
-    "summary": "The first pictures from the Hubble Space Telescope revealed a blur. A repair crew would have to correct the light without replacing the huge mirror.",
-    "cast": "STS-61 · Endeavour",
-    "mechanic": "Pause after each scene. Record what you know at that point and discuss the next step before reading the outcome.",
+    "summary": "In Hubble’s first images in 1990, light spread out around the stars. Three years later Endeavour went to the telescope. Over five spacewalks, the astronauts installed two systems to correct the light gathered by the same primary mirror.",
+    "cast": "Endeavour’s STS-61 crew and the telescope controllers at Goddard. The players’ test notes reconstruct the observations made during the mission.",
+    "mechanic": "Give the players separate records for the old image, the new camera and the other instruments. Use the mission records to work out what each repair changed.",
     "scenes": [
-      "After the telescope entered orbit in 1990, stars appeared with faint halos. Tests showed that the main mirror had been polished to a slightly incorrect shape. The error was extremely small, but it was consistent enough for engineers to design optics with the opposite error.",
-      "A bright star made the problem easier to measure. Part of its light formed a sharp point and the rest spread into a broad skirt around it. In a crowded field that skirt could cover a neighbouring star. A faint companion could disappear inside the light of its brighter neighbour.",
-      "In December 1993 the shuttle Endeavour caught up with Hubble. A robotic arm brought the telescope into the cargo bay. Over five spacewalks astronauts replaced solar panels, installed a new camera and exchanged a scientific instrument for a device called COSTAR.",
-      "Two different solutions were now travelling together. The replacement camera carried its own correction inside its casing. For the older instruments, tiny mirrors on movable arms had to swing into the beam. A successful camera image alone could tell the team very little about those arms.",
-      "After release, controllers opened the telescope and tested the alignment. In January 1994 the public saw sharply resolved stars where the original photographs had shown spreading patches of light. The original mirror was still in orbit, with exactly the same flaw."
+      "Enlarge one of the first images. The bright star still has a small, sharp centre. Its scattered light spills over the neighbour. Changing the focus improves part of the image. Some light still spreads out past the centre. When exposures taken at different focus settings show the same flaw, the team goes back to the measurements of the primary mirror’s shape.",
+      "The mirror was polished to bring the light to the scientific instruments. An error in the test used while making it meant that its centre and edge brought rays to different focal points. The mirror would remain in the telescope. Smaller mirrors could give the rays an opposite correction on the way to the instruments. The team needed to trace the light separately for every instrument involved.",
+      "The first Wide Field and Planetary Camera took the light directly from Hubble’s main optics. Its replacement, WFPC2, would have its correction built in. Three other instruments would use a separate device. At the ends of COSTAR’s arms, small mirrors would swing into the light paths. A sharp image from the camera could confirm one of the repairs. Each of the other light paths still needed a test of its own.",
+      "Endeavour lifted off on 2 December 1993. On the third day Claude Nicollier used the shuttle’s robot arm to catch Hubble and place it upright in the payload bay. It resembled a telescope standing on a workbench. Anything the astronauts pulled loose, though, could float away unless secured. During the spacewalks Nicollier sometimes used the arm to carry an astronaut to the job.",
+      "On the first walk, Story Musgrave and Jeffrey Hoffman replaced two units housing the gyroscopes that helped measure the telescope’s orientation. Then they had trouble closing the doors of the compartment. On the second walk Kathryn Thornton and Tom Akers turned to the solar arrays. One old array couldn’t roll all the way up because its frame had bent. The team made room in the schedule to release it safely instead of packing it into the bay.",
+      "On the third walk Musgrave and Hoffman pulled the old camera out of its bay. The plan allowed about four hours to exchange it for WFPC2. They did the change in about forty minutes. Controllers at Goddard checked the new hardware’s electrical connection to the telescope. Before they had a sharp image to look at, they had evidence that Hubble could communicate with its new camera.",
+      "On the fourth walk Thornton and Akers removed the High Speed Photometer. COSTAR slid into the vacated bay. The photometer had measured rapid changes in brightness. Installing the correction meant taking that instrument out of the observing schedule. The light redirected by COSTAR would help three other instruments do their work.",
+      "The crew finished the remaining repairs on the fifth walk. The five spacewalks took a total of 35 hours and 28 minutes. When the time came to release the telescope, some readings from its monitoring equipment were erratic. The ground team took extra time to check them. Endeavour set Hubble free on the ninth day of the flight. The work now passed from the astronauts at the bay to the people waiting for images.",
+      "Among the comparisons published in January 1994 was the centre of the galaxy M100. The older camera's picture sat beside one from WFPC2. Fine details of the spiral stood out in the new image. The same primary mirror was still inside Hubble. The team could now check the results separately for each of the new paths through the optics."
     ],
     "tasks": [
-      "How could a second optical error make an image sharper?"
+      "Draw two points to show how scattered light can obscure a faint star.",
+      "Distinguish the correction inside WFPC2 from the three paths through COSTAR.",
+      "Record what occupied the COSTAR bay and what the electrical checks established."
     ],
-    "dialogue": "How could a second optical error make an image sharper?",
+    "dialogue": "There’s space for one diagram beside the first sharp image. Will you draw the camera’s own correction or COSTAR’s three light paths?",
     "choices": [
       {
-        "action": "Up close",
-        "ending": "The new camera contained its own corrective optics. It could focus the incoming light without relying on the separate repair device."
+        "action": "Draw the light path inside WFPC2",
+        "ending": "Mark the halo around the bright star in the first image. Beside it mark the neighbour in the image made with the new camera. Draw the same primary mirror in both diagrams. Add the small correcting mirrors inside the new camera. A visitor can now trace which light path the image is testing."
       },
       {
-        "action": "In perspective",
-        "ending": "Other instruments received corrected light through COSTAR. Providing that space meant removing the high speed photometer, a scientific sacrifice the crew could not avoid."
+        "action": "Draw the three paths through COSTAR",
+        "ending": "Start with the light from Hubble’s primary mirror. Draw three routes to the instruments and mark the small mirrors that swing into those routes. In the earlier drawing the same bay held the photometer. Keep that label in the display. A visitor can see which measurements improved and which instrument came out to make that possible."
       }
     ],
-    "source": "https://en.wikipedia.org/wiki/STS-61",
+    "source": "https://www.nasa.gov/mission/sts-61/",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
     "genres": [],
     "sideQuest": {
-      "goal": "Account for the missing instrument",
-      "action": "What occupied the space that COSTAR needed?",
+      "goal": "Find out what had to come out",
+      "action": "Which instrument was in the bay assigned to COSTAR?",
       "investigation": {
-        "clue": "In orbit there was no spare cupboard for a new instrument. The dimensions of the equipment bay made the repair a choice about which science would have to wait.",
+        "clue": "On the fourth walk, Thornton and Akers removed a scientific instrument and slid COSTAR into its bay. The new camera had been installed in its own bay on the previous walk.",
         "options": [
-          "A scientific instrument",
-          "The main mirror"
+          "The High Speed Photometer",
+          "The primary mirror"
         ],
         "answer": 0
       },
-      "discovery": "The astronauts removed the high speed photometer. The flawed primary mirror stayed in the telescope. The new optics corrected the light on its way to other instruments.",
+      "discovery": "The astronauts removed the photometer. From the same bay COSTAR extended small mirrors into three other instruments’ light paths. The primary mirror stayed in the telescope.",
       "consequences": [
-        "A photograph of the open equipment bay now tells you what the repair cost. One kind of measurement had to give way to several others.",
-        "The restored images belong beside a diagram of the light path. A visitor can follow the correction without imagining that the crew replaced the enormous mirror."
+        "Beside your drawing of the camera you list the observations the mission made possible. You leave a line for rapid changes in brightness from the old photometer and explain why it is blank.",
+        "Next to the three corrected paths you add the old path to the photometer. Visitors can see how the crew made room for the device and which kind of measurement it displaced."
       ]
     }
   },
@@ -568,49 +574,55 @@
     "genre": "Space",
     "year": 1997,
     "minutes": 25,
-    "summary": "A small robot had to leave a landing platform on Mars. A partly deflated airbag blocked one of the exits.",
-    "cast": "Pathfinder, Sojourner",
-    "mechanic": "Pause after each scene. Record what you know at that point and discuss the next step before reading the outcome.",
+    "summary": "On the first day, before Sojourner had left Pathfinder, a photograph showed grooves in the Martian soil. The landing team had to account for those marks and find a clear route for all six of the rover’s wheels.",
+    "cast": "Pathfinder’s landing and imaging teams, the rover operators at JPL and the six-wheeled Sojourner. The players assemble a driving record from NASA’s images and mission log.",
+    "mechanic": "Give the landing team and the rover team different photographs. Have each write down the day and the camera first, then agree which photographs they would need to authorise a drive.",
     "scenes": [
-      "On 4 July 1997 Mars Pathfinder descended toward a rocky plain called Ares Vallis. A parachute and rockets slowed the lander before it fell inside a cluster of inflated bags. It bounced across the ground and finally rolled to a stop.",
-      "The lander could come to rest on any of its four faces. Three triangular panels opened like petals, levering the central platform upright if necessary. But the inflated cushions that had saved the instruments now lay all around them, covering parts of the ground the rover would have to cross.",
-      "As the platform unfolded, the fabric of an airbag caught on a panel. Controllers studied images, lifted a panel and pulled in more material. They had to choose a ramp for Sojourner, a six-wheeled rover about the size of a microwave oven.",
-      "A wheel could climb a small rock and roll down the other side. Loose fabric presented a different problem. It could travel with the wheel and wind itself around the axle. The first journey on another planet depended on finding two clear tracks scarcely a handspan apart.",
-      "Sojourner rolled down the rear ramp and began examining rocks. It placed a sensor against their surfaces to measure chemical composition. Designed for a week of work, the rover operated for nearly three months. The last successful communication with the lander came on 27 September."
+      "In the first-day image, a pale fold of airbag and the edge of a triangular panel show in one corner. A little farther out, grooves run across the dust. In another frame, Sojourner is still on the panel. Before labelling either photograph as the first drive, look up when each of them was taken.",
+      "On 4 July 1997, Pathfinder opened a parachute in the thin atmosphere above Ares Vallis. About a hundred metres from the surface, the lander’s bags inflated around it. Rockets slowed the descent before the lander dropped clear. The first thing to touch the plain was an airbag several times the height of a person.",
+      "Pathfinder bounced more than fifteen times, rolled and came to rest. Three triangular petals opened around the lander. When the camera began taking pictures, Sojourner was still latched to its panel. For the rover to descend, both metal tracks of the rear ramp would have to unroll and settle firmly on the soil.",
+      "A close-up from the first day showed the rear ramp still rolled up. Fabric from a partly deflated airbag lay between the ramp and the ground. If the ramp unrolled onto that fold, its two tracks might bear unevenly on the soil. The operators left the rover in place. Before thinking about steering the wheels, they dealt with the fabric at the edge of the lander.",
+      "The team retracted the airbags. The next photograph showed a clear space for the ramp. Another view showed grooves where the fabric had dragged across the dust. The landing team could now see where to deploy the ramp. The geologists also had a way to mark where the landing equipment itself had moved the soil around the rocks.",
+      "By the end of the second Martian day, both tracks of the rear ramp lay open at an angle of about twenty degrees. The camera showed the ground where the tracks ended, and the team chose that route. Sojourner rose to its driving height of about thirty centimetres, rolled down the two tracks and put all six wheels on the soil.",
+      "The third-day picture came from the rover’s own camera. Sojourner had driven first towards the right of the frame, then back towards the left, towards a small rock called Barnacle Bill. The wheel tracks record the turn. Put the two pictures side by side and compare the dates and viewpoints before you mark either set of grooves on a driving map.",
+      "Barnacle Bill was Sojourner’s first rock target. To measure it, the rover had to bring the instrument at its rear up against the rock. The alpha proton X-ray spectrometer would identify elements in the material. The team could add a composition record to the shape they saw in the panorama. Each new measurement had to be tied to a specific place on a named target.",
+      "Sojourner was intended to work for a week. It gathered images and measurements for nearly three months. The last data from Pathfinder arrived on 27 September. There would be no fresh picture on the control-room screens after that. The first two days’ record could still help another team decide what pictures to ask for before it moved its rover."
     ],
     "tasks": [
-      "Why did the team need a picture of the ground before moving the rover?"
+      "Use the first-day close-up to discuss where the fabric might interfere with the two strips of the ramp.",
+      "Mark both tracks of the open rear ramp and where they meet the soil on the second day.",
+      "Follow the third-day wheel tracks to Barnacle Bill and record where the instrument approached the rock."
     ],
-    "dialogue": "Why did the team need a picture of the ground before moving the rover?",
+    "dialogue": "The next landing team will inherit your dossier. Will you show when the rear ramp became safe or how the rover reached its first rock target?",
     "choices": [
       {
-        "action": "Up close",
-        "ending": "From the platform, a wrinkle of fabric could be as important as a boulder. Either could catch a wheel before the scientific work began."
+        "action": "Put the safety photographs in sequence",
+        "ending": "Mark the rolled tracks in the first frame and the two points of contact with the ground in the next. Write the angle of the open ramp beside the Martian day on which it was photographed. The next team can see where to look underneath its own ramp before moving a wheel."
       },
       {
-        "action": "In perspective",
-        "ending": "For geologists, pictures taken from two heights showed the shape and distribution of rounded stones. Those features supported the idea that floods had once crossed the plain."
+        "action": "Draw the route to the first rock measurement",
+        "ending": "Trace the turn visible in the rover’s picture. It ends at Barnacle Bill. Mark the face the instrument examined and put the rock in its place in the wider panorama. The next team can tie the reading to that particular surface in the photograph."
       }
     ],
-    "source": "https://en.wikipedia.org/wiki/Mars_Pathfinder",
+    "source": "https://science.nasa.gov/mission/mars-pathfinder/",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
     "genres": [],
     "sideQuest": {
-      "goal": "Choose a safe exit for Sojourner",
-      "action": "What threatened to obstruct the ramp before the first drive?",
+      "goal": "Separate the marks in the first image",
+      "action": "What cut the early grooves in the soil before Sojourner came down the ramp?",
       "investigation": {
-        "clue": "The wheels were still clean. Before anyone could ask what the tracks in Martian soil might reveal, someone had to work out how to get six small wheels past a fold of cloth.",
+        "clue": "The picture of the grooves came from Pathfinder’s camera on the first day. Sojourner stayed on the panel until the end of the second. The rover’s camera recorded the turning wheel tracks on day three.",
         "options": [
-          "Loose airbag fabric",
-          "A broken rover wheel"
+          "Airbag fabric dragged across the soil during retraction",
+          "Sojourner turning towards its rock target"
         ],
         "answer": 0
       },
-      "discovery": "The same material that cushioned the landing could catch a wheel. Moving a panel changed the route without spending a single turn of the rover motor.",
+      "discovery": "Retracting the airbags left the grooves in the first image. The rover’s turn was recorded by a different camera on a later day. The day and the name of the camera distinguish the two marks.",
       "consequences": [
-        "Your route sketch starts on the platform. The first obstacle on Mars had travelled there from Earth.",
-        "The landing photograph becomes part of the operating manual. A later team could use it to ask where its own protective equipment would end up."
+        "Beside the ramp photographs, note that a groove can appear before the rover has moved at all. Move the first recorded wheel tracks on the map to the photograph from the third day.",
+        "Hatch the soil disturbed by the airbags on your sketch. The next team can locate the rock measurement without confusing the nearby terrain with soil already disturbed by the landing."
       ]
     }
   },

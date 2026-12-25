@@ -515,49 +515,55 @@
     "genre": "Espacio",
     "year": 1993,
     "minutes": 20,
-    "summary": "Las primeras imágenes del Telescopio Espacial Hubble revelaron una imagen borrosa. Un equipo de reparación tendría que corregir la luz sin reemplazar el enorme espejo.",
-    "cast": "STS-61 · Endeavour",
-    "mechanic": "Deteneos después de cada escena. Anotad lo que sabéis y debatid el siguiente paso antes de leer el desenlace.",
+    "summary": "En las primeras imágenes de Hubble, en 1990, la luz se extendía alrededor de las estrellas. Tres años después, la tripulación del Endeavour llegó hasta el telescopio. Durante cinco paseos espaciales preparó dos correcciones distintas para la luz que recogía el espejo principal.",
+    "cast": "La tripulación del Endeavour en la misión STS-61 y el equipo de control del centro Goddard. Los jugadores preparan fichas de prueba a partir de las observaciones de la misión.",
+    "mechanic": "Repartid tres hojas de registro, una para las primeras imágenes, otra para la cámara nueva y otra para los demás instrumentos. Relacionad cada prueba con su intervención en el diario de la misión.",
     "scenes": [
-      "Después de que el telescopio entró en órbita en 1990, aparecieron estrellas con halos débiles. Las pruebas demostraron que el espejo principal había sido pulido hasta darle una forma ligeramente incorrecta. El error fue extremadamente pequeño, pero lo suficientemente consistente como para que los ingenieros diseñaran ópticas con el error opuesto.",
-      "Una estrella brillante hizo que el problema fuera más fácil de medir. Parte de su luz formaba una punta afilada y el resto se extendía formando una amplia falda a su alrededor. En un campo lleno de gente, esa falda podría tapar a una estrella vecina. Un compañero débil podría desaparecer dentro de la luz de su vecino más brillante.",
-      "En diciembre de 1993, el transbordador Endeavour alcanzó al Hubble. Un brazo robótico llevó el telescopio al compartimento de carga. Durante cinco caminatas espaciales, los astronautas reemplazaron paneles solares, instalaron una nueva cámara y cambiaron un instrumento científico por un dispositivo llamado COSTAR.",
-      "Ahora viajaban juntas dos soluciones diferentes. La cámara de repuesto llevaba su propia corrección dentro de su carcasa. Para los instrumentos más antiguos, pequeños espejos sobre brazos móviles tenían que girar hacia el haz. Una imagen de cámara exitosa por sí sola podría decirle al equipo muy poco sobre esos brazos.",
-      "Después del lanzamiento, los controladores abrieron el telescopio y probaron la alineación. En enero de 1994, el público vio estrellas nítidamente resueltas donde las fotografías originales habían mostrado manchas de luz dispersas. El espejo original todavía estaba en órbita, con exactamente el mismo defecto."
+      "Ampliad una de las primeras imágenes. En el centro de una estrella brillante todavía hay un punto, pero el halo invade la zona que ocupa otra estrella más débil. Al ajustar el enfoque mejora una parte de la imagen. El resto de la luz sigue disperso. Cuando el defecto reapareció en tomas hechas con distintos ajustes, el equipo volvió a estudiar las mediciones del espejo principal.",
+      "Un error en las mediciones durante el pulido había alterado ligeramente su forma. Los rayos que se reflejaban en el centro y en los bordes acababan en focos distintos. El espejo se quedaría donde estaba. Unos espejos pequeños podían compensar el defecto antes de que la luz llegara a los instrumentos. Para colocarlos hacía falta trazar por separado el recorrido óptico de cada instrumento.",
+      "La antigua cámara planetaria y de gran campo recibía directamente la luz de Hubble. La WFPC2, que iba a sustituirla, llevaba dentro sus propios espejos correctores. Otros tres instrumentos compartirían el COSTAR. Sus brazos desplegarían pequeños espejos en el recorrido de cada haz. Una foto nítida permitiría comprobar la óptica de la cámara. Para saber si los otros tres haces estaban bien corregidos harían falta pruebas aparte.",
+      "El Endeavour despegó el 2 de diciembre de 1993. En el tercer día de la misión, Claude Nicollier sujetó Hubble con el brazo robótico y lo dejó en posición vertical en la bodega. El telescopio parecía fijo sobre un banco de trabajo. Una pieza que se soltara, sin embargo, podía alejarse del transbordador. En ocasiones, el brazo llevaba a uno de los astronautas hasta el punto donde tenía que trabajar.",
+      "En la primera salida, Story Musgrave y Jeffrey Hoffman sustituyeron dos unidades de giroscopios que medían la orientación del telescopio. Luego les costó cerrar las puertas del compartimento. En la siguiente salida, Kathryn Thornton y Tom Akers se ocuparon de los paneles solares. El armazón deformado de uno de los paneles antiguos impidió enrollarlo del todo. La tripulación lo soltó de forma controlada en vez de guardarlo en la bodega.",
+      "En la tercera salida, Musgrave y Hoffman sacaron la cámara antigua. Se habían reservado unas cuatro horas para instalar la WFPC2. El cambio se completó en unos cuarenta minutos. Desde tierra, el equipo de Goddard comprobó la conexión eléctrica entre la cámara y el telescopio. La prueba de imagen vendría más adelante.",
+      "En la cuarta salida, Thornton y Akers retiraron el fotómetro de alta velocidad. En su compartimento montaron el COSTAR. El fotómetro permitía medir variaciones de brillo en intervalos muy breves. Para que otros tres instrumentos recibieran luz corregida, se prescindió de esas mediciones.",
+      "En la quinta salida se terminaron las reparaciones restantes. Los cinco paseos sumaron 35 horas y 28 minutos. Cuando se acercaba el momento de soltar Hubble, llegaron valores irregulares de la telemetría y el equipo de tierra los volvió a comprobar. El noveno día, el Endeavour liberó el telescopio en órbita. Faltaba ver qué resultado daban las reparaciones al apuntar a un objeto celeste.",
+      "En enero de 1994 se publicó una comparación del centro de la galaxia M100. Junto a la toma de la cámara antigua, la imagen de la WFPC2 dejaba apreciar detalles más finos de la estructura espiral. Las dos cámaras habían recibido luz del mismo espejo principal. Con pruebas separadas, el equipo podía comprobar también los resultados en los demás instrumentos."
     ],
     "tasks": [
-      "¿Cómo podría un segundo error óptico hacer que una imagen sea más nítida?"
+      "Dibujad dos estrellas y mostrad cómo el halo de la más brillante puede ocultar la otra.",
+      "Trazad el recorrido de la luz dentro de la WFPC2 y los tres haces que corrige el COSTAR.",
+      "Anotad qué instrumento ocupaba el compartimento del COSTAR y qué demostró la primera prueba eléctrica."
     ],
-    "dialogue": "¿Cómo podría un segundo error óptico hacer que una imagen sea más nítida?",
+    "dialogue": "Junto a la primera foto nítida cabe un dibujo. ¿Vais a mostrar el recorrido dentro de la cámara o los tres haces corregidos por el COSTAR?",
     "choices": [
       {
-        "action": "De cerca",
-        "ending": "La nueva cámara contenía su propia óptica correctiva. Podría enfocar la luz entrante sin depender del dispositivo de reparación independiente."
+        "action": "Dibujar el recorrido óptico de la WFPC2",
+        "ending": "Marcáis el halo alrededor de la estrella brillante en la imagen antigua y localizáis la estrella más débil en la nueva. Entre ambas imágenes dibujáis el espejo principal. Después añadís el pequeño espejo corrector que lleva la cámara. Quien visite la exposición podrá seguir el recorrido que permite comprobar esa fotografía."
       },
       {
-        "action": "En perspectiva",
-        "ending": "Otros instrumentos recibieron luz corregida a través de COSTAR. Proporcionar ese espacio significaba retirar el fotómetro de alta velocidad, un sacrificio científico que la tripulación no pudo evitar."
+        "action": "Dibujar los tres haces que corrige el COSTAR",
+        "ending": "Trazáis tres recorridos que salen del mismo espejo y llegan a instrumentos distintos. En cada haz marcáis dónde entra el espejo corrector. En el esquema anterior al vuelo, el compartimento aún lleva el nombre del fotómetro. Dejáis la etiqueta a la vista. En el mismo plano quedan las tres correcciones y la medición a la que se renunció."
       }
     ],
-    "source": "https://en.wikipedia.org/wiki/STS-61",
+    "source": "https://www.nasa.gov/mission/sts-61/",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
     "genres": [],
     "sideQuest": {
-      "goal": "Cuenta del instrumento perdido",
-      "action": "¿Qué ocupaba el espacio que COSTAR necesitaba?",
+      "goal": "Averiguar qué se retiró para hacer sitio",
+      "action": "¿Qué ocupaba el compartimento destinado al COSTAR?",
       "investigation": {
-        "clue": "En órbita no había ningún armario libre para un nuevo instrumento. Las dimensiones del compartimento del equipo hicieron que la reparación fuera una decisión que la ciencia tendría que esperar.",
+        "clue": "Durante la cuarta salida, Thornton y Akers retiraron un instrumento científico e instalaron el COSTAR en su lugar. En la salida anterior, la nueva cámara había ocupado el sitio de la antigua.",
         "options": [
-          "Un instrumento científico",
+          "El fotómetro de alta velocidad",
           "El espejo principal"
         ],
         "answer": 0
       },
-      "discovery": "Los astronautas retiraron el fotómetro de alta velocidad. El espejo primario defectuoso permaneció en el telescopio. La nueva óptica corrigió la luz en su camino hacia otros instrumentos.",
+      "discovery": "Se retiró el fotómetro de alta velocidad. Desde su compartimento, el COSTAR introdujo espejos correctores en los haces de otros tres instrumentos. El espejo principal siguió en su sitio.",
       "consequences": [
-        "Una fotografía del compartimento de equipamiento abierto indica ahora el coste de la reparación. Un tipo de medición tuvo que dar paso a varios otros.",
-        "Las imágenes restauradas pertenecen al lado de un diagrama del camino de la luz. Un visitante puede seguir la corrección sin imaginar que el equipo reemplazó el enorme espejo."
+        "Junto al dibujo de la cámara apuntáis las observaciones que se podrán retomar. Dejáis en blanco la fila de las variaciones de brillo muy rápidas y explicáis por qué.",
+        "Añadís el recorrido original del fotómetro a los tres nuevos. Quien mire el esquema verá dónde se hizo sitio y qué medición quedó fuera."
       ]
     }
   },
@@ -568,49 +574,55 @@
     "genre": "Espacio",
     "year": 1997,
     "minutes": 25,
-    "summary": "Un pequeño robot tuvo que abandonar una plataforma de aterrizaje en Marte. Un airbag parcialmente desinflado bloqueó una de las salidas.",
-    "cast": "Pathfinder, Sojourner",
-    "mechanic": "Deteneos después de cada escena. Anotad lo que sabéis y debatid el siguiente paso antes de leer el desenlace.",
+    "summary": "Sojourner seguía sobre el módulo Pathfinder cuando una fotografía del primer día mostró surcos en el suelo marciano. El equipo de aterrizaje tenía que explicar esas marcas y encontrar un paso despejado para las seis ruedas del rover.",
+    "cast": "El equipo de aterrizaje y de imagen de Pathfinder, los operadores del rover en el JPL y Sojourner. Los jugadores preparan un cuaderno de ruta con las imágenes y los datos de la NASA.",
+    "mechanic": "Repartid fotos distintas al equipo de aterrizaje y al del rover. Anotad para cada foto el día y la cámara. Después acordad con qué imágenes autorizaríais la salida.",
     "scenes": [
-      "El 4 de julio de 1997, el Mars Pathfinder descendió hacia una llanura rocosa llamada Ares Vallis. Un paracaídas y cohetes desaceleraron el módulo de aterrizaje antes de que cayera dentro de un grupo de bolsas infladas. Rebotó por el suelo y finalmente se detuvo.",
-      "El módulo de aterrizaje podría detenerse en cualquiera de sus cuatro caras. Tres paneles triangulares se abrieron como pétalos, levantando la plataforma central si era necesario. Pero los cojines inflados que habían salvado los instrumentos ahora yacían a su alrededor, cubriendo partes del terreno que el rover tendría que cruzar.",
-      "Al desplegarse la plataforma, la tela de un airbag se enganchó en un panel. Los controladores estudiaron imágenes, levantaron un panel y colocaron más material. Tuvieron que elegir una rampa para Sojourner, un vehículo de seis ruedas del tamaño de un horno de microondas.",
-      "Una rueda podría trepar por una pequeña roca y rodar hacia el otro lado. La tela suelta presentaba un problema diferente. Podría viajar con la rueda y enrollarse alrededor del eje. El primer viaje a otro planeta dependía de encontrar dos huellas claras apenas a un palmo de distancia.",
-      "Sojourner bajó por la rampa trasera y empezó a examinar las rocas. Colocó un sensor contra sus superficies para medir la composición química. Diseñado para una semana de trabajo, el rover estuvo en funcionamiento durante casi tres meses. La última comunicación exitosa con el módulo de aterrizaje se produjo el 27 de septiembre."
+      "En una esquina de la foto del primer día se ve el pliegue claro de una bolsa de aire, junto al borde de un panel triangular. Algo más lejos hay surcos en el polvo. En otra imagen, Sojourner todavía está sobre el panel. Antes de poner «primer recorrido» al pie de una foto, comprobad cuándo se tomó cada una.",
+      "El 4 de julio de 1997 Pathfinder abrió un paracaídas en la delgada atmósfera marciana, sobre Ares Vallis. A unos cien metros de la superficie se inflaron las bolsas de aire que rodeaban el módulo. Los cohetes frenaron el descenso antes de dejar caer el módulo. Lo primero que tocó la llanura fue una bolsa de varios metros de altura.",
+      "Pathfinder rebotó más de quince veces, rodó y se detuvo. Alrededor de la plataforma se abrieron tres paneles triangulares. Cuando la cámara empezó a tomar imágenes, Sojourner seguía sujeto a uno de ellos. Para bajar, las dos bandas metálicas de la rampa trasera tenían que desenrollarse y quedar bien apoyadas en el suelo.",
+      "En un primer plano de aquel día, la rampa trasera aún estaba enrollada. Entre el rollo y el suelo se veía la tela de una bolsa a medio desinflar. Si la rampa se abría sobre el pliegue, las dos bandas podían apoyarse a distinta altura. Los operadores mantuvieron inmóvil el rover. Primero había que apartar la tela del borde del módulo.",
+      "El equipo recogió las bolsas de aire. La siguiente foto mostraba un espacio despejado para abrir la rampa. En otra toma se veían surcos donde la tela se había arrastrado por el polvo. El equipo ya podía identificar el lugar de apoyo de la rampa. Los geólogos, por su parte, tenían una referencia para reconocer qué parte del suelo había removido el propio equipo de aterrizaje.",
+      "Al final del segundo día marciano ya se habían desplegado las dos bandas de la rampa trasera. Tenían una inclinación de unos veinte grados. La cámara mostraba el terreno al final de cada banda y el equipo eligió esa salida. Sojourner se levantó hasta su altura de marcha, unos treinta centímetros, bajó por las dos bandas y apoyó las seis ruedas en el suelo.",
+      "La imagen del tercer día se tomó desde una cámara del rover. Sojourner había ido primero hacia la derecha de la imagen y después había girado a la izquierda, hacia una roca pequeña apodada Barnacle Bill. Las huellas de las ruedas dibujan el giro. Antes de marcar los surcos en el plano, comparad el día y el punto de vista de las dos cámaras.",
+      "Barnacle Bill fue la primera roca que visitó el rover. Sojourner se acercó hasta apoyar en la roca el cabezal de medida, montado en la parte trasera. El espectrómetro de partículas alfa, protones y rayos X determinaría qué elementos contenía. A la forma visible en la panorámica se sumaba ahora una medida de composición. Para cada lectura había que registrar el nombre de la roca y el punto exacto donde se había situado el cabezal.",
+      "Sojourner se había diseñado para trabajar una semana. Recogió imágenes y medidas durante casi tres meses. El 27 de septiembre llegaron los últimos datos de Pathfinder. Después, las pantallas de la sala de control se quedaron sin imágenes nuevas. El registro de los dos primeros días aún podía servir a otro equipo para saber qué fotos pedir antes de mover su vehículo."
     ],
     "tasks": [
-      "¿Por qué el equipo necesitaba una fotografía del terreno antes de mover el rover?"
+      "En el primer plano del día del aterrizaje, señalad dónde podía estorbar la tela al desplegar las dos bandas.",
+      "En la imagen de la rampa abierta, marcad las dos bandas y sus apoyos en el suelo.",
+      "Seguid las huellas del tercer día hasta Barnacle Bill y anotad el lugar de la roca donde se colocó el cabezal."
     ],
-    "dialogue": "¿Por qué el equipo necesitaba una fotografía del terreno antes de mover el rover?",
+    "dialogue": "El siguiente equipo de aterrizaje recibirá el expediente. ¿Queréis mostrar cuándo quedó libre la rampa trasera o cómo llegó el rover a su primera roca?",
     "choices": [
       {
-        "action": "De cerca",
-        "ending": "Desde la plataforma, una arruga de tela podía ser tan importante como una roca. Cualquiera de los dos podría coger una rueda antes de que comenzara el trabajo científico."
+        "action": "Ordenar las fotos de comprobación de la rampa",
+        "ending": "En la primera foto marcáis las bandas enrolladas. En la siguiente señaláis los dos puntos donde se apoyan en el suelo. Junto al día marciano anotáis el ángulo de la rampa abierta. El próximo equipo sabrá dónde mirar debajo de sus bandas antes de mover una rueda."
       },
       {
-        "action": "En perspectiva",
-        "ending": "Para los geólogos, las fotografías tomadas desde dos alturas mostraban la forma y distribución de piedras redondeadas. Esas características apoyaban la idea de que alguna vez las inundaciones habían atravesado la llanura."
+        "action": "Dibujar la ruta de la primera medición",
+        "ending": "Trasladáis al plano el giro que aparece en la foto del rover. Al final está Barnacle Bill. Señaláis la cara examinada por el instrumento y la posición de la roca en la panorámica. El próximo equipo podrá relacionar la lectura con esa superficie concreta."
       }
     ],
-    "source": "https://en.wikipedia.org/wiki/Mars_Pathfinder",
+    "source": "https://science.nasa.gov/mission/mars-pathfinder/",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
     "genres": [],
     "sideQuest": {
-      "goal": "Elija una salida segura para Sojourner",
-      "action": "¿Qué amenazaba con obstruir la rampa antes del primer recorrido?",
+      "goal": "Explicar los surcos del primer día",
+      "action": "¿Qué abrió los surcos antes de que Sojourner bajara por la rampa?",
       "investigation": {
-        "clue": "Las ruedas todavía estaban limpias. Antes de que alguien pudiera preguntar qué podrían revelar las huellas en el suelo marciano, alguien tuvo que descubrir cómo hacer pasar seis ruedas pequeñas a través de un pliegue de tela.",
+        "clue": "La foto de los surcos llegó de la cámara de Pathfinder el primer día. Sojourner permaneció sobre el panel hasta el final del segundo. Los rastros de las ruedas durante el giro los fotografió la propia cámara del rover el tercer día.",
         "options": [
-          "Tela suelta del airbag",
-          "Una rueda de vehículo rota"
+          "La tela de las bolsas de aire al arrastrarse por el suelo durante la recogida",
+          "El giro de Sojourner hacia la primera roca"
         ],
         "answer": 0
       },
-      "discovery": "El mismo material que amortiguó el aterrizaje podría atrapar una rueda. Mover un panel cambió la ruta sin gastar una sola vuelta del motor del rover.",
+      "discovery": "Los primeros surcos se formaron al recoger las bolsas. El giro del rover lo fotografió otra cámara en un día posterior. El día marciano y la cámara permiten distinguir ambos rastros.",
       "consequences": [
-        "El boceto de su ruta comienza en la plataforma. El primer obstáculo a Marte había llegado hasta allí desde la Tierra.",
-        "La fotografía del aterrizaje pasa a formar parte del manual de funcionamiento. Un equipo posterior podría utilizarlo para preguntar dónde acabaría su propio equipo de protección."
+        "Junto a las fotos de la rampa anotáis que puede haber surcos antes de que salga el rover. En el cuaderno, dejáis las primeras huellas de las ruedas junto a la foto del tercer día.",
+        "Rayáis en el plano el suelo alterado por las bolsas. El próximo equipo podrá localizar el punto de medición sin confundir el terreno que lo rodea con el que ya removió el aterrizaje."
       ]
     }
   },
