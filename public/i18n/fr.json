@@ -692,49 +692,54 @@
     "genre": "Espace",
     "year": 2014,
     "minutes": 35,
-    "summary": "La première sonde à se poser sur une comète s'est posée plus d'une fois. L’endroit où il se trouvait finalement déterminait le temps qu’il restait à la science.",
-    "cast": "Rosetta, Philae",
-    "mechanic": "Après chaque scène, notez ce que vous savez et discutez de la suite avant de lire le dénouement.",
+    "summary": "Philae a émis un signal au premier contact avec la comète. Sur une photo prise neuf minutes après le contact, Rosetta voyait encore l’atterrisseur se déplacer au-dessus d’Agilkia. Quand il s’est enfin immobilisé entre les rochers, la batterie devait alimenter à la fois les expériences et la liaison radio.",
+    "cast": "L’équipe de vol de Rosetta à l’ESA, les contrôleurs de Philae et les équipes de CONSERT et CIVA. Les joueurs reconstituent une fenêtre de communication avec une réserve d’énergie limitée, à partir des archives de la mission.",
+    "mechanic": "Pour la dernière fenêtre radio, prenez cinq unités d’énergie. Une mesure courte en coûte deux, un contrôle de l’orientation et de l’alimentation deux, et l’envoi d’un dossier à Rosetta deux. Gardez une unité de secours. Ces chiffres servent au jeu.",
     "scenes": [
-      "Pendant dix ans, la sonde Rosetta a transporté le petit atterrisseur Philae vers la comète 67P. Le 12 novembre 2014, les deux hommes se sont séparés. Philae est tombé lentement pendant environ sept heures vers une surface dont la gravité était trop faible pour la maintenir fermement en contact.",
-      "Il n'y avait aucun pilote pour ajuster l'approche pendant ces heures. Lors de la séparation, un ressort donna à l'atterrisseur une poussée soigneusement choisie. Lors de sa chute, la comète a continué à tourner, entraînant le site d'atterrissage prévu vers le point de rencontre des deux trajectoires.",
-      "Les harpons d'ancrage n'ont pas tiré. L'atterrisseur a rebondi au-dessus de la surface et a dérivé pendant près de deux heures avant de s'installer au bord d'une falaise. Les instruments fonctionnaient toujours, mais les panneaux solaires ne recevaient qu’une fraction de la lumière solaire attendue.",
-      "La durée d’un jour sur la comète importait moins désormais que la longueur d’une ombre. Un panneau ne pouvait produire de l'énergie que pendant le court intervalle pendant lequel le Soleil dégageait la roche environnante. Chaque instrument allumé auparavant puiserait dans le même magasin fini.",
-      "Les contrôleurs ont effectué des expériences sur la batterie initiale et ont reçu les résultats avant que Philae ne passe en hibernation. De brefs signaux sont revenus en 2015. En septembre 2016, une caméra sur Rosetta a finalement trouvé l'atterrisseur coincé dans une crevasse sombre, une jambe visible contre le rocher."
+      "Le 12 novembre 2014, Philae se sépare de Rosetta et descend pendant environ sept heures vers la comète 67P. Le mécanisme de séparation lui communique la vitesse prévue. Le reste de la descente se fera sans correction de trajectoire. Les images du noyau montrent des blocs, des falaises et des jets de poussière. L’équipe a choisi une région que la rotation de la comète amènera sur la trajectoire de l’atterrisseur. Sur la carte, c’est Agilkia.",
+      "Les pieds doivent amortir le choc. Deux harpons sont censés arrimer Philae au sol. Un petit propulseur sur le dessus doit le maintenir plaqué à la surface pour compenser le recul. Avant la séparation, l’équipe a relevé un problème sur ce propulseur. Au premier contact, les harpons ne se déclenchent pas. La gravité est si faible que le mouvement restant après l’impact suffit à faire rebondir Philae.",
+      "Le premier contact a lieu vers 15 h 34 UTC. Le signal qui l’annonce arrive sur Terre à 16 h 03. Une photo prise par Rosetta à 15 h 43 montre Philae en train de se déplacer vers l’est au-dessus du sol. Les mesures radio de CONSERT suggéraient déjà cette direction. L’équipe au sol sépare l’heure de la prise de vue et l’heure de réception. Elle peut alors lire le premier signal pour ce qu’il indiquait. Philae avait touché le sol, puis poursuivi son chemin.",
+      "Près de deux heures après le premier rebond, Philae s’immobilise à Abydos, sur le plus petit des deux lobes. La caméra CIVA transmet un panorama où l’on voit les rochers alentour et des pieds de l’atterrisseur au premier plan. Le terrain ne ressemble guère aux images d’Agilkia. Il manque encore un emplacement précis à faire correspondre aux photos prises depuis Rosetta.",
+      "L’estimation de l’ensoleillement d’Agilkia reposait sur un horizon assez dégagé. À Abydos, un rocher se trouve juste devant la caméra. Avec la rotation de la comète, les panneaux ne voient le Soleil que lorsqu’il dépasse ce rebord. L’inclinaison de Philae modifie aussi l’angle auquel la lumière atteint chaque panneau. L’équipe doit prévoir les opérations à partir de l’énergie déjà disponible dans la batterie.",
+      "La batterie primaire permet à Philae de mener plusieurs expériences. Les équipes commandent les instruments et récupèrent les données relayées par Rosetta. Programmer une mesure implique aussi de réserver assez d’énergie pour l’envoi. Le contact est possible au moment où Rosetta passe en vue de l’atterrisseur. Si la batterie se vide avant la fenêtre suivante, un dossier manqué peut rester à bord. Après une soixantaine d’heures, Philae se met en veille.",
+      "Quand la comète se rapproche du Soleil en 2015, Philae reprend brièvement contact. En juin, lors de la première liaison, Rosetta reçoit des données pendant quatre-vingt-cinq secondes. L’atterrisseur a pu se remettre en marche. Ces brefs contacts laissent encore trop d’incertitude pour compter sur une recharge quotidienne et une liaison régulière.",
+      "Le 2 septembre 2016, Rosetta s’approche à 2,7 kilomètres de la surface. Sur une vue de la caméra à champ étroit d’OSIRIS, l’équipe distingue dans une fente le corps de Philae et deux de ses trois pieds. Les scientifiques reviennent au premier panorama. Ils peuvent désormais établir dans quelle direction la caméra et l’antenne étaient tournées à côté du rocher."
     ],
     "tasks": [
-      "Quelles expériences donneriez-vous en priorité si le prochain lever du soleil ne chargeait pas la batterie ?"
+      "Classez l’heure du premier contact à bord, l’heure de la photo montrant la suite du rebond et l’heure de réception du signal sur Terre.",
+      "Tracez l’horizon local à partir du panorama et représentez l’ombre du rocher sur les panneaux.",
+      "À l’aide du budget d’énergie, notez quel dossier sera envoyé à Rosetta et lequel devra attendre."
     ],
-    "dialogue": "Quelles expériences donneriez-vous en priorité si le prochain lever du soleil ne chargeait pas la batterie ?",
+    "dialogue": "Rosetta ne peut recevoir qu’un dossier au prochain passage. Envoyez-vous d’abord la mesure, ou le relevé de l’orientation et de l’alimentation pour préparer le contact suivant ?",
     "choices": [
       {
-        "action": "Au premier plan",
-        "ending": "Les ingénieurs avaient reçu des signaux radio d'un engin dont ils ne pouvaient pas voir la position exacte. L'image finale expliquait pourquoi la communication avait été si difficile."
+        "action": "Envoyer la mesure courte",
+        "ending": "Vous consacrez deux unités à la mesure et deux à l’envoi du résultat à Rosetta. Vous gardez la dernière en réserve. L’expérience longue attendra. L’équipe voit ce qui a été mesuré. Il faudra la photo retrouvée des années plus tard pour établir l’inclinaison de l’atterrisseur au moment de la mesure."
       },
       {
-        "action": "Avec du recul",
-        "ending": "Pour les scientifiques, connaître l’angle et l’emplacement de l’atterrisseur a donné un contexte aux mesures du sol en dessous. La photographie complétait une partie de l’expérience."
+        "action": "Envoyer le relevé de l’orientation et de l’alimentation",
+        "ending": "Vous utilisez deux unités pour contrôler l’état des panneaux et l’orientation de l’atterrisseur, puis deux pour l’envoi. Vous gardez une unité en réserve. La nouvelle mesure attendra. Le relevé permet à l’équipe au sol de chercher un moment où le Soleil dépasse le rocher et où Rosetta reste visible."
       }
     ],
-    "source": "https://en.wikipedia.org/wiki/Philae_(spacecraft)",
+    "source": "https://www.esa.int/Science_Exploration/Space_Science/Rosetta/Philae_found",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
     "genres": [],
     "sideQuest": {
-      "goal": "Reconstruire la perte de puissance",
-      "action": "Qu’est-ce qui explique la différence entre le temps de charge prévu et réel ?",
+      "goal": "Repérer l’horizon local",
+      "action": "Pourquoi la prévision d’ensoleillement pour Agilkia ne s’est-elle pas vérifiée à Abydos ?",
       "investigation": {
-        "clue": "Un lever de soleil sur la comète n’atteindrait pas nécessairement l’atterrisseur. Le bord d’une falaise voisine était devenu l’horizon local.",
+        "clue": "Le panorama de CIVA montre des parois rocheuses tout près de l’atterrisseur. L’image de 2016 montre que son corps est incliné. En tournant, la comète doit amener le Soleil au-dessus du rocher pour que les panneaux reçoivent sa lumière.",
         "options": [
-          "L’échec de tous les instruments",
-          "L'ombre d'une falaise"
+          "Tous les instruments scientifiques sont tombés en panne au premier contact",
+          "Le rocher et l’inclinaison ont réduit la durée pendant laquelle les panneaux recevaient de la lumière"
         ],
         "answer": 1
       },
-      "discovery": "Le premier contact et le lieu de repos final étaient très éloignés. Un panneau solaire qui fonctionne parfaitement peut être inutile pendant la majeure partie de la journée.",
+      "discovery": "Les instruments ont fonctionné et envoyé des données pendant les premiers jours. L’ombre du rocher et l’orientation de l’atterrisseur limitaient le temps pendant lequel les panneaux recevaient la lumière.",
       "consequences": [
-        "L’ordre des premières mesures compte. Une courte expérience réalisée avant que l'obscurité puisse atteindre la Terre, même si une expérience plus longue ne s'est jamais terminée.",
-        "Une carte de l'atterrissage nécessite une deuxième couche montrant le mouvement de l'ombre. La distance à elle seule ne peut expliquer la brièveté du fonctionnement des instruments."
+        "Vous envoyez la mesure tout de suite et gardez l’unité de secours au cas où la recharge n’aurait pas lieu. Vous indiquez dans le dossier quelle hypothèse d’ensoleillement a dû être revue.",
+        "Vous utilisez l’intervalle d’ensoleillement du site pour préparer le prochain contact. Il faut trouver un créneau où le Soleil dépasse le bord du rocher pendant que Rosetta est visible."
       ]
     }
   },

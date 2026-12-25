@@ -692,49 +692,54 @@
     "genre": "Raumfahrt",
     "year": 2014,
     "minutes": 35,
-    "summary": "Die erste Sonde, die auf einem Kometen landete, landete mehr als einmal. Wo es schließlich ruhte, bestimmte, wie viel Zeit der Wissenschaft blieb.",
-    "cast": "Rosetta, Philae",
-    "mechanic": "Haltet nach jeder Szene inne. Notiert, was ihr bis dahin wisst, und besprecht den nächsten Schritt, bevor ihr den Ausgang lest.",
+    "summary": "Philae sendete bei der ersten Berührung des Kometen ein Signal. Auf Rosettas Aufnahme neun Minuten später bewegte sich der Lander noch über Agilkia. Als Philae schließlich zwischen Felsen zum Stehen kam, mussten sich Experimente und Funkverbindung dieselbe knappe Batterieladung teilen.",
+    "cast": "Die ESA-Flugleitung von Rosetta, die Landersteuerung und die Teams von CONSERT und CIVA. Die Spieler stellen anhand der Missionsunterlagen ein Funkfenster mit begrenzter Batterieladung nach.",
+    "mechanic": "Beginnt das letzte Funkfenster mit fünf Einheiten Energie. Eine kurze Messung kostet zwei, die Prüfung von Lage und Stromversorgung zwei, die Übertragung einer Datei an Rosetta zwei. Eine Einheit bleibt als Reserve. Die Werte dienen dem Spiel.",
     "scenes": [
-      "Zehn Jahre lang trug die Raumsonde Rosetta den kleinen Lander Philae in Richtung des Kometen 67P. Am 12. November 2014 trennten sich die beiden. Philae fiel etwa sieben Stunden lang langsam auf eine Oberfläche zu, deren Schwerkraft zu schwach war, um sie bei Kontakt festzuhalten.",
-      "Während dieser Stunden gab es keinen Piloten, der den Anflug angepasst hätte. Bei der Trennung gab eine Feder dem Lander einen sorgfältig ausgewählten Stoß. Während er fiel, drehte sich der Komet weiter und trug den vorgesehenen Landeplatz zu dem Punkt, an dem sich die beiden Pfade treffen würden.",
-      "Die Ankerharpunen feuerten nicht. Der Lander prallte hoch über der Oberfläche ab und trieb fast zwei Stunden lang, bevor er sich neben einer Klippe niederließ. Die Instrumente funktionierten noch, aber die Sonnenkollektoren erhielten nur einen Bruchteil des erwarteten Sonnenlichts.",
-      "Die Länge eines Tages auf dem Kometen zählte jetzt weniger als die Länge eines Schattens. Ein Panel konnte nur während der kurzen Zeitspanne Strom erzeugen, in der die Sonne das umliegende Gestein hinter sich ließ. Jedes zuvor eingeschaltete Instrument würde aus demselben endlichen Speicher schöpfen.",
-      "Die Controller führten Experimente mit der ersten Batterie durch und erhielten die Ergebnisse, bevor Philae in den Winterschlaf ging. Im Jahr 2015 kehrten kurze Signale zurück. Im September 2016 fand eine Kamera auf Rosetta schließlich den Lander eingeklemmt in einer dunklen Spalte, wobei ein Bein am Felsen sichtbar war."
+      "Am 12. November 2014 trennte sich Philae von Rosetta und sank rund sieben Stunden auf den Kometen 67P zu. Der Trennmechanismus gab dem Lander die berechnete Anfangsgeschwindigkeit. Auf dem weiteren Weg gab es keine Kurskorrektur. Die Flugleitung hatte Aufnahmen von Felsblöcken, Abhängen und Staubfontänen geprüft und ein Gebiet gewählt, das durch die Drehung des Kometen in Philaes Bahn gelangen würde. Auf der Karte hieß es Agilkia.",
+      "Die Landebeine sollten den Stoß abfangen. Zwei Harpunen sollten Philae am Boden verankern. Ein kleines Triebwerk auf der Oberseite sollte den Lander gegen die Oberfläche drücken und den Rückstoß ausgleichen. Beim Triebwerk war vor der Trennung ein Problem aufgefallen. Beim Aufsetzen wurden die Harpunen nicht ausgelöst. Unter der schwachen Schwerkraft reichte die nach dem Aufprall verbleibende Bewegung, um Philae wieder vom Boden abheben zu lassen.",
+      "Die erste Berührung fand gegen 15:34 UTC statt. Das Signal darüber erreichte die Erde um 16:03 Uhr. Auf einer Aufnahme, die Rosetta um 15:43 Uhr machte, bewegte sich Philae über der Oberfläche nach Osten. Die Funkmessungen des Experiments CONSERT hatten bereits auf diese Richtung hingedeutet. Erst mit getrennten Zeitangaben für Aufnahme und Empfang wurde klar, was das erste Signal belegt hatte. Philae hatte aufgesetzt und sich weiterbewegt.",
+      "Nach dem ersten Abprallen vergingen fast zwei Stunden, bevor der Lander in Abydos auf dem kleineren der beiden Kometenlappen zur Ruhe kam. Die Kamera CIVA lieferte ein Panorama. Darauf waren die umliegenden Felsen und vorn einige Landefüße zu sehen. Die Umgebung wirkte anders als auf den Bildern vom ausgewählten Landeplatz. Ein genauer Punkt, der sich mit Rosettas Bildern abgleichen ließ, fehlte noch.",
+      "Für Agilkia war die Besonnung bei einem recht freien Horizont berechnet worden. In Abydos lag ein Felsen direkt vor der Kamera. Wenn sich der Komet drehte, musste die Sonne zunächst über diese Kante steigen, bevor ihr Licht die Solarzellen traf. In der Schräglage würde das Licht außerdem in unterschiedlichen Winkeln auf die Module fallen. Die Leitstelle brauchte einen Arbeitsplan, der von der vorhandenen Batterieladung ausging.",
+      "Mit der Primärbatterie konnte Philae eine Reihe von Versuchen durchführen. Die Teams schalteten die Instrumente ein und ließen die Daten über Rosetta zur Erde übertragen. Wer eine Messung ansetzte, musste auch Strom für das Senden einplanen. Die Verbindung war möglich, wenn Rosetta in Sicht kam. Verpasste eine Datei das Funkfenster, konnte sie bei leerer Batterie auf dem Lander zurückbleiben. Nach rund sechzig Stunden schaltete Philae in den Ruhezustand.",
+      "Als der Komet der Sonne näher kam, meldete sich Philae im Sommer 2015 wieder. Beim ersten Kontakt im Juni empfing Rosetta fünfundachtzig Sekunden lang Daten. Der Lander konnte wieder arbeiten. Die kurzen Verbindungen gaben der Leitstelle aber noch keine Grundlage, um mit täglicher Ladung und einem dauerhaften Funkkontakt zu planen.",
+      "Am 2. September 2016 kam Rosetta bis auf 2,7 Kilometer an die Oberfläche heran. In einer Aufnahme der OSIRIS-Telekamera erkannte das Team Philaes Gehäuse und zwei der drei Landebeine in einer Spalte. Beim erneuten Blick auf das erste Panorama ließ sich nun feststellen, in welche Richtung Kamera und Antenne neben dem Felsen tatsächlich gezeigt hatten."
     ],
     "tasks": [
-      "Welche Experimente würden Sie priorisieren, wenn der nächste Sonnenaufgang den Akku möglicherweise nicht mehr auflädt?"
+      "Ordnet die Bordzeit der ersten Bodenberührung, die Zeit des Bildes nach dem Abprallen und die Empfangszeit auf der Erde.",
+      "Zeichnet anhand des Panoramas den örtlichen Horizont ein und markiert, wie der Felsen Schatten auf die Solarzellen wirft.",
+      "Haltet im Energieplan fest, welche Datei an Rosetta geht und welche warten muss."
     ],
-    "dialogue": "Welche Experimente würden Sie priorisieren, wenn der nächste Sonnenaufgang den Akku möglicherweise nicht mehr auflädt?",
+    "dialogue": "Beim nächsten Vorbeiflug kann Rosetta nur eine Datei empfangen. Sendet ihr zuerst die Messdaten oder das Protokoll zu Ausrichtung und Stromversorgung, um den nächsten Kontakt zu planen?",
     "choices": [
       {
-        "action": "Aus der Nähe",
-        "ending": "Die Ingenieure hatten Funksignale von einer Maschine empfangen, deren genaue Position sie nicht erkennen konnten. Das letzte Bild erklärte, warum die Kommunikation so schwierig war."
+        "action": "Die kurze Messung übertragen",
+        "ending": "Ihr setzt zwei Einheiten für die Messung ein und sendet das Ergebnis mit zwei weiteren an Rosetta. Eine bleibt in Reserve. Der längere Versuch muss warten. Das Team weiß, was ihr gemessen habt. Das erst Jahre später gefundene Bild zeigt, in welcher Lage sich der Lander bei der Messung befand."
       },
       {
-        "action": "Im Zusammenhang",
-        "ending": "Für Wissenschaftler lieferte die Kenntnis des Winkels und der Position des Landers einen Kontext für Messungen des Bodens darunter. Das Foto vervollständigte einen Teil des Experiments."
+        "action": "Das Protokoll zu Ladung und Lage senden",
+        "ending": "Ihr verbraucht zwei Einheiten, um den Zustand der Module und die Ausrichtung zu erfassen. Für das Senden braucht ihr zwei weitere. Die letzte Einheit bleibt in Reserve. Auf die neue Messung muss das Team warten. Es sucht in eurem Protokoll nach einer Zeit, in der die Sonne über den Felsen steigt und Rosetta noch in Sicht ist."
       }
     ],
-    "source": "https://en.wikipedia.org/wiki/Philae_(spacecraft)",
+    "source": "https://www.esa.int/Science_Exploration/Space_Science/Rosetta/Philae_found",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
     "genres": [],
     "sideQuest": {
-      "goal": "Rekonstruieren Sie den Leistungsverlust",
-      "action": "Was erklärt den Unterschied zwischen der erwarteten und der tatsächlichen Ladezeit?",
+      "goal": "Den neuen Horizont bestimmen",
+      "action": "Warum galt die Prognose für Sonnenlicht in Agilkia am tatsächlichen Landeplatz Abydos nicht?",
       "investigation": {
-        "clue": "Ein Sonnenaufgang über dem Kometen würde nicht unbedingt den Lander erreichen. Der Rand einer nahe gelegenen Klippe war zum lokalen Horizont geworden.",
+        "clue": "Das CIVA-Panorama zeigt Felswände direkt neben dem Lander. Auf dem Bild von 2016 steht das Gehäuse schief. Erst wenn die Sonne über den Felsen steigt, erreicht ihr Licht die Solarzellen.",
         "options": [
-          "Das Versagen jedes Instruments",
-          "Der Schatten einer Klippe"
+          "Beim ersten Aufsetzen fielen alle Messgeräte aus",
+          "Felsen und Schräglage verkürzten die Zeit, in der Licht auf die Solarzellen fiel"
         ],
         "answer": 1
       },
-      "discovery": "Der erste Kontakt und die letzte Ruhestätte lagen weit auseinander. Ein perfekt funktionierendes Solarpanel könnte dennoch den größten Teil des Tages nutzlos sein.",
+      "discovery": "Die Instrumente arbeiteten in den ersten Tagen und sendeten Daten. Schatten und Ausrichtung des Landers begrenzten die Zeit, in der die Solarzellen Licht bekamen.",
       "consequences": [
-        "Die Reihenfolge der ersten Messungen ist wichtig. Ein kurzes Experiment, das abgeschlossen wurde, bevor die Dunkelheit die Erde erreichen konnte, auch wenn ein längeres Experiment nie beendet wurde.",
-        "Eine Landungskarte benötigt eine zweite Ebene, die die Bewegung des Schattens zeigt. Die Entfernung allein kann nicht erklären, wie kurz die Instrumente funktionierten."
+        "Ihr sendet die Messung sofort und behaltet die Reserve, falls keine Ladung hinzukommt. Dem Protokoll fügt ihr bei, welche Annahme zur Besonnung korrigiert werden musste.",
+        "Für die Planung verwendet ihr das örtliche Lichtfenster. Der nächste Kontakt braucht eine Zeit, in der die Sonne über der Felskante steht und Rosetta vom Lander aus zu sehen ist."
       ]
     }
   },

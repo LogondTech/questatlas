@@ -692,49 +692,54 @@
     "genre": "Spazio",
     "year": 2014,
     "minutes": 35,
-    "summary": "La prima sonda ad atterrare su una cometa toccò terra più di una volta. Il luogo in cui finalmente si fermò determinò quanto tempo rimaneva per la scienza.",
-    "cast": "Rosetta, Philae",
-    "mechanic": "Fermatevi dopo ogni scena. Annotate ciò che sapete e discutete il passo successivo prima di leggere l’esito.",
+    "summary": "Philae emise un segnale al primo contatto con la cometa. In una foto scattata nove minuti dopo il contatto, Rosetta vedeva ancora il lander muoversi sopra Agilkia. Quando si fermò tra le rocce, la sua batteria doveva alimentare sia gli esperimenti sia il collegamento radio.",
+    "cast": "La squadra di volo dell’ESA, gli operatori di Philae e chi lavora agli strumenti CONSERT e CIVA. I giocatori ricostruiscono una finestra radio con una riserva di energia limitata sulla base dei registri della missione.",
+    "mechanic": "Per l’ultima finestra radio partite con cinque unità di energia. Una misura breve ne costa due, la verifica dell’orientamento e dell’alimentazione due, l’invio di un file a Rosetta due. Tenetene una di riserva. I valori valgono per il gioco.",
     "scenes": [
-      "Per dieci anni la navicella Rosetta ha trasportato il piccolo lander Philae verso la cometa 67P. Il 12 novembre 2014 i due si separarono. Philae cadde lentamente per circa sette ore verso una superficie la cui gravità era troppo debole per trattenerla saldamente al contatto.",
-      "Non c'era nessun pilota che aggiustasse l'avvicinamento in quelle ore. Al momento della separazione una molla diede al lander una spinta scelta con cura. Cadendo, la cometa continuò a ruotare, trasportando il luogo di atterraggio previsto verso il punto in cui i due percorsi si sarebbero incontrati.",
-      "Gli arpioni di ancoraggio non hanno sparato. Il lander rimbalzò in alto sopra la superficie e andò alla deriva per quasi due ore prima di fermarsi accanto a una scogliera. Gli strumenti funzionavano ancora, ma i pannelli solari ricevevano solo una frazione della luce solare prevista.",
-      "La lunghezza del giorno sulla cometa contava ormai meno della lunghezza dell'ombra. Un pannello poteva generare energia solo durante il breve intervallo in cui il Sole illuminava la roccia circostante. Ogni strumento acceso prima di allora attingerebbe dalla stessa riserva finita.",
-      "I controllori hanno eseguito esperimenti sulla batteria iniziale e hanno ricevuto i risultati prima che Philae entrasse in ibernazione. Brevi segnali sono tornati nel 2015. Nel settembre 2016 una telecamera su Rosetta ha finalmente trovato il lander incastrato in una fessura buia, con una gamba visibile contro la roccia."
+      "Il 12 novembre 2014 Philae si separò da Rosetta e scese per circa sette ore verso la cometa 67P. Il dispositivo di sgancio diede al lander la velocità iniziale prevista. Fino alla superficie non avrebbe corretto la traiettoria. Dopo aver esaminato immagini di massi, pareti e getti di polvere, la squadra scelse una zona che la rotazione della cometa avrebbe portato sulla rotta di Philae. Sulla mappa il sito si chiamava Agilkia.",
+      "Le gambe avrebbero attutito l’urto. Due arpioni dovevano ancorare Philae al terreno. Un piccolo propulsore sopra il corpo del lander lo avrebbe spinto contro la superficie per compensare il rinculo. Prima dello sgancio era stato riscontrato un problema al propulsore. Al primo contatto gli arpioni non partirono. La gravità era così debole che il movimento rimasto dopo l’urto fu sufficiente a far rimbalzare Philae.",
+      "Il primo contatto avvenne verso le 15:34 UTC. Il segnale giunse sulla Terra alle 16:03. Una foto scattata da Rosetta alle 15:43 mostrava Philae in movimento verso est, sopra la superficie. Le misure radio di CONSERT avevano già indicato quella direzione. La squadra a terra dovette distinguere l’ora della ripresa dall’ora di ricezione. Il primo segnale confermava che Philae aveva toccato il suolo. La foto mostrava che si era spostato di nuovo.",
+      "Trascorsero quasi due ore dal primo rimbalzo prima che Philae si fermasse ad Abydos, sul lobo più piccolo della cometa. La camera CIVA inviò un panorama con le rocce circostanti e alcuni piedi del lander in primo piano. L’aspetto del terreno era diverso da quello di Agilkia. Mancava ancora una posizione precisa da riconoscere nelle fotografie di Rosetta.",
+      "Il calcolo della luce disponibile ad Agilkia prevedeva un orizzonte piuttosto aperto. Ad Abydos una roccia si trovava appena oltre la camera. Quando la cometa ruotava, i pannelli potevano ricevere luce solo dopo che il Sole aveva superato la roccia. Inoltre, con il lander inclinato, la luce arrivava sui pannelli con angoli diversi. Alla squadra serviva un programma basato sull’energia già accumulata nella batteria.",
+      "Con la batteria primaria, Philae poté svolgere una serie di esperimenti. Le squadre attivarono gli strumenti e fecero arrivare le misure sulla Terra tramite Rosetta. Prenotare una misura significava tenere da parte anche l’energia per trasmetterla. Il collegamento era possibile quando Rosetta passava in vista del lander. Un file non trasmesso poteva rimanere a bordo se la batteria si esauriva. Dopo circa sessanta ore Philae entrò in ibernazione.",
+      "Quando la cometa si avvicinò al Sole, nell’estate del 2015 Philae riuscì a stabilire di nuovo alcuni brevi contatti. Nel primo, a giugno, Rosetta ricevette dati per ottantacinque secondi. Il lander era tornato in grado di operare. Pochi collegamenti brevi lasciavano ancora troppa incertezza per contare su una ricarica giornaliera e su una trasmissione regolare.",
+      "Il 2 settembre 2016 Rosetta passò a 2,7 chilometri dalla superficie. In un’immagine della camera a campo stretto di OSIRIS, la squadra riconobbe il corpo di Philae e due delle sue tre gambe in una fessura. Gli scienziati tornarono al primo panorama. Ora potevano stabilire in quale direzione, accanto alla roccia, fossero puntate la camera e l’antenna."
     ],
     "tasks": [
-      "A quali esperimenti daresti la priorità se la prossima alba potrebbe non caricare la batteria?"
+      "Mettete in ordine l’ora del primo contatto a bordo, lo scatto che mostra il lander dopo il rimbalzo e l’ora di ricezione sulla Terra.",
+      "Tracciate l’orizzonte locale a partire dal panorama e descrivete l’ombra della roccia sui pannelli.",
+      "Con il bilancio di energia stabilite quale file arriverà a Rosetta e quale dovrà aspettare."
     ],
-    "dialogue": "A quali esperimenti daresti la priorità se la prossima alba potrebbe non caricare la batteria?",
+    "dialogue": "Al prossimo passaggio Rosetta potrà ricevere un solo file. Invierete prima la misura, oppure il registro dell’alimentazione e dell’orientamento per preparare il contatto successivo?",
     "choices": [
       {
-        "action": "Da vicino",
-        "ending": "Gli ingegneri avevano ricevuto segnali radio da una macchina di cui non riuscivano a vedere la posizione esatta. L'immagine finale spiegava perché la comunicazione era stata così difficile."
+        "action": "Inviare la misura breve",
+        "ending": "Spendete due unità per la misura e altre due per inviarla a Rosetta. Conservate l’ultima di riserva. L’esperimento più lungo dovrà aspettare. La squadra saprà che cosa avete misurato. Per confermare l’inclinazione del lander durante la misura, servirà la foto recuperata anni dopo."
       },
       {
-        "action": "In prospettiva",
-        "ending": "Per gli scienziati, conoscere l’angolo e la posizione del lander ha fornito il contesto alle misurazioni del terreno sottostante. La fotografia ha completato parte dell'esperimento."
+        "action": "Inviare il registro dell’alimentazione e dell’orientamento",
+        "ending": "Usate due unità per controllare lo stato dei pannelli e l’orientamento e altre due per l’invio. L’ultima rimane di riserva. La nuova misura dovrà aspettare. La squadra a terra può cercare nel vostro registro un momento in cui il Sole superi la roccia e Rosetta sia ancora in vista."
       }
     ],
-    "source": "https://en.wikipedia.org/wiki/Philae_(spacecraft)",
+    "source": "https://www.esa.int/Science_Exploration/Space_Science/Rosetta/Philae_found",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
     "genres": [],
     "sideQuest": {
-      "goal": "Ricostruire la perdita di potenza",
-      "action": "Cosa spiega la differenza tra il tempo di ricarica previsto e quello effettivo?",
+      "goal": "Individuare il nuovo orizzonte",
+      "action": "Perché la previsione di luce elaborata per Agilkia non corrispondeva alla situazione di Abydos?",
       "investigation": {
-        "clue": "Un'alba sulla cometa non raggiungerebbe necessariamente il lander. Il bordo di una scogliera vicina era diventato l'orizzonte locale.",
+        "clue": "Nel panorama di CIVA si vedono pareti rocciose vicinissime al lander. Nell’immagine del 2016 il corpo di Philae è inclinato. Quando la cometa ruota, il Sole deve superare la roccia prima di illuminare i pannelli.",
         "options": [
-          "Il fallimento di ogni strumento",
-          "L'ombra di una scogliera"
+          "Durante il primo contatto si guastarono tutti gli strumenti scientifici",
+          "La roccia e l’inclinazione limitarono il tempo in cui i pannelli ricevevano luce"
         ],
         "answer": 1
       },
-      "discovery": "Il primo contatto e il luogo del riposo finale erano lontani. Un pannello solare che funzionasse perfettamente potrebbe essere ancora inutilizzabile per gran parte della giornata.",
+      "discovery": "Nei primi giorni gli strumenti funzionarono e inviarono dati. L’ombra della roccia e l’orientamento del lander ridussero la durata dell’illuminazione dei pannelli.",
       "consequences": [
-        "L'ordine delle prime misurazioni è importante. Un breve esperimento completato prima che l'oscurità potesse raggiungere la Terra, anche se uno più lungo non sarebbe mai stato completato.",
-        "Una mappa del pianerottolo necessita di un secondo livello che mostri il movimento dell'ombra. La distanza da sola non può spiegare la breve durata del funzionamento degli strumenti."
+        "Inviate subito la misura e tenete l’unità di riserva se la batteria non si ricarica. Nel registro precisate quale ipotesi sulla luce si è rivelata sbagliata.",
+        "Per il prossimo collegamento considerate il periodo di luce locale. Cercate i minuti in cui il Sole sia sopra il bordo della roccia e Rosetta sia visibile dal lander."
       ]
     }
   },

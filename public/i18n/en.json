@@ -692,49 +692,54 @@
     "genre": "Space",
     "year": 2014,
     "minutes": 35,
-    "summary": "The first probe to land on a comet touched down more than once. Where it finally rested determined how much time remained for science.",
-    "cast": "Rosetta, Philae",
-    "mechanic": "Pause after each scene. Record what you know at that point and discuss the next step before reading the outcome.",
+    "summary": "Philae sent a signal when it touched the comet. In a picture taken nine minutes after contact, Rosetta could still see the lander moving above Agilkia. When Philae finally stopped among the rocks, its battery had to sustain both the experiments and the radio link.",
+    "cast": "ESA’s Rosetta flight team, Philae’s controllers and the CONSERT and CIVA teams. The players use mission records to reconstruct a radio window with a limited supply of power.",
+    "mechanic": "For the last contact window, start with five units of power. A short measurement costs two, an attitude and power check costs two, and sending one file to Rosetta costs two. Hold one unit in reserve. The figures are for the game.",
     "scenes": [
-      "For ten years the Rosetta spacecraft carried the small lander Philae toward comet 67P. On 12 November 2014 the two separated. Philae fell slowly for about seven hours toward a surface whose gravity was too weak to hold it firmly on contact.",
-      "There was no pilot to adjust the approach during those hours. At separation a spring gave the lander a carefully chosen push. As it fell the comet kept rotating, carrying the intended landing site towards the point where the two paths would meet.",
-      "The anchoring harpoons did not fire. The lander bounced high above the surface and drifted for almost two hours before settling beside a cliff. The instruments were still working, but the solar panels received only a fraction of the expected sunlight.",
-      "The length of a day on the comet mattered less now than the length of a shadow. A panel could generate power only during the short interval when the Sun cleared the surrounding rock. Every instrument switched on before then would draw from the same finite store.",
-      "Controllers ran experiments on the initial battery and received the results before Philae went into hibernation. Brief signals returned in 2015. In September 2016 a camera on Rosetta finally found the lander wedged in a dark crevice, one leg visible against the rock."
+      "On 12 November 2014 Philae separated from Rosetta and descended for about seven hours towards comet 67P. The release mechanism gave the lander its planned initial speed. It would make the rest of the journey without a course correction. The flight team had picked a region that the comet’s rotation would bring into its path, after inspecting images of boulders, cliffs and jets of dust. On the map the landing site was called Agilkia.",
+      "The legs would absorb the shock on contact. Two harpoons were supposed to secure Philae to the surface. A small thruster on top would press it down and counter the recoil. An issue with the thruster had been detected before release. At the first touchdown the harpoons did not fire. With gravity so weak, the motion left over from the landing was enough to lift Philae off the surface again.",
+      "The first contact took place at about 15:34 UTC. The signal reporting it arrived on Earth at 16:03. A photograph taken by Rosetta at 15:43 showed Philae moving east above the surface. The radio measurements from CONSERT had already pointed in that direction. The ground team had to distinguish the times of the two records to understand what its first signal established. Philae had touched down and kept moving.",
+      "Nearly two hours passed after the first bounce before Philae came to rest at Abydos, on the smaller lobe. The CIVA camera returned a panorama with rocks around the lander and feet visible in the foreground. The spot looked different from the ground chosen for the landing. There was still no precise location to match to the photographs taken from Rosetta.",
+      "The sunlight estimate for the first site had assumed a relatively open horizon. At Abydos there was rock just beyond the camera. Even as the comet turned, sunlight would reach the panels only after the Sun cleared the rock. The lander’s tilt would affect the angle at which light fell on each panel. The team needed a schedule based on the charge already in the battery.",
+      "Philae’s primary battery was enough to run a series of experiments. The ground teams operated the instruments and relayed the records through Rosetta. Committing to a measurement also meant saving enough power to transmit it. The radio link was available when Rosetta came into view. A file that missed a contact window might stay on Philae if the battery gave out. After about sixty hours the lander went into hibernation.",
+      "As the comet drew closer to the Sun in 2015, Philae made brief contact again. During the first contact in June, Rosetta received data for eighty-five seconds. The lander was able to work again. A handful of signals gave the team little basis for planning on a reliable daily charge or a sustained radio link.",
+      "On 2 September 2016 Rosetta came within 2.7 kilometres of the surface. In an OSIRIS narrow-angle image, the team could make out Philae’s body and two of its three legs in a crevice. The scientists could now go back to the first panorama and establish which way the camera and antenna had been pointing beside the rock."
     ],
     "tasks": [
-      "Which experiments would you give priority if the next sunrise might not charge the battery?"
+      "Put the onboard time of the first contact, the time of the image showing the bounce and the time of reception on Earth in order.",
+      "Draw the local horizon from the panorama and mark how the rock shades the panels.",
+      "Use the power budget to record which file will go to Rosetta and which will have to wait."
     ],
-    "dialogue": "Which experiments would you give priority if the next sunrise might not charge the battery?",
+    "dialogue": "Rosetta can take one file on the next pass. Will you send the observation first or the lander’s attitude and power log to plan the next contact?",
     "choices": [
       {
-        "action": "Up close",
-        "ending": "The engineers had received radio signals from a machine whose exact position they could not see. The final image explained why communication had been so difficult."
+        "action": "Send the short measurement",
+        "ending": "You spend two units on the measurement and two on sending the result to Rosetta. You keep the last unit in reserve. The longer experiment will wait. The team can see what you measured. It takes the photograph found years later to confirm the angle at which the measurement was made."
       },
       {
-        "action": "In perspective",
-        "ending": "For scientists, knowing the angle and location of the lander gave context to measurements of the ground beneath it. The photograph completed part of the experiment."
+        "action": "Send the power and attitude log",
+        "ending": "You spend two units checking the panels and the lander’s orientation and two on sending their record. You keep the last unit in reserve. The new observation has to wait. The ground team can use your log to look for a time when the Sun clears the nearby rock and Rosetta is still in view."
       }
     ],
-    "source": "https://en.wikipedia.org/wiki/Philae_(spacecraft)",
+    "source": "https://www.esa.int/Science_Exploration/Space_Science/Rosetta/Philae_found",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
     "genres": [],
     "sideQuest": {
-      "goal": "Reconstruct the power loss",
-      "action": "What explains the difference between the expected and actual charging time?",
+      "goal": "Locate the new horizon",
+      "action": "Why did the estimate for sunlight at Agilkia fail at Abydos?",
       "investigation": {
-        "clue": "A sunrise over the comet would not necessarily reach the lander. The edge of a nearby cliff had become the local horizon.",
+        "clue": "The CIVA panorama shows rock faces right next to the lander. The body found in the image from 2016 is tilted. As the comet turns, the Sun has to clear that rock before its light can reach the panels.",
         "options": [
-          "The failure of every instrument",
-          "The shadow of a cliff"
+          "All the scientific instruments failed at the first touchdown",
+          "The rock and the tilt shortened the time when sunlight reached the panels"
         ],
         "answer": 1
       },
-      "discovery": "The first contact and the final resting place were far apart. A solar panel that worked perfectly could still be useless for most of the day.",
+      "discovery": "The instruments worked and sent data during the first days. The shadow of the rock and the angle of the lander reduced the time when its panels received sunlight.",
       "consequences": [
-        "The order of the first measurements matters. A short experiment completed before darkness could reach Earth even if a longer one never finished.",
-        "A map of the landing needs a second layer showing the movement of the shadow. Distance alone cannot explain how briefly the instruments worked."
+        "You send the observation straight away and keep the reserve in case no charge comes in. With the record, you include the change to the estimate for sunlight.",
+        "You use the local interval of light for planning. The next contact needs an overlap between the Sun above the rock and Rosetta within the lander’s view."
       ]
     }
   },

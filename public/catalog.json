@@ -692,49 +692,54 @@
     "genre": "Uzay",
     "year": 2014,
     "minutes": 35,
-    "summary": "Bir kuyruklu yıldıza inen ilk araç yüzeye birkaç kez çarptı. Sonunda durduğu yer, deneyler için kaç saat kaldığını belirleyecekti.",
-    "cast": "Rosetta, Philae",
-    "mechanic": "Her sahneden sonra durun. O anda bildiklerinizi yazın ve sonucu okumadan önce bir sonraki adımı tartışın.",
+    "summary": "Philae’den bir ilk temas sinyali geldi. Temastan dokuz dakika sonra Rosetta’nın çektiği karede araç hâlâ Agilkia’nın üzerinden geçiyordu. Sonunda bir kayanın dibinde duran Philae, deneylerini ve radyo bağlantısını sınırlı pil gücüyle sürdürmek zorunda kaldı.",
+    "cast": "ESA’nın Rosetta uçuş ekibi, Philae kontrol merkezi ve CONSERT ile CIVA ekipleri. Oyuncular gerçek görev kayıtlarından yola çıkarak sınırlı güçle geçen bir bağlantı penceresini canlandırır.",
+    "mechanic": "Son bağlantıyı canlandırmak için beş enerji birimi kullanın. Kısa ölçüm iki, duruş ve güç kontrolü iki, Rosetta’ya bir dosya aktarmak iki birim harcar. Bir birimi yedek ayırın. Rakamlar oyuna aittir.",
     "scenes": [
-      "Rosetta uzay aracı on yıl boyunca küçük iniş aracı Philae’yi 67P kuyruklu yıldıza doğru taşıdı. 12 Kasım 2014’te ikili ayrıldı. Philae, yerçekiminin onu sıkı bir şekilde temas halinde tutamayacak kadar zayıf olduğu bir yüzeye doğru yaklaşık yedi saat boyunca yavaşça düştü.",
-      "Alçalma boyunca rotayı düzeltecek bir pilot yoktu. Ayrılma anında bir yay, araca hesabı önceden yapılmış bir ilk hız verdi. Philae düşerken kuyruklu yıldız da dönüyor, seçilen bölgeyi aracın yoluna getiriyordu.",
-      "Demirleme zıpkınları ateş etmedi. İniş aracı yüzeyin çok üzerinde sıçradı ve bir uçurumun yanına yerleşmeden önce neredeyse iki saat boyunca sürüklendi. Aletler hâlâ çalışıyordu ancak güneş panelleri beklenen güneş ışığının yalnızca küçük bir kısmını alıyordu.",
-      "Şimdi önemli olan günün kaç saat sürdüğünden çok gölgenin ne kadar uzadığıydı. Güneş çevredeki kayaların üstüne çıktığında paneller kısa bir süre elektrik üretebiliyordu. O zamana kadar açılan her aygıt aynı sınırlı kaynaktan beslenecekti.",
-      "Kontrolörler ilk pil üzerinde deneyler yaptı ve sonuçları Philae kış uykusuna yatmadan önce aldı. 2015’te kısa sinyaller geri geldi. Eylül 2016’da Rosetta’daki bir kamera, iniş aracının karanlık bir yarıkta sıkışıp kaldığını ve bir bacağı kayanın üzerinde göründüğünü buldu."
+      "12 Kasım 2014’te Rosetta’dan ayrılan Philae, kuyruklu yıldız 67P’ye doğru yaklaşık yedi saat indi. Ayrılma düzeneği araca hesaplanan ilk hızı verdi. Bundan sonra yüzeye kadar motorla düzeltme yapmayacaktı. Rosetta’nın görüntülerindeki kayalar, uçurumlar ve toz püskürmeleri arasından, kuyruklu yıldız döndüğünde Philae’nin yoluna denk gelecek bir bölge seçilmişti. Haritadaki adı Agilkia’ydı.",
+      "Yüzeye değdiği anda ayaklar darbeyi emecekti. Zıpkınlar aracı zemine tutturacak, gövdenin üstündeki küçük itici de onu yüzeye bastıracaktı. Ayrılmadan önce iticide sorun görülmüştü. İlk temas sırasında zıpkınlar ateşlenmedi. Zayıf çekim altında, inişin sonunda kalan hareket aracı yeniden yüzeyden kaldırmaya yetti.",
+      "İlk temas 15.34 UTC dolayında oldu. Haberi taşıyan sinyal Dünya’ya 16.03’te ulaştı. Rosetta’nın 15.43’te çektiği kare, iniş aracını yüzeyin üstünde doğuya doğru ilerlerken gösteriyordu. CONSERT radyo deneyinin verileri de o yöne işaret etmişti. Yer ekibi iki kaydın saatini ayırdığında ilk sinyalin neyi doğruladığını anlayabildi. Araç yüzeye değmişti ve yoluna devam etmişti.",
+      "İlk sıçramanın ardından neredeyse iki saat geçti. Philae sonunda küçük lobdaki Abydos bölgesinde durdu. CIVA kamerası çevredeki kayaların ve ayakların göründüğü bir panorama gönderdi. Buradaki taşlar ilk hedef olarak seçilen Agilkia’nın iniş fotoğrafındaki taşlardan farklı görünüyordu. Rosetta’nın görüntüleriyle eşleştirecek kesin bir konum ise henüz yoktu.",
+      "İlk hedef için hazırlanan güneşlenme hesabındaki ufuk, geniş bir yüzeyin üzerindeydi. Abydos’ta kameranın hemen karşısında kaya vardı. Kuyruklu yıldız dönse bile güneşin panellere ulaşması için önce kayanın kenarını geçmesi gerekiyordu. Araç eğik durduğundan ışık bütün panellere aynı açıyla gelmeyecekti. Planlanan şarjı takvimden silip pildeki enerjiye göre bir çalışma sırası gerekiyordu.",
+      "Philae’nin ilk pili bir dizi ölçüm yapmaya yetti. Yerdeki ekipler, aletleri çalıştırıp kayıtları Rosetta’ya aktardı. Burada bir deney seçmek, o deneyin verisini gönderecek gücü de ayırmak demekti. Rosetta aracın üstünden geçtiğinde radyo bağlantısı kurulabiliyordu. Bu pencereyi kaçıran bir kayıt, pil biterse araçta kalacaktı. Yaklaşık altmış saat sonra Philae kış uykusuna geçti.",
+      "Kuyruklu yıldız Güneş’e yaklaşınca, Philae 2015 yazında yeniden kısa bağlantılar kurdu. Haziranda alınan ilk temasta Rosetta 85 saniye boyunca veri aldı. Bu, aracın yeniden çalışabildiğini gösterdi. Fakat birkaç kısa sinyal, uçuş ekibine her gün güvenilir bir şarj ve kesintisiz bağlantı sağlayacak bir çalışma düzeni sunmuyordu.",
+      "2 Eylül 2016’da Rosetta yüzeyin 2,7 kilometre yakınına geldi. OSIRIS’in dar açılı kamerasında küçük bir yarığın içinde Philae’nin gövdesi ve üç ayağından ikisi seçildi. Görüntü, bilim ekibinin ilk panoramaya geri dönmesini sağladı. Ekip artık sadece hangi kayanın fotoğrafta göründüğünü değil, kameranın ve antenin o kayanın yanında hangi yöne baktığını da haritasına işleyebiliyordu."
     ],
     "tasks": [
-      "Bir sonraki gün doğumu pili şarj etmeseydi hangi deneylere öncelik verirdiniz?"
+      "İlk temasın araç kayıt saatini, Dünya’daki alım saatini ve sıçramayı gösteren fotoğrafın saatini doğru sıraya koyun.",
+      "Panoramadan yerel ufku çizip gölgenin panellere gelen ışığı nasıl kestiğini gösterin.",
+      "Enerji bütçesini kullanarak hangi dosyayı Rosetta’ya aktaracağınızı ve hangisinin erteleneceğini kayda geçirin."
     ],
-    "dialogue": "Bir sonraki gün doğumu pili şarj etmeseydi hangi deneylere öncelik verirdiniz?",
+    "dialogue": "Rosetta bir sonraki geçişinde tek dosya alabilecek. Önce gözlem kaydını mı göndereceksiniz, yoksa sonraki bağlantıyı planlamak için güç ve duruş kaydını mı?",
     "choices": [
       {
-        "action": "Yakından",
-        "ending": "Mühendisler, tam konumunu göremedikleri bir makineden radyo sinyalleri almışlardı. Son resim iletişimin neden bu kadar zor olduğunu açıkladı."
+        "action": "Kısa ölçümün verisini gönder",
+        "ending": "İki birimle ölçümü tamamlıyor, iki birimle sonucu Rosetta’ya aktarıyorsunuz. Son birimi yedekte tutuyorsunuz. Daha uzun deney bu pencerede başlamıyor. Sonraki ekip kaydı açtığında neyin ölçüldüğünü görüyor, fakat ölçümün hangi eğimde yapıldığını ancak yıllar sonra bulunan fotoğrafla doğrulayabiliyor."
       },
       {
-        "action": "Geniş açıdan",
-        "ending": "Bilim adamları için iniş aracının açısını ve konumunu bilmek, altındaki zeminin ölçümlerine bağlam kazandırdı. Fotoğraf deneyin bir kısmını tamamlıyordu."
+        "action": "Güç ve duruş kaydını gönder",
+        "ending": "İki birimle panel ve gövde durumunu kaydediyor, iki birimle dosyayı aktarıyorsunuz. Son birim yedekte duruyor. O penceredeki yeni ölçüm sonraya kalıyor. Yerdeki ekip gelen kayda bakarak bir sonraki denemeyi Güneş’in yerel ufkun üzerine çıkmasını ve Rosetta’nın ufkun ötesine geçmemesini bekleyecek biçimde planlıyor."
       }
     ],
-    "source": "https://en.wikipedia.org/wiki/Philae_(spacecraft)",
+    "source": "https://www.esa.int/Science_Exploration/Space_Science/Rosetta/Philae_found",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
     "genres": [],
     "sideQuest": {
-      "goal": "Philae’nin gölgede kaldığı süreyi hesapla",
-      "action": "Piller neden beklendiği kadar dolmadı?",
+      "goal": "Yeni ufku bul",
+      "action": "Agilkia için beklenen güneşlenme hesabı Abydos’ta neden tutmadı?",
       "investigation": {
-        "clue": "Kuyruklu yıldızda gün doğması, aracın güneşi göreceği anlamına gelmiyordu. Hemen yanındaki yamacın kenarı artık onun ufkuydu.",
+        "clue": "CIVA panoramasında aracın hemen yanında kaya yüzeyleri var. 2016’da bulunan gövde eğik duruyor. Kuyruklu yıldız üzerindeki gün dönse de Güneş, aracın yanında yükselen kayayı aşana kadar panellere ulaşamıyor.",
         "options": [
-          "Bütün cihazlar bozuldu",
-          "Paneller bir yamacın gölgesinde kaldı"
+          "Tüm ölçüm aletleri ilk temasta bozulduğu için",
+          "Kaya ve aracın duruşu panellerin ışık aldığı süreyi kısalttığı için"
         ],
         "answer": 1
       },
-      "discovery": "İlk temas noktasıyla aracın sonunda durduğu yer birbirinden uzaktı. Kusursuz çalışan bir panel bile günün çoğunu gölgede geçirebilirdi.",
+      "discovery": "İlk görevde aletler çalışıp veri gönderdi. Panellere yeterli ışık gelmesini sınırlayan şey, yeni konumda kayanın gölgesi ve aracın yönüydü.",
       "consequences": [
-        "Ölçüm sırasının önemi ortaya çıkıyor. Kısa bir deneyin verisi hava kararmadan Dünya’ya ulaşabilirken uzun bir deney yarım kalabilirdi.",
-        "İniş haritana gölgenin gün içindeki hareketini de ekledin. Cihazların neden bu kadar az çalıştığını yalnızca mesafeyle açıklayamazdın."
+        "Ölçümü hemen gönderiyor ve yedek birimi yeni şarj gelmiş gibi harcamıyorsunuz. Ölçümün yanına hangi güneşlenme varsayımının geçersiz olduğunu yazıyorsunuz.",
+        "Sonraki görüşme planında genel gün doğumu saatinin yerine yerel ışık aralığını kullanıyorsunuz. Kaya kenarının üstünde ışık beklenen pencere ile Rosetta’nın aracın üstünde olacağı pencerenin kesişimini arıyorsunuz."
       ]
     }
   },

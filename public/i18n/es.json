@@ -692,49 +692,54 @@
     "genre": "Espacio",
     "year": 2014,
     "minutes": 35,
-    "summary": "La primera sonda que aterrizó en un cometa aterrizó más de una vez. El lugar donde finalmente descansó determinó cuánto tiempo le quedaba a la ciencia.",
-    "cast": "Rosetta, Philae",
-    "mechanic": "Deteneos después de cada escena. Anotad lo que sabéis y debatid el siguiente paso antes de leer el desenlace.",
+    "summary": "Philae envió una señal al tocar el cometa. En una foto tomada nueve minutos después del contacto, Rosetta aún veía el módulo desplazarse sobre Agilkia. Cuando Philae acabó inmóvil entre las rocas, su batería tenía que alimentar tanto los experimentos como el enlace de radio.",
+    "cast": "El equipo de vuelo de Rosetta, los operadores de Philae y los equipos de CONSERT y CIVA. Los jugadores recrean una ventana de comunicación con energía limitada a partir de los registros de la misión.",
+    "mechanic": "Para la última ventana de radio, disponéis de cinco unidades de energía. Una medición breve cuesta dos, comprobar la orientación y la alimentación cuesta dos y enviar un archivo a Rosetta cuesta dos. Guardad una de reserva. Las cifras forman parte del juego.",
     "scenes": [
-      "Durante diez años, la nave espacial Rosetta llevó al pequeño módulo de aterrizaje Philae hacia el cometa 67P. El 12 de noviembre de 2014 los dos se separaron. Philae cayó lentamente durante unas siete horas hacia una superficie cuya gravedad era demasiado débil para mantenerla firmemente en contacto.",
-      "No hubo ningún piloto para ajustar la aproximación durante esas horas. En el momento de la separación, un resorte dio al módulo de aterrizaje un empujón cuidadosamente elegido. Mientras caía, el cometa siguió girando, llevando el lugar de aterrizaje previsto hacia el punto donde se unirían las dos trayectorias.",
-      "Los arpones de fondeo no dispararon. El módulo de aterrizaje rebotó muy por encima de la superficie y estuvo a la deriva durante casi dos horas antes de posarse junto a un acantilado. Los instrumentos seguían funcionando, pero los paneles solares recibían sólo una fracción de la luz solar esperada.",
-      "La duración de un día en el cometa ahora importaba menos que la duración de una sombra. Un panel sólo podía generar energía durante el breve intervalo en el que el Sol dejaba atrás la roca circundante. Todos los instrumentos activados antes de esa fecha recurrirían al mismo almacén finito.",
-      "Los controladores realizaron experimentos con la batería inicial y recibieron los resultados antes de que Philae entrara en hibernación. En 2015 regresaron breves señales. En septiembre de 2016, una cámara en Rosetta finalmente encontró el módulo de aterrizaje encajado en una grieta oscura, con una pierna visible contra la roca."
+      "El 12 de noviembre de 2014 Philae se separó de Rosetta y descendió durante unas siete horas hacia el cometa 67P. El mecanismo de separación dio al módulo la velocidad inicial calculada. Durante el resto del descenso no corregiría su trayectoria. El equipo había examinado imágenes de bloques, acantilados y chorros de polvo para escoger una región que la rotación del cometa llevaría al paso de Philae. En el mapa se llamaba Agilkia.",
+      "Las patas amortiguarían el golpe. Dos arpones debían anclar Philae al terreno. Un pequeño propulsor en la parte superior debía empujarlo contra la superficie para compensar el retroceso. Antes de la separación se detectó un problema en ese propulsor. En el primer contacto, los arpones no se dispararon. La gravedad era tan débil que bastó el movimiento que le quedaba tras el impacto para que Philae rebotara.",
+      "El primer contacto ocurrió hacia las 15:34 UTC. La señal que lo confirmaba llegó a la Tierra a las 16:03. Una fotografía tomada por Rosetta a las 15:43 mostraba a Philae desplazándose hacia el este por encima de la superficie. Las mediciones de radio de CONSERT ya apuntaban en esa dirección. Al separar la hora de la fotografía de la hora de recepción, el equipo pudo entender qué confirmaba la primera señal. Philae había tocado suelo y había seguido moviéndose.",
+      "Tras el primer rebote pasaron casi dos horas hasta que Philae se detuvo en Abydos, en el lóbulo más pequeño del cometa. La cámara CIVA envió una panorámica con las rocas de alrededor y algunas patas en primer plano. El terreno tenía un aspecto distinto al del lugar elegido para el aterrizaje. Faltaba una ubicación precisa que se pudiera reconocer en las fotografías de Rosetta.",
+      "El cálculo de luz para Agilkia partía de un horizonte bastante despejado. En Abydos había una roca justo enfrente de la cámara. A medida que giraba el cometa, la luz solo llegaba a los paneles cuando el Sol asomaba por encima de la roca. Además, debido a la inclinación del módulo, la luz incidía en los paneles con ángulos distintos. El equipo tuvo que preparar un programa a partir de la carga que ya tenía la batería.",
+      "La batería primaria permitió a Philae realizar varios experimentos. El equipo puso en marcha los instrumentos y recibió las mediciones a través de Rosetta. Programar una medición suponía reservar también energía para enviarla. El enlace se podía establecer cuando Rosetta pasaba a la vista del módulo. Un archivo que perdiera esa oportunidad podía quedarse a bordo si se agotaba la batería. Después de unas sesenta horas, Philae entró en hibernación.",
+      "Al acercarse el cometa al Sol, Philae volvió a establecer contactos breves en el verano de 2015. En el primero, en junio, Rosetta recibió datos durante ochenta y cinco segundos. El módulo podía funcionar otra vez. Unos cuantos contactos cortos dejaban aún demasiada incertidumbre para contar con una recarga diaria y una comunicación regular.",
+      "El 2 de septiembre de 2016 Rosetta se acercó a 2,7 kilómetros de la superficie. En una imagen de la cámara de campo estrecho de OSIRIS, el equipo distinguió el cuerpo de Philae y dos de sus tres patas en una grieta. El equipo científico volvió a la primera panorámica. Ya podía determinar hacia dónde apuntaban la cámara y la antena cuando el módulo estaba junto a la roca."
     ],
     "tasks": [
-      "¿A qué experimentos darías prioridad si el próximo amanecer no cargara la batería?"
+      "Ordenad la hora del contacto a bordo, la hora de la foto que muestra al módulo después del rebote y la hora de recepción de la señal en la Tierra.",
+      "A partir de la panorámica, trazad el horizonte local y señalad cómo la roca da sombra a los paneles.",
+      "Utilizad el presupuesto de energía para apuntar qué archivo irá a Rosetta y cuál tendrá que esperar."
     ],
-    "dialogue": "¿A qué experimentos darías prioridad si el próximo amanecer no cargara la batería?",
+    "dialogue": "Rosetta solo podrá recibir un archivo en la siguiente pasada. ¿Enviaréis primero la medición o el registro de orientación y energía para planificar el próximo contacto?",
     "choices": [
       {
-        "action": "De cerca",
-        "ending": "Los ingenieros habían recibido señales de radio de una máquina cuya posición exacta no podían ver. La imagen final explicaba por qué la comunicación había sido tan difícil."
+        "action": "Enviar la medición breve",
+        "ending": "Empleáis dos unidades en la medición y otras dos en enviar el resultado a Rosetta. Guardáis la última de reserva. El experimento más largo tendrá que esperar. El equipo podrá ver qué habéis medido. La fotografía encontrada años más tarde servirá para confirmar la inclinación del módulo en el momento de medir."
       },
       {
-        "action": "En perspectiva",
-        "ending": "Para los científicos, conocer el ángulo y la ubicación del módulo de aterrizaje dio contexto para las mediciones del suelo debajo de él. La fotografía completó parte del experimento."
+        "action": "Enviar el registro de orientación y energía",
+        "ending": "Dedicáis dos unidades a comprobar los paneles y la orientación, y otras dos al envío. La última queda de reserva. La nueva medición tendrá que esperar. El equipo de tierra puede usar vuestro registro para buscar un momento en que el Sol asome por encima de la roca y Rosetta siga a la vista."
       }
     ],
-    "source": "https://en.wikipedia.org/wiki/Philae_(spacecraft)",
+    "source": "https://www.esa.int/Science_Exploration/Space_Science/Rosetta/Philae_found",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
     "genres": [],
     "sideQuest": {
-      "goal": "Reconstruir la pérdida de energía.",
-      "action": "¿Qué explica la diferencia entre el tiempo de carga esperado y el real?",
+      "goal": "Encontrar el nuevo horizonte",
+      "action": "¿Por qué la previsión de luz para Agilkia no se cumplió en Abydos?",
       "investigation": {
-        "clue": "Un amanecer sobre el cometa no necesariamente llegaría al módulo de aterrizaje. El borde de un acantilado cercano se había convertido en el horizonte local.",
+        "clue": "En la panorámica de CIVA se ven paredes rocosas junto al módulo. El cuerpo que aparece en la foto de 2016 está inclinado. Al girar el cometa, el Sol tiene que superar el borde de la roca antes de que su luz alcance los paneles.",
         "options": [
-          "El fracaso de cada instrumento.",
-          "La sombra de un acantilado"
+          "En el primer contacto fallaron todos los instrumentos científicos",
+          "La roca y la inclinación redujeron el tiempo en que llegaba luz a los paneles"
         ],
         "answer": 1
       },
-      "discovery": "El primer contacto y el lugar de descanso final estaban muy separados. Un panel solar que funciona perfectamente podría seguir siendo inútil durante la mayor parte del día.",
+      "discovery": "Los instrumentos funcionaron y enviaron datos durante los primeros días. La sombra de la roca y la orientación del módulo acortaron el tiempo de iluminación de los paneles.",
       "consequences": [
-        "El orden de las primeras mediciones importa. Un breve experimento completado antes de que la oscuridad pudiera llegar a la Tierra, incluso si uno más largo nunca terminara.",
-        "Un mapa del rellano necesita una segunda capa que muestre el movimiento de la sombra. La distancia por sí sola no puede explicar lo brevemente que funcionaron los instrumentos."
+        "Enviáis la medición enseguida y conserváis la reserva por si no vuelve a haber carga. Junto a los datos anotáis qué supuesto sobre la luz habéis tenido que corregir.",
+        "Al preparar el próximo contacto, usáis el intervalo de luz del lugar. Buscáis un tramo en que el Sol esté por encima del borde de la roca y Rosetta siga visible desde el módulo."
       ]
     }
   },
