@@ -2844,52 +2844,56 @@
     "title": "Le sixième négatif",
     "genre": "Science-fiction",
     "minutes": 10,
-    "summary": "Vous développez des photographies dans une station polaire. Chaque tirage coûte six minutes de vie à la personne qui le tient.",
+    "summary": "Dans la station polaire ensevelie, tu trouves une bande de six négatifs. Touche un tirage humide à mains nues et tu sautes six minutes de ta vie.",
     "scenes": [
-      "La première feuille montre la chambre noire vue d'en haut. Vous pouvez compter les points blancs sur votre propre capuche. De l’autre côté du banc, Ada enroule le film dans une cuve. Sa montre a six minutes d'avance sur la vôtre.",
-      "Ada tend un fil de coton depuis le coin de la photo jusqu'au drain au milieu du sol. En suivant l'angle du banc, la caméra est placée quelque part au-dessus du plafond. La neige sur cette partie du toit n'a pas été dérangée depuis octobre.",
-      "Vous glissez une deuxième feuille sous la lampe rouge. Cette fois, Ada est allongée sur le sol. Vous attrapez son poignet pour vérifier son pouls. Sous votre pouce, les aiguilles de sa montre avancent de six minutes.",
-      "Une goutte tombe au dos de la photographie. Ada vérifie les tuyaux. Une autre goutte atterrit exactement au même endroit, cette fois sur le sol sur la photo. La tache humide s'étend vers la tête de la femme allongée là.",
-      "Il ne reste qu'une seule feuille non exposée. Ada aperçoit un visage pressé contre la lucarne sur les deux tirages. La station habitée la plus proche est à quatre jours de traîneau. Elle glisse une paire de pinces en acier dans votre poche."
+      "Depuis l’avalanche, la porte s’ouvre à peine de la largeur d’un doigt. Ada glisse un crayon dans la fente. Il s’enfonce dans la neige jusqu’à la gomme. Tu déclenches la balise de détresse pour qu’on puisse vous repérer. Vos deux montres indiquent 2 h 10.",
+      "Sous la lampe rouge, une bande de film se balance sur le fil de séchage que tu viens de dégarnir. Six vues. Les trois premières sont brûlées. Sur la quatrième, tu distingues les points blancs sur ta capuche. « Cette déchirure, je l’ai recousue aujourd’hui, dit Ada. Il n’y a même pas une heure. »",
+      "Tu agrandis la quatrième vue. À peine Ada soulève-t-elle le tirage du bout des doigts qu’elle crie « Combien de fois faudra-t-il te le dire ? Ne tire pas sur cette armoire ! » Tu ne t’en es même pas approchée. Elle porte une main à son front. Sa montre indique 2 h 18. La tienne, 2 h 12.",
+      "La photo vous montre à la verticale. Tu tends un fil du coin de la table de travail à la bonde au milieu du sol et tu compares l’angle avec celui du tirage. L’appareil devrait être au-dessus de la lucarne, sous au moins deux mètres de neige. Ada tient sa montre à côté de la pendule. Les secondes passent au même rythme.",
+      "À 2 h 18, des gouttes commencent à tomber du plafond. Tu saisis la poignée de l’armoire pour sauver les négatifs. Ada t’attrape le poignet. « Là ! C’est là que j’étais tout à l’heure. Qu’est-ce que tu as fait entre-temps ? » Pour elle, ces six minutes n’ont jamais existé.",
+      "Tu saisis le tirage de la cinquième vue avec la pince en acier. Ta montre marche normalement. Sur la photo, Ada est étendue face contre terre. Le papier glisse de la pince. Par réflexe Ada le rattrape. Sa grande aiguille avance encore de six minutes. Elle s’essuie le menton couvert de poussière comme si elle venait de se relever. « D’en bas, j’ai vu le trou. »",
+      "Tu t’allonges à ton tour. Sous l’armoire, une plaque de métal poli reflète la lucarne. Un point lumineux gros comme une tête d’épingle se déplace sur la glace. Là-haut, quelqu’un vous cherche à travers un trou. À la loupe, dans le reflet sur les deux tirages, tu distingues un visage penché sur la vitre.",
+      "Quand l’image du sixième négatif apparaît sur la dernière feuille, tu entends une perceuse au-dessus de toi. Les vibrations détachent du plâtre autour du câble gauche de la lucarne. S’il cède, le cadre vous tombe dessus. Ada te tend la pince. « Ma montre avance de douze minutes. Et si cette fois personne ne touchait au papier ? »"
     ],
-    "cast": "Technicien de chambre noire",
-    "mechanic": "Restez dans votre rôle. Justifiez votre choix par un indice.",
+    "cast": "Tu es la photographe de la station. Ada est de quart avec toi dans la chambre noire.",
+    "mechanic": "Sers-toi de l’angle de la dernière prise de vue pour éloigner la perceuse du cadre.",
     "tasks": [
-      "Suivez l'heure sur chaque poignet séparément.",
-      "Trouvez un moyen d’inspecter le dernier tirage sans y laisser six minutes de vie."
+      "Compare la montre d’Ada à la tienne.",
+      "Repère la lumière visible sous l’armoire.",
+      "Cherche dans quelle direction regarde le visage sur la dernière vue."
     ],
-    "dialogue": "Qui a pris les photos ?",
+    "dialogue": "Comment sauras-tu par les yeux de qui tu regardes ?",
     "choices": [
       {
-        "action": "Utilisez les pinces",
-        "ending": "Le dernier tirage montre un pilote de sauvetage coupant la glace au-dessus de vous. Aucune des deux montres ne bouge. Vous marquez le point faible au plafond et entendez sa perceuse changer de direction."
+        "action": "Soulever le tirage avec la pince",
+        "ending": "Un minuscule appareil photo est fixé au casque de la pilote des secours. Pour inverser le reflet dans ses lunettes, tu regardes le tirage par le dos, à contre-jour. La perceuse est en réalité à gauche. Ada plaque une lampe de poche contre la glace à droite. Le bruit s’éloigne du câble. À l’aube la pilote te confie son appareil. À l’intérieur, une pellicule de six poses. La dernière photo n’a pas encore été prise."
       },
       {
-        "action": "Prendre le tirage en main",
-        "ending": "Vous voyez à travers les yeux du pilote. Deux corps gisent sous une verrière. Vous frappez sur la vitre jusqu'à ce que la femme en dessous lève les yeux. Elle a votre visage et il lui reste six minutes."
+        "action": "Prendre le tirage à mains nues",
+        "ending": "Tu sautes six minutes et tu vois par les yeux d’une femme à genoux dans la neige. Sous l’écusson de son gant on lit « Secours ». Tu déplaces la perceuse vers la droite, loin du câble. La femme sous la vitre lève la tête. Tu reconnais les points d’Ada sur sa capuche. Tu clignes des yeux et te revoilà en bas. Une main se tend vers toi. La montre de la pilote et la tienne indiquent maintenant la même minute."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "puzzle": {
-      "question": "Les montres ont 12 minutes d’écart. La personne dont la montre avance prend un autre tirage. Combien de minutes les séparent alors ?",
+      "question": "Après deux tirages, la montre d’Ada a 12 minutes d’avance sur la tienne. Si seule Ada touche le prochain tirage à mains nues, de combien de minutes sera l’écart ?",
       "answer": 18,
       "solution": "12 + 6 = 18"
     },
     "sideQuest": {
-      "goal": "Développer le bord du film",
-      "action": "Qu'est-ce qui peut retenir le papier mouillé sans coûter six minutes à Ada ?",
+      "goal": "Inspecte la marge avant de la couper",
+      "action": "Comment déplier le bord sans faire perdre six minutes de plus à Ada ?",
       "investigation": {
-        "clue": "Ada laisse une serviette sèche entre les deux montres. Aucun de vous ne veut expliquer le rectangle humide qui se forme lentement dessus avant que le papier ne quitte le bac.",
+        "clue": "Les montres marchaient normalement tant que le tirage de la cinquième vue était entre les mâchoires de la pince. L’écart a doublé quand Ada l’a rattrapé.",
         "options": [
-          "Les pinces en acier",
-          "Ses doigts nus"
+          "Avec la pince en acier",
+          "Avec les doigts d’Ada"
         ],
         "answer": 0
       },
-      "discovery": "Le long du bord non rogné, un mot inversé apparaît. Ada le lit dans la fenêtre sombre. C’est le nom peint sous l’avion de sauvetage.",
+      "discovery": "Quatre lettres à l’envers sur le bord recourbé. Ada lit leur reflet dans le métal. KIRA. C’est l’indicatif de l’avion de secours dans le registre radio de la station.",
       "consequences": [
-        "Le pilote vous entend appeler son avion par son nom. Elle tape une réponse à travers la dernière bande de glace.",
-        "Vous écrivez le nom à l’envers sur le verre. La femme en dessous prononce chaque lettre tandis que la trotteuse commence à bouger."
+        "La pilote fait descendre la trousse de secours par la lucarne. Tu prends la radio. « KIRA, on est deux. — Je sais. Il y a six minutes, cette même voix m’a dit où percer. »",
+        "Tu te souviens d’avoir écrit KIRA dans la neige de ta main gantée. Une fois que vous êtes dehors, la pilote décroche son appareil. Sur la dernière photo, quatre lettres dans la neige et les empreintes de tes doigts nus."
       ]
     }
   },

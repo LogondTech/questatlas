@@ -2844,52 +2844,56 @@
     "title": "The sixth negative",
     "genre": "Science fiction",
     "minutes": 10,
-    "summary": "You develop photographs at a polar station. Each print takes six minutes off the life of whoever holds it.",
+    "summary": "Buried under snow at a polar station, you find a strip of six negatives. Touch a wet print with bare skin and you skip six minutes of your life.",
     "scenes": [
-      "The first sheet shows the darkroom from above. You can count the white stitches on your own hood. Across the bench, Ada is winding film into a tank. Her watch is six minutes ahead of yours.",
-      "Ada stretches a cotton thread from the corner of the photograph to the drain in the middle of the floor. Following the angle of the bench puts the camera somewhere above the ceiling. The snow on that part of the roof has been undisturbed since October.",
-      "You slide a second sheet under the red lamp. This time Ada is lying on the floor. You grab her wrist to check her pulse. Under your thumb the hands of her watch jump forward six minutes.",
-      "A drop falls on the back of the photograph. Ada checks the pipes. Another drop lands in exactly the same place, this time on the floor in the picture. The wet patch spreads towards the head of the woman lying there.",
-      "Only one unexposed sheet remains. Ada spots a face pressed against the skylight in both prints. The nearest inhabited station is four days away by sled. She slips a pair of steel tongs into your pocket."
+      "After the avalanche the door opens a finger’s width. Ada pushes a pencil through the gap. It sinks into snow all the way to the rubber. You switch on the emergency beacon so the team above can find you. Both your watches read 02:10.",
+      "Under the red lamp a fresh strip of film swings from the drying rack you just cleared. Six frames. The first three are blown out. In the fourth you can make out the white stitches on your hood. ‘I sewed up that tear today,’ Ada says. ‘Less than an hour ago.’",
+      "You enlarge the fourth frame. The instant Ada lifts the print from the tray with her fingertips, she shouts, ‘How many times do I have to tell you? Don’t pull that cabinet out!’ You haven’t been near it. She’s holding a hand to her forehead. Her watch reads 02:18. Yours reads 02:12.",
+      "The photograph was taken from directly above. You stretch a thread from the corner of the bench to the floor drain and check the angle against the print. The camera would have to be above the skylight, buried under at least two metres of snow. Ada holds her watch beside the wall clock. The seconds tick by at the same rate.",
+      "At 02:18 water starts dripping from the ceiling. You grab the cabinet handle to save the negatives. Ada catches your wrist. ‘There. That’s where I was a minute ago. What did you do in between?’ For her those six minutes never happened.",
+      "You pick up the fifth frame’s print with steel tongs. Your watch keeps good time. In the picture Ada is lying face down. The print slips and she catches it by reflex. Her minute hand jumps another six minutes. She brushes dust off her chin as if she’s just got up off the floor. ‘I saw the hole from down there.’",
+      "You lie down. A polished metal plate under the cabinet reflects the skylight. A pinprick of light moves across the ice. Somebody outside is looking for you through a hole. Under the magnifier you can see a face bent over the glass in the reflection on both prints.",
+      "As the image from the sixth negative appears on the last sheet, you hear a drill overhead. The vibration shakes plaster off the left wire supporting the skylight. If it snaps, the frame will come down on your heads. Ada offers you the tongs. ‘My watch is twelve minutes fast. How about nobody touches this one?’"
     ],
-    "cast": "Darkroom technician",
-    "mechanic": "Stay in character. Cite a clue before you choose.",
+    "cast": "You’re the station photographer. Ada shares your shift in the darkroom.",
+    "mechanic": "Use the viewpoint in the last print to steer the drill away from the frame.",
     "tasks": [
-      "Track the time on each wrist separately.",
-      "Find a way to inspect the last print without paying for it."
+      "Compare Ada’s watch with yours.",
+      "Locate the light you can see from under the cabinet.",
+      "Work out which way the face in the last frame is looking."
     ],
-    "dialogue": "Who took the photographs?",
+    "dialogue": "How will you find out whose eyes you’re looking through?",
     "choices": [
       {
-        "action": "Use the tongs",
-        "ending": "The last print shows a rescue pilot cutting through the ice above you. Neither watch moves. You mark the weak spot on the ceiling and hear her drill change direction."
+        "action": "Lift the print with the tongs",
+        "ending": "There’s a tiny camera on the rescue pilot’s helmet. To reverse the reflection in her goggles you hold the print up to the light and look through the back. The drill is actually on the left. Ada presses a torch to the ice on the right. The noise moves away from the wire. At dawn the pilot hands you her camera. Inside is a strip of film with room for six exposures. The last one hasn’t been taken yet."
       },
       {
-        "action": "Hold the print",
-        "ending": "You see through the pilot’s eyes. Two bodies lie under a glass roof. You bang on the pane until the woman below looks up. She has your face and six minutes left."
+        "action": "Take the print in your bare hand",
+        "ending": "You skip six minutes and find yourself looking through the eyes of a woman kneeling in snow. RESCUE is stitched beneath the badge on her glove. You move the drill to the right, clear of the wire. The woman beneath the glass looks up. There’s Ada’s stitching on her hood. You blink and you’re below again. A hand reaches down. The watch on the pilot’s wrist and yours now show the same minute."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "puzzle": {
-      "question": "After the second print the watches are 12 minutes apart. If the person with the faster watch holds another print, what is the gap in minutes?",
+      "question": "After two prints, Ada’s watch is 12 minutes ahead of yours. If Ada alone touches the next print with bare fingers, how many minutes apart will the watches be?",
       "answer": 18,
       "solution": "12 + 6 = 18"
     },
     "sideQuest": {
-      "goal": "Develop the edge of the film",
-      "action": "What can hold the wet paper without costing Ada six minutes?",
+      "goal": "Inspect the untrimmed margin",
+      "action": "What can you use to unfold the edge without costing Ada another six minutes?",
       "investigation": {
-        "clue": "Ada leaves a dry towel between the two watches. Neither of you wants to explain the damp rectangle that slowly forms on it before the paper leaves the tray.",
+        "clue": "Both watches ran normally while the print from frame five was between the metal tips. The gap doubled when Ada caught the falling sheet.",
         "options": [
           "The steel tongs",
-          "Her bare fingertips"
+          "Ada’s fingertips"
         ],
         "answer": 0
       },
-      "discovery": "Along the untrimmed edge a reversed word appears. Ada reads it in the dark window. It is the name painted on the underside of the rescue aircraft.",
+      "discovery": "Four letters run backwards along the curled edge. Ada reads their reflection in the metal. KIRA. It’s the call sign of the rescue plane in the station radio log.",
       "consequences": [
-        "The pilot hears you call her aircraft by name. She taps out a reply through the last strip of ice.",
-        "You write the name backwards on the glass. The woman below mouths each letter as the second hand starts moving."
+        "As the pilot lowers a medical kit through the skylight you get on the radio. ‘KIRA, there are two of us.’ ‘I know,’ she says. ‘Six minutes ago that same voice told me where to drill.’",
+        "You remember writing KIRA in the snow with a gloved hand. Once you’re out, the pilot takes her camera off. The last frame shows four letters in the snow and the prints of your bare fingers."
       ]
     }
   },

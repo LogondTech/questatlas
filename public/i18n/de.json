@@ -2844,52 +2844,56 @@
     "title": "Das sechste Negativ",
     "genre": "Science-Fiction",
     "minutes": 10,
-    "summary": "Sie entwickeln Fotos an einer Polarstation. Jeder Abzug verkürzt das Leben desjenigen, der ihn in der Hand hält, um sechs Minuten.",
+    "summary": "In der verschütteten Polarstation findest du einen Filmstreifen mit sechs Negativen. Berührst du einen nassen Abzug mit bloßen Fingern, überspringst du sechs Minuten deines Lebens.",
     "scenes": [
-      "Das erste Blatt zeigt die Dunkelkammer von oben. Sie können die weißen Stiche auf Ihrer eigenen Kapuze zählen. Auf der anderen Seite der Bank wickelt Ada einen Film in einen Tank. Ihre Uhr ist Ihrer sechs Minuten voraus.",
-      "Ada spannt einen Baumwollfaden von der Ecke des Fotos bis zum Abfluss in der Mitte des Bodens. Wenn Sie dem Winkel der Bank folgen, platzieren Sie die Kamera irgendwo über der Decke. Der Schnee auf diesem Teil des Daches ist seit Oktober ungestört.",
-      "Sie schieben ein zweites Blatt unter die rote Lampe. Diesmal liegt Ada auf dem Boden. Sie greifen nach ihrem Handgelenk, um ihren Puls zu messen. Unter Ihrem Daumen springen die Zeiger ihrer Uhr sechs Minuten vorwärts.",
-      "Ein Tropfen fällt auf die Rückseite des Fotos. Ada überprüft die Rohre. Ein weiterer Tropfen landet genau an der gleichen Stelle, diesmal auf dem Boden im Bild. Der feuchte Fleck breitet sich zum Kopf der dort liegenden Frau aus.",
-      "Es bleibt nur ein unbelichtetes Blatt übrig. Ada erkennt auf beiden Abzügen ein Gesicht, das gegen das Oberlicht gedrückt ist. Die nächste bewohnte Station ist mit dem Schlitten vier Tage entfernt. Sie steckt eine Stahlzange in Ihre Tasche."
+      "Nach der Lawine geht die Tür nur einen Fingerbreit auf. Ada schiebt einen Bleistift durch den Spalt. Er versinkt bis zum Radiergummi im Schnee. Du schaltest den Notsender ein, damit der Suchtrupp euch orten kann. Eure beiden Uhren zeigen 02:10 Uhr.",
+      "Im Rotlicht schaukelt ein neuer Filmstreifen an der Leine, die du gerade leer geräumt hast. Sechs Bilder. Die ersten drei völlig überbelichtet. Auf dem vierten erkennst du die weißen Stiche an deiner Kapuze. »Den Riss hab ich doch heute geflickt«, sagt Ada. »Das ist keine Stunde her.«",
+      "Du vergrößerst das vierte Bild. Kaum hebt Ada den Abzug mit den Fingerspitzen aus der Schale, schreit sie: »Wie oft soll ich dir noch sagen, lass den Schrank stehen!« Du warst nicht mal in seiner Nähe. Ada legt die Hand an die Stirn. Ihre Uhr zeigt 02:18 Uhr. Deine 02:12 Uhr.",
+      "Die Aufnahme zeigt euch senkrecht von oben. Du spannst einen Faden von der Ecke des Arbeitstischs zum Bodenablauf und vergleichst den Winkel mit dem Foto. Die Kamera müsste über dem Dachfenster liegen, unter mindestens zwei Metern Schnee. Ada hält ihre Uhr neben die Wanduhr. Die Sekundenzeiger gehen im Gleichtakt.",
+      "Um 02:18 Uhr tropft Wasser von der Decke. Du packst den Schrank am Griff, um die Negative zu retten. Ada fasst dich am Handgelenk. »Da! An der Stelle war ich eben schon. Was hast du denn dazwischen gemacht?« Für sie haben die sechs Minuten nie stattgefunden.",
+      "Den Abzug vom fünften Bild hebst du mit der Stahlzange heraus. Deine Uhr geht normal weiter. Auf dem Bild liegt Ada mit dem Gesicht nach unten am Boden. Das Papier rutscht aus der Zange. Ada fängt es reflexartig auf. Ihr Minutenzeiger springt weitere sechs Minuten vor. Sie wischt sich Staub vom Kinn, als wäre sie gerade aufgestanden. »Von da unten hab ich das Loch gesehen.«",
+      "Du legst dich hin. In einer blanken Metallplatte unter dem Schrank spiegelt sich das Dachfenster. Ein winziger Lichtpunkt wandert über das Eis. Draußen sucht jemand durch ein Loch nach euch. Mit der Lupe erkennst du in der Spiegelung auf beiden Abzügen ein Gesicht dicht über der Scheibe.",
+      "Als auf dem letzten Blatt das Bild vom sechsten Negativ erscheint, setzt über euch ein Bohrer an. Vom linken Haltedraht des Fensters rieselt Putz. Reißt der Draht, fällt euch der Rahmen auf den Kopf. Ada reicht dir die Zange. »Meine Uhr geht zwölf Minuten vor. Fassen wir das Blatt diesmal lieber gar nicht an?«"
     ],
-    "cast": "Dunkelkammertechniker",
-    "mechanic": "Bleiben Sie in Ihrer Rolle. Begründen Sie Ihre Wahl mit einem Hinweis.",
+    "cast": "Du bist die Fotografin der Station. Ada hat mit dir Schicht in der Dunkelkammer.",
+    "mechanic": "Nutze den Blickwinkel auf dem letzten Abzug, um den Bohrer vom Rahmen wegzulotsen.",
     "tasks": [
-      "Verfolgen Sie die Zeit an jedem Handgelenk separat.",
-      "Finden Sie eine Möglichkeit, den letzten Abzug zu prüfen, ohne dafür zu bezahlen."
+      "Vergleiche Adas Uhr mit deiner.",
+      "Finde den Lichtpunkt, den du unter dem Schrank siehst.",
+      "Prüfe, in welche Richtung das Gesicht auf dem letzten Bild schaut."
     ],
-    "dialogue": "Wer hat die Fotos gemacht?",
+    "dialogue": "Wie findest du heraus, durch wessen Augen du blickst?",
     "choices": [
       {
-        "action": "Die Zange benutzen",
-        "ending": "Der letzte Abzug zeigt einen Rettungspiloten, der über Ihnen durch das Eis schneidet. Keine der Uhren bewegt sich. Sie markieren die Schwachstelle an der Decke und hören, wie ihr Bohrer die Richtung ändert."
+        "action": "Den Abzug mit der Zange hochheben",
+        "ending": "Am Helm der Rettungspilotin sitzt eine winzige Kamera. Um die Spiegelung in ihrer Schutzbrille umzukehren, hältst du das Blatt von hinten gegen das Licht. Der Bohrer ist in Wirklichkeit links. Ada drückt rechts eine Taschenlampe ans Eis. Das Geräusch entfernt sich vom Draht. Bei Tagesanbruch gibt dir die Pilotin ihre Kamera. Darin steckt ein Film für sechs Aufnahmen. Das letzte Bild ist noch gar nicht belichtet."
       },
       {
-        "action": "Den Abzug in die Hand nehmen",
-        "ending": "Sie sehen durch die Augen des Piloten. Zwei Leichen liegen unter einem Glasdach. Sie hämmern gegen die Scheibe, bis die Frau unten nach oben schaut. Sie hat Ihr Gesicht und noch sechs Minuten übrig."
+        "action": "Den Abzug mit bloßen Fingern nehmen",
+        "ending": "Du überspringst sechs Minuten und siehst durch die Augen einer Frau, die im Schnee kniet. Unter dem Abzeichen auf ihrem Handschuh steht »Rettung«. Du setzt den Bohrer weiter rechts an, weg vom Draht. Die Frau unter dem Glas sieht hoch. An ihrer Kapuze erkennst du Adas Naht. Du blinzelst und bist wieder unten. Eine Hand streckt sich dir entgegen. Die Uhr der Pilotin und deine zeigen jetzt dieselbe Minute."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "puzzle": {
-      "question": "Die Uhren liegen jetzt 12 Minuten auseinander. Wer die vorgehende Uhr trägt, nimmt noch einen Abzug. Wie viele Minuten beträgt der Abstand jetzt?",
+      "question": "Nach zwei Abzügen geht Adas Uhr deiner um 12 Minuten voraus. Wenn nur Ada den nächsten Abzug mit bloßen Fingern berührt, wie viele Minuten liegen die Uhren dann auseinander?",
       "answer": 18,
       "solution": "12 + 6 = 18"
     },
     "sideQuest": {
-      "goal": "Entwickeln Sie den Rand des Films",
-      "action": "Was kann das nasse Papier halten, ohne dass Ada sechs Minuten kostet?",
+      "goal": "Untersuche den unbeschnittenen Rand",
+      "action": "Womit kannst du den Rand aufbiegen, ohne dass Ada noch einmal sechs Minuten verliert?",
       "investigation": {
-        "clue": "Ada legt ein trockenes Handtuch zwischen die beiden Uhren. Keiner von euch möchte das feuchte Rechteck erklären, das sich langsam darauf bildet, bevor das Papier das Fach verlässt.",
+        "clue": "Solange die Metallspitzen den Abzug vom fünften Bild hielten, liefen beide Uhren normal. Als Ada das Blatt auffing, verdoppelte sich der Abstand.",
         "options": [
-          "Die Stahlzange",
-          "Ihre bloßen Fingerspitzen"
+          "Mit der Stahlzange",
+          "Mit Adas Fingerspitzen"
         ],
         "answer": 0
       },
-      "discovery": "Entlang der unbeschnittenen Kante erscheint ein umgekehrtes Wort. Ada liest es im dunklen Fenster. Es ist der Name, der auf der Unterseite des Rettungsflugzeugs aufgemalt ist.",
+      "discovery": "Am eingerollten Rand stehen vier spiegelverkehrte Buchstaben. Ada liest sie in der Metallplatte. KIRA. Das Rufzeichen des Rettungsflugzeugs aus dem Funkbuch der Station.",
       "consequences": [
-        "Die Pilotin hört, wie Sie ihr Flugzeug beim Namen nennen. Sie tippt durch den letzten Eisstreifen hindurch eine Antwort.",
-        "Sie schreiben den Namen rückwärts auf das Glas. Die Frau unten formt jeden Buchstaben mit den Lippen, während sich der Sekundenzeiger zu bewegen beginnt."
+        "Als die Pilotin den Verbandskasten durchs Fenster hinunterlässt, greifst du zum Funkgerät. »KIRA, wir sind zu zweit.« »Ich weiß«, sagt sie. »Genau diese Stimme hat mir vor sechs Minuten gesagt, wo ich bohren soll.«",
+        "Du weißt noch, wie du mit dem Handschuh KIRA in den Schnee geschrieben hast. Nach eurer Rettung nimmt die Pilotin die Kamera ab. Das letzte Bild zeigt vier Buchstaben im Schnee und die Abdrücke deiner bloßen Finger."
       ]
     }
   },

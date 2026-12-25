@@ -2844,52 +2844,56 @@
     "title": "El sexto negativo",
     "genre": "Ciencia ficción",
     "minutes": 10,
-    "summary": "Revelas fotografías en una estación polar. Cada copia le cuesta seis minutos de vida a quien la sostiene.",
+    "summary": "En la estación polar sepultada bajo la nieve encuentras una tira de seis negativos. Si tocas una copia húmeda con la piel desnuda, te saltas seis minutos de tu vida.",
     "scenes": [
-      "La primera hoja muestra el cuarto oscuro desde arriba. Puedes contar los puntos blancos en tu propia capucha. Al otro lado del banco, Ada carga la película en el tanque de revelado. Su reloj está seis minutos adelantado al tuyo.",
-      "Ada estira un hilo de algodón desde la esquina de la fotografía hasta el desagüe en medio del piso. Siguiendo el ángulo del banco, la cámara se coloca en algún lugar por encima del techo. La nieve en esa parte del tejado no ha sido tocada desde octubre.",
-      "Deslizas una segunda hoja debajo de la lámpara roja. Esta vez Ada está tirada en el suelo. Agarras su muñeca para comprobar su pulso. Bajo tu pulgar, las manecillas de su reloj avanzan seis minutos.",
-      "Una gota cae sobre el reverso de la fotografía. Ada revisa las tuberías. Otra gota cae exactamente en el mismo lugar, esta vez en el suelo de la imagen. La mancha húmeda se extiende hacia la cabeza de la mujer que yacía allí.",
-      "Sólo queda una hoja sin exponer. Ada ve un rostro presionado contra el tragaluz en ambas impresiones. La estación habitada más cercana está a cuatro días en trineo. Ella desliza un par de tenazas de acero en tu bolsillo."
+      "Tras la avalancha la puerta apenas se abre un dedo. Ada mete un lápiz por la rendija. Se hunde en la nieve hasta la goma. Enciendes la baliza de emergencia para que el equipo de rescate pueda localizaros. Los dos relojes marcan las 02:10.",
+      "Bajo la luz roja se balancea una tira de película en el tendedero que acabas de dejar vacío. Seis fotogramas. Los tres primeros están quemados. En el cuarto distingues las puntadas blancas de tu capucha. «Ese roto te lo he cosido hoy», dice Ada. «No hace ni una hora».",
+      "Amplías el cuarto fotograma. En cuanto Ada levanta la copia de la cubeta con la punta de los dedos, grita «¿Cuántas veces te lo tengo que decir? ¡No tires del armario!». Ni te has acercado al armario. Ada se lleva una mano a la frente. Su reloj marca las 02:18. El tuyo, las 02:12.",
+      "La foto está tomada desde justo encima de vuestras cabezas. Tiendes un hilo desde la esquina de la mesa de trabajo hasta el desagüe del suelo y comparas el ángulo con el de la foto. La cámara tendría que estar encima de la claraboya, bajo dos metros de nieve por lo menos. Ada acerca su reloj al de pared. Los segundos pasan al mismo ritmo.",
+      "A las 02:18 empieza a gotear agua del techo. Agarras el tirador del armario para salvar los negativos. Ada te sujeta la muñeca. «¡Eso! Ahí estaba yo hace un momento. ¿Qué has hecho tú mientras tanto?» Para ella esos seis minutos nunca han pasado.",
+      "Sacas la copia del quinto fotograma con las pinzas de acero. Tu reloj sigue en hora. En la foto Ada está tumbada boca abajo. El papel resbala entre las pinzas y Ada lo agarra al vuelo. El minutero de su reloj salta otros seis minutos. Se limpia el polvo de la barbilla como si acabara de levantarse del suelo. «Desde ahí abajo he visto el agujero».",
+      "Te tumbas en el suelo. Una placa de metal pulido bajo el armario refleja la claraboya. Un punto de luz del tamaño de una cabeza de alfiler recorre el hielo. Alguien os busca desde fuera a través de un agujero. Con la lupa distingues en el reflejo de ambas copias una cara inclinada sobre el cristal.",
+      "Cuando aparece la imagen del sexto negativo en la última hoja, oyes un taladro sobre tu cabeza. La vibración desprende el yeso alrededor del cable izquierdo de la claraboya. Si se rompe, os caerá encima el marco. Ada te tiende las pinzas. «Mi reloj va doce minutos por delante. ¿Y si esta vez nadie toca el papel?»"
     ],
-    "cast": "Técnico de cuarto oscuro",
-    "mechanic": "Interpreta tu papel. Justifica tu decisión con una pista.",
+    "cast": "Eres la fotógrafa de la estación. Ada comparte contigo el turno en el cuarto oscuro.",
+    "mechanic": "Aprovecha el ángulo de la última foto para alejar el taladro del marco.",
     "tasks": [
-      "Anota por separado la hora de cada reloj.",
-      "Busca cómo examinar la última copia sin perder seis minutos."
+      "Compara el reloj de Ada con el tuyo.",
+      "Localiza la luz que se ve desde debajo del armario.",
+      "Averigua hacia dónde mira la persona del último fotograma."
     ],
-    "dialogue": "¿Quién tomó las fotografías?",
+    "dialogue": "¿Cómo sabrás por los ojos de quién estás viendo la escena?",
     "choices": [
       {
-        "action": "Usa las pinzas",
-        "ending": "La última impresión muestra a un piloto de rescate cortando el hielo sobre ti. Ninguno de los relojes se mueve. Marcas el punto débil en el techo y escuchas cómo su taladro cambia de dirección."
+        "action": "Levantar la copia con las pinzas",
+        "ending": "En el casco de la pilota de rescate hay una cámara diminuta. Para invertir el reflejo de sus gafas miras la copia por detrás al trasluz. El taladro está en realidad a la izquierda. Ada pega una linterna al hielo a la derecha. El ruido se aleja del cable. Al amanecer la pilota te entrega la cámara. Dentro hay un carrete de seis exposiciones. La última foto aún está por hacer."
       },
       {
-        "action": "Sujeta la copia con la mano",
-        "ending": "Ves a través de los ojos del piloto. Dos cadáveres yacen bajo un techo de cristal. Golpeas el panel hasta que la mujer de abajo mira hacia arriba. Ella tiene tu cara y le quedan seis minutos."
+        "action": "Coger la copia con la mano desnuda",
+        "ending": "Te saltas seis minutos y ves por los ojos de una mujer arrodillada en la nieve. Bajo el emblema del guante se lee «Rescate». Desplazas el taladro a la derecha, lejos del cable. La mujer que hay bajo el cristal levanta la cabeza. En la capucha reconoces las puntadas de Ada. Parpadeas y vuelves a estar abajo. Alguien te tiende la mano. El reloj de la pilota y el tuyo marcan ahora el mismo minuto."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "puzzle": {
-      "question": "Los relojes se llevan 12 minutos. Quien lleva el más adelantado toma otra copia. ¿Cuántos minutos los separan ahora?",
+      "question": "Después de dos copias, el reloj de Ada va 12 minutos por delante del tuyo. Si solo Ada toca la siguiente copia con los dedos desnudos, ¿cuántos minutos separarán los dos relojes?",
       "answer": 18,
       "solution": "12 + 6 = 18"
     },
     "sideQuest": {
-      "goal": "Desarrollar el borde de la película.",
-      "action": "¿Qué puede aguantar el papel mojado sin que a Ada le cueste seis minutos?",
+      "goal": "Examina el margen sin recortar",
+      "action": "¿Con qué puedes desplegar el borde sin que Ada pierda otros seis minutos?",
       "investigation": {
-        "clue": "Ada deja una toalla seca entre los dos turnos. Ninguno de los dos quiere explicar el rectángulo húmedo que se forma lentamente antes de que el papel salga de la bandeja.",
+        "clue": "Los dos relojes avanzaban con normalidad mientras la quinta imagen estaba sujeta entre las puntas de metal. La diferencia se duplicó cuando Ada atrapó el papel.",
         "options": [
-          "Las pinzas de acero",
-          "Sus dedos desnudos"
+          "Con las pinzas de acero",
+          "Con los dedos de Ada"
         ],
         "answer": 0
       },
-      "discovery": "A lo largo del borde sin recortar aparece una palabra invertida. Ada lo lee en la ventana oscura. Es el nombre pintado en la parte inferior del avión de rescate.",
+      "discovery": "En el borde enrollado aparecen cuatro letras al revés. Ada las lee reflejadas en el metal. KIRA. Es el indicativo del avión de rescate que figura en el registro de radio de la estación.",
       "consequences": [
-        "El piloto te oye llamar a su avión por su nombre. Ella escribe una respuesta a través de la última tira de hielo.",
-        "Escribes el nombre al revés en el cristal. La mujer de abajo pronuncia cada letra mientras el segundero comienza a moverse."
+        "Mientras la pilota baja el botiquín por la claraboya, coges la radio. «KIRA, somos dos». «Ya lo sé», contesta. «Hace seis minutos esa misma voz me ha dicho dónde taladrar».",
+        "Recuerdas haber escrito KIRA en la nieve con el guante puesto. Cuando ya estáis fuera, la pilota desprende la cámara del casco. En la última foto hay cuatro letras en la nieve y las huellas de tus dedos desnudos."
       ]
     }
   },

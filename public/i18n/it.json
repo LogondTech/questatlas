@@ -2844,52 +2844,56 @@
     "title": "Il sesto negativo",
     "genre": "Fantascienza",
     "minutes": 10,
-    "summary": "Sviluppi fotografie in una stazione polare. Ogni stampa toglie sei minuti alla vita di chi la possiede.",
+    "summary": "Nella stazione polare sepolta dalla neve trovi una striscia di sei negativi. Se tocchi una stampa bagnata a mani nude, salti sei minuti della tua vita.",
     "scenes": [
-      "Il primo foglio mostra la camera oscura dall'alto. Puoi contare i punti bianchi sul tuo cappuccio. Dall'altra parte della panchina, Ada sta avvolgendo la pellicola in un serbatoio. Il suo orologio è sei minuti avanti al tuo.",
-      "Ada tende un filo di cotone dall'angolo della foto fino allo scarico al centro del pavimento. Seguendo l'angolazione della panca, posiziona la telecamera da qualche parte sopra il soffitto. La neve su quella parte del tetto è rimasta indisturbata da ottobre.",
-      "Fai scorrere un secondo foglio sotto la lampada rossa. Questa volta Ada è distesa sul pavimento. Le afferri il polso per controllarle il polso. Sotto il tuo pollice le lancette dell'orologio saltano avanti di sei minuti.",
-      "Una goccia cade sul retro della fotografia. Ada controlla i tubi. Un'altra goccia cade esattamente nello stesso punto, questa volta sul pavimento nella foto. La chiazza bagnata si estende verso la testa della donna sdraiata.",
-      "Rimane solo un foglio non esposto. Ada vede un volto premuto contro il lucernario in entrambe le stampe. La stazione abitata più vicina è a quattro giorni di slitta. Ti infila in tasca un paio di pinze d'acciaio."
+      "Dopo la valanga la porta si apre appena di un dito. Ada infila una matita nello spiraglio. Affonda nella neve fino alla gomma. Attivi il segnalatore d’emergenza per farvi localizzare dalla squadra di soccorso. Entrambi gli orologi segnano le 02:10.",
+      "Sotto la lampada rossa oscilla una striscia di pellicola sul filo che hai appena liberato. Sei fotogrammi. I primi tre sono bruciati. Nel quarto distingui i punti bianchi sul tuo cappuccio. «Quello strappo l’ho ricucito oggi», dice Ada. «Non è passata neanche un’ora.»",
+      "Ingrandisci il quarto fotogramma. Appena Ada solleva la stampa dalla bacinella con la punta delle dita, grida «Quante volte te lo devo dire? Non spostare quell’armadio!» Non ti sei nemmeno avvicinata all’armadio. Ada si porta una mano alla fronte. Il suo orologio segna le 02:18. Il tuo le 02:12.",
+      "La foto è stata scattata proprio sopra le vostre teste. Tendi un filo dallo spigolo del banco di lavoro allo scarico sul pavimento e confronti l’angolo con quello della foto. La macchina dovrebbe trovarsi sopra il lucernario, sotto almeno due metri di neve. Ada avvicina l’orologio a quello a muro. I secondi scorrono allo stesso ritmo.",
+      "Alle 02:18 comincia a gocciolare acqua dal soffitto. Afferri la maniglia dell’armadio per salvare i negativi. Ada ti blocca il polso. «Ecco! Poco fa ero già qui. Tu cos’hai fatto nel frattempo?» Per lei quei sei minuti non sono mai passati.",
+      "Prendi la stampa del quinto fotogramma con le pinze d’acciaio. Il tuo orologio va avanti regolarmente. Nella foto Ada è distesa a faccia in giù. La carta ti scivola dalle pinze e Ada l’afferra al volo. La lancetta dei minuti scatta avanti di altri sei minuti. Ada si toglie la polvere dal mento come se si fosse appena rialzata. «Da laggiù ho visto il buco.»",
+      "Ti stendi a terra. Una lastra di metallo lucido sotto l’armadio riflette il lucernario. Un puntino di luce si sposta sul ghiaccio. Là fuori qualcuno vi cerca attraverso un foro. Con la lente scorgi nel riflesso su entrambe le stampe un viso chino sul vetro.",
+      "Mentre sull’ultimo foglio affiora l’immagine del sesto negativo, sopra di te parte un trapano. Le vibrazioni fanno cadere l’intonaco intorno al cavo sinistro che regge il lucernario. Se cede, vi piomba addosso il telaio. Ada ti porge le pinze. «Il mio orologio è avanti di dodici minuti. E se stavolta nessuna delle due toccasse la carta?»"
     ],
-    "cast": "Tecnico di camera oscura",
-    "mechanic": "Resta nel personaggio. Motiva la scelta con un indizio.",
+    "cast": "Sei la fotografa della stazione. Ada fa il turno con te in camera oscura.",
+    "mechanic": "Sfrutta il punto di vista dell’ultima foto per far allontanare il trapano dal telaio.",
     "tasks": [
-      "Tieni traccia del tempo su ciascun polso separatamente.",
-      "Trova un modo per ispezionare l'ultima stampa senza pagarla."
+      "Confronta l’orologio di Ada con il tuo.",
+      "Individua la luce visibile da sotto l’armadio.",
+      "Scopri in che direzione guarda la persona nell’ultimo fotogramma."
     ],
-    "dialogue": "Chi ha scattato le fotografie?",
+    "dialogue": "Come scoprirai attraverso gli occhi di chi stai guardando?",
     "choices": [
       {
-        "action": "Usa le pinze",
-        "ending": "L'ultima stampa mostra un pilota di salvataggio che taglia il ghiaccio sopra di te. Nessuno dei due orologi si muove. Segni il punto debole sul soffitto e senti il suo trapano cambiare direzione."
+        "action": "Solleva la stampa con le pinze",
+        "ending": "Sul casco della pilota di soccorso c’è una minuscola macchina fotografica. Per raddrizzare il riflesso negli occhiali della pilota guardi la stampa dal retro in controluce. Il trapano in realtà è a sinistra. Ada preme una torcia sul ghiaccio a destra. Il rumore si allontana dal cavo. All’alba la pilota ti consegna la macchina. Dentro c’è un rullino da sei pose. L’ultima foto deve ancora essere scattata."
       },
       {
-        "action": "Tieni la stampa",
-        "ending": "Vedi attraverso gli occhi del pilota. Due corpi giacciono sotto un tetto di vetro. Picchi sul vetro finché la donna di sotto non alza lo sguardo. Ha la tua faccia e le restano sei minuti."
+        "action": "Prendi la stampa a mani nude",
+        "ending": "Salti sei minuti e vedi con gli occhi di una donna in ginocchio nella neve. Sotto lo stemma sul guanto c’è scritto «Soccorso». Sposti il trapano a destra, lontano dal cavo. La donna sotto il vetro alza la testa. Sul cappuccio riconosci i punti di Ada. Sbatti le palpebre e sei di nuovo giù. Una mano si tende verso di te. L’orologio della pilota e il tuo segnano adesso lo stesso minuto."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "puzzle": {
-      "question": "Gli orologi hanno 12 minuti di scarto. Chi porta quello più avanti prende un’altra stampa. Di quanti minuti è ora lo scarto?",
+      "question": "Dopo due stampe l’orologio di Ada è avanti di 12 minuti rispetto al tuo. Se soltanto Ada tocca la prossima stampa a mani nude, di quanti minuti sarà lo scarto?",
       "answer": 18,
       "solution": "12 + 6 = 18"
     },
     "sideQuest": {
-      "goal": "Sviluppare il bordo della pellicola",
-      "action": "Cosa può trattenere la carta bagnata senza costare ad Ada sei minuti?",
+      "goal": "Esamina il margine prima di rifilarlo",
+      "action": "Come puoi distendere il bordo senza far perdere ad Ada altri sei minuti?",
       "investigation": {
-        "clue": "Ada lascia un asciugamano asciutto tra i due orologi. Nessuno dei due vuole spiegarsi il rettangolo umido che si forma lentamente su di esso prima che la carta esca dal vassoio.",
+        "clue": "Finché la stampa del quinto fotogramma era fra le punte di metallo, entrambi gli orologi andavano regolarmente. Quando Ada l’ha afferrata, lo scarto è raddoppiato.",
         "options": [
-          "Le pinze d'acciaio",
-          "Le sue dita nude"
+          "Con le pinze d’acciaio",
+          "Con le dita di Ada"
         ],
         "answer": 0
       },
-      "discovery": "Lungo il bordo non rifilato compare una parola invertita. Ada lo legge nella finestra buia. È il nome dipinto sul lato inferiore dell'aereo di soccorso.",
+      "discovery": "Sul bordo arricciato compaiono quattro lettere al contrario. Ada le legge riflesse nel metallo. KIRA. È il nominativo dell’aereo di soccorso sul registro radio della stazione.",
       "consequences": [
-        "Il pilota ti sente chiamare il suo aereo per nome. Batte una risposta attraverso l'ultima striscia di ghiaccio.",
-        "Scrivi il nome al contrario sul vetro. La donna in basso mormora ogni lettera mentre la lancetta dei secondi inizia a muoversi."
+        "Mentre la pilota cala la cassetta di pronto soccorso dal lucernario, prendi la radio. «KIRA, siamo in due.» «Lo so», dice. «Sei minuti fa questa stessa voce mi ha detto dove forare.»",
+        "Ricordi di aver scritto KIRA nella neve con la mano guantata. Quando siete fuori, la pilota stacca la macchina dal casco. Nell’ultima foto ci sono quattro lettere sulla neve e le impronte delle tue dita nude."
       ]
     }
   },

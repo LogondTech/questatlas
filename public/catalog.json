@@ -2844,52 +2844,56 @@
     "title": "Altıncı negatif",
     "genre": "Bilim kurgu",
     "minutes": 10,
-    "summary": "Kutup istasyonunda fotoğraf basıyorsun. Her baskı, kâğıdı elinde tutanın ömründen altı dakika götürüyor.",
+    "summary": "Karlar altında kalan kutup istasyonunda altı karelik bir film buluyorsun. Islak baskıya çıplak elle dokunan, hayatının altı dakikasını bir anda atlıyor.",
     "scenes": [
-      "İlk karede karanlık odayı tepeden görüyorsun. Kapüşonundaki beyaz dikişleri sayabiliyorsun. Tezgâhın öbür ucunda Ada filmi banyo tankına sarıyor. Saati seninkinden altı dakika ileride.",
-      "Ada fotoğrafın köşesinden yerdeki gidere pamuk ipliği geriyor. Tezgâhın açısını izleyince makinenin tavandan da yukarıda olması gerekiyor. Çatının o tarafındaki kara ekimden beri kimse basmadı.",
-      "İkinci kâğıdı kırmızı lambanın altına sürüyorsun. Bu kez Ada yerde yatıyor. Nabzına bakmak için bileğini kavrıyorsun. Başparmağının altında saatin yelkovanı altı dakika ileri sıçrıyor.",
-      "Fotoğrafın arkasına bir damla düşüyor. Ada borulara bakıyor. İkinci damla aynı yere, bu kez fotoğraftaki zemine düşüyor. Islaklık yerde yatan kadının başına doğru yayılıyor.",
-      "Kutuda tek yaprak kaldı. Ada iki karede de tavan penceresine dayanmış bir yüz fark ediyor. En yakın istasyon kızakla dört gün ötede. Cebine çelik bir maşa sıkıştırıyor."
+      "Çığdan sonra kapı ancak bir parmak aralanıyor. Ada cebindeki kurşun kalemi aralıktan dışarı itiyor. Kalem boydan boya kara saplanıyor. Yukarıdaki ekip yerinizi bulabilsin diye acil durum vericisini açıyorsun. İkinizin de saati 02.10.",
+      "Kırmızı lambanın altında, az önce boşalttığın film askısında yeni bir şerit sallanıyor. Üzerinde altı kare var. İlk üçü ışık almış. Dördüncüde kapüşonundaki beyaz dikişleri seçebiliyorsun. Ada, «Bugün o söküğü ben diktim» diyor. «Üstünden daha bir saat geçmedi.»",
+      "Dördüncü kareyi büyütüyorsun. Ada kâğıdı banyo küvetinden parmak uçlarıyla kaldırır kaldırmaz «Kaç kere söyleyeceğim, o dolabı çekme!» diye bağırıyor. Dolaba elini bile sürmedin. Arkadaşın bir eliyle alnını tutuyor. Onun saati 02.18, seninki 02.12.",
+      "Fotoğraf tam tepenizden çekilmiş. Tezgâhın köşesinden yerdeki gidere ip gerip fotoğraftaki açıyla karşılaştırıyorsun. Makinenin tavan penceresinin üstünde, en az iki metre karın içinde olması gerek. Ada bileğini duvar saatinin yanına kaldırıyor. Saniyeler aynı hızla geçiyor.",
+      "02.18’de tavandan su damlamaya başlıyor. Negatifleri kurtarmak için dolabın kulpuna asılıyorsun. Ada senin bileğini yakalıyor. «İşte bu. Az önce de tam böyle tutmuştun kulpu. O arada ne yaptın sen?» diye soruyor. Onun için o aralık hiç geçmemiş.",
+      "Beşinci karenin baskısını çelik maşayla kaldırıyorsun. Saatin normal ilerliyor. Fotoğrafta Ada yüzüstü yerde. Kâğıt maşadan kayınca Ada refleksle yakalıyor. Yelkovan altı dakika daha ileri atlıyor. Yüzünü yerden kaldırır gibi çenesindeki tozu siliyor. «Aşağıdan bakınca deliği gördüm.»",
+      "Yere uzanıyorsun. Dolabın altındaki parlak metal levhada tavan penceresi yansıyor. Buzun ortasında topluiğne başı kadar bir ışık dolaşıyor. Dışarıda birisi o delikten sizi arıyor. İki baskıyı büyüteçle tarayınca metaldeki yansımada cama eğilmiş bir yüz seçiyorsun.",
+      "Altıncı negatifin görüntüsü son kâğıtta belirirken tavandan bir matkap sesi geliyor. Titreşim pencereyi tutan sol telin üstündeki sıvayı döküyor. Tel koparsa çerçeve başınıza inecek. Ada sana maşayı uzatıyor. «Benim saatim on iki dakika önde. Bu sefer kâğıda kimse dokunmasa?»"
     ],
-    "cast": "Fotoğraf laborantı",
-    "mechanic": "Rolüne gir. Karar vermeden önce ipuçlarından birini gerekçe göster.",
+    "cast": "İstasyonun karanlık odasında çalışan fotoğrafçısın. Ada, vardiya arkadaşın.",
+    "mechanic": "Matkabı çerçeveden uzaklaştırmak için son baskıdaki bakış açısını kullan.",
     "tasks": [
-      "İki saatin gösterdiği zamanı ayrı ayrı kaydet.",
-      "Son baskıya ömründen vermeden bakmanın yolunu bul."
+      "Ada’nın saatini kendi saatinle karşılaştır.",
+      "Dolabın altından görünen ışığın yerini bul.",
+      "Son negatifteki yüzün hangi taraftan baktığını belirle."
     ],
-    "dialogue": "Fotoğrafları kim çekti?",
+    "dialogue": "Altıncı karenin kimin gözünden çekildiğini nasıl öğreneceksin?",
     "choices": [
       {
-        "action": "Maşayı kullan",
-        "ending": "Son karede bir kurtarma pilotu tepenizdeki buzu kesiyor. İkinizin de saati yerinde. Tavandaki ince noktayı işaretliyorsun. Matkabın sesi yön değiştiriyor."
+        "action": "Baskıyı maşayla kaldır",
+        "ending": "Kurtarma pilotunun başlığında küçük bir kamera görüyorsun. Gözlüğünde yansıyan pencereyi düz çevirmek için kâğıdı ışığa tutup arkasından bakıyorsun. Matkap gerçekte sol tarafta. Ada sağdaki buzun altına el fenerini dayıyor. Ses telden uzaklaşıyor. Gün ağarırken pilot kamerayı çıkarıp sana veriyor. İçinde altı karelik film duruyor. Son kare henüz çekilmemiş."
       },
       {
-        "action": "Kâğıdı eline al",
-        "ending": "Pilotun gözlerinden bakıyorsun. Cam bir çatının altında iki beden var. Aşağıdaki kadın başını kaldırana kadar cama vuruyorsun. Yüzü senin yüzün. Altı dakikası kaldı."
+        "action": "Kâğıdı elinle tut",
+        "ending": "Bir anda altı dakika sonrasındasın. Karda diz çökmüş bir kadının gözlerinden bakıyorsun. Eldivenindeki armanın altında «Kurtarma» yazıyor. Matkabı telden uzaklaştırıp sağa kaydırıyorsun. Camın altındaki kadın başını kaldırıyor. Kapüşonunda Ada’nın dikişi var. Gözünü kırptığında yine aşağıdasın. Yukarıdan sana bir el uzanıyor. Pilotun bileğindeki saatle seninki artık aynı dakikayı gösteriyor."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "puzzle": {
-      "question": "İkinci baskıdan sonra iki saatin arasında 12 dakika var. İlerideki saati takan kişi bir baskı daha tutarsa fark kaç dakika olur?",
+      "question": "İki baskıdan sonra Ada’nın saati seninkinden 12 dakika ileride. Bir sonraki baskıya çıplak elle yalnızca Ada dokunursa aradaki fark kaç dakika olur?",
       "answer": 18,
       "solution": "12 + 6 = 18"
     },
     "sideQuest": {
-      "goal": "Filmin kenarını banyo et",
-      "action": "Ada’nın ömründen altı dakika eksilmeden ıslak kâğıdı neyle tutabilirsin?",
+      "goal": "Baskının kesilmemiş kenarını incele",
+      "action": "Ada’nın altı dakika daha kaybetmesini önlemek için kenarı neyle açarsın?",
       "investigation": {
-        "clue": "Ada iki saatin arasına kuru bir havlu seriyor. Kâğıt henüz küvetteyken havluda beliren ıslak dikdörtgen hakkında ikiniz de konuşmuyorsunuz.",
+        "clue": "Beşinci baskı metal uçlar arasındayken iki saat de normal ilerledi. Ada kâğıdı düşerken tutunca fark iki katına çıktı.",
         "options": [
           "Çelik maşayla",
-          "Ada’nın çıplak parmaklarıyla"
+          "Ada’nın parmaklarıyla"
         ],
         "answer": 0
       },
-      "discovery": "Kesilmemiş kenarda ters yazılmış bir sözcük beliriyor. Ada karanlık camdaki yansımadan okuyor. Kurtarma uçağının gövdesinde yazan ad bu.",
+      "discovery": "Kıvrılan kenarda ters yazılmış dört harf var. Ada yansımalarını metalde okuyor. «KIRA.» Bu, istasyonun telsiz defterindeki kurtarma uçağının çağrı adı.",
       "consequences": [
-        "Pilota uçağın adıyla sesleniyorsun. İncecik kalan buza vurarak sana cevap veriyor.",
-        "Camın üstüne adı tersten yazıyorsun. Saniye ibresi yeniden kıpırdarken aşağıdaki kadın harfleri tek tek dudaklarıyla okuyor."
+        "Pilot pencereden ilk yardım çantasını indirirken telsizden «KIRA, iki kişiyiz» diyorsun. «Biliyorum» diyor. «Altı dakika önce aynı ses bana nereden deleceğimi söyledi.»",
+        "Yukarıdayken eldivenle kara KIRA yazdığını hatırlıyorsun. Pilot sizi çıkardıktan sonra başındaki kamerayı indiriyor. Son karede karda dört harf ve senin çıplak parmak izlerin var."
       ]
     }
   },
