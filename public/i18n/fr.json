@@ -7687,46 +7687,51 @@
     "genre": "Stratégie",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Un théâtre en tournée doit se produire dans deux villes le même soir pour que les deux salles restent ouvertes.",
-    "cast": "Dirigeant d'entreprise",
+    "summary": "Deux communes ont vendu des billets pour la même pièce ce soir. Tu disposes de huit comédiens pour six rôles et d’une seule cloche.",
+    "cast": "Tu diriges une troupe en tournée.",
     "scenes": [
-      "Une erreur de réservation place le jeu final dans la vallée et sur la crête à sept heures. Le trajet entre eux prend une heure. Vous disposez de huit acteurs pour une pièce avec six rôles parlants et un ensemble de costumes.",
-      "Le box-office a vendu deux fois le même premier rang. Dans la vallée, les sièges appartiennent à une chorale qui se produit lors des mariages. Sur la crête, une classe d'écoliers a passé une semaine à apprendre les noms des personnages à partir des images du programme.",
-      "Le dramaturge autorise quatre acteurs à interpréter une version plus courte si le public fournit le chœur. La chorale de la vallée connaît les chants. Le public de Ridge n’a jamais vu la pièce.",
-      "Le metteur en scène dispose les costumes par paires sur le sol. La doublure unie d'un serviteur est presque de la même couleur que la veste du juge. La maîtresse de garde-robe retourne une manche et épingle une manchette en papier à la couture. Le tonnerre descend de la crête.",
-      "Une tempête annule le fourgon costumé. La costumière arrive avec une malle de manteaux réversibles et une proposition pour raconter l’histoire du point de vue des domestiques."
+      "La jeune femme du guichet glisse deux billets sous la vitre. Ce soir à dix-neuf heures, premier rang, place douze. Tu les examines à contre-jour. Sur l’un, le filigrane représente un moulin à eau. Sur l’autre, un bouquetin. Les deux mairies ont réservé la dernière soirée de la tournée.",
+      "Il faut une heure pour monter de la vallée au village. Et si on décalait une des séances ? Là-haut, le dernier car part à vingt heures, dit l’institutrice. En bas, la chorale qui chante aux noces est attendue chez la mariée à vingt et une heures. Elle a réservé tout le premier rang.",
+      "La pièce s’appelle Le Treizième Pain. Un boulanger accuse son apprenti de vol. Le garçon jure qu’il a donné le dernier pain au dernier ouvrier de l’équipe de nuit. Le juge produit une liste de douze signatures. Le quatrième comédien se tient à la porte du tribunal, une casquette pleine de farine qu’il tourne et retourne entre ses mains.",
+      "Restent les deux veilleurs. À chaque relève, ils se répondent en chantant. L’un sonne la cloche, l’autre égrène les noms des ouvriers qui franchissent la grille. Au milieu de la chanson, le public comprend que deux cousins portent le même prénom. L’un a signé. L’autre n’a même pas eu le crayon en main.",
+      "L’autrice accepte de raccourcir la pièce si les spectateurs jouent les veilleurs. Tu formes deux équipes de quatre. La costumière découd les manchettes blanches de l’unique robe de juge. Elle en épingle une à la veste de chaque juge. « À toi de faire pareil avec la cloche ! »",
+      "Au téléphone, le chef de chœur te chante le premier couplet. Il tient la dernière note et deux comédiens se précipitent à la fois vers la porte. Il éclate de rire. « Aux noces, on tient jusqu’à ce que la mariée ait descendu toutes les marches. Là, qui va nous donner le signal d’arrêter ? »",
+      "L’institutrice t’envoie un enregistrement de la répétition. Chaque enfant lit un prénom sur un carton. Quand le même prénom revient, une voix s’élève au fond de la classe. « Lui, on l’a déjà dit ! » L’enregistrement s’arrête là.",
+      "Dans la salle qui n’aura pas la cloche, il faudra quelqu’un pour annoncer la relève. L’autrice a les deux textes ouverts sur les genoux. « Je prends la garde là où il n’y aura pas de cloche. Dis-moi juste à quoi m’attendre de la part du public. »"
     ],
-    "mechanic": "Attribuez quatre artistes à chaque ville.",
+    "mechanic": "Fais en sorte que les deux publics repèrent le treizième ouvrier.",
     "tasks": [
-      "Décidez de ce que les deux publics doivent comprendre avant la scène finale."
+      "Confie les rôles des veilleurs au public et répartis les comédiens.",
+      "Écoute la dernière note du chœur et l’appel des écoliers.",
+      "Choisis où envoyer la cloche."
     ],
-    "dialogue": "Comment allez-vous diviser l’entreprise ?",
+    "dialogue": "Qui sonnera la cloche et où l’autrice prendra-t-elle la garde ?",
     "choices": [
       {
-        "action": "Jumelez des vétérans avec des nouveaux arrivants",
-        "ending": "Les deux groupes improvisent autour des mêmes quatre manteaux. La chorale de la vallée chante le refrain tandis que le public de la crête le lit à partir de cartes manuscrites. Les deux versions se retrouvent lors d'un festival l'été suivant."
+        "action": "Confier la cloche au chef de chœur",
+        "ending": "Dès que la cloche sonne, toute la chorale se tait. Jusqu’au dernier rang on entend l’homme à la casquette dire « Moi aussi, je m’appelle Ali. » Là-haut, l’autrice interrompt l’appel au deuxième Ali. « Ils sont là tous les deux ? » Deux mains se lèvent dans la même rangée. Après la séance, l’institutrice t’envoie la liste des élèves. À côté du nom de famille de chaque Ali, elle a dessiné un pain."
       },
       {
-        "action": "Envoyez l'écrivain vers le haut",
-        "ending": "Le dramaturge raconte les rôles manquants sur la crête. Les acteurs de la vallée jouent sans narrateur et découvrent une fin plus calme. L'édition publiée comprend les fins et le générique des deux villes."
+        "action": "Envoyer la cloche aux écoliers",
+        "ending": "Après chaque prénom, l’institutrice passe la cloche à l’enfant suivant. Le dernier hésite. Sur son carton, il y a encore écrit Ali. L’homme à la casquette lui souffle son prénom à l’oreille. La cloche sonne pour la treizième fois. Dans la vallée, l’autrice fait circuler la liste tant que le chœur tient la note. À la fin du chant, quelqu’un a tracé une ligne de plus au crayon."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Envoyez un signal à travers la colline",
-      "action": "Que peuvent reconnaître les deux acteurs même si les costumes n’arrivent jamais ?",
+      "goal": "Préparer l’entrée de l’homme à la casquette",
+      "action": "Quel signal parviendra en coulisse dans les deux salles ?",
       "investigation": {
-        "clue": "Les deux livres d'invite partagent une vieille tache de café sur la dernière page. Lorsque la maîtresse de garde-robe les tient ensemble, la tache encercle une ligne que personne n'a répétée seule.",
+        "clue": "Vous répétez porte fermée. On entend distinctement la dernière question du juge à travers le bois. Quand il lève le bras orné d’une manchette blanche, le comédien derrière la porte attend toujours.",
         "options": [
-          "Une ligne répétée prononcée avant l'entrée finale",
-          "La couleur d'un manteau manquant"
+          "La question du juge « Qui d’autre est là ? »",
+          "La manchette blanche qui se lève"
         ],
         "answer": 0
       },
-      "discovery": "L'écrivain souligne une phrase que les deux acteurs connaissent par cœur. Une pause après le dernier mot laisse la place à un acteur différent pour entrer dans chaque ville.",
+      "discovery": "À la question du juge, le comédien entrouvre la porte. Il essaie de faire apparaître sa casquette en premier. Pour l’autre équipe, la costumière saupoudre sa propre casquette de farine.",
       "consequences": [
-        "Les nouveaux arrivants livrent la file ensemble. Deux publics rient à des moments différents mais les deux compagnies atteignent le rideau avant que la tempête n'éclate.",
-        "Sur la colline, l’écrivain prononce sa phrase face au vent. Depuis les coulisses, un jeune acteur répond avec le rôle que tout le monde pensait devoir être supprimé."
+        "Là-haut, les deux Ali glissent leurs cartons dans la casquette qui dépasse de la porte. Quand l’apprenti finit de plaider sa cause, le juge a devant lui deux petits cartons qui portent le même prénom.",
+        "Dans la vallée, la casquette passe de main en main au premier rang avant de regagner la scène. Les choristes se sont cotisés pour un pain. Dès que le rideau tombe, le comédien qui joue le boulanger file à la boulangerie."
       ]
     }
   },

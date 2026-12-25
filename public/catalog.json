@@ -7687,46 +7687,51 @@
     "genre": "Strateji",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Turnedeki tiyatronun iki salonu da açık tutabilmesi için aynı akşam iki kasabada perde açması gerekiyor.",
-    "cast": "Tiyatro yönetmeni",
+    "summary": "Aynı oyuna iki kasabada bilet satılmış. Sekiz oyuncun, altı rolün ve iki temsilden yalnızca birine yetişecek bir çanın var.",
+    "cast": "Turnedeki tiyatronun yönetmenisin.",
     "scenes": [
-      "Biletler basılınca hatayı gördün. Saat yedide hem vadide hem tepede sahneniz var. İki kasaba arası bir saat. Altı konuşmalı rol için sekiz oyuncun ve tek takım kostümün var.",
-      "Gişe aynı ön sırayı iki kez satmış. Vadide koltuklar düğünlerde şarkı söyleyen koronun. Sırttaysa bir sınıf dolusu çocuk bir haftadır programdaki resimlerden karakterlerin adlarını ezberliyor.",
-      "Yazar, seyirci koronun yerini alırsa dört oyunculu kısa bir uyarlamaya izin veriyor. Vadideki koro şarkıları ezbere biliyor. Tepedeki seyircilerse oyunu ilk kez izleyecek.",
-      "Yönetmen kostümleri yere ikişer ikişer yayıyor. Hizmetçinin düz astarıyla yargıcın ceketi neredeyse aynı renk. Kostümcü bir kolu ters çevirip dikişine kâğıttan manşet iğneliyor. Sırttan gök gürültüsü iniyor.",
-      "Fırtına yüzünden kostümleri taşıyan minibüs yola çıkamıyor. Kostüm sorumlusu bir sandık çift taraflı palto getiriyor. Oyunu hizmetçilerin gözünden anlatmayı öneriyor."
+      "Gişedeki görevli iki bileti camın altından sana doğru itiyor. İkisinde de bu akşam saat yedi, birinci sıra, on iki numara. Biletleri ışığa tutunca birinin filigranında değirmen, ötekinde dağ keçisi görüyorsun. İki belediye de turnenin son gecesini satın almış.",
+      "Vadiden tepeye çıkmak bir saat sürüyor. Perdeyi geç açmayı teklif ediyorsun. Tepedeki öğretmen son otobüsün sekizde kalktığını söylüyor. Vadideyse düğün korosunun dokuzda gelin evinde olması gerek. Koronun tamamı ön sıradan yer ayırtmış.",
+      "Oyunun adı «On Üçüncü Somun». Fırıncı, çırağını hırsızlıkla suçluyor. Çırak, gece vardiyasının son işçisine de ekmek verdiğine yemin ediyor. Yargıç on iki imzalı bir liste çıkarıyor. Dördüncü oyuncu, mahkemenin kapısında unlu kasketini ellerinin arasında evirip çeviren bir adam.",
+      "Öteki iki rol bekçilerin. Her vardiya değişiminde karşılıklı türkü söylüyorlar. Biri çanı çalıyor, diğeri o sırada kapıdan giren işçilerin adlarını sayıyor. Şarkının ortasında iki kuzenin aynı adı taşıdığı anlaşılıyor. Biri imza atmış, öteki kalemi eline bile almamış.",
+      "Yazar, bekçileri seyirci oynarsa metni kısaltmana razı oluyor. Dörder kişilik iki ekip kuruyorsun. Kostümcü tek yargıç cüppesinin beyaz manşetlerini söküyor. Birini vadideki yargıcın, diğerini tepedekinin ceketine iliştiriyor. «Şimdi bir de çanı ikiye böl bakalım.»",
+      "Vadideki koronun şefi telefonda ilk kıtayı söylüyor. Son heceyi tuttuğunda oyuncuların ikisi birden kapıya yöneliyor. Şef gülüyor. «Biz düğünlerde gelin son basamağı inene kadar o sesi uzatırız. Kim kalkacak da bize dur diyecek?»",
+      "Öğretmen çocuklarla kısa bir prova yapıp ses kaydını gönderiyor. Her çocuk kartından bir isim okuyor. Aynı isim ikinci kez duyulunca arka sıradan biri «Onu okuduk!» diye bağırıyor. Kayıt orada kesiliyor.",
+      "Çanı bir ekibe verirsen öteki ekipte vardiyayı başlatacak birine ihtiyacın var. Yazar iki metni de dizlerinin üstüne açıyor. «Çansız kalan salonda ben bekçilik ederim. Bana oradaki seyircinin ne yapacağını söyle yeter.»"
     ],
-    "mechanic": "İki kasabaya da dörder oyuncu gönder.",
+    "mechanic": "İki salonda da seyircinin on üçüncü işçiyi fark etmesini sağla.",
     "tasks": [
-      "Son sahneden önce iki seyirci grubunun da bilmesi gerekenleri belirle."
+      "Bekçi rollerini seyirciye verip oyuncuları ikiye ayır.",
+      "Koronun son hecesini ve çocukların yoklamasını dinle.",
+      "Çanı hangi salona göndereceğine karar ver."
     ],
-    "dialogue": "Oyuncuları nasıl paylaştıracaksın?",
+    "dialogue": "Çanı kim çalsın, yazar nerede nöbet tutsun?",
     "choices": [
       {
-        "action": "Ustalarla yeni oyuncuları eşleştir",
-        "ending": "İki topluluk da dört paltoyla doğaçlama yapıyor. Vadide koro şarkılarını söylüyor. Tepede seyirciler ellerine tutuşturulan kartlardan okuyor. Ertesi yaz iki yorum aynı festivalde buluşuyor."
+        "action": "Çanı vadideki koro şefine ver",
+        "ending": "Çanın sesiyle bütün koro susuyor. Sessizlikte kasketli adamın «Benim de adım Ali» dediğini en arkadan bile duyuyorlar. Tepede yazar yoklamayı ikinci Ali’de durduruyor. «İkisi de burada mı?» Aynı sıradan iki el kalkıyor. Öğretmen oyundan sonra sana sınıf listesini yolluyor. İki Ali’nin soyadlarının yanına birer ekmek çizmiş."
       },
       {
-        "action": "Yazarı tepedeki kasabaya gönder",
-        "ending": "Yazar tepede boşta kalan rolleri anlatıyor. Vadidekiler anlatıcı olmadan oynarken daha sessiz bir son keşfediyor. Oyunun basılı hâlinde iki son da yer alıyor. Yazar iki kasabaya da teşekkür ediyor."
+        "action": "Çanı tepedeki sınıfa gönder",
+        "ending": "Öğretmen her ismin ardından çanı sıradaki çocuğa uzatıyor. Son çocuk elinde çanla kalakalıyor. Kartında yine Ali yazıyor. Kasketli adam gelip adını kulağına fısıldayınca çocuk çanı on üçüncü kez çalıyor. Vadide yazar koronun uzattığı ses boyunca imza listesini elden ele dolaştırıyor. Şarkı bittiğinde listenin altına biri kurşun kalemle bir satır daha çekmiş."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "İki topluluğa ortak bir sahne işareti ver",
-      "action": "Kostümler hiç gelmese bile iki ekip de hangi işareti tanır?",
+      "goal": "Kasketli adamın sahneye girişini kurtar",
+      "action": "Hangi işareti iki tiyatronun kulisinden de alabilirsin?",
       "investigation": {
-        "clue": "İki suflör defterinin son sayfasında aynı eski kahve lekesi var. Kostüm sorumlusu sayfaları yan yana tutunca leke, kimsenin tek başına prova etmediği bir repliği çevreliyor.",
+        "clue": "Kapı kapalıyken prova yapıyorsun. Yargıcın son sorusu tahta kapıdan açıkça duyuluyor. Manşetli kolunu kaldırdığında kulisteki oyuncu hâlâ bekliyor.",
         "options": [
-          "Son girişten önce tekrarlanan repliği",
-          "Kayıp paltonun rengini"
+          "Yargıcın «Başka kim var?» sorusunu",
+          "Beyaz manşetin havaya kalkmasını"
         ],
         "answer": 0
       },
-      "discovery": "Yazar iki ekibin de ezbere bildiği bir cümlenin altını çiziyor. Son kelimeden sonraki susuşta her kasabada başka bir oyuncu sahneye girebilir.",
+      "discovery": "Soruyu duyan oyuncu kapıyı aralıyor. İçeri girmeden önce kasketini kapı aralığından uzatmayı deniyor. Kostümcü ikinci ekip için kendi kasketine un serpiyor.",
       "consequences": [
-        "Yeni oyuncular repliği birlikte söylüyor. İki salonda kahkaha farklı anlarda kopuyor ama fırtınadan önce iki perde de kapanıyor.",
-        "Tepede yazar repliği rüzgâra karşı söylüyor. Kulisten genç bir oyuncu, herkesin kesileceğini sandığı bölümle cevap veriyor."
+        "Tepede iki Ali, aralıktan çıkan kasketin içine kartlarını bırakıyor. Çırak savunmasını bitirirken yargıcın önünde aynı adı taşıyan iki ayrı kâğıt var.",
+        "Vadide kasket elden ele dolaşıp sahneye dönüyor. Korodakiler ceplerinden bir somun parası toplamış. Perde kapandığında fırıncı rolündeki oyuncu koşarak gerçek fırına yetişiyor."
       ]
     }
   },

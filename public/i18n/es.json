@@ -7687,46 +7687,51 @@
     "genre": "Estrategia",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Un teatro itinerante debe presentarse en dos ciudades la misma noche para mantener ambos lugares abiertos.",
-    "cast": "director de la empresa",
+    "summary": "Dos pueblos han vendido entradas para la misma función de esta noche. Tienes ocho actores, seis papeles y una sola campana.",
+    "cast": "Diriges una compañía de teatro de gira.",
     "scenes": [
-      "Un error de reserva sitúa la jugada final en el valle y en la cresta a las siete. El viaje entre ellos dura una hora. Tienes ocho actores para una obra con seis papeles hablantes y un conjunto de vestuario.",
-      "En taquilla se ha vendido dos veces la misma primera fila. En el valle los asientos pertenecen a un coro que actúa en bodas. En la cresta, una clase de escolares ha pasado una semana aprendiendo los nombres de los personajes de las imágenes del programa.",
-      "El dramaturgo permite que cuatro actores interpreten una versión más corta si el público aporta el coro. El coro del valle conoce las canciones. El público de Ridge nunca ha visto la obra.",
-      "El director coloca los disfraces de dos en dos en el suelo. El forro sencillo de un sirviente es casi del mismo color que la chaqueta del juez. La encargada del vestuario le da la vuelta a una manga y fija con alfileres un puño de papel en la costura. El trueno baja desde la cresta.",
-      "Una tormenta cancela la furgoneta de disfraces. La encargada de vestuario llega con un baúl de abrigos reversibles y una propuesta para contar la historia desde el punto de vista de los sirvientes."
+      "La chica de la taquilla te pasa dos entradas por debajo del cristal. Esta noche a las siete, primera fila, butaca doce. Las miras al trasluz. La marca de agua de una es un molino y la de la otra, una cabra montés. Los dos ayuntamientos han contratado la última función de la gira.",
+      "Del valle al pueblo de arriba hay una hora de camino. ¿Y si se retrasa una de las funciones? La maestra te dice que el último autobús sale de arriba a las ocho. En el valle, el coro que canta en las bodas tiene que estar en casa de la novia a las nueve. Han reservado toda la primera fila.",
+      "La obra se titula El decimotercer pan. Un panadero acusa de robo a su aprendiz. El muchacho jura que le dio el último pan al último obrero del turno de noche. El juez presenta una lista con doce firmas. El cuarto actor está a la puerta del juzgado, dándole vueltas entre las manos a una gorra cubierta de harina.",
+      "Quedan los dos guardias. En cada cambio de turno cantan a dúo. Uno toca la campana y el otro va diciendo los nombres de los obreros que cruzan el portón. A mitad de la canción el público se da cuenta de que dos primos se llaman igual. Uno firmó. El otro ni siquiera llegó a coger la pluma.",
+      "La autora acepta acortar la obra si el público hace de guardias. Formas dos repartos de cuatro actores. La encargada de vestuario descose los puños blancos de la única toga. Sujeta uno con alfileres a la chaqueta de cada juez. «A ver si tú puedes hacer lo mismo con la campana».",
+      "El director del coro te canta la primera estrofa por teléfono. En cuanto sostiene la última nota, dos actores se encaminan a la vez hacia la puerta. Al director le da la risa. «En las bodas aguantamos la nota hasta que la novia termina de bajar la escalera. Aquí, ¿quién nos va a dar la señal de cortar?»",
+      "La maestra te manda la grabación de un ensayo. Cada niño lee un nombre en una tarjeta. Cuando se repite un nombre, alguien grita desde el fondo del aula «¡Ese ya lo hemos dicho!». Ahí se acaba la grabación.",
+      "Donde falte la campana hará falta alguien que anuncie el cambio de turno. La autora tiene los dos libretos abiertos sobre las rodillas. «Yo hago guardia donde no haya campana. Tú dime qué va a hacer el público»."
     ],
-    "mechanic": "Asigna cuatro artistas a cada ciudad.",
+    "mechanic": "Consigue que en las dos salas se den cuenta de que hay un obrero más.",
     "tasks": [
-      "Decide qué deben entender los dos espectadores antes de la escena final."
+      "Deja los papeles de los guardias al público y divide la compañía.",
+      "Escucha la última nota del coro y cómo pasan lista en clase.",
+      "Elige adónde enviar la campana."
     ],
-    "dialogue": "¿Cómo dividirá la empresa?",
+    "dialogue": "¿Quién toca la campana y dónde hará guardia la autora?",
     "choices": [
       {
-        "action": "Emparejar a los veteranos con los recién llegados",
-        "ending": "Ambos grupos improvisan alrededor de los mismos cuatro abrigos. El coro del valle canta el coro mientras el público de la cresta lo lee en tarjetas escritas a mano. Las dos versiones se encuentran en un festival el verano siguiente."
+        "action": "Darle la campana al director del coro",
+        "ending": "A la primera campanada se calla todo el coro. Hasta en la última fila se oye al hombre de la gorra decir «Yo también me llamo Alí». Arriba, la autora interrumpe la lista al llegar al segundo Alí. «¿Están los dos?» En la misma fila se levantan dos manos. Después de la función la maestra te manda la lista de clase. Ha dibujado un pan junto al apellido de cada Alí."
       },
       {
-        "action": "Enviar al escritor cuesta arriba",
-        "ending": "El dramaturgo narra los papeles que faltan en la cresta. Los actores del valle actúan sin narrador y descubren un final más tranquilo. La edición publicada incluye ambos finales y acredita los dos pueblos."
+        "action": "Mandar la campana a la escuela",
+        "ending": "Después de cada nombre la maestra le pasa la campana al siguiente niño. El último duda. En su tarjeta vuelve a poner Alí. El hombre de la gorra se inclina y le susurra su nombre al oído. Suena la decimotercera campanada. En el valle, la autora hace circular la lista por la primera fila mientras el coro sostiene la nota. Al terminar la canción, alguien ha trazado a lápiz un renglón más."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Envía una señal a través de la colina",
-      "action": "¿Qué pueden reconocer ambos actores incluso si los disfraces nunca llegan?",
+      "goal": "Preparar la entrada del hombre de la gorra",
+      "action": "¿Qué señal llegará entre bastidores en ambos teatros?",
       "investigation": {
-        "clue": "Los dos libros con indicaciones comparten una vieja mancha de café en la última página. Cuando la encargada de vestuario los mantiene juntos, la mancha rodea una línea que nadie ha ensayado solo.",
+        "clue": "Ensayáis con la puerta cerrada. La última pregunta del juez se oye perfectamente a través de la madera. Cuando el juez alza el brazo con el puño blanco, el actor sigue esperando detrás de la puerta.",
         "options": [
-          "Una línea repetida dicha antes de la entrada final.",
-          "El color de un abrigo perdido"
+          "La pregunta del juez «¿Quién más está ahí?»",
+          "El puño blanco en alto"
         ],
         "answer": 0
       },
-      "discovery": "El escritor subraya una frase que ambos actores se saben de memoria. Una pausa tras la última palabra deja espacio para que entre un actor diferente en cada pueblo.",
+      "discovery": "Al oír la pregunta, el actor entreabre la puerta. Prueba a asomar primero la gorra. La encargada de vestuario espolvorea harina en la suya para el otro reparto.",
       "consequences": [
-        "Los recién llegados entregan la línea juntos. Dos espectadores se ríen en diferentes momentos pero ambas compañías llegan al telón antes de que estalle la tormenta.",
-        "En la colina, el escritor pronuncia la frase contra el viento. Entre bastidores, un joven actor responde con el papel que todos pensaban que tendría que ser eliminado."
+        "Arriba, los dos Alí meten sus tarjetas en la gorra que asoma por la rendija. Cuando el aprendiz termina de defenderse, el juez tiene delante dos tarjetas con el mismo nombre.",
+        "En el valle, la gorra pasa de mano en mano por la primera fila y vuelve al escenario. Los del coro han reunido dinero para un pan. En cuanto cae el telón, el actor que hace de panadero sale corriendo hacia la panadería."
       ]
     }
   },

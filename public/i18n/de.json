@@ -7687,46 +7687,51 @@
     "genre": "Strategie",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Ein Tourneetheater muss am selben Abend in zwei Städten auftreten, um beide Spielstätten geöffnet zu halten.",
-    "cast": "Firmendirektor",
+    "summary": "Zwei Orte haben für heute Abend dasselbe Stück gebucht. Du hast acht Leute für sechs Rollen und eine einzige Glocke.",
+    "cast": "Du leitest ein Tourneetheater.",
     "scenes": [
-      "Aufgrund eines Buchungsfehlers beginnt das letzte Spiel im Tal und auf dem Bergrücken um sieben Uhr. Die Fahrt zwischen ihnen dauert eine Stunde. Sie haben acht Schauspieler für ein Stück mit sechs Sprechrollen und einem Kostümsatz.",
-      "Die Abendkasse hat die gleiche erste Reihe zweimal verkauft. Im Tal gehören die Sitze einem Chor, der bei Hochzeiten auftritt. Auf dem Bergrücken hat eine Schulklasse eine Woche lang die Namen der Charaktere aus den Bildern des Programms gelernt.",
-      "Der Dramatiker lässt vier Schauspieler eine kürzere Fassung aufführen, wenn das Publikum den Refrain übernimmt. Der Talchor kennt die Lieder. Das Ridge-Publikum hat das Stück noch nie gesehen.",
-      "Der Regisseur legt die Kostüme paarweise auf den Boden. Das schlichte Futter eines Dieners hat fast die gleiche Farbe wie der Mantel des Richters. Die Garderobenmeisterin dreht einen Ärmel um und steckt eine Papiermanschette an die Naht. Donner rollt vom Bergrücken herab.",
-      "Ein Sturm bricht den Kostümtransporter ab. Die Garderobenmeisterin kommt mit einer Truhe voller Wendemäntel und dem Vorschlag, die Geschichte aus der Sicht der Diener zu erzählen."
+      "Die Kassiererin schiebt dir zwei Karten unter der Scheibe durch. Heute Abend um sieben, erste Reihe, Platz zwölf. Du hältst sie gegen das Licht. Im Wasserzeichen der einen Karte siehst du eine Wassermühle, in dem der anderen einen Steinbock. Beide Gemeinden haben den letzten Abend der Tournee gebucht.",
+      "Vom Tal hinauf ins Bergdorf fährt man eine Stunde. Könnte eine Vorstellung später anfangen? Oben fährt der letzte Bus um acht, sagt die Lehrerin. Unten muss der Hochzeitschor um neun bei der Braut sein. Der hat die ganze erste Reihe reserviert.",
+      "Das Stück heißt »Der dreizehnte Laib«. Ein Bäcker bezichtigt seinen Lehrling des Diebstahls. Der Junge schwört, er habe das letzte Brot dem letzten Arbeiter der Nachtschicht gegeben. Der Richter legt eine Liste mit zwölf Unterschriften vor. Der vierte Schauspieler steht an der Tür zum Gerichtssaal und dreht eine mehlbestäubte Mütze in den Händen.",
+      "Bleiben die beiden Wächter. Bei jeder Ablösung singen sie ein Duett. Einer läutet die Glocke, der andere ruft die Namen der Arbeiter aus, die durchs Tor kommen. Mitten im Lied merkt das Publikum, dass zwei Cousins denselben Vornamen haben. Einer hat unterschrieben. Der andere hatte den Stift nie in der Hand.",
+      "Die Autorin ist mit einer Kurzfassung einverstanden, wenn das Publikum die Wächter spielt. Du teilst das Ensemble in zwei Vierergruppen. Die Kostümbildnerin trennt die weißen Manschetten von der einzigen Richterrobe ab. Jedem Richter steckt sie eine an den Jackenärmel. »Und jetzt mach mir das mal mit der Glocke vor.«",
+      "Am Telefon singt dir der Chorleiter die erste Strophe vor. Als er den letzten Ton aushält, laufen gleich zwei deiner Leute zur Tür. Er lacht. »Bei Hochzeiten halten wir den Ton, bis die Braut die Treppe runter ist. Wer winkt uns denn hier ab?«",
+      "Die Lehrerin schickt dir eine Aufnahme von der ersten Probe. Jedes Kind liest einen Namen von einem Kärtchen ab. Als derselbe Name zum zweiten Mal fällt, ruft jemand von hinten: »Den hatten wir schon!« Da bricht die Aufnahme ab.",
+      "Wo die Glocke fehlt, muss jemand den Schichtwechsel ansagen. Die Autorin hat beide Textbücher auf den Knien. »Ich übernehme dort die Wache, wo es keine Glocke gibt. Sag mir nur, was die Leute im Saal vorhaben.«"
     ],
-    "mechanic": "Weisen Sie jeder Stadt vier Künstler zu.",
+    "mechanic": "Sorge dafür, dass in beiden Sälen der dreizehnte Arbeiter auffällt.",
     "tasks": [
-      "Entscheiden Sie, was die beiden Zuschauer vor der Schlussszene verstehen müssen."
+      "Überlass dem Publikum die Wächterrollen und teil das Ensemble auf.",
+      "Hör dir den Schluss der Strophe und den Namensaufruf der Klasse an.",
+      "Entscheide, wohin die Glocke geht."
     ],
-    "dialogue": "Wie werden Sie das Unternehmen aufteilen?",
+    "dialogue": "Wer läutet und wo hält die Autorin Wache?",
     "choices": [
       {
-        "action": "Bringen Sie Veteranen mit Neulingen zusammen",
-        "ending": "Beide Gruppen improvisieren um die gleichen vier Mäntel. Der Talchor singt den Refrain, während das Gratpublikum ihn von handgeschriebenen Karten vorliest. Die beiden Versionen treffen auf einem Festival im folgenden Sommer aufeinander."
+        "action": "Gib dem Chorleiter die Glocke",
+        "ending": "Beim Glockenschlag verstummt der ganze Chor. Bis in die letzte Reihe hört man den Mann mit der Mütze sagen: »Ich heiße auch Ali.« Oben unterbricht die Autorin beim zweiten Ali den Aufruf. »Sind denn beide da?« In derselben Reihe gehen zwei Hände hoch. Später schickt dir die Lehrerin die Klassenliste. Neben die Nachnamen der beiden Jungen hat sie je ein Brot gemalt."
       },
       {
-        "action": "Schicken Sie den Autor bergauf",
-        "ending": "Der Dramatiker erzählt die fehlenden Rollen auf dem Grat. Die Talschauspieler treten ohne Erzähler auf und entdecken ein ruhigeres Ende. Die veröffentlichte Ausgabe enthält sowohl Endungen als auch Credits der beiden Städte."
+        "action": "Schick die Glocke zur Schulklasse",
+        "ending": "Nach jedem Namen reicht die Lehrerin die Glocke ein Kind weiter. Der letzte Junge zögert. Auf seiner Karte steht wieder Ali. Der Mann mit der Mütze flüstert ihm seinen Namen ins Ohr. Zum dreizehnten Mal läutet die Glocke. Unten lässt die Autorin die Liste durch die Reihe gehen, solange der Chor den Ton hält. Am Ende des Liedes hat jemand mit Bleistift eine weitere Zeile gezogen."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Schicken Sie ein Signal über den Hügel",
-      "action": "Was können beide Darsteller erkennen, auch wenn die Kostüme nie eintreffen?",
+      "goal": "Gib dem Mann mit der Mütze ein Stichwort",
+      "action": "Welches Zeichen kommt in beiden Theatern hinter der Bühne an?",
       "investigation": {
-        "clue": "Die beiden Prompt-Bücher weisen auf der letzten Seite einen alten Kaffeefleck auf. Wenn die Garderobenmeisterin sie zusammenhält, umkreist der Fleck eine Linie, die niemand alleine einstudiert hat.",
+        "clue": "Ihr probt bei geschlossener Tür. Die letzte Frage des Richters dringt deutlich durch das Holz. Als er den Arm mit der weißen Manschette hebt, wartet der Schauspieler hinter der Tür immer noch.",
         "options": [
-          "Eine wiederholte Zeile vor dem endgültigen Eingang",
-          "Die Farbe eines fehlenden Mantels"
+          "Die Frage des Richters »Wer ist noch da?«",
+          "Die erhobene weiße Manschette"
         ],
         "answer": 0
       },
-      "discovery": "Der Autor unterstreicht einen Satz, den beide Darsteller auswendig kennen. Eine Pause nach dem letzten Wort lässt in jeder Stadt Raum für einen anderen Schauspieler.",
+      "discovery": "Auf die Frage hin öffnet der Schauspieler die Tür einen Spalt. Probehalber schiebt er erst die Mütze durch. Für die zweite Besetzung bestäubt die Kostümbildnerin ihre eigene Mütze mit Mehl.",
       "consequences": [
-        "Die Newcomer liefern gemeinsam die Linie. Zwei Zuschauer lachen zu unterschiedlichen Zeitpunkten, aber beide Ensembles erreichen den Vorhang, bevor der Sturm losbricht.",
-        "Auf dem Hügel spricht der Schriftsteller die Zeile in den Wind. Von den Kulissen aus antwortet ein junger Schauspieler mit der Rolle, von der alle dachten, sie müsste gestrichen werden."
+        "Oben stecken beide Alis ihre Karten in die Mütze, die im Türspalt auftaucht. Als der Lehrling ausgeredet hat, liegen vor dem Richter zwei Zettel mit demselben Namen.",
+        "Im Tal geht die Mütze durch die erste Reihe und kommt zurück auf die Bühne. Der Chor hat für ein Brot zusammengelegt. Sobald der Vorhang fällt, rennt der Darsteller des Bäckers zur nächsten Bäckerei."
       ]
     }
   },

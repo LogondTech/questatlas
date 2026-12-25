@@ -7687,46 +7687,51 @@
     "genre": "Strategia",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Un teatro itinerante deve esibirsi in due città nella stessa sera per mantenere aperte entrambe le sedi.",
-    "cast": "Direttore dell'azienda",
+    "summary": "Due paesi hanno venduto i biglietti per lo stesso spettacolo di stasera. Hai otto attori, sei parti e una campana sola.",
+    "cast": "Dirigi una compagnia teatrale in tournée.",
     "scenes": [
-      "Un errore di ammonizione fa slittare la giocata finale in valle e in cresta alle sette. Il viaggio tra di loro dura un'ora. Hai otto attori per uno spettacolo con sei ruoli parlanti e un set di costumi.",
-      "Il botteghino ha venduto due volte la stessa prima fila. Nella valle i sedili appartengono ad un coro che si esibisce ai matrimoni. Sul crinale una classe di scolari ha trascorso una settimana imparando i nomi dei personaggi delle immagini del programma.",
-      "Il drammaturgo consente a quattro attori di eseguire una versione più breve se il pubblico fornisce il coro. Il coro della valle conosce i canti. Il pubblico della Ridge non ha mai visto lo spettacolo.",
-      "Il regista dispone i costumi a coppie sul pavimento. La fodera semplice di un servitore è quasi dello stesso colore del mantello del giudice. L'amante del guardaroba rivolta una manica e appunta un polsino di carta alla cucitura. Il tuono rimbomba dal crinale.",
-      "Un temporale cancella il furgone dei costumi. La guardarobiera arriva con un baule di cappotti reversibili e la proposta di raccontare la storia dal punto di vista della servitù."
+      "La ragazza della biglietteria ti passa due biglietti sotto il vetro. Stasera alle sette, prima fila, posto dodici. Li guardi in controluce. In filigrana su uno c’è un mulino ad acqua, sull’altro uno stambecco. Tutti e due i comuni hanno prenotato l’ultima serata della tournée.",
+      "Dal fondovalle ci vuole un’ora per salire in paese. Si potrebbe ritardare una delle due recite? Lassù l’ultima corriera parte alle otto, dice la maestra. A valle, il coro che canta ai matrimoni è atteso a casa della sposa alle nove. Ha prenotato tutta la prima fila.",
+      "La commedia si intitola La tredicesima pagnotta. Un fornaio accusa di furto il suo garzone. Il ragazzo giura di aver dato l’ultima pagnotta all’ultimo operaio del turno di notte. Il giudice esibisce un foglio con dodici firme. Il quarto attore sta sulla porta dell’aula, rigirandosi tra le mani un berretto infarinato.",
+      "Restano i due guardiani. A ogni cambio di turno cantano a botta e risposta. Uno suona la campana e l’altro scandisce i nomi degli operai che varcano il cancello. A metà canzone il pubblico capisce che due cugini hanno lo stesso nome. Uno ha firmato. L’altro non ha nemmeno preso in mano la penna.",
+      "L’autrice accetta di accorciare il copione a patto che i guardiani li faccia il pubblico. Formi due gruppi di quattro attori. La costumista scuce i polsini bianchi dall’unica toga. Ne appunta uno sulla giacca di ciascun giudice. «Adesso prova tu a fare lo stesso con la campana.»",
+      "Al telefono il maestro del coro ti canta la prima strofa. Tiene l’ultima nota e due dei tuoi attori si avviano insieme verso la porta. Il maestro ride. «Ai matrimoni la teniamo finché la sposa non arriva in fondo alle scale. Qui chi ci fa cenno di smettere?»",
+      "La maestra ti manda la registrazione di una breve prova. Ogni bambino legge un nome da un cartoncino. Appena un nome si ripete, dal fondo dell’aula qualcuno grida «Quello l’abbiamo già detto!» La registrazione finisce lì.",
+      "Dove manca la campana ci vorrà qualcuno che annunci il cambio di turno. L’autrice tiene aperti sulle ginocchia i due copioni. «Faccio la guardia io dove non c’è la campana. Dimmi solo cosa mi devo aspettare dalla platea.»"
     ],
-    "mechanic": "Assegna quattro artisti a ciascuna città.",
+    "mechanic": "Fa’ in modo che in entrambe le sale il pubblico si accorga del tredicesimo operaio.",
     "tasks": [
-      "Decidi cosa devono capire i due spettatori prima della scena finale."
+      "Affida le parti dei guardiani al pubblico e dividi la compagnia.",
+      "Ascolta l’ultima nota del coro e l’appello dei bambini.",
+      "Decidi dove mandare la campana."
     ],
-    "dialogue": "Come dividerete la società?",
+    "dialogue": "Chi suonerà la campana e dove farà la guardia l’autrice?",
     "choices": [
       {
-        "action": "Abbina i veterani ai nuovi arrivati",
-        "ending": "Entrambi i gruppi improvvisano attorno alle stesse quattro mani. Il coro della valle canta il ritornello mentre il pubblico del crinale lo legge da cartoncini scritti a mano. Le due versioni si incontrano ad un festival l'estate successiva."
+        "action": "Affida la campana al maestro del coro",
+        "ending": "Al primo rintocco il coro tace di colpo. Fino in fondo alla sala si sente l’uomo col berretto dire «Mi chiamo Ali anch’io». Lassù l’autrice ferma l’appello al secondo Ali. «Ci sono tutti e due?» Nella stessa fila si alzano due mani. A fine spettacolo la maestra ti manda l’elenco della classe. Accanto al cognome di ciascuno dei due Ali ha disegnato una pagnotta."
       },
       {
-        "action": "Manda lo scrittore in salita",
-        "ending": "Il drammaturgo racconta i ruoli mancanti sul crinale. Gli attori della valle si esibiscono senza narratore e scoprono un finale più tranquillo. L'edizione pubblicata include sia i finali che i titoli di coda delle due città."
+        "action": "Manda la campana ai bambini",
+        "ending": "Dopo ogni nome la maestra passa la campana al bambino successivo. L’ultimo esita. Sul suo cartoncino c’è scritto di nuovo Ali. L’uomo col berretto si china e gli sussurra il proprio nome all’orecchio. La campana suona per la tredicesima volta. A valle l’autrice fa passare il foglio delle firme lungo la fila mentre il coro tiene la nota. Alla fine del canto qualcuno ha tracciato una riga in più a matita."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Invia un segnale attraverso la collina",
-      "action": "Cosa possono riconoscere entrambi i cast anche se i costumi non arrivano mai?",
+      "goal": "Prepara l’entrata dell’uomo col berretto",
+      "action": "Quale segnale arriverà dietro le quinte di entrambi i teatri?",
       "investigation": {
-        "clue": "I due libri di testo condividono una vecchia macchia di caffè sull'ultima pagina. Quando la guardarobiera li tiene uniti, la macchia circonda una linea che nessuno ha provato da solo.",
+        "clue": "Provate a porta chiusa. L’ultima domanda del giudice si sente benissimo attraverso il legno. Quando il giudice alza il braccio con il polsino bianco, l’attore dietro la porta è ancora lì che aspetta.",
         "options": [
-          "Una frase ripetuta pronunciata prima dell'ingresso finale",
-          "Il colore di un cappotto mancante"
+          "La domanda del giudice «Chi altro c’è?»",
+          "Il polsino bianco che si alza"
         ],
         "answer": 0
       },
-      "discovery": "Lo scrittore sottolinea una frase che entrambi i cast conoscono a memoria. Una pausa dopo l'ultima parola lascia spazio all'ingresso di un attore diverso in ogni città.",
+      "discovery": "Alla domanda del giudice l’attore socchiude la porta. Prova a far spuntare prima il berretto. Per il secondo gruppo la costumista infarina il suo.",
       "consequences": [
-        "I nuovi arrivati consegnano la linea insieme. Due pubblici ridono in momenti diversi, ma entrambe le compagnie raggiungono il sipario prima che scoppi la tempesta.",
-        "Sulla collina lo scrittore pronuncia il verso al vento. Dietro le quinte un giovane attore risponde con la parte che tutti pensavano dovesse essere tagliata."
+        "In paese i due Ali infilano i cartoncini nel berretto che spunta dalla porta. Quando il garzone finisce di difendersi, il giudice ha davanti due biglietti con lo stesso nome.",
+        "A valle il berretto fa il giro della prima fila e torna sul palco. I coristi hanno raccolto i soldi per una pagnotta. Appena cala il sipario l’attore che interpreta il fornaio corre al forno vero."
       ]
     }
   },

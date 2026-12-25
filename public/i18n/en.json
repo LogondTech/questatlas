@@ -7681,52 +7681,57 @@
   },
   {
     "id": "two-casts",
-    "title": "Two casts for one stage",
+    "title": "One play, two casts",
     "category": "strategy",
     "genres": [],
     "genre": "Strategy",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "A touring theatre must perform in two towns on the same evening to keep both venues open.",
-    "cast": "Company director",
+    "summary": "Two towns have sold tickets for the same play tonight. You have eight actors, six parts and one bell to go round.",
+    "cast": "You run a touring theatre company.",
     "scenes": [
-      "A booking error puts the final play in the valley and on the ridge at seven. Travel between them takes an hour. You have eight actors for a play with six speaking roles and one set of costumes.",
-      "The box office has sold the same front row twice. In the valley the seats belong to a choir that performs at weddings. On the ridge a class of schoolchildren has spent a week learning the names of the characters from the pictures in the programme.",
-      "The playwright allows four actors to perform a shorter version if the audience supplies the chorus. The valley choir knows the songs. The ridge audience has never seen the play.",
-      "The director lays the costumes in pairs on the floor. A servant's plain lining is almost the same colour as the judge's coat. The wardrobe mistress turns a sleeve inside out and pins a paper cuff to the seam. Thunder rolls down from the ridge.",
-      "A storm cancels the costume van. The wardrobe mistress arrives with a trunk of reversible coats and a proposal to tell the story from the servants’ point of view."
+      "The box office clerk slips two tickets under the glass. Tonight at seven, front row, seat twelve. You hold them up to the light. One has a watermill for a watermark, the other a mountain goat. Both town councils have booked the last night of the tour.",
+      "It takes an hour to drive up from the valley. Could one show start a little later? The teacher on the hill says the last bus leaves at eight. Down in the valley the wedding choir is due at the bride’s house at nine. They’ve booked the entire front row.",
+      "The play is called The Thirteenth Loaf. A baker accuses his apprentice of theft. The boy swears he handed the last loaf to the last man on the night shift. The judge produces a list bearing twelve signatures. The fourth actor stands at the courtroom door, turning a floury cap round and round in his hands.",
+      "The other two parts are the watchmen. At each change of shift they sing a duet. One rings a bell while the other calls out the names of the men coming through the gate. Halfway through the song it dawns on the audience that two cousins go by the same name. One signed the list. The other never got near the pen.",
+      "The playwright agrees to a shorter version if the audience will play the watchmen. You split the company into two casts of four. The wardrobe mistress unpicks the white cuffs of your only judicial robe and pins one to the jacket of each judge. ‘Now let’s see you do that with the bell.’",
+      "The choirmaster sings the first verse down the phone. As he holds the last note two of your actors make for the door at once. He laughs. ‘At weddings we hold that note till the bride gets down the stairs. Who’s going to cut us off?’",
+      "The teacher sends you a recording of a quick rehearsal. Each child reads a name off a card. The second time the same name comes up, a voice at the back shouts, ‘We’ve had him!’ The recording stops there.",
+      "Whichever cast goes without the bell will need somebody to start the shift. The playwright has both scripts open on her lap. ‘I’ll take the watch wherever there’s no bell. Just tell me what to expect from the house.’"
     ],
-    "mechanic": "Assign four performers to each town.",
+    "mechanic": "Help both audiences spot the thirteenth worker.",
     "tasks": [
-      "Decide what the two audiences must understand before the final scene."
+      "Give the audience the watchmen’s parts and divide the cast.",
+      "Listen to the choir’s last note and the class taking the roll.",
+      "Decide which town gets the bell."
     ],
-    "dialogue": "How will you divide the company?",
+    "dialogue": "Who rings the bell and where does the playwright stand watch?",
     "choices": [
       {
-        "action": "Pair veterans with newcomers",
-        "ending": "Both groups improvise around the same four coats. The valley choir sings the chorus while the ridge audience reads it from handwritten cards. The two versions meet at a festival the following summer."
+        "action": "Give the bell to the choirmaster",
+        "ending": "At the stroke of the bell the choir falls silent. Even in the back row they can hear the man in the cap say, ‘My name’s Ali too.’ On the hill the playwright stops the roll at the second Ali. ‘Are they both here?’ Two hands go up in the same row. The teacher sends you the class register after the show. She’s drawn a loaf beside each boy’s surname."
       },
       {
-        "action": "Send the writer uphill",
-        "ending": "The playwright narrates the missing roles on the ridge. The valley actors perform without a narrator and discover a quieter ending. The published edition includes both endings and credits the two towns."
+        "action": "Send the bell up to the school",
+        "ending": "After each name the teacher passes the bell to the next child. The last boy hesitates, bell in hand. His card says Ali again. The man in the cap leans over and whispers his name in the boy’s ear. The bell rings for the thirteenth time. In the valley the playwright passes the list along the row as the choir holds its note. By the time the song ends someone has ruled an extra line in pencil."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Send a cue across the hill",
-      "action": "What can both casts recognise even if the costumes never arrive?",
+      "goal": "Give the man in the cap a cue",
+      "action": "Which cue will work backstage in both theatres?",
       "investigation": {
-        "clue": "The two prompt books share an old coffee stain across the last page. When the wardrobe mistress holds them together the stain circles a line nobody has rehearsed alone.",
+        "clue": "Try the scene with the door shut. The judge’s last question carries clearly through the wood. When the judge raises a white cuff the actor in the wings is still waiting.",
         "options": [
-          "A repeated line spoken before the final entrance",
-          "The colour of a missing coat"
+          "The judge asking ‘Who else is there?’",
+          "The raised white cuff"
         ],
         "answer": 0
       },
-      "discovery": "The writer underlines a sentence both casts know by heart. A pause after the last word leaves room for a different actor to enter in each town.",
+      "discovery": "At the question the actor opens the door a crack. He tries poking his cap through first. The wardrobe mistress dusts her own cap with flour for the other cast.",
       "consequences": [
-        "The newcomers deliver the line together. Two audiences laugh at different moments but both companies reach the curtain before the storm breaks.",
-        "On the hill the writer speaks the line into the wind. From the wings a young actor answers with the part everyone thought would have to be cut."
+        "On the hill both Alis slip their cards into the cap as it appears in the gap. By the time the apprentice rests his case the judge has two slips of paper bearing the same name.",
+        "In the valley the cap goes round the front row and comes back on stage. The singers have chipped in enough for a loaf. At curtain down the actor playing the baker makes a dash for the real bakery."
       ]
     }
   },
