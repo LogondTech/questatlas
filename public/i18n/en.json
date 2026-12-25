@@ -633,49 +633,55 @@
     "genre": "Space",
     "year": 2017,
     "minutes": 30,
-    "summary": "After thirteen years at Saturn, the Cassini team deliberately sent a working spacecraft into the planet. The reason lay on the moons it had explored.",
-    "cast": "Cassini, Huygens",
-    "mechanic": "Pause after each scene. Record what you know at that point and discuss the next step before reading the outcome.",
+    "summary": "Cassini photographed the night side of Saturn where it would enter the atmosphere the following day. After the picture came down, the team kept listening at the Canberra antenna. The final readings would come from gas above the clouds the camera had seen.",
+    "cast": "Cassini’s flight controllers, the Huygens science team and the people operating the Deep Space Network antenna in Canberra. The players assemble the last day’s handover using NASA and JPL records.",
+    "mechanic": "Split the navigation, imaging and reception logs among three players. Bring them together for handover and identify the question each record can answer.",
     "scenes": [
-      "Cassini entered orbit around Saturn in 2004. It released the European probe Huygens toward Titan and repeatedly passed the small moon Enceladus. Instruments detected material erupting from beneath the icy surface of Enceladus, evidence of an ocean hidden below.",
-      "On earlier passes the spacecraft had flown through the spray itself. Grains of ice could reach a detector in space without a drill ever touching the moon. That connection worked both ways. A spacecraft left drifting for years could eventually carry material from Earth to the very place it had sampled.",
-      "As fuel ran low, the team faced a problem. An uncontrolled spacecraft might eventually hit a moon where conditions could support life. A close pass by Titan redirected Cassini into a sequence of 22 dives between Saturn and its rings.",
-      "During the dives the pull of Saturn and its rings changed the speed of the spacecraft by tiny amounts. On Earth those changes appeared as shifts in the radio frequency. The same link that carried the last pictures home could also help weigh the rings.",
-      "On 15 September 2017 the antenna stayed pointed at Earth as Cassini entered the atmosphere. Thrusters fought the growing resistance until they could no longer keep the craft steady. The signal vanished. The spacecraft broke apart high above the clouds."
+      "14 September 2017, 19:59 UTC. Cassini’s wide-angle camera looks towards Saturn’s night side. Light reflected from the rings picks out the clouds below. The spacecraft is about 634,000 kilometres from the planet when it takes the picture. Somewhere in that frame is the point where it will enter the atmosphere the next day. In the log, record this as the time of the exposure aboard Cassini. There is a separate line for reception on Earth.",
+      "When Cassini entered orbit around Saturn in 2004 it was carrying the European Space Agency’s Huygens probe. Huygens descended through Titan’s atmosphere in 2005. Cassini’s observations over the following years revealed seas of methane on Titan’s surface. At the south pole of another moon, Enceladus, something very different was visible. Jets of ice and water vapour were escaping into space.",
+      "Cassini flew through the plumes and measured material from the jets. Those findings, together with other measurements, strengthened the case for an ocean beneath the ice. For the next mission to sample the material, the origin of every trace would matter. Scientists would need to know if what they measured came from the moon itself.",
+      "As propellant ran low, the team’s ability to adjust Cassini’s orbit in the long term diminished. The moons’ gravity could alter even a carefully planned trajectory over the years. To avoid any future collision with Titan or Enceladus, controllers chose an orbit that would end in Saturn’s atmosphere. Some of the manoeuvring could be done with Titan’s gravity.",
+      "On 22 April 2017 Cassini made a close pass by Titan. Its gravity steered the spacecraft into the gap, about two thousand kilometres wide, between Saturn and the inner edge of its rings. The orbit brought Cassini back through that gap a week later. Over the following months it passed through twenty-two times, sometimes nearer the inner edge of the rings and sometimes grazing the outermost layers of the atmosphere.",
+      "To measure the mass of the rings, ground antennas sent radio signals to Cassini. Small shifts in the returning radio frequency showed changes in how fast the spacecraft was moving relative to Earth. From inside the rings, the measurements gave the science team a way to distinguish their gravity from Saturn’s. To use those numbers the team had to know where Cassini was on each pass.",
+      "On 12 September Cassini passed Titan one more time, at an altitude of about 119,000 kilometres above its surface. A slight deflection was enough to put the nearest point of Cassini’s orbit inside Saturn’s atmosphere. Once the Earth link was restored, the navigators checked the trajectory against the incoming data. Keep the close pass in April and the distant one in September on separate lines in your log.",
+      "After sending the last photograph from 14 September, Cassini would take no more pictures. On the final approach it held its antenna towards Earth. The priority was to transmit readings from the mass spectrometer as it sampled the atmosphere. As the gas grew denser, the small thrusters worked harder to hold the spacecraft steady. When they could no longer keep up, the antenna turned away from Earth.",
+      "On 15 September the Canberra antenna caught the signal for the last time. The reception log on Earth put it at about 11:55 UTC. The radio waves had spent time crossing the distance from Saturn. Your log already has a line for the last exposure. Add separate entries for the gases measured by Cassini, the spacecraft’s attitude and the end of the signal at the receiver."
     ],
     "tasks": [
-      "Why did discovering an ocean change the plan for the end of the mission?"
+      "Explain why the material sampled at Enceladus makes it important to preserve the site for future missions.",
+      "Plot the two encounters with Titan in April and September as separate changes to the orbit.",
+      "Enter the last exposure, the last atmospheric measurements and the end of reception in Canberra on three separate lines."
     ],
-    "dialogue": "Why did discovering an ocean change the plan for the end of the mission?",
+    "dialogue": "Which record will open the handover? Will you explain how Cassini was steered away from the moons it studied, or how the last readings from Saturn reached Earth?",
     "choices": [
       {
-        "action": "Up close",
-        "ending": "For scientists studying the moons, destroying the spacecraft reduced the chance that organisms carried from Earth might contaminate a future investigation."
+        "action": "Trace the decision that protected the moons",
+        "ending": "On one side of the page, mark the plumes at the south pole of Enceladus. On the other, draw the orbit ending at Saturn. Use separate arrows for the Titan passes and record where Cassini went after each one. The next sampling team can see how the mission ruled out any later impact by Cassini on the worlds it had explored."
       },
       {
-        "action": "In perspective",
-        "ending": "For researchers studying Saturn, the last orbit offered a rare opportunity. Instruments sampled gases directly and transmitted their measurements before the spacecraft was lost."
+        "action": "Reconstruct the last data received",
+        "ending": "Give the photograph of the night side its exposure time. At the end of the log, put Canberra’s reception time. Between them, list the mass spectrometer readings and the telemetry on the direction the antenna was pointing. The next team can find the composition of the gas in one record and the reason the signal stopped in another."
       }
     ],
-    "source": "https://en.wikipedia.org/wiki/Cassini%E2%80%93Huygens",
+    "source": "https://science.nasa.gov/mission/cassini/grand-finale/overview/",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
     "genres": [],
     "sideQuest": {
-      "goal": "Identify the moon that changed the trajectory",
-      "action": "Whose gravity helped put Cassini on its final course?",
+      "goal": "Distinguish the two Titan encounters",
+      "action": "Which pass set up the twenty-two dives between Saturn and the rings?",
       "investigation": {
-        "clue": "A tank running low does not stop a spacecraft in orbit. It takes away the ability to choose where the next close encounter will lead.",
+        "clue": "In the April record there are still weeks of passes ahead. In the September record the navigation team is confirming where the spacecraft will enter the atmosphere three days later.",
         "options": [
-          "The Moon that orbits Earth",
-          "Titan"
+          "The distant pass on 12 September",
+          "The close pass on 22 April"
         ],
         "answer": 1
       },
-      "discovery": "A close encounter with Titan changed the path of the spacecraft. The team could use gravity for a turn that would otherwise consume precious fuel.",
+      "discovery": "The close pass in April put Cassini on the path through the gap. The distant September pass changed where Cassini would end that tour and descend into Saturn.",
       "consequences": [
-        "The last approach now begins at a moon rather than at the edge of the atmosphere. The decisive turn came long before the signal stopped.",
-        "Titan appears twice in the account, as a world worth protecting and as the means of directing the spacecraft away from it."
+        "Add both dates to the drawing. The weeks of science orbits and the manoeuvre that prevented a later collision with a moon now have separate arrows.",
+        "In the handover, link the radio measurements for the rings’ mass to the weekly passes. Link the gas readings to the final dive. The antenna received both sets of data, and each describes a different physical event."
       ]
     }
   },

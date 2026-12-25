@@ -83,10 +83,11 @@ Her senaryoda en az beş sahne, ana görevler, bir yan görev ve iki sonuç vard
 
 ### Uzun senaryoların dil incelemesi
 
-Aşağıdaki öykülerde Türkçe, İngilizce, Almanca, Fransızca, İtalyanca, İspanyolca ve Arapça metinler sahne sahne karşılaştırıldı. Her öykünün üç ana görevi, yan görevin sonucu ve iki finali birlikte ele alındı. Kalan 102 öykünün uzun sürümleri ve dil incelemeleri henüz tamamlanmadı. Bağımsız ana dil editörü onayı alınmadı.
+Aşağıdaki öykülerde Türkçe, İngilizce, Almanca, Fransızca, İtalyanca, İspanyolca ve Arapça metinler sahne sahne karşılaştırıldı. Her öykünün üç ana görevi, yan görevin sonucu ve iki finali birlikte ele alındı. Kalan 101 öykünün uzun sürümleri ve dil incelemeleri henüz tamamlanmadı. Bağımsız ana dil editörü onayı alınmadı.
 
 | Öykü | İncelemede izlenen ayrıntı |
 | --- | --- |
+| [Cassini’nin son dalışı](https://questatlas.pages.dev/tr/stories/cassini-finale/) | İki Titan geçişi, 22 yörünge, son fotoğraf ve Canberra’daki sinyal kaydı |
 | [Hubble’a gözlük](https://questatlas.pages.dev/tr/stories/hubble-repair/) | Beş uzay yürüyüşü, WFPC2 ve COSTAR’ın ayrı ışık yolları ve M100 karşılaştırması |
 | [Mars’ta ilk tekerlek izleri](https://questatlas.pages.dev/tr/stories/mars-pathfinder/) | Üç Mars gününün görüntüleri, hava yastığı olukları ve Barnacle Bill ölçümü |
 | [Voyager 2 · Neptün’den son dönüş](https://questatlas.pages.dev/tr/stories/voyager-2/) | Beş saat arayla iki geçiş, görüntülerin alım saati ve sekiz saatlik komut döngüsü |
@@ -151,6 +152,7 @@ Gizlilik ve çerez sayfaları geliştirme aşamasındaki uygulamayı açıklar. 
 - Voyager 2 için [NASA uçuş kronolojisi](https://www.nasa.gov/history/30-years-ago-voyager-2-explores-neptune/) ve [NASA/JPL Triton görüntüsü](https://science.nasa.gov/photojournal/triton/) kullanıldı. Oyun hesabında sinyalin bir yönde yaklaşık dört saat sürdüğü ve görüntünün çekilir çekilmez yollandığı varsayılır.
 - Hubble için [NASA STS-61 görev özeti](https://www.nasa.gov/mission/sts-61/) ve [M100 karşılaştırmasının ilk yayını](https://science.nasa.gov/missions/hubble/picture-perfect-hubbles-new-improved-optics-probe-the-core-of-a-distant-galaxy/) kullanıldı. Sergi çizimleri, kameranın kendi düzeltmesini ve COSTAR’ın üç ayrı ışık yolunu gösteren oyun görevleridir.
 - Pathfinder için [NASA görev kaydı](https://science.nasa.gov/mission/mars-pathfinder/), [kapalı rampa](https://science.nasa.gov/photojournal/airbags-and-sojourner-rover/), [hava yastıklarının oluşturduğu oluklar](https://science.nasa.gov/photojournal/lander-airbags-and-martian-terrain/), [açık arka rampa](https://science.nasa.gov/photojournal/pathfinder-rear-ramp/) ve [gezicinin tekerlek izleri](https://science.nasa.gov/photojournal/rover-tracks/) karşılaştırıldı.
+- Cassini’nin son dalışı için [NASA görev özeti](https://science.nasa.gov/mission/cassini/grand-finale/overview/), [12 Eylül Titan geçişi](https://www.jpl.nasa.gov/news/cassini-makes-its-goodbye-kiss-flyby-of-titan/), [son fotoğraf](https://science.nasa.gov/photojournal/impact-site-cassinis-final-image/), [Canberra alım kaydı](https://www.nasa.gov/news-release/nasas-cassini-spacecraft-ends-its-historic-exploration-of-saturn/) ve [halka kütlesi ölçümü](https://www.jpl.nasa.gov/news/nasas-cassini-data-show-saturns-rings-relatively-new/) kullanıldı.
 - [NASA görev kaydı](https://www.nasa.gov/mission/apollo-13/) ve [görev ayrıntıları](https://www.nasa.gov/missions/apollo/apollo-13-mission-details/) Apollo 13 anlatısının tarihleri ve filtre uyarlaması için kullanıldı.
 - Bilim kurgu için [The Time Machine](https://www.gutenberg.org/ebooks/35) içindeki küçük fiziksel belirtiler ve [Outer Wilds](https://www.mobiusdigitalgames.com/outer-wilds.html) tanıtımındaki zaman döngüsü incelendi. Yankı İstasyonu'nda saatin camına vurmak kimliğe dair bir ipucu verir.
 - Korku için [The Tell-Tale Heart](https://www.gutenberg.org/ebooks/2148) içindeki ses tekrarları ve [DREDGE](https://www.dredge.game/) tanıtımındaki denizcilik işleri incelendi. Sis Nöbeti’nde çay kaşığının sesi gerçeküstü bir konuşmayı başlatır.
