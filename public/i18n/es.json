@@ -7912,46 +7912,52 @@
     "genre": "Ficción",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "El último cine de la ciudad ha vendido su proyector. Llega una familia con una película que han esperado cuarenta años para ver.",
-    "cast": "Dueño del cine",
+    "summary": "Ayer vendiste el último proyector del cine. Hoy una mujer y sus dos hijos se presentan con una lata de película que ha tardado cuarenta años en llegar del pueblo.",
+    "cast": "El cine es tuyo. Esta noche entregas las llaves.",
     "scenes": [
-      "La película muestra una boda en un pueblo que ahora se encuentra al otro lado de la frontera. La novia ha venido con sus hijos adultos. Quiere que vean bailar a su padre antes de que un accidente cambiara su forma de caminar.",
-      "El hijo mayor recuerda que su padre medía cada viaje por el número de bancos que había a lo largo del camino. En casa hay una fotografía suya sentado en cada una. La novia pasa el film entre sus dedos hasta encontrar la perforación que reparó la noche de la boda.",
-      "Explica que el comprador recogió el proyector ayer. El hijo menor sostiene la película contra la señal de salida. En cada pequeño cuadro, su padre parece inclinarse más hacia la cámara.",
-      "Los hermanos mantienen la tira tensa entre ellos. Un empalme ha acortado el baile en varios pasos. A un lado de la unión cuelga abierta la chaqueta de su padre. Por el otro, brilla detrás de él y la novia se ha cruzado hacia su otro brazo.",
-      "La novia recuerda el siguiente movimiento. Se quita los zapatos y te pide que bajes el biombo de lino. Sus hijos apartan la primera fila de sillas."
+      "Despegas del cristal de la taquilla el cartel de «Se venden butacas». La mujer que espera fuera señala a sus hijos el precio de la entrada que ha quedado a la vista. «Eso costaba. Vuestro padre cargaba con dos cajas de melocotones cada sábado para poder sentarse aquí conmigo».",
+      "En la lata figura la fecha de su boda. En el pueblo, hoy al otro lado de la frontera, su tío empalmaba las películas de todas las bodas y las proyectaba seguidas en el cine de verano. El mes pasado su nieta separó los rollos. Era difícil saber de quién era cada boda por las caras de las novias. La mujer reconoció la codera que su madre le había cosido al novio en la chaqueta.",
+      "Cuando explicas que ayer vinieron a recoger el proyector, el hijo menor cierra la lata. Su madre apoya la mano en la tapa. «Espera. Ahí hay luz». Señala el letrero luminoso de la salida.",
+      "Encuentras una lupa en el cajón de la mesa de montaje. Sujetas la película por los bordes y la deslizas sobre el cristal iluminado. Un hombre se ha desabrochado la chaqueta y se inclina hacia la cámara. En el codo izquierdo lleva una media luna de tela un tono más claro que la manga.",
+      "«Papá nunca se agacha así», dice el mayor. Desde el accidente su padre mide las distancias en bancos. Dos de casa a la farmacia, tres de allí al mar. Un verano los hermanos lo fotografiaron sentado en cada banco y colocaron las fotos en un álbum siguiendo el orden del paseo.",
+      "Nada más pasar un empalme, los faldones de la chaqueta vuelan hacia atrás. Un fotograma antes, la novia iba del brazo izquierdo del hombre. Ahora está a su derecha. Pasas una y otra vez por el empalme. Hace años el tío debió de cortar un trozo de película estropeado y pegar los dos extremos.",
+      "«Vamos a llamar a papá». El pequeño pone el altavoz. Al otro lado de la línea suena la sirena de un ferri. «¿Dónde estás, papá?» «En el tercer banco. ¿Qué pasa? ¿Se me ha vuelto a romper la chaqueta?»",
+      "La mujer se ríe. «¿Te acuerdas de aquella vuelta?» Él se lo piensa. «¿De cuál? ¿De cuando pasaste tú por debajo de mi brazo o de cuando pasé yo por debajo del tuyo?» Ella vuelve a mirar por la lupa. «¿Llevo cuarenta años contándolo al revés?»",
+      "Entre el tercer banco y la puerta del cine solo hay una cuesta. El mayor va a buscar a su padre. Bajas la pantalla de lino. La mujer se quita los zapatos y los deja entre dos butacas de la primera fila. «Si hay algo que se nos ha olvidado a los dos, deja un hueco»."
     ],
-    "mechanic": "Inspeccione los cuadros en secuencia.",
+    "mechanic": "Distingue los pasos que se ven en la película de los que recuerda la pareja.",
     "tasks": [
-      "Pídele a la novia que describa la música."
+      "Localiza el brazo izquierdo del novio por la codera.",
+      "Fíjate en qué lado está la novia antes y después del empalme.",
+      "Escucha por teléfono cómo fueron las dos vueltas."
     ],
-    "dialogue": "¿Cómo mostrarás el baile que falta?",
+    "dialogue": "Con la familia al completo, ¿cómo mostrarás la vuelta que falta?",
     "choices": [
       {
-        "action": "Usa la pantalla como teatro de sombras",
-        "ending": "Una lámpara de trabajo proyecta su sombra sobre la ropa. Sus hijos copian los pasos hasta que tres siluetas se inclinan juntas hacia el público. Vendes las sillas la semana siguiente pero te quedas con la pantalla."
+        "action": "Montar un teatro de sombras tras la pantalla",
+        "ending": "Reúnes a la familia detrás de la tela y enciendes el foco de trabajo. Desde una butaca el padre mira las sombras de sus hijos. «Que uno de los dos me dé la mano». El pequeño se sienta a su lado. Sin levantarse, el padre alza la mano de su hijo. La mujer pasa por debajo y luego tiende su propio brazo. Su marido agacha la cabeza. Nadie recuerda cuántos pasos hubo entre las dos vueltas. Por un instante solo hay dos manos en la pantalla."
       },
       {
-        "action": "Proyectar los marcos individuales",
-        "ending": "Un visor de diapositivas prestado amplía cada cuadro de la pared. La novia marca el ritmo en tu escritorio. Sus hijos descubren que su padre había estado bailando hacia un niño pequeño justo fuera de la imagen."
+        "action": "Ampliar los dos fotogramas que se conservan",
+        "ending": "El fotógrafo de al lado te presta un escáner de película. Prendes dos ampliaciones a la tela dejando entre ellas sitio para una tercera. En una esquina de la primera una mano pequeña tira del bajo de la chaqueta. «Tu hermana», dice la mujer. El marido hace una foto con el móvil y se la manda a su hermana. La respuesta llega antes de que entregues las llaves. «Había escondido dos almendras garrapiñadas en su bolsillo. Estaba intentando recuperarlas»."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Restaurar el ritmo del baile.",
-      "action": "¿Qué puede decirte cuando la novia cambió de dirección entre dos fotogramas supervivientes?",
+      "goal": "Encuentra la pausa antes de la vuelta",
+      "action": "¿Cómo puedes comprobar en qué momento cambió de dirección la novia?",
       "investigation": {
-        "clue": "El dobladillo del lienzo lleva una leve línea de polvo del antiguo escenario. La novia prueba el suelo a su lado, moviendo un pie hacia adelante y hacia atrás hasta que una tabla emite un crujido familiar.",
+        "clue": "La mujer desliza el pie adelante y atrás sobre el escenario. Se detiene al crujir una tabla. «Aquí nos paramos aquella noche». En el plano de la sala se ven siete filas de butacas frente al escenario.",
         "options": [
-          "El número de asientos vacíos.",
-          "Los pasos que ella recuerda bailando."
+          "Contar las filas de butacas",
+          "Pedirle que repita el paso de memoria"
         ],
         "answer": 1
       },
-      "discovery": "Golpea dos veces con el talón y descansa en el tercer tiempo. En el espacio entre las fotografías su pareja debió girarse para dejarla pasar.",
+      "discovery": "Da dos golpes con el talón. Al tercer tiempo deja el pie en el aire. En esa pausa levanta el brazo para que pase su marido.",
       "consequences": [
-        "La familia se une detrás del biombo. Durante un turno, la sombra de un nieto encaja exactamente dentro de la parte que falta del baile.",
-        "Mantienes el segundo cuadro por un tiempo extra. La novia se sitúa delante de la imagen y finaliza el giro con los ojos cerrados."
+        "Cuando ella se detiene al tercer tiempo el padre mantiene la cabeza agachada. «¡Ahora!», gritan los dos hijos a la vez. El padre se endereza y hace una reverencia. A la segunda ya no hace falta que le avisen.",
+        "Los hijos fotografían a su madre justo cuando se detiene. Colgáis la foto en el hueco entre los dos fotogramas. Al dorso, el padre escribe la fecha de hoy y debajo añade «Esta parte la hemos encontrado esta noche»."
       ]
     }
   }

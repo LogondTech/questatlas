@@ -7912,46 +7912,52 @@
     "genre": "Kurgu",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Dün şehrin son sinema projektörünü sattın. Bugün bir aile kırk yıldır izlemeyi bekledikleri filmle kapında.",
-    "cast": "Sinema sahibi",
+    "summary": "Dün sinemanın son makinesini sattın. Bugün kapında bir kadın, iki oğlu ve kırk yıl sonra köyden gelen bir kutu film var.",
+    "cast": "Kapanan sinemanın sahibisin. Bu gece anahtarı teslim edeceksin.",
     "scenes": [
-      "Film artık sınırın ötesinde kalan bir köyde çekilmiş. Düğünün gelini iki yetişkin oğlunu getirmiş. Babalarının kazadan önce, henüz adımları değişmemişken nasıl dans ettiğini görsünler istiyor.",
-      "Büyük oğul babasının her yolu üzerinde kaç bank olduğuyla ölçtüğünü hatırlıyor. Evde her birinde otururken çekilmiş bir fotoğrafı var. Gelin filmi parmaklarının arasından geçirip düğün gecesi onardığı deliği buluyor.",
-      "Projektörü dün gelip aldıklarını söylüyorsun. Küçük oğlan filmi çıkış levhasının ışığına tutuyor. Her karede babası kameraya doğru biraz daha eğiliyor.",
-      "Kardeşler şeridi aralarında geriyor. Bir ek yeri danstan birkaç adım eksiltmiş. Ekin bir yanında babalarının ceketinin önü açık. Ötekinde ceket arkasında savruluyor, gelin öbür koluna geçmiş bile.",
-      "Gelin sıradaki hareketi hatırlıyor. Ayakkabılarını çıkarıp senden keten perdeyi indirmeni istiyor. Oğulları ön sıradaki sandalyeleri kenara çekiyor."
+      "Gişenin camına yapıştırdığın «Koltuklar satılıktır» yazısını söküyorsun. Dışarıda bekleyen kadın, altından çıkan bilet fiyatını iki oğluna gösteriyor. «Şu kadardı işte. Babanız benimle burada oturabilmek için her cumartesi iki kasa şeftali taşırdı.»",
+      "Elindeki teneke kutunun üstünde düğün tarihi var. Filmi çeken dayısı, sınırın öte yanında kalan köyde yıllarca düğünleri birbirine ekleyip yazlık sinemada göstermiş. Geçen ay torunu makaraları ayırmış. Hangi filmi kime vereceklerini gelinlerin yüzlerinden çıkaramamışlar. Kadın, annesinin damadın ceketine diktiği dirsek yamasını tanımış.",
+      "Makineyi dün söküp götürdüklerini söyleyince küçük oğul kutuyu kapatıyor. Kadın elini kapağın üstüne koyuyor. «Dur, şurada bir ışık var.» Çıkış levhasını gösteriyor.",
+      "Kurgu masasının çekmecesinden büyüteci buluyorsun. Şeridi kenarlarından tutup ışıklı camın üstünde ilerletiyorsun. Bir adam ceketinin düğmesini açmış, kameraya doğru eğiliyor. Sol dirseğinde yarım ay biçiminde, ceketten bir ton açık bir parça kumaş.",
+      "Büyük oğul «Babam hiç böyle eğilmez» diyor. Kazadan beri babası yolları bankla ölçermiş. Evden eczaneye iki, eczaneden denize üç. İki kardeş bir yaz babalarını her bankta otururken çekip fotoğrafları yürüyüş sırasına göre bir albüme dizmişler.",
+      "Şeridin ek yerini geçer geçmez ceketin etekleri adamın arkasında havalanıyor. Bir kare önce sol kolunda olan gelin şimdi sağında. Şeridi ek yerinde defalarca ileri geri kaydırıyorsun. Dayı yıllar önce kopan parçayı atıp kalan iki ucu birbirine yapıştırmış olmalı.",
+      "«Babamı arayalım» diyor küçük oğul. Telefonun hoparlörünü açıyor. Hattın öbür ucundan bir vapur düdüğü geliyor. «Neredesin baba?» «Üçüncü bankta. Söylesenize, benim ceket yine mi yırtıldı?»",
+      "Kadın gülüyor. «Şu dönüşü hatırlıyor musun?» Adam bir süre düşünüyor. «Hangisini? Sen benim kolumun altından geçerken mi, ben seninkinin altından geçerken mi?» Kadın büyüteci tekrar gözüne götürüyor. «Yahu ben kırk yıldır bunu ters mi anlatıyorum?»",
+      "Sinemanın kapısıyla üçüncü bank arasında tek bir yokuş var. Büyük oğlu babasını almaya gidiyor. Sen keten perdeyi indiriyorsun. Kadın ayakkabılarını çıkarıp en öndeki iki koltuğun arasına bırakıyor. «İkimizin de unuttuğu bir yer olursa orayı boş bırak.»"
     ],
-    "mechanic": "Film şeridindeki kareleri sırayla incele.",
+    "mechanic": "Filmin gösterdiği adımlarla çiftin hatırladıklarını birbirinden ayır.",
     "tasks": [
-      "Gelinden o gece çalan müziği tarif etmesini iste."
+      "Yamayı izleyerek damadın sol kolunu bul.",
+      "Ek yerinin iki yanındaki karelerde gelinin hangi tarafta durduğuna bak.",
+      "Telefonda iki farklı dönüşü dinle."
     ],
-    "dialogue": "Eksik dansı nasıl göstereceksin?",
+    "dialogue": "Aile salonda toplandığında eksik dönüşü nasıl göstereceksin?",
     "choices": [
       {
-        "action": "Perdede gölge oyunu kur",
-        "ending": "Çalışma lambası gölgeleri keten perdeye düşürüyor. Oğulları adımları tekrarlıyor. Sonunda üç gölge birlikte seyirciye doğru eğiliyor. Ertesi hafta sandalyeleri satıyorsun. Perdeyi saklıyorsun."
+        "action": "Perdenin arkasında gölge oyunu kur",
+        "ending": "Aileyi ketenin arkasına alıp çalışma lambasını yakıyorsun. Baba bir sandalyeye oturup oğullarının gölgelerine bakıyor. «Biriniz bana elini uzatsın.» Küçük oğlu yanına oturuyor. Babası oturduğu yerden oğlunun elini kaldırınca kadın kolun altından geçiyor. Sonra kadın kendi kolunu uzatıyor. Baba başını eğiyor. İki dönüşün arasına kaç adım girdiğini kimse hatırlamıyor. O arada perdede yalnızca iki el var."
       },
       {
-        "action": "Kareleri tek tek yansıt",
-        "ending": "Ödünç aldığın slayt makinesiyle kareleri duvarda tek tek büyütüyorsun. Gelin masaya vurarak tempo tutuyor. Oğulları babalarının kime doğru dans ettiğini sonunda görüyor. Kadrajın hemen dışında küçük bir çocuk var."
+        "action": "Kalan kareleri yan yana büyüt",
+        "ending": "Yan dükkândaki fotoğrafçıdan film tarayıcısını ödünç alıyorsun. Ek yerinin iki yanındaki kareleri büyütüp aralarında bir fotoğraflık yer bırakarak ketene tutturuyorsun. İlk resmin köşesinde küçük bir el ceketin eteğini çekiyor. «Kız kardeşin» diyor kadın. Baba fotoğrafı telefonuyla çekip kardeşine yolluyor. Sen anahtarı teslim etmeden cevap geliyor. «Cebine iki badem şekeri saklamıştım. Onları almaya çalışıyordum.»"
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Dansın ritmini yeniden kur",
-      "action": "Eldeki iki kare arasında gelinin ne zaman yön değiştirdiğini nasıl anlarsın?",
+      "goal": "Dönüşten önceki duraklamayı bul",
+      "action": "Gelinin hangi anda yön değiştirdiğini neyle sınayabilirsin?",
       "investigation": {
-        "clue": "Ketenin eteğinde eski sahneden ince bir toz çizgisi kalmış. Gelin bir tahtadan tanıdık bir gıcırtı duyana kadar ayağını ileri geri sürterek zemini yokluyor.",
+        "clue": "Kadın ayağını sahne tahtasında ileri geri kaydırıyor. Bir tahta gıcırdayınca duruyor. «O akşam tam bu adımda durduk» diyor. Salonun oturma planında sahneye kadar yedi sıra görünüyor.",
         "options": [
-          "Boş koltukları say",
-          "Hatırladığı adımları ona yeniden attır"
+          "Koltuk sıralarını sayarak",
+          "Kadından hatırladığı adımı yeniden atmasını isteyerek"
         ],
         "answer": 1
       },
-      "discovery": "Topuğunu iki kez vurup üçüncü vuruşta bekliyor. İki fotoğraf arasındaki boşlukta eşinin ona yol vermek için dönmüş olması gerek.",
+      "discovery": "Topuğunu iki kez vurup üçüncüde ayağını havada tutuyor. Kocasının geçebilmesi için kolunu tam o duraklamada kaldırıyor.",
       "consequences": [
-        "Aile perdenin arkasında dansa katılıyor. Bir dönüş boyunca torunlardan birinin gölgesi dansın eksik parçasına tam oturuyor.",
-        "İkinci kareyi bir vuruş daha tutuyorsun. Gelin görüntünün önüne geçiyor, gözlerini kapatıp dönüşü tamamlıyor."
+        "Kadın üçüncü vuruşta durunca babanın başı eğik kalıyor. «Şimdi!» diye sesleniyor iki oğul birden. Babaları doğrulup selam veriyor. İkinci seferinde kimsenin söylemesine gerek kalmıyor.",
+        "Kadın durduğu anda oğulları yeni bir fotoğraf çekiyor. İki eski karenin arasındaki boşluğa onu asıyorsunuz. Arkasına bugünün tarihini yazan baba altına bir satır daha ekliyor. «Bu kısmı bu akşam bulduk.»"
       ]
     }
   }

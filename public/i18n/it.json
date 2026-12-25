@@ -7912,46 +7912,52 @@
     "genre": "Narrativa",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "L'ultimo cinema della città ha venduto il suo proiettore. Una famiglia arriva con un film che aspettavano di vedere da quarant'anni.",
-    "cast": "Proprietario del cinema",
+    "summary": "Ieri hai venduto l’ultimo proiettore del cinema. Oggi alla porta ci sono una donna e i suoi due figli con una scatola di pellicola che ha impiegato quarant’anni ad arrivare dal paese.",
+    "cast": "Il cinema è tuo. Stasera consegni le chiavi.",
     "scenes": [
-      "Il film mostra un matrimonio in un villaggio che ora si trova oltre il confine. La sposa è venuta con i suoi figli adulti. Vuole che vedano il padre ballare prima che un incidente cambiasse il suo modo di camminare.",
-      "Il figlio maggiore ricorda che suo padre misurava ogni viaggio in base al numero di panchine lungo il percorso. A casa c'è una sua fotografia seduta su ognuna. La sposa fa scorrere la pellicola tra le dita finché non ritrova la perforazione riparata la notte delle nozze.",
-      "Spiega che l'acquirente ha ritirato il proiettore ieri. Il figlio più giovane tiene la pellicola contro il cartello di uscita. In ogni minuscolo fotogramma sembra che suo padre si protenda ulteriormente verso la telecamera.",
-      "I fratelli tengono tesa la striscia tra di loro. Una giunzione ha interrotto la danza di diversi passi. Da un lato della giuntura la giacca del padre è aperta. Dall'altro si allarga dietro di lui e la sposa ha incrociato l'altro braccio.",
-      "La sposa ricorda il movimento successivo. Si toglie le scarpe e ti chiede di abbassare il paravento di lino. I suoi figli spostano di lato le sedie della prima fila."
+      "Stacchi dal vetro della biglietteria il cartello «Vendesi poltrone». La donna in attesa fuori indica ai figli il prezzo del biglietto che ricompare sotto. «Ecco quanto costava. Vostro padre si caricava in spalla due cassette di pesche ogni sabato per potersi sedere qui con me.»",
+      "Sulla scatola di latta c’è la data del suo matrimonio. Nel paese che oggi si trova oltre confine, suo zio montava uno in fila all’altro i filmini di tutte le nozze e li proiettava al cinema all’aperto. Il mese scorso sua nipote li ha separati. Dai visi delle spose era difficile capire a chi restituire ogni film. La donna ha riconosciuto la toppa che sua madre aveva cucito sul gomito della giacca dello sposo.",
+      "Quando spieghi che l’acquirente ha ritirato il proiettore ieri, il figlio minore richiude la scatola. La madre posa la mano sul coperchio. «Aspetta. Laggiù c’è una luce.» Indica l’insegna luminosa dell’uscita.",
+      "Nel cassetto della moviola trovi una lente. Prendi la pellicola per i bordi e la fai scorrere sul vetro illuminato. Un uomo si è sbottonato la giacca e si china verso la cinepresa. Sul gomito sinistro ha una mezzaluna di stoffa appena più chiara della manica.",
+      "«Papà non si piega mai così», dice il maggiore. Dopo l’incidente suo padre ha cominciato a misurare le distanze in panchine. Due da casa alla farmacia, tre da lì al mare. Un’estate i fratelli lo hanno fotografato seduto su ogni panchina e hanno messo le stampe in un album seguendo l’ordine della passeggiata.",
+      "Appena superata una giunta, i lembi della giacca svolazzano dietro le spalle. Un fotogramma prima la sposa era al suo braccio sinistro. Adesso è a destra. Fai scorrere la pellicola avanti e indietro sulla giunta. Anni fa lo zio deve aver tagliato via un pezzo rovinato e incollato i due capi.",
+      "«Chiamiamo papà.» Il minore mette il vivavoce. Dall’altro capo arriva la sirena di un traghetto. «Dove sei, papà?» «Terza panchina. Che c’è? Mi si è strappata di nuovo la giacca?»",
+      "La donna ride. «Te lo ricordi quel giro?» Lui ci pensa un po’. «Quale? Quando sei passata tu sotto il mio braccio o quando sono passato io sotto il tuo?» Lei riporta la lente all’occhio. «Ma allora sono quarant’anni che la racconto al contrario?»",
+      "Fra la terza panchina e il cinema c’è solo una salita. Il maggiore va a prendere suo padre. Tu abbassi lo schermo di lino. La donna si toglie le scarpe e le mette fra due poltrone della prima fila. «Se c’è un pezzo che abbiamo dimenticato tutti e due, lascia uno spazio vuoto.»"
     ],
-    "mechanic": "Ispezionare i fotogrammi in sequenza.",
+    "mechanic": "Distingui i passi che si vedono nel film da quelli che gli sposi ricordano.",
     "tasks": [
-      "Chiedi alla sposa di descrivere la musica."
+      "Individua il braccio sinistro dello sposo grazie alla toppa.",
+      "Controlla da che parte si trova la sposa prima e dopo la giunta.",
+      "Ascolta al telefono la descrizione dei due giri."
     ],
-    "dialogue": "Come mostrerai la danza mancante?",
+    "dialogue": "Quando ci sarà tutta la famiglia, come mostrerai il giro che manca?",
     "choices": [
       {
-        "action": "Usa lo schermo come un teatro delle ombre",
-        "ending": "Una lampada da lavoro proietta la sua ombra sulla biancheria. I suoi figli copiano i passi finché tre sagome si inclinano insieme verso il pubblico. Vendi le sedie la settimana successiva ma tieni lo schermo."
+        "action": "Metti in scena un gioco d’ombre dietro lo schermo",
+        "ending": "Raduni la famiglia dietro il telo e accendi la lampada da lavoro. Da una poltrona il padre osserva le ombre dei figli. «Uno di voi mi dia la mano.» Il minore gli si siede accanto. Senza alzarsi il padre solleva la mano del figlio. La donna ci passa sotto, poi tende il proprio braccio. Il marito china la testa. Nessuno ricorda quanti passi separassero i due giri. Per un momento sul telo ci sono solo due mani."
       },
       {
-        "action": "Proiettare i singoli fotogrammi",
-        "ending": "Un visualizzatore di diapositive preso in prestito ingrandisce ogni fotogramma sul muro. La sposa batte il ritmo sulla tua scrivania. I suoi figli scoprono che il padre stava ballando verso un bambino piccolo appena fuori dall'immagine."
+        "action": "Ingrandisci i due fotogrammi rimasti",
+        "ending": "Il fotografo accanto ti presta uno scanner per pellicole. Fissi due ingrandimenti sul telo lasciando in mezzo lo spazio per un terzo. In un angolo del primo una manina tira l’orlo della giacca. «Tua sorella», dice la donna. Il marito fotografa la stampa col telefono e la manda alla sorella. La risposta arriva prima che tu consegni le chiavi. «Avevo nascosto due confetti nella sua tasca. Cercavo di riprendermeli.»"
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Ripristina il ritmo della danza",
-      "action": "Cosa può dirti quando la sposa ha cambiato direzione tra due fotogrammi sopravvissuti?",
+      "goal": "Ritrova la pausa prima del giro",
+      "action": "Come puoi verificare quando la sposa ha cambiato direzione?",
       "investigation": {
-        "clue": "L'orlo della biancheria reca un leggero filo di polvere del vecchio palcoscenico. La sposa prova il pavimento accanto, muovendo un piede avanti e indietro finché un'asse non emette un cigolio familiare.",
+        "clue": "La donna fa scivolare il piede avanti e indietro sul palco. Al cigolio di un’asse si ferma. «Quella sera ci siamo fermati qui.» Sulla pianta della sala si vedono sette file di poltrone davanti al palco.",
         "options": [
-          "Il numero di posti vuoti",
-          "I passi che ricorda di aver ballato"
+          "Conta le file di poltrone",
+          "Chiedile di rifare il passo a memoria"
         ],
         "answer": 1
       },
-      "discovery": "Batte due volte con il tallone e si riposa sul terzo movimento. Nell'intervallo tra le fotografie il suo compagno deve essersi girato per lasciarla passare.",
+      "discovery": "Batte due volte il tacco. Al terzo tempo il piede resta sospeso. Proprio in quella pausa alza il braccio per lasciar passare il marito.",
       "consequences": [
-        "La famiglia si unisce dietro lo schermo. Per un giro l'ombra di un nipote si inserisce esattamente nella parte mancante della danza.",
-        "Tieni il secondo fotogramma per un battito extra. La sposa si pone davanti all'immagine e termina il giro con gli occhi chiusi."
+        "Quando lei si ferma al terzo tempo il padre rimane a testa bassa. «Ora!» gridano i figli insieme. Il padre si raddrizza e fa un inchino. La seconda volta non serve suggerirglielo.",
+        "Appena la madre si ferma i figli scattano una foto. La appendete nello spazio vuoto fra i due fotogrammi. Sul retro il padre scrive la data di oggi e aggiunge «Questo pezzo l’abbiamo ritrovato stasera»."
       ]
     }
   }

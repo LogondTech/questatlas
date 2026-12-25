@@ -7912,46 +7912,52 @@
     "genre": "Fiktion",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Das letzte Kino der Stadt hat seinen Projektor verkauft. Eine Familie kommt mit einem Film, auf den sie vierzig Jahre gewartet hat.",
-    "cast": "Kinobesitzer",
+    "summary": "Gestern hast du den letzten Projektor des Kinos verkauft. Heute stehen eine Frau und ihre beiden Söhne vor der Tür. Vierzig Jahre hat der Film in der Blechdose gebraucht, um hier anzukommen.",
+    "cast": "Dir gehört das Kino. Heute Abend gibst du die Schlüssel ab.",
     "scenes": [
-      "Der Film zeigt eine Hochzeit in einem Dorf, das jetzt jenseits der Grenze liegt. Die Braut ist mit ihren erwachsenen Söhnen gekommen. Sie möchte, dass sie ihren Vater tanzen sehen, bevor ein Unfall seine Gangart verändert.",
-      "Der älteste Sohn erinnert sich, dass sein Vater jede Fahrt anhand der Anzahl der Bänke am Weg maß. Zu Hause hängt auf jedem ein Foto von ihm, wie er sitzt. Die Braut lässt den Film zwischen ihren Fingern laufen, bis sie die Perforation findet, die sie in der Hochzeitsnacht repariert hat.",
-      "Sie erklären, dass der Käufer den Projektor gestern abgeholt hat. Der jüngste Sohn hält den Film gegen das Ausgangsschild. In jedem winzigen Bild scheint sich sein Vater weiter zur Kamera zu beugen.",
-      "Die Brüder halten den Streifen zwischen sich gespannt. Ein Spleiß hat den Tanz um mehrere Schritte unterbrochen. Auf einer Seite der Verbindung hängt die Jacke ihres Vaters offen. Auf der anderen Seite breitet es sich hinter ihm aus und die Braut hat sich auf seinen anderen Arm gekreuzt.",
-      "Die Braut erinnert sich an die nächste Bewegung. Sie zieht ihre Schuhe aus und bittet Sie, den Leinenschirm herunterzulassen. Ihre Söhne schieben die erste Stuhlreihe beiseite."
+      "Du ziehst das Schild »Kinosessel zu verkaufen« vom Kassenfenster. Draußen zeigt die Frau ihren Söhnen den Eintrittspreis, der darunter zum Vorschein kommt. »So viel hat das gekostet. Euer Vater hat jeden Samstag zwei Kisten Pfirsiche geschleppt, um hier mit mir sitzen zu können.«",
+      "Auf der Dose steht ihr Hochzeitsdatum. Im Dorf, das heute jenseits der Grenze liegt, hat ihr Onkel früher alle Hochzeitsfilme aneinandergeklebt und im Freiluftkino gezeigt. Letzten Monat hat seine Enkelin die Filme getrennt. An den Gesichtern der Bräute ließ sich kaum erkennen, wem welcher Film gehörte. Die Frau erkannte den Flicken, den ihre Mutter dem Bräutigam auf den Jackenärmel genäht hatte.",
+      "Als du erklärst, dass der Käufer gestern den Projektor abgeholt hat, macht der jüngere Sohn die Dose zu. Seine Mutter legt die Hand auf den Deckel. »Warte mal. Da drüben ist doch Licht.« Sie zeigt auf das leuchtende Ausgangsschild.",
+      "In der Schublade des Schneidetischs findest du eine Lupe. Du hältst den Filmstreifen an den Rändern und schiebst ihn über das beleuchtete Glas. Ein Mann hat seine Jacke aufgeknöpft und beugt sich zur Kamera vor. Am linken Ellbogen ein halbmondförmiges Stück Stoff, eine Spur heller als der Ärmel.",
+      "»So beugt sich Papa nie vor«, sagt der ältere Sohn. Seit dem Unfall misst sein Vater Entfernungen in Parkbänken. Zwei von zu Hause bis zur Apotheke, drei von dort bis zum Meer. Eines Sommers haben die Brüder ihren Vater auf jeder Bank fotografiert und die Bilder in der Reihenfolge des Spaziergangs ins Album geklebt.",
+      "Gleich hinter einer Klebestelle fliegen die Jackenschöße nach hinten. Ein Bild zuvor hing die Braut noch am linken Arm des Mannes. Jetzt ist sie rechts. Du schiebst den Streifen immer wieder vor und zurück. Vermutlich hat der Onkel vor Jahren ein zerrissenes Stück herausgeschnitten und die Enden zusammengeklebt.",
+      "»Rufen wir Papa an.« Der jüngere Sohn stellt auf Lautsprecher. Durchs Telefon dröhnt das Horn einer Fähre. »Wo bist du, Papa?« »Dritte Bank. Was ist denn? Ist meine Jacke schon wieder gerissen?«",
+      "Die Frau lacht. »Weißt du noch, die Drehung?« Er überlegt. »Welche? Als du unter meinem Arm durch bist oder ich unter deinem?« Sie nimmt die Lupe wieder vors Auge. »Erzähl ich das seit vierzig Jahren verkehrt herum?«",
+      "Zwischen der dritten Bank und dem Kino liegt nur ein Hügel. Der ältere Sohn geht seinen Vater holen. Du lässt die Leinwand herunter. Die Frau zieht die Schuhe aus und stellt sie zwischen zwei Sessel in der ersten Reihe. »Wenn wir beide etwas vergessen haben, lass die Stelle frei.«"
     ],
-    "mechanic": "Überprüfen Sie die Frames der Reihe nach.",
+    "mechanic": "Halte auseinander, was der Film zeigt und woran sich das Paar erinnert.",
     "tasks": [
-      "Bitten Sie die Braut, die Musik zu beschreiben."
+      "Erkenne den linken Arm des Bräutigams am Flicken.",
+      "Vergleiche die Position der Braut vor und nach der Klebestelle.",
+      "Achte am Telefon auf die beiden verschiedenen Drehungen."
     ],
-    "dialogue": "Wie zeigen Sie den fehlenden Tanz?",
+    "dialogue": "Wie zeigst du die fehlende Drehung, wenn alle da sind?",
     "choices": [
       {
-        "action": "Nutzen Sie die Leinwand als Schattentheater",
-        "ending": "Eine Arbeitslampe wirft ihren Schatten auf die Wäsche. Ihre Söhne ahmen die Schritte nach, bis sich drei Silhouetten gemeinsam dem Publikum zuneigen. Sie verkaufen die Stühle in der folgenden Woche, behalten aber den Bildschirm."
+        "action": "Ein Schattenspiel hinter der Leinwand aufführen",
+        "ending": "Du bittest die Familie hinter die Leinwand und schaltest die Arbeitsleuchte ein. Von einem Sessel aus beobachtet der Vater die Schatten seiner Söhne. »Gib mir mal einer die Hand.« Der Jüngere setzt sich neben ihn. Der Vater hebt im Sitzen die Hand seines Sohnes. Die Frau schlüpft darunter durch. Dann hält sie selbst den Arm hin. Ihr Mann senkt den Kopf. Wie viele Schritte dazwischenlagen, weiß keiner mehr. Eine Weile sind auf der Leinwand nur zwei Hände zu sehen."
       },
       {
-        "action": "Projizieren Sie die einzelnen Frames",
-        "ending": "Ein geliehener Diabetrachter vergrößert jedes Bild an der Wand. Die Braut klopft den Rhythmus auf Ihrem Schreibtisch. Ihre Söhne entdecken, dass ihr Vater direkt außerhalb des Bildes auf ein kleines Kind zugetanzt hatte."
+        "action": "Die beiden Einzelbilder vergrößern",
+        "ending": "Beim Fotografen nebenan leihst du dir einen Filmscanner. Du heftest zwei große Abzüge an die Leinwand und lässt dazwischen Platz für einen dritten. In der Ecke des ersten Bildes zupft eine kleine Hand am Jackensaum. »Deine Schwester«, sagt die Frau. Ihr Mann fotografiert das Bild mit dem Handy und schickt es seiner Schwester. Noch vor der Schlüsselübergabe kommt die Antwort. »Ich hatte zwei Zuckermandeln in seiner Tasche versteckt. Die wollte ich wiederhaben.«"
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Stellen Sie den Rhythmus des Tanzes wieder her",
-      "action": "Was kann Ihnen sagen, wann die Braut zwischen zwei überlebenden Bildern die Richtung änderte?",
+      "goal": "Finde die Pause vor der Drehung",
+      "action": "Wie lässt sich prüfen, wann die Braut die Richtung gewechselt hat?",
       "investigation": {
-        "clue": "Der Saum des Leinens trägt eine schwache Staublinie von der alten Bühne. Die Braut testet den Boden daneben und bewegt einen Fuß hin und her, bis ein Brett ein vertrautes Knarren von sich gibt.",
+        "clue": "Die Frau schiebt einen Fuß auf der Bühne vor und zurück. Als eine Diele knarrt, hält sie inne. »Genau da haben wir damals angehalten.« Vor der Bühne sind im Saalplan sieben Sitzreihen eingezeichnet.",
         "options": [
-          "Die Anzahl der freien Plätze",
-          "Die Schritte, an die sie sich beim Tanzen erinnert"
+          "Die Sitzreihen zählen",
+          "Die Frau bitten, den Schritt aus dem Gedächtnis zu wiederholen"
         ],
         "answer": 1
       },
-      "discovery": "Sie klopft zweimal mit der Ferse und ruht beim dritten Schlag. In der Lücke zwischen den Fotos musste sich ihr Partner umgedreht haben, um sie passieren zu lassen.",
+      "discovery": "Zweimal klopft sie mit dem Absatz auf. Beim dritten Schlag bleibt der Fuß in der Luft. Genau in dieser Pause hebt sie den Arm für ihren Mann.",
       "consequences": [
-        "Die Familie macht hinter der Leinwand mit. Für eine Runde passt der Schatten eines Enkelkindes genau in den fehlenden Teil des Tanzes.",
-        "Sie halten den zweiten Frame für einen zusätzlichen Schlag. Die Braut tritt vor das Bild und beendet die Drehung mit geschlossenen Augen."
+        "Als sie beim dritten Schlag innehält, bleibt der Kopf des Vaters gesenkt. »Jetzt!«, rufen beide Söhne zugleich. Ihr Vater richtet sich auf und verbeugt sich. Beim zweiten Mal braucht ihm das keiner mehr zu sagen.",
+        "Genau in der Pause machen die Söhne ein neues Foto ihrer Mutter. Ihr hängt es in die Lücke zwischen den alten Bildern. Hinten schreibt der Vater das heutige Datum drauf und darunter »Das hier haben wir heute Abend herausgefunden.«"
       ]
     }
   }

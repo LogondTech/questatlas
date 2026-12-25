@@ -7912,46 +7912,52 @@
     "genre": "Fiction",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Le dernier cinéma de la ville a vendu son projecteur. Une famille arrive avec un film qu’elle attend depuis quarante ans.",
-    "cast": "Propriétaire de cinéma",
+    "summary": "Hier, tu as vendu le dernier projecteur du cinéma. Aujourd’hui, une femme et ses deux fils arrivent avec une boîte de pellicule qui a mis quarante ans à leur parvenir.",
+    "cast": "Le cinéma est à toi. Ce soir, tu rends les clés.",
     "scenes": [
-      "Le film montre un mariage dans un village qui se trouve désormais de l'autre côté d'une frontière. La mariée est venue avec ses fils adultes. Elle veut qu'ils voient leur père danser avant qu'un accident ne change sa façon de marcher.",
-      "Le fils aîné se souvient que son père mesurait chaque trajet en fonction du nombre de bancs qui se trouvaient sur le chemin. A la maison, il y a une photo de lui assis sur chacun d'eux. La mariée passe le film entre ses doigts jusqu'à retrouver la perforation qu'elle a réparée le soir du mariage.",
-      "Vous expliquez que l'acheteur a récupéré le projecteur hier. Le plus jeune fils tient le film contre le panneau de sortie. Dans chaque petite image, son père semble se pencher davantage vers la caméra.",
-      "Les frères tiennent la bande tendue entre eux. Une épissure a coupé court à la danse de plusieurs pas. D'un côté de la jointure, la veste de leur père est ouverte. De l'autre, il s'éclaire derrière lui et la mariée s'est croisée jusqu'à son autre bras.",
-      "La mariée se souvient du prochain mouvement. Elle enlève ses chaussures et vous demande de baisser le paravent. Ses fils écartent la première rangée de chaises."
+      "Tu décolles l’affichette « Fauteuils à vendre » de la vitre du guichet. La femme qui attend dehors montre à ses fils le prix du billet qui réapparaît dessous. « Voilà ce que ça coûtait. Votre père portait deux cageots de pêches tous les samedis pour pouvoir s’asseoir ici avec moi. »",
+      "Sur la boîte, la date de son mariage. Dans le village qui se trouve aujourd’hui de l’autre côté de la frontière, son oncle collait tous les films de noces bout à bout pour les projeter au cinéma en plein air. Le mois dernier, sa petite-fille les a séparés. Difficile de savoir à qui rendre chaque film en scrutant le visage des mariées. La femme a reconnu la pièce que sa mère avait cousue au coude de la veste du marié.",
+      "Quand tu expliques que l’acheteur est passé prendre le projecteur hier, le cadet referme la boîte. Sa mère pose la main sur le couvercle. « Attends. Là-bas, il y a de la lumière. » Elle montre le panneau lumineux au-dessus de la sortie.",
+      "Tu retrouves une loupe dans le tiroir de la table de montage. Tu fais défiler la pellicule sur le verre éclairé en la tenant par les bords. Un homme a déboutonné sa veste et se penche vers la caméra. Au coude gauche, un croissant de tissu un ton plus clair que la manche.",
+      "« Papa ne se penche jamais comme ça », dit l’aîné. Depuis l’accident, son père mesure les distances en bancs publics. Deux de la maison à la pharmacie, trois de là jusqu’à la mer. Un été, les frères l’ont photographié assis sur chaque banc. Ils ont collé les tirages dans un album en suivant l’ordre de la promenade.",
+      "Juste après une collure, les pans de la veste s’envolent derrière lui. Une image avant, la mariée était à son bras gauche. La voilà à droite. Tu repasses plusieurs fois sur la collure. L’oncle a dû retirer un bout de pellicule déchirée et raccorder les deux extrémités, il y a des années.",
+      "« On appelle papa ? » Le cadet met le haut-parleur. Une sirène de ferry retentit au bout du fil. « Tu es où, papa ? — Troisième banc. Qu’est-ce qu’il y a ? Ma veste s’est encore déchirée ? »",
+      "La femme rit. « Tu te souviens du tour qu’on faisait ? » Il réfléchit. « Lequel ? Quand tu passais sous mon bras ou quand je passais sous le tien ? » Elle reprend la loupe. « Ça fait quarante ans que je raconte ça à l’envers ? »",
+      "Il n’y a qu’une côte entre le troisième banc et la porte du cinéma. L’aîné part chercher son père. Tu descends l’écran de lin. La femme se déchausse et pose ses souliers entre deux fauteuils du premier rang. « Si on a oublié un bout tous les deux, laisse un blanc. »"
     ],
-    "mechanic": "Inspectez les cadres dans l’ordre.",
+    "mechanic": "Distingue ce qu’on voit sur la pellicule de ce dont les mariés se souviennent.",
     "tasks": [
-      "Demandez à la mariée de décrire la musique."
+      "Repère le bras gauche du marié grâce à la pièce de tissu.",
+      "Compare la position de la mariée de part et d’autre de la collure.",
+      "Au téléphone, écoute la description des deux tours."
     ],
-    "dialogue": "Comment allez-vous montrer la danse disparue ?",
+    "dialogue": "Une fois la famille réunie, comment montreras-tu le tour qui manque ?",
     "choices": [
       {
-        "action": "Utiliser l’écran comme théâtre d’ombres",
-        "ending": "Une lampe de travail projette son ombre sur le linge. Ses fils copient les pas jusqu'à ce que trois silhouettes se penchent ensemble vers le public. Vous vendez les chaises la semaine suivante mais gardez le paravent."
+        "action": "Jouer la scène en théâtre d’ombres",
+        "ending": "Tu réunis la famille derrière l’écran et tu allumes la lampe de chantier. Assis dans un fauteuil, le père regarde les ombres de ses fils. « Que l’un de vous me donne la main. » Le cadet s’assied près de lui. Sans se lever, le père soulève la main de son fils. La femme passe dessous, puis tend à son tour le bras. Son mari baisse la tête. Personne ne sait combien de pas séparaient les deux tours. Un instant, on ne voit sur la toile que deux mains."
       },
       {
-        "action": "Projeter les cadres individuels",
-        "ending": "Une visionneuse de diapositives empruntée agrandit chaque image sur le mur. La mariée tape le rythme sur votre bureau. Ses fils découvrent que leur père dansait vers un petit enfant juste à l'extérieur de l'image."
+        "action": "Agrandir les deux images conservées",
+        "ending": "Tu empruntes un scanner de film au photographe d’à côté. Tu épingles deux agrandissements sur la toile en laissant entre eux la place d’un troisième. Dans un coin du premier, une petite main tire sur le bas de la veste. « Ta sœur », dit la femme. Son mari photographie le tirage avec son téléphone et l’envoie à sa sœur. La réponse arrive avant que tu rendes les clés. « J’avais caché deux dragées dans sa poche. J’essayais de les récupérer. »"
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Restaurer le rythme de la danse",
-      "action": "Que peut-on savoir lorsque la mariée a changé de direction entre deux images survivantes ?",
+      "goal": "Retrouve la pause avant le tour",
+      "action": "Comment vérifier à quel moment la mariée changeait de direction ?",
       "investigation": {
-        "clue": "L’ourlet du linge porte une légère ligne de poussière provenant de l’ancienne scène. La mariée teste le sol à côté, bougeant un pied d'avant en arrière jusqu'à ce qu'une planche émette un craquement familier.",
+        "clue": "Elle fait glisser un pied d’avant en arrière sur la scène. Une latte grince et elle s’arrête. « Ce soir-là, c’est là qu’on s’est arrêtés. » Sur le plan de la salle, sept rangées de fauteuils font face à la scène.",
         "options": [
-          "Le nombre de sièges vides",
-          "Les pas dont elle se souvient en dansant"
+          "Compter les rangées de fauteuils",
+          "Lui demander de refaire le pas de mémoire"
         ],
         "answer": 1
       },
-      "discovery": "Elle tape deux fois avec son talon et s'appuie sur le troisième temps. Dans l'intervalle entre les photographies, son partenaire a dû se retourner pour la laisser passer.",
+      "discovery": "Elle frappe deux fois du talon. Au troisième temps, son pied reste en l’air. C’est pendant cette pause qu’elle lève le bras pour laisser passer son mari.",
       "consequences": [
-        "La famille se joint derrière le paravent. Pendant un tour, l'ombre d'un petit-enfant s'insère exactement dans la partie manquante de la danse.",
-        "Vous maintenez la deuxième image pendant un temps supplémentaire. La mariée se place devant l’image et termine son tour les yeux fermés."
+        "Au troisième temps elle s’immobilise, son mari garde la tête baissée. « Maintenant ! » crient les deux fils ensemble. Leur père se redresse et salue. La deuxième fois, personne n’a besoin de lui souffler le mot.",
+        "Au moment de la pause, les fils prennent une photo de leur mère. Vous l’accrochez dans le blanc entre les deux autres. Au dos, le père écrit la date du jour et ajoute « Ce passage, on l’a retrouvé ce soir. »"
       ]
     }
   }

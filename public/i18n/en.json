@@ -7912,46 +7912,52 @@
     "genre": "Fiction",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "The last cinema in town has sold its projector. A family arrives with a film they have waited forty years to see.",
-    "cast": "Cinema owner",
+    "summary": "Yesterday you sold the cinema’s last projector. Today a woman and her two sons turn up with a tin of film that’s taken forty years to reach them.",
+    "cast": "You own the cinema. Tonight you hand over the keys.",
     "scenes": [
-      "The film shows a wedding in a village that now lies across a border. The bride has come with her adult sons. She wants them to see their father dance before an accident changed the way he walked.",
-      "The eldest son remembers his father measuring every journey by the number of benches along the way. At home there is a photograph of him sitting on each one. The bride runs the film between her fingers until she finds the perforation she repaired on the night of the wedding.",
-      "You explain that the buyer collected the projector yesterday. The youngest son holds the film against the exit sign. In each tiny frame his father appears to be leaning farther towards the camera.",
-      "The brothers hold the strip taut between them. A splice has cut the dance short by several steps. On one side of the join their father's jacket hangs open. On the other it flares behind him and the bride has crossed to his other arm.",
-      "The bride remembers the next movement. She takes off her shoes and asks you to lower the linen screen. Her sons move the front row of chairs aside."
+      "You peel the SEATS FOR SALE sign off the box office window. The woman waiting outside points out the ticket price underneath to her sons. ‘There, that’s what it cost. Your dad carried two crates of peaches every Saturday so he could sit in here with me.’",
+      "The date on the tin is the date of her wedding. In a village now across the border, her uncle used to splice all the weddings together and show them at the open-air cinema. Last month his granddaughter separated the reels. The brides’ faces were too small to tell whose wedding belonged to whom. The woman recognised a patch her mother had sewn on the groom’s elbow.",
+      "When you explain that the buyer collected the projector yesterday, the younger son puts the lid back on. His mother lays her hand over his. ‘Hang on. There’s a light over there.’ She points to the exit sign.",
+      "You find a magnifier in the editing bench drawer. Holding the strip by its edges you move it across the lit glass. A man has unbuttoned his jacket and is leaning towards the camera. On his left elbow is a crescent of cloth one shade lighter than the sleeve.",
+      "‘Dad never bends like that,’ says the older son. Since the accident his father has measured distances in benches. Two from home to the chemist’s, three from there to the sea. One summer the brothers photographed him sitting on every bench and put the prints in an album in walking order.",
+      "Just past a splice the tails of the jacket fly out behind him. A frame ago the bride was on his left arm. Now she’s on his right. You go back and forth over the join. Years ago the uncle must have discarded a torn length of film and stuck the ends together.",
+      "‘Let’s ring Dad.’ The younger son puts the call on speaker. A ferry hoots down the line. ‘Where are you, Dad?’ ‘Third bench. What is it? Has my jacket split again?’",
+      "His mother laughs. ‘Do you remember that turn?’ A long pause. ‘Which one? You coming under my arm or me going under yours?’ She raises the magnifier to her eye again. ‘Have I been telling this backwards for forty years?’",
+      "There’s just one hill between the third bench and the cinema door. The older son goes to fetch his father. You lower the linen screen. The woman takes off her shoes and sets them between two front-row seats. ‘If there’s a bit we’ve both forgotten, leave it blank.’"
     ],
-    "mechanic": "Inspect the frames in sequence.",
+    "mechanic": "Keep what’s on the film separate from what the couple remembers.",
     "tasks": [
-      "Ask the bride to describe the music."
+      "Use the patch to identify the groom’s left arm.",
+      "Compare the bride’s position before and after the splice.",
+      "Listen for two different turns on the phone."
     ],
-    "dialogue": "How will you show the missing dance?",
+    "dialogue": "Once the family is together, how will you show the missing turn?",
     "choices": [
       {
-        "action": "Use the screen as a shadow theatre",
-        "ending": "A work lamp throws her shadow onto the linen. Her sons copy the steps until three silhouettes lean towards the audience together. You sell the chairs the following week but keep the screen."
+        "action": "Stage a shadow play behind the screen",
+        "ending": "You get the family behind the linen and switch on the work lamp. From a chair the father watches his sons’ shadows. ‘One of you, give me a hand.’ His younger son sits beside him. The seated man lifts his son’s hand and the woman slips underneath. Then she offers her own arm. The father bows his head. Nobody remembers how many steps came between the turns. For a moment there are just two hands on the screen."
       },
       {
-        "action": "Project the individual frames",
-        "ending": "A borrowed slide viewer enlarges each frame on the wall. The bride taps the rhythm on your desk. Her sons discover that their father had been dancing towards a small child just outside the picture."
+        "action": "Enlarge the two surviving frames",
+        "ending": "You borrow a film scanner from the photographer next door. You pin two large prints to the linen, leaving a gap the size of a third. In the corner of the first, a little hand tugs at the hem of the jacket. ‘Your sister,’ says the woman. Her husband takes a picture on his phone and sends it to his sister. She replies before you hand over the keys. ‘I’d hidden two sugared almonds in his pocket. I was trying to get them back.’"
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Restore the rhythm of the dance",
-      "action": "What can tell you when the bride changed direction between two surviving frames?",
+      "goal": "Find the pause before the turn",
+      "action": "How can you check when the bride changed direction?",
       "investigation": {
-        "clue": "The hem of the linen carries a faint line of dust from the old stage. The bride tests the floor beside it, moving one foot back and forth until a board gives a familiar creak.",
+        "clue": "She slides a foot back and forth on the stage. At the creak of a floorboard she stops. ‘That’s where we stopped that night.’ The seating plan shows seven rows leading up to the stage.",
         "options": [
-          "The number of empty seats",
-          "The steps she remembers dancing"
+          "Count the rows of seats",
+          "Ask her to try the step she remembers"
         ],
         "answer": 1
       },
-      "discovery": "She taps twice with her heel and rests on the third beat. In the gap between the photographs her partner must have turned to let her pass.",
+      "discovery": "Two taps of her heel. On the third beat her foot hangs in the air. In that pause she raises her arm for her husband to pass under.",
       "consequences": [
-        "The family joins in behind the screen. For one turn the shadow of a grandchild fits exactly inside the missing part of the dance.",
-        "You hold the second frame for an extra beat. The bride steps in front of the image and finishes the turn with her eyes closed."
+        "When she stops on the third beat the father keeps his head down. ‘Now!’ both sons call out. Their father straightens up and takes a bow. The second time nobody needs to tell him.",
+        "The sons take a new picture just as their mother pauses. You hang it in the gap between the old frames. On the back their father writes today’s date and adds, ‘We figured this bit out tonight.’"
       ]
     }
   }
