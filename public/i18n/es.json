@@ -7856,46 +7856,51 @@
     "genre": "Estrategia",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Una huelga de ferry deja una tienda de la isla con seis días de harina y un pedido de boda que vence mañana.",
-    "cast": "tendero",
+    "summary": "Los tripulantes de los ferris están en huelga. Tienes harina para seis días y un pedido firmado en el cajón de la caja. Mañana a primera hora debes entregar cuarenta hogazas para una boda.",
+    "cast": "Llevas la tienda de la isla y cada mañana le pesas la harina al panadero.",
     "scenes": [
-      "La familia nupcial pagó cuarenta panes en invierno. Hornearlos ahora consumirá un tercio de la harina. La cocina del colegio ya ha reducido su pedido diario. La compañía de ferry se niega a prometer una fecha de regreso.",
-      "El panadero vierte el último saco abierto en el recipiente de harina y nivela la superficie con una regla. Tres viejas marcas de lápiz en el interior muestran cuánto usó la tienda entre las visitas al ferry el invierno pasado. Incluso la marca más baja se encuentra ahora por encima de la harina.",
-      "El propietario de un huerto ofrece castañas secas que pueden sustituir un poco de harina en el pan plano. El antiguo molino necesita dos personas para su funcionamiento. Ambos molineros entrenados están preparando el banquete de bodas.",
-      "Los dos molineros ya están en la cocina pelando nueces. Una de ellas lleva la llave de hierro del molino colgada de una cinta alrededor del cuello. El otro tiene una lista de platos lo suficientemente larga como para cubrir la puerta del horno. Ambos trabajos necesitan el mismo par de manos antes de que oscurezca.",
-      "Al anochecer la pareja visita la tienda. Prefieren posponer la ceremonia antes que romper una promesa hecha a sus invitados. La cocinera de la escuela sugiere cenar en el patio de recreo."
+      "El panadero le da la vuelta al saco vacío y pasa el pulgar por la costura. La aguja de la báscula ni se mueve. Quedan sesenta kilos de harina de trigo. Quitas del escaparate el horario de los ferris y dibujas seis casillas al dorso. Una por cada mañana.",
+      "Entre la escuela y las familias consumen veinte hogazas al día. Medio kilo de harina por hogaza. Al llegar a la cuarta casilla, el panadero da unos golpecitos en el cristal con el lápiz. «Apunta la boda». Los novios pagaron todo por adelantado en invierno. Si hacéis cuarenta hogazas más, la cuarta noche no quedará ni un puñado de harina.",
+      "Llegan noticias del muelle. El sindicato vuelve a negociar el viernes. Es el cuarto día. Aunque haya acuerdo, el primer barco de carga no podrá atracar hasta la tarde del octavo día. Añades dos casillas al papel. Si apartas la harina de la boda, las cuatro últimas quedan vacías.",
+      "La cocinera de la escuela trae en una bolsa de papel una torta de pan con el borde agrietado. «Pártela por la mitad». La miga es oscura y huele a castañas. «De cada cuatro medidas de harina he puesto una de castaña. Esta mañana los niños han echado la suya a trozos en la sopa. Esta es de ayer. ¿Qué me dices? ¿Ya está como una piedra?»",
+      "Mojas el borde en el té. El centro sigue tierno. Las castañas que secaron en otoño darán veinte kilos de harina una vez tamizada. Con siete kilos y medio de harina de trigo y dos y medio de castaña al día tendréis la cantidad habitual de masa durante ocho mañanas. No sobra ni un gramo para la boda.",
+      "Encuentras a las dos molineras preparando el banquete. A una le lloran los ojos por las cebollas mientras busca la llave de hierro en el bolsillo del delantal. «Consíguenos a alguien que remueva esa olla y ponemos en marcha el molino», dice la otra. La cocinera agarra el cucharón. «Ve a enseñarles las cuentas a los que han pagado».",
+      "Los novios se paran ante el escaparate y leen las ocho casillas. Él saca del interior de la chaqueta un paquete de cuarenta bolsitas. «En cada una iba a ir una hogaza. Es lo último que cosió mi padre. Hasta les bordó la fecha».",
+      "La novia prueba a meter media torta en una bolsa. Cabe justo. «¿Y si metemos el pan más adelante?» El panadero ha recogido en la palma de la mano las migas del mostrador. Espera tu respuesta."
     ],
-    "mechanic": "Compare las reservas bajo una huelga de cuatro y ocho días.",
+    "mechanic": "Llena las cuarenta bolsas sin tocar las raciones de las próximas ocho mañanas.",
     "tasks": [
-      "Elige una ración que los invitados a la boda puedan compartir."
+      "Calcula a cuántos días de harina equivale el pedido pagado.",
+      "Comprueba la miga y reparte la harina de castaña entre los ocho días.",
+      "Enséñales a los novios cuánto podrás repartir la primera mañana."
     ],
-    "dialogue": "¿Qué propuesta le harás a la pareja?",
+    "dialogue": "¿Cómo repartiréis las bolsas el día de la boda?",
     "choices": [
       {
-        "action": "Abre la fiesta a todos.",
-        "ending": "Los molineros muelen castañas durante la noche. Los invitados a la boda sirven pan plano en todos los hogares. El último saco dura hasta que regresa el ferry a la octava mañana. El patio de recreo alberga la larga mesa de la pareja."
+        "action": "Partir por la mitad las veinte tortas del día",
+        "ending": "Ponéis cuarenta platos en el patio de la escuela. En cada bolsa va media torta. La cocinera reserva la parte de la escuela para la mesa de los niños. Cuando la novia desmiga su torta en la sopa, de la costura cae un papelito. El padre del novio cosió una adivinanza en cada bolsa. Pasáis la tarde buscando las cuarenta respuestas. A la mañana siguiente les devuelves el dinero a los novios."
       },
       {
-        "action": "Retrasar la cocción",
-        "ending": "Devuelves el depósito en pequeñas cantidades semanales. La pareja se casa tranquilamente junto al molino. Cuando regresan las provisiones, los niños de la escuela hornean cuarenta panes pequeños y los entregan en procesión a los recién casados."
+        "action": "Meter en cada bolsa un vale firmado por una hogaza",
+        "ending": "Para el banquete asáis patatas del huerto entre las brasas. El pan del día va a la escuela y a las familias de siempre. Al divisar las luces del barco de carga la tarde del octavo día, el panadero friega las artesas. A la mañana siguiente hay una hogaza en el horno para cada bolsa. La novia se pone al final de la cola. «Deja la nuestra un poco más en el horno. A su padre le gustaba bien tostada»."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Protege la última mañana de pan.",
-      "action": "¿Qué hay que contar antes de prometer a los invitados a la boda un pan extra?",
+      "goal": "Localiza la ración de quienes zarpan al amanecer",
+      "action": "¿Por qué pesas harina para veinte hogazas si en la caja solo figuran dieciséis?",
       "investigation": {
-        "clue": "Todas las mañanas, el comerciante pone una cesta cubierta delante de la puerta. A la hora de abrir está vacío, y la harina utilizada para esos panes nunca aparece en el recibo de caja.",
+        "clue": "En la lista del panadero hay un ancla pequeña junto a cuatro hogazas. Antes de que abras, el guarda del puerto devuelve una cesta vacía y la deja bajo el mostrador.",
         "options": [
-          "El número de velas en la mesa de la boda.",
-          "La ración diaria ya prometida a los hogares"
+          "Se adelantaron cuatro hogazas para la boda",
+          "Se recogieron cuatro hogazas antes de que zarparan los barcos"
         ],
         "answer": 1
       },
-      "discovery": "Una página de la libreta de racionamiento se pega a la cubierta. Enumera las familias que recogen el pan antes de que abra la tienda porque sus barcos salen al amanecer.",
+      "discovery": "En una página pegada a la tapa del registro aparecen los nombres de cuatro barcos. El pan de las tripulaciones está incluido en las veinte hogazas diarias. Lo necesitan antes de que abra la tienda.",
       "consequences": [
-        "La pareja aparta la primera cesta para el puerto. Los primeros equipos regresan con castañas para el último lote antes de que termine el baile.",
-        "Cada pago semanal va en un sobre separado. Las familias del puerto traen los sobres vacíos con las fechas de las próximas travesías en ferry."
+        "La víspera apartas ocho bolsas. Al amanecer cada barco recibe dos medias tortas. A mediodía llegan del muelle ocho soluciones para los ocho platos que quedaron vacíos en la mesa de la boda.",
+        "Dibujas un ancla en cuatro de los cuarenta vales. Al volver el barco de carga, el panadero mete primero esas cuatro hogazas en el horno. A la mañana siguiente las tripulaciones se comen a bordo el pan de la boda aún caliente."
       ]
     }
   },

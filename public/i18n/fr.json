@@ -7856,46 +7856,51 @@
     "genre": "Stratégie",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Une grève des ferrys laisse un magasin de l'île avec six jours de farine et une commande de mariage à rendre demain.",
-    "cast": "Magasinier",
+    "summary": "Les équipages des ferries sont en grève. Tu as de la farine pour six jours et, dans le tiroir de la caisse, un bon signé pour quarante pains de noces à livrer demain matin.",
+    "cast": "Tu tiens l’épicerie de l’île et tu pèses chaque matin la farine du boulanger.",
     "scenes": [
-      "La famille mariée a payé quarante pains en hiver. Les cuire maintenant consommera un tiers de la farine. La cuisine de l'école a déjà réduit sa commande quotidienne. La compagnie de ferry refuse de promettre une date de retour.",
-      "Le boulanger verse le dernier sac ouvert dans le bac à farine et nivelle la surface avec une règle. Trois vieilles marques de crayon à l'intérieur montrent à quel point le magasin était utilisé entre les visites du ferry l'hiver dernier. Même la note la plus basse se situe désormais au-dessus de la farine.",
-      "Un propriétaire de verger propose des châtaignes séchées qui peuvent remplacer un peu de farine dans les pains plats. Le vieux moulin a besoin de deux personnes pour le faire fonctionner. Les deux meuniers formés préparent le festin de noces.",
-      "Les deux meuniers sont déjà dans la cuisine pour décortiquer des noix. L'une d'entre elles a apporté la clé de fer du moulin accrochée à un ruban autour du cou. L'autre comporte une liste de plats suffisamment longue pour couvrir la porte du four. Les deux tâches nécessitent la même paire de mains avant la tombée de la nuit.",
-      "Au crépuscule, le couple visite la boutique. Ils préfèrent reporter la cérémonie plutôt que de rompre une promesse faite à leurs invités. Le cuisinier de l'école suggère d'organiser le dîner dans la cour de récréation."
+      "Le boulanger retourne le sac vide et passe le pouce le long de la couture. L’aiguille de la balance ne bouge pas. Il reste soixante kilos de farine de blé. Tu décroches les horaires du ferry de la vitrine et tu traces six cases au dos de la feuille. Une par matin.",
+      "L’école et les familles prennent en tout vingt pains par jour, à raison d’un demi-kilo de farine par pain. À la quatrième case, le boulanger tapote la vitre avec son crayon. « Ajoute le mariage. » Les fiancés ont tout payé cet hiver. Avec quarante pains de plus, le coffre à farine sera vide le quatrième soir.",
+      "Des nouvelles arrivent du quai. Les syndicats reprennent les négociations vendredi. Ce sera le quatrième jour. Même en cas d’accord, le premier bateau de ravitaillement accostera au plus tôt le huitième soir. Tu ajoutes deux cases sur la feuille. Si tu mets la farine du mariage de côté, les quatre dernières restent vides.",
+      "La cuisinière de l’école apporte dans un sac en papier une galette au bord craquelé. « Coupe-la en deux. » La mie est brune et sent la châtaigne. « Sur quatre mesures de farine, j’en ai mis une de châtaigne. Les enfants ont émietté leur galette dans la soupe ce matin. Celle-ci est d’hier. Alors, dure comme du bois ? »",
+      "Tu trempes le bord dans ton thé. Le cœur est encore tendre. Les châtaignes du verger séchées à l’automne donneront vingt kilos de farine une fois tamisée. Avec sept kilos et demi de farine de blé et deux kilos et demi de farine de châtaigne par jour, vous aurez autant de pâte que d’habitude pendant huit matins. Pas un gramme de plus pour les noces.",
+      "Tu trouves les deux meunières dans la cuisine du mariage. Les yeux rougis par les oignons, l’une cherche la clé en fer dans la poche de son tablier. « Trouve-nous quelqu’un pour remuer la marmite et on remet le moulin en marche », dit l’autre. La cuisinière s’empare de la louche. « Va montrer tes calculs à ceux qui ont payé. »",
+      "Les fiancés s’arrêtent devant la vitrine et lisent les huit cases une à une. Le marié sort de sa veste un paquet de quarante petits sacs. « Il devait y avoir un pain dans chacun. C’est la dernière chose que mon père a cousue. Il a même brodé la date dessus. »",
+      "La mariée glisse une moitié de galette dans un sac pour essayer. Juste la bonne taille. « Et si on y mettait le pain plus tard ? » Le boulanger a balayé les miettes du comptoir dans le creux de sa main. Il attend ta réponse."
     ],
-    "mechanic": "Comparez les réserves pour une grève de quatre jours et une grève de huit jours.",
+    "mechanic": "Garnis les quarante sacs sans entamer les rations des huit prochains matins.",
     "tasks": [
-      "Choisissez une ration que les invités du mariage peuvent partager."
+      "Calcule combien de jours de farine représente la commande payée.",
+      "Examine la mie et répartis la farine de châtaigne sur huit jours.",
+      "Montre aux fiancés ce que tu pourras distribuer le premier matin."
     ],
-    "dialogue": "Quelle proposition ferez-vous au couple ?",
+    "dialogue": "Comment distribuer les sacs le jour des noces ?",
     "choices": [
       {
-        "action": "Ouvrez la fête à tous",
-        "ending": "Les meuniers broient les châtaignes toute la nuit. Les invités du mariage servent du pain plat à chaque foyer. Le dernier sac dure jusqu'au retour du ferry le huitième matin. L’aire de jeux conserve la longue table du couple."
+        "action": "Couper en deux les vingt galettes du jour",
+        "ending": "Vous dressez quarante assiettes dans la cour de l’école. Une moitié de galette dans chaque sac. La cuisinière réserve la part de l’école à la table des enfants. Quand la mariée émiette sa galette dans sa soupe, un papier tombe de la couture. Le père du marié a cousu une devinette dans chaque sac. Vous passez la soirée à chercher les quarante réponses. Le lendemain matin, tu rembourses les jeunes mariés."
       },
       {
-        "action": "Retarder la cuisson",
-        "ending": "Vous restituez la caution par petits montants hebdomadaires. Le couple se marie tranquillement au bord du moulin. Lorsque les fournitures reviennent, les écoliers préparent quarante petits pains et les livrent en procession aux jeunes mariés."
+        "action": "Glisser un bon signé pour un pain dans chaque sac",
+        "ending": "Pour le repas de noces vous faites cuire des pommes de terre du jardin sous la braise. Le pain du jour va comme d’habitude à l’école et aux familles. Le huitième soir, dès qu’il aperçoit les feux du bateau, le boulanger récure les pétrins. Le lendemain matin, il y a un pain au four pour chaque sac. La mariée se place en bout de file. « Laisse le nôtre un peu plus longtemps. Son père aimait le pain bien cuit. »"
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Protégez le dernier matin de pain",
-      "action": "Que faut-il compter avant de promettre un pain supplémentaire aux invités du mariage ?",
+      "goal": "Retrouve la part des bateaux qui partent à l’aube",
+      "action": "Pourquoi peser de la farine pour vingt pains quand la caisse n’en indique que seize ?",
       "investigation": {
-        "clue": "Chaque matin, le commerçant dépose un panier couvert devant la porte. À l'heure d'ouverture, il est vide et la farine utilisée pour ces pains n'apparaît jamais sur le ticket de caisse.",
+        "clue": "Sur la feuille du boulanger, quatre pains sont marqués d’une petite ancre. Avant l’ouverture, le gardien du port rapporte un panier vide et le glisse sous le comptoir.",
         "options": [
-          "Le nombre de bougies sur la table de mariage",
-          "La ration journalière déjà promise aux ménages"
+          "Quatre pains ont été livrés en avance pour les noces",
+          "Quatre pains ont été retirés avant le départ des bateaux"
         ],
         "answer": 1
       },
-      "discovery": "Une page du carnet de rationnement colle à la couverture. Il répertorie les familles qui récupèrent le pain avant l'ouverture du magasin car leurs bateaux partent à l'aube.",
+      "discovery": "Une page collée à la couverture du registre porte les noms de quatre bateaux. La part des équipages est comprise dans les vingt pains du jour. Il leur faut le pain avant l’ouverture.",
       "consequences": [
-        "Le couple réserve le premier panier pour le port. Les premiers équipages reviennent avec des châtaignes pour le dernier lot avant la fin de la danse.",
-        "Chaque remboursement hebdomadaire est versé dans une enveloppe distincte. Les familles du port rapportent les enveloppes vides avec les dates des prochaines traversées en ferry."
+        "Tu mets huit sacs de côté dès la veille. À l’aube, chaque bateau reçoit deux demi-galettes. Vers midi, huit réponses aux devinettes arrivent du quai pour garnir les huit assiettes vides de la table de noces.",
+        "Tu dessines une ancre sur quatre des quarante bons. Au retour du ferry, le boulanger enfourne ces quatre pains en premier. Le matin suivant, les équipages mangent leur pain de noces encore chaud à bord."
       ]
     }
   },

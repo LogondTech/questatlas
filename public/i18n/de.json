@@ -7856,46 +7856,51 @@
     "genre": "Strategie",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Ein Fährstreik hinterlässt einen Laden auf der Insel mit Mehl für sechs Tage und einer Hochzeitsbestellung, die morgen fällig ist.",
-    "cast": "Ladenbesitzer",
+    "summary": "Die Fährleute streiken. Im Laden reicht das Mehl für sechs Tage. In der Kasse liegt ein unterschriebener Auftrag über vierzig Hochzeitsbrote für morgen früh.",
+    "cast": "Du führst den Inselladen und wiegst morgens das Mehl für die Bäckerei ab.",
     "scenes": [
-      "Die Hochzeitsfamilie bezahlte im Winter vierzig Brote. Wenn Sie sie jetzt backen, wird ein Drittel des Mehls verbraucht. Die Schulküche hat ihre tägliche Bestellung bereits reduziert. Die Fährgesellschaft weigert sich, einen Rückflugtermin zuzusagen.",
-      "Der Bäcker schüttet den letzten offenen Sack in den Mehlbehälter und ebnet die Oberfläche mit einem Lineal ein. Drei alte Bleistiftmarkierungen auf der Innenseite zeigen, wie viel der Laden im letzten Winter zwischen den Fährbesuchen verbraucht hat. Sogar die unterste Markierung liegt jetzt über dem Mehl.",
-      "Ein Obstgartenbesitzer bietet getrocknete Kastanien an, die etwas Mehl im Fladenbrot ersetzen können. Die alte Mühle braucht zwei Leute, um sie zu bedienen. Die beiden gelernten Müller bereiten das Hochzeitsfest vor.",
-      "Die beiden Müller sind bereits in der Küche und schälen Nüsse. Eine hat den eisernen Schlüssel zur Mühle an einem Band um den Hals getragen. Der andere hat eine Liste mit Gerichten, die so lang ist, dass sie die Ofentür bedeckt. Für beide Arbeiten sind vor Einbruch der Dunkelheit dieselben Hände erforderlich.",
-      "In der Abenddämmerung besucht das Paar den Laden. Sie würden die Zeremonie lieber verschieben, als ein Versprechen gegenüber ihren Gästen zu brechen. Der Schulkoch schlägt vor, das Abendessen auf dem Spielplatz abzuhalten."
+      "Der Bäcker stülpt den leeren Sack um und streicht mit dem Daumen die Naht aus. Der Zeiger der Waage rührt sich nicht. Sechzig Kilo Weizenmehl sind noch da. Du nimmst den Fahrplan der Fähre aus dem Schaufenster und zeichnest sechs Kästchen auf die Rückseite. Für jeden Morgen eins.",
+      "Die Schule und die Haushalte brauchen zusammen zwanzig Brote am Tag. Ein halbes Kilo Mehl pro Laib. Beim vierten Kästchen klopft der Bäcker mit dem Bleistift ans Glas. »Schreib die Hochzeit dazu.« Das Paar hat im Winter alles im Voraus bezahlt. Backt ihr vierzig Brote extra, ist am vierten Abend der Mehlkasten leer.",
+      "Am Hafen gibt es Neuigkeiten. Am Freitag verhandelt die Gewerkschaft weiter. Das ist Tag vier. Selbst bei einer Einigung legt die erste Frachtfähre frühestens am achten Abend an. Du malst zwei weitere Kästchen auf das Blatt im Fenster. Reservierst du das Hochzeitsmehl, bleiben die letzten vier Kästchen leer.",
+      "Die Schulköchin bringt in einer Papiertüte ein Fladenbrot mit rissigem Rand. »Brich das mal durch.« Die Krume ist dunkel und duftet nach Kastanien. »Von vier Schaufeln Mehl ist eine aus Kastanien. Die Kinder haben ihre Fladen heute früh in die Suppe gebrockt. Der hier ist von gestern. Na, schon steinhart?«",
+      "Du tunkst den Rand in deinen Tee. Die Mitte ist noch weich. Die im letzten Herbst getrockneten Esskastanien aus dem Obstgarten ergeben nach dem Sieben zwanzig Kilo Mehl. Mit täglich siebeneinhalb Kilo Weizenmehl und zweieinhalb Kilo Kastanienmehl könnt ihr acht Tage lang die gewohnte Teigmenge kneten. Kein Gramm bleibt für ein zusätzliches Brot.",
+      "Die beiden Müllerinnen findest du in der Hochzeitsküche. Der einen tränen vom Zwiebelschneiden die Augen. Sie tastet in der Schürzentasche nach dem Eisenschlüssel. »Wenn jemand für uns da weiterrührt, werfen wir die Mühle an«, sagt die andere. Die Köchin greift zur Kelle. »Geh und zeig die Rechnung den beiden, die bezahlt haben.«",
+      "Braut und Bräutigam bleiben vor dem Schaufenster stehen und lesen alle acht Kästchen. Der Bräutigam zieht ein Bündel mit vierzig kleinen Beuteln aus der Jacke. »In jeden sollte ein Brot. Das Letzte, was mein Vater noch genäht hat. Sogar das Datum hat er draufgestickt.«",
+      "Die Braut schiebt probehalber einen halben Fladen in einen Beutel. Passt genau. »Und wenn wir das Brot erst später reintun?« Der Bäcker hat die Krümel vom Tresen in seine Hand gefegt und wartet auf deine Antwort."
     ],
-    "mechanic": "Vergleichen Sie die Reserven bei einem viertägigen und einem achttägigen Streik.",
+    "mechanic": "Fülle die vierzig Beutel, ohne die Rationen für die nächsten acht Tage zu kürzen.",
     "tasks": [
-      "Wählen Sie eine Ration, die die Hochzeitsgäste teilen können."
+      "Rechne die bezahlte Bestellung in Tagesvorräte um.",
+      "Prüfe die Krume und teile das Kastanienmehl auf acht Tage auf.",
+      "Zeig dem Paar, wie viel du am ersten Morgen verteilen kannst."
     ],
-    "dialogue": "Welchen Vorschlag werden Sie dem Paar machen?",
+    "dialogue": "Wie verteilt ihr die Beutel am Hochzeitstag?",
     "choices": [
       {
-        "action": "Öffnen Sie das Fest für alle",
-        "ending": "Die Müller mahlen die ganze Nacht über Kastanien. Die Hochzeitsgäste servieren jedem Haushalt Fladenbrot. Der letzte Sack reicht bis zur Rückkehr der Fähre am achten Morgen. Auf dem Spielplatz steht der lange Tisch des Paares."
+        "action": "Die zwanzig Fladen des Tages halbieren",
+        "ending": "Ihr stellt vierzig Teller auf den Schulhof. Die zwanzig Fladen kommen in Hälften in die Beutel. Die Köchin legt den Anteil der Schule auf den Kindertisch. Als die Braut ihr Brot in die Suppe brockt, fällt ein Zettel aus der Naht. Der Vater des Bräutigams hat in jeden Beutel ein Rätsel eingenäht. Den Abend verbringt ihr damit, alle vierzig zu lösen. Am nächsten Morgen zahlst du dem Paar das Geld zurück."
       },
       {
-        "action": "Verzögern Sie das Backen",
-        "ending": "Sie erstatten die Kaution in kleinen wöchentlichen Beträgen zurück. Das Paar heiratet in aller Stille neben der Mühle. Wenn die Vorräte zurückkommen, backen die Schulkinder vierzig kleine Brote und überreichen sie in einer Prozession dem Brautpaar."
+        "action": "In jeden Beutel einen unterschriebenen Brotgutschein legen",
+        "ending": "Zum Hochzeitsessen gart ihr Kartoffeln aus dem Garten in der Glut. Die Brote gehen wie üblich an die Schule und die Haushalte. Als am achten Abend die Lichter der Frachtfähre auftauchen, schrubbt der Bäcker die Teigtröge. Am nächsten Morgen liegt für jeden Beutel ein Brot im Ofen. Die Braut stellt sich ganz hinten an. »Lass unseres ruhig länger drin. Sein Vater mochte die Kruste dunkel.«"
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Schützen Sie den letzten Morgen des Brotes",
-      "action": "Was muss gezählt werden, bevor man den Hochzeitsgästen ein zusätzliches Brot verspricht?",
+      "goal": "Denk an die Boote, die bei Tagesanbruch ablegen",
+      "action": "Warum wiegst du Mehl für zwanzig Brote ab, wenn in der Kasse nur sechzehn stehen?",
       "investigation": {
-        "clue": "Jeden Morgen stellt der Ladenbesitzer einen abgedeckten Korb vor die Tür. Zum Zeitpunkt der Öffnungszeit ist die Kasse leer und das für diese Brote verwendete Mehl erscheint nie auf dem Kassenbeleg.",
+        "clue": "Auf der Liste des Bäckers steht neben vier Broten ein kleiner Anker. Vor Ladenöffnung bringt der Hafenwächter einen leeren Korb zurück und schiebt ihn unter den Tresen.",
         "options": [
-          "Die Anzahl der Kerzen auf dem Hochzeitstisch",
-          "Die den Haushalten bereits zugesagte Tagesration"
+          "Vier Brote gingen vorab an die Hochzeitsküche",
+          "Vier Brote wurden vor dem Auslaufen der Boote abgeholt"
         ],
         "answer": 1
       },
-      "discovery": "Auf dem Einband klebt eine Seite des Lebensmittelbuchs. Darin sind die Familien aufgeführt, die Brot sammeln, bevor der Laden öffnet, weil ihre Boote im Morgengrauen abfahren.",
+      "discovery": "Auf einer Seite, die am Einband des Kassenbuchs klebt, stehen vier Bootsnamen. Die vier Brote für die Besatzungen zählen zu den zwanzig am Tag. Sie müssen vor Ladenöffnung bereitliegen.",
       "consequences": [
-        "Den ersten Korb legt das Paar für den Hafen zurück. Die ersten Gruppen kehren mit Kastanien für die letzte Ladung zurück, bevor der Tanz endet.",
-        "Jede wöchentliche Rückzahlung geht in einen separaten Umschlag. Die Familien am Hafen bringen die leeren Umschläge mit den Daten der nächsten Fährüberfahrten zurück."
+        "Du legst abends acht Beutel beiseite. Bei Tagesanbruch bekommt jedes Boot zwei halbe Fladen. Gegen Mittag kommen vom Hafen acht Rätsellösungen für die acht leeren Teller auf der Hochzeitstafel.",
+        "Du zeichnest auf vier der vierzig Gutscheine einen Anker. Nach der Rückkehr der Fähre schiebt der Bäcker diese vier Brote zuerst in den Ofen. Am nächsten Morgen essen die Besatzungen ihr Hochzeitsbrot noch warm an Bord."
       ]
     }
   },

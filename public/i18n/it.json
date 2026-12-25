@@ -7856,46 +7856,51 @@
     "genre": "Strategia",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Uno sciopero dei traghetti lascia un negozio dell'isola con sei giorni di farina e un ordine di matrimonio in scadenza domani.",
-    "cast": "Magazziniere",
+    "summary": "Gli equipaggi dei traghetti sono in sciopero. In bottega hai farina per sei giorni e nel cassetto della cassa un ordine firmato per quaranta pagnotte da consegnare domattina a un matrimonio.",
+    "cast": "Gestisci la bottega dell’isola e ogni mattina pesi la farina per il fornaio.",
     "scenes": [
-      "La famiglia nuziale ha pagato quaranta pani in inverno. Cuocerli ora consumerà un terzo della farina. La cucina scolastica ha già ridotto l'ordine quotidiano. La compagnia di traghetti si rifiuta di promettere una data di ritorno.",
-      "Il panettiere versa l'ultimo sacco aperto nel contenitore della farina e livella la superficie con un righello. Tre vecchi segni a matita all'interno mostrano quanto il negozio ha utilizzato tra una visita e l'altra in traghetto lo scorso inverno. Adesso anche il voto più basso si trova sopra la farina.",
-      "Il proprietario di un frutteto offre castagne secche che possono sostituire un po' di farina nella focaccia. Il vecchio mulino ha bisogno di due persone per funzionare. Entrambi i mugnai addestrati stanno preparando il banchetto di nozze.",
-      "I due mugnai sono già in cucina a sgusciare le noci. Una ha portato la chiave di ferro del mulino appesa a un nastro attorno al collo. L'altro ha un elenco di stoviglie abbastanza lungo da coprire la porta del forno. Entrambi i lavori richiedono lo stesso paio di mani prima che faccia buio.",
-      "Al crepuscolo la coppia visita il negozio. Preferiscono rimandare la cerimonia piuttosto che infrangere una promessa fatta ai loro ospiti. Il cuoco della scuola suggerisce di organizzare la cena nel cortile."
+      "Il fornaio rovescia il sacco vuoto e passa il pollice lungo la cucitura. L’ago della bilancia non si muove. Restano sessanta chili di farina di grano. Stacchi dalla vetrina l’orario dei traghetti e sul retro disegni sei caselle. Una per ogni mattina.",
+      "Tra scuola e famiglie servono venti pagnotte al giorno. Mezzo chilo di farina per ciascuna. Alla quarta casella il fornaio picchietta sul vetro con la matita. «Mettici anche il matrimonio.» Gli sposi hanno pagato tutto in anticipo quest’inverno. Con quaranta pagnotte in più la sera del quarto giorno non resterà un pugno di farina.",
+      "Dal molo arrivano notizie. Il sindacato riprende le trattative venerdì. È il quarto giorno. Anche se raggiungono un accordo, il primo traghetto merci non potrà attraccare prima della sera dell’ottavo giorno. Aggiungi due caselle. Se metti da parte la farina per le nozze, le ultime quattro restano vuote.",
+      "La cuoca della scuola porta in un sacchetto di carta una focaccia dal bordo screpolato. «Spezzala a metà.» La mollica è scura e profuma di castagne. «Su quattro misurini di farina ne ho messo uno di castagne. Stamattina i bambini hanno spezzettato le loro focacce nella zuppa. Questa è di ieri. Che dici, è già dura come un sasso?»",
+      "Intingi il bordo nel tè. Il centro è ancora morbido. Le castagne seccate lo scorso autunno daranno venti chili di farina una volta setacciata. Con sette chili e mezzo di farina di grano e due e mezzo di farina di castagne al giorno avrete la solita quantità d’impasto per otto mattine. Per le nozze non avanza un grammo.",
+      "Le due mugnaie sono in cucina a preparare il pranzo di nozze. Una, con gli occhi che lacrimano per le cipolle, cerca la chiave di ferro nella tasca del grembiule. «Trovaci qualcuno che dia una mescolata al pentolone e avviamo il mulino», dice l’altra. La cuoca afferra il mestolo. «Va’ a far vedere i conti a chi ha pagato.»",
+      "Gli sposi si fermano davanti alla vetrina a leggere le otto caselle. Lui tira fuori dalla giacca un fagotto di quaranta sacchetti. «Doveva andarci una pagnotta per ciascuno. Sono le ultime cose che ha cucito mio padre. Ci ha pure ricamato la data.»",
+      "La sposa prova a infilare mezza focaccia in un sacchetto. Ci sta a pennello. «E se il pane ce lo mettessimo più avanti?» Il fornaio ha raccolto nel palmo le briciole del bancone. Aspetta la tua risposta."
     ],
-    "mechanic": "Confronta le riserve in caso di sciopero di quattro giorni e di otto giorni.",
+    "mechanic": "Riempi i quaranta sacchetti senza intaccare le razioni delle prossime otto mattine.",
     "tasks": [
-      "Scegli una razione che gli invitati al matrimonio possano condividere."
+      "Calcola quanti giorni di farina servono per l’ordine già pagato.",
+      "Controlla la mollica e ripartisci la farina di castagne su otto giorni.",
+      "Mostra agli sposi quanto potrai distribuire la prima mattina."
     ],
-    "dialogue": "Che proposta farete alla coppia?",
+    "dialogue": "Come distribuirete i sacchetti il giorno delle nozze?",
     "choices": [
       {
-        "action": "Apri la festa a tutti",
-        "ending": "I mugnai macinano le castagne tutta la notte. Gli invitati al matrimonio servono la focaccia a ogni famiglia. L'ultimo saccheggio dura fino al ritorno del traghetto l'ottava mattina. Il parco giochi ospita il lungo tavolo della coppia."
+        "action": "Dividi a metà le venti focacce del giorno",
+        "ending": "Disponete quaranta piatti nel cortile della scuola. In ogni sacchetto va mezza focaccia. La cuoca riserva la parte della scuola al tavolo dei bambini. Quando la sposa spezzetta la sua nella zuppa, dalla cucitura cade un foglietto. Il padre dello sposo ha cucito un indovinello in ogni sacchetto. Passate la serata a cercare tutte e quaranta le risposte. La mattina dopo restituisci i soldi agli sposi."
       },
       {
-        "action": "Ritardare la cottura",
-        "ending": "Restituisci la caparra in piccoli importi settimanali. La coppia si sposa tranquillamente accanto al mulino. Quando le scorte ritornano, i bambini della scuola cuociono quaranta piccoli pani e li consegnano in corteo agli sposi."
+        "action": "Metti in ogni sacchetto un buono firmato per una pagnotta",
+        "ending": "Al pranzo di nozze servite patate dell’orto cotte sotto la brace. Il pane del giorno va come sempre alla scuola e alle famiglie. L’ottava sera, alla vista delle luci del traghetto merci, il fornaio lava le madie. La mattina dopo c’è una pagnotta in forno per ogni sacchetto. La sposa si mette in fondo alla fila. «La nostra lasciala dentro un po’ di più. A suo padre piaceva ben cotta.»"
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Proteggi l'ultima mattina di pane",
-      "action": "Cosa bisogna contare prima di promettere agli invitati al matrimonio una pagnotta in più?",
+      "goal": "Ritrova la parte di chi salpa all’alba",
+      "action": "Perché pesi la farina per venti pagnotte se alla cassa ne risultano sedici?",
       "investigation": {
-        "clue": "Ogni mattina il negoziante mette davanti alla porta un cesto coperto. All'ora di apertura è vuoto, e sullo scontrino non compare mai la farina usata per quei pani.",
+        "clue": "Nell’elenco del fornaio c’è una piccola ancora accanto a quattro pagnotte. Prima dell’apertura il guardiano del porto riporta un cesto vuoto e lo infila sotto il bancone.",
         "options": [
-          "Il numero di candele sul tavolo del matrimonio",
-          "La razione giornaliera già promessa alle famiglie"
+          "Quattro pagnotte sono state anticipate per le nozze",
+          "Quattro pagnotte sono state ritirate prima che salpassero le barche"
         ],
         "answer": 1
       },
-      "discovery": "Sulla copertina è attaccata una pagina della tessera annonaria. Elenca le famiglie che raccolgono il pane prima dell'apertura del negozio perché le loro barche partono all'alba.",
+      "discovery": "Su una pagina rimasta incollata alla copertina del registro ci sono i nomi di quattro barche. La parte degli equipaggi è compresa nelle venti pagnotte del giorno. Il loro pane dev’essere pronto prima dell’apertura.",
       "consequences": [
-        "La coppia mette da parte il primo cesto per il porto. I primi equipaggi ritornano con le castagne per l'ultima infornata prima della fine delle danze.",
-        "Ogni rimborso settimanale va in una busta separata. Le famiglie al porto riportano le buste vuote con le date delle prossime traversate in traghetto."
+        "La sera prima tieni da parte otto sacchetti. All’alba su ogni barca arrivano due mezze focacce. Verso mezzogiorno dal molo arrivano otto soluzioni per gli otto piatti rimasti vuoti sulla tavola di nozze.",
+        "Disegni un’ancora su quattro dei quaranta buoni. Al ritorno del traghetto il fornaio inforna prima quelle quattro pagnotte. La mattina seguente gli equipaggi mangiano a bordo il pane delle nozze ancora caldo."
       ]
     }
   },

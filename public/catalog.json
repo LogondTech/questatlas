@@ -7856,46 +7856,51 @@
     "genre": "Strateji",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Ada vapurları grevde. Dükkânda altı günlük un var. Yarın sabah bir de düğüne kırk somun yetiştirmen gerek.",
-    "cast": "Bakkal",
+    "summary": "Ada vapurları grevde. Dükkânda altı günlük un, çekmecede yarın sabaha kırk somun teslim edeceğine dair imzalı bir fiş var.",
+    "cast": "Adanın bakkalını işletiyor, fırına her sabah un tartıyorsun.",
     "scenes": [
-      "Çift kırk somunun parasını kışın ödemişti. Şimdi o ekmekleri yaparsan unun üçte biri bitecek. Okul mutfağı günlük siparişini çoktan kıstı. Vapur şirketi ilk sefer için tarih vermiyor.",
-      "Fırıncı açık son çuvalı tekneye döküp yüzeyi cetvelle düzeltiyor. İçerideki üç eski kalem izi geçen kış iki vapur arasında harcanan unu gösteriyor. En alçaktaki çizgi bile şimdiki unun üstünde.",
-      "Bahçe sahibi kurutulmuş kestane öneriyor. Öğütürsen yassı ekmekte unun bir kısmının yerini tutar. Eski değirmeni çalıştırmak için iki kişi gerekiyor. İşi bilen iki değirmenci de düğün yemeğini hazırlıyor.",
-      "Değirmencilerin ikisi de mutfakta kestane soyuyor. Birinin boynunda kurdeleye bağlı demir değirmen anahtarı var. Ötekinde fırın kapağını örtecek uzunlukta bir yemek listesi. Hava kararmadan iki işe de aynı eller gerekiyor.",
-      "Hava kararırken çift dükkâna geliyor. Konuklarına verdikleri sözü tutamayacaklarsa töreni ertelemeye razılar. Okulun aşçısı sofrayı bahçeye kurmayı öneriyor."
+      "Fırıncı boş çuvalı ters çevirip dikişini başparmağıyla sıyırıyor. Terazinin ibresi kımıldamıyor. Elde altmış kilo buğday unu var. Sen dükkânın camındaki vapur tarifesini indirip arkasına altı kutu çiziyorsun. Her kutu bir sabah.",
+      "Okulla evlerin günlük toplamı yirmi somun. Fırıncı her birine yarım kilo un koyuyor. Dördüncü kutuya geldiğinde kaleminin ucuyla camı tıklatıyor. «Düğünü de yaz.» Gelinle damat parasını kışın peşin ödemiş. Kırk somun daha çıkarırsan dördüncü akşam teknede bir avuç un kalmayacak.",
+      "İskeleden haber geliyor. Sendika cuma günü yeniden masaya oturacak. Cuma dördüncü gün. Anlaşma çıksa bile ilk yük vapuru sekizinci akşam yanaşabilecek. Camdaki kâğıda iki kutu daha ekliyorsun. Düğün ekmeklerini ayrı tutarsan son dört kutu boş.",
+      "Okulun aşçısı bir kesekâğıdına sarılı, kenarı çatlak bir bazlama getiriyor. «Şunu ortadan böl.» İçi koyu renk, kestane kokuyor. «Dört ölçünün birini kestaneden koydum. Çocuklar sabah çorbaya doğradı. Bir de sen bak, dünden beri taş kesilmiş mi?»",
+      "Kenarını çaya batırıyorsun. Ortası hâlâ yumuşak. Bahçe sahibinin geçen güz kuruttuğu kestanelerden, eleme payını da düşünce, yirmi kilo un çıkacak. Günde yedi buçuk kilo buğday ununa iki buçuk kilo kestane unu katarsan sekiz gün boyunca aynı ağırlıkta hamur yoğurabilirsin. Düğün için fazladan bir gram bile kalmıyor.",
+      "Değirmenin iki ustasını düğün mutfağında buluyorsun. Biri kuru soğandan gözleri yaşarmış hâlde demir anahtarı önlüğünde arıyor. Öteki, «Şu kazanı karıştıracak birini bul, biz de değirmeni çalıştıralım» diyor. Aşçı kepçeyi kapıyor. «Git, şu hesabı sahiplerine göster.»",
+      "Gelinle damat dükkâna geldiğinde camın önünde durup sekiz kutuyu tek tek okuyorlar. Damat ceketinin içinden kırk küçük kese çıkarıyor. «Kırkına da birer somun girecekti. Babamın son diktiği şey bunlar. Üstlerine düğün tarihini de işledi.»",
+      "Gelin bir keseyi denemek için bazlamanın yarısını içine koyuyor. Tam sığıyor. «Peki ya içine ekmeği sonra koyarsak?» diye soruyor. Fırıncı tezgâhtaki kırıntıları avucuna süpürmüş, cevabını bekliyor."
     ],
-    "mechanic": "Grev dört gün sürerse ve sekiz güne uzarsa ne kadar un kalacağını ayrı ayrı hesapla.",
+    "mechanic": "Sekiz sabahın payını koruyarak kırk keseye ne koyacağını belirle.",
     "tasks": [
-      "Ada halkının payını azaltmadan düğünde ne ikram edilebileceğini bul."
+      "Peşin ödenmiş siparişin kaç günlük un tuttuğunu hesapla.",
+      "Bazlamanın içini kontrol edip kestane ununu sekiz güne böl.",
+      "Çifte ilk sabah dağıtabileceğin miktarı göster."
     ],
-    "dialogue": "Çifte ne önereceksin?",
+    "dialogue": "Düğün günü kırk kese nasıl dağılsın?",
     "choices": [
       {
-        "action": "Sofrayı herkese aç",
-        "ending": "Değirmenciler gece boyu kestane öğütüyor. Düğün konukları her eve yassı ekmek götürüyor. Son çuval vapurun döndüğü sekizinci sabaha kadar yetiyor. Okul bahçesinin ortasında yeni evlilerin uzun sofrası kurulu."
+        "action": "Günlük yirmi bazlamayı ikiye böl",
+        "ending": "Okulun bahçesine kırk tabak diziyorsunuz. O sabahın yirmi bazlamasını ikiye bölüp kırk keseye pay ediyorsunuz. Aşçı okulun payını çocukların masasına ayırıyor. Gelin kendi yarısını çorbaya doğradığında dikişlerin arasından bir kâğıt düşüyor. Damadın babası her kesenin astarına bir bilmece dikmiş. Akşamı kırkının da cevabını arayarak geçiriyorsunuz. Düğün için ödenen parayı ertesi sabah çifte geri veriyorsun."
       },
       {
-        "action": "Ekmeği sonra pişir",
-        "ending": "Kapora her hafta azar azar geri dönüyor. Çift değirmenin yanında sessizce evleniyor. Un geldiğinde okul çocukları kırk küçük somun pişirip sıra sıra yeni evlilerin kapısına taşıyor."
+        "action": "Keselere imzalı ekmek fişi koy",
+        "ending": "Düğün yemeğinde bazlama yerine bahçeden gelen patatesleri közlüyorsunuz. Günlük ekmekler her zamanki evlere ve okula gidiyor. Sekizinci akşam yük vapurunun ışıkları görünür görünmez fırıncı hamur teknelerini yıkıyor. Ertesi sabah kırk kesenin her biri için bir somun fırında. Gelin kuyruğun sonuna geçiyor. «Bizimkini biraz fazla kızart. Babası öyle severdi.»"
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Son sabahın ekmeğini ayır",
-      "action": "Düğüne fazladan bir somun sözü vermeden önce neyi hesaba katmalısın?",
+      "goal": "Şafak seferinin payını bul",
+      "action": "Kasada on altı somun görünürken neden yirmi somunluk un tartıyorsun?",
       "investigation": {
-        "clue": "Dükkân sahibi her sabah kapının önüne örtülü bir sepet koyuyor. Açılışta sepet boş. Bu ekmeklerin unuysa kasa fişinde hiç görünmüyor.",
+        "clue": "Fırıncının çizelgesinde dört somunun yanında küçük bir çapa var. İskelenin bekçisi dükkân açılmadan önce boş bir sepet getirip tezgâhın altına bırakıyor.",
         "options": [
-          "Düğün masasındaki mumları",
-          "Evlerin ayrılmış günlük payını"
+          "Düğün için dört somunluk avans verilmiş",
+          "Dört somun tekneler kalkmadan teslim edilmiş"
         ],
         "answer": 1
       },
-      "discovery": "Pay defterinin bir sayfası kapağa yapışmış. Tekneleri şafakta kalktığı için dükkân açılmadan ekmek alan aileler orada yazılı.",
+      "discovery": "Kapağa yapışan sayfada dört teknenin adı var. Tayfaların payı günlük yirminin içinde. O sabahki ekmeklerini dükkân açılmadan almaları gerekiyor.",
       "consequences": [
-        "Yeni evliler ilk sepeti limana ayırıyor. Sabahçılar dans bitmeden son tepsiye yetecek kestaneyle dönüyor.",
-        "Her haftanın ödemesi ayrı bir zarfa giriyor. Limandaki aileler boş zarfların üstüne gelecek vapurların tarihlerini yazıp geri getiriyor."
+        "Sekiz keseyi akşamdan ayırıyorsun. Şafakta dört tekneye ikişer yarım bazlama yetişiyor. Düğün sofrasında boş kalan sekiz tabağa öğlene doğru iskeleden sekiz bilmece cevabı geliyor.",
+        "Kırk fişin dördüne çapa çiziyorsun. Vapur döndüğünde fırıncı önce bu dört somunu çıkarıyor. Tayfalar ertesi sabah düğün ekmeklerini teknede, hâlâ sıcakken yiyor."
       ]
     }
   },

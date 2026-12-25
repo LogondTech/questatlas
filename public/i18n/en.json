@@ -7850,52 +7850,57 @@
   },
   {
     "id": "island-reserve",
-    "title": "The island reserve",
+    "title": "The last flour on the island",
     "category": "strategy",
     "genres": [],
     "genre": "Strategy",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "A ferry strike leaves an island shop with six days of flour and a wedding order due tomorrow.",
-    "cast": "Storekeeper",
+    "summary": "The ferry crews are on strike. You have flour for six days and a signed order in your till for forty wedding loaves tomorrow morning.",
+    "cast": "You run the island shop and weigh out the bakery’s flour each morning.",
     "scenes": [
-      "The wedding family paid for forty loaves in winter. Baking them now will consume a third of the flour. The school kitchen has already reduced its daily order. The ferry company refuses to promise a return date.",
-      "The baker pours the last open sack into the flour bin and levels the surface with a ruler. Three old pencil marks on the inside show how much the shop used between ferry visits last winter. Even the lowest mark sits above the flour now.",
-      "An orchard owner offers dried chestnuts that can replace some flour in flatbread. The old mill needs two people to operate it. Both trained millers are preparing the wedding feast.",
-      "The two millers are already in the kitchen shelling nuts. One has brought the iron key to the mill on a ribbon around her neck. The other has a list of dishes long enough to cover the door of the oven. Both jobs need the same pair of hands before dark.",
-      "At dusk the couple visits the shop. They would rather postpone the ceremony than break a promise to their guests. The school cook suggests holding dinner in the playground."
+      "The baker turns the empty sack inside out and runs a thumb down the seam. The needle on the scales doesn’t budge. Sixty kilos of wheat flour left. You take the ferry timetable out of the shop window and draw six boxes on the back. A box for each morning.",
+      "Between them the school and the households take twenty loaves a day. Half a kilo of flour per loaf. At the fourth box the baker taps the glass with his pencil. ‘Put the wedding in.’ The couple paid in full last winter. Bake forty extra loaves and the bin will be empty by the fourth evening.",
+      "Word comes up from the quay. The union goes back to the table on Friday. That’s day four. Even with a deal, the first freight ferry can’t dock before the eighth evening. You add two boxes to the sheet in the window. Set the wedding order aside and the last four boxes are empty.",
+      "The school cook brings a flatbread with a cracked edge wrapped in a paper bag. ‘Break that in half.’ The crumb is dark and smells of chestnuts. ‘One scoop of chestnut flour in every four. The children tore theirs into their soup this morning. What do you think? I made that one yesterday. Hard as a rock yet?’",
+      "You dip the edge in your tea. The middle’s still soft. Last autumn’s dried chestnuts from the orchard will give you twenty kilos of flour after sifting. Seven and a half kilos of wheat and two and a half of chestnut a day will keep the dough at its usual weight for eight mornings. Not a gram left for an extra loaf.",
+      "You find both millers in the wedding kitchen. One, eyes streaming from the onions, is feeling in her apron for the iron key. ‘Find us somebody to stir that pot and we’ll get the mill going,’ says the other. The cook grabs the ladle. ‘Go show those figures to the two who paid.’",
+      "The bride and groom stop at the shop window and read all eight boxes. The groom pulls a bundle of forty little bags from inside his coat. ‘A loaf in every one. Last things my dad ever sewed. He even stitched the date on them.’",
+      "The bride tries slipping half the flatbread into a bag. A perfect fit. ‘What if we put the bread in later?’ she asks. The baker has swept the crumbs into his palm. He’s waiting for your answer."
     ],
-    "mechanic": "Compare reserves under a four-day and an eight-day strike.",
+    "mechanic": "Fill forty bags without eating into the next eight mornings’ rations.",
     "tasks": [
-      "Choose a ration that the wedding guests can share."
+      "Work out how many days of flour the paid order takes.",
+      "Check the crumb and divide the chestnut flour over eight days.",
+      "Show the couple what you can hand out on the first morning."
     ],
-    "dialogue": "What proposal will you make to the couple?",
+    "dialogue": "How will you give out the bags on the wedding day?",
     "choices": [
       {
-        "action": "Open the feast to everyone",
-        "ending": "The millers grind chestnuts through the night. The wedding guests serve flatbread to every household. The last sack lasts until the ferry returns on the eighth morning. The playground keeps the couple’s long table."
+        "action": "Halve the day’s twenty flatbreads",
+        "ending": "You set out forty plates in the schoolyard. The morning’s twenty flatbreads go into the bags in halves. The cook puts the school’s share on the children’s table. As the bride tears hers into her soup, a slip of paper falls out of the seam. The groom’s father stitched a riddle into every bag. You spend the evening trying to solve all forty. Next morning you give the couple their money back."
       },
       {
-        "action": "Delay the baking",
-        "ending": "You return the deposit in small weekly amounts. The couple marries quietly beside the mill. When supplies return the school children bake forty tiny loaves and deliver them in a procession to the newlyweds."
+        "action": "Put a signed bread voucher in each bag",
+        "ending": "You roast potatoes from the garden in the embers for the wedding supper. The day’s bread goes out to the school and the usual households. The moment the lights of the freight ferry appear on the eighth evening, the baker scrubs the dough troughs. Next morning there’s a loaf in the oven for every bag. The bride takes her place at the back of the queue. ‘Give ours a little longer in the oven. His dad liked it dark.’"
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Protect the last morning of bread",
-      "action": "What must be counted before promising the wedding guests an extra loaf?",
+      "goal": "Account for the dawn boats",
+      "action": "Why do you weigh out flour for twenty loaves when the till shows sixteen?",
       "investigation": {
-        "clue": "Every morning the shopkeeper puts a covered basket outside the door. By opening time it is empty, and the flour used for those loaves never appears on the till receipt.",
+        "clue": "The baker has drawn a tiny anchor beside four loaves on the list. Before you open, the harbour watchman brings back an empty basket and slips it under the counter.",
         "options": [
-          "The number of candles on the wedding table",
-          "The daily ration already promised to households"
+          "Four loaves went out in advance for the wedding",
+          "Four loaves went out before the boats sailed"
         ],
         "answer": 1
       },
-      "discovery": "A page of the ration book sticks to the cover. It lists the families who collect bread before the shop opens because their boats leave at dawn.",
+      "discovery": "A page stuck to the cover of the ledger lists four boats. The crews’ share is part of the daily twenty. They need their bread before the shop opens.",
       "consequences": [
-        "The couple sets aside the first basket for the harbour. The early crews return with chestnuts for the final batch before the dancing ends.",
-        "Each weekly repayment goes into a separate envelope. The families at the harbour bring the empty envelopes back with the dates of the next ferry crossings."
+        "You put eight bags aside that night. At dawn two halves go aboard each boat. By noon eight answers to eight riddles come up from the quay to fill the empty plates at the wedding.",
+        "You draw anchors on four of the forty vouchers. When the ferry returns the baker puts those four loaves in first. Next morning the crews eat the bread on board while it’s still warm."
       ]
     }
   },
