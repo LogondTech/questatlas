@@ -341,49 +341,54 @@
     "genre": "Space",
     "year": 1963,
     "minutes": 30,
-    "summary": "A textile worker who trained as a parachutist spent nearly three days in orbit. Her photographs gave researchers a new view of the atmosphere.",
-    "cast": "Valentina Tereshkova",
-    "mechanic": "Pause after each scene. Record what you know at that point and discuss the next step before reading the outcome.",
+    "summary": "On 16 June 1963 Valentina Tereshkova reached orbit. A second Vostok was a few kilometres away. The two pilots could hear one another over the radio. What each could see from the window was a separate question.",
+    "cast": "Valentina Tereshkova in Vostok 6, Valery Bykovsky in Vostok 5 and the teams tracking both flights. The players’ observation books are reconstructions.",
+    "mechanic": "Let one player record the pilot’s observations and another keep the tracking log. Work from the documented flight. Choose which pieces of evidence to exhibit.",
     "scenes": [
-      "Valentina Tereshkova took up skydiving while working in a textile mill. That experience mattered when the Soviet space programme selected women for flight training. A pilot returning in a Vostok capsule would have to jump out and land independently.",
-      "A parachute log could show how many times a candidate had stepped into open air. It could say little about working alone for days in a confined space. The candidates also trained in an isolation chamber, where even the ordinary sequence of sleeping, eating and reporting became part of the test.",
-      "On 16 June 1963 Vostok 6 rose from Baikonur. Valery Bykovsky was already in orbit aboard Vostok 5. The two craft passed within a few kilometres of each other. Their pilots could speak by radio but could not steer the vehicles together.",
-      "From the ground the two flight paths looked remarkably close. Inside each capsule a pilot had only a brief opportunity to look for the other vehicle against a bright Earth. Within minutes the difference between the orbits was already carrying the two spacecraft apart again.",
-      "Tereshkova kept a flight log and photographed the horizon. On 19 June she parachuted to the ground in the Altai region after 48 orbits. The first woman to fly in space had spent longer there on this flight than all the American astronauts who had flown before her combined."
+      "Tereshkova worked in a textile mill and spent her free time parachuting. She was one of five women selected for Soviet cosmonaut training in 1962. Her file recorded 78 jumps. Another candidate, Irina Solovyova, had far more experience. A Vostok pilot would have to parachute the final part of the descent alone, so those jumps mattered when candidates were assessed.",
+      "The training covered more than the return to Earth. In a small cabin the pilot had to eat, rest, read instruments and make reports the ground could understand. Solovyova became the backup. When Tereshkova boarded Vostok 6 at Baikonur on 16 June, Bykovsky had already been circling Earth in Vostok 5 for two days.",
+      "The ground teams calculated the first close pass. At their closest the vehicles were about five kilometres apart. On a globe that gap would be thinner than a pencil line. The spacecraft were still on separate paths. The pilots had no way to bring the two vehicles together at will.",
+      "Tereshkova and Bykovsky made radio contact. Bykovsky later reported that he hadn’t spotted Vostok 6. Tereshkova thought she might have caught sight of the other spacecraft. She had also seen the last stage of the rocket that took her into orbit. Even beside matching times in the log, ‘heard’, ‘might have seen’ and ‘saw’ belong in separate entries.",
+      "She was looking at more than spacecraft out of the window. In her account after the flight, Tereshkova described a storm over South America, the sharp outlines of cities at night and clouds lit by the Moon. The horizon looked particularly bright over the poles. Looking along Earth’s edge meant seeing light through a longer stretch of the atmosphere than you would looking up from the ground.",
+      "She also filmed cities, clouds and the Moon with the movie camera. She later explained how awkward it was to get the film out. On your observation card, enter the subject, the place and the instrument separately. ‘Bright horizon over the poles’ is an observation. ‘What made it bright?’ is a question for someone studying the images.",
+      "Conditions inside the cabin belonged in the record too. On the second day she felt pressure at her knee. By the third day it was bothering her. Her helmet pressed on a shoulder and an ear. She described those details after landing. The people preparing the next capsule needed to know what the pilot dealt with while changing film or sitting strapped in for hours.",
+      "Vostok 6 returned on 19 June. After completing 48 orbits in a flight of about 70 hours and 50 minutes, Tereshkova left the capsule and landed under her own parachute. The first woman in space had flown in orbit and come home. Along with the film, the ground team had a report on what it was like to work inside the capsule."
     ],
     "tasks": [
-      "Which skill from the flying club mattered most on the last day?"
+      "Put the launch and landing dates of Vostok 5 and 6 on two timelines.",
+      "Make separate entries for radio contact, a possible sighting and the measured distance.",
+      "Record one observation of the horizon separately from an explanation for what appears in the image."
     ],
-    "dialogue": "Which skill from the flying club mattered most on the last day?",
+    "dialogue": "You have room for one headline in the exhibit. Will you lead with the close pass or with what Tereshkova recorded in and around the cabin?",
     "choices": [
       {
-        "action": "Up close",
-        "ending": "For the parachutist, the final descent brought a familiar task after days of weightlessness. She had to judge the ground and manage her own landing."
+        "action": "Display the two flight paths side by side",
+        "ending": "You begin with Bykovsky’s launch and place Tereshkova’s two days later. The paths stay separate even where the vehicles come closest. A voice carries from one headset to the other. The two pilots’ accounts of what they could see sit side by side. In the last panel of Tereshkova’s timeline you draw her landing parachute apart from the capsule."
       },
       {
-        "action": "In perspective",
-        "ending": "For scientists studying the atmosphere, the work continued after the landing. The photographs helped identify layers of aerosols high above Earth."
+        "action": "Display the cabin report and her observations",
+        "ending": "One case holds the horizon observation. Another holds a drawing of the camera’s film chamber. Visitors work out which hand could reach it to take the film out. Your last card notes the helmet and the pressure on the knee. Read together, the records tell you what she could see in orbit and what it took to make those observations."
       }
     ],
-    "source": "https://en.wikipedia.org/wiki/Vostok_6",
+    "source": "https://www.nasa.gov/wp-content/uploads/static/history/SP-4408pt1.pdf#page=389",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
     "genres": [],
     "sideQuest": {
-      "goal": "Check the claim of a rendezvous",
-      "action": "What could the two pilots do during the close approach?",
+      "goal": "Check what the close pass allowed",
+      "action": "How did the pilots keep in touch when the two spacecraft were about five kilometres apart?",
       "investigation": {
-        "clue": "Imagine trying to draw their paths on a globe. At this scale a fingertip would cover both spacecraft, even with kilometres of empty space between them.",
+        "clue": "The orbit chart shows short close passes on separate paths. The logs record a conversation. There was no fitting connecting the capsules.",
         "options": [
-          "Exchange radio messages",
-          "Dock the two spacecraft"
+          "They spoke over the radio",
+          "They docked the two spacecraft"
         ],
         "answer": 0
       },
-      "discovery": "Their voices crossed the gap in a fraction of a second. Neither pilot could close the remaining distance at will.",
+      "discovery": "Five kilometres is a tiny gap on a globe. Their voices reached across it by radio. The two spacecraft continued on their own paths.",
       "consequences": [
-        "In the flight log, the conversation belongs beside the time of closest approach. It provides no evidence of physical contact.",
-        "The distinction changes the exhibition. The two seats face separate windows, connected only by headphones."
+        "You mark radio contact beside the conversation and leave the orbital paths separate. Next to that you record what each observer saw along with how certain each was.",
+        "You set the two exhibit seats at separate windows. Without taking their eyes off their own horizons, visitors use the headsets to tell each other what they see."
       ]
     }
   },
