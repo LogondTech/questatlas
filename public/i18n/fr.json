@@ -7794,52 +7794,57 @@
   },
   {
     "id": "moss-letter",
-    "title": "Une lettre en mousse",
+    "title": "Lettres de mousse",
     "category": "exploration",
     "genres": [],
     "genre": "Exploration",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Un botaniste de terrain reçoit une carte postale vivante d'un plateau qu'aucun postier ne visite.",
-    "cast": "Botaniste",
+    "summary": "La carte postale des alpages est encore humide. Une ligne bleue sous la mousse suit le cours d’un ruisseau que tu as effacé de ta carte l’été dernier.",
+    "cast": "Tu recenses les plantes autour des sources du plateau.",
     "scenes": [
-      "L'enveloppe est en écorce. A l'intérieur se trouve un carré de mousse brodé d'un fil de laine rouge. Le motif épouse les contours d'un plateau au-delà des pâturages d'hiver.",
-      "Au coin du carré, le fil revient dans une petite boucle. Sur une carte d'enquête, le même coude entoure une parcelle de terrain marquée comme marais. Les bergers locaux l'appellent le lavoir et laissent un pain de savon dans un creux sous une pierre.",
-      "Vous suivez le modèle jusqu'à une source où les bergers lavent leurs couvertures. Des fibres rouges s'accrochent aux berges. Chaque parcelle de mousse en aval contient une autre couleur, disposée en bandes étroites.",
-      "Un brin de laine bleue s'accroche à une brindille. Quelques pas en aval, le même bleu traverse une bande de vert aussi droite que le bord d'un tapis. Au-dessus de la source, une barre de bois sort de l'eau et retombe avec un doux clapotis.",
-      "Au niveau de la piscine la plus haute, vous trouverez un cadre en bois qui maintient une couverture sous l'eau. Un tisserand âgé retire le premier drap vert de la laine. Elle demande si votre carte postale a survécu au voyage."
+      "Le dernier camion de lait qui descend avant que la neige ne coupe la route te rapporte une enveloppe. On y a collé un coin du carnet de terrain que tu as perdu cet été. Tu reconnais ton écriture. « Lit à sec. Aucune prospection en amont de ce point. »",
+      "Tu déplies l’écorce de bouleau. Un carré de mousse grand comme la paume de ta main tombe sur la table. Un fil rouge passe sous le vert et fait une petite boucle dans un angle. Tu décalques ta carte et poses le calque sur la mousse. Quand la boucle coïncide avec le lavoir, un fil bleu noué au bout du rouge suit exactement le lit à sec.",
+      "En juillet dernier, tes bottes y ont soulevé la poussière deux jours durant. Tu as gommé le trait bleu sans consulter les bergers. Un an plus tard, te revoilà sur le plateau. Cette fois tu remontes le ruisseau depuis le lavoir.",
+      "Dans un creux sous une pierre plate, il y a un savon et une louche en fer-blanc. Deux ruisseaux se rejoignent ici. À gauche, de la laine rouge est prise dans les racines d’un saule. À droite, tu repères une touffe bleue dans les cailloux et tu suis ce bras-là. Vingt pas plus loin, de nouveau la poussière.",
+      "Tu marches un moment sur des pierres. À chaque pas tu entends un clapotis sur ta droite. Si tu t’arrêtes, il cesse. Tu essores le bas de ton pantalon et tu attends. Un petit bruit de tic-tac monte à présent de sous tes pieds. Tu te penches. Dans une fente étroite entre les pierres, une demi-coquille de noix tourne sur elle-même.",
+      "Tu suis le joint entre les dalles en remontant la pente. Cinquante pas plus haut tu trouves l’endroit où l’eau s’engouffre dans cette rigole couverte. Dans la petite vasque en amont, une vieille femme soulève un côté d’un cadre en bois pour dégager des brindilles coincées dessous. « Tu tombes bien. Tiens-moi ce coin. »",
+      "Une vieille couverture est tendue sur le cadre. La femme soulève une des bandes de laine couvertes de mousse qu’elle a cousues en bordure. Dessous, un fil bleu reproduit les méandres de la rigole entre les deux rangées de pierres. « J’avais douze ans quand j’ai aidé ma mère à poser les dalles. Les moutons entraient dans l’eau et faisaient crouler les bords. »",
+      "Tu sors ta carte postale. « Le rouge, c’est l’eau à ciel ouvert ? » Elle acquiesce. « Et le bleu, ce qu’on a couvert. Tu avais laissé ton carnet ici cet été-là. Si seulement tu avais écrit ton nom dessus ! C’est le billet de car glissé à la fin qui nous a mis sur ta piste. » Elle sort le carnet de son sac. Sur la première page libre, elle a dessiné un ruisseau au crayon bleu."
     ],
-    "mechanic": "Associez chaque couleur à un affluent.",
+    "mechanic": "Repère les deux extrémités du tronçon qui manque sur ta carte.",
     "tasks": [
-      "Observez comment le tisserand transfère le motif."
+      "Fais coïncider la boucle rouge avec la pierre du lavoir.",
+      "Suis la fente où tourne la coquille de noix.",
+      "Marque l’entrée de la rigole couverte sur le motif de la tisserande."
     ],
-    "dialogue": "Que doit-on ramener en ville ?",
+    "dialogue": "Que rapporteras-tu en ville pour corriger la carte ?",
     "choices": [
       {
-        "action": "Prélever un échantillon vivant",
-        "ending": "Le tisserand enveloppe un petit carré dans un tissu humide. Dans votre serre, ses couleurs révèlent quels ruisseaux sèchent en premier. L'été suivant, les bergers utilisent les places pour planifier leur itinéraire."
+        "action": "Emporter la bande de mousse de la tisserande",
+        "ending": "À la mairie tu poses la bande sur le tracé de la future route. Deux piquets de bornage sont prévus en plein dans la courbe bleue. Avec la tisserande, tu emmènes les ouvriers sur le plateau. Sous la première dalle qu’ils soulèvent, l’eau coule. Ils décalent le virage de quelques mètres. Tu plantes un des piquets à l’entrée de la rigole, là où tout aura de nouveau l’air sec l’été prochain."
       },
       {
-        "action": "Prenez le dessin du métier à tisser",
-        "ending": "Vous construisez une deuxième charpente à côté de la source de la ville. Les enfants tissent leurs propres cartes dans la mousse. La première carte postale du retour arrive sur le plateau dans la poche d’un manteau de berger."
+        "action": "Relever les dimensions du cadre et le dessiner",
+        "ending": "À l’école du bourg vous fabriquez un cadre de mêmes dimensions. Les enfants suivent le chemin de l’eau de leur maison à la fontaine. Deux sœurs brodent la cour de deux couleurs différentes. Vous attendez la pluie pour les départager. L’eau de la gouttière s’engouffre sous une pierre à un bout de la cour et ressort à l’autre. Le camion de lait remonte avec une réponse bicolore."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Localisez le premier fil du motif",
-      "action": "Quelle partie de la couverture immergée doit conserver la forme du métier à tisser une fois la mousse répandue ?",
+      "goal": "Distinguer l’endroit de l’envers",
+      "action": "Quel fil te permettra de recopier le dessin dans le bon sens ?",
       "investigation": {
-        "clue": "Les lettres sur la carte postale semblent rugueuses dans un sens et lisses dans l’autre. Un fin fil de laine traverse la dernière lettre et sort par le coin.",
+        "clue": "Quand tu retournes la carte, la frange bleue flotte au gré du courant. Un fil double pris dans la lisière fait trois boucles à un seul des quatre coins.",
         "options": [
-          "Le bord étroitement tissé",
-          "Une touffe lâche flottant en aval"
+          "Le fil double de la lisière serrée",
+          "La frange bleue qui flotte"
         ],
         "answer": 0
       },
-      "discovery": "Sous la surface verte, un fil doublé tourne à chaque coin. Le tisserand vous montre comment compter les tours sans soulever toute la couverture de la piscine.",
+      "discovery": "Les trois boucles coïncident avec trois encoches du cadre. Ce coin pointe vers la source, en haut de la pente. Tu sais à présent quelle face mettre dessus.",
       "consequences": [
-        "Le carré vivant ne cesse de s'agrandir dans le jardin de la ville. Le fil doublé reste visible sous les premières nouvelles feuilles et permet de suivre le motif jusqu'à son créateur.",
-        "Les enfants copient les tours avec deux couleurs de laine. Un mois plus tard, le printemps a dessiné une bordure verte exactement là où ils l'avaient prévu."
+        "Tu graves les trois boucles sur le piquet. L’été suivant, l’équipe d’entretien t’envoie une photo. À l’autre bout de la rigole tu distingues la même marque. Même à la saison sèche, ils en retrouvent les deux extrémités.",
+        "Les enfants brodent trois boucles dans un angle de leur réponse. Au printemps la tisserande vient à l’école. Sans demander son chemin, elle va droit à la pierre sous laquelle l’eau ressort."
       ]
     }
   },

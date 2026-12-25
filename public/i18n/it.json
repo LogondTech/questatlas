@@ -7794,52 +7794,57 @@
   },
   {
     "id": "moss-letter",
-    "title": "Una lettera di muschio",
+    "title": "Lettere di muschio",
     "category": "exploration",
     "genres": [],
     "genre": "Esplorazione",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Un botanico sul campo riceve una cartolina vivente da un altopiano senza visite degli impiegati delle poste.",
-    "cast": "Botanico",
+    "summary": "La cartolina arrivata dall’alpeggio è ancora umida. Sotto il muschio una linea blu segue un ruscello che l’estate scorsa hai cancellato dalla carta.",
+    "cast": "Censisci le piante che crescono intorno alle sorgenti dell’altopiano.",
     "scenes": [
-      "La busta è fatta di corteccia. All'interno si trova un quadrato di muschio ricamato con filo di lana rossa. Il disegno corrisponde ai contorni di un altopiano oltre i pascoli invernali.",
-      "All'angolo del quadrato il filo si raddoppia formando un piccolo cappio. Su una carta topografica la stessa curva circonda un lembo di terreno contrassegnato come paludoso. I pastori locali lo chiamano il lavatoio e lasciano una saponetta in una cavità sotto una pietra.",
-      "Segui lo schema fino a una sorgente dove i pastori lavano le loro coperte. Fibre rosse si aggrappano alle sponde. Ogni macchia di muschio a valle contiene un altro colore, disposto in strisce strette.",
-      "Un filo di lana blu si impiglia in un ramoscello. Pochi passi più a valle lo stesso azzurro attraversa una striscia di verde dritta come il bordo di un tappeto. Sopra la sorgente una barra di legno emerge dall'acqua e affonda di nuovo con un leggero tonfo.",
-      "Nella piscina più alta trovi una struttura di legno che tiene una coperta sott'acqua. Un anziano tessitore solleva dalla lana il primo lenzuolo verde. Ti chiede se la tua cartolina è sopravvissuta al viaggio."
+      "Prima che la neve chiuda la strada, l’ultimo camion del latte che scende a valle ti porta una busta. Sopra ci hanno incollato un angolo del taccuino che hai perso quest’estate durante i rilievi. Riconosci la tua scrittura. «Letto asciutto. Nessun rilievo a monte di questo punto.»",
+      "Apri la corteccia di betulla. Sul tavolo cade un quadrato di muschio grande come il palmo della mano. Un filo rosso passa sotto il verde e fa un piccolo cappio a un angolo. Ricalchi la carta su un foglio trasparente e lo stendi sul muschio. Quando sovrapponi il cappio al lavatoio, un filo blu annodato al rosso segue esattamente il letto asciutto.",
+      "Lo scorso luglio i tuoi scarponi hanno sollevato polvere per due giorni di fila in quel tratto. Hai cancellato la linea blu senza chiedere nulla ai pastori. A un anno di distanza torni sull’altopiano. Stavolta risali il corso d’acqua a partire dal lavatoio.",
+      "In una cavità sotto una pietra piatta ci sono una saponetta e un mestolo di latta. Qui confluiscono due ruscelli. A sinistra c’è della lana rossa impigliata tra le radici di un salice. A destra scorgi un ciuffo blu tra i ciottoli e segui quel ramo. Dopo venti passi sei di nuovo nella polvere.",
+      "Per un po’ cammini sulle pietre. A ogni passo senti uno sciabordio alla tua destra. Se ti fermi, smette. Strizzi l’orlo bagnato dei pantaloni e aspetti. Ora da sotto i piedi ti arriva un lieve ticchettio. Ti chini. In una stretta fessura tra le pietre gira su se stesso mezzo guscio di noce.",
+      "Segui la fessura tra le lastre su per il pendio. Cinquanta passi più avanti trovi il punto in cui l’acqua entra nel canaletto coperto. Nella pozza a monte un’anziana solleva un lato di un telaio di legno per togliere i rametti incastrati sotto. «Capiti a proposito. Tienimi quest’angolo.»",
+      "Sul telaio è tesa una vecchia coperta. La donna solleva una delle strisce di lana coperte di muschio che ha cucito sul bordo. Sotto, un filo blu riproduce le curve del canale fra le due file di pietre. «Avevo dodici anni quando ho aiutato mia madre a mettere le lastre. Le pecore entravano nell’acqua e facevano crollare le sponde.»",
+      "Tiri fuori la cartolina. «Il rosso è l’acqua che scorre a cielo aperto?» Lei annuisce. «Il blu sono i tratti che abbiamo coperto. Quell’estate hai lasciato qui il taccuino. Potevi almeno metterci il nome! Per rintracciarti ci è voluto il biglietto della corriera in fondo al quaderno.» Lo estrae dalla borsa. Sulla prima pagina libera ha disegnato un ruscello a matita blu."
     ],
-    "mechanic": "Abbina ogni colore a un affluente.",
+    "mechanic": "Individua sul terreno le due estremità del tratto mancante sulla carta.",
     "tasks": [
-      "Osserva come il tessitore trasferisce il disegno."
+      "Fai combaciare il cappio rosso con la pietra del lavatoio.",
+      "Segui la fessura dove gira il guscio di noce.",
+      "Segna l’imbocco del canale coperto sul disegno della tessitrice."
     ],
-    "dialogue": "Cosa dovrebbe viaggiare per tornare in città?",
+    "dialogue": "Cosa porterai in paese per correggere la carta?",
     "choices": [
       {
-        "action": "Prendi un campione vivente",
-        "ending": "Il tessitore avvolge un quadratino in un panno umido. Nella tua serra i suoi colori rivelano quali corsi d'acqua si seccano per primi. L'estate successiva i pastori utilizzano le piazze per pianificare il loro percorso."
+        "action": "Porta la striscia di muschio della tessitrice",
+        "ending": "In municipio stendi la striscia sul tracciato della nuova strada. Due picchetti sono segnati proprio sulla curva blu. Tu e la tessitrice accompagnate gli operai sull’altopiano. Sotto la prima lastra che sollevano scorre l’acqua. Spostano la curva della strada di qualche metro. Pianti uno dei picchetti all’imbocco del canale, dove la prossima estate sembrerà di nuovo tutto asciutto."
       },
       {
-        "action": "Prendi il disegno del telaio",
-        "ending": "Costruisci una seconda struttura accanto alla sorgente della città. I bambini tessono le loro mappe nel muschio. La prima cartolina di ritorno raggiunge l’altopiano nella tasca del mantello da pastore."
+        "action": "Prendi le misure del telaio e disegnalo",
+        "ending": "A scuola costruite un telaio delle stesse dimensioni. I bambini seguono il percorso dell’acqua da casa loro alla fontana. Due sorelle ricamano il cortile in colori diversi. Per risolvere la disputa aspettate la pioggia. L’acqua della grondaia s’infila sotto una pietra a un capo del cortile e riemerge all’altro. Il camion del latte risale con una risposta in due colori."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Individua il primo filo del cartamodello",
-      "action": "Quale parte della coperta sommersa dovrebbe mantenere la forma del telaio dopo che il muschio si è diffuso?",
+      "goal": "Distingui il diritto dal rovescio",
+      "action": "Quale filo ti aiuta a non copiare il motivo al contrario?",
       "investigation": {
-        "clue": "Le lettere sulla cartolina sembrano ruvide in una direzione e lisce nell'altra. Un sottile filo di lana attraversa l'ultima lettera e corre fuori dall'angolo.",
+        "clue": "Quando giri la cartolina, la frangia blu si piega di lato con la corrente. Un filo doppio intrecciato nel bordo forma tre anelli in un solo angolo.",
         "options": [
-          "Il bordo a trama fitta",
-          "Un ciuffo sciolto che galleggia a valle"
+          "Il filo doppio nel bordo a trama fitta",
+          "La frangia blu che ondeggia nell’acqua"
         ],
         "answer": 0
       },
-      "discovery": "Sotto la superficie verde un filo raddoppiato gira ad ogni angolo. Il tessitore ti mostra come contare i giri senza sollevare l'intera coperta dalla piscina.",
+      "discovery": "I tre anelli combaciano con tre tacche sul telaio. Quell’angolo punta verso la sorgente a monte. Adesso sai quale faccia tenere in alto.",
       "consequences": [
-        "La piazza vivente continua a crescere nel giardino della città. Il filo raddoppiato rimane visibile sotto le prime nuove foglie e consente di seguire il disegno fino al suo creatore.",
-        "I bambini copiano le svolte con due colori di lana. Un mese dopo la primavera ha disegnato un confine verde esattamente dove avevano previsto."
+        "Incidi i tre anelli sul picchetto. L’estate seguente gli addetti alla manutenzione ti mandano una foto. All’altro capo del canale riconosci lo stesso segno. Anche nella stagione secca ritrovano entrambe le estremità.",
+        "I bambini ricamano tre anelli in un angolo della cartolina di risposta. In primavera la tessitrice viene a scuola. Senza chiedere indicazioni va dritta alla pietra da cui riaffiora l’acqua."
       ]
     }
   },

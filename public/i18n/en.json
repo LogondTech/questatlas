@@ -7794,52 +7794,57 @@
   },
   {
     "id": "moss-letter",
-    "title": "Mail carried by moss",
+    "title": "Letters in moss",
     "category": "exploration",
     "genres": [],
     "genre": "Exploration",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "A field botanist receives a living postcard from a plateau no postal worker visits.",
-    "cast": "Botanist",
+    "summary": "The postcard from the high pastures is still damp. A blue line in the moss follows a stream you rubbed off your map last summer.",
+    "cast": "You survey the plants around the springs on the plateau.",
     "scenes": [
-      "The envelope is made of bark. Inside lies a square of moss embroidered with a red woollen thread. The pattern matches the contours of a plateau beyond the winter pastures.",
-      "At the corner of the square the thread doubles back through a little loop. On a survey map the same bend surrounds a patch of land marked as marsh. The local shepherds call it the washing place and leave a bar of soap in a hollow under a stone.",
-      "You follow the pattern to a spring where shepherds wash their blankets. Red fibres cling to the banks. Each patch of moss downstream contains another colour, arranged in narrow stripes.",
-      "A strand of blue wool catches against a twig. A few steps downstream the same blue runs through a strip of green as straight as the edge of a rug. Above the spring a wooden bar rises out of the water and sinks again with a soft splash.",
-      "At the highest pool you find a wooden frame holding a blanket beneath the water. An elderly weaver is lifting the first green sheet from the wool. She asks if your postcard survived the journey."
+      "The last milk truck down before the snow closes the road brings you an envelope. Glued to it is a corner torn from the field notebook you lost last summer. You recognise your own handwriting. ‘Dry bed. No survey upstream of this point.’",
+      "You unfold the birch bark. A square of moss the size of your palm drops onto the desk. A red thread runs under the green, doubling back through a little loop at one corner. You trace your map and lay the tracing over the square. Line up the loop with the washing place and a blue thread spliced to the red runs straight along the dry bed.",
+      "Last July your boots kicked up dust there for two days. You took an eraser to the blue line without asking a single shepherd. By the following July you’re back on the plateau. This time you start at the washing place and work your way up.",
+      "A bar of soap sits in a hollow under a flat stone, a tin dipper beside it. Two streams meet here. To the left a strand of red wool has caught in the willow roots. You spot a tuft of blue among the pebbles on the right and follow that branch. Twenty paces on, it’s all dust again.",
+      "For a while you walk on stones. With every step there’s a little splash to your right. When you stop, it stops. You wring out your wet trouser leg and wait. Now you hear a faint ticking underfoot. Bend down and there’s half a walnut shell spinning in a narrow crack between the stones.",
+      "You follow the seam between the slabs uphill. Fifty paces on you find where the water slips into this covered channel. In the pool at its head an old woman is lifting one end of a wooden frame to pick out the sticks trapped underneath. ‘Good timing. Hold that corner for me.’",
+      "An old blanket is stretched across the frame. She lifts a mossy strip of wool sewn along the edge. A blue thread underneath follows every bend of the channel between the two rows of stones. ‘I was twelve when I helped my mother put the covers on. The sheep kept wading in and knocking the sides down.’",
+      "You get out your postcard. ‘Red for water in the open?’ She nods. ‘Blue for the bits we covered. You left your book up here that summer. I wish you’d put your name on it. We found you from the bus ticket inside the back cover.’ She takes the book out of her bag. On the first blank page she’s drawn a stream in blue pencil."
     ],
-    "mechanic": "Match each colour to a tributary.",
+    "mechanic": "Find the two ends of the gap on your map.",
     "tasks": [
-      "Observe how the weaver transfers the pattern."
+      "Match the red loop to the stone at the washing place.",
+      "Follow the crack where the walnut shell spins.",
+      "Mark the entrance to the covered channel on the weaver’s pattern."
     ],
-    "dialogue": "What should travel back to town?",
+    "dialogue": "What will you take back to town to correct the map?",
     "choices": [
       {
-        "action": "Take a living sample",
-        "ending": "The weaver wraps a small square in damp cloth. In your greenhouse its colours reveal which streams dry first. The next summer shepherds use the squares to plan their route."
+        "action": "Take the weaver’s mossy strip",
+        "ending": "You lay the strip over the road plan at the town hall. Two survey stakes for the new road are marked right on the blue bend. You and the weaver take the crew up to the plateau. There’s running water under the first slab they lift. They move the bend in the road a few metres over. You plant one of the stakes at the head of the channel where it will look dry again come summer."
       },
       {
-        "action": "Take the loom drawing",
-        "ending": "You build a second frame beside the town spring. Children weave their own maps into the moss. The first return postcard reaches the plateau in a shepherd’s coat pocket."
+        "action": "Take a measured drawing of the frame",
+        "ending": "At the school in town you build a frame the same size. The children trace the water from their houses to the fountain. Two sisters stitch the schoolyard in different colours. You wait for rain to settle the argument. Water from the gutter slips under a stone at one end of the yard and comes up at the other. The milk truck goes back up with a reply in two colours."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Locate the first thread of the pattern",
-      "action": "Which part of the submerged blanket should retain the shape of the loom after the moss spreads?",
+      "goal": "Find the right side of the postcard",
+      "action": "Which thread can keep you from copying the pattern back to front?",
       "investigation": {
-        "clue": "The letters on the postcard feel rough in one direction and smooth in the other. A fine strand of wool crosses the last letter and runs out through the corner.",
+        "clue": "As you flip the square, the loose blue fringe drifts sideways in the water. A doubled thread woven into the edge makes three turns at just one corner.",
         "options": [
-          "The tightly woven edge",
-          "A loose tuft floating downstream"
+          "The doubled thread in the tight border",
+          "The blue fringe moving in the water"
         ],
         "answer": 0
       },
-      "discovery": "Under the green surface a doubled thread turns at every corner. The weaver shows you how to count the turns without lifting the whole blanket from the pool.",
+      "discovery": "The three turns line up with three notches in the frame. That corner points uphill towards the spring. Now you know which side goes face up.",
       "consequences": [
-        "The living square keeps growing in the town garden. The doubled thread remains visible under the first new leaves and lets you follow the pattern back to its maker.",
-        "The children copy the turns with two colours of wool. A month later the spring has drawn a green border exactly where they predicted."
+        "You carve the three turns into the stake. Next summer the maintenance crew sends a photograph. At the other end of the channel you spot the same mark. They can find both ends even in the dry season.",
+        "The children stitch three loops in the corner of their reply. In spring the weaver comes to school. Without asking directions she walks straight to the stone where the water comes back up."
       ]
     }
   },

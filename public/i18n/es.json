@@ -7794,52 +7794,57 @@
   },
   {
     "id": "moss-letter",
-    "title": "Una carta de musgo",
+    "title": "Cartas de musgo",
     "category": "exploration",
     "genres": [],
     "genre": "Exploración",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Un botánico de campo recibe una postal viviente desde una meseta que ningún cartero visita.",
-    "cast": "botánico",
+    "summary": "La postal que ha bajado de los pastos de montaña aún está húmeda. Una línea azul bajo el musgo sigue el curso de un arroyo que borraste del mapa el verano pasado.",
+    "cast": "Catalogas las plantas que crecen junto a los manantiales de la meseta.",
     "scenes": [
-      "La envoltura está hecha de corteza. En su interior hay un cuadrado de musgo bordado con hilo de lana rojo. El patrón coincide con los contornos de una meseta más allá de los pastos invernales.",
-      "En la esquina del cuadrado, el hilo se dobla hacia atrás a través de un pequeño bucle. En un mapa topográfico, la misma curva rodea una porción de tierra marcada como pantano. Los pastores locales lo llaman el lavadero y dejan una pastilla de jabón en un hueco debajo de una piedra.",
-      "Sigues el patrón hasta un manantial donde los pastores lavan sus mantas. Fibras rojas se aferran a las orillas. Cada parche de musgo río abajo contiene otro color, dispuesto en franjas estrechas.",
-      "Un hilo de lana azul se engancha contra una ramita. Unos pasos río abajo, el mismo azul recorre una franja verde tan recta como el borde de una alfombra. Por encima del manantial, una barra de madera emerge del agua y vuelve a hundirse con un suave chapoteo.",
-      "En la piscina más alta encontrarás un marco de madera que sostiene una manta debajo del agua. Un tejedor anciano levanta la primera sábana verde de lana. Ella pregunta si tu postal sobrevivió al viaje."
+      "El último camión de la leche que baja antes de que la nieve corte la carretera te trae un sobre. Lleva pegada una esquina del cuaderno de campo que perdiste en verano. Reconoces tu letra. «Cauce seco. Sin explorar aguas arriba de este punto».",
+      "Despliegas la corteza de abedul. Cae sobre la mesa un cuadrado de musgo del tamaño de la palma de tu mano. Por debajo del verde pasa un hilo rojo que forma una lazada en una esquina. Calcas el mapa en papel transparente y lo extiendes sobre el musgo. Al hacer coincidir la lazada con el lavadero, un hilo azul anudado al rojo recorre el cauce seco de punta a punta.",
+      "El pasado julio tus botas levantaron polvo allí durante dos días seguidos. Borraste la línea azul sin preguntar a los pastores. Un año después vuelves a la meseta. Esta vez vas a remontar el arroyo desde el lavadero.",
+      "En un hueco bajo una piedra plana hay una pastilla de jabón y un cazo de hojalata. Aquí se juntan dos arroyos. A la izquierda se ha enredado un poco de lana roja en las raíces de un sauce. A la derecha ves una hebra azul entre los guijarros y sigues ese ramal. Veinte pasos más allá, otra vez el polvo.",
+      "Caminas un rato sobre piedras. A cada paso oyes un chapoteo a la derecha. Si te paras, cesa. Escurres el bajo mojado del pantalón y esperas. Ahora se oye un leve repiqueteo bajo tus pies. Te agachas. En una grieta estrecha entre las piedras da vueltas media cáscara de nuez.",
+      "Sigues la junta entre las losas ladera arriba. Cincuenta pasos más allá encuentras el punto por donde entra el agua en la acequia cubierta. En la poza que hay a la entrada, una anciana levanta un lado de un bastidor de madera para quitar las ramitas atrapadas debajo. «Llegas justo a tiempo. Sujétame esa esquina».",
+      "Hay una manta vieja tensada sobre el bastidor. La mujer levanta una de las tiras de lana cubiertas de musgo que ha cosido al borde. Debajo, un hilo azul reproduce las curvas de la acequia entre las dos hileras de piedras. «Tenía doce años cuando ayudé a mi madre a poner las losas. Las ovejas se metían en el agua y nos deshacían los márgenes».",
+      "Sacas la postal. «¿El rojo es el agua que corre al descubierto?» Asiente. «Y el azul, los tramos que tapamos. Aquel verano te dejaste aquí el cuaderno. ¡Ya podías haber puesto tu nombre en la tapa! Dimos contigo por el billete de autobús que guardabas al final». Lo saca del bolso. En la primera página libre ha dibujado un arroyo a lápiz azul."
     ],
-    "mechanic": "Relaciona cada color con un afluente.",
+    "mechanic": "Localiza sobre el terreno los dos extremos del tramo que falta en el mapa.",
     "tasks": [
-      "Observe cómo el tejedor transfiere el patrón."
+      "Haz coincidir la lazada roja con la piedra del lavadero.",
+      "Sigue la grieta donde gira la cáscara de nuez.",
+      "Marca la entrada de la acequia cubierta en el dibujo de la tejedora."
     ],
-    "dialogue": "¿Qué debería viajar de regreso a la ciudad?",
+    "dialogue": "¿Qué te llevarás al pueblo para corregir el mapa?",
     "choices": [
       {
-        "action": "Toma una muestra viva",
-        "ending": "La tejedora envuelve un pequeño cuadrado en un paño húmedo. En su invernadero, sus colores revelan qué arroyos se secan primero. El próximo verano los pastores utilizan las plazas para planificar su ruta."
+        "action": "Llevarte la tira de musgo de la tejedora",
+        "ending": "En el ayuntamiento extiendes la tira sobre el plano de la nueva carretera. Hay dos estacas de replanteo marcadas en plena curva azul. La tejedora y tú acompañáis a los obreros a la meseta. Bajo la primera losa que levantan corre el agua. Desplazan la curva de la carretera unos metros. Clavas una de las estacas a la entrada de la acequia, donde el verano que viene todo volverá a parecer seco."
       },
       {
-        "action": "Toma el dibujo del telar.",
-        "ending": "Construyes un segundo marco al lado del manantial de la ciudad. Los niños tejen sus propios mapas en el musgo. La primera postal de regreso llega a la meseta en el bolsillo de un abrigo de pastor."
+        "action": "Medir el bastidor y dibujarlo",
+        "ending": "En la escuela del pueblo construís un bastidor del mismo tamaño. Los niños siguen el recorrido del agua desde sus casas hasta la fuente. Dos hermanas bordan el patio del colegio en colores distintos. Para zanjar la discusión esperáis a que llueva. El agua del canalón se mete bajo una piedra en un extremo del patio y sale por el otro. El camión de la leche sube con una respuesta en dos colores."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Localiza el primer hilo del patrón.",
-      "action": "¿Qué parte de la manta sumergida debe conservar la forma del telar después de que se extienda el musgo?",
+      "goal": "Distingue el derecho del revés",
+      "action": "¿Qué hilo te servirá para no copiar el dibujo al revés?",
       "investigation": {
-        "clue": "Las letras de la postal se sienten ásperas en una dirección y suaves en la otra. Un fino hilo de lana cruza la última letra y sale por la esquina.",
+        "clue": "Al darle la vuelta a la postal, el fleco azul se ladea con la corriente. Un hilo doble tejido en el borde forma tres lazadas en una sola esquina.",
         "options": [
-          "El borde estrechamente tejido",
-          "Un mechón suelto flotando río abajo"
+          "El hilo doble del borde tupido",
+          "El fleco azul que flota en el agua"
         ],
         "answer": 0
       },
-      "discovery": "Bajo la superficie verde, en cada esquina gira un hilo doblado. La tejedora te muestra cómo contar las vueltas sin levantar toda la manta de la piscina.",
+      "discovery": "Las tres lazadas coinciden con tres muescas del bastidor. Esa esquina apunta hacia el manantial, ladera arriba. Ya sabes qué cara debe quedar a la vista.",
       "consequences": [
-        "La plaza viva sigue creciendo en el jardín municipal. El hilo doblado permanece visible debajo de las primeras hojas nuevas y le permite seguir el patrón hasta su creador.",
-        "Los niños copian las vueltas con dos colores de lana. Un mes después, la primavera ha dibujado un borde verde exactamente donde lo predijeron."
+        "Grabas las tres lazadas en la estaca. Al verano siguiente el equipo de mantenimiento te manda una foto. En el otro extremo de la acequia reconoces la misma marca. Pueden localizar ambos extremos incluso en plena sequía.",
+        "Los niños bordan tres lazadas en una esquina de la postal de respuesta. En primavera la tejedora viene a la escuela. Sin preguntar a nadie va derecha a la piedra por donde reaparece el agua."
       ]
     }
   },

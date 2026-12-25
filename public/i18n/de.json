@@ -7794,52 +7794,57 @@
   },
   {
     "id": "moss-letter",
-    "title": "Ein Brief aus Moos",
+    "title": "Briefe aus Moos",
     "category": "exploration",
     "genres": [],
     "genre": "Entdeckungen",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Ein Feldbotaniker erhält eine lebende Postkarte von einem Plateau, das kein Postangestellter besucht.",
-    "cast": "Botaniker",
+    "summary": "Die Postkarte von der Hochweide ist noch feucht. Eine blaue Linie im Moos folgt einem Bach, den du letzten Sommer aus deiner Karte radiert hast.",
+    "cast": "Du kartierst die Pflanzen an den Quellen auf der Hochebene.",
     "scenes": [
-      "Der Umschlag besteht aus Rinde. Im Inneren liegt ein mit rotem Wollfaden besticktes Moosquadrat. Das Muster entspricht den Konturen eines Plateaus jenseits der Winterweiden.",
-      "An der Ecke des Quadrats verdoppelt sich der Faden durch eine kleine Schlaufe. Auf einer Übersichtskarte umgibt dieselbe Kurve ein als Sumpfgebiet markiertes Stück Land. Die örtlichen Hirten nennen es Waschplatz und legen in einer Mulde unter einem Stein ein Stück Seife zurück.",
-      "Sie folgen dem Muster bis zu einer Quelle, wo Hirten ihre Decken waschen. Rote Fasern kleben an den Ufern. Jeder Moosfleck stromabwärts enthält eine andere Farbe, die in schmalen Streifen angeordnet ist.",
-      "Ein Strang blauer Wolle verfängt sich an einem Zweig. Ein paar Schritte flussabwärts verläuft das gleiche Blau durch einen grünen Streifen, der so gerade ist wie die Kante eines Teppichs. Über der Quelle ragt ein Holzbalken aus dem Wasser und versinkt mit leisem Plätschern wieder.",
-      "Am höchsten Becken finden Sie einen Holzrahmen, der eine Decke unter Wasser hält. Ein älterer Weber hebt das erste grüne Blatt aus der Wolle. Sie fragt, ob Ihre Postkarte die Reise überlebt hat."
+      "Bevor der Schnee die Straße versperrt, bringt dir der letzte Milchlaster einen Umschlag ins Tal. Darauf klebt eine Ecke aus dem Notizbuch, das du im Sommer bei der Feldarbeit verloren hast. Du erkennst deine Schrift. »Trockenes Bachbett. Oberlauf ab hier nicht untersucht.«",
+      "Du faltest die Birkenrinde auseinander. Ein handtellergroßes Quadrat aus Moos fällt auf den Tisch. Unter dem Grün verläuft ein roter Faden, der an einer Ecke eine kleine Schlaufe bildet. Du paust deine Karte ab und legst das Transparentpapier auf das Moos. Sobald die Schlaufe auf dem Waschplatz liegt, folgt ein an den roten angeknüpfter blauer Faden genau dem trockenen Bachbett.",
+      "Letzten Juli haben deine Stiefel dort zwei Tage lang Staub aufgewirbelt. Du hast die blaue Linie wegradiert, ohne die Hirten zu fragen. Ein Jahr später bist du wieder oben. Diesmal gehst du vom Waschplatz aus bachaufwärts.",
+      "Unter einem flachen Stein liegt in einer Mulde ein Stück Seife, daneben eine Schöpfkelle aus Blech. Hier fließen zwei Bäche zusammen. Links hängt rote Wolle zwischen den Weidenwurzeln. Rechts entdeckst du ein blaues Büschel im Kies und folgst diesem Bach. Nach zwanzig Schritten staubt es wieder.",
+      "Eine Weile gehst du über Steine. Bei jedem Schritt plätschert es rechts von dir. Bleibst du stehen, verstummt das Geräusch. Du wringst dein nasses Hosenbein aus und wartest. Jetzt tickt es leise unter deinen Füßen. Du bückst dich. In einer schmalen Ritze zwischen den Steinen dreht sich eine halbe Walnussschale im Kreis.",
+      "Du folgst der Fuge zwischen den Steinplatten den Hang hinauf. Fünfzig Schritte weiter siehst du, wo das Wasser in die abgedeckte Rinne läuft. Im kleinen Becken am Einlauf hebt eine alte Frau einen Holzrahmen an einer Seite an und zieht Zweige darunter hervor. »Du kommst gerade recht. Halt mal die Ecke hier.«",
+      "Über den Rahmen ist eine alte Decke gespannt. Die Frau hebt einen der bemoosten Wollstreifen an, die sie am Rand aufgenäht hat. Darunter zeichnet ein blauer Faden jede Biegung der Rinne zwischen den beiden Steinreihen nach. »Mit zwölf hab ich meiner Mutter geholfen, die Platten draufzulegen. Die Schafe sind immer ins Wasser gestiegen und haben die Seiten eingetreten.«",
+      "Du holst die Karte hervor. »Rot für offenes Wasser?« Sie nickt. »Blau für die Stellen, die wir abgedeckt haben. Dein Heft ist damals hier oben liegen geblieben. Hättest du doch deinen Namen draufgeschrieben! Über die Busfahrkarte hinten im Umschlag haben wir dich gefunden.« Sie zieht das Heft aus der Tasche. Auf die erste freie Seite hat sie mit blauem Stift einen Bach gezeichnet."
     ],
-    "mechanic": "Ordnen Sie jede Farbe einem Nebenfluss zu.",
+    "mechanic": "Finde im Gelände beide Enden der Lücke auf deiner Karte.",
     "tasks": [
-      "Beobachten Sie, wie der Weber das Muster überträgt."
+      "Ordne die rote Schlaufe dem Stein am Waschplatz zu.",
+      "Folge der Fuge, in der sich die Nussschale dreht.",
+      "Markiere im Muster der Weberin den Einlauf der abgedeckten Rinne."
     ],
-    "dialogue": "Was soll zurück in die Stadt reisen?",
+    "dialogue": "Was nimmst du mit ins Tal, um die Karte zu berichtigen?",
     "choices": [
       {
-        "action": "Nehmen Sie eine lebende Probe",
-        "ending": "Der Weber wickelt ein kleines Quadrat in feuchtes Tuch. In Ihrem Gewächshaus verraten die Farben, welche Bäche zuerst trocknen. Die nächsten Sommerhirten nutzen die Plätze zur Routenplanung."
+        "action": "Den bemoosten Streifen der Weberin mitnehmen",
+        "ending": "Im Rathaus legst du den Streifen auf den Straßenplan. Zwei Vermessungspflöcke der neuen Straße sind genau im blauen Bogen eingezeichnet. Gemeinsam mit der Weberin führst du den Bautrupp hinauf. Schon unter der ersten Platte fließt Wasser. Die Kurve wird um ein paar Meter verlegt. Einen der Pflöcke schlägst du am Einlauf ein, wo nächsten Sommer wieder alles trocken aussehen wird."
       },
       {
-        "action": "Nehmen Sie die Webstuhlzeichnung",
-        "ending": "Sie bauen einen zweiten Rahmen neben der Stadtquelle. Kinder weben ihre eigenen Karten ins Moos. Die erste Rückpostkarte erreicht das Plateau in der Tasche eines Hirtenmantels."
+        "action": "Den Rahmen ausmessen und abzeichnen",
+        "ending": "In der Schule im Tal baut ihr einen gleich großen Rahmen. Die Kinder verfolgen den Weg des Wassers von ihren Häusern bis zum Brunnen. Zwei Schwestern sticken den Schulhof in verschiedenen Farben. Ihr wartet auf Regen, um den Streit zu schlichten. Das Wasser aus der Dachrinne verschwindet an einem Ende des Hofs unter einem Stein und kommt am anderen wieder heraus. Der Milchlaster nimmt eine zweifarbige Antwort mit hinauf."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Suchen Sie den ersten Faden des Musters",
-      "action": "Welcher Teil der untergetauchten Decke soll die Form des Webstuhls behalten, nachdem sich das Moos ausgebreitet hat?",
+      "goal": "Bestimme die Vorderseite der Karte",
+      "action": "Welcher Faden hilft dir, das Muster richtig herum zu übertragen?",
       "investigation": {
-        "clue": "Die Buchstaben auf der Postkarte fühlen sich in der einen Richtung rau und in der anderen glatt an. Ein feiner Wollstrang kreuzt den letzten Buchstaben und läuft durch die Ecke heraus.",
+        "clue": "Beim Wenden der Karte treiben die losen blauen Fransen seitlich im Wasser. Ein doppelt eingewebter Faden macht nur an einer Ecke drei Schlingen.",
         "options": [
-          "Der dicht gewebte Rand",
-          "Ein loses Büschel schwimmt flussabwärts"
+          "Der doppelte Faden im festen Saum",
+          "Die blauen Fransen im Wasser"
         ],
         "answer": 0
       },
-      "discovery": "Unter der grünen Fläche windet sich an jeder Ecke ein doppelter Faden. Der Weber zeigt Ihnen, wie Sie die Windungen zählen, ohne die gesamte Decke aus dem Becken zu heben.",
+      "discovery": "Die drei Schlingen passen zu den drei Kerben im Rahmen. Diese Ecke zeigt hangaufwärts zur Quelle. Jetzt weißt du, welche Seite nach oben gehört.",
       "consequences": [
-        "Der Wohnplatz im Stadtgarten wächst weiter. Der doppelte Faden bleibt unter den ersten neuen Blättern sichtbar und ermöglicht es Ihnen, das Muster bis zu seinem Schöpfer zurückzuverfolgen.",
-        "Die Kinder kopieren die Wendungen mit zwei Wollfarben. Einen Monat später hat der Frühling genau an der vorhergesagten Stelle eine grüne Grenze gezogen."
+        "Du schnitzt die drei Schlingen in den Pflock. Im nächsten Sommer schickt dir der Bautrupp ein Foto. Am anderen Ende der Rinne entdeckst du dasselbe Zeichen. So finden sie beide Enden auch in der Trockenzeit.",
+        "Die Kinder sticken drei Schlingen in die Ecke ihrer Antwortkarte. Im Frühjahr besucht die Weberin die Schule. Ohne nach dem Weg zu fragen, geht sie geradewegs zu dem Stein, unter dem das Wasser wieder hervorkommt."
       ]
     }
   },

@@ -7800,46 +7800,51 @@
     "genre": "Keşif",
     "addedAt": "2026-12-24T01:40:00+03:00",
     "minutes": 15,
-    "summary": "Postacıların uğramadığı yayladan canlı bir kartpostal aldın.",
-    "cast": "Botanikçi",
+    "summary": "Yayladan gelen kartpostal hâlâ nemli. Yosunun içinden geçen mavi çizgi, geçen yaz haritandan sildiğin bir dereye kadar uzanıyor.",
+    "cast": "Yayladaki su kaynaklarının çevresinde yetişen bitkileri kayda geçiriyorsun.",
     "scenes": [
-      "Ağaç kabuğundan zarfın içinde kırmızı yünle işlenmiş kare bir yosun parçası var. Desen, kışlakların ötesindeki yaylanın eşyükselti çizgileriyle örtüşüyor.",
-      "Karenin köşesinde ip küçük bir ilmekten geri dönüyor. Haritada aynı kıvrım bataklık işaretini çevreliyor. Çobanlar oraya çamaşırlık diyor. Bir taşın altındaki kovukta sabun bırakıyorlar.",
-      "Desen seni çobanların battaniye yıkadığı kaynağa götürdü. Kıyılara kırmızı lifler tutunmuş. Aşağıya doğru her yosun parçasında başka renkte ince şeritler beliriyor.",
-      "Bir dala mavi yün takılmış. Birkaç adım aşağıda aynı mavi, yeşilin arasından kilim kenarı gibi dümdüz geçiyor. Pınarın yukarısında tahta bir çubuk sudan çıkıp hafif bir şapırtıyla yeniden batıyor.",
-      "En yukarıdaki gölcükte ahşap bir çerçeve battaniyeyi suyun altında tutuyor. Yaşlı dokumacı yünün üzerinden ilk yeşil tabakayı kaldırırken sana kartpostalının sağ salim ulaşıp ulaşmadığını sordu."
+      "Kar yolları kapatmadan önce yayladan inen son süt kamyonu sana bir zarf getiriyor. Üstüne geçen yaz kaybettiğin arazi defterinden bir köşe yapıştırılmış. Yazını tanıyorsun. «Kuru yatak. Buradan yukarısı taranmadı.»",
+      "Huş kabuğunu açınca masaya avuç içi kadar bir yosun karesi düşüyor. Yeşilin altından kırmızı bir ip geçiyor. Bir köşede küçük bir halka yapıp geri dönmüş. Haritayı şeffaf kâğıda kopyalayıp karenin üstüne seriyorsun. Halkayı yaylanın çamaşırlığıyla çakıştırınca kırmızının ucuna eklenmiş mavi ip, kuru yatağın tam üzerinden geçiyor.",
+      "Geçen temmuz orada iki gün boyunca çizmelerinin altından toz kalkmıştı. Çobanlara sormadan haritadaki mavi çizgiyi silmiştin. Ertesi temmuz yeniden yayladasın. Bu kez çamaşırlıktan başlayıp yukarı çıkıyorsun.",
+      "Düz bir taşın altındaki oyukta bir kalıp sabun, yanında teneke bir maşrapa duruyor. Su iki koldan geliyor. Solda, söğüt köklerinin arasında kırmızı yün takılı. Sağdaki çakıllarda mavi bir tutam görüp peşine düşüyorsun. Yirmi adım sonra yol yine toza kesiyor.",
+      "Bir süre taşların üzerinde yürüyorsun. Her adımda sağından bir şıpırtı geliyor, durduğunda o da duruyor. Islak paçanı sıkıp bekliyorsun. Bu kez ayaklarının altından ince bir tıkırtı duyuyorsun. Taşların arasına eğilince bir ceviz kabuğunun dar bir yarıkta döndüğünü görüyorsun.",
+      "Yassı taşların arasındaki yarığı yamaç boyunca izliyorsun. Elli adım ötede suyun bu örtülü oluğa girdiği yeri buluyorsun. Başındaki küçük havuzda yaşlı bir kadın tahta çerçeveyi bir ucundan kaldırıp altına sıkışmış dalları ayıklıyor. «İyi ki geldin. Şu köşeyi biraz tut.»",
+      "Çerçevenin üstünde eski bir battaniye gerili. Kadın, kenarına diktiği yosunlu yün şeritlerden birini kaldırıyor. Altındaki mavi ip iki sıra taşın arasından geçen oluğun kıvrımlarını izliyor. «Annemlerle burayı kapattığımızda on iki yaşındaydım. Koyunlar suya basıp oluğu bozuyordu.»",
+      "Kartpostalı çıkarıyorsun. «Kırmızı, açıkta akan su mu?» Kadın başını sallıyor. «Mavi de üstünü örttüğümüz yerler. Senin defterin o yaz burada kaldı. Adını kapağa yazsaydın keşke. Arka kapaktaki otobüs biletinden bulduk seni.» Defterini çantasından çıkarıyor. İlk boş sayfaya mavi kalemle bir dere çizmiş."
     ],
-    "mechanic": "Renkleri dere kollarıyla eşleştir.",
+    "mechanic": "Haritandaki kesintinin iki ucunu arazide bul.",
     "tasks": [
-      "Desenin yünden yosuna nasıl geçtiğini incele."
+      "Kırmızı halkayı çamaşırlığın taşına yerleştir.",
+      "Kuru yatakta ceviz kabuğunun döndüğü yarığı izle.",
+      "Örtülü oluğun girişini dokumacının deseninde işaretle."
     ],
-    "dialogue": "Kasabaya ne götüreceksin?",
+    "dialogue": "Kasabada haritayı düzeltmek için ne götüreceksin?",
     "choices": [
       {
-        "action": "Canlı bir örnek götür",
-        "ending": "Dokumacı küçük bir kareyi nemli beze sardı. Seranda kuruyan ilk renkler, yazın önce hangi derelerin suyunu kaybettiğini gösterdi. Çobanlar ertesi yıl güzergâhlarını buna göre çizdi."
+        "action": "Dokumacının hazırladığı yosunlu şeridi al",
+        "ending": "Şeridi belediyede yol planının üstüne seriyorsun. Yeni yolun iki sınır kazığı tam mavi kıvrımın üstüne işaretlenmiş. Dokumacıyla birlikte ekibi yaylaya çıkarıyorsunuz. İlk taşı kaldırdıklarında altında su akıyor. Yolun virajını birkaç metre kaydırıyorlar. Kazıklardan birini, yazın yine kuru görünecek oluğun başına dikiyorsun."
       },
       {
-        "action": "Tezgâhın çizimini götür",
-        "ending": "Kasabanın kaynağına ikinci bir çerçeve kurdun. Çocuklar kendi haritalarını yosuna dokudu. İlk cevap kartı yaylaya bir çobanın cebinde ulaştı."
+        "action": "Çerçevenin ölçülerini ve çizimini al",
+        "ending": "Kasaba okulunda aynı boyda bir çerçeve kuruyorsunuz. Çocuklar evlerinden çeşmeye kadar suyun izini sürüyor. İki kız kardeş okul avlusunu ayrı renklerle işliyor. Tartışmayı çözmek için yağmuru bekliyorsunuz. Çatı oluğundan gelen su, avlunun bir ucunda taşın altına girip ötekinde yeniden çıkıyor. Yaylaya dönen kamyonda iki renkli ilk cevap var."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Desenin ilk ipliğini bul",
-      "action": "Yosun yayıldıktan sonra su altındaki battaniyenin hangi bölümü dokuma tezgâhındaki biçimini korur?",
+      "goal": "Kartın hangi yüzüne baktığını anla",
+      "action": "Deseni ters kopyalamamak için hangi ipliği izleyeceksin?",
       "investigation": {
-        "clue": "Kartpostaldaki harfler parmağını bir yöne sürünce pürüzlü, öteki yöne sürünce düz. İnce bir yün lifi son harfi kesip köşeden dışarı uzanıyor.",
+        "clue": "Kartı ters çevirdiğinde gevşek mavi püskül suyla birlikte yana yatıyor. Kenara çift kat dokunmuş ip ise yalnız bir köşede üç kez dönüyor.",
         "options": [
-          "Sık dokunmuş kenarı",
-          "Akıntıda sürüklenen gevşek bir tutam"
+          "Sık dokunmuş kenardaki çift ipliği",
+          "Suda salınan mavi püskülü"
         ],
         "answer": 0
       },
-      "discovery": "Yeşilin altında çift kat iplik her köşede dönüyor. Dokumacı bütün battaniyeyi havuzdan çıkarmadan dönüşleri saymayı gösteriyor.",
+      "discovery": "Üç dönüşü çerçevedeki üç çentikle eşleştiriyorsun. O köşe kaynağın bulunduğu yamaçta kalıyor. Artık desenin hangi yüzünün üste geleceğini biliyorsun.",
       "consequences": [
-        "Canlı kare kasaba bahçesinde büyüyor. Yeni yaprakların altında hâlâ görünen çift ipliği izleyerek deseni kimin dokuduğunu bulabiliyorsun.",
-        "Çocuklar dönüşleri iki renk yünle kopyalıyor. Bir ay sonra kaynak suyu tam bekledikleri yerde yeşil bir bordür çizmiş."
+        "Üç dönüşü kazığın üstüne de oyuyorsun. Ertesi yaz bakım ekibinin çektiği fotoğrafta aynı işareti oluğun öbür ucunda görüyorsun. Kuru mevsimde de iki ucu bulabiliyorlar.",
+        "Çocuklar cevap kartının köşesine üç ilmek atıyor. Baharda dokumacı okula geliyor. Hiç yol sormadan avludaki suyun yeniden yüzeye çıktığı taşı buluyor."
       ]
     }
   },
