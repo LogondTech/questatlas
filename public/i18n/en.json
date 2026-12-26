@@ -1504,54 +1504,59 @@
   },
   {
     "id": "lascaux-cave",
-    "title": "Lascaux · Herds in the dark",
+    "title": "Lascaux · The wall in the lamplight",
     "category": "archaeology",
     "genre": "Archaeology",
     "year": 1940,
     "minutes": 30,
-    "summary": "A narrow opening in a hillside in southwestern France led four teenagers to galleries of painted animals. Within a generation their discovery had to be closed to visitors.",
-    "cast": "Marcel Ravidat",
-    "mechanic": "Pause after each scene. Record what you know at that point and discuss the next step before reading the outcome.",
+    "summary": "In 1940, four teenagers exploring Lascaux by lamplight saw the red body of an animal with a black head. When public visits ended in 1963, seeing the paintings would mean finding another way in. Make the relief of the rock visible in a replica or prepare a record of the changing surfaces inside the cave.",
+    "cast": "Marcel Ravidat · Jacques Marsal · Georges Agniel · Simon Coencas · Henri Breuil",
+    "mechanic": "Play a conservation and exhibition assistant. Record colour, shape of the rock, angle of light and direction of approach separately. If you complete the side quest, include the third surface condition in your ending.",
     "scenes": [
-      "In September 1940 Marcel Ravidat and his companions entered a cave near Montignac. In the light they carried, horses, deer and enormous wild cattle emerged from the darkness. Some animals followed the curves of the rock. Others crossed earlier outlines.",
-      "A flat tracing can preserve the outline of an animal and lose the shape of its flank. At Lascaux a bulge in the limestone could give a painted body volume. To record that effect a survey had to include the wall beyond the last stroke of pigment.",
-      "Researchers documented the paintings and the cave opened to visitors in 1948. Thousands of people entered the enclosed spaces. Their breath, body heat and the installed lighting changed conditions that had remained relatively stable for millennia. Green growth appeared on the walls.",
-      "A group of visitors brought warm breath and moisture into enclosed chambers. After the group left, the air and the rock took time to return to their earlier condition. On a busy day another party might enter long before that recovery was complete.",
-      "In 1963 the French authorities closed the cave to the public. Specialists worked to control the damage. In 1983 a replica of two celebrated sections opened nearby. Visitors could once again follow the painted herds while the original galleries remained under observation."
+      "On 8 September 1940, Marcel Ravidat noticed an opening on a hillside near Montignac in the Dordogne. Four days later he went back with Jacques Marsal, Georges Agniel and Simon Coencas. They had enough light to pick out the ground in front of them. They crossed the main chamber without noticing the paintings. At the entrance to the smaller gallery beyond it, their light fell on a red animal with a black head. A moment earlier the wall had seemed blank.",
+      "Other animals came into view a few steps farther on. In the Hall of the Bulls, some of the large animals have heads shown in profile and horns that open out as if seen from the front. Moving a light sideways could bring out a bulge in the rock. The surface stayed put as the apparent shape of the painted animal changed with the position of the viewer and the direction of the light.",
+      "Word spread in Montignac and the prehistorian Henri Breuil came to examine the cave. A drawing on paper had to reckon with more than a black outline. How far above the floor did the stroke sit? Where did the rock turn around the head? From which spot could you see the horns best? Horses, deer and other figures met the eye at different points on the route. There was no single frame that would show what someone saw on a walk through the cave.",
+      "In 1948, Lascaux opened to the public. Visitors’ breath brought moisture and carbon dioxide. Electric lights fell for long periods on surfaces that had been in the dark. Over time, green growth and pale deposits of calcite appeared. Put photographs of the two changes beside each other. A growth of living organisms and a mineral deposit call for separate entries in the record, even when they appear on the same stretch of wall.",
+      "In 1963, the culture minister André Malraux closed the cave to the public. What had once been seen under the same lights as part of a visit would now be examined in limited conservation work. Lascaux II opened in 1983, with replicas of the Hall of the Bulls and the Axial Gallery. A more extensive replica opened in 2016 as Lascaux IV. Put a bulge a few centimetres away from where it should be and the animal painted across it will look different. Getting the shape of the rock right matters alongside matching the colours.",
+      "Monitoring continued after the closure. Dark stains that appeared later were a different problem from the earlier green growth. A recent study distinguished limestone with dark stains, areas where the stains had lightened and unstained rock. It found different microbial communities on the three surfaces. If the record contains only the two extremes, a patch that faded would lose its intermediate state on paper as well as its darkness on the wall.",
+      "Imagine comparing three dated photographs of a wall. In the first, a ridge is in shadow. In the second, light grazes the same ridge. In the third, a dark mark is paler than it was in the earliest image. First use the edge of the rock and a nearby crack to make sure the images show the same area. Log the change in lighting before noting the change in the surface. Your caption can describe what you see and leave the cause for investigation.",
+      "There is a visitor route on your table and a monitoring register for the original cave. One shows where to stand to see two animals on a curved wall. The other helps the next conservator find the same seam in the rock. Your role in preparing the work and both endings are fictional. The discovery, closure, replicas and surface studies are documented."
     ],
     "tasks": [
-      "How could the discovery be shared without exposing the paintings to another crowd?"
+      "Trace the route of the four teenagers. Distinguish the main hall from the gallery entrance where they saw the black-headed animal.",
+      "Record the head in profile and the horns seen from the front. Note the shape of the wall and the angle of the photograph.",
+      "Choose whether a visitor route or a record for repeat visits by conservators will be handed in first."
     ],
-    "dialogue": "How could the discovery be shared without exposing the paintings to another crowd?",
+    "dialogue": "You have a section of the replica wall and a dated series of photographs. Will you first mark the places visitors will stand or the area the conservation team needs to find again?",
     "choices": [
       {
-        "action": "Up close",
-        "ending": "A painter copying the animals had to reproduce the relief of the wall as well as the outlines. On a flat surface the movement of a horse could change."
+        "action": "Lay out the visitor route through the replica",
+        "ending": "At the first stop, visitors see the whole animal from a distance. At the second, they stand to one side of the rock. They can see how the horns and the head were drawn from different viewpoints. At the end of the route, a record explains when and why public visits to the original ended."
       },
       {
-        "action": "In perspective",
-        "ending": "For a scientist monitoring the original cave, an empty room still needed attention. Temperature, humidity and microorganisms continued to change after the doors closed."
+        "action": "Prepare the register for the original wall",
+        "ending": "A crack and the edge of the rock allow the next conservator to find the area again. Dates and lighting notes stay next to the photographs. If an area looks lighter on the next visit, the team can compare the camera angle and check the limits of the surface in view first."
       }
     ],
-    "source": "https://en.wikipedia.org/wiki/Lascaux",
+    "source": "https://lascaux.fr/fr/histoire-de-la-decouverte/",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
     "genres": [],
     "sideQuest": {
-      "goal": "Protect the painted herd",
-      "action": "Which change allowed crowds to visit without breathing inside the original chambers?",
+      "goal": "Record a stain in its intermediate state",
+      "action": "Which surface did the researchers record separately from clear dark stains and unmarked limestone?",
       "investigation": {
-        "clue": "Imagine standing so close to the wall that the curve of a stone becomes the shoulder of an animal. Reproducing the colour alone would lose that effect.",
+        "clue": "Between the two extremes there were marks that could still be seen, though they had lost some of their darkness. The study treated them as a separate group.",
         "options": [
-          "Widening the original entrance",
-          "Building a replica nearby"
+          "A freshly painted wall in the replica",
+          "Rock with older stains that had grown lighter"
         ],
         "answer": 1
       },
-      "discovery": "The replica separated two activities that had become incompatible in one small space. People could follow the paintings while researchers monitored the original walls.",
+      "discovery": "The microbial communities in lightened stains fell between those on unstained rock and those in the darker stains. A single photograph of a faint mark cannot show what it looked like before.",
       "consequences": [
-        "The curve of the reconstructed wall becomes part of the picture. A flat photograph would change the shape of a moving animal.",
-        "The exhibition can remain open even when a change in the original cave demands immediate attention."
+        "At the end of the route, you show the three surface conditions in separate images, clearly identified as changes to the rock. A visitor can see what the replica presents and what the conservators are monitoring on the original.",
+        "You add a third condition to the register for stains that have lightened. The old and new photographs line up at the same crack. The next team can continue to follow that patch without treating it as part of the unmarked wall."
       ]
     }
   },
