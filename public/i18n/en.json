@@ -2200,107 +2200,117 @@
   },
   {
     "id": "haitian-revolution",
-    "title": "Haiti’s road to independence",
+    "title": "Haiti · Two printings of a declaration",
     "category": "history",
     "genre": "History",
     "year": 1804,
     "minutes": 40,
-    "summary": "In August 1791 enslaved workers rose against the plantation system in the French colony of Saint-Domingue. Thirteen years later the territory declared independence as Haiti.",
-    "cast": "Toussaint Louverture, Jean-Jacques Dessalines",
-    "mechanic": "Pause after each scene. Record what you know at that point and discuss the next step before reading the outcome.",
+    "summary": "On 1 January 1804, a declaration read at Gonaïves announced Haiti’s independence. The text later went into print as a pamphlet and as a single sheet for public display. Examine both and show what the abolition of slavery and the declaration of independence each did.",
+    "cast": "Jean-Jacques Dessalines · Louis Félix Boisrond-Tonnerre · Toussaint Louverture · Julia Gaffield",
+    "mechanic": "Prepare the opening display. Trace where the two printed forms of the declaration went. Complete the side quest to add a label explaining the difference between emancipation and sovereignty to the version people see first.",
     "scenes": [
-      "Sugar and coffee plantations had made the colony enormously profitable for merchants and landowners. The labour came from enslaved people subjected to brutal conditions. News of revolution in France reached a society already divided over freedom and political rights. The uprising spread across the northern plain.",
-      "On the plantations, people held in slavery had built networks across the boundaries of individual estates. News could travel with workers moving between a port, a market and the cane fields. The same roads that carried sugar to the coast now carried reports of revolt back into the interior.",
-      "France abolished slavery in its colonies in 1794. Toussaint Louverture emerged as a leading commander and governor. In 1802 Napoleon sent a major expedition to restore French control. French forces captured Louverture and deported him. The restoration of slavery elsewhere in the Caribbean made the danger of renewed enslavement clear.",
-      "In Guadeloupe, French forces had already imposed slavery again. In Saint-Domingue the deportation of Toussaint Louverture removed a leader but left experienced officers and soldiers facing a decision about their own freedom. Some had served under several different flags since the uprising began.",
-      "Jean-Jacques Dessalines and other commanders continued the fight. Disease weakened the French expedition. In November 1803 Haitian forces won the Battle of Vertières. On 1 January 1804 independence was proclaimed at Gonaïves. Louverture had died in a French prison months before."
+      "In 1791, Saint-Domingue was one of France’s most profitable sugar and coffee colonies. Enslaved people did most of the plantation labour. In August, an uprising on the Northern Plain shook that system. A shipping record can tell someone visiting your exhibition how many barrels a merchant sent out. To tell them what labour filled those barrels, you have to look beyond what the merchant kept track of.",
+      "In 1793, French commissioner Léger-Félicité Sonthonax proclaimed emancipation in the north. Other parts of the colony saw emancipation announcements too. In February 1794, the National Convention in Paris abolished slavery in the French colonies. Delegates from Saint-Domingue were present in the Convention when it made that decision. As you prepare the label, record whose freedom the measure recognised, who issued it and where it was supposed to apply.",
+      "Toussaint Louverture became the leading figure in the government of Saint-Domingue. The 1801 constitution prohibited slavery, made Louverture governor for life and retained the colony’s connection to France. Plantations were still running, and labour was tightly controlled. A family could be free in law and still have little choice about where to work. Put the provision on slavery and the rules governing labour where visitors can compare them.",
+      "Napoleon’s expedition reached Saint-Domingue in 1802. Louverture was arrested and taken to France, where he died in prison at Fort de Joux in April 1803. At around the same time, France restored slavery in Guadeloupe. That reversal made the question of political authority immediate. For a family only recently recognised as free, it mattered who could change the rules and whose government would enforce them.",
+      "The French expedition was defeated by the end of 1803. At Gonaïves on 1 January 1804, Jean-Jacques Dessalines and other leaders proclaimed independence from France. Louis Félix Boisrond-Tonnerre wrote the declaration. The new state took the name Haiti. France linked its recognition in 1825 to a demand for an indemnity. The United States recognised Haiti in 1862. Put the proclamation and the later acts of recognition on separate lines in the exhibition timeline.",
+      "The declaration spoken at Gonaïves was printed in Port-au-Prince. An eight-page copy studied by historian Julia Gaffield had reached London via Jamaica. George Nugent, the governor of Jamaica, included it in a packet sent to the British government in March 1804. The printed document lets you trace where the news went. To establish what each receiving government did about it, you would need another record.",
+      "Gaffield also found a single-sheet printing of the declaration in a different set of archive records. The format suited public display. Lay the two versions side by side. At the table, a reader turns pages through the pamphlet. A person standing by the wall can take in the broadside as a whole. The shape of the paper suggests how it could be used. It does not name the person who received a particular copy.",
+      "Before the exhibition opens, you place one copy on the wall and the other on a reading table. You decide what each visitor sees first. The label could give the date and place, or also show how the claim to independence relates to the earlier abolition decree. Your exhibition role and the endings are fictional. The declaration, the printings and their rediscovery in the archive are documented."
     ],
     "tasks": [
-      "Why did an earlier decree abolishing slavery fail to settle the question of independence?"
+      "Locate the places covered by the emancipation measures of 1793 and 1794 and describe the authority claimed by the 1801 constitution.",
+      "Distinguish the proclamation at Gonaïves from the printing in Port-au-Prince and the copy sent through Jamaica.",
+      "Decide whether visitors first see the broadside on the wall or the pamphlet on the reading table."
     ],
-    "dialogue": "Why did an earlier decree abolishing slavery fail to settle the question of independence?",
+    "dialogue": "Which printing should a visitor see on entering, the single sheet suitable for a wall or the pamphlet that circulated through Jamaica?",
     "choices": [
       {
-        "action": "Up close",
-        "ending": "For those who had worked on the plantations, freedom depended on whether a distant government could reverse its own decree and enforce that reversal."
+        "action": "Put the broadside by the entrance",
+        "ending": "Visitors see the heading and how the text was laid out on a single sheet. Two labels give the places where it was proclaimed and printed. The 1794 abolition decree is still on the timeline in the next room."
       },
       {
-        "action": "In perspective",
-        "ending": "For the new state, military victory left another struggle ahead. Other governments were slow to recognise a republic created by people who had overthrown slavery."
+        "action": "Put the pamphlet on the reading table",
+        "ending": "Visitors see the pages in order and follow the copy’s route from Jamaica to London. The circulation card shows where the news of independence reached. To see how it relates to the 1794 decree, they still have to turn back to the timeline."
       }
     ],
-    "source": "https://en.wikipedia.org/wiki/Haitian_Revolution",
+    "source": "https://haitidoi.com/doi/finding-the-declaration/",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
     "genres": [],
     "sideQuest": {
-      "goal": "Distinguish two political decisions",
-      "action": "Which declaration addressed who would govern the country itself?",
+      "goal": "Match two decisions to two questions",
+      "action": "Which document declared that Haiti had separated from France and would have its own political authority?",
       "investigation": {
-        "clue": "Read the two decisions with one question in mind. If a government across the ocean could change the law again, who had the power to prevent it?",
+        "clue": "The National Convention in Paris issued the earlier measure. The second document was read at Gonaïves. One affected the status of enslaved people. The other affected the authority governing the country.",
         "options": [
-          "The earlier French decree abolishing slavery",
-          "The declaration of independence"
+          "The French Convention’s 1794 decree abolishing slavery",
+          "The declaration of independence read at Gonaïves on 1 January 1804"
         ],
         "answer": 1
       },
-      "discovery": "A promise about personal freedom did not settle control of the territory. Changes in French policy made the distinction urgent for former slaves.",
+      "discovery": "The decree of 1794 recognised the freedom of people who had been enslaved. The 1804 declaration announced a political order independent of France.",
       "consequences": [
-        "A person could be legally free and still have reason to fear what an expedition sent from overseas might impose.",
-        "The proclamation at Gonaïves belongs on its own date. Treating it as a repetition of the abolition decree would erase the struggle over sovereignty."
+        "You add a dated label for each document beneath the broadside. A visitor standing at the entrance can see who issued the earlier emancipation measure and how the declaration changed Haiti’s relationship with that authority.",
+        "On the back of the circulation card, you distinguish the independence declaration sent through Jamaica from the earlier French emancipation decree. Readers can trace where the copy went and see what new political claim it carried."
       ]
     }
   },
   {
     "id": "first-assembly",
-    "title": "The first assembly in Ankara",
+    "title": "23 April · Two pages of minutes",
     "category": "history",
     "genre": "History",
     "year": 1920,
     "minutes": 20,
-    "summary": "In the spring of 1920 an unfinished building in Ankara became the meeting place of a new assembly. Delegates arrived from provinces separated by war and an occupation.",
-    "cast": "Mustafa Kemal, Şerif Bey",
-    "mechanic": "Pause after each scene. Record what you know at that point and discuss the next step before reading the outcome.",
+    "summary": "When the first sitting opened in Ankara on 23 April 1920, the senior deputy, Şerif Bey of Sinop, was in the chair. The Assembly elected its president the next day. From the clerks’ table, follow what each sitting decided and how the deputies came to hold their seats.",
+    "cast": "Şerif Bey of Sinop · Mustafa Kemal Pasha · Muhiddin Baha Bey · Cevdet Bey · Deputies of the first Assembly",
+    "mechanic": "Help with the Assembly’s clerical work. Match the dates, the person in the chair and the records of each deputy’s credentials. Complete the side quest to show in your ending the two routes by which deputies came into the Assembly.",
     "scenes": [
-      "The last Ottoman parliament met in Istanbul at the beginning of 1920. Allied forces occupied key points in the city on 16 March and arrested deputies. Parliament could no longer carry on its work there. Mustafa Kemal called for elections to an assembly with extraordinary powers in Ankara.",
-      "A seat in the new assembly meant very different journeys. Delegates leaving occupied Istanbul had to find a way across to Anatolia. Others came from districts several days from the nearest railhead. The list of representatives would continue to grow after the first sitting.",
-      "Newly elected representatives and members of the former parliament travelled inland. A building originally intended for a political organisation was prepared for the sessions. On Friday 23 April, after prayers at the Hacı Bayram Mosque, the delegates gathered for the opening. Şerif Bey presided as the oldest member.",
-      "The oldest member could open the proceedings under a familiar parliamentary custom. Choosing a permanent president required the deputies themselves to decide who would speak for the assembly. The first day had brought them into one room. The next would establish how that room conducted its business.",
-      "The following day the assembly elected Mustafa Kemal as its president. It organised an executive council and directed the national struggle. In January 1921 a new constitution placed sovereignty in the nation. The date of the first meeting became a national holiday in Turkey."
+      "At the beginning of 1920, the Ottoman Chamber of Deputies met in Istanbul. On 16 March, Allied forces formally occupied the city and arrested some of the deputies. The Chamber suspended its work on 18 March. The next day, Mustafa Kemal sent out a circular calling for elections to an assembly with extraordinary powers in Ankara. Give the suspension in Istanbul and the call for elections in Ankara separate dates in your register.",
+      "The circular made room for former Ottoman deputies who managed to reach Ankara alongside newly elected members. Completing an election in a district did not put its deputy in the Ankara chamber that day. Some members travelled a long way. Some arrived after the opening sitting. For a clerk, the date on a deputy’s credentials and the day that deputy was present belonged in different columns.",
+      "A building in Ulus, begun as premises for a political club, was fitted out for the sittings. The Assembly opened there on Friday, 23 April, following prayers at the Hacı Bayram Mosque. The minutes give the opening time as 1.45 in the afternoon. Şerif Bey of Sinop made the opening speech in his capacity as the oldest member. Put that capacity next to his name on the first page so that the office filled the next day has its own entry.",
+      "At the opening sitting, Mustafa Kemal explained that the Assembly included both the deputies elected under the new arrangements and those who could make it from Istanbul. The members took up the formation of two committees to examine deputies’ credentials. Muhiddin Baha Bey of Bursa and Cevdet Bey of Kütahya became temporary clerks. When names were read out, absences were noted too. To someone working out who was in the room, these small notes are as useful as the opening speech.",
+      "At the second sitting, on 24 April, the deputies elected Mustafa Kemal president of the Assembly. The temporary chair of the opening and this election were two distinct proceedings. A dispatch to the provinces could fit the two days under one headline. In the minutes, each proceeding has its own date. Keep both entries even as you shorten the dispatch.",
+      "Over the following days, the Assembly put its procedures in place. On 2 May it passed the law on the selection of the executive ministers. No such arrangement was in place at the opening. An index can take a reader from the examination of credentials to the presidential election and the decisions on the executive. It then shows what part of the Assembly’s work had already begun at the ceremonial opening.",
+      "On 20 January 1921, the Assembly adopted the Law of Fundamental Organisation, its new constitution. The first article vested sovereignty unconditionally in the nation. The article belongs to a law from nine months after the opening sitting. The Republic was proclaimed on 29 October 1923. You can preserve all three records in one drawer and still give each cover a separate date and description.",
+      "A provincial dispatch and an index to the minutes lie on the table. You are preparing one for a reader waiting to hear what happened in Ankara and the other for a reader trying to establish how the deputies came together. Your role at the table and the endings are fictional. The opening, elections and constitutional proceedings are documented in the Assembly’s records."
     ],
     "tasks": [
-      "Why did the arrival of deputies from Istanbul matter alongside the new elections?"
+      "Put the occupation of 16 March, the suspension on 18 March and the electoral call of 19 March in order.",
+      "Give Şerif Bey’s role at the opening and the office to which Mustafa Kemal was elected separate entries.",
+      "Prepare the provincial dispatch or the index of representation in the minutes first."
     ],
-    "dialogue": "Why did the arrival of deputies from Istanbul matter alongside the new elections?",
+    "dialogue": "Who gets the first copy, the reader in a province waiting for news from Ankara or the reader who wants to know who sat on the Assembly benches?",
     "choices": [
       {
-        "action": "Up close",
-        "ending": "For a deputy leaving Istanbul, the move preserved a place to deliberate when the old chamber could no longer meet freely."
+        "action": "Prepare the provincial dispatch",
+        "ending": "You give the opening time, Şerif Bey’s role and the election on 24 April two short lines. Readers can see which proceeding took place on which day. To find out how the members obtained their seats, they still need to consult the minutes."
       },
       {
-        "action": "In perspective",
-        "ending": "For voters in the provinces, the new elections supplied another basis for representation. Both groups sat in the same small chamber when decisions about government began."
+        "action": "Extend the index of the minutes",
+        "ending": "You create pages for the first two sittings and add entries for the clerks and the committees that examined credentials. A reader can locate the people named in the minutes. The origin of a deputy’s mandate still has to be checked against the credentials."
       }
     ],
-    "source": "https://en.wikipedia.org/wiki/Grand_National_Assembly_of_Turkey",
+    "source": "https://www5.tbmm.gov.tr/tutanaklar/TUTANAK/TBMM/d01/c001/tbmm01001001.pdf",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
     "genres": [],
     "sideQuest": {
-      "goal": "Reconstruct the seating plan",
-      "action": "Which representatives joined the newly elected deputies in Ankara?",
+      "goal": "Verify the two routes into the Assembly",
+      "action": "Who could join the newly elected deputies in Ankara?",
       "investigation": {
-        "clue": "A list of names gives little sense of the journey to the chamber. Add the place where each mandate began and the assembly takes on a different shape.",
+        "clue": "In the first sitting, Mustafa Kemal mentioned deputies who were able to come from another city. Their Chamber had suspended its sittings on 18 March.",
         "options": [
-          "Members of the former parliament in Istanbul",
-          "Only the municipal council of Ankara"
+          "Members of the last Ottoman Chamber of Deputies who could reach Ankara",
+          "Only members of the Ankara municipal council"
         ],
         "answer": 0
       },
-      "discovery": "Some seats carried mandates obtained before the meeting in Ankara. The chamber brought together representatives who had reached it by different political routes.",
+      "discovery": "The Assembly brought together newly elected people and members of the last Ottoman Chamber of Deputies who were able to travel from Istanbul.",
       "consequences": [
-        "A deputy arriving from Istanbul brought experience of an interrupted parliament into a new meeting place.",
-        "The first sitting can be read as both a new beginning and an attempt to preserve representative authority after disruption."
+        "You add a sentence showing which elections supplied the members. The reader in a distant district can see both who took the chair and who the Assembly brought together in the same dispatch.",
+        "You add columns for the place of election and the source of each mandate. The index lets a reader follow the names called on the first day and identify members who only arrived later."
       ]
     }
   },
