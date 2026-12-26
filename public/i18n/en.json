@@ -1562,54 +1562,59 @@
   },
   {
     "id": "sutton-hoo",
-    "title": "Sutton Hoo · The ship in the sand",
+    "title": "Sutton Hoo · The shape in the sand",
     "category": "archaeology",
     "genre": "Archaeology",
     "year": 1939,
     "minutes": 35,
-    "summary": "A row of rusty rivets emerged from a mound in Suffolk. The wood around them had vanished, yet the outline of an entire ship was still in the soil.",
-    "cast": "Edith Pretty, Basil Brown",
-    "mechanic": "Pause after each scene. Record what you know at that point and discuss the next step before reading the outcome.",
+    "summary": "At Sutton Hoo in 1939, a ship emerged as marks in the sand where its planks had once been. Years later, conservators piecing together its helmet faced another problem of missing material. Record which details of the ship and helmet were observed and which had to be reconstructed.",
+    "cast": "Edith Pretty · Basil Brown · Mercie Lack · Barbara Wagstaff · Charles Phillips · Nigel Williams",
+    "mechanic": "Play an archivist bringing together field and museum records. Note where a piece was found, where the image comes from and what interpretation it supports. If you complete the side quest, add the rows of rivets to your final document.",
     "scenes": [
-      "Edith Pretty asked local excavator Basil Brown to investigate mounds on her land at Sutton Hoo. In 1939 Brown opened a trench into a large mound. Following the iron fastenings, he traced the curved sides of a vessel about 27 metres long.",
-      "The timber itself had largely vanished in the acidic soil. Rows of iron rivets remained where planks had once overlapped. Following a row one fastener at a time revealed the rise of the hull towards the ends of a ship that could no longer be lifted from the ground.",
-      "Near the centre lay a chamber containing weapons, silver vessels, gold fittings and fragments of a helmet. Archaeologists joined Brown as war approached. The acidic soil had consumed much of the organic material. The position of each surviving piece mattered.",
-      "A sword could be recognised from a single long shape. The helmet presented a different task. Hundreds of small fragments would have to be fitted together, with the curve of the metal and the repetition of a stamped design sometimes providing the only guide to a join.",
-      "Coins helped date the burial to the early seventh century. Pretty donated the finds to the British Museum. During the war the objects were sheltered underground in London. Restorers later assembled the helmet from hundreds of fragments. The identity of the person buried there remains uncertain."
+      "Edith Pretty wanted to know what lay under the mounds on her property above the River Deben in Suffolk. After consulting Ipswich Museum, she asked local excavator Basil Brown to investigate in 1938. He looked into several smaller mounds that summer. When he started on the larger mound the following year, now known as Mound One, he began to find iron objects in a line.",
+      "As the excavation continued, the iron settled into a pattern. The rivets lay in rows that rose towards the ends of a ship. Little of the timber survived in the acidic ground. The dark traces visible in the sand marked where planks had once been. If a worker dug deeper to pick out a faint line, they risked removing the very trace they were trying to see. The ship was about twenty-seven metres long. There was no hull to lift out.",
+      "Archaeologists including Charles Phillips joined the work that summer. The burial chamber at the centre of the ship had collapsed. Silver vessels, a gold buckle, coins and pieces of an iron helmet came to light where the chamber walls no longer stood. Lifting a fragment before marking its position and angle could make it harder to tell what had lain around it. Use the excavation plan for the findspot and the object card for the material.",
+      "Between 8 and 25 August, Mercie Lack and Barbara Wagstaff recorded the excavation. Both were teachers and amateur photographers on holiday in the area. They left about four hundred photographs and a short film. In a photograph you might see the shape in the sand and the people who exposed it, still at work beside it. Their albums carried captions. Lift the photograph out of a page and you may leave behind the note that identifies a person or locates that moment in the dig.",
+      "The coins helped date the burial to the early seventh century. The objects suggested a person of considerable standing. King Rædwald of East Anglia is one candidate, but a coin date cannot identify the person buried with it. Edith Pretty donated the finds to the British Museum in 1939. War intervened before they could be displayed. The helmet was still in hundreds of pieces then, without the face we recognise today.",
+      "Herbert Maryon finished the first reconstruction of the helmet in 1946. Later, conservators reconsidered which fragments fitted together. Nigel Williams completed a second reconstruction in 1971, examining pieces that had not been used the first time. A proposed join could have to fit the curve of the fragment and the line of a pattern on its neighbour. The old fragments sit on a modern support in the helmet you see today. Gaps between them show where the excavation yielded no surviving piece.",
+      "The ship and helmet left different kinds of evidence. In the ship, marks in the sand and rows of iron show where the wood once lay. In the helmet, much of the metal survived in pieces and its arrangement had to be worked out. The archive made scans of complete pages in the Lack and Wagstaff albums as well as of the individual images. Keeping a photograph with its caption lets the next reader follow the steps of your identification.",
+      "You have a plan of the sand, an album and the helmet records on the table. You can use the first sheet to bring the line of the ship into view. On the second you can show a visitor how the helmet incorporates its original fragments. Your role and the outcomes are fictional. The records of the excavation, photographs and reconstructions are historical."
     ],
     "tasks": [
-      "How do you record a ship that would disappear if you lifted it?"
+      "Mark the dark sand and the rows of iron separately on the plan of Brown’s find.",
+      "Match a photograph with its album caption. Keep the date suggested by coins apart from a proposed name for the person buried.",
+      "Decide whether to finish the ship plan or a page explaining the reconstructed parts of the helmet."
     ],
-    "dialogue": "How do you record a ship that would disappear if you lifted it?",
+    "dialogue": "The page has room for one explanation. Will you draw the line left in the sand or explain the position of the fragments in the helmet?",
     "choices": [
       {
-        "action": "Up close",
-        "ending": "For the excavator, the colour and texture of the sand marked the missing timbers. Removing the soil without drawing each layer would erase the hull."
+        "action": "Finish the plan of the ship in the sand",
+        "ending": "You transfer the dark trace from the photograph to the plan. A line rises at the ends of the ship. A visitor sees why there is no photograph of a wooden hull being lifted away. They will still need the album to check which marks were measured and which were inferred."
       },
       {
-        "action": "In perspective",
-        "ending": "For the historian, objects from distant workshops showed connections across Europe and beyond. They could reveal the reach of a household without naming its owner."
+        "action": "Show how the helmet fragments were positioned",
+        "ending": "You put the records of the two reconstructions in order and mark the boundary between original metal and the new support. A visitor can trace the work that produced the recognisable face. The ship itself gets a brief entry on this sheet."
       }
     ],
-    "source": "https://en.wikipedia.org/wiki/Sutton_Hoo",
+    "source": "https://www.nationaltrust.org.uk/visit/suffolk/sutton-hoo/history-of-sutton-hoo",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
     "genres": [],
     "sideQuest": {
-      "goal": "Find the vanished hull",
-      "action": "What could mark the line of a plank after the timber decayed?",
+      "goal": "Find the evidence for overlapping planks",
+      "action": "With the timber gone, what marked the places where the planks were held together?",
       "investigation": {
-        "clue": "A ship can leave a shape without leaving a deck to stand on. Scraping away the darker sand to find wood might destroy the very trace of the wood.",
+        "clue": "A long dark trace shows where the hull lay. Small metal objects in regular rows show where lengths of wood once met. What are they?",
         "options": [
-          "The decoration on a helmet",
-          "A row of iron rivets"
+          "Decorations from the face of the helmet",
+          "Iron rivets in rows"
         ],
         "answer": 1
       },
-      "discovery": "The fastenings survived where the boards had disappeared. Their spacing helped define the shape of the ship in the sand.",
+      "discovery": "The iron rivets marked where overlapping planks once joined. The dark trace in the sand helps put the rows in the outline of the same hull on the plan.",
       "consequences": [
-        "On a drawing of the trench even a small iron point deserves a precise position. Several points together reveal a curve.",
-        "A reconstruction of the vessel can be persuasive even while the name of the person buried there remains disputed."
+        "You add the measured points to the line on the plan. A researcher can read which parts represent an actual joining point and which represent the hull’s edge inferred from those points. A later correction to one point can be traced back to the line it helped to establish.",
+        "You add a small drawing of the ship’s rivets to the helmet sheet. A visitor can distinguish the iron that marks the position of vanished wood and the original helmet fragments held in place by a modern support."
       ]
     }
   },
