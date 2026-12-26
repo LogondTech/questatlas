@@ -2548,107 +2548,117 @@
   },
   {
     "id": "four-minute-mile",
-    "title": "Breaking the four-minute mile",
+    "title": "Oxford · The seconds left for the last lap",
     "category": "sports",
     "genre": "Sports",
     "year": 1954,
     "minutes": 20,
-    "summary": "On 6 May 1954 the wind at an Oxford running track nearly postponed an attempt on the four-minute mile. Two runners would set the pace for a third.",
-    "cast": "Roger Bannister, Chris Brasher, Chris Chataway",
-    "mechanic": "Pause after each scene. Record what you know at that point and discuss the next step before reading the outcome.",
+    "summary": "On 6 May 1954, at Oxford’s Iffley Road track, three runners tried out a plan over four laps. With the wind up, the early pace mattered all the more. From trackside, follow the two men who led the early laps and the race that ended in three minutes and 59.4 seconds.",
+    "cast": "Roger Bannister · Chris Brasher · Chris Chataway · Norris McWhirter · John Landy",
+    "mechanic": "Prepare a card from trackside. Keep lap times separate from elapsed time, and record the weather and the changes at the front. Complete the side quest to name the two runners who made the pace in your ending.",
     "scenes": [
-      "Roger Bannister combined medical training with short, intense sessions on the track. A mile in less than four minutes required four laps averaging just under a minute each on the old quarter-mile track. Running the opening lap too fast could ruin the last one.",
-      "On a track measuring a quarter of a mile, a lap of exactly sixty seconds left the runner on schedule to equal the barrier. Somewhere in the four laps a fraction of a second had to be found and kept. A gust of wind on an exposed straight could take it away again.",
-      "At the Iffley Road meeting Chris Brasher led the first two laps. Chris Chataway then moved ahead. Bannister followed until the final bend was approaching, passed his friend and drove toward the line. He collapsed into waiting arms after finishing.",
-      "The finish line settled the race at once. The record took longer. The timekeepers had stopped their watches independently, and the result had to be agreed and passed to the announcer. For the spectators the most important digit would be the first one spoken.",
-      "The announcer began reading the time. As soon as the crowd heard the word three, the rest was lost in the noise. The official result was 3 minutes and 59.4 seconds. Just 46 days later John Landy ran faster in Finland. The record had lasted less than seven weeks."
+      "Roger Bannister had finished fourth in the 1,500 metres at the 1952 Helsinki Olympics. When he turned to the mile, Gunder Hägg still held the record of 4:01.3 from 1945. Australia’s John Landy had run close to it too. To improve the record, Bannister needed any time below 4:01.3. He had chosen a tighter target. At the end of a mile, the stopwatch would have to show less than four minutes.",
+      "Bannister fitted training around medical school in London. He had an arrangement with Chris Brasher and Chris Chataway. Brasher would set out in front and Chataway would take up the pace later. There are four quarter-miles in a mile. Four laps of sixty seconds add up to four minutes. A slower lap could be made up on a quicker one. Leave room on the card for the lap time and the running total.",
+      "On 6 May, there was rain and wind in Oxford. The Amateur Athletic Association team was meeting Oxford University in an established fixture. Bannister hesitated over whether to try for the time in the wind. He later recalled that the conditions seemed to improve with about twenty minutes to go. While a helper at trackside could watch the weather, the timekeepers still had to get to the places where they would time the official finish.",
+      "Brasher led for the first two laps. The first took about fifty-eight seconds and the half-mile came in around two minutes. Bannister recalled thinking Brasher was going too slowly, even though he was on pace. The judgment of the runner following his stride and the reading on the watch belonged on different lines.",
+      "Chataway went to the front for the next part. At three-quarters of a mile, the elapsed time was around three minutes. Bannister had to run the last lap in under a minute to break four. He went past Chataway towards the end of the final bend and came onto the straight in front. At that point he had no one left to follow. Keep track of who is leading the race and how much time is left on the watch.",
+      "Bannister broke the tape and sank into the arms of people at the finish. It was possible to see that he had won. The timekeepers had to confirm the reading and send the official result to the announcer. As Norris McWhirter began reading it, spectators heard the first figure, three. The precise time lost in the noise was three minutes and 59.4 seconds. Bannister was 0.6 seconds inside four minutes.",
+      "Forty-six days later, Landy improved the record in Turku, Finland. The two men raced over a mile at the British Empire and Commonwealth Games in Vancouver that August. Both went under four minutes and Bannister finished first. Keep the first sub-four-minute mile separate from the later world record. They answer different questions about the same distance.",
+      "The result is fixed. Your note from trackside can end in one of two ways. You can show the change of pace before the last lap or bring out the six tenths at the finish. Your role and the endings are fictional. The race, pacemakers, finishing time and subsequent meeting are documented."
     ],
     "tasks": [
-      "Why would two athletes agree to lead a race they did not expect to win?"
+      "Work out why four laps of sixty seconds give exactly 4:00 and mark what it takes to go under.",
+      "Distinguish Brasher’s two laps in front from the stretch when Chataway led.",
+      "Choose whether the reader at the track first sees the final-lap card or the confirmed finishing time."
     ],
-    "dialogue": "Why would two athletes agree to lead a race they did not expect to win?",
+    "dialogue": "Will you first show how the runners came to the last lap or announce the time confirmed at the finish?",
     "choices": [
       {
-        "action": "Up close",
-        "ending": "The pace setters gave Bannister a moving reference. He could follow a runner rather than constantly estimate the seconds passing on each stretch."
+        "action": "Show the pace going into the last lap",
+        "ending": "You mark around three minutes at the three-quarter-mile point and under a minute as the target remaining. Spectators can see what Bannister was trying to beat on the final straight. The people who led the early laps are still missing from the main entries."
       },
       {
-        "action": "In perspective",
-        "ending": "For the officials, the crowd’s reaction could not settle the result. The recorded fractions of a second made the difference between a historic performance and another near miss."
+        "action": "Announce the official time",
+        "ending": "You write three minutes and 59.4 seconds in the official record. Anyone who only heard the first figure in the crowd can now see the six tenths that separated the result from four minutes. The finish sheet alone says little about how the pace was set."
       }
     ],
-    "source": "https://en.wikipedia.org/wiki/Four-minute_mile",
+    "source": "https://achievement.org/achiever/sir-roger-bannister-2/",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
     "genres": [],
     "sideQuest": {
-      "goal": "Find the runners missing from the headline",
-      "action": "What did the two early leaders provide for Bannister?",
+      "goal": "Find the change of leader",
+      "action": "What did Brasher and Chataway give Bannister by taking turns in front?",
       "investigation": {
-        "clue": "From the stands the leader appears to be winning. Follow the position of the runner behind him and the purpose of the early laps becomes clearer.",
+        "clue": "The same runner led the first two laps. A different runner went in front afterwards and gave Bannister someone to follow until the final bend.",
         "options": [
           "A pace he could follow",
-          "A shorter route around the track"
+          "A route shorter than four laps"
         ],
         "answer": 0
       },
-      "discovery": "Chris Brasher and Chris Chataway took turns at the front. Running close behind another athlete allowed Bannister to judge his effort before the final acceleration.",
+      "discovery": "Brasher led the first two laps and Chataway led the following stretch. Bannister could follow the runner in front until he passed Chataway near the last bend.",
       "consequences": [
-        "The stopwatch records a single finishing time. The lap chart gives the two leaders back their part in it.",
-        "The next record came quickly. Rivalry between athletes and cooperation within a single race could exist together."
+        "You put Brasher’s name beside the first two laps and Chataway’s beside the third. The same card shows the time left at the bell and the two pacemakers who led the race to that point.",
+        "Below the official three minutes and 59.4 seconds you add a line with all three runners. The reader can see whose time was ratified and what the other two did during the race."
       ]
     }
   },
   {
     "id": "jesse-owens",
-    "title": "Jesse Owens · Four golds in Berlin",
+    "title": "Berlin · Four records for four gold medals",
     "category": "sports",
     "genre": "Sports",
     "year": 1936,
     "minutes": 25,
-    "summary": "In Berlin in 1936 Jesse Owens arrived at the long jump competition with one Olympic title already won. He would leave the Games with four.",
-    "cast": "Jesse Owens, Luz Long",
-    "mechanic": "Pause after each scene. Record what you know at that point and discuss the next step before reading the outcome.",
+    "summary": "One medal table can list the four gold medals Jesse Owens won in Berlin. Each event measured something different. As a sports reporter, match the 100 metres, long jump, 200 metres and relay to the different records coming out of the stadium.",
+    "cast": "Jesse Owens · Luz Long · Ralph Metcalfe · Foy Draper · Frank Wykoff · Mack Robinson",
+    "mechanic": "Prepare the sports page. Keep the individual sprints, the jump series and the relay in different records. Complete the side quest to add the team’s running order and the three exchanges to your ending.",
     "scenes": [
-      "The German government intended the Olympics to showcase Nazi claims of racial superiority. Owens, a Black athlete from the United States, won the 100 metres on 3 August. The next day he had to divide his attention between sprinting and the long jump.",
-      "A sprinter can run straight through a finish line. A long jumper must reach the edge of a narrow board at full speed without stepping beyond it. A foot placed too far back gives away distance before the jump begins. A few centimetres too far forward erase the whole attempt.",
-      "German jumper Luz Long matched one of his distances in the final. Owens responded with longer jumps and finished at 8.06 metres. Long took silver and congratulated him. Their public exchange became one of the enduring images of the competition.",
-      "The long jump left a visible mark in the sand until an official measured it and raked the pit smooth. In the next event Owens would have to negotiate a bend in a separate lane, with the stagger making it hard to judge the other runners until the final straight.",
-      "Owens won the 200 metres on 5 August. Four days later he ran the opening leg of the American sprint relay. The team set a world record. Back in the United States he still faced racial segregation, even as crowds celebrated his victories."
+      "Berlin received the 1936 Summer Olympics when Germany was still the Weimar Republic. By the time the Games opened, the Nazi regime enforced racial exclusion in public life and sport. It turned the event into propaganda and temporarily took down many anti-Jewish signs as visitors arrived. The crowds a sports reporter saw inside the stadium told only part of the story. Give the results and the picture the hosts chose to present space in the same reporting file.",
+      "Jesse Owens had jumped 8.13 metres for Ohio State at Ann Arbor in 1935. He came to Berlin as both a sprinter and a favourite in the long jump. On 3 August he took gold in the 100 metres in 10.3 seconds. Ralph Metcalfe took silver and Tinus Osendarp of the Netherlands took bronze. At this finish, each runner gets an individual time. The result belongs in a different column from a team’s relay time.",
+      "During long jump qualifying on 4 August, Owens fouled his first two attempts. He made a valid jump on his last try and qualified. A sprinter can accelerate through the line. A long jumper accelerates towards a board and has to take off without crossing the limit. A jump beyond it does not enter the result, however far the athlete lands. Put the qualifying jump and the jump that won the medal on their own lines in your copy.",
+      "Owens led from the first round of the final. He reached 7.87 metres in the second round, 7.94 in the fifth and 8.06 on his last attempt. Germany’s Luz Long took silver with 7.87 metres. Naoto Tajima of Japan took bronze with 7.74. Owens’s second attempt and Long’s best mark were the same distance. A reader can see where the contest was decided when you add the two later jumps to the board.",
+      "On 5 August, Owens won the 200 metres in 20.7 seconds. Mack Robinson of the United States took silver and Osendarp took bronze. On a curved track, the starts are staggered and runners keep to their lanes. A spectator cannot simply read the lead from who appears furthest forward in the bend. The 20.7 on the results sheet was run on a curve. Keep it separate from Owens’s earlier time for a 200 metres run on a straight track.",
+      "The United States changed its 4 × 100 metres team shortly before racing. Owens and Metcalfe replaced Marty Glickman and Sam Stoller. Accounts differ over why the two Jewish sprinters were left out. In the final on 9 August, Owens ran the first leg, followed by Metcalfe, Foy Draper and Frank Wykoff. The team set a world record of 39.8 seconds. The final time reflects the runs of four people and the three exchanges between them.",
+      "Owens’s results established what he had done on the track. He was celebrated publicly on his return to the United States. Racial segregation still shaped the lives of Black Americans, including his own. A report can record what the medals meant for the athlete and also describe the conditions he returned to. The positions on the result sheet cannot supply that second record.",
+      "The sports desk has room to lead on one of two results. One layout follows the long jump series to 8.06 metres. The other follows the exchanges behind the relay time of 39.8 seconds. Your reporting role and the endings are fictional. The dates, results and changes to the team are documented."
     ],
     "tasks": [
-      "What can the results sheet tell us about Berlin, and what does it leave out?"
+      "Put the 100 and 200 metres results on separate dates and mark them as individual events.",
+      "Separate the last valid qualifying jump from the 8.06 metre jump in the final.",
+      "Choose the jump sequence or the relay team result to lead the page."
     ],
-    "dialogue": "What can the results sheet tell us about Berlin, and what does it leave out?",
+    "dialogue": "What leads the page, Owens’s last jump or the relay final that connects the four runners?",
     "choices": [
       {
-        "action": "Up close",
-        "ending": "In the stadium, distances and times made the victories visible to everyone. The long jump also put two competitors together in a moment of mutual recognition."
+        "action": "Publish the long jump series",
+        "ending": "You put Owens’s last qualifying attempt and the 8.06 in the final into two places on the page. Long’s silver medal mark of 7.87 metres also appears. The story of how four runners brought in the fourth gold still waits inside."
       },
       {
-        "action": "In perspective",
-        "ending": "At home, four medals did not guarantee equal treatment. The welcome offered to a champion could coexist with restrictions on where he could eat or stay."
+        "action": "Publish the relay team result",
+        "ending": "You put 39.8 seconds in its own place as a team result so it cannot be mistaken for an individual sprint time. The headline connects the fourth gold to the others. The reader still cannot see the order in which each runner handled the baton."
       }
     ],
-    "source": "https://en.wikipedia.org/wiki/Jesse_Owens",
+    "source": "https://library.osu.edu/1936-olympics",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
     "genres": [],
     "sideQuest": {
-      "goal": "Count the names behind the fourth medal",
-      "action": "Which victory required a successful baton exchange?",
+      "goal": "Match the three exchanges",
+      "action": "Which of Owens’s gold medals depended on three other athletes taking the baton and carrying it?",
       "investigation": {
-        "clue": "There is a brief moment during a relay when the race depends on two hands moving at the same speed. No medal table records that moment separately.",
+        "clue": "In an individual sprint, the finish time belongs to one runner. In this event the baton changes hands three times before it reaches the finish.",
         "options": [
-          "The sprint relay",
+          "The 4 × 100 metres relay",
           "The long jump"
         ],
         "answer": 0
       },
-      "discovery": "The relay result depended on four runners covering the course together. An individual time could never guarantee that the baton would reach the finish.",
+      "discovery": "Owens ran first. Ralph Metcalfe, Foy Draper and Frank Wykoff carried the baton in that order. The 39.8 seconds was the team’s total.",
       "consequences": [
-        "The fourth medal adds three teammates to a story usually told through a single photograph.",
-        "The shared victory and the segregation Owens faced at home can both be true. The finish line changed the record book more quickly than the law."
+        "Below the jumping sequence you put a separate team card for the fourth gold. Readers can see who made the final mark in the sand and follow the four names through to the finish of the relay.",
+        "You list Owens, Metcalfe, Draper and Wykoff in race order under the headline and mark the three exchanges. Now all four athletes have a visible part in the same result."
       ]
     }
   },
