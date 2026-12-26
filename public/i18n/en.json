@@ -1045,42 +1045,55 @@
     "genre": "Survival",
     "year": 2009,
     "minutes": 40,
-    "summary": "A passenger aircraft lost thrust in both engines over New York. The nearest airports looked close on a map, but the aircraft was already losing height.",
-    "cast": "Chesley Sullenberger, Jeffrey Skiles",
-    "mechanic": "Pause after each scene. Record what you know at that point and discuss the next step before reading the outcome.",
+    "summary": "Both engines of US Airways Flight 1549 lost thrust after a bird strike. The pilots had a chart of nearby airports and about three and a half minutes before the plane met the Hudson. For the attendants and ferry crews, the rescue was only beginning.",
+    "cast": "Captain Chesley Sullenberger, first officer Jeffrey Skiles, three flight attendants, air traffic control and the Hudson ferry crews. The records in the game are based on the NTSB investigation.",
+    "mechanic": "Give three players the flight deck, cabin and ferry records. Enter what each crew knew at the time and what it learned later. The exercise uses timings from the NTSB.",
     "scenes": [
-      "On 15 January 2009 US Airways Flight 1549 departed LaGuardia Airport with 155 people aboard. Shortly after takeoff the Airbus struck a flock of Canada geese. The noise in the cabin changed as both engines lost most of their power.",
-      "The aircraft was still climbing when the birds struck. Within moments altitude had become a reserve the pilots could spend only once. Every turn towards an airport would consume some of it before the crew could even see whether a runway lay within reach.",
-      "Captain Chesley Sullenberger took control while first officer Jeffrey Skiles worked through emergency procedures. Air traffic control offered runways at LaGuardia and Teterboro. Turning toward either airport would consume height the crew could not recover. Ahead lay the Hudson River.",
-      "The river offered a long straight approach. It also carried ferries, and bridges crossed the route. In the cabin the attendants repeated the brace command while the pilots brought the wings level and tried to limit the rate of descent in the last seconds above the water.",
-      "The aircraft landed on the river near Midtown Manhattan. Water entered the rear of the cabin. Passengers moved toward the wings and forward exits. Ferries reached them within minutes. All 155 survived, although several people suffered serious injuries."
+      "On 15 January 2009, the Airbus A320 took off from LaGuardia for Charlotte. There were 150 passengers and five crew. Around 15:27:11 New York time, the plane hit Canada geese while it was still climbing. The flight recorder showed both engines slowing down. The pilots did not yet know how far they could glide or whether the engines would deliver thrust again.",
+      "Sullenberger took control and Skiles pulled out the checklist for a loss of thrust in both engines. The captain made the radio call while the first officer watched for signs of a restart. They were doing different jobs while working against the same clock. The plane kept losing height while they tried to establish whether they had a runway within reach.",
+      "The controller considered a return to LaGuardia and then a landing at Teterboro. A runway’s proximity on the chart gave only part of the answer. The height and speed at the start of the turn would determine what the plane had left as it came into line with the runway. Sullenberger reported that they could reach neither LaGuardia nor Teterboro and aimed for the Hudson.",
+      "The captain announced that the cabin should brace for impact. The flight attendants repeated the protective commands. When the water came into view, the aircraft was still moving forward and descending. According to the NTSB’s flight record, it touched the water at 15:30:43. About three minutes and thirty-two seconds had elapsed since the strike.",
+      "Water came into the rear of the cabin and passengers moved forward. When the overwing exits opened, some went out onto the wings. The two forward doors provided another route. The slide raft on the right inflated automatically. The left door opened first, but the attendant had to start inflation by hand. In the cabin, an open door and a usable raft could be two different moments.",
+      "Local ferries were already sailing their usual routes. Some captains saw the plane. Others heard from the ferry operator. In the camera footage the NTSB lined up, the first boat arrived at about 15:34:40. Ferry crews came alongside the people waiting on the wings and rafts. The fire department and Coast Guard joined them. Some passengers had already entered the cold water. The first boats were close enough to help within minutes.",
+      "The two pilots checked the cabin before leaving to make sure no one was still aboard. Passengers were taken from the river onto boats that went to several piers. In the count, the door someone had used and the boat that had picked them up were separate pieces of information. The NTSB recorded that all 155 had survived and five had serious injuries.",
+      "During the investigation, simulator pilots who knew when the strike would come tried an immediate turn to an airport. They reached a runway in eight of fifteen usable attempts. A run for LaGuardia’s runway 13 included a thirty-five-second delay to allow for recognising the problem and deciding how to respond. That attempt did not reach the runway. Keep the two results on different lines. In one case the problem was expected and the turn started immediately. In the other, the decision took time."
     ],
     "tasks": [
-      "What would a map of the airports fail to tell the crew?"
+      "Calculate the time from the bird strike to the water and mark where the thirty-five-second period in the simulator belongs.",
+      "On the cabin plan mark the way forward, the two front doors and the overwing exits.",
+      "Using the times of contact, evacuation and the first ferry, keep a count of the people who left the cabin and those picked up by boats."
     ],
-    "dialogue": "What would a map of the airports fail to tell the crew?",
+    "dialogue": "One page goes to the investigators first. Will you show what the approach tests say about the pilots’ decision, or the paths passengers took while waiting for the first boat?",
     "choices": [
       {
-        "action": "Up close",
-        "ending": "From the cockpit, every second spent assessing the damage reduced the distance the aircraft could glide. Later simulations had to account for this delay."
+        "action": "Add decision time to the simulator record",
+        "ending": "Record that the simulator pilots knew in advance when the failure would occur. Put the attempt for runway 13 with a thirty-five-second delay on the next line. At the bottom, put the actual contact with the Hudson at 15:30:43. A reader can see where the successful immediate turns differed from the choices and time available in the cockpit that day."
       },
       {
-        "action": "In perspective",
-        "ending": "For ferry crews the familiar passenger route became a rescue scene. Their vessels were already close enough to reach people standing on the wings in winter temperatures."
+        "action": "Join up the cabin exits and rescue routes",
+        "ending": "Draw different lines for the forward doors and the overwing exits. Record the time of door opening separately from the time a raft was ready. While the raft on the right was ready, inflation on the left had yet to begin. When the first ferry arrives in the record, extend some of the lines to the boat. The cabin diagram can now show a person’s exit without confusing it with their pickup point."
       }
     ],
-    "source": "https://en.wikipedia.org/wiki/US_Airways_Flight_1549",
+    "source": "https://web.archive.org/web/20221231090703id_/https://www.ntsb.gov/investigations/AccidentReports/Reports/AAR1003.pdf",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
     "genres": [],
     "sideQuest": {
-      "goal": "Map the evacuation",
-      "action": "Locate the incoming water",
-      "discovery": "Water entered aft. Passengers moved forward and onto the wings.",
+      "goal": "Find two times at the forward door",
+      "action": "Why is the time the left forward door opened different from the time a raft was available there?",
+      "discovery": "The left raft did not inflate automatically when the door opened. The attendant started it by hand. The first door to open did not give passengers the first usable raft. Mark the two events separately.",
       "consequences": [
-        "The wings became waiting areas before passengers reached shore.",
-        "The ferries continued the evacuation on the river."
-      ]
+        "You give the simulator record two columns as well, one for the cue and one for the first possible action. The distinction helps the investigators account for time spent making the turn decision and time spent opening the route out of the cabin.",
+        "You hold the passengers at the left door in the waiting count until the footage shows them boarding the raft. By marking raft and ferry times separately, the diagram shows where they waited on the water."
+      ],
+      "investigation": {
+        "answer": 0,
+        "clue": "The camera record puts the left forward door opening at 15:31:06. The right forward door opened five seconds later, and its raft was fully deployed at 15:31:16. Inflation of the left raft began at 15:31:26.",
+        "options": [
+          "The attendant on the left started inflating the raft by hand",
+          "Both rafts were ready the instant their doors opened"
+        ]
+      }
     }
   },
   {

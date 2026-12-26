@@ -1045,42 +1045,55 @@
     "genre": "Hayatta kalma",
     "year": 2009,
     "minutes": 40,
-    "summary": "New York üzerinde iki motoru birden güç kaybeden uçak hızla alçalıyordu. Haritada yakın görünen pistlere süzülerek ulaşmak mümkün müydü?",
-    "cast": "Chesley Sullenberger, Jeffrey Skiles",
-    "mechanic": "Her sahneden sonra durun. O anda bildiklerinizi yazın ve sonucu okumadan önce bir sonraki adımı tartışın.",
+    "summary": "US Airways 1549’un iki motoru da kuş çarpmasından sonra itiş kaybetti. Pilotların önünde bir pist haritası ve üç buçuk dakikaya yakın süre vardı. Hudson’a temas etmek, bu sürenin sonuydu. Kabin ekibi ve feribotçular içinse kurtarma daha yeni başlamıştı.",
+    "cast": "Kaptan Chesley Sullenberger, yardımcı pilot Jeffrey Skiles, üç kabin görevlisi, hava trafik kontrolü ve Hudson’daki feribot mürettebatı. Oyun kayıtları NTSB’nin kaza incelemesine dayanır.",
+    "mechanic": "Kokpit, kabin ve nehir kayıtlarını üç oyuncuya dağıtın. Her eylem için o anda bilinenleri ve birkaç dakika sonra öğrenilenleri ayırın. İnceleme egzersizindeki zamanlar NTSB kayıtlarına dayanır.",
     "scenes": [
-      "15 Ocak 2009’da US Airways’in 1549 sefer sayılı uçağı, içinde 155 kişiyle LaGuardia’dan havalandı. Airbus kalkıştan az sonra bir Kanada kazı sürüsüne çarptı. İki motor da itiş gücünün büyük kısmını kaybetti. Kabindekiler önce motor sesinin değiştiğini fark etti.",
-      "Kuşlar çarptığında uçak hâlâ yükseliyordu. Saniyeler içinde irtifa, pilotların bir kez harcayabileceği bir kaynağa dönüştü. Bir havaalanına doğru dönmek bile pistin erişilebilir olup olmadığı anlaşılmadan bu payın bir bölümünü tüketecekti.",
-      "Kaptan Chesley Sullenberger kumandayı aldı. Yardımcı pilot Jeffrey Skiles acil durum kontrol listesine geçti. Kule iki pist önerdi. LaGuardia’ya dönebilir ya da Teterboro’ya yönelebilirlerdi. İki manevra da irtifa kaybettirecekti. Tam karşılarında Hudson Nehri uzanıyordu.",
-      "Nehir uzun ve düz bir yaklaşma hattı sunuyordu. Aynı hatta vapurlar işliyor, köprüler uzanıyordu. Kabin ekibi yolculara kapanma komutunu tekrarlarken pilotlar kanatları yatay tutup son saniyelerde alçalma hızını düşürmeye çalıştı.",
-      "Uçak Manhattan açıklarında nehre indi. Kabinin arka tarafına su dolarken yolcular ön çıkışlara ve kanatlara yöneldi. Birkaç dakika içinde ilk vapurlar yanlarına yanaştı. Ağır yaralananlar oldu. Uçaktaki 155 kişinin tamamı kurtuldu."
+      "15 Ocak 2009’da Airbus A320, LaGuardia’dan Charlotte’a gitmek üzere havalandı. Uçakta 150 yolcu ve beş mürettebat vardı. New York saatiyle 15.27.11 dolayında Kanada kazlarıyla çarpıştığında uçak hâlâ tırmanıyordu. Uçuş kaydında iki motorun devri düştü. Pilotlar o anda kaç metre daha süzülebileceklerini ve motorların yeniden güç verip vermeyeceğini kesin olarak bilmiyordu.",
+      "Sullenberger kumandayı devraldı, Skiles iki motorun itiş kaybıyla ilgili kontrol listesine geçti. Kaptan telsizle durumu bildirirken yardımcı pilot, motorların tekrar çalışıp çalışmadığını izliyordu. İkisi aynı anda birbirine yetişen ama farklı bilgi isteyen işler yapıyordu. Pist seçimiyle uğraşırken motor incelemesini bitirene kadar aynı irtifada kalmaları mümkün değildi.",
+      "Kontrolör LaGuardia’ya dönmeyi ve daha sonra Teterboro’ya inmeyi değerlendirdi. Haritada pistin yakın olması, uçağın dönüp önüne hizalanabileceği anlamına gelmiyordu. Dönüşün başlangıcındaki yükseklik ve hız, uçağın pist başına geldiğinde elinde ne kalacağını belirleyecekti. Kaptan LaGuardia’ya erişemeyeceklerini, Teterboro’ya da dönemeyeceklerini bildirip Hudson’a yöneldi.",
+      "Kaptan kabine darbeye hazırlanmaları için anons yaptı. Kabin görevlileri yolculara korunma komutunu tekrarladı. Pencereden su yüzeyi göründüğünde uçak hâlâ ileri gidiyor ve alçalıyordu. NTSB’nin uçuş kaydına göre ilk su teması 15.30.43’te gerçekleşti. Kuş çarpmasından bu yana yaklaşık üç dakika otuz iki saniye geçmişti.",
+      "Suyun girdiği arka bölümden yolcular öne yöneldi. Kanat üstündeki çıkışlar açılınca yolcuların bir bölümü kanatlara çıktı. Öndeki iki kapı başka bir yol sundu. Sağ ön kapıdaki kaydırak-sal otomatik açıldı. Sol ön kapı önce açıldığı hâlde, oradaki görevli salı elle şişirmeye başlatmak zorunda kaldı. Bir kapının açık olması, altındaki salın o saniyede hazır olduğunu göstermiyordu.",
+      "Yerel feribotlar nehirde olağan hatlarındaydı. Kaptanların bir bölümü uçağı gördü, bir bölümü işletmeden haber aldı. NTSB’nin eşleştirdiği kamera kayıtlarında ilk tekne 15.34.40 civarında ulaşıyordu. Feribotçular kanatlarda ve sallarda bekleyenlere yanaştı. İtfaiye ve Sahil Güvenlik tekneleri de kurtarmaya katıldı. İnsanların bir kısmı buz gibi suya girmişti. En hızlı ulaşan destek, onları sudan alacak kadar yakında bulunan teknelerden geldi.",
+      "İki pilot, uçağı terk etmeden önce kabinde kimsenin kalmadığını kontrol etti. Yolcular nehirde teknelere alınıyor, sonra farklı iskelelere götürülüyordu. Bu yüzden su üzerindeki sayımda bir kişinin uçaktan hangi kapıyla çıktığı ile hangi tekneye bindiği ayrı bilgilerdi. NTSB daha sonra yüz elli beş kişinin tamamının kurtulduğunu ve beş kişinin ağır yaralandığını kaydetti.",
+      "İncelemede simülatör pilotları, kuş çarpmasını önceden bilerek havaalanına hemen dönmeyi denedi. Kullanılabilir on beş denemenin sekizinde bir piste ulaşıldı. Sonra LaGuardia’nın 13 numaralı pistine dönmeden önce, hasarı fark etmeye ve karar vermeye ayrılan otuz beş saniyelik gecikme eklendi. Bu koşuldaki tek deneme başarılı olmadı. Böylece iki kayıt ayrı tutuldu. Birinde önceden bilinen arıza üzerine başlanmış bir dönüş, ötekinde arızayı fark edip karar verecek bir mürettebat vardı."
     ],
     "tasks": [
-      "Havaalanlarının haritası mürettebata neyi anlatamaz?"
+      "Kuş çarpmasıyla suya temas arasındaki süreyi hesaplayın. Simülatöre eklenen otuz beş saniyenin bu sürenin neresinde olduğunu gösterin.",
+      "Kabin planında arkadan öne giden yolu, iki ön kapıyı ve kanat üstü çıkışları işaretleyin.",
+      "Suya temas, ilk çıkış ve ilk feribot arasındaki aralıkları kullanıp uçaktan çıkanlarla teknelere alınanları ayrı kaydedin."
     ],
-    "dialogue": "Havaalanlarının haritası mürettebata neyi anlatamaz?",
+    "dialogue": "İnceleme ekibine bir sayfa öncelikli gidecek. Kokpitin pist kararını anlamak için simülatör kaydını mı, ilk tekne gelene kadar kabinde kullanılan yolları mı hazırlayacaksınız?",
     "choices": [
       {
-        "action": "Yakından",
-        "ending": "Kokpitte hasarın değerlendirilmesi için harcanan her saniye, uçağın süzülebileceği mesafeyi azaltıyordu. Daha sonraki simülasyonların bu gecikmeyi hesaba katması gerekiyordu."
+        "action": "Karar süresini simülasyon dosyasına ekle",
+        "ending": "Hemen dönüş denemelerinden önce pilotların arızayı bildiğini not ediyorsunuz. Sonraki satıra otuz beş saniye eklenen, 13 numaralı pist denemesini koyuyorsunuz. En alta 15.30.43’teki su temasını yazıyorsunuz. Dosyayı okuyan biri, bir piste ulaşılabildiğini gösteren testin pilotların o gün yaşadığı zaman baskısından hangi noktada ayrıldığını görebiliyor."
       },
       {
-        "action": "Geniş açıdan",
-        "ending": "Feribot ekiplerinin her gün izlediği hat bir anda kurtarma sahasına dönüştü. Nehirdeki tekneler, kış soğuğunda kanatların üzerinde bekleyen yolculara dakikalar içinde ulaşabilecek kadar yakındı."
+        "action": "Kabin çıkışlarını nehirdeki kurtarmayla birleştir",
+        "ending": "Ön kapılardan ve kanat üstlerinden çıkanları farklı çizgilerle gösteriyorsunuz. Kapı zamanı ile salın hazır olduğu zamanı aynı kutuya koymuyorsunuz. Sağ tarafta bir sal hazırken sol tarafta görevli hâlâ onu açıyordu. İlk feribotun varışıyla çizgilerden bazılarını tekneye kadar uzatabiliyorsunuz. Yolcuların hangi çıkışı kullandığı, nereden tekneye alındıklarıyla artık karışmıyor."
       }
     ],
-    "source": "https://en.wikipedia.org/wiki/US_Airways_Flight_1549",
+    "source": "https://web.archive.org/web/20221231090703id_/https://www.ntsb.gov/investigations/AccidentReports/Reports/AAR1003.pdf",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
     "genres": [],
     "sideQuest": {
-      "goal": "Tahliye güzergâhını çiz",
-      "action": "Suyun girdiği yeri bul",
-      "discovery": "Su arkadan girerken yolcular öne ve kanatlara yöneldi.",
+      "goal": "Ön kapıda iki zamanı bul",
+      "action": "Neden sol ön kapının açıldığı saat, o salın kullanıma hazır olduğu saat yerine geçmez?",
+      "discovery": "Sol ön kapı açıldığında sal otomatik şişmedi. Görevli elle müdahale etti. İlk açılan kapı, ilk kullanılabilir salı vermedi. Kabin planında bu iki olay için ayrı işaret gerekiyordu.",
       "consequences": [
-        "Karaya ulaşmadan önce kanatlar bekleme alanı oldu.",
-        "Vapurların gelişiyle tahliye nehir üzerinde devam etti."
-      ]
+        "Simülasyon dosyasına da iki sütun ekliyorsunuz. Birine işaretin verildiği, ötekine işin yapılabildiği anı yazıyorsunuz. Hem pist kararında hem kabin çıkışında geçen zamanı ancak bu ayrımla açıklayabiliyorsunuz.",
+        "Sol ön sırayı, sal şişmeden önce tekneye çıkmış gibi saymıyorsunuz. Görüntüleri salın ve feribotun ayrı varış saatleriyle çizdiğinizde, o grubun su üstünde beklediği yer doğru görünüyor."
+      ],
+      "investigation": {
+        "answer": 0,
+        "clue": "Kamera kaydında sol ön kapı 15.31.06’da açıldı. Sağ ön kapı beş saniye sonra açıldı ve sağdaki sal 15.31.16’da tamamen açılmıştı. Sol ön salın şişmeye başlaması ise 15.31.26’yı buldu.",
+        "options": [
+          "Sol tarafta görevli salı elle şişirmeye başlattı",
+          "İki sal da kapı açıldığı anda kullanıma hazırdı"
+        ]
+      }
     }
   },
   {
