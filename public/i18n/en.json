@@ -2780,107 +2780,117 @@
   },
   {
     "id": "wilma-rudolph",
-    "title": "Wilma Rudolph · The final handover",
+    "title": "Rome · The gap after the last exchange",
     "category": "sports",
     "genre": "Sports",
     "year": 1960,
     "minutes": 40,
-    "summary": "In Rome in 1960 Wilma Rudolph had already won two individual sprint titles. Her third chance depended on a baton passing cleanly between teammates.",
-    "cast": "Wilma Rudolph",
-    "mechanic": "Pause after each scene. Record what you know at that point and discuss the next step before reading the outcome.",
+    "summary": "Wilma Rudolph had already won the 100 and 200 metres in Rome. At the last exchange of the 4 × 100 metres final, the United States was behind. Make two observations on the last straight, one as she receives the baton and the other as she runs alone towards the finish.",
+    "cast": "Wilma Rudolph · Martha Hudson · Lucinda Williams · Barbara Jones · Jutta Heine · Ed Temple",
+    "mechanic": "Report the two individual golds and the relay as separate results. Complete the side quest to add the gap of about two metres at the last exchange and the names of all four teammates to your ending.",
     "scenes": [
-      "As a child in Tennessee, Rudolph contracted polio and wore a brace on her leg. Her family helped with treatment and exercises. She later played basketball and joined the Tennessee State track programme. At sixteen she won an Olympic relay bronze medal in Melbourne.",
-      "In a relay the fastest runner can spend most of the race standing still. The anchor watches a mark on the track and begins to accelerate as a teammate reaches it. By the time the baton arrives both runners should be moving at nearly the same speed.",
-      "Four years later Rudolph won the 100 metres and the 200 metres in Rome. In the sprint relay the United States reached the final with Rudolph running the last leg. The final exchange was difficult. By the time the baton was secure she had ground to recover.",
-      "Beyond the exchange zone there was no baton left to pass. The runner ahead gave Rudolph a moving reference on the home straight. For the three American women who had already run, the only remaining part of the race was watching the gap between the two sprinters.",
-      "Rudolph caught the German runner and crossed the line first. She became the first American woman to win three track and field gold medals at a single Olympics. In Clarksville she insisted that the celebration of her return be open to Black and white residents together."
+      "Wilma Rudolph grew up near Clarksville, Tennessee. She had polio as a child and needed a brace to walk. Her family helped look after her. She played basketball as a teenager and came into Ed Temple’s Tennessee State track programme. The road to Rome included years of development in a team. A picture at the finish cannot show how much of that work took place before she reached an Olympic straight.",
+      "Rudolph went to the 1956 Melbourne Olympics at sixteen. She went out in the preliminary rounds of the 200 metres and won bronze with the United States in the 4 × 100 metres relay. Four years later, the first line in her Rome file was not a list of individual times alone. She had carried an Olympic baton and stood on a medal podium with three teammates. A team’s relay time is not given by the fastest runner’s individual result.",
+      "On 2 September in Rome, she equalled the world record with 11.3 seconds in the 100 metres semi-final. She won gold in 11.0 seconds in the final. The following wind was above the permitted limit for a world record. Put the medal and the record status in different fields. The wind did not change the order in which the runners crossed the line.",
+      "On 5 September she won the 200 metres final in 24.0 seconds. In the first round she had set an Olympic record of 23.2. Give that result a separate entry from the final run into the wind. Both times came from the same event, at different stages. Someone standing at the finish for the final could see the order, but would still need the earlier result sheet for the record.",
+      "The relay team brought together Martha Hudson, Lucinda Williams, Barbara Jones and Rudolph from Tennessee State. Known as the Tigerbelles, they set a world record of 44.4 seconds in their Rome heat. The first runner goes at the gun. The others must decide when to accelerate while a teammate is coming towards them. Four separate runs make one result only if the baton goes through all three exchanges.",
+      "In the final on 8 September, the Unified Team of Germany reached the final exchange in front. Rudolph was about two metres behind Jutta Heine as she received the baton. On the home straight she caught Heine and crossed first. The United States finished in 44.5 seconds. The previous day’s 44.4 remains on the sheet as the heat record. Record the order at the last exchange separately from the order at the finish. A runner can start the last leg behind and still win.",
+      "Rudolph became the first American woman to win three athletics gold medals at a single Olympics. Back in Clarksville she asked for the homecoming celebrations to be open to both Black and white residents. The parade and reception were integrated. On the track, four athletes shared one result. At home, one athlete had a say in who could attend a celebration arranged in her honour. A newspaper can give the two decisions separate entries.",
+      "You can put the last exchange and the finish beside each other on the sports page, or follow the relay result into the story of the Clarksville homecoming. Your reporting role and the endings are fictional. The Olympic results, relay team and terms of the homecoming are documented."
     ],
     "tasks": [
-      "Why did the last race demand something that neither individual sprint could test?"
+      "Separate the semi-final that equalled the 100 metres record from the win in the wind-assisted final.",
+      "Give the 200 metres first-round Olympic record and the 44.4 heat and 44.5 final relay times their own entries.",
+      "Lead with the last exchange on the track or with the homecoming in Clarksville."
     ],
-    "dialogue": "Why did the last race demand something that neither individual sprint could test?",
+    "dialogue": "Will the opening page lead with the gap at the last exchange or with who was able to attend the Clarksville celebration?",
     "choices": [
       {
-        "action": "Up close",
-        "ending": "A relay runner must start moving before receiving the baton. A small difference in timing can turn a lead into a chase within a few steps."
+        "action": "Compare the last exchange and the finish",
+        "ending": "One box shows Heine about two metres ahead as Rudolph takes the baton. The other shows the United States winning in 44.5 seconds. The reader can see that the gap closed in the home straight. The names of the three other runners have yet to be added."
       },
       {
-        "action": "In perspective",
-        "ending": "In her hometown, Rudolph used the attention surrounding her medals to influence who could attend the celebration. The public reception became part of the story of her return."
+        "action": "Report the Clarksville homecoming",
+        "ending": "You give the news of the three gold medals and explain Rudolph’s request for an integrated celebration. Readers can see how the achievement on the track gave her a chance to influence a decision in her hometown. The team event still needs a record with all four names."
       }
     ],
-    "source": "https://en.wikipedia.org/wiki/Wilma_Rudolph",
+    "source": "https://www.olympedia.org/results/60001",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
     "genres": [],
     "sideQuest": {
-      "goal": "Follow the baton through the last exchange",
-      "action": "What had to reach Rudolph before her speed could decide the result?",
+      "goal": "Check the anchor runner’s hand",
+      "action": "What did Rudolph have to receive at the last exchange before she could complete the home straight?",
       "investigation": {
-        "clue": "Watch the hand held behind the runner. Until the baton reaches it, the fastest athlete on the track has no race to finish.",
+        "clue": "The anchor can start to accelerate in the exchange zone. To complete the race legally, she has to take an object from a teammate.",
         "options": [
-          "The baton from the preceding runner",
-          "A written split time from an official"
+          "The baton carried by the previous runner",
+          "The timekeeper’s split sheet"
         ],
         "answer": 0
       },
-      "discovery": "The last runner could begin to accelerate before receiving the baton. That made the exchange a problem of timing for two athletes moving at once.",
+      "discovery": "Once she received the baton, Rudolph could finish the anchor leg. The deficit when she took it and the order at the line show what changed over the last stretch.",
       "consequences": [
-        "A few steps of uncertainty explain why the relay carried a risk absent from her individual sprint victories.",
-        "The team photograph adds the women who brought the baton to the final stretch. The medal belongs to all four."
+        "You add Hudson, Williams, Jones and Rudolph below the finish. A reader can see the whole team that brought the baton into the final straight and understand the deficit Rudolph inherited when she got it.",
+        "You place the four athletes’ shared time and the last-exchange gap beside the homecoming story. The same page shows who was honoured in Clarksville and who helped earn the relay gold in Rome."
       ]
     }
   },
   {
     "id": "boston-261",
-    "title": "Boston Marathon · Runner 261",
+    "title": "Boston · Before and after bib 261",
     "category": "sports",
     "genre": "Sports",
     "year": 1967,
     "minutes": 20,
-    "summary": "A race number almost disappeared from the Boston Marathon in 1967. The photographs of an official trying to remove it travelled much farther than the runners.",
-    "cast": "Kathrine Switzer, Arnie Briggs, Bobbi Gibb",
-    "mechanic": "Pause after each scene. Record what you know at that point and discuss the next step before reading the outcome.",
+    "summary": "On 19 April 1967, Kathrine Switzer started the Boston Marathon wearing bib 261. Early in the race, an official tried to remove her from the course. The photographs show that encounter. The finish, Bobbi Gibb’s run a year earlier and the women’s division opened in 1972 belong to different parts of the story.",
+    "cast": "Kathrine Switzer · Bobbi Gibb · Arnie Briggs · Jock Semple · Nina Kuscsik",
+    "mechanic": "Report the race using the photograph, the finish and entry records. Complete the side quest to give Gibb’s 1966 run and bib 261 separate places in your ending.",
     "scenes": [
-      "Kathrine Switzer trained with coach Arnie Briggs at Syracuse University. She entered Boston using her initials, K. V. Switzer, and received number 261. Women had no official division in the race. The previous year Bobbi Gibb had completed the course without an official entry.",
-      "An entry form signed with initials produced a race number. The number made Switzer visible in a different way from a runner joining the field from the roadside. It also gave an official who wanted her out of the race something he could try to take away.",
-      "On 19 April Switzer started in cold weather with companions from her training group. A few kilometres into the race, official Jock Semple ran toward her and grabbed at her number. Her companions intervened. Photographers on a nearby press vehicle captured the encounter.",
-      "The press vehicle could move on to the leaders. Switzer still had most of the course ahead of her. A photograph could establish that she had started with a number pinned to her clothes. Only reaching the finish could settle the question of whether she would complete the distance.",
-      "Switzer continued to Boston and finished in about four hours and twenty minutes. She later campaigned for more opportunities for women to run. Boston officially admitted women in 1972. In 2017 she returned to the course wearing 261 again, fifty years after the incident."
+      "In 1966, Roberta “Bobbi” Gibb did not receive an official entry for the Boston Marathon. She joined the field in Hopkinton after the start and completed the 42.195-kilometre course in three hours, twenty-one minutes and forty seconds. A finish record can give that time. The official entry list had no bib issued to her. Two records concerned the same race, one for who covered the distance and another for who had been entered.",
+      "Kathrine Switzer studied journalism and trained for distance races in Syracuse with Arnie Briggs. In 1967, she signed the entry form as K. V. Switzer, the name form she used. Organisers issued her bib 261. The race did not yet have a women’s division. At a news desk, distinguish what the form shows from what someone might later say about her motive. The document records how the name was written and the number that was issued.",
+      "On 19 April, Switzer set out at Hopkinton with people from her training group. It was cold and some runners wore extra layers. A competition number made an entry record visible on the road. Photographers travelling in a press vehicle could see the bib, the people around it and the position of the runners on that part of the course.",
+      "A few kilometres from the start, race official Jock Semple tried to remove Switzer from the course and reached for the bib. She kept running. Photographs taken from the press vehicle showed an official intervening with a runner who wore an issued number. Most of the marathon still lay ahead. In a caption, give the encounter its own place. You need another source to say what happened at the Boston finish.",
+      "By her own estimate, Switzer finished in about four hours and twenty minutes. Gibb ran again in 1967 and was the fastest woman to finish. There was still no separate official women’s result. Set out who crossed the line, who had been issued a number and what divisions the organisers recognised as three different pieces of information.",
+      "The Boston Athletic Association opened a women’s division in 1972. Nina Kuscsik won the first edition from a field of eight women in three hours, ten minutes and twenty-six seconds. Gibb’s 1966 finish and Switzer’s 1967 bib preceded the new division. Put the three dates in order and the reader can see what the runners did on the course and when the race changed its own rules for entry.",
+      "In 2017, Switzer came back to Boston for the fiftieth anniversary and wore 261 again. By then there was an official women’s division and her time of four hours, forty-four minutes and thirty-one seconds was recorded. The organisers retired the number at a ceremony the next day. Seeing the same digits in a later photograph does not make it the same kind of entry as in 1967.",
+      "You can lead the paper with the photograph and the fact that Switzer completed the course. Or you can make a timeline of Gibb’s finish, Switzer’s bib and the opening of the women’s division. Your reporting role and the endings are fictional. The finish records, bib history and division dates are documented."
     ],
     "tasks": [
-      "Why is the difference between running a course and receiving an official number important?"
+      "Record the 1966 finish without a bib separately from the number issued in 1967.",
+      "Give the event shown in the photograph and Switzer’s estimated finish time their own sources.",
+      "Choose whether to lead with the photo caption or the timeline explaining what changed in 1972."
     ],
-    "dialogue": "Why is the difference between running a course and receiving an official number important?",
+    "dialogue": "Will you lead with what the photograph shows or with when the rules for participation changed?",
     "choices": [
       {
-        "action": "Up close",
-        "ending": "Gibb had already shown that a woman could complete the distance. The number on Switzer’s clothing raised a separate question about who would appear in the official organisation of the race."
+        "action": "Caption the photograph of bib 261",
+        "ending": "You show that Switzer started with an issued number, kept running after Semple’s intervention and completed the course. A reader can tell what the photograph records and where the finish information comes from. The page does not yet show who had covered the same distance a year earlier."
       },
       {
-        "action": "In perspective",
-        "ending": "For spectators far from Boston, the photographs made an administrative barrier visible as a physical struggle over a piece of paper."
+        "action": "Explain the change to the women’s division",
+        "ending": "You distinguish the 1967 entry number from the official women’s division of 1972 and give Kuscsik’s time its correct date. A reader can see when there was a separate official women’s result. To find the first woman to finish, they still have to turn back past 1967."
       }
     ],
-    "source": "https://en.wikipedia.org/wiki/Kathrine_Switzer",
+    "source": "https://www.baa.org/races/boston-marathon/history",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
     "genres": [],
     "sideQuest": {
-      "goal": "Identify the earlier finish",
-      "action": "Who had already completed the Boston course without an official number in 1966?",
+      "goal": "Record the finish in 1966",
+      "action": "Who finished the Boston course in 1966 without receiving an official bib?",
       "investigation": {
-        "clue": "A race director can keep a name off a list. The road itself keeps no register of the people who reach its end.",
+        "clue": "The 1967 photograph shows 261. To look for a finish the year before, check the subsequently verified results from the course instead of relying on the entry list.",
         "options": [
-          "Bobbi Gibb",
-          "The official who tried to remove the number"
+          "Roberta “Bobbi” Gibb",
+          "The official who reached for Switzer’s bib"
         ],
         "answer": 0
       },
-      "discovery": "Gibb completed the course before Switzer ran with a registered number. The two achievements answer different questions about access.",
+      "discovery": "Gibb completed the Boston course in 1966 without an official entry. In 1967, Switzer was the first woman to finish wearing a number issued to her.",
       "consequences": [
-        "The number on the photograph identifies a registered entrant. It cannot establish who first covered the distance.",
-        "Two entries now precede the official admission of women in 1972. Preserving both dates prevents one runner from disappearing behind the other."
+        "Beside the photograph you give Bobbi Gibb’s 1966 finish in three hours, twenty-one minutes and forty seconds. Readers can see what the bib establishes about Switzer’s entry and who covered the same distance before then.",
+        "You give the 1966 finish, the 1967 bib and the 1972 women’s division their own lines. Gibb, Switzer and Kuscsik now appear in the same timeline, each with the record that belongs to her."
       ]
     }
   },
