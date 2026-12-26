@@ -1736,107 +1736,117 @@
   },
   {
     "id": "terracotta-army",
-    "title": "The Terracotta Army beneath the fields",
+    "title": "The Terracotta Army · Clay, sand and colour",
     "category": "archaeology",
     "genre": "Archaeology",
     "year": 1974,
     "minutes": 25,
-    "summary": "In 1974 farmers digging a well near the Chinese city of Xi’an struck pieces of fired clay. Beneath the fields stood ranks of life-sized soldiers.",
-    "cast": "Qin Shi Huang",
-    "mechanic": "Pause after each scene. Record what you know at that point and discuss the next step before reading the outcome.",
+    "summary": "In 1974, people digging a well at Lintong came upon pieces of a life-sized clay figure. Later, a flake of paint in the excavation and a grain of sand under a microscope told different parts of the same story. Decide which trace to put on record first.",
+    "cast": "Well diggers from Lintong · Qin Shi Huang · Excavation and conservation teams",
+    "mechanic": "Play a recording assistant. Give each fragment a pit, orientation, material and time of exposure. If you complete the side quest, explain the difference between the brick and the figure in your ending.",
     "scenes": [
-      "The fragments came from land near the burial mound of Qin Shi Huang, the first emperor of a unified China. Pieces of heads and bodies surfaced alongside bronze objects. Local officials alerted specialists, and excavations exposed long corridors separated by walls of packed earth.",
-      "At floor level the soles of a pair of boots might still be standing in their original position. The head belonging to the same soldier could lie among the remains of several neighbours. The pattern of collapse had to be recorded before the pieces were taken away.",
-      "The wooden roofs had collapsed. Many figures lay broken under the soil. Archaeologists found infantry, horses and chariots arranged in formations. Traces of bright colour survived on the clay, but exposure to dry air could make the painted surface curl and fall away.",
-      "For centuries a thin layer of lacquer beneath the colour had remained in damp earth. At the open edge of a trench that layer could dry very quickly. Leaving part of a figure buried gave conservators time to prepare for the next patch of colour.",
-      "A museum opened over the first pit in 1979. Later excavations revealed more formations and new evidence of how workshops made the figures. Teams now spend long periods stabilising colour and matching fragments. The emperor’s central burial chamber remains unopened."
+      "March 1974. Near Xi’an, farmers in Lintong were digging a well for water. Pieces of a fired clay figure came out with the soil. Qin Shi Huang’s burial mound stood nearby, but the broken clay had not come from inside the mound. The position of the well gave archaeologists a new place to investigate the complex around the emperor’s tomb.",
+      "Construction of Qin Shi Huang’s tomb complex began in 246 BC, when he came to the Qin throne. He became the first emperor in 221 BC and died in 210 BC. The mound was the centre of a much larger underground arrangement. The surrounding pits yielded horses, bronze waterfowl and figures interpreted as acrobats, as well as the famous soldiers. The place where a figure was found tells you something about its role in the complex.",
+      "In the first large pit near the well, rammed-earth partitions divided long corridors. A timber roof had once covered them. After the earth was taken away, some figures emerged partly upright. Others lay tipped over or broken in pieces. If two fragments lie close together, record the direction they point and their positions on the floor before joining them. A head that fell when a figure collapsed might have landed beside another body.",
+      "Some parts retained colour. A thin coat of lacquer on the clay supported the paint above it. Having been buried for centuries, the lacquer could begin to dry and curl once exposed. Look at a flake of paint inside a fold of a garment. Record the colour, the exact point on the figure and when the earth was moved away. Removing more soil before the conservators can look at the surface might change what is left to photograph.",
+      "The first museum opened at the excavation in 1979. Visitors could see assembled rows beside the places where pieces had been found. Some of the figures standing in the display had to be put together. Keep the find record beside the assembled view. Put the parts observed in place on the pit plan and then note which fragments were matched to them during conservation.",
+      "A study published in 2017 compared fragments of soldiers with floor bricks from Pit One and other ceramics under the microscope. The samples suggested a similar base clay. The paste for soldiers and acrobats had sand added to it. The floor bricks in the study did not have this addition. Two fragments that came out of the ground with a similar colour could have been prepared in different ways.",
+      "The clay of the soldiers also had features in common with the ceramic cores used to cast bronze waterfowl. In those cores, researchers saw cavities left by plant material as well as grains of added sand. They suggested that a similar clay could have been prepared in different ways for workshops doing different work. Local sources of clay and sand support manufacture close to the mausoleum. The samples alone do not locate a particular kiln or tell you who made a figure.",
+      "You have two jobs at the recording table. You can document a narrow trace of paint at the edge of the excavation before a fragment is lifted. Or you can put three ceramic samples in their proper context in the workshop dossier. The excavation assistant and both endings are fictional. The discovery, the layout of the first pit, the conservation work and the clay study are documented."
     ],
     "tasks": [
-      "Why might an excavation team decide to leave a painted figure partly buried?"
+      "Place the well find, the main mound and Pit One separately on the sketch. Mark the pieces in the collapsed corridor before anything moves.",
+      "Record a paint flake when it is exposed. Use the photographic sequence to distinguish pieces as found from later joins.",
+      "Choose the first record to deliver, an entry on the paint or a dossier on materials and workshop practice."
     ],
-    "dialogue": "Why might an excavation team decide to leave a painted figure partly buried?",
+    "dialogue": "Before work pauses, you can complete one record. Will you document the newly exposed paint or put the excavation positions and laboratory samples together?",
     "choices": [
       {
-        "action": "Up close",
-        "ending": "For the conservator, a few centimetres of damp soil can protect a layer of pigment until a treatment is ready."
+        "action": "Record the surviving paint",
+        "ending": "You mark the paint in the fold of the garment and give the time it was exposed, with a nearby crack to locate it. Further soil removal can be considered when the conservation team arrives. The display card indicates the known patch of colour and leaves the rest of the figure open to investigation."
       },
       {
-        "action": "In perspective",
-        "ending": "For the archaeologist, the spacing between figures reveals how a unit was organised. A single restored warrior cannot show the arrangement of an entire formation."
+        "action": "Match the workshop samples to the excavation",
+        "ending": "You store the floor brick separately from the fragment of the figure. Both came from Pit One and they were prepared for different work. The next researcher can compare raw materials without mistaking the adjacent entries for parts that were joined in the ground."
       }
     ],
-    "source": "https://en.wikipedia.org/wiki/Terracotta_Army",
+    "source": "https://whc.unesco.org/en/list/441/",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
     "genres": [],
     "sideQuest": {
-      "goal": "Find the trace of colour",
-      "action": "What should be recorded before a newly exposed surface begins to dry?",
+      "goal": "Compare the clay of the brick and the figure",
+      "action": "In the 2017 study, what was present in the clay of the soldiers but absent from the floor bricks examined from Pit One?",
       "investigation": {
-        "clue": "The familiar rows of grey figures give a misleading impression of the workshop. Look closely at a fold in a sleeve where the soil still covers the surface.",
+        "clue": "The microscope shows coarser grains scattered through samples from a soldier and an acrobat. The floor brick has a similar base clay without those larger grains added to it.",
         "options": [
-          "The position of fragile pigments",
-          "The price of a modern copy"
+          "Sand mixed into the clay",
+          "Fresh varnish on top of the paint"
         ],
         "answer": 0
       },
-      "discovery": "A bright patch can shrink or flake away soon after exposure. A photograph taken at the edge of the excavation may preserve information missing from a later portrait.",
+      "discovery": "Sand was added to the clay of the soldiers and acrobats studied. The floor bricks examined from Pit One had a similar base clay without added sand.",
       "consequences": [
-        "The face in the display case and the photograph in the field notebook may look different even when they show the same figure.",
-        "Leaving part of the site covered can preserve colours for a team with better conservation methods."
+        "In the paint record you distinguish the sandy ceramic from the coat of lacquer that carries the colour. When the conservators bring the piece to the table, the record shows exactly which layer they need to monitor for changes.",
+        "You add the microscopic comparison to the workshop dossier. The visitor sees evidence of a shared source of clay along with the different preparations for each job. The precise place of production stays in the file as a question for further investigation."
       ]
     }
   },
   {
     "id": "ice-man",
-    "title": "Ötzi · The traveller in the ice",
+    "title": "Ötzi · Copper across the pass",
     "category": "archaeology",
     "genre": "Archaeology",
     "year": 1991,
     "minutes": 30,
-    "summary": "Two hikers found a body emerging from ice in the Alps in 1991. An axe near the body suggested the traveller had died thousands of years earlier.",
-    "cast": "Ötzi, Erika Simon, Helmut Simon",
-    "mechanic": "Pause after each scene. Record what you know at that point and discuss the next step before reading the outcome.",
+    "summary": "When Erika and Helmut Simon saw a body in the Alpine ice in 1991, they thought they were reporting a climbing accident. It took days to recognise its age, further visits to locate its equipment and years to identify the source of its copper. Follow the different journeys without putting them on one map line.",
+    "cast": "Erika and Helmut Simon · Innsbruck examination team · South Tyrol Museum of Archaeology",
+    "mechanic": "Play an archivist preparing the find record. Note findspot, recovery date and the source for each observation separately. If you solve the side quest, mark the copper source in the ending you choose.",
     "scenes": [
-      "On 19 September Erika and Helmut Simon were walking near the border between Austria and Italy. They saw part of a human body in melting ice. Rescuers initially treated the discovery as a recent accident. Recovering the remains from the frozen ground proved difficult.",
-      "The first reports treated the discovery as a recent mountain accident. The objects scattered around the body changed the scale of the search. A piece of worked wood or a twist of plant fibre could now be part of a traveller's equipment preserved for thousands of years.",
-      "A copper axe, clothing made from animal skins and other equipment drew the attention of archaeologists. Radiocarbon dating placed the man more than five thousand years in the past. A survey showed that the site lay just inside Italy. The remains were later taken to Bolzano.",
-      "The body needed conditions close to those in the ice. A refrigerated chamber allowed the museum to control temperature and moisture. Images taken through the tissues could then be examined repeatedly without bringing the body back into warm air for each new question.",
-      "In 2001 an examination revealed an arrowhead in the left shoulder. Further scans showed damage to a major blood vessel. The discovery changed explanations of the man’s death, although no surviving evidence identifies the person who shot him. The museum keeps the body in a refrigerated chamber."
+      "On 19 September 1991, Erika and Helmut Simon were walking near the Tisenjoch pass at about 3,210 metres above sea level. They saw the upper part of a human body in the ice. They reached the Similaun mountain refuge and reported what they had found. The landlord contacted both Austrian police and Italian carabinieri. The border was close, and the people who first heard the report thought they were dealing with a recent accident.",
+      "A team tried to recover the body the next day. The weather deteriorated and stopped the attempt. The copper axe went down to the valley that day. On 23 September, the body was recovered and fragments of hide, string and other material came into view. The body was flown to Vent and then taken to the institute of forensic medicine in Innsbruck. At the outset the case was still treated as an accident. It was the equipment that made people reconsider the age of the find.",
+      "A wooden-handled copper axe and pieces of animal hide were far from the usual kit of a modern walker. The examinations and radiocarbon measurements placed the person in the Copper Age, about 5,300 years ago. A calibrated range used by recent research is about 3350 to 3120 BC. That gives a period for the man and his equipment. It does not supply the date of a journey or the reason he made it.",
+      "Objects collected during the recovery and objects found in later surveys came from several visits. The scientific inspection in late September was followed by work in October and more systematic excavation in 1992. A bearskin cap was found during that later season. One of the birch-bark containers near the body was blackened inside and held charcoal and maple leaves. It may have been used to carry embers. The contents leave open the question of when it was last opened.",
+      "An official survey on 2 October 1991 put the findspot 92.56 metres inside Italy, on the South Tyrolean side of the border. The fact that the body had first gone to Innsbruck did not affect that measurement. Give the map three places: the pass where he was found, Innsbruck where he was first examined and Bolzano where the museum has housed him since 1998. Together they trace the modern journey of the find.",
+      "In the museum, Ötzi rests in a cold chamber with temperature and humidity monitored. Visitors see him through a small window. The items found with him are cared for separately and checked against the records of their discovery. Read the first recovery entries alongside the later archaeological notes. The objects taken down immediately and those recovered from the site in the following year belong on different lines.",
+      "In 2017 a study compared lead isotope ratios in the copper of the axe with those of ore from several regions. The results pointed to southern Tuscany as the source of the copper. The place where the axe was found was an Alpine pass. Knowing the source of the metal gives you a second point on the map. Whether it reached the pass through exchanges, through one long journey, or by some other route remains an open question.",
+      "Two maps are on the table. One shows the recovery journey from the pass to a museum. The other links a Copper Age material to its source and findspot. The map you put first decides which story a visitor encounters first. Your archive role and the two endings are fictional. The recovery, the border survey and the study of the metal are on record."
     ],
     "tasks": [
-      "Which conclusion changed when the arrowhead appeared on the scan?"
+      "Give separate entries to the discovery on 19 September, the recovery on 23 September and the cap found in 1992.",
+      "Locate the pass, Innsbruck and Bolzano. Show what the measurement of 92.56 metres referred to.",
+      "Choose between a page on the modern recovery journey and one on the Copper Age material link."
     ],
-    "dialogue": "Which conclusion changed when the arrowhead appeared on the scan?",
+    "dialogue": "One display panel is left. Do you put up the recovery map first, or the evidence about where the equipment came from?",
     "choices": [
       {
-        "action": "Up close",
-        "ending": "The equipment tells a story of travel in difficult terrain. Shoes, a bow and tools show preparation, but they do not explain how the journey ended."
+        "action": "Show the recovery and museum journey",
+        "ending": "You draw dated lines linking the pass, Innsbruck and Bolzano. A visitor can follow the border survey and the museum record to understand why the first examination was in Austria and the display in Italy. The earlier journey of the copper stays on the second panel."
       },
       {
-        "action": "In perspective",
-        "ending": "The medical evidence supports a violent injury. It cannot establish a motive, and it leaves the events immediately before the shooting open to interpretation."
+        "action": "Show the Copper Age equipment record",
+        "ending": "You give the axe, the birch-bark container and the cap separate recovery and material entries. The visitor can tell that they did not all leave the ice on the same day. The question of where the axe copper came from is left as a reference to the research file."
       }
     ],
-    "source": "https://en.wikipedia.org/wiki/%C3%96tzi",
+    "source": "https://www.iceman.it/en/oetzi/the-discovery",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
     "genres": [],
     "sideQuest": {
-      "goal": "Reconsider the cause of death",
-      "action": "Which finding turned attention from the weather to a possible attack?",
+      "goal": "Find the source of the axe’s copper",
+      "action": "Which region did the 2017 isotope comparison identify as the source of the copper?",
       "investigation": {
-        "clue": "The belongings beside a traveller can suggest what he intended to do. A small object hidden beneath his skin offered a different kind of evidence.",
+        "clue": "The axe was found in South Tyrol. The lead isotope ratios in its metal matched ore farther away. A match can identify a source without identifying a route.",
         "options": [
-          "A patch of ice on the clothing",
-          "An arrowhead in the shoulder"
+          "Only ore deposits local to the Alpine findspot",
+          "The ore-rich region of southern Tuscany"
         ],
         "answer": 1
       },
-      "discovery": "The scan placed a weapon inside the body. That observation changed the questions researchers asked about the final journey, without identifying an attacker.",
+      "discovery": "The copper’s isotope ratios matched ore from southern Tuscany. A source for the metal provides no evidence that Ötzi himself travelled along a particular route.",
       "consequences": [
-        "The shoulder wound deserves its own place in the account beside the cold and the altitude.",
-        "The museum can distinguish evidence of violence from speculation about motive. No name can be attached to the arrow."
+        "You add southern Tuscany as a separate point beside the modern recovery map. Its label and date distinguish a materials connection from the documented recovery route and museum transfer.",
+        "You give the ore source and the axe’s findspot separate lines. A visitor can see the distance between the two places. You leave the trades, the people and the route between them open to investigation."
       ]
     }
   },
