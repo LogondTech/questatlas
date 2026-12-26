@@ -1852,107 +1852,117 @@
   },
   {
     "id": "richard-iii",
-    "title": "Richard III · The king under the car park",
+    "title": "Richard III · From car park to choir",
     "category": "archaeology",
     "genre": "Archaeology",
     "year": 2012,
     "minutes": 35,
-    "summary": "A search for a lost church began in a car park in Leicester. The first trench revealed human remains close to where a king might have been buried.",
-    "cast": "Richard III, Philippa Langley",
-    "mechanic": "Pause after each scene. Record what you know at that point and discuss the next step before reading the outcome.",
+    "summary": "A grave appeared in the first trench cut through a car park in Leicester. Before the team could identify Richard III, it had to put the grave on the plan of a lost church, date the bones and test two lines of descent against the DNA.",
+    "cast": "Philippa Langley · Richard Buckley · Mathew Morris · Jo Appleby · Turi King",
+    "mechanic": "Play the editor putting together the excavation and identification files. Write the question each piece of evidence tests beside it. If you solve the side quest, include the two genetic results in your chosen ending.",
     "scenes": [
-      "Richard III died at the Battle of Bosworth in 1485. His body was buried in the church of the Grey Friars, a building later dismantled. Over centuries the street plan changed. Researchers compared old maps and property boundaries to locate the friary beneath modern Leicester.",
-      "A church ran roughly east to west. A narrow trench cut across that direction could encounter several walls even if the initial estimate of the building's position was wrong. Once a wall appeared, the next measurement could be made from the masonry itself.",
-      "In August 2012 a team from the University of Leicester began digging. A skeleton lay in a grave in the area identified as the choir. The spine curved to one side. Injuries to the skull were consistent with a violent death, but these details alone could not establish a name.",
-      "To find living relatives for comparison, genealogists followed a line through the king's sister and successive generations of daughters. A family name could change many times along that route while a particular kind of DNA continued to pass from mothers to their children.",
-      "Researchers compared the archaeology, the date of the bones, historical accounts and genetic evidence from living relatives. In February 2013 the university announced the identification of Richard III. In March 2015 his remains were reburied in Leicester Cathedral."
+      "On 22 August 1485, Richard III died at Bosworth. His body was brought to Leicester and buried in the church of the Franciscan Grey Friars. The friary was dissolved in 1538 and the buildings came down over the following years. The precise location of the grave was lost. A story that his remains had been thrown into the River Soar surfaced more than a century after the dissolution. Start by giving that story its own date, apart from the record of the burial.",
+      "Spread out three maps of Leicester. John Speed’s map of 1610 mistakenly put the Grey Friars at the Dominican Black Friars site across town. William Stukeley’s 1724 map put the friary south of St Martin’s church. On a more detailed map by Thomas Roberts in 1741, you can see the enclosing boundaries. The same name appears on maps that point to different ground. Line up the old property boundaries with the modern streets before choosing where to dig.",
+      "After Philippa Langley’s research and fundraising, the University of Leicester, the Richard III Society and the city council began the excavation together. Richard Buckley proposed two trial trenches and a third whose position would depend on the first two. On 25 August 2012, a trench supervised by Mathew Morris cut through the car park. Near one edge, a leg bone emerged and then a second parallel to it. The team marked the spot, covered the bones and went on looking for the church around the grave.",
+      "In a trench in the school playground, the excavators found marks left by floor tiles on two levels and a narrow foundation near one wall. They interpreted the lower level as the choir, where the friars sat during services. When the walls from the trenches were put on one plan, the grave found on the first day fell inside that part of the church. Only then could the team identify the building around the bones.",
+      "On 5 September, Jo Appleby and Morris excavated the grave. It was an irregular cut with sloping sides, barely long enough for the body. There was no evidence of a coffin. Examination revealed a marked sideways curve of the spine in an adult man. The setting, age and osteological findings were consistent with Richard. Each observation filled only part of a file about identity.",
+      "The radiocarbon range modelled in the study published in 2014 was AD 1456 to 1530. It included the year 1485. For the DNA comparison, researchers used genealogical records to follow two living maternal lines descended from Richard’s sister Anne of York. The mitochondrial sequence from the skeleton matched one relative exactly. The other sequence differed by one DNA letter. The surnames changed along the way because the relevant link was the line of mothers passing their mitochondrial DNA to their children.",
+      "The Y chromosome from the remains differed from those of the relatives compared along the paternal line. The study could not identify where in the intervening centuries the biological line and the written line diverged. Keep that finding in the record. The two comparisons ask different questions. Set them beside the archaeology and the dating before you decide what the evidence supports.",
+      "The university announced the identification in February 2013. The remains were reinterred in Leicester Cathedral on 26 March 2015. You can put one of two pages at the front of the museum file. One places the bones in the choir of a lost church. The other puts the findings on identity side by side. Your archive role and the two endings are fictional. The dates, the excavation and the genetic work are documented."
     ],
     "tasks": [
-      "What evidence would still matter if the skeleton had been found outside the church?"
+      "Compare the Speed, Stukeley and Roberts maps. Line the historic plot boundaries up against the streets of today.",
+      "Identify the choir using the church walls, floor levels and stall foundation. Record why the position of the burial matters.",
+      "Choose which page will come first, the position of the choir or the evidence for the identification."
     ],
-    "dialogue": "What evidence would still matter if the skeleton had been found outside the church?",
+    "dialogue": "There is room for one page. Will you show visitors where the excavation landed or how the identification was made?",
     "choices": [
       {
-        "action": "Up close",
-        "ending": "The grave’s position matched an account of burial in the choir. Establishing the building plan was therefore as important as studying the skeleton."
+        "action": "Locate the choir on the site plan",
+        "ending": "You put the three trenches on one plan. A line of wall evidence connects the playground and car park and puts the grave inside the church. Visitors see why the bones from the first day became more significant after the other trenches were opened. The evidence for naming the man goes in a separate file."
       },
       {
-        "action": "In perspective",
-        "ending": "For historians tracing family lines, a documented sequence of relatives connected the medieval burial to living people. That evidence gained strength from the independent archaeological findings."
+        "action": "Complete the identification file",
+        "ending": "You put together the findspot, the skeletal evidence and the date range. Visitors can see why 1485 fits within the radiocarbon result. A separate reference in the margin leads to the records used for the genetic comparison."
       }
     ],
-    "source": "https://en.wikipedia.org/wiki/Exhumation_and_reburial_of_Richard_III_of_England",
+    "source": "https://le.ac.uk/richard-iii/discovery",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
     "genres": [],
     "sideQuest": {
-      "goal": "Trace the family line",
-      "action": "Which relatives could provide a comparison for inherited mitochondrial DNA?",
+      "goal": "Compare the results from the maternal and paternal lines",
+      "action": "What did the published DNA study report for the two lines of descent?",
       "investigation": {
-        "clue": "Following a family through several centuries means reading records in which surnames change. The most useful connection can be invisible in an alphabetical index.",
+        "clue": "The two tests examine different kinds of DNA. In the lines from Anne of York, one sequence matched and the other differed by one letter. The record lists a separate result for the Y chromosome.",
         "options": [
-          "Relatives linked through the maternal line",
-          "Anyone sharing the same surname"
+          "The maternal line gave a strong match while the Y chromosome differed from the paternal-line comparisons",
+          "Both kinds of DNA matched perfectly in every relative tested"
         ],
         "answer": 0
       },
-      "discovery": "A surname and a biological line follow different routes through a family. The comparison depended on documented relationships across generations.",
+      "discovery": "The mitochondrial sequence matched one maternal-line relative exactly and differed from the other by a single letter. The Y chromosome did not match the paternal-line comparisons. The team could not identify a generation in which the discrepancy arose.",
       "consequences": [
-        "The excavation plan alone could not establish identity. The family records gave the laboratory a specific comparison to make.",
-        "The case for identification combines ancestry, physical evidence and burial location. Each line of evidence has limits of its own."
+        "Beside the choir plan, you give the two genetic findings different marks. Visitors can see how the position of the grave matters for the identification and why the two lines of descent are separate lines of evidence.",
+        "You retain the mitochondrial match, the Y chromosome discrepancy and the date range together. A reader can see the findings that supported the identification and find the unknown point in the paternal line recorded as an open question."
       ]
     }
   },
   {
     "id": "mary-rose",
-    "title": "Mary Rose · Four centuries underwater",
+    "title": "Mary Rose · After the crane",
     "category": "archaeology",
     "genre": "Archaeology",
     "year": 1982,
     "minutes": 40,
-    "summary": "The English warship Mary Rose sank in sight of the coast in 1545. When the hull finally rose from the water in 1982, its most delicate journey had just begun.",
-    "cast": "Mary Rose · Portsmouth",
-    "mechanic": "Pause after each scene. Record what you know at that point and discuss the next step before reading the outcome.",
+    "summary": "The Mary Rose sank in the Solent in 1545. When the crane brought the hull up in 1982, the oak still held seawater that had helped to keep its shape. Follow an object from a diver’s log to the museum and decide how to represent the work that came after the lift.",
+    "cast": "Solent divers · Alexander McKee · Margaret Rule · Percy Ackland · Mary Rose conservation team",
+    "mechanic": "Play a museum assistant recording the finds. For an object, keep the grid square and dive reference. For a timber, keep the monitoring point and the date. If you solve the side quest, explain the condition of waterlogged wood in your ending.",
     "scenes": [
-      "During a confrontation with a French fleet in the Solent, Mary Rose heeled over and water entered through open gunports. Most of the crew died. One side of the vessel settled into mud that protected timber and everyday objects from destructive marine organisms.",
-      "On one side of the wreck the exposed timber disappeared. On the other, mud filled the spaces between decks and held objects close to where they had fallen. A row of tools lying together in the sediment could still mark the position of a wooden chest.",
-      "Searchers located the wreck again in the twentieth century. Divers mapped thousands of objects, from bows to personal combs. Lifting the surviving hull required a frame and a cradle shaped to support wet wood that could no longer bear its own weight.",
-      "The lifting frame had to take the load at many points along the hull. While the ship was underwater, buoyancy helped carry it. The most dangerous change in weight would come in full view of the spectators, as the wet timber began to emerge into the air.",
-      "On 11 October 1982 a floating crane raised the hull. On shore the timber was kept wet and later treated for years with a stabilising substance before controlled drying. A museum in Portsmouth brought the surviving side of the ship together with objects recovered from its decks."
+      "19 July 1545. The Mary Rose sank in the Solent off Portsmouth. A Flemish sailor who survived gave an account that reached a diplomat in London. He said water came in through the lower openings when the ship heeled. He had been on the ship. Exactly what had made it lean so far was harder to establish, and other accounts left questions open. Most of the crew died.",
+      "The ship came to rest on its starboard side. Fine sediments covered much of that side of the wreck. Much of the more exposed timber was lost over time, whereas some decks and objects beside them stayed in place under silt. A diver could feel a sharp edge on timber just below the surface. The shape of the wood could survive even when the structure inside it had weakened.",
+      "When the nets of fishermen from Gosport caught on something on the bottom in 1836, they drew attention to the wreck again. Divers brought up pieces and it was identified as the Mary Rose. More than a century later, a project involving Alexander McKee and Margaret Rule compared historic charts with surveys of the seabed. To establish what the buried outline on the sonar images was, the team needed to see timber.",
+      "On 1 May 1971, diver Percy Ackland came across a row of frames. The tops were worn down, but they still had sharp faces below the silt. During the later excavation, a grid of yellow pipes divided the site into labelled squares. Surface staff could match an object to a dive and to the part of a deck where it had been found. Reliable recording was as important to the operation as the amount of material that could be brought ashore.",
+      "Some chests were lifted whole and opened on the deck of the support ship, where the excavation could proceed more slowly. Write down where a chest lay first, then list what was found when it was opened. It is hard to see what went with a single object on a museum shelf. If the object card gives the number of the dive sketch, someone can still find its place in the wreck.",
+      "On 11 October 1982, the surviving hull came to the surface on a steel cradle and went to Portsmouth. The wood needed support at many points as it left the water. On land, the hull was kept wet. If water left the weakened timber too quickly, it could shrink or collapse. For someone watching the crane, the lift had ended. For the conservation team, work on the wood had only just begun.",
+      "In 1994, the team began spraying the hull with polyethylene glycol, usually called PEG, to give support to voids left in the degraded wood. Spraying continued until 2013 and controlled drying followed. The drying ducts could be removed in 2016. Measuring targets stayed on the hull. The team could return to the same marked places to find out whether timbers were shifting.",
+      "Two files sit on the museum desk. One has the yellow grid and the findspots of chests and objects. The other holds the timeline and measurements from the day of the lift through the drying of the wood. Choose which file the visitor sees first. Your archive role and both endings are fictional. The dive records, the lift and the conservation programme are documented."
     ],
     "tasks": [
-      "Why was fresh air a new danger to a ship that had survived centuries underwater?"
+      "Mark off the surviving starboard side buried in sediment from the more exposed side on a sketch of the wreck.",
+      "Match a chest’s position and dive number with the contents recorded after it was opened on deck.",
+      "Choose whether to lead with the underwater object plan or the conservation timeline after the lift."
     ],
-    "dialogue": "Why was fresh air a new danger to a ship that had survived centuries underwater?",
+    "dialogue": "There is one page for the first stop in the exhibition. Will you show where a chest was found or explain why the hull was kept wet ashore?",
     "choices": [
       {
-        "action": "Up close",
-        "ending": "To the lifting crew, the moment the hull left the sea was critical. Water had supported some of its weight until the cradle took over."
+        "action": "Put the dive plan beside the chest",
+        "ending": "A visitor finds the chest on the diver’s grid sketch and traces its contents by their shared reference. Objects displayed in different places can be read together as part of the same group. The second file still holds the account of what happened to the hull after it left the water."
       },
       {
-        "action": "In perspective",
-        "ending": "To museum visitors, a comb or a leather shoe can bring an individual sailor into focus. Recording the deck where it lay gave that ordinary object a place in the ship."
+        "action": "Put the conservation timeline beside the hull",
+        "ending": "The day of the lift, the fresh-water spray, the PEG treatment and controlled drying each have a date. A visitor can locate a measuring target on the display plan. The timeline shows the work needed before the hull could be seen as it is today."
       }
     ],
-    "source": "https://en.wikipedia.org/wiki/Mary_Rose",
+    "source": "https://maryrose.org/recovering-the-mary-rose/",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
     "genres": [],
     "sideQuest": {
-      "goal": "Keep a timber from changing shape",
-      "action": "Why was the recovered wood kept wet at first?",
+      "goal": "Find out what kept the wet timber in shape",
+      "action": "Why was the Mary Rose hull kept wet when it first came ashore?",
       "investigation": {
-        "clue": "A timber that looks solid under water can contain an astonishing amount of water inside its walls. The first dry afternoon on shore could do lasting damage.",
+        "clue": "Silt kept many marine organisms from reaching the buried side. Some wood cells had nevertheless weakened and filled with water. Losing that water too quickly might change their shape.",
         "options": [
-          "The museum wanted to wash away every trace of use",
-          "Water supported its weakened structure"
+          "To wash away every trace of use",
+          "To keep waterlogged, weakened wood from immediately shrinking or collapsing"
         ],
         "answer": 1
       },
-      "discovery": "As water leaves damaged wood, its structure can collapse. Conservation had to begin long before the hull was ready for a dry gallery.",
+      "discovery": "The structure inside waterlogged wood had weakened during burial. The first sprays helped prevent rapid drying and deformation. The PEG treatment and controlled drying came later.",
       "consequences": [
-        "A wet beam on the day of recovery could still lose its shape years after the crane had finished its work.",
-        "The years of spraying belong on the exhibition timeline. Bringing the ship to the surface was only one stage in saving it."
+        "You add the first condition report from ashore to the file that follows the location of objects underwater. Visitors can trace where the chest came from and see on a separate dated entry how its wood had to be cared for at the surface.",
+        "You link the initial wet storage in the timeline to a monitoring target. The next reader follows the same piece of timber from its waterlogged condition through PEG spraying and controlled drying by looking at dated measurements."
       ]
     }
   },
