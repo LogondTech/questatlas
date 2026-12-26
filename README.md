@@ -83,10 +83,12 @@ Her senaryoda en az beş sahne, ana görevler, bir yan görev ve iki sonuç vard
 
 ### Uzun senaryoların dil incelemesi
 
-Aşağıdaki öykülerde Türkçe, İngilizce, Almanca, Fransızca, İtalyanca, İspanyolca ve Arapça metinler sahne sahne karşılaştırıldı. Her öykünün üç ana görevi, yan görevin sonucu ve iki finali birlikte ele alındı. Kalan 53 öykünün uzun sürümleri ve dil incelemeleri henüz tamamlanmadı. Bağımsız ana dil editörü onayı alınmadı.
+Aşağıdaki öykülerde Türkçe, İngilizce, Almanca, Fransızca, İtalyanca, İspanyolca ve Arapça metinler sahne sahne karşılaştırıldı. Her öykünün üç ana görevi, yan görevin sonucu ve iki finali birlikte ele alındı. Kalan 51 öykünün uzun sürümleri ve dil incelemeleri henüz tamamlanmadı. Bağımsız ana dil editörü onayı alınmadı.
 
 | Öykü | İncelemede izlenen ayrıntı |
 | --- | --- |
+| [Tuvalin arkası · Nisan damgası](https://questatlas.pages.dev/tr/stories/blind-auction/) | Ters fotoğraf, eski gönderi etiketi ve iki tablonun birbirinden ayrılması |
+| [Son iniş · Sekizinci kayıt](https://questatlas.pages.dev/tr/stories/last-descent/) | Eksik biniş, güvenli duruş kaydı ve bakım görevlisinin kimliği |
 | [Taç kiralık · Eksik tartı](https://questatlas.pages.dev/tr/stories/borrowed-crown/) | Üç çuvalın hesabı, saray değirmeninin izi ve iki farklı yargı kararı |
 | [İki fener · Sisteki işaret](https://questatlas.pages.dev/tr/stories/paired-lamps/) | Ortak ışık anı, kalan süre ve her iki finalde işe yarayan kürek işareti |
 | [Geçitteki uçurtma · Kırmızı kuyruğun dönüşü](https://questatlas.pages.dev/tr/stories/kite-pass/) | İki güvenli güzergâh, yaralının sırası ve Arda’nın sakladığı dönüş makarası |

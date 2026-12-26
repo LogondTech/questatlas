@@ -3952,96 +3952,114 @@
   },
   {
     "id": "blind-auction",
-    "title": "The back of the canvas",
+    "title": "The back of the canvas · The April postmark",
     "category": "mystery",
     "genres": [],
     "genre": "Mystery",
     "addedAt": "2026-12-24T01:27:00+03:00",
     "minutes": 15,
-    "summary": "A stolen portrait turns up at an auction where every painting faces the wall.",
-    "cast": "Art appraiser",
+    "summary": "The portrait your family reported stolen in May turns up at an auction where buyers can only look at the backs of the pictures. You know the frame by the recess your grandfather cut into it. When a woman in the front row offers twice the insured value, you spot her address on the frame’s old shipping label.",
+    "cast": "Art appraiser · Nevin, painter · Erdal, auctioneer · Ferda, insurance investigator · Uncle",
     "scenes": [
-      "The auctioneer lets bidders examine only the wooden frames. On the third frame you find a shallow groove where your grandfather used to hide his brushes. The family reported that portrait stolen in May.",
-      "A grain of dried paint is still caught at the deep end of the groove. The catalogue describes a portrait in charcoal. A porter brings over a lamp and the grain casts a smaller shadow beside it, the pointed tip of a broken brush buried in blue paint.",
-      "A woman in the front row offers twice the insurance value. A fresh postage stamp clings to her sleeve. On the frame a customs label dated April disappears under a strip of black tape.",
-      "The woman folds her bidding card along its perforations. Her hands are steady until the porter brings the lamp close to the label. Then she asks for an envelope and puts the two halves of the card inside, along with the stamp from her cuff.",
-      "You lift the tape with permission. The sender was your grandfather. The delivery address belongs to the woman. The insurance investigator is waiting outside with a photograph of the missing painting."
+      "The auction was for frames cleared out of a conservation studio. The winning bidders would take whatever canvas was left in each frame. For that reason, the pictures stood facing the wall. Erdal told everyone they could examine the wood and the backing. When you tilted the third frame, you found the shallow cutout where your grandfather used to keep his brushes. Two little nicks were still there, where you used to reach up to feel the cutout from a chair. Your family could hardly tell you better than you knew when he had last put their missing portrait in that frame.",
+      "The catalog called the portrait a charcoal drawing. Erdal brought a lamp in from the side and something slender appeared beside a fleck of dried blue paint. It was the broken tip of a brush. Your grandfather had drawn the portrait without paint, and the back rail used to be one color. Somebody might have fitted a different canvas while its paint was still wet. You could identify the frame. You couldn't say what it held today.",
+      "In the front row, Nevin wrote down twice the insured value and held up her card. The auctioneer asked if she had written one zero too many. She hadn't noticed the fresh postage stamp caught on her sleeve. She later remarked, to you as one of several strangers holding a catalog, that in her father's studio she had always had to move the cabinet behind the door to make room for a painting this size. For a second you thought she meant your own father. Then she described the stand in front of the cabinet and you knew whose studio she meant.",
+      "Part of a customs label remained on the frame. Its date was in April. Someone had drawn a strip of black tape halfway over the addressee’s line. Under Erdal’s eye, you read the uncovered part without lifting the label. The sender was your grandfather and the recipient was Nevin. Erdal said he had stuck on the auction label just yesterday. The black tape was older, and the damp-stained edge of the paper beneath it had stuck to the varnish. Neither label told you what Nevin was trying to buy. One had the frame for sale and the other made no mention of what your grandfather had packed inside.",
+      "Nevin folded her bid card at the perforation. Her hands didn't shake until Erdal brought the lamp closer. She asked for an envelope and put both halves of the card and the stamp from her sleeve inside. After her father died, the firm that cleared the studio had separated the canvases and frames, she said. She had made a landscape in his studio when she was still a student. You doubted she was paying for a picture she already had at home. She might be trying to buy back a piece of her own work that had gone up for sale without a name.",
+      "Ferda, the insurance investigator, waited outside with a photograph of the missing portrait. Your uncle had signed the claim. The recess was on the wrong side of the frame in the photograph. The faint name of the shop in the glass was backward too. On the phone your uncle said he had photographed the portrait in a mirror so the studio’s address wouldn't turn up. When Ferda asked for the original and when it was taken, he gave one date and then said he would check and call back. Both transactions could be held until the May claim, the April shipment, and the photograph could be reconciled.",
+      "Erdal could let you have the frame for another minute. You took the already loose end of the customs tape between gloved fingers. Moisture had stuck the paper to the varnish. Enough of the old mark showed for you to read it. The fresh auction stamp showed no such trace. If you recorded the old mark, you could tie the picture to the town where Nevin studied and give Ferda an independent inscription to compare with the reversed lettering in the photograph.",
+      "Nevin put her hand over the envelope without opening it. Ferda held up the back of the photograph for you to see. One woman had a piece of work at stake and the other had a case to resolve. If you asked Erdal to turn the frame, Nevin might recognize what she saw and tell you where she had last seen the portrait. If you took up the photograph first, Ferda would wait for your uncle to produce the original and question the description of the frame in the claim. You glanced once more at the two nicks. You knew where the frame came from. You still hadn't seen what it held."
     ],
-    "mechanic": "Compare the shipping date with the report.",
+    "mechanic": "Verify the origin of the frame and the whereabouts of the portrait separately. Put the shipment, photograph, and claim in order. If you record the old postmark in the side quest, you have an independent date in either ending.",
     "tasks": [
-      "Ask who actually signed the claim."
+      "Record the recess, two nicks, and blue paint fleck.",
+      "Confirm the recipient of the April shipment and who signed the May claim.",
+      "Have the auctioneer show you the front or request the original insurance photograph."
     ],
-    "dialogue": "Why would someone bid for a painting she already owns?",
+    "dialogue": "Which do you examine first, the picture facing the wall or the original photograph from the claim?",
     "choices": [
       {
-        "action": "Turn the frame around",
-        "ending": "A cheap landscape covers the original canvas. The woman recognises her own student work. Her father sold the contents of her studio by mistake. Your grandfather’s portrait is still hanging behind her wardrobe."
+        "action": "Turn the frame",
+        "ending": "Erdal turns the frame and Nevin recognizes the landscape. The pink on the water is from the year she studied painting at the library. The landscape was sent to auction by mistake when her father’s studio was cleared. Your grandfather’s portrait is still in Nevin’s home, on the wall behind the cabinet. She asks you to stop the sale and makes an appointment to show Ferda the portrait where it hangs."
       },
       {
         "action": "Examine the photograph",
-        "ending": "The photo shows the groove on the opposite side. Your uncle photographed the portrait in a mirror to hide the studio address. He withdraws the claim when the investigator asks to see the negative."
+        "ending": "Ferda files the recess and the backward shop name together. Your uncle writes that he can't produce the original and withdraws his claim. Ferda records that the time and place of the photograph could not be verified before closing the original report. Nevin’s bid is put on hold and the auctioneer withdraws the frame."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Recover the shipping date",
-      "action": "Which layer of the parcel was applied before the auction label?",
+      "goal": "Record the old shipping mark",
+      "action": "Which mark could date the shipment to before the auction label was applied?",
       "investigation": {
-        "clue": "The auctioneer gives you cotton gloves and a minute at the back of the room. A strip of brown paper has stuck to the varnish where the frame once rested against a damp wall.",
+        "clue": "The edge of the damp paper stuck to the varnish goes under the black tape. The fresh auction stamp is on top of the label.",
         "options": [
-          "The tape underneath it",
-          "The seal on top of the label"
+          "Examine the end of the old tape that runs under the label",
+          "Look at the fresh auction stamp"
         ],
         "answer": 0
       },
-      "discovery": "Beneath the tape an old postmark crosses the frame. The parcel travelled through the town where the woman studied painting, long before the insurance claim.",
+      "discovery": "Part of the old postmark has transferred to the wood. You can read the town and the April date. It is the town where Nevin studied painting.",
       "consequences": [
-        "She writes the date on the back of her student landscape. It is the first work she can now place in the year her father died.",
-        "The investigator compares the postmark with the reversed photograph. In the mirror even the name of the town runs backwards."
+        "Nevin puts the postmark date on the back of the landscape in her own hand. For the first time she can date a picture from the studio in the year she lost her father. The following day, Ferda gives the landscape and the portrait separate receipt records.",
+        "Ferda compares the postmark with the marks in the photograph. Even the town’s name appears backward in the mirror. She puts the confirmed April date in the file and preserves the evidence after the claim is withdrawn."
       ]
     }
   },
   {
     "id": "last-descent",
-    "title": "Final descent",
+    "title": "The last descent · The eighth record",
     "category": "thriller",
     "genres": [],
     "genre": "Thriller",
     "addedAt": "2026-12-24T01:27:00+03:00",
     "minutes": 15,
-    "summary": "One seat is empty in the last cabin of the cable car. The attendant below swears that all eight passengers got on.",
-    "cast": "Cable car technician",
+    "summary": "There are seven people and one empty seat in the last cable car. The upper station logged eight boardings. The eighth rider’s red bag is on the seat, but her yellow coat never appears on the cabin camera. With forty seconds to the tunnel, a woman comes on the radio. “Can you see me?”",
+    "cast": "Night-shift technician · Selin, maintenance worker · Ömer, lower station attendant · İpek, safety lead · Passenger",
     "scenes": [
-      "The footage finally came through as the mountain station was closing. The eighth passenger, a woman in a yellow coat, set a red bag on the seat just before the doors closed. The bag was still there.",
-      "The station camera records one picture every second. Between two pictures the woman has time to put a foot on the narrow step outside the cabin. In the next picture a sheet of blown snow covers everything above the level of the door handle.",
-      "At the third pylon three sharp blows sounded on the roof. A passenger held a phone against the window. On the screen a glove was caught in the maintenance platform above the cabin.",
-      "At the lower terminal a mechanic spreads a diagram across the radio console. The platform has a recess just deep enough for a person lying flat. The handrail folds down into it. On the passenger's screen the rail is still upright.",
-      "In forty seconds the roof would enter a narrow tunnel at the station. A woman’s voice came over the radio. “Can you see me yet?”"
+      "When the upper turnstile’s last light went out, Ömer opened the list of eight boardings in the lower station. He counted seven faces on the cabin camera. There was a red bag on the empty flip-down seat by the door. On the upper station camera you see the woman in the yellow coat put the bag there. The passenger next to her wipes away the snow collecting on the window. By the time Ömer called you over to read out the last count, he had circled the eight on the list twice in pencil.",
+      "The station camera saved one frame per second. The yellow coat was there in one frame and snow covered the doorway in the next. There was no image of the movement between them. You couldn't say she had moved outside, but she didn't appear to have returned to her seat. You reported the count discrepancy to the upper station and asked them to check the cabin again. İpek took the report and put in an emergency call so the authorized crew could make a safe stop before the tunnel. Your job was to pass on the evidence as it came in.",
+      "As the cabin passed the third tower, a passenger reported three hard knocks on the roof. He heard you and İpek on the open radio and held his phone to the glass to take a picture, with the light off. A glove with orange stitching was visible beside the outer frame. Snow hid the coat. İpek told him again that no one needed to reach outside the cabin. When he lowered his phone, the older man in the seat opposite remembered the owner of the bag. She had looked up at someone before she sat down.",
+      "Ömer took the maintenance crew’s layout drawing from the drawer beside the radio. It gave the name of the platform above the cabin. You could make out part of the platform sign in the passenger’s picture. That was a location you could report. The display gave the cabin forty seconds to the tunnel. İpek passed the time to dispatch. The radio dropped out and opened again. A woman said, “Can you see me?” You could hear her voice. No new picture had come through.",
+      "The woman said her name was Selin. No one had put her name on the passenger list. Ömer remembered the maintenance worker who carried gloves with orange stitching in her pocket at shift change. They had worked the same evenings for six months. Selin had stitched them herself so they wouldn't go missing on the communal coat rack in winter. The passenger’s picture and the name you heard supported each other. You still had to keep them as separate records. While Selin talked, Ömer looked through the copy of the shift roster from the previous night. He couldn't find her name.",
+      "On the cabin camera the bag’s tag faced the seat. In the first wide shot from the passenger, the end of the shoulder strap had lifted and part of the tag was legible. Ömer said you could pull up the picture and enlarge that detail. If it wasn't a passenger’s luggage tag, it would be a mistake to file the number under the passenger’s name. Matching it to the right document could help the investigator find a missing entry on the roster or verify the written report Selin had with her.",
+      "İpek said to stay on the channel until the cabin had stopped before the tunnel. The authorized crew on site would take care of the rescue. Ömer was waiting for you to get on the second line and confirm the crew with the upper station. Selin asked on the radio whether someone recognized her bag. The rescue would go ahead on both lines. Your choice was whether to pass one final confirmation to the upper station or put Selin’s own account on the record while the crew prepared to reach her.",
+      "Under the forty-second timer, the record of eight boardings caught your eye again. “We're ready,” İpek said. Selin wanted someone down below to open her bag once the cabin came to a stop. Ömer handed you his pencil to write down what to say on the upper station call. From where you stood you couldn't see anybody. You could still make sure a name or a location made it into the report."
     ],
-    "mechanic": "Count the passengers in the cabin again.",
+    "mechanic": "Record the discrepancy between seven faces, eight boardings, and one unattended bag. Give the crew the observed location and the name heard on the radio separately. If you verify the staff number in the side quest, you can link Selin to the roster or the report in either ending.",
     "tasks": [
-      "Call for help before entering the tunnel."
+      "Compare the boarding count with the cabin camera and passenger count.",
+      "Record the upper platform marker and Selin’s identity as separate pieces of evidence.",
+      "Confirm the crew with the upper station or keep Selin’s account on the recorded line while the authorized crew works."
     ],
-    "dialogue": "Who will you inform?",
+    "dialogue": "Do you confirm the rescue team with the upper station, or keep Selin on the recorded line?",
     "choices": [
       {
-        "action": "Call the upper station",
-        "ending": "The team stopped the cabin before the tunnel. They pulled the woman onto the platform by holding her seat belt. The maintenance supervisor denied the shift order that excluded him. You gave the camera recording to the inspector the next morning."
+        "action": "Confirm the crew with the upper station",
+        "ending": "İpek tells you the cabin has stopped before the tunnel. The upper crew repeats the location and the workers on site bring Selin to safety. The next morning the maintenance chief says there was no shift assignment for this car. You give the investigator, Ferda, both the first passenger count and the recording, with their times."
       },
       {
-        "action": "Keep her talking",
-        "ending": "The woman said she was the missing member of the care team. You transmitted the radio conversation to all stations. The cabin stopped in time. A report about the defective door, written three weeks ago, was found in the red bag."
+        "action": "Keep Selin on the line",
+        "ending": "The cabin stops in time. As the crew works, Selin gives her name and the channel used to assign her work, on the record. Her bag holds a door fault report written three weeks earlier. When Ömer opens the report in the morning, he sees that the previous entry for the same door was closed. You send both records to the investigator."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Verify the red bag’s owner",
-      "action": "Zoom in on the tag",
-      "discovery": "An employee number replaces the passenger’s name.",
+      "goal": "Verify the owner of the red bag",
+      "action": "Where do you look for a number that could tie Selin to the official shift roster?",
+      "discovery": "The card on the strap gives Selin’s staff number. You save the image with its date and time.",
       "consequences": [
-        "The inspector finds the number on an erased shift entry.",
-        "She reads her number over the radio. You file the recording with the report."
-      ]
+        "The investigator finds that number beside a canceled line in the archived roster. She adds the line to the evidence list to work out why the assignment didn't match the head count.",
+        "Selin confirms the same staff number on the radio. You add the recording number to the copy of her report. The earlier report and the identity of the worker speaking that night can now be verified side by side."
+      ],
+      "investigation": {
+        "answer": 0,
+        "clue": "In the passenger’s image, the strap of the red bag has twisted. At the top of the little card is the mark used on staff cards. The picture shows no separate baggage number tag.",
+        "options": [
+          "Enlarge the staff card on the strap",
+          "Read the seat number on the cabin camera"
+        ]
+      }
     }
   },
   {
