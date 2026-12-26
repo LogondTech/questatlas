@@ -3727,95 +3727,113 @@
   },
   {
     "id": "kite-pass",
-    "title": "The kite over the pass",
+    "title": "The kite on the pass · The red tail comes home",
     "category": "adventure",
     "genres": [],
     "genre": "Adventure",
     "addedAt": "2026-12-24T01:27:00+03:00",
     "minutes": 15,
-    "summary": "A landslide leaves a caravan stranded above a mountain village. The only thing crossing the gap is a paper kite.",
-    "cast": "Kite maker",
+    "summary": "The flood took the bridge between the village and the high pass. The caravan is stranded above it, with the doctor on the opposite slope. Your nephew Arda flies his kite across the gorge with a note tied to its red tail. Before dark, you need to get help to an injured traveler and find a way down for the rest of the party.",
+    "cast": "Kite maker · Arda · Gülten the muleteer · Raşit the merchant · Village doctor",
     "scenes": [
-      "From the ridge you recognise the patched red tail of your nephew’s kite. The boy has tied a pencil to the string. His message says the village bridge is gone and a doctor is waiting below.",
-      "The boy has left a loop in the line just big enough for a finger. On market days he uses it to pull a string of paper birds from one roof to the next. A paper bird weighs very little. So does the loose end of a length of silk.",
-      "You have a coil of climbing rope too heavy for the kite. A merchant offers three lengths of silk cord in exchange for the last place on the descent. The woman in charge of the mules quietly unpacks a loom.",
-      "The woman threads a strip of wool between two cords and pulls until the wool parts. The silk holds. Then she knots the broken wool around a tuft of grass at the edge of the ridge. The ends point straight out over the gorge.",
-      "The afternoon wind changes direction in less than an hour. The doctor signals from the far side with two flags. One points to a narrow ledge behind the falls."
+      "The first mule over the bridge that morning carried Raşit’s loom. By noon the river had lifted the logs out of their sockets on both banks. The caravan took shelter on a stone shelf on the upper slope. Gülten, the muleteer at the back of the line, stopped watching the water rise. She counted the wool blankets to see who could be kept warm if the group had to spend the night. The village doctor had come up as far as he could. All the people on the ledge could see him.",
+      "You recognized the kite by the two patches on its red tail. Whenever Arda tore the paper, he mended it with a piece of a different color. The note at the end of the line said the doctor had reached the clearing below the bridge abutment. One of the travelers had fallen that morning and could barely move an arm. The doctor could not make out his face. When the man waved a red sleeve, at least the doctor knew he could still stand. You could send a first reply on the kite.",
+      "Arda had left a loop no wider than a finger. When he sent paper birds between the rooftops, he always left a little slack at that end. A heavy rope would pull the kite out of the air. Raşit took three spools of silk thread out of his bundles. He would give them up if the group let him go last, he said. Then he could count the loom parts one more time. Only now did he tell you the loom was for his sister. She had lent him money he could not pay back.",
+      "Gülten unloaded the mules and took the frame apart. She set the heaviest legs in the shade and put the two small pieces in a bag the children could carry. She saw tufts of wool in a crack of the wall being bent downstream. Beside the waterfall, the wind still blew toward the far bank. You had time to send another message before it shifted. The kite could carry a light pilot line. The rescue crew above the village would be responsible for finding a way across for the travelers.",
+      "The doctor unfolded two flags. He held the white one toward the rescue crew at the foot of the bridge and the blue one toward a shelf behind the waterfall. Gülten remembered driving sheep down to drink there as a child. Two narrow steps had been cut into the rock. If the first step had survived and the flood had dropped, there might be a way off the pass along the back of the falls. You kept the mules away from the edge while the team checked both routes.",
+      "On its last turn, the kite dipped over your head. Raşit noticed how low one of the red patches hung. Beneath it was a loose knot with enough room behind it for a spool, if you could undo the knot without tearing the paper. Once before, Arda had managed to fly his kite across and had come home with empty hands. He might have hidden a second spool in the tail to bring back whatever the kite carried.",
+      "The doctor read the note and asked you to mark which side the injured traveler was waiting on. If you sent over a pilot line, the rescue crew could make its own crossing safe and call the party over one by one. If you followed the signal behind the falls, Gülten could check the steps with the crew and report back. If the water covered them, you would have to return to the shelf. The first route might cost Raşit his loom. The second would take longer on foot.",
+      "Arda waved a fresh piece of red cloth. At that distance you could only tell it by its corner, where you had sewn it yourself. The caravan was waiting for you to name a route. Raşit left one of the loom’s legs where it lay and wondered why his sister had been so worried about him. Gülten read the names aloud. Whichever way you went, the doctor needed to know who he would be seeing first."
     ],
-    "mechanic": "Rank the lines by weight.",
+    "mechanic": "Use Arda’s kite to send messages. Confirm a safe route with the rescue crew before moving the party. Completing the side quest lets you bring back the kite and the final signal along either route.",
     "tasks": [
-      "Use the lightest line to move something heavier."
+      "Read the note on the red tail and confirm which side the doctor has reached.",
+      "Tell the doctor where the injured traveler is and wait for the rescue crew to signal a safe route.",
+      "Wait for the crew to ready the crossing, or follow Gülten down the steps once they have been checked."
     ],
-    "dialogue": "How will you get the caravan down?",
+    "dialogue": "Which route do you give the caravan? Send a message across and wait for the rescue crew to ready the crossing, or take the verified steps behind the waterfall?",
     "choices": [
       {
-        "action": "Build a rope crossing",
-        "ending": "The kite draws silk across the gap. The silk pulls the rope. By dusk every passenger is safe below. The merchant claims his promised place and rides down last, cradling the dismantled loom."
+        "action": "Send the first message on the kite",
+        "ending": "The kite takes the silk thread across. When the doctor gets your note, he signals the rescue team. The crew prepares the crossing, and the travelers go over in order. Raşit keeps his word and comes last. He is holding the smallest piece of the loom. When his sister sees it, she tells him they can come back for the rest together."
       },
       {
-        "action": "Follow the ledge",
-        "ending": "The mule driver finds old footholds behind the water. You reach the doctor before the wind changes. The kite remains above the pass for a month, marking the hidden path for travellers."
+        "action": "Follow the steps behind the waterfall",
+        "ending": "Gülten has the rescue crew check the steps and marks the point beyond which the mules cannot go. The crew brings the group down one at a time. While the doctor sees to the injured traveler, you lay the loom parts on dry rock to be picked up later. The red tail stays across the river. For a month, people looking up from the village find the old steps by that patch of color."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Retrieve the kite",
-      "action": "Untie the tail",
-      "discovery": "A second reel is sewn into the patch.",
+      "goal": "Find the return spool in the tail",
+      "action": "Where can you look for the line that would bring the kite back without tearing it?",
+      "discovery": "You find a second spool under the patch. Arda left it there so you could recover the kite and whatever final signal it brought back.",
       "consequences": [
-        "Your nephew winds the reel and the kite slides back along the rope.",
-        "A month later you wind in the line together. The patch smells of the falls."
-      ]
+        "You use the second line to bring back the kite and the last flag signal. The doctor’s signal tells you there is a place for the injured traveler in the next crossing. Back in the village, Arda replaces a patch on the kite. He gets to keep the first note.",
+        "You use the return line to let Arda know you took the steps. By evening the red tail is back in your hands. With it comes a small blue cloth marking the spot where the doctor will meet the injured traveler."
+      ],
+      "investigation": {
+        "answer": 0,
+        "clue": "One of the red patches feels heavy. There is a loose stitch beneath it. The weight is in the patch, away from the wooden frame.",
+        "options": [
+          "Undo the loose knot in the tail patch",
+          "Cut the main kite line"
+        ]
+      }
     }
   },
   {
     "id": "water-tax",
-    "title": "Rain on credit",
+    "title": "Rain on credit · The third receipt",
     "category": "science-fiction",
     "genres": [],
     "genre": "Science fiction",
     "addedAt": "2026-12-24T01:27:00+03:00",
     "minutes": 15,
-    "summary": "The weather exchange has sold the same cloud to two valleys.",
-    "cast": "Weather accountant",
+    "summary": "The exchange sold the rain in a cloud to Mina’s pear orchard and sold its shade to the copper mine. Both receipts are unfolded on your desk while the wind pulls the cloud apart. You can issue one delivery order before dawn. There is a record in your drawer setting aside the same load for an older claimant.",
+    "cast": "Weather accountant · Mina, retired inspector · Turgut, night-shift representative · Leyla, surveyor",
     "scenes": [
-      "Mina paid for rain with the last three years of her pension. From the orchard she watches a silver balloon pull her cloud towards the copper mine. The receipt in her pocket promises twelve millimetres before sunrise.",
-      "At the gate a line of ants climbs the measuring post to drink from an old crack in the glass. Mina empties the gauge into her palm. There is barely enough water to wash the dust off her thumb before she presses it to the lock at the exchange.",
-      "At the exchange, the clerk shows her a second receipt. The miners bought the shadow cast by the cloud to cool the night shift. Both contracts are valid. A dry wind is stripping water from the edges while they argue.",
-      "The clerk lays the two receipts against the light. The embossed seals fit together perfectly. Mina feels along the edge of the older sheet and finds a third set of indentations underneath. Someone has been using the same sheet as a writing pad for a very long time.",
-      "Mina used to audit the balloons. She remembers the emergency clause that gives the oldest contract priority. In the archive she finds a third claim, written before either settlement existed."
+      "Mina brought her rain gauge to the exchange in a bag with pears at the bottom. There were ants inside the glass. She shook two onto the windowsill. The third turned into a still black dot behind the old crack. “It was there last night too,” she said. She put down the receipt she had bought with three years of her pension. Twelve millimeters before dawn, forty-two trees. From the exchange tower you could see a silver balloon towing her cloud away from the orchard, toward the copper mine.",
+      "You heard empty canteens knocking against each other before Turgut arrived to speak for the night shift. They worked while the air was cool. The haulage ramp faced east and would sit in full sun as soon as daylight reached it. The exchange had sold them shade through the end of the shift. The crew had taken up a collection. If the shade didn't arrive, Turgut said, they could call off the last run. He turned the key to the cash box once in his pocket. Under the manager’s signature was Turgut’s. The miners were the buyers.",
+      "When you opened the exchange schedule, the same cloud appeared on two lines. If the calculation had held, it would have shaded the ramp before moving on to the orchard. The wind had turned overnight and had drawn the edge of the cloud out of the valley. You could not enter the missing rain as a voluntary surrender or call up another cloud. You held the two receipts against the window. The raised seals lined up. Behind them was a shallower impression splitting into three branches like a watercourse.",
+      "Mina used to inspect the balloons. She brought up the emergency allocation clause. If a delivery could not reach everyone, the earliest allotment went back on the table. You could open its record even if neither current buyer claimed it. Leyla took a box with water stains along the edges from the map cabinet. Under a plan for the new mine offices lay an old survey with marks for wells, willows, and the market road. The note in the margin said the first water had to reach a row of buried boundary stones.",
+      "On the modern irrigation map the river stopped under a thick gray line before it reached the valley. Once Leyla laid out the survey, you could see that the gray line had never been a boundary. The Kışkıran had gone dry and a road had been laid over its bed. One stone was now beneath the old weigh station and another was at the foot of a pear tree in Mina’s orchard. Now you understood why water in the bottom row always ran the other way. If you recorded the first water to reach a stone, the archive would have a record of the claim being fulfilled.",
+      "Turgut took out the key and put the cash box on the desk. “If the river gets its water first, do we get our shade back?” Leyla said the flow could recharge the wells, but the first surge might take the orchard’s bottom row away. No record could give anyone that day's fruit back. If you divided the delivery, the ramp would have an hour of shade. The little rain left for the orchard would see it through one more picking and would never reach the wells. That was when Mina told you her grandchild had been saving seeds to take along.",
+      "A new clock had been hung above the board upstairs. All delivery orders now closed by its time. It gave you ten minutes. You wrote the old riverbed on one slip and a split delivery on another. The empty slot between them would take a canceled shift notice or a waybill for the orchard’s departure by freight. Mina did not ask you to erase her name from her receipt. Even if the rain never came, she wanted the archive to show which person had paid for those trees.",
+      "When the others stepped back, the third seal stayed visible beside the receipts. Outside the window the edge of the cloud gathered in the silver balloon’s wake. There was room for one stamp on the final order. If you filed the location of the stones, you could follow the first water after the decision. The buyer who got to speak at the next auction depended on the name you signed beneath."
     ],
-    "mechanic": "Compare the dates on all three contracts.",
+    "mechanic": "Compare the dates and raised seals on the receipts. Record where the rain is to go. The side quest documents the boundary stones so you can register the first legal recipient of the water in either ending.",
     "tasks": [
-      "Decide whether a river can own rain."
+      "Use the schedule to confirm the orchard and the mine are drawing on the same cloud.",
+      "Compare the time to dawn, the remaining rainfall, and the earlier allotment.",
+      "Let the river take its first share or split shade and rainfall between the two current buyers."
     ],
-    "dialogue": "Who gets to sign for the delivery?",
+    "dialogue": "Whose claim goes on the final delivery order?",
     "choices": [
       {
-        "action": "Recognise the river",
-        "ending": "The balloon follows the old riverbed. The first flood ruins the lower orchard, but water reaches the abandoned wells. By spring the miners are buying pears from Mina again."
+        "action": "Recognize the river’s first share",
+        "ending": "The balloon turns toward the old bed. The first flow takes the bottom row of the orchard and reaches the wells. Turgut cancels the last run. When the miners stop at Mina’s market stall the following spring, they buy pears smaller than the ones the bottom row used to give. Mina watches them choose and slips one into the bag without weighing it."
       },
       {
         "action": "Divide the cloud",
-        "ending": "The mine gets an hour of shade and Mina harvests one last crop. Her granddaughter plants the seeds in pots. When the family moves north, the entire orchard fits on a train."
+        "ending": "The ramp gets one hour of shade. Mina picks the pears in the upper row for the last time. Her grandchild dries the ripe seeds in a folded cloth. What remains of the orchard fits in one freight car heading north. The exchange enters two lines on the delivery order and leaves the line for the dry wells empty."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Locate the first claimant",
-      "action": "Which map could show the river before the two settlements were built?",
+      "goal": "Document the river’s first water",
+      "action": "Which document tells you where to look for the boundary stones the first water has to reach?",
       "investigation": {
-        "clue": "The ledger has a column for the signature of each buyer. Beside the oldest entry the ink spreads into three thin branches, like water looking for a lower field.",
+        "clue": "The old seal has three branches. The road on the new site plan is a single line. Three former channels between the stones show up on the survey.",
         "options": [
-          "A survey of the old riverbed",
-          "A plan of the new mining offices"
+          "The old riverbed survey",
+          "The new mine office plan"
         ],
         "answer": 0
       },
-      "discovery": "The bends in the dry river match the seal on the third claim. The contract requires the first rain to reach a row of buried boundary stones.",
+      "discovery": "Leyla matches the original survey to the current map. Two stones are in place. You find the third below the disused weigh station. You file the survey with the clause assigning the first water that touches them.",
       "consequences": [
-        "When the wells fill, Mina uncovers the last stone beneath a pear tree. The next water auction begins with a seat reserved for the river.",
-        "Mina carries the smallest stone north. At the first station where rain touches it, the exchange prints a new bill in the name of the river."
+        "When the wells fill, Mina wipes the foot of the pear tree with a cloth. You log the fresh wet mark on the stone. At the following year's auction, there is a seat for a representative of the water association to sign for the river.",
+        "Mina writes the record number on the back of the recovered stone before loading it onto the train. At the first station where rain touches it, the observer sends the number to the exchange. The empty line from that night now records an overdue first share."
       ]
     }
   },
