@@ -271,11 +271,20 @@ test("All distinct scenes survive in reading order with the clue before the deci
   }
 });
 
-test("The rescue ship and the two puzzle rules agree across editions", () => {
+test("The first lifeboat signal and the two puzzle rules agree across editions", () => {
+  const firstLifeboatSignals = {
+    tr: "Joseph Boxall’ın 2 numaralı filikadan verdiği yeşil ışık",
+    en: "The green light Joseph Boxall sent up from boat 2",
+    de: "Joseph Boxalls grünes Leuchtzeichen aus Boot 2",
+    fr: "Le feu vert allumé par Joseph Boxall depuis le canot no 2",
+    it: "La luce verde accesa da Joseph Boxall sulla scialuppa 2",
+    es: "La luz verde que encendió Joseph Boxall desde el bote 2",
+    ar: "الضوء الأخضر الذي أطلقه جوزيف بوكسال من القارب رقم 2",
+  };
   for (const lang of langs) {
     const story = id => editions[lang].find(s => s.id === id);
     const rescue = story("titanic-rescue").sideQuest.investigation;
-    assert.equal(rescue.options[rescue.answer], lang === "ar" ? "كارباثيا" : "Carpathia");
+    assert.equal(rescue.options[rescue.answer], firstLifeboatSignals[lang]);
     const packets = [2, 5, 11, 23, story("museum-code").puzzle.answer];
     for (let i = 1; i < packets.length; i++) {
       assert.equal(packets[i], packets[i - 1] * 2 + 1);

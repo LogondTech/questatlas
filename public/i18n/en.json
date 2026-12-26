@@ -809,49 +809,55 @@
     "genre": "Survival",
     "year": 1912,
     "minutes": 20,
-    "summary": "Two ships crossed the North Atlantic on the same night in April 1912. One was sinking. The other had to find a handful of small boats in the dark.",
-    "cast": "Harold Cottam, Arthur Rostron",
-    "mechanic": "Pause after each scene. Record what you know at that point and discuss the next step before reading the outcome.",
+    "summary": "When Titanic called for help, Carpathia was about fifty-eight nautical miles away. Arthur Rostron turned his ship towards the ice. In lifeboat 13, Lawrence Beesley watched for a light. Closing the distance was the first step. People still had to get aboard and send word to shore.",
+    "cast": "Carpathia’s wireless operator Harold Cottam, Captain Arthur Rostron, Joseph Boxall in boat 2 and Lawrence Beesley in boat 13. The watch and record-keeping decisions in the game are based on the testimony.",
+    "mechanic": "Assign one player to the boarding point and another to the reception room. Decide who in the first boat can use a ladder and who needs to be lifted. For each name, record the boat number and the last point at which the person was seen.",
     "scenes": [
-      "On the evening of 14 April, wireless operators on Titanic were handling passenger messages as well as warnings about ice. At about 11:40 pm the lookouts spotted an iceberg. The ship turned, but the ice damaged the hull below the waterline. Water reached more compartments than the designers had allowed for.",
-      "Water could be kept on one side of a closed door, but several of the bulkheads ended below the upper decks. As the bow sank deeper, the water could spill over the top of one partition and begin to fill the next compartment from above.",
-      "The deck still looked safe when the first lifeboats were lowered. Some left with empty seats. In the radio room the operators sent coordinates and distress calls. On Carpathia, operator Harold Cottam received the message and took it to the bridge. Captain Arthur Rostron ordered a change of course.",
-      "On Carpathia the distance to the reported position could be converted into hours of steaming. The crew put those hours to use. Dining rooms became reception areas, blankets came out of stores and slings were prepared to lift children and exhausted adults from the boats.",
-      "Titanic disappeared at about 2:20 am on 15 April. Carpathia reached the boats around dawn. Its crew used ropes, ladders and slings to bring more than 700 survivors aboard. More than 1,500 people died. The rescue ship took the survivors to New York."
+      "On the night of 14 April 1912, Titanic’s lookouts saw an iceberg ahead. After the collision, water entered several compartments near the bow. As the bow sat lower, the water would spill over the bulkheads from one compartment into the next. Lights still shone on deck. In the darkness below, small boats were being lowered. Some of the first went away with room to spare.",
+      "The wireless operators sent distress calls and the position worked out aboard Titanic. The position told a ship where to head. What it would find there was another matter. Aboard Carpathia, Harold Cottam had yet to take off his headphones. He received the message and went to tell Captain Arthur Rostron.",
+      "Carpathia was about fifty-eight nautical miles away. Rostron turned the ship and asked the engineers for the highest speed they could make. The wireless operator sent word that they were coming. Two teams went to work at once. The bridge and lookouts steered towards the reported position. Inside, the crew got ready to receive people they had yet to see.",
+      "Each of the three doctors took charge of a saloon. Stewards brought out blankets and the catering staff made hot drinks and food. The deck crew got Carpathia’s own boats ready in case they needed to lower them. Along the side they rigged rope ladders and prepared slings for people who could not climb. The work was underway before the first boat came into view.",
+      "Titanic sank at about 2:20 in the morning on 15 April. On the approach, Carpathia’s lookouts saw ice and Rostron changed course repeatedly. A green light appeared, sent up by Joseph Boxall in boat 2. Carpathia answered with rockets. The ship slowed as it reached the reported position. According to the British inquiry, the first boat came alongside at 4:10.",
+      "From boat 13, Beesley remembered seeing two ship’s lights rise over the horizon. The people in his boat lit scraps of paper and held them up as a torch. Then an iceberg lay between them and the ship, and they had to row around it. As daylight came, some of the distant shapes they had taken for ships turned out to be icebergs too.",
+      "When boat 13 reached Carpathia, ropes held it at bow and stern. In Beesley’s account, women climbing the rope ladder had a line around their shoulders to help pull them up. A baby was lifted in a bag. Those last few metres must have looked like one more obstacle between the boat and dry land. Once the survivors reached the deck, they could go to the saloons that had been prepared for them.",
+      "The boats were scattered over several miles. Some came alongside well after sunrise. People looked for family and friends among those still coming aboard. A steward handed out forms for wireless messages home. While the last boats were still arriving, confirmed names and unverified reports were both making their way around the ship.",
+      "Beesley wrote that his first message never reached England and that his name appeared on lists of the missing. He sent another message when the ship arrived in New York on 18 April. Carpathia rescued more than seven hundred people. About fifteen hundred died. An entry for the boat, one for a confirmed sighting aboard and one for arrival at the port would have helped show which news had been verified."
     ],
     "tasks": [
-      "Why did the apparent safety of the deck matter when the first boats left?"
+      "Mark the reported position and identify the signal that showed Carpathia where to find boat 2.",
+      "Walk through a transfer by rope ladder and a transfer by sling. Decide whom to send straight to the reception room.",
+      "Use Beesley’s account to keep the first wireless list and the arrival record in New York as separate documents."
     ],
-    "dialogue": "Why did the apparent safety of the deck matter when the first boats left?",
+    "dialogue": "Will your first wireless list contain only the names of people seen aboard, or will you also give families a separate list of the names still being checked?",
     "choices": [
       {
-        "action": "Up close",
-        "ending": "From the deck, stepping into a small boat hanging high over cold water could look more dangerous than staying on a brightly lit ship."
+        "action": "Send the names confirmed aboard first",
+        "ending": "Send the names supported by both the boat number and the roll call in the saloon. Record who confirmed each entry. The people you are still looking for are absent from the short list. Leave a note for the next watch that the report does not yet cover everyone aboard."
       },
       {
-        "action": "In perspective",
-        "ending": "On Carpathia the crew prepared hot drinks and medical stations before seeing a single survivor. The radio message gave them time to turn a passenger ship into a rescue vessel."
+        "action": "Report names still being checked separately",
+        "ending": "Keep a record of the people seen at the side and a separate record of the people reported to be in another boat. Mark the second record as unconfirmed. Update it if a name is found at the roll call when the next boat arrives. Families can keep looking without taking an unverified report as news of a rescue."
       }
     ],
-    "source": "https://en.wikipedia.org/wiki/Sinking_of_the_Titanic",
+    "source": "https://www.gutenberg.org/ebooks/39415",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
     "genres": [],
     "sideQuest": {
-      "goal": "Trace a passenger beyond the lifeboat",
-      "action": "Which ship took the survivors aboard in the morning?",
+      "goal": "Identify the light from the first boat",
+      "action": "What showed Carpathia where to find the first boat it picked up at 4:10?",
       "investigation": {
-        "clue": "Look at the distance from the water to the rail of a liner. For a person with numb hands, the final few metres could be as formidable as the hours spent waiting.",
+        "clue": "Rostron had been changing course to clear the ice on the way to the reported position. As he approached, he saw a green light and answered with rockets. Match the source of the green light to the first boat’s number.",
         "options": [
-          "Titanic",
-          "Carpathia"
+          "Carpathia’s own deck lights",
+          "The green light Joseph Boxall sent up from boat 2"
         ],
         "answer": 1
       },
-      "discovery": "A place in a lifeboat was only the first part of the rescue. Exhausted people still had to get from a low open boat onto a much larger vessel.",
+      "discovery": "Boat 2 was the first. Its green light gave away its position, and Carpathia’s rockets signalled in reply. The roll call on deck could begin after the boat came alongside.",
       "consequences": [
-        "The rescue account now includes the height between the two decks. A sling could make the difference for a person too cold to climb.",
-        "The destination of the surviving passengers follows the route of Carpathia. The original passenger list alone cannot tell you who arrived."
+        "Add the boat number and the source of the light beside the first confirmed names. The entry for reaching boat 2 stays separate from the roll call in the saloon.",
+        "Assign the boat that showed the green light its number. Keep names reported in other boats on separate lists. When the watch changes, everyone can see which names still have to be checked."
       ]
     }
   },
