@@ -1446,54 +1446,59 @@
   },
   {
     "id": "tutankhamun",
-    "title": "The first step into Tutankhamun’s tomb",
+    "title": "Tutankhamun · Box 21",
     "category": "archaeology",
     "genre": "Archaeology",
     "year": 1922,
     "minutes": 25,
-    "summary": "A step cut into the rock appeared beneath ancient workmen’s huts in November 1922. A staircase led down to a doorway bearing the name of Tutankhamun.",
-    "cast": "Howard Carter, Harry Burton",
-    "mechanic": "Pause after each scene. Record what you know at that point and discuss the next step before reading the outcome.",
+    "summary": "The first step uncovered in the Valley of the Kings told the excavators little about what lay behind its door. When the first painted box came out weeks later, finding out what it held took weeks of work too. Follow Tutankhamun’s Box 21 from the stairs to the recording table.",
+    "cast": "Egyptian excavation workers · Howard Carter · Harry Burton · Arthur Mace · Alfred Lucas",
+    "mechanic": "Play an excavation assistant. Keep a note of the room position and a separate one for the number of the object and its contents. If you complete the side quest, add the condition of 21d to the record in your ending.",
     "scenes": [
-      "Howard Carter and the Egyptian excavation team had spent several seasons searching the Valley of the Kings. On 4 November workers uncovered the first step. They cleared the staircase, protected the entrance again and awaited the arrival of the expedition’s sponsor, Lord Carnarvon.",
-      "The steps had survived beneath the remains of huts used by workmen on a later tomb. Each layer removed to expose the entrance also erased part of that later workplace. Once the steps were clear, seal impressions in the plaster became the next evidence to record.",
-      "Beyond the doorway lay a passage packed with rubble. On 26 November Carter made a small opening in a second door. In the candlelight he could see animal-shaped couches, statues and objects covered in gold. Broken seals showed that people had entered the tomb in antiquity.",
-      "In the first chamber dismantled chariots lay among furniture and boxes. A strap passing under one object might belong to another on the far side. Lifting the most striking object first could destroy the only evidence of how several pieces had been packed together.",
-      "The team photographed, numbered and stabilised objects before moving them. In February 1923 the burial chamber was opened. Nested shrines surrounded the sarcophagus. Clearing the tomb took about a decade, and the records preserved the relationships between thousands of objects that museums would later display separately."
+      "On 4 November 1922, Egyptian workers on Howard Carter’s excavation uncovered a step in the Valley of the Kings. It lay beneath stone huts used by workmen on a later tomb. Only the top of a stairway was visible, and no one yet knew whom the tomb belonged to. The next day the excavation reached a plastered doorway. The team covered the entrance again and waited for Lord Carnarvon, who funded the work.",
+      "Late in November, the team exposed the whole stairway and counted it. Below the sixteen steps, seal impressions on the plaster bore Tutankhamun’s name. Higher on the doorway there were earlier signs of opening and resealing. Give the seal and the later repairs different marks on your sketch. The name identifies the burial. It tells you nothing on its own about how often people entered afterwards.",
+      "At the end of a rubble-filled passage was a second door. On 26 November, Carter looked through a narrow opening by candlelight. He began to make out animal-shaped couches, boxes and other objects stacked close together. There would be little room to move inside. Getting at a box meant working out the shape and position of several objects around it first.",
+      "Photographer Harry Burton and the team recorded the room before the objects came out. The plans of the Antechamber mark objects lying under one of the couches separately. To find something later, you can start with its number and check it against a photograph and a plan. A number identifies what was carried away. A photograph taken after the chamber was cleared cannot show how close its contents once stood.",
+      "On 27 December, Arthur Mace recorded the removal of the first box. It was numbered 21. From the outside, the painted wooden chest looked like a single object. Inside were beaded garments, sandals and a gilded headrest. Moving it out completed one part of the work. Assessing and recording each of the pieces inside could now begin.",
+      "In early January, Mace noted the order of the rows of beads on a garment. The sandals underneath had stuck together. Alfred Lucas recorded that the threads of the garment, number 21d, had decayed and the beads had come away from the cloth. Only a small portion could be lifted intact. The rest fell apart, a fact Lucas wrote into the record. Mace’s notes about the rows still tell us something about a pattern on cloth we can no longer handle whole.",
+      "The sealed doorway to the burial chamber was opened in front of officials on 16 February 1923. Inside, large nested shrines surrounded the stone sarcophagus. Separating each new piece returned the excavators to the question posed by the first box. Once something was moved, what would show where it stood and what it had been placed with? Clearing the tomb took about a decade.",
+      "Two jobs are left on your table. You can reconstruct the Antechamber arrangement from photographs and numbered plans, or bring together the records of everything taken out of Box 21. The excavation assistant and both outcomes are fictional. The date of removal, the garment number and its condition are attested by the archive."
     ],
     "tasks": [
-      "What could be lost by carrying the gold objects out first?"
+      "Draw the stairway and plastered doorway. Mark the royal seal separately from the traces of earlier entry.",
+      "Match the photograph of Box 21 to the records for the objects it held.",
+      "Choose whether to complete a plan of the room or a dossier of the box’s contents."
     ],
-    "dialogue": "What could be lost by carrying the gold objects out first?",
+    "dialogue": "There is time to finish one record today. Will you show where the objects stood in the Antechamber or what condition each piece was in when the team opened the box?",
     "choices": [
       {
-        "action": "Up close",
-        "ending": "Photographer Harry Burton recorded objects in place. A photograph could preserve the position of a chariot part beside furniture even after both had been taken apart."
+        "action": "Finish the Antechamber plan",
+        "ending": "You identify the objects in the photograph on the numbered plan. A researcher can see where the box stood as well as the empty space under a nearby piece of furniture. For contents that are hidden in the photograph, you give a separate reference to the box’s file."
       },
       {
-        "action": "In perspective",
-        "ending": "For a conservator, the ordinary thread holding a decoration together could be more urgent than the gold. Moving a fragile object too soon could destroy its construction history."
+        "action": "Complete the contents dossier",
+        "ending": "You cross-reference the box number with the cards for the sandals and headrest. The next researcher can tell that objects stored in different drawers came out of the same chest. The entry on the garment leads to the conservation notes, where the disposition of the beads has to be traced."
       }
     ],
-    "source": "https://en.wikipedia.org/wiki/Discovery_of_the_tomb_of_Tutankhamun",
+    "source": "https://www.griffith.ox.ac.uk/discoveringTut/",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
     "genres": [],
     "sideQuest": {
-      "goal": "Restore the position of a missing object",
-      "action": "Which record shows what stood beside a chest before it was moved?",
+      "goal": "Find the record for object 21d",
+      "action": "Which object is numbered 21d in Lucas’s conservation notes?",
       "investigation": {
-        "clue": "Before lifting a chest, consider what its weight has hidden. The dust beneath it may preserve a sharper outline than the worn edge of the wood.",
+        "clue": "The gilded headrest is 21c. The next note describes decayed thread and beads that have come loose from fabric. What is the object?",
         "options": [
-          "A portrait of the discoverer",
-          "A photograph taken inside the tomb"
+          "The gilded headrest",
+          "The beaded garment"
         ],
         "answer": 1
       },
-      "discovery": "The first photograph holds together objects that later travelled to separate display cases. Even an empty patch of floor has a place in that record.",
+      "discovery": "Object 21d was the beaded garment. Its threads and cloth had mostly decayed. Lucas wrote that only a small part lifted intact, and Mace kept a record of the order of rows of beads inside the box.",
       "consequences": [
-        "A box can now be returned to its neighbours on paper without moving a single fragile object.",
-        "A visitor comparing two museums can trace pieces of the same burial arrangement across different collections."
+        "Beside the position of Box 21 you add a reference to the conservation note for 21d. The researcher can read the image of the room before the box moved separately from the record of the garment after it broke apart.",
+        "In the dossier you distinguish the surviving pieces from the arrangement preserved in the notes. The order of the rows of beads goes in as a drawing based on Mace’s observations. A reader can tell which aspects of the garment survive on the object and which survive on paper."
       ]
     }
   },
