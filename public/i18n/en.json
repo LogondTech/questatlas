@@ -2316,107 +2316,117 @@
   },
   {
     "id": "south-africa-election",
-    "title": "South Africa votes in 1994",
+    "title": "South Africa · The last line on the ballot",
     "category": "history",
     "genre": "History",
     "year": 1994,
     "minutes": 25,
-    "summary": "In April 1994 queues formed outside schools and community halls across South Africa. Millions of citizens were about to vote in a national election for the first time.",
-    "cast": "Nelson Mandela",
-    "mechanic": "Pause after each scene. Record what you know at that point and discuss the next step before reading the outcome.",
+    "summary": "In April 1994, South Africa prepared polling stations for its first general election without racial exclusion. The stack of ballot papers brought into a classroom has a party line added after printing. As a polling official, follow how that line reached voters, how the votes were counted and who elected the new president.",
+    "cast": "Nelson Mandela · F. W. de Klerk · Mangosuthu Buthelezi · Independent Electoral Commission officials · First-time voters",
+    "mechanic": "Work as a polling official. Separate the ballot papers for the two elections, verify the late addition and explain how the result led to the election of a president. Complete the side quest to verify the extra party line on your display or in the notice.",
     "scenes": [
-      "For decades apartheid laws had excluded the Black majority from national political power. Negotiations followed the release of Nelson Mandela in 1990. An interim constitution created a framework for an election in which adults of all racial groups could participate.",
-      "Many voters had spent their adult lives excluded from national elections. Sample ballots gave them a first look at the relationship between a party name, a symbol and the space for a mark. A late change to the list of parties would have to reach even the most distant polling stations.",
-      "Violence threatened the transition. The Inkatha Freedom Party agreed to participate shortly before voting began. Ballot papers had already been printed, so officials added the party with stickers. Some polling stations faced shortages and long delays as voters arrived in numbers that tested the new arrangements.",
-      "The last person in a queue could still be hours away from a ballot box when another station had already run short of papers. Officials extended voting in some places. Counting had to accommodate both the original deliveries and the additional material sent out during the election.",
-      "The African National Congress won 252 of the 400 seats in the National Assembly. On 9 May the assembly elected Mandela president. The next day he took office in Pretoria at the head of a government of national unity. An ordinary ballot had become part of a constitutional transfer of power."
+      "Under apartheid, South Africa’s Black majority could not vote for the national legislature. The previous general election, in 1989, was for the racially divided tricameral Parliament. Nelson Mandela was released in 1990. After negotiations, an interim constitution was adopted in 1993. In 1994, adult citizens would vote without racial exclusion for the new National Assembly and for nine provincial legislatures.",
+      "A stack of printed ballot papers arrives at the classroom that will serve as a polling station. An official must first establish which stack is for which election. The ballot gives the party name and symbol alongside the place to make a mark. You can explain the layout on a sample. A person entering the booth can keep their choice to themselves, even if they have been kept out of national elections all their adult life.",
+      "The Inkatha Freedom Party reversed its position shortly before the election and registered on 19 April. The ballot papers were already printed. The party name and symbol were put on the ballot by means of a sticker. At the station, remembering what the earlier form looked like is of little help. Compare the sample with the stacks that will go to voters and check that the last line appears in both.",
+      "On 26 April, special voting opened for groups including elderly and ill voters. The general poll began on 27 April, the day the interim constitution took effect. Outside a school, the queue was longer than the line inside the building. Some voters were taking part in a general election for the first time and asked what distinguished a provincial ballot from a national one. An official could show a sample while keeping the papers for the real poll separate.",
+      "Polling was extended to 29 April in some places affected by difficulties. At a station where supplies reached officials late, staff had to carry on longer. That did not establish the closing day for any other station. Write down when voting closed locally and which stack was used for each election. The next shift needs to be able to work out when the queue was cleared from that record.",
+      "On 6 May, the Independent Electoral Commission announced the results. There were more than 19.5 million valid votes for the National Assembly. The African National Congress secured 252 of the 400 seats, the National Party won 82 and the Inkatha Freedom Party 43. The other seats went to smaller parties. The seat totals are the next step after the party choices made on the ballots.",
+      "On 9 May, the new National Assembly elected Mandela president. He took office in Pretoria on 10 May and a Government of National Unity was formed. South Africa now commemorates 27 April as Freedom Day. Give the April party vote and the May election by the Assembly separate entries so a reader who sees the ballot understands how the president actually took office.",
+      "You have a sample ballot to keep in the classroom and a notice to prepare for readers after the count. Left as first printed, neither shows when the last change was made. Decide which document to complete first. The polling station and your role are fictional. The polling dates, late ballot addition and published results are documented."
     ],
     "tasks": [
-      "Why does a small sticker on a ballot paper belong in the history of this election?"
+      "Separate the provincial and National Assembly ballots.",
+      "Record the 19 April registration and the order of polling from 26 to 29 April.",
+      "Prepare a sample ballot for the entrance or finish the notice showing how the count produced a National Assembly."
     ],
-    "dialogue": "Why does a small sticker on a ballot paper belong in the history of this election?",
+    "dialogue": "What will you finish first, the display of the two ballots that voters will receive or the notice explaining the Assembly and presidential election after the count?",
     "choices": [
       {
-        "action": "Up close",
-        "ending": "For a polling official, the late agreement had to become a visible option on every ballot. A political compromise depended on printing and distribution."
+        "action": "Put the samples by the entrance",
+        "ending": "You put the two sample ballots by the door under separate headings. People coming for the first time can see they will be given different papers. Someone who notices the party line added after printing still has to ask a member of staff what it means."
       },
       {
-        "action": "In perspective",
-        "ending": "Voters selected parties for a legislature. The members of that legislature then elected the president. The queue outside the polling place began a process that ended in Parliament."
+        "action": "Prepare the notice after the count",
+        "ending": "You record that 252 of the 400 seats went to the ANC and that the Assembly elected the president on 9 May. You explain the difference between the provincial and national votes. The notice leaves out how close to polling day the last party had registered."
       }
     ],
-    "source": "https://en.wikipedia.org/wiki/1994_South_African_general_election",
+    "source": "https://www.washingtonpost.com/archive/politics/1994/04/20/buthelezi-ends-boycott-of-s-african-vote/ec9c8d56-5eb9-4a35-8f50-03fcb595e731/",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
     "genres": [],
     "sideQuest": {
-      "goal": "Read the last addition to the ballot",
-      "action": "What allowed a late entrant to appear on papers already printed?",
+      "goal": "Verify the last line on the ballot",
+      "action": "How did the party that registered on 19 April get onto ballots that were already printed?",
       "investigation": {
-        "clue": "A ballot normally looks like a finished list. Here a narrow strip of paper preserved the moment when the list was still changing.",
+        "clue": "The late registration could have meant printing fresh sets of ballot papers. Instead, staff got a small piece that could be placed under the existing party lines.",
         "options": [
-          "An adhesive label",
-          "A second national election"
+          "A sticker showing the party name and symbol",
+          "A second national election the following week"
         ],
         "answer": 0
       },
-      "discovery": "The Inkatha Freedom Party entered close to polling day. Adding a label allowed existing papers to reflect a last minute political decision.",
+      "discovery": "The line for the Inkatha Freedom Party was placed on the ballot with a sticker. That allowed the already printed papers to be used.",
       "consequences": [
-        "The extra strip on a single ballot shows how little time remained between negotiation and voting.",
-        "A printer and a polling official become part of the political history. Agreement still had to reach millions of physical papers."
+        "You check the bottom line of the sample against the stacks and note that the sticker forms part of the ballot. Someone voting for the first time knows which choices they will see before they enter the booth.",
+        "You put a dated record of the late registration and a sample with the sticker beside the results. A reader can see how the party that won 43 Assembly seats appeared on the paper voters received."
       ]
     }
   },
   {
     "id": "panama-canal",
-    "title": "Panama Canal · Lifting a ship",
+    "title": "Panama Canal · A ship at lake level",
     "category": "history",
     "genre": "History",
     "year": 1914,
     "minutes": 30,
-    "summary": "A ship crossing Panama in 1914 climbed above sea level before reaching the other ocean. The route depended on a river that had repeatedly flooded construction sites.",
-    "cast": "Gatun · Ancon",
-    "mechanic": "Pause after each scene. Record what you know at that point and discuss the next step before reading the outcome.",
+    "summary": "On 15 August 1914, the steamship Ancon made the Panama Canal’s official opening transit. In the middle of the crossing, the ship was about 26 metres above the sea it had left. To draw its elevation profile, follow the excavation trains, the rising lake and the settlements that lay beneath its waters.",
+    "cast": "Crew of the Ancon · John F. Stevens · Culebra Cut workers · Residents of the Chagres valley",
+    "mechanic": "Draw a section of the crossing. Keep the water levels, ship position and earlier settlements in separate map layers. Complete the side quest to show how the rise of the water inside a chamber moves the ship.",
     "scenes": [
-      "A French effort to dig a canal across the isthmus began in the nineteenth century. Disease, landslides and financial collapse defeated the project. The United States took over construction in 1904. Workers came from many places, especially the Caribbean, and faced unequal pay and housing.",
-      "A railway already crossed the narrow strip of land. During construction it became part of a moving system of temporary tracks. A steam shovel could fill a train in a short time, but the next cut had to wait until the loaded cars were clear and an empty train could draw alongside.",
-      "The new design used locks and a dam across the Chagres River. The resulting Gatun Lake would carry ships across much of the route. At the continental divide, steam shovels filled railway wagons. Landslides sometimes returned enormous quantities of earth to the cut.",
-      "A ship approaching from the Atlantic would climb in stages to the level of Gatun Lake. Water flowing by gravity into a chamber lifted the hull. At the far end of the lake another set of chambers would return the ship to sea level on the Pacific side.",
-      "On 15 August 1914 the steamship Ancon made the official opening transit. Locks lifted vessels about 26 metres to the lake and lowered them on the other side. The route shortened voyages between the Atlantic and Pacific. Panama assumed full control of the canal at the end of 1999."
+      "In the 1880s, a French company set out to dig a sea-level canal across the Panama isthmus. The plan promoted by Ferdinand de Lesseps would take a ship from ocean to ocean without lifting it to a lake. The rocky ridge at Culebra, flooding on the Chagres River and illness among workers changed the calculation. The first enterprise collapsed financially. When work resumed, the excavations, machinery and records from the French period were still on the site map.",
+      "Panama separated from Colombia in 1903. The United States took over canal construction in 1904. People came to work from many places, especially the Caribbean. Pay and housing conditions differed across the workforce. A railroad already crossed the isthmus. Temporary tracks linked it to loading points along the new excavations. To know what one shovel could shift in a day, you also had to know how quickly loaded cars could be taken away and empty ones brought up.",
+      "Chief engineer John F. Stevens supported a lock canal that took account of the Chagres floods and the amount of deep excavation required. Water held behind Gatun Dam on the Chagres formed a lake that became part of the route. Ships would enter at sea level and rise to the lake. Lay the new shoreline over the old river on your map. The blue area covers the floor of a valley as well as the river channel.",
+      "The Culebra Cut was a narrow section of the route between the lake and the Pacific. As excavation advanced, slopes slid back into areas already cleared. Steam shovels loaded earth and rock into railroad cars. The cars had to move out before another set could be filled. On 20 May 1913, two shovels working towards each other met at the bottom of the cut. Before ships could pass, crews still had to clear slide material after joining the cut to the lake.",
+      "As Gatun Lake rose, settlements along the river, including Matachín and Barbacoas, were evacuated. Homes, fields and stops on an older trade route lay below the new shore. On a construction map a line marks the water level. On an older map it can show which places were below that level. A village name disappearing from the new map tells you little about where people went. For that you need another source.",
+      "The steamship Ancon completed the official opening transit on 15 August 1914. From the Atlantic side, a ship climbs the Gatun Locks to the lake, about 26 metres above sea level. It travels through the lake and the Culebra Cut, then descends through Pedro Miguel and Miraflores to the Pacific. Water flows by gravity into a lock chamber, and the floating ship rises as the surface rises. Mark the lake both as a stretch of the route and as a source of water for the locks.",
+      "Opening the route to shipping in 1914 did not settle who would manage the canal. The Torrijos–Carter Treaties signed in 1977 established the process for the transfer. On 31 December 1999, Panama assumed full control. Put the opening and the transfer on separate lines in the timeline. A ship’s route and the authority responsible for it are two kinds of record.",
+      "Two drawings lie on your table. The first follows Ancon’s deck from sea to lake and back to sea at the other coast. The second shows the valley before the lake, with the new shoreline placed over it. Your mapping role and the endings are fictional. The excavation, the opening transit, the displaced communities and the transfer are documented."
     ],
     "tasks": [
-      "Why did the designers deliberately flood a large part of the route?"
+      "Mark the difference between the sea-level plan and the route up to Gatun Lake.",
+      "Locate the Culebra Cut and document the two settlements below the lake’s shoreline.",
+      "Choose Ancon’s elevation profile or the old valley map as the first drawing on display."
     ],
-    "dialogue": "Why did the designers deliberately flood a large part of the route?",
+    "dialogue": "Which drawing will open the display, Ancon’s elevation profile or the map of settlements in the valley before the lake?",
     "choices": [
       {
-        "action": "Up close",
-        "ending": "A ship crossing the lake travelled above ground that would otherwise have required deeper excavation. The water became part of the road between oceans."
+        "action": "Draw the ship’s climb",
+        "ending": "You trace the steps from the Atlantic to the lake and down to the Pacific. A reader following the line sees why the ship had to rise above sea level. The places that lay under the new lake are still on the second sheet."
       },
       {
-        "action": "In perspective",
-        "ending": "For communities in the valley, the same rising water covered settlements and farmland. A map of the finished canal hides the places people had to leave."
+        "action": "Display the old valley map",
+        "ending": "You locate Matachín and Barbacoas on the old river and lay the new shoreline over it. It becomes possible to see where the shipping route runs over earlier settlements. The reader still has to check the profile to see what raised the ship."
       }
     ],
-    "source": "https://en.wikipedia.org/wiki/Panama_Canal",
+    "source": "https://pancanal.com/en/history-of-the-panama-canal/",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
     "genres": [],
     "sideQuest": {
-      "goal": "Trace the water beneath a ship",
-      "action": "How did ships reach the higher inland section?",
+      "goal": "Show how a ship rises inside a lock",
+      "action": "What allowed Ancon to reach the high water level?",
       "investigation": {
-        "clue": "Walk along the edge of a lock while the gates are closed. A deck that began below your feet can rise until you are looking across it.",
+        "clue": "The ship enters a chamber. As the waterline on the chamber wall changes, the hull follows the new surface.",
         "options": [
-          "The entire route was cut down to sea level",
-          "Locks raised them in stages"
+          "A continuous channel dug at sea level",
+          "A series of lock chambers that raised the water in stages"
         ],
         "answer": 1
       },
-      "discovery": "Water entered chambers and lifted ships toward the lake. A vessel could cross high ground without a continuous trench at sea level.",
+      "discovery": "As the water rose in each chamber, the floating ship rose with it. Ships could reach lake level without a sea-level cut along the entire route.",
       "consequences": [
-        "A captain waiting beside a closed gate was also moving upward. A mark on the wall reveals the movement.",
-        "The lake belongs in the engineering plan as well as the landscape. Its water and its surface both made the crossing possible."
+        "On a single chamber wall you mark the waterline at entry and at exit. Visitors can see the hull rise within one chamber and follow that step to the lake on the profile.",
+        "You give the water above the old settlements and the water supplying the lock chambers the same name on the map. Looking at the new shoreline, visitors can see how one lake served the crossing and covered the old valley."
       ]
     }
   },
