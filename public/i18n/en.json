@@ -3559,55 +3559,59 @@
     "category": "science-fiction",
     "genres": [],
     "addedAt": "2026-12-24T00:47:00+03:00",
-    "title": "Library of ash",
+    "title": "Library of Ash · The address in the last impression",
     "genre": "Science fiction",
     "minutes": 10,
-    "summary": "A machine reads the last page of a burnt book from its ashes. A widow brings you an urn and a library card.",
+    "summary": "The municipal ash reader was built to recover the final page of a burned book. Mürşide brings in an urn of ash, her missing husband’s library card and a proof with the house number left blank. On the second strip of paper, the machine starts laying out the address of a locked flat.",
     "scenes": [
-      "The card belongs to a typesetter who vanished in the fire at the printing works. You feed a spoonful of ash into the reader. A strip of paper emerges bearing the final line of a detective novel.",
-      "The widow takes a folded proof from her handbag. At the foot of the page the detective is waiting outside a house with a brass number. The space for the number is blank. Her husband used to keep the loose figures in a matchbox beside his bed.",
-      "The widow shakes her head. Her husband always set the last page first. You try a second spoonful. The machine prints the same line with one word missing. Through the glass you see a tiny hand rearranging the type.",
-      "The matchbox is in her bag too. She opens it over a clean sheet of paper. Two small pieces of metal tumble out, black enough to leave a pair of reversed figures on the sheet. The hand behind the glass begins to knock.",
-      "You lay both strips over the lamp. The missing word is your street name. A third strip begins to emerge, still hot. There is a smell of smoke on your coat."
+      "The city bought the ash reader to recover the last sheet of damaged deeds and minutes. Each operation returned the sample container and produced one narrow strip of paper. You stamped the date of return and closed the file. Tonight Mürşide left the title box on the form empty. There was a school photograph tucked inside the card she put on the table. The card belonged to İhsan, her husband, who had been missing since the printworks fire.",
+      "The first spoonful produced the last sentence of a detective novel. The detective noted two brass digits on a door. A full stop came through, then another little mark, broken like a comma. From her bag Mürşide took the proof she had brought home to dry before the fire. The sentence was there with the house number left blank. The author’s correction in the margin said to keep the original house, because the typesetter knew which door it was.",
+      "You put a second spoonful through after the half-hour closing announcement. The same line came back with a word missing. Matching the left edges made the lines drift apart. When you matched the punctuation, the gap had room for the name of your street. Behind the thin glass a hand was placing type that looked smaller than the hand itself. Mürşide leaned close and recognised the bend in the little finger. A stuck drawer had done that years ago.",
+      "She opened a matchbox. İhsan had brought the missing numbers home inside it. You made a reverse impression of the two pieces of metal. A note on the proof said the digits added to eight. Reversing them increased the number by fifty-four. Put the number you derive beneath the blank on the strip. Even with the name of the street, the fire service still needs to know which building you mean.",
+      "Mürşide and İhsan had lived at that address. They had emptied their flat shortly before the printworks fire. You moved into the front of the building years later. Mürşide asked whether the old room at the back was still locked. Last week you saw a lock fitted to a door at the rear stairs. The machine began feeding out a third strip. This one had no return stamp. Whatever was going back through the machine would not be returned like an ordinary sample.",
+      "You can hold the strip in front of the lamp without feeding it back to the rollers. If you look, a plan of the building becomes visible within the paper. The second stair beside the old kitchen ends behind what looks from the street like the wall of the shop next door. Mürşide remembers the route from a plan the caretaker left with the municipal archive. You can tell a crew where it is if they need to get into the room or guide someone out.",
+      "Behind the glass, İhsan took out the letters that made up the end mark and pressed them against the pane. A warning on the maintenance diagram says that reversing the rollers can bring a trapped object or person out on the printing table. The machine will lose the opening pages it borrowed in order to print the last one. In the room next door, a water-damaged collection includes books whose only evidence of authorship is the dedication at the front.",
+      "Mürşide looked at the phone on the desk and took her hand away from the switch. She asked you to say your choice aloud. If you finish the strip, you can give the address to the fire service and have them look for the machine inside. If you reverse the rollers, you can try to call İhsan out now, at the risk of the opening pages in the archive. As the third strip reached you she told you to leave it alone if it stopped halfway. She kept her hand off the short length of paper where it hung over the edge."
     ],
-    "cast": "Archive clerk",
-    "mechanic": "Stay in character. Cite a clue before you choose.",
+    "cast": "Archive clerk · Mürşide · İhsan, a missing typesetter",
+    "mechanic": "Read the two strips the ash reader has printed. Each action has a cost. Complete the side quest to find the back stairs and bring a second route into the ending you choose.",
     "tasks": [
-      "Align the strips by their punctuation.",
-      "Find the address hidden in the gaps before reading the third strip."
+      "Align the strips using their punctuation and identify the street name that fits the gap.",
+      "Use the reverse impression from the metal type to confirm the house number.",
+      "Call in the address or reverse the rollers at the risk of the opening pages."
     ],
-    "dialogue": "Where will the next fire start?",
+    "dialogue": "What do you tell Mürşide, who has recognised her husband by a single mark on his hand? Do you get the people out of the building first or try to bring İhsan out of the machine now?",
     "choices": [
       {
-        "action": "Read the strip",
-        "ending": "It gives the number of your flat. You call the neighbour in time to get everyone out. In the ruins the next morning you find a printing press still setting the last page."
+        "action": "Finish the strip and call in the address",
+        "ending": "You give the fire service the house number and the old entry from the archive. As people are brought out of the building, the door of İhsan’s old flat is opened. There is a table inside, with a rusted machine still arranging letters. Until the city crew takes it away in one piece, Mürşide sits by your phone and listens to the tapping coming up the passage."
       },
       {
         "action": "Reverse the rollers",
-        "ending": "The paper slides back in and a man coughs ash onto your desk. The widow takes his arm. By closing time every book in the library has lost its first page."
+        "ending": "The strip runs back inside. İhsan steps down onto the desk and takes a breath. Mürşide says his name. He knows her voice, but when he asks how long he has been gone he keeps talking, as if he cannot bear to wait for the reply. In the next room the books’ first pages turn blank. In the morning you go through the catalogue, and İhsan writes out the dedications he remembers."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "puzzle": {
-      "question": "The two digits of the house number add up to 8. Reversing them increases the number by 54. What was the original number?",
+      "question": "The digits of a two-digit house number add up to eight. Reversing them increases the number by fifty-four. What was the original number?",
       "answer": 17,
       "solution": "71 − 54 = 17"
     },
     "sideQuest": {
-      "goal": "Read the watermark",
-      "action": "How can you see the watermark without feeding the strip back into the hot rollers?",
+      "goal": "Find the rear stairs in lamplight",
+      "action": "How can you see the watermark without putting the strip into the machine again?",
       "investigation": {
-        "clue": "The widow insists on a receipt for the ashes. When you stamp the date, the same purple numbers rise through the lining of your coat.",
+        "clue": "The paper does not change colour when you put the return stamp on it. Beside a lamp, the mark in the sheet becomes easier to see. A watermark is made within the paper itself.",
         "options": [
-          "Hold the strip over the lamp",
-          "Press it against the opaque desk"
+          "Hold it in front of the lamp",
+          "Press it against a dark tabletop"
         ],
         "answer": 0
       },
-      "discovery": "A fire escape plan appears between the lines. A pencil cross marks the door of a flat that has been empty since the widow moved away.",
+      "discovery": "Light passes through the thinner parts of the sheet and reveals the plan of the rear stairs. The space next to the old kitchen connects to an exit that cannot be seen from the front door.",
       "consequences": [
-        "The firefighters use the plan to reach the back stairs. Beside the printing press they find the widow’s old library stamp.",
-        "The man folds the plan into a key. Before the first pages disappear he unlocks the fire door at the back of the library."
+        "You tell the fire crew about the rear stairs. They reach the room without waiting at the front. Beside the machine, Mürşide finds the missing half of the library stamp and recognises it on the way back to the archive.",
+        "İhsan sees the plan with the archive crew and describes the rear door he had thought long gone. Mürşide sends the recovery team there. The first pages stay blank, but behind that door the team finds packets of proofs that had already been taken out of the printworks."
       ]
     }
   },
@@ -3616,55 +3620,59 @@
     "category": "science-fiction",
     "genres": [],
     "addedAt": "2026-12-24T00:47:00+03:00",
-    "title": "The empty berth",
+    "title": "Empty Bunk · The ninth hour",
     "genre": "Science fiction",
     "minutes": 10,
-    "summary": "On the overnight train to the lunar port you sell passengers eight hours of sleep. Someone in berth seven has bought a ninth.",
+    "summary": "An eight-hour sleep comes with every bunk on the night train to the lunar port. The passenger in bunk seven appears to have bought a ninth hour. The bed looks empty, but you can hear breathing under the sheet. Sema, whose daughter Mina sleeps in bunk six, brings you two tickets with the same number.",
     "scenes": [
-      "You punch the tickets at midnight. Berth seven is empty, but its blanket rises and falls. In the corridor a woman in a paper gown is trying to remember which compartment her daughter sleeps in.",
-      "The woman knows the route by the sounds under the floor. After the iron bridge there should be a tunnel long enough to sing a lullaby. Tonight the bridge goes on and on. The blanket in the empty berth rises a little higher at every joint in the rails.",
-      "At eight the shutters rise. Every passenger wakes except a child in berth six. The woman holds up two tickets. The numbers match, but one has a crescent punched through it and the other has a round hole.",
-      "In the dining car the night staff keep the paper circles cut from the tickets in a saucer. Among hundreds of pale discs there is one crescent of blue paper. The woman picks it up and holds it to the light coming through the corridor window.",
-      "You fit the punches together. They form the outline of the moon outside the window. For one hour the train will be in eclipse. A small hand reaches out from under the blanket in berth seven."
+      "At midnight you set the clock in the corridor when the berths gave their first sleep signal. Everyone was due up at eight, before the safety briefing at the lunar port. If a passenger bought extra sleep, you entered it against the clock at the bed rather than the time at the station. There were nine hours in the old register for number seven. The cover rose and fell, but the pillow lay flat. On the shelf stood a red pair of shoes no longer than a child’s hand.",
+      "Mina was sleeping in six. Her mother, Sema, came from the dining car with two empty glasses. She said she always woke the girl by counting the tunnel noise after the iron bridge. Tonight there was no end to the joints in the bridge. Every few minutes the wheels went over the same long seam. In the black reflection of the window, Sema saw her hands holding the glasses as if she had only one hand. She put both glasses on the table. One fell over a few seconds after she let go.",
+      "When the eight o’clock bell sounded, the curtains slid back. Mina did not wake. A hand came out from under the blanket in seven, felt around the edge and disappeared. Sema showed you two tickets. The serial number was the same, with a crescent punched out along the edge of one ticket and a circle in the other. Normally, the two halves of a ticket would show separate outward and return journeys, with the punched shapes facing each other. These were both marked outward.",
+      "In the dining car you took the waste circles from the tea saucer where the staff kept them. At the start of the eclipse the onboard reader had produced another route. The old harbour stop, closed for fifty years, had appeared as the stop after the tunnel. The carriage indicator showed two service numbers. The ordinary service, with eight hours of sleep, and the old service, running during the extra hour in bunk seven, shared the corridor.",
+      "At 08:15, there was still time on the clock at seven. Count the nine hours from midnight and write down how many minutes remain. When the extra hour expires, the station board will keep only the service that is still open. The crescent ticket has the small mark of the regular platform. The circle has the black stamp of the closed one. When one of the duplicate numbers is logged, the other ticket will stay in the archive.",
+      "The cover in seven drew back. An older woman lay underneath, holding one of the red laces Mina had put next to her bed. She said clearly enough for you to hear, “Ask my mother first.” Sema recognised the dark moon-shaped mark on the woman’s wrist. Mina had the same mark on hers. The older passenger closed her eyes and whispered the same address twice, as if she had memorised it before setting off. Sema let her finish.",
+      "Sema said that if she got the ticket for the old platform, she wanted to ride one stop in that carriage and hear why the older woman had come back. She offered to sign the shift sheet so there would be an attendant with Mina when she woke. With the regular ticket, she could wake Mina here and get off with her at the port. If you overlap the punched edges, light can slip through a narrow opening and strike the pillow between six and seven. Several raised stitches look like the start of a return address.",
+      "The train radio asks for the platform one last time. Time is running out on the clock at seven and the wheels at last leave the bridge. Before you call in the doors, write down which ticket goes to whom. With the crescent, Sema and Mina stay on the ordinary service. With the circle, Sema transfers for one stop and you meet Mina at the port. The woman in seven takes the lace out from under the cover and leaves it on the edge of the table."
     ],
-    "cast": "Sleeping car attendant",
-    "mechanic": "Stay in character. Cite a clue before you choose.",
+    "cast": "Sleeping-car attendant · Sema · Mina · Passenger in bunk seven",
+    "mechanic": "Keep the eight hours of ordinary sleep and the extra hour in bunk seven on separate lines. Archive one ticket and give Sema the other. Complete the side quest to keep a return address for whichever journey you choose.",
     "tasks": [
-      "Draw the holes in the two tickets and overlap them.",
-      "Decide which berth is awake during the eclipse."
+      "Enter bunks six and seven with their separate sleep clocks.",
+      "Calculate how much sleep remains in seven at 08:15 and match the tickets to their platforms.",
+      "Note which ticket Sema received and who will meet Mina when she wakes."
     ],
-    "dialogue": "Which ticket do you return to the mother?",
+    "dialogue": "Do you give Sema the crescent for the regular service or the circle for a one-stop ride to the closed platform?",
     "choices": [
       {
-        "action": "Return the crescent",
-        "ending": "The child in six opens her eyes. Her mother takes her down to breakfast. In seven a much older woman turns over and asks you to wake her on the return journey."
+        "action": "Give her the crescent",
+        "ending": "Sema holds the crescent to the reader and Mina slowly opens her eyes. They go to breakfast together. Time runs out for the older woman in seven. She takes back the lace, loops it around her wrist and tells you to ask her name first if she has to wake you on the way back. Before the doors close, you add Mina’s house number to the ticket file."
       },
       {
-        "action": "Return the circle",
-        "ending": "The mother climbs into seven and vanishes. When the sun returns the child wakes alone. In her fist are two tickets for a train that stopped running fifty years ago."
+        "action": "Give her the circle",
+        "ending": "Sema goes through the door for the old platform. When Mina wakes at the port, she asks where her mother is. You give her the shift sheet Sema signed and her note about coming back after one stop. A postal worker off the old train brings you two tickets printed fifty years earlier. Across both backs, in the same blue ink, someone has just written a request to be put down for the next stop."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "puzzle": {
-      "question": "The passenger in seven fell asleep at midnight. At 08:15 how many minutes of paid sleep remain?",
+      "question": "The passenger in bunk seven went to sleep at midnight. At 08:15, how many minutes remain of a nine-hour sleep?",
       "answer": 45,
       "solution": "09:00 − 08:15 = 45 min"
     },
     "sideQuest": {
-      "goal": "Locate the missing hour",
-      "action": "The two tickets have matching holes along one edge. How can you reconstruct the shape without making a new hole?",
+      "goal": "Read the return address in the pillow",
+      "action": "How can you use the matching holes in the tickets without making any new ones?",
       "investigation": {
-        "clue": "The conductor has drawn a line across the timetable where the eclipse begins. Beneath it someone has written a breakfast order for a passenger who is not yet born.",
+        "clue": "The solid edges of both tickets block the light. A bit of blue print around the holes can be completed when the edges line up.",
         "options": [
           "Overlap the punched edges",
-          "Punch both tickets again"
+          "Punch a new hole through the middle of each ticket"
         ],
         "answer": 0
       },
-      "discovery": "A narrow band of daylight appears through the tickets. It falls on the pillow between the two berths, where someone has sewn a return address.",
+      "discovery": "Light passes through both tickets and catches the raised stitches on the pillow. The address is the house where Sema planned to take Mina at the beginning of the summer.",
       "consequences": [
-        "The older passenger recognises the address. It is the house where the child will spend her first summer after the journey.",
-        "The child asks you to post the tickets to that house. The stamp in your wallet already bears her portrait."
+        "The woman in seven finishes the address and corrects one digit. Sema and Mina copy it onto a new ticket so Mina can find the house in her first summer there. The older passenger tells them which drawer she will leave the red lace in.",
+        "You can post the old tickets to the return address. Mina puts a stamp on one of them and keeps her mother’s signed sheet with her own ticket. A week later, a letter arrives from that address, in Sema’s handwriting, saying which stop to meet her at."
       ]
     }
   },

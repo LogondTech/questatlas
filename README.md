@@ -83,10 +83,12 @@ Her senaryoda en az beş sahne, ana görevler, bir yan görev ve iki sonuç vard
 
 ### Uzun senaryoların dil incelemesi
 
-Aşağıdaki öykülerde Türkçe, İngilizce, Almanca, Fransızca, İtalyanca, İspanyolca ve Arapça metinler sahne sahne karşılaştırıldı. Her öykünün üç ana görevi, yan görevin sonucu ve iki finali birlikte ele alındı. Kalan 59 öykünün uzun sürümleri ve dil incelemeleri henüz tamamlanmadı. Bağımsız ana dil editörü onayı alınmadı.
+Aşağıdaki öykülerde Türkçe, İngilizce, Almanca, Fransızca, İtalyanca, İspanyolca ve Arapça metinler sahne sahne karşılaştırıldı. Her öykünün üç ana görevi, yan görevin sonucu ve iki finali birlikte ele alındı. Kalan 57 öykünün uzun sürümleri ve dil incelemeleri henüz tamamlanmadı. Bağımsız ana dil editörü onayı alınmadı.
 
 | Öykü | İncelemede izlenen ayrıntı |
 | --- | --- |
+| [Kül kütüphanesi · Son baskının adresi](https://questatlas.pages.dev/tr/stories/ash-library/) | İhsan’ın adresi, filigrandaki arka merdiven ve arşivin ilk sayfaları |
+| [Boş yatak · Dokuzuncu saat](https://questatlas.pages.dev/tr/stories/sleep-cars/) | İki bilet, Mina’nın dönüş adresi ve fazla uyku saatinin açtığı eski peron |
 | [İstanbul · 3–3’ten sonraki penaltı](https://questatlas.pages.dev/tr/stories/istanbul-final/) | İkinci yarıdaki üç gol, Alonso’nun dönen topu ve Dudek’in son kurtarışı |
 | [Seul · 59,70 kilodan 342,5 kiloya](https://questatlas.pages.dev/tr/stories/seoul-weightlifting/) | Temsil izni, 60 kilo sıkleti ve iki kaldırıştan hesaplanan dünya rekoru |
 | [Kinşasa · Sabah dördün yayını](https://questatlas.pages.dev/tr/stories/kinshasa-fight/) | Erteleme, iki kıtanın yayın saatleri ve sekizinci raunttaki resmî sonuç |

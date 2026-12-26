@@ -3559,55 +3559,59 @@
     "category": "science-fiction",
     "genres": [],
     "addedAt": "2026-12-24T00:47:00+03:00",
-    "title": "Biblioteca di cenere",
+    "title": "La biblioteca di cenere · L’indirizzo dell’ultima stampa",
     "genre": "Fantascienza",
     "minutes": 10,
-    "summary": "Una macchina legge dalle ceneri l'ultima pagina di un libro bruciato. Una vedova ti porta un'urna e una tessera della biblioteca.",
+    "summary": "Il lettore di cenere dell’archivio comunale è stato costruito per recuperare l’ultima pagina di libri bruciati. Mürşide porta un’urna, la tessera della biblioteca del marito scomparso e una bozza con il numero civico in bianco. Sulla seconda striscia compare l’inizio dell’indirizzo di un appartamento chiuso a chiave.",
     "scenes": [
-      "La cartolina appartiene a un tipografo scomparso nell'incendio della tipografia. Dai un cucchiaio di cenere al lettore. Ne emerge una striscia di carta che riporta l'ultima riga di un romanzo poliziesco.",
-      "La vedova tira fuori dalla borsetta una bozza piegata. A piè di pagina il detective attende davanti a una casa con un numero di ottone. Lo spazio per il numero è vuoto. Suo marito teneva le figurine sciolte in una scatola di fiammiferi accanto al letto.",
-      "La vedova scuote la testa. Suo marito impostava sempre per prima l'ultima pagina. Provi con un secondo cucchiaio. La macchina stampa la stessa riga con una parola mancante. Attraverso il vetro vedi una piccola mano che riordina i caratteri.",
-      "Anche la scatola di fiammiferi è nella sua borsa. Lo apre sopra un foglio di carta pulito. Due piccoli pezzi di metallo cadono fuori, abbastanza neri da lasciare sul foglio una coppia di figure invertite. La mano dietro il vetro comincia a bussare.",
-      "Appoggia entrambe le strisce sopra la lampada. La parola mancante è il nome della tua strada. Una terza striscia comincia ad emergere, ancora calda. C'è odore di fumo sul tuo cappotto."
+      "Il comune ha comprato il lettore di cenere per recuperare l’ultimo foglio degli atti e dei verbali bruciati. A ogni passaggio la macchina restituisce il recipiente e stampa una striscia stretta. Tu timbri la data di restituzione e chiudi la pratica. Stasera Mürşide ha lasciato vuoto il campo del titolo. Nella tessera della biblioteca che appoggia sul tavolo c’è una foto di scuola. La tessera appartiene al marito İhsan, di cui non ha notizie dall’incendio della tipografia.",
+      "Dal primo cucchiaio esce l’ultima frase di un romanzo poliziesco. Il detective ha annotato che sulla porta c’erano due cifre in ottone. Nella stampa, dopo il punto compare un segno rotto che sembra una virgola. Mürşide tira fuori dalla borsa una bozza che aveva portato a casa per farla asciugare prima dell’incendio. Anche lì c’è la frase, ma il numero è in bianco. La nota dell’autore a margine dice di lasciare la stessa casa, perché il tipografo sa qual è la porta.",
+      "Passi un secondo cucchiaio dopo l’annuncio che manca mezz’ora alla chiusura. La frase è la stessa, con una parola in meno. Se fai combaciare gli orli, le righe restano sfalsate. Se sovrapponi i segni di punteggiatura, il nome della tua strada entra nello spazio bianco. Dietro il vetro sottile, una mano sistema caratteri di piombo molto più piccoli del palmo. Mürşide si avvicina e riconosce la piega del mignolo. Anni prima il dito era rimasto preso in un cassetto.",
+      "Mürşide apre una scatola di fiammiferi. İhsan aveva messo lì le due cifre mancanti per portarle a casa. Prendi un’impronta a specchio dei pezzi di metallo. Secondo una nota sulla bozza, la somma delle due cifre è otto. Invertendole, il numero cresce di cinquantaquattro. Scrivi sotto lo spazio vuoto la soluzione. Il solo nome della strada non basta ai vigili del fuoco per trovare l’edificio.",
+      "Mürşide e İhsan abitavano a quell’indirizzo. Avevano lasciato l’appartamento poco prima dell’incendio. Tu hai preso una casa sul lato anteriore dello stesso edificio anni dopo. Mürşide ti chiede se la stanza sul retro sia ancora chiusa. La settimana scorsa hai visto montare una serratura vicino alla scala di servizio. Esce una terza striscia, senza il timbro di restituzione. Quello che entra ora nella macchina potrebbe non tornare come un campione ordinario.",
+      "Puoi tenere la striscia davanti alla lampada senza avvicinarla ai rulli. In controluce si vede una pianta dell’edificio dentro la carta. Una scala accanto alla vecchia cucina sfocia dietro quella che dalla strada sembra la parete del negozio accanto. Mürşide riconosce il passaggio dal disegno consegnato dal custode all’archivio. Puoi indicarlo ai soccorritori se devono entrare nella stanza o portare fuori qualcuno.",
+      "Dietro il vetro İhsan leva dal compositoio le lettere di «FINE» e le spinge verso il bordo. Sullo schema di manutenzione c’è un avviso. Invertire la corsa dei rulli può riportare sul piano della macchina una persona o un oggetto rimasti all’interno. In quel caso le prime pagine prestate per ottenere le ultime vanno perdute. Nel locale accanto c’è una collezione danneggiata dall’acqua. L’unico nome dell’autore in alcuni volumi è nella dedica iniziale.",
+      "Mürşide guarda il telefono e toglie la mano dall’interruttore. Ti chiede di dire ad alta voce che cosa hai deciso. Se lasci uscire la striscia intera, puoi dare l’indirizzo ai vigili del fuoco e far cercare la macchina nell’appartamento. Se inverti i rulli, puoi tentare di riportare indietro İhsan subito, rischiando di perdere le prime pagine. Quando ti arriva davanti la terza striscia, Mürşide ti chiede di lasciarla stare se si ferma a metà. Tiene la mano sul tavolo, accanto alla carta."
     ],
-    "cast": "Impiegato d'archivio",
-    "mechanic": "Resta nel personaggio. Motiva la scelta con un indizio.",
+    "cast": "Addetto all’archivio · Mürşide · İhsan, compositore tipografico scomparso",
+    "mechanic": "Esamina le due strisce stampate. Ogni azione ha un costo. Completa la missione secondaria per trovare la scala di servizio e aggiungere un secondo accesso all’appartamento in qualunque finale tu scelga.",
     "tasks": [
-      "Allinea le strisce in base alla punteggiatura.",
-      "Trova l'indirizzo nascosto negli spazi vuoti prima di leggere la terza striscia."
+      "Sovrapponi i segni di punteggiatura e individua il nome della strada mancante.",
+      "Controlla il numero civico con l’impronta a specchio dei caratteri di metallo.",
+      "Comunica l’indirizzo o fai girare i rulli al contrario rischiando le prime pagine."
     ],
-    "dialogue": "Dove inizierà il prossimo incendio?",
+    "dialogue": "Che cosa dici a Mürşide, che ha riconosciuto il marito da un solo segno della mano? Fate uscire prima le persone dall’edificio o provi a richiamare İhsan adesso?",
     "choices": [
       {
-        "action": "Leggi la striscia",
-        "ending": "Fornisce il numero del tuo appartamento. Chiami il vicino in tempo per far uscire tutti. La mattina dopo, tra le rovine, trovi una macchina da stampa che sta ancora impostando l'ultima pagina."
+        "action": "Completa la striscia e comunica l’indirizzo",
+        "ending": "Dai ai vigili del fuoco il numero civico e il vecchio riferimento dell’archivio. Mentre fanno uscire gli abitanti, viene aperta la porta dell’appartamento di İhsan. Dentro ci sono un tavolo e una macchina arrugginita che mette ancora in fila i caratteri. Fino a quando la squadra del comune non la porta via senza smontarla, Mürşide resta al telefono a sentire il ticchettio nel corridoio."
       },
       {
-        "action": "Invertire i rulli",
-        "ending": "Il foglio rientra e un uomo tossisce cenere sulla tua scrivania. La vedova lo prende sottobraccio. All'ora di chiusura ogni libro della biblioteca ha perso la prima pagina."
+        "action": "Inverti la corsa dei rulli",
+        "ending": "La carta ritorna nell’apparecchio. İhsan mette piede sulla scrivania e prende fiato. Mürşide lo chiama per nome. Lui riconosce la voce, ma quando chiede da quanto manca le parla sopra, come se non sopportasse di aspettare la risposta. Nella stanza accanto le prime pagine diventano bianche. Al mattino sfogliate il catalogo mentre İhsan scrive le dediche che ricorda."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "puzzle": {
-      "question": "Le due cifre del numero civico sommate danno 8. Invertendole, il numero aumenta di 54. Qual era il numero originale?",
+      "question": "La somma delle cifre di un numero civico a due cifre è otto. A invertirle, il numero cresce di cinquantaquattro. Qual era il numero di partenza?",
       "answer": 17,
       "solution": "71 − 54 = 17"
     },
     "sideQuest": {
-      "goal": "Leggi la filigrana",
-      "action": "Come è possibile vedere la filigrana senza reinserire la striscia nei rulli caldi?",
+      "goal": "Trova la scala di servizio alla luce",
+      "action": "Come puoi leggere la filigrana senza far passare di nuovo la striscia nella macchina?",
       "investigation": {
-        "clue": "La vedova insiste per avere una ricevuta per le ceneri. Quando stampi la data, gli stessi numeri viola compaiono attraverso la fodera del tuo cappotto.",
+        "clue": "Il timbro di restituzione non cambia il colore della carta vicino alla filigrana. La figura, impressa nella carta, è più facile da vedere vicino a una lampada.",
         "options": [
-          "Tieni la striscia sopra la lampada",
-          "Premilo contro la scrivania opaca"
+          "Tenendo la striscia davanti alla lampada",
+          "Appoggiandola di piatto su un tavolo scuro"
         ],
         "answer": 0
       },
-      "discovery": "Tra le righe appare un piano antincendio. Una croce a matita segna la porta di un appartamento vuoto da quando la vedova si è trasferita.",
+      "discovery": "La luce attraversa i punti più sottili della carta e rivela la pianta della scala di servizio. Una via accanto alla vecchia cucina arriva a un’uscita invisibile dall’ingresso principale.",
       "consequences": [
-        "I vigili del fuoco utilizzano il piano per raggiungere le scale sul retro. Accanto alla macchina da stampa trovano il vecchio timbro della biblioteca della vedova.",
-        "L'uomo ripiega il piano in una chiave. Prima che le prime pagine scompaiano, apre la porta tagliafuoco sul retro della biblioteca."
+        "Segnali anche la scala sul retro. I vigili del fuoco arrivano alla stanza senza aspettare davanti. Accanto alla macchina, Mürşide ritrova la parte mancante del timbro della biblioteca e la riconosce mentre torna all’archivio.",
+        "İhsan vede lo schema insieme agli archivisti e descrive la porta sul retro che credeva di aver dimenticato. Mürşide manda lì chi sta cercando. Le prime pagine restano bianche, ma dietro la porta vengono ritrovati pacchi di bozze già portati fuori dalla tipografia."
       ]
     }
   },
@@ -3616,55 +3620,59 @@
     "category": "science-fiction",
     "genres": [],
     "addedAt": "2026-12-24T00:47:00+03:00",
-    "title": "La cuccetta vuota",
+    "title": "Cuccetta vuota · La nona ora",
     "genre": "Fantascienza",
     "minutes": 10,
-    "summary": "Sul treno notturno per il porto lunare vendi ai passeggeri otto ore di sonno. Qualcuno nella cuccetta sette ha comprato una nona ora.",
+    "summary": "Nel treno notturno per il porto lunare, una cuccetta comprende otto ore di sonno. La passeggera della sette sembra aver comprato una nona ora. Il letto pare vuoto, ma sotto il lenzuolo si sente respirare. Sema, la cui figlia Mina dorme nella sei, ti porta due biglietti con lo stesso numero.",
     "scenes": [
-      "Timbra i biglietti a mezzanotte. La cuccetta sette è vuota, ma la sua coperta si alza e si abbassa. Nel corridoio una donna con un abito di carta cerca di ricordare in quale scompartimento dorme sua figlia.",
-      "La donna conosce il percorso dai suoni sotto il pavimento. Dopo il ponte di ferro dovrebbe esserci un tunnel abbastanza lungo da poter cantare una ninna nanna. Stasera il ponte va avanti all'infinito. La coperta nella cuccetta vuota si alza un po' più in alto ad ogni giuntura delle rotaie.",
-      "Alle otto si alzano le saracinesche. Tutti i passeggeri si svegliano tranne una bambina nella cuccetta sei. La donna mostra due biglietti. I numeri corrispondono, ma su uno è perforata una mezzaluna e sull'altro c'è un foro rotondo.",
-      "Nel vagone ristorante il personale notturno conserva in un piattino i cerchi di carta ritagliati dai biglietti. Tra centinaia di dischi pallidi c'è una mezzaluna di carta blu. La donna lo raccoglie e lo espone alla luce che entra dalla finestra del corridoio.",
-      "Sovrapponi i fori dei biglietti. Formano il contorno della luna fuori dalla finestra. Per un'ora il treno sarà in eclissi. Una piccola mano esce da sotto la coperta nella cuccetta sette."
+      "A mezzanotte regoli l’orologio del corridoio al primo segnale di sonno delle cuccette. Tutti devono alzarsi alle otto per le istruzioni di sicurezza al porto lunare. Quando un passeggero compra sonno supplementare, annoti la durata sull’orologio della cuccetta, a parte dall’ora della stazione. Nel vecchio registro, per la sette figurano nove ore. La coperta si alza e si abbassa sopra un cuscino piatto. Sul ripiano c’è un paio di scarpe rosse non più lunghe della mano di una bambina.",
+      "Mina dorme nella sei. Sua madre Sema torna dalla carrozza ristorante con due bicchieri vuoti. Racconta che, a ogni viaggio, sveglia sua figlia al rumore della galleria dopo il ponte di ferro. Stanotte le giunture del ponte non finiscono mai. Ogni pochi minuti le ruote passano sulla stessa lunga saldatura. Nel riflesso nero del finestrino, Sema vede i bicchieri tenuti come da un’unica mano. Li appoggia sul tavolo. Uno cade qualche secondo dopo.",
+      "Quando suona il segnale delle otto, si aprono le tende. Mina non si sveglia. Nella sette, una mano esce da sotto la coperta, cerca il bordo del letto e scompare. Sema ti mostra due biglietti con lo stesso numero di serie. Sul bordo di uno è punzonata una falce di luna, sull’altro un cerchio. Su due metà di uno stesso biglietto, di solito le forme si guardano e si leggono distintamente l’andata e il ritorno. Su questi due compare sempre la scritta andata.",
+      "Nella carrozza ristorante prendi i ritagli della punzonatrice dal piattino macchiato di sugo. All’inizio dell’eclissi il lettore di bordo ha mostrato un altro itinerario. Dopo la galleria figura il nome della vecchia banchina del porto, chiusa da cinquant’anni. Sul display della carrozza ci sono due numeri di servizio. Il treno regolare con otto ore di sonno e il vecchio treno che corre durante l’ora in più della sette condividono lo stesso corridoio.",
+      "Alle 08.15, sull’orologio della sette resta ancora del tempo. Conta nove ore a partire da mezzanotte e annota quanti minuti mancano. Scaduta l’ora in più, il tabellone della stazione mostrerà solo il servizio ancora aperto. Sul biglietto con la falce c’è il simbolo della banchina regolare. Sul biglietto con il cerchio c’è il timbro nero di quella chiusa. Se registri una delle carte con quel numero, l’altra resta nell’archivio.",
+      "La coperta della sette scivola indietro. Sotto c’è una donna anziana che tiene in mano un laccio rosso di quelli che Mina aveva lasciato accanto al letto. Ti dice a bassa voce di chiedere prima a sua madre. Sul suo polso Sema riconosce la stessa macchia scura a forma di luna che ha Mina. La passeggera chiude gli occhi e sussurra due volte lo stesso indirizzo, come se lo avesse imparato prima della partenza. Sema aspetta che finisca.",
+      "Se le dai il biglietto della vecchia banchina, dice Sema, vuole passare nell’altra carrozza per una fermata e chiedere alla donna perché è tornata. Si offre di firmare il foglio di turno affinché un addetto sia vicino a Mina al suo risveglio. Con il biglietto normale la sveglierebbe lì e scenderebbero insieme al porto. Sovrapponendo i bordi perforati, un raggio può attraversare una fessura stretta e raggiungere il cuscino tra la sei e la sette. Alcuni punti in rilievo sembrano l’inizio di un indirizzo per il ritorno.",
+      "La radio chiede il numero della banchina per l’ultima volta. L’orologio della sette è agli ultimi minuti e le ruote lasciano finalmente il ponte. Registra a chi consegni il biglietto prima di dare il via libera alle porte. Con la falce, Sema e Mina rimangono sul treno regolare. Con il cerchio, Sema passa all’altro per una fermata e tu vai incontro a Mina al porto. La donna della sette tira fuori il laccio rosso dalla coperta e lo lascia sul bordo del tavolo."
     ],
-    "cast": "Assistente del vagone letto",
-    "mechanic": "Resta nel personaggio. Motiva la scelta con un indizio.",
+    "cast": "Addetto alla carrozza letto · Sema · Mina · Passeggera della cuccetta sette",
+    "mechanic": "Nel registro, separa le otto ore normali dalla nona ora della sette. Archivia un biglietto e consegna l’altro a Sema. Se completi la missione secondaria, potrai indicare l’indirizzo del ritorno in entrambi i finali.",
     "tasks": [
-      "Disegna i buchi nei due biglietti e sovrapponili.",
-      "Decidi quale cuccetta è sveglia durante l'eclissi."
+      "Registra la sei e la sette secondo i rispettivi orologi.",
+      "Calcola quanto sonno resta nella sette alle 08.15 e assegna ciascun biglietto alla sua banchina.",
+      "Indica chi ha ricevuto il biglietto e chi aspetta Mina al porto."
     ],
-    "dialogue": "Quale biglietto restituisci alla madre?",
+    "dialogue": "Dai a Sema la falce per il servizio regolare o il cerchio per fare una fermata fino alla vecchia banchina?",
     "choices": [
       {
-        "action": "Restituisci la mezzaluna",
-        "ending": "La bambina della cuccetta sei apre gli occhi. Sua madre la porta giù a fare colazione. Nella cuccetta sette una donna molto più anziana si volta e ti chiede di svegliarla nel viaggio di ritorno."
+        "action": "Dai il biglietto con la falce",
+        "ending": "Sema avvicina la falce al lettore. Mina apre piano gli occhi e vanno insieme a fare colazione. All’anziana della sette scade il tempo. Riprende il laccio, se lo lega al polso e, se al ritorno dovrà svegliarti, dice che prima ti chiederà come ti chiami. Prima che si chiudano le porte, annoti il numero civico di Mina nel registro dei biglietti."
       },
       {
-        "action": "Riporta il cerchio",
-        "ending": "La madre si infila nella cuccetta sette e scompare. Quando ritorna il sole la bambina si sveglia da sola. Nel suo pugno ci sono due biglietti di un treno che ha smesso di circolare cinquant'anni fa."
+        "action": "Dai il biglietto con il cerchio",
+        "ending": "Sema passa dalla porta della vecchia banchina. Quando Mina si sveglia al porto, chiede di sua madre. Le dai il foglio firmato e la nota sul ritorno dopo una fermata. Un postino sceso dal vecchio treno ti tende due biglietti stampati cinquant’anni prima. Sul retro di entrambi, con lo stesso inchiostro blu, qualcuno ha appena chiesto di essere messo in lista per la prossima fermata."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "puzzle": {
-      "question": "Il passeggero della cuccetta sette si è addormentato a mezzanotte. Alle 8:15 quanti minuti di sonno gli restano?",
+      "question": "La passeggera della cuccetta sette si è addormentata a mezzanotte. Alle 08.15 quanti minuti restano di nove ore di sonno?",
       "answer": 45,
       "solution": "09:00 − 08:15 = 45 min"
     },
     "sideQuest": {
-      "goal": "Individua l'ora mancante",
-      "action": "I due biglietti hanno fori corrispondenti lungo un bordo. Come si può ricostruire la forma senza creare un nuovo foro?",
+      "goal": "Leggi l’indirizzo nel cuscino",
+      "action": "Come usi le forme punzonate senza fare altri buchi?",
       "investigation": {
-        "clue": "Il direttore d'orchestra ha tracciato una linea sull'orario in cui inizia l'eclissi. Sotto qualcuno ha scritto un ordine per la colazione per un passeggero non ancora nato.",
+        "clue": "I bordi interi schermano la luce. Vicino ai fori, piccoli tratti d’inchiostro blu combaciano quando si allineano i bordi.",
         "options": [
-          "Sovrapponi i bordi perforati",
-          "Perfora nuovamente entrambi i biglietti"
+          "Sovrapponendo i bordi perforati",
+          "Facendo un foro al centro di ciascun biglietto"
         ],
         "answer": 0
       },
-      "discovery": "Una stretta fascia di luce diurna appare attraverso i biglietti. Cade sul cuscino tra le due cuccette, dove qualcuno ha cucito l'indirizzo del mittente.",
+      "discovery": "La luce attraversa i due biglietti e illumina sulla stoffa i punti in rilievo. Si legge l’indirizzo della casa in cui Sema vorrebbe portare Mina all’inizio dell’estate.",
       "consequences": [
-        "Il passeggero più anziano riconosce l'indirizzo. È la casa dove la bambina trascorrerà la prima estate dopo il viaggio.",
-        "Il bambino ti chiede di spedire i biglietti a quella casa. Il francobollo nel tuo portafoglio porta già il suo ritratto."
+        "La donna della sette completa l’indirizzo e corregge una cifra. Mina lo copia con Sema sul biglietto nuovo, così ritroverà la casa durante la sua prima estate lì. La passeggera dice in quale cassetto lascerà il laccio.",
+        "Puoi spedire i vecchi biglietti a quell’indirizzo. Mina mette un francobollo su uno e conserva il foglio firmato da sua madre accanto al suo biglietto. Una settimana dopo arriva una lettera con la grafia di Sema che le dice a quale fermata aspettarla."
       ]
     }
   },
