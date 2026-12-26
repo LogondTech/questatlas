@@ -868,49 +868,55 @@
     "genre": "Survival",
     "year": 1916,
     "minutes": 25,
-    "summary": "When Antarctic ice crushed Ernest Shackleton’s ship, the nearest help lay across a stormy ocean and on the wrong side of a mountain range.",
-    "cast": "Ernest Shackleton, Frank Wild, Frank Worsley",
-    "mechanic": "Pause after each scene. Record what you know at that point and discuss the next step before reading the outcome.",
+    "summary": "When Endurance went down, so did the plan to cross Antarctica. From Elephant Island, six men set out to find help and twenty-two stayed on the shore. While one group tried to hold a course across the ocean, the other tried to keep a shelter dry.",
+    "cast": "Ernest Shackleton, Frank Worsley, Tom Crean, Frank Wild with the shore party on Elephant Island and Captain Luis Pardo of the Chilean steamer Yelcho. The decisions in the game draw on Shackleton’s expedition account.",
+    "mechanic": "Keep separate books for the shore party and the boat party. Enter news only in the book of the people it reached. On Elephant Island, no one knows whether the James Caird arrived until the rescue boat appears.",
     "scenes": [
-      "In January 1915 the ship Endurance became trapped in the Weddell Sea. The expedition had planned to cross Antarctica on foot. Instead, the crew watched the ice carry them away from their destination. By October pressure had split the hull. The men moved supplies and three boats onto the ice.",
-      "On the first marches the runners of the boats caught on ridges of broken ice. A day of hauling might advance the camp a little way across a floe while the current carried the entire floe back again. The party finally settled down to travel with the ice.",
-      "Months later the ice broke up beneath the camp. The 28 men reached Elephant Island in April 1916. No regular shipping route passed there. Shackleton and five companions set out in the small boat James Caird for South Georgia, leaving 22 men under Frank Wild.",
-      "On Elephant Island the men turned the other two boats upside down on low walls of stones. Beneath the hulls they had just enough shelter to sleep. Out at sea the crew of the third boat had to keep spray out of their drinking water.",
-      "Navigator Frank Worsley found the island after more than two weeks at sea. They landed far from the whaling stations. Three men crossed the mountainous interior on foot. Ice defeated several rescue attempts before the Chilean vessel Yelcho reached Elephant Island on 30 August. All 22 men were alive."
+      "In January 1915 Endurance became trapped in the Weddell Sea. The expedition meant to cross Antarctica on foot. The ice around the ship had become the ground it stood on, and the current decided where it went. By October, pressure from the overlapping sheets of ice had begun to distort the hull. On 27 October Shackleton ordered the ship abandoned. The men lowered supplies, instruments and three boats onto the ice.",
+      "They tried to drag the boats on runners. At a ridge of broken ice, men had to lift the load over and settle it back on the runners beyond. They might move forward across a floe all day and then drift in another direction overnight. They put up camp on a sound floe and waited for open water. In November they watched Endurance sink. There would be no going back for anything they had left aboard.",
+      "As the southern autumn advanced in April 1916, the floes began to break up under the camp. Twenty-eight men took to three boats and landed on Elephant Island on 15 April. The beach was no harbour. They could move their camp to a different spot on the island, but a ship on a regular route was unlikely to pass. A party would have to take to the open sea to find help.",
+      "On the chart, the Falkland Islands were closer. Reaching them in a small boat meant sailing against the prevailing north-westerly wind. South Georgia lay more than eight hundred nautical miles away, in the track of the westerlies. They could expect to find people at the whaling stations on its eastern side. Shackleton chose that course and left Frank Wild in charge of the twenty-two men ashore. If help took longer than hoped, Wild would have to share out the remaining food while keeping a watch on the weather and the coast.",
+      "On 24 April, Shackleton and five companions set out in the James Caird. The boat carried water in casks and some ice to melt as a reserve. When the sky opened, Worsley took the Sun’s altitude with his sextant. During long stretches of cloud he kept the course by the last fix, compass and estimated distance. Miss a brief opening and the estimated position might be all he could put on the chart until the sky cleared again.",
+      "Meanwhile, Wild’s men rested two upturned boats across low walls. The shelter underneath was so dark that he sewed the glass lid of a chronometer box into the canvas wall. A strip of light made it possible for the men near the window to mend their clothes. When the weather grew milder, another difficulty appeared. Meltwater from the surrounding slopes crept up through the stones and into their sleeping bags.",
+      "The James Caird sighted South Georgia on 8 May. Surf was breaking over the rocks along the outer coast. Thirsty and tired, the men still had to find shelter for a landing. On 10 May they went through an opening in the reef and secured the boat in King Haakon Bay. Between them and the whaling stations were mountains and glaciers. Going back out meant trying to round the coast in a badly worn boat.",
+      "Shackleton, Worsley and Crean set out into the mountains. The other three stayed at the bay. On the last morning of the roughly thirty-six-hour crossing, Shackleton thought he had heard a steam whistle in the distance. They watched the clock. The station called its men to work at seven. This time the whistle sounded clearly. When the three reached Stromness, one of the first jobs was to send a boat back to the three men at the bay.",
+      "Reaching Elephant Island again took longer. Ice blocked three attempts. For the fourth, Chile provided the Yelcho under Luis Pardo. By 30 August the wind had made a temporary opening in the ice. Fog hid the shore, then lifted, and Worsley made out the camp under the snow. The men ran to the beach. Yelcho got all twenty-two aboard with the expedition records and a little essential equipment while the passage was still open. All twenty-eight people from Endurance had survived."
     ],
     "tasks": [
-      "Why did reaching dry land still leave the expedition in danger?"
+      "Draw the route and explain how the prevailing wind made South Georgia preferable to the closer Falkland Islands.",
+      "Keep separate records for the six men who landed in the bay and the three who walked to Stromness.",
+      "Work out how to drain the shelter and decide when to move the men, the records and the equipment that can be carried when the rescue boat arrives."
     ],
-    "dialogue": "Why did reaching dry land still leave the expedition in danger?",
+    "dialogue": "Yelcho is off the shore. You have a short time before the ice can close in again. Will you lead the party leaving camp, or take charge of the final count aboard?",
     "choices": [
       {
-        "action": "Up close",
-        "ending": "On the boat, Worsley needed brief glimpses of the sun to establish his position. A navigation error could have carried the crew past South Georgia into open ocean."
+        "action": "Lead the evacuation from the shore",
+        "ending": "Set an order from the shelter to the beach. The weakest men go first. The men carrying the records follow. The last group checks with Wild that everyone is out. The boat leaves while the way is open and the wet equipment can stay behind. Report to Yelcho’s captain that twenty-two people have left the shore."
       },
       {
-        "action": "In perspective",
-        "ending": "On Elephant Island, two overturned boats formed a shelter. The remaining men had to keep watch for a rescue ship without knowing whether their companions had reached land."
+        "action": "Complete the count aboard",
+        "ending": "Keep the earlier boat that went for three men in King Haakon Bay on a separate line. The new line records the twenty-two men from Elephant Island aboard Yelcho. Check each group as it comes in. Open the record for the three who walked to Stromness as well. You can confirm twenty-eight names and see that each man appears once."
       }
     ],
-    "source": "https://en.wikipedia.org/wiki/Imperial_Trans-Antarctic_Expedition",
+    "source": "https://www.gutenberg.org/ebooks/5199",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
     "genres": [],
     "sideQuest": {
-      "goal": "Mark the second crossing",
-      "action": "After landing on South Georgia, what still separated the rescuers from the whaling stations?",
+      "goal": "Keep the floor dry",
+      "action": "What lasting solution did the party find after the milder weather let meltwater into the shelter?",
       "investigation": {
-        "clue": "On a chart of the ocean the voyage seems to end at the coast. On a map of the island that very point is the beginning of a mountain crossing.",
+        "clue": "Each time the men bailed water out, it rose again beneath the stones. Emptying the floor helped for a time. Water coming down from the surrounding slopes still needed an outlet.",
         "options": [
-          "An open railway line",
-          "Mountains and glaciers"
+          "They walled up the entrance with stones",
+          "They opened part of a wall and dug a channel towards the sea"
         ],
         "answer": 1
       },
-      "discovery": "The small boat had reached the wrong side of the island for immediate help. Three men crossed the interior while their companions remained behind.",
+      "discovery": "Meltwater had come down from the slopes around the shelter. The channel took it out towards the beach. The watch could spend less time bailing with saucepans.",
       "consequences": [
-        "The men at the landing site still needed a boat to come around the coast. Their wait lasted beyond the arrival of the first party at the station.",
-        "The route to Elephant Island starts again at the whaling station. Reaching people with a ship was only the beginning of another rescue."
+        "Some of the people assigned to bail can now help at the beach. Stack the records and portable equipment on the dry floor and bring them to the boat after the men.",
+        "With the waiting groups under cover and off the wet floor, you can count arrivals without sending anyone back for equipment. The log is legible and the count aboard matches the last shore list."
       ]
     }
   },
