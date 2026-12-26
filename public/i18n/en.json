@@ -1277,49 +1277,54 @@
     "genre": "Survival",
     "year": 1919,
     "minutes": 35,
-    "summary": "In January 1919 a tank in Boston’s North End burst. A familiar ingredient flooded streets with enough force to damage an elevated railway.",
-    "cast": "Boston · North End",
-    "mechanic": "Pause after each scene. Record what you know at that point and discuss the next step before reading the outcome.",
+    "summary": "In 1919, a molasses tank burst in Boston’s North End. The flood shifted a firehouse off its foundations, taking away a landmark the rescue crews counted on. Sketch the waterfront and decide how the first help will reach the people waiting for it.",
+    "cast": "North End residents · USS Nantucket cadets · Engine Company 31 · Hugh W. Ogden",
+    "mechanic": "Play a neighbourhood volunteer. Record names separately from access routes. If you identify the damaged landmark in the side quest, correct your map before carrying out the final decision.",
     "scenes": [
-      "A huge steel tank stood beside the waterfront, storing molasses brought in by ship. Residents had noticed leaks before the disaster. A recent delivery had left the tank almost full. On 15 January, at lunchtime, people nearby heard a succession of sharp sounds.",
-      "The tank stood close to houses, a fire station and the elevated railway. From the street only a small part of its curved wall was visible at once. Above the heads of people passing on foot, the weight of the stored liquid pressed hardest against the lowest plates.",
-      "The steel shell opened and more than two million US gallons of molasses rushed out. The wave knocked buildings from their foundations and bent railway supports. Sailors from a nearby training ship joined firefighters and neighbours in the search for people trapped under debris.",
-      "Bits of timber and metal had travelled with the wave. A beam that appeared to be lying on the street might be resting on a wrecked cart or the roof of a collapsed building. Rescuers had to feel their way down through an opaque mass to find out.",
-      "As the liquid cooled it became harder to move through. Twenty-one people died. A long legal inquiry examined the construction of the tank and the company’s claim of sabotage. The auditor held the company responsible. Boston tightened oversight of construction projects."
+      "15 January 1919. Along Commercial Street in Boston, a large steel tank stored molasses unloaded from ships. People in the neighbourhood had seen dark streaks trickling down its side. The latest shipment had left it nearly full. Trains passed above the street and delivery wagons pulled in under the elevated tracks. There was little space between the tank and the houses where people went about their day.",
+      "Around lunchtime the tank gave way. Molasses surged into the street, carrying carts and broken lumber with it. Supports for the elevated railway bent. The firehouse of Engine Company 31 shifted off its foundations. From down the block you might still recognise a roof without being able to say which rooms or people were beneath it. In minutes, the street lost several of the landmarks anyone would have used to give directions.",
+      "The next morning’s paper carried Martin Clougherty’s story. His sister Teresa had just woken him upstairs at 534 Commercial Street when the house broke apart. Martin held on to the frame of his overturned bed and pulled Teresa up onto it. Both were taken to the Haymarket Relief Station. His mother, Bridget, died. An address gave those looking for the family a place to start. To find out what happened to each of the people who lived there, they had to follow different leads.",
+      "Cadets from the training ship USS Nantucket ran to help, along with firefighters and civilians. Some searched the wreckage while others carried the injured or held back crowds so people could work. Fragments of wood lay submerged. A brown surface that seemed clear could conceal part of a cart or a roof. As the air cooled, the molasses flowed less easily. Opening a route wide enough for a stretcher took longer.",
+      "Imagine keeping a list on a street corner that the flood spared. If someone says a member of a family has been rescued, ask for a name before you cross anyone off. When someone reports that a building has been searched, find out where the crew entered and which rooms they reached. A door marked on the old street plan might now lie metres away from the people you need to find.",
+      "The Boston Daily Globe and the Boston Post both reported eleven deaths the following morning. The confirmed toll eventually reached twenty-one. The date on the paper tells you when the reporters had that count. When you hear from a family still looking for someone, keep separate entries for people found, people taken to receive care and people who are still missing.",
+      "Crews washed the streets with salt water. Traffic eventually returned, and testimony about the tank’s earlier leaks outlasted the debris. In the proceedings that followed, the company blamed sabotage. Hugh W. Ogden, appointed by the court to examine the claims, found the operator responsible. A century later, archaeologists surveying the ground at Langone Park still had to compare historic maps and field readings to approximate where the tank had stood.",
+      "Go back to that first afternoon. Two jobs have reached your table beside the street. One is to guide a crew to the wreckage. The other is to trace where injured residents were taken, so their families can find them. The volunteer role and the two playable outcomes are fictional. What gets done first is up to you."
     ],
     "tasks": [
-      "Why were earlier reports of small leaks important after the tank collapsed?"
+      "Locate the tank, the elevated railway and the fire company’s building on your sketch of the waterfront.",
+      "Ask which entrances and rooms were checked whenever a building is reported searched.",
+      "Choose whether your first job is helping a search crew get through or tracing where people were taken for treatment."
     ],
-    "dialogue": "Why were earlier reports of small leaks important after the tank collapsed?",
+    "dialogue": "There is one volunteer available to go with you. Do you send them to guide the search crew or to help families find the injured?",
     "choices": [
       {
-        "action": "Up close",
-        "ending": "To residents, the dripping syrup had become a familiar sight. Their memories established that the structure had shown signs of trouble long before the final delivery."
+        "action": "Guide the search crew in",
+        "ending": "The volunteer draws a route to keep clear for the rescue crew, with a separate way back for people carrying stretchers. When the crew arrives, neighbours show where the search started. The crew still has to check on the ground which landmarks are usable."
       },
       {
-        "action": "In perspective",
-        "ending": "For investigators, pieces of steel and testimony from the street provided different kinds of evidence. Together they helped reconstruct a failure no one had filmed."
+        "action": "Trace the injured for their families",
+        "ending": "The volunteer finds out where each person brought out from the waterfront was taken for care. When a neighbour confuses two people with the same surname, an address and a destination go on each line. Families are sent down clear streets, though some still make a detour to the old meeting place marked on the sketch."
       }
     ],
-    "source": "https://en.wikipedia.org/wiki/Great_Molasses_Flood",
+    "source": "https://www.flickr.com/photos/boston_public_library/sets/72157624622085789/",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
     "genres": [],
     "sideQuest": {
-      "goal": "Date the warning signs",
-      "action": "Which observation came before the tank burst?",
+      "goal": "Identify the building that shifted",
+      "action": "What was the damaged building identified by the number 31 in the archive?",
       "investigation": {
-        "clue": "A dark streak down a tank looks insignificant beside a twisted steel beam. Place the two images in time order and the smaller mark takes on a different importance.",
+        "clue": "The note on one photograph gives a company number. A different photograph shows the bent supports of the elevated line. Which building had a company number in its name?",
         "options": [
-          "Small leaks in the tank",
-          "The destruction of the elevated railway structure"
+          "The firehouse",
+          "The elevated railway"
         ],
         "answer": 0
       },
-      "discovery": "The reports of leaks belonged to the everyday life of the neighbourhood. After the rupture they became evidence about the condition of the tank before the disaster.",
+      "discovery": "Engine Company 31 worked out of the firehouse. The flood shifted it off its foundations. Mark the former meeting point as a damaged building on your new sketch.",
       "consequences": [
-        "The account of a neighbour who saw a slow drip matters even if that person never saw the wave.",
-        "The investigation can now ask what the owners knew before the collapse. A photograph taken afterwards cannot answer that question on its own."
+        "You remove the firehouse from the directions. The crew uses a corner verified by neighbours to find its way, and a volunteer brings the stretchers through without looking for the old entrance to the firehouse.",
+        "You mark the new meeting point beside the firehouse on the sketch. Two families reach the list of people under care without having to turn back at the cordon. Their relatives’ names are now recorded with the places they were found or taken."
       ]
     }
   },
