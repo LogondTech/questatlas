@@ -1620,107 +1620,117 @@
   },
   {
     "id": "pompeii-casts",
-    "title": "Pompeii · Impressions in ash",
+    "title": "Pompeii · The space left in the ash",
     "category": "archaeology",
     "genre": "Archaeology",
     "year": 1748,
     "minutes": 40,
-    "summary": "Excavators in Pompeii found empty spaces in solid volcanic material. In 1863 a team used liquid plaster to recover the shapes that had left those spaces.",
-    "cast": "Giuseppe Fiorelli",
-    "mechanic": "Pause after each scene. Record what you know at that point and discuss the next step before reading the outcome.",
+    "summary": "In AD 79, pumice fell onto the roofs of Pompeii. Ash later preserved the outlines of people caught in the city. Compare a record from the excavation with a museum label, then decide what the evidence allows you to say about the people found in the House of the Golden Bracelet.",
+    "cast": "Pliny the Younger · Giuseppe Fiorelli · Pompeii excavation and conservation teams",
+    "mechanic": "Play the editor preparing the records. Mark whether each statement comes from the deposits, the record of the cast or genetic data. If you solve the side quest, add the correction about individuals 51 and 52 to your ending.",
     "scenes": [
-      "In AD 79 Mount Vesuvius buried parts of the Bay of Naples beneath falling pumice and hot volcanic material. At Pompeii, roofs collapsed under the accumulating weight. Fine ash settled around objects and people and hardened. Over time organic material decayed inside it.",
-      "A root, a wooden door and the folds of a garment could all leave their outlines in a deposit of fine ash. On the face of a trench, the first visible sign of a much larger impression might be a hole barely wide enough for a finger.",
-      "Excavations that began in 1748 exposed streets, houses and paintings. Workers sometimes broke into cavities containing bones. Giuseppe Fiorelli realised that the walls of a cavity might hold the impression of clothing and the position of a body even when the softer material was gone.",
-      "Removing the surrounding deposit would expose the bones and destroy the hollow space around them. To recover the surface of that space the excavators would have to keep the ash in place long enough for another material to take its shape.",
-      "In 1863 his team poured plaster into cavities and waited for it to set before removing the surrounding deposit. The casts preserved folds of cloth and details of posture. Later researchers used imaging to examine what remained inside without breaking the casts apart."
+      "AD 79. Across the bay at Misenum, Pliny the Younger saw a cloud rise and spread above Vesuvius. Years later, in letters to Tacitus, he described what people saw from the coast and what he learned about his uncle’s journey. His account is evidence for what happened around the bay. Finding out who was caught on a particular staircase in Pompeii takes a different kind of record.",
+      "Pumice and other volcanic fragments fell on Pompeii first. Some roofs gave way under the weight. Later in the eruption, flows carrying hot ash and gas moved through the city. Excavators can see deposits from different phases in different layers. A person found beneath the pumice and a person found in the ash above it could have been caught at different times and in different circumstances. Begin by looking at which layer lies over which.",
+      "Excavations began in 1748 and opened the houses again. A doorway and the objects found on its floor could be read together when their positions were recorded. Otherwise, a bracelet or a coin might survive as an attractive find without a record of whose remains it lay beside or in which layer it was found. Where an object came from became as much a part of the record as what it was.",
+      "In 1863, Giuseppe Fiorelli used plaster to take casts from voids in the hardened ash. After soft tissue decayed, the hardened material around it could remain like a mould. A plaster cast can therefore hold an outline preserved by the ash and some of the original bones. It is also a record of how nineteenth- or twentieth-century excavators opened the space and filled it.",
+      "In 1974, three people were identified at the foot of a staircase leading toward the garden and the ancient shore in what is now called the House of the Golden Bracelet. Another child was found a few metres away. One adult wore a gold bracelet. A small child was close to that adult’s hip. Visitors were told they were seeing a mother and child. The excavation record gave the positions of two people and the location of a piece of jewellery.",
+      "In a conservation programme that began in 2015, some of the casts were examined with imaging. None of the 26 casts examined in that group contained a complete skeleton. Some held supports that had been inserted later. What happened on the outside of a cast could have a different history from what happened to the bones inside it. Give the entry three separate dates: the eruption, the excavation or casting, and the latest examination.",
+      "Research published in 2024 compared DNA data from adult 52 and child 51 in the House of the Golden Bracelet. It identified the adult as genetically male and found no close biological relationship between the two. Their proximity remains an observation from the excavation. The record cannot tell us how they knew each other, whether one was trying to protect the other or exactly why they were together in those moments.",
+      "Two documents are in front of you in the archive. One could become a page explaining the eruption layers and how a cast is made. The other gives you the means to correct the old label for the group from the House of the Golden Bracelet. Your role between excavation and museum and both endings are fictional. The cast-making, locations and recent scientific study are documented."
     ],
     "tasks": [
-      "What can the outline of a body show, and what can it never tell us about a person?"
+      "Draw the pumice and the overlying ash as separate layers. Explain what Pliny’s evidence can show about the bay and why it leaves this household unresolved.",
+      "Distinguish the outline preserved in plaster, the surviving bones and supports added later.",
+      "Choose what to deliver first, a page on layers and casts or an updated label for the House of the Golden Bracelet."
     ],
-    "dialogue": "What can the outline of a body show, and what can it never tell us about a person?",
+    "dialogue": "There is one printed page for the visitors. Will you show how ash preserved an outline or update the record for the people long described as one family?",
     "choices": [
       {
-        "action": "Up close",
-        "ending": "A cast can record the position in which material hardened around someone. It cannot establish their name or their final thoughts."
+        "action": "Prepare the page on layers and casts",
+        "ending": "The page presents pumice, ash and plaster in separate places. Visitors can see how the void at the foot of the stairs could be turned into a cast. A record number at the bottom takes them to the file that still needs to be updated about the relationship between the people."
       },
       {
-        "action": "In perspective",
-        "ending": "A street plan places each find in relation to doors, roads and shelters. That context can help researchers study movement through the city without inventing individual stories."
+        "action": "Update the House of the Golden Bracelet label",
+        "ending": "Visitors see entries for an adult, a child and a bracelet. The old label survives in the archive with its date. A reader can trace when the family interpretation was made and what observations the updated version is based on."
       }
     ],
-    "source": "https://en.wikipedia.org/wiki/Pompeii",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11627482/",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
     "genres": [],
     "sideQuest": {
-      "goal": "Examine the inside of a cast",
-      "action": "What lets a researcher inspect the interior without cutting the plaster?",
+      "goal": "Read the evidence about individuals 51 and 52",
+      "action": "What did the 2024 study find about the biological relationship between adult 52 and child 51?",
       "investigation": {
-        "clue": "A hollow in the deposit has two histories. One begins during the eruption. The other begins centuries later when an excavator pours liquid plaster into the space.",
+        "clue": "The findspots and the bracelet gave rise to the old interpretation. The study compared genetic evidence from skeletal material found in the casts.",
         "options": [
-          "An imaging scan",
-          "A measurement of the outer surface alone"
+          "The adult was genetically male and no close biological relationship to the child was found",
+          "The bracelet and the poses confirmed that the adult was the child’s mother"
         ],
         "answer": 0
       },
-      "discovery": "The outside records a cavity left in hardened material. A scan can distinguish surviving remains from the plaster that later occupied the empty space.",
+      "discovery": "The DNA evidence identified individual 52 as genetically male and found no close biological relationship to child 51. Their relationship in life remains unknown.",
       "consequences": [
-        "The apparent shape of a sleeve and the position of a bone are observations made by different methods.",
-        "An exhibition can now show the limits of a reconstruction. Posture alone cannot establish the relationships between two people found together."
+        "You link records 51 and 52 to the foot of the staircase in the section drawing. Visitors can see from two records how the ash preserved the positions and why those positions cannot establish a biological relationship.",
+        "You cite the 2024 study and the numbers 51 and 52 on the label. A visitor can trace the evidence that changed the old family interpretation. The new wording leaves their social relationship open."
       ]
     }
   },
   {
     "id": "antikythera-mechanism",
-    "title": "Antikythera · Gears in a shipwreck",
+    "title": "Antikythera · When the pointer comes round",
     "category": "archaeology",
     "genre": "Archaeology",
     "year": 1901,
     "minutes": 20,
-    "summary": "Among statues recovered from a Greek shipwreck was a corroded lump of bronze. A small toothed wheel changed the question everyone was asking about it.",
-    "cast": "Valerios Stais",
-    "mechanic": "Pause after each scene. Record what you know at that point and discuss the next step before reading the outcome.",
+    "summary": "The bronze lifted from the wreck looked little like a clock. A century after someone in Athens noticed its teeth, scans made it possible to study a small time correction beside an eclipse dial. Compare the broken surfaces and decide how to show what happens on the next cycle.",
+    "cast": "Sponge divers from Symi · Spyridon Stais · Charalambos Karakalos · Derek de Solla Price · Mary Zafeiropoulou",
+    "mechanic": "Play a researcher preparing the museum record. Keep visible letters, counted teeth and conjectural parts in separate entries. If you complete the side quest, show the time correction in the ending you choose.",
     "scenes": [
-      "Around 1900 sponge divers found a wreck off the island of Antikythera. The recovery brought marble and bronze sculptures to Athens. In 1902 archaeologist Valerios Stais noticed a gear in one of the less spectacular fragments. Much of the mechanism remained hidden inside layers of corrosion.",
-      "An isolated wheel could tell a researcher the size of its teeth. A pair still in contact could reveal something much more useful. Count the teeth on both and it becomes possible to calculate how many turns of one wheel would move the other through a full circle.",
-      "Researchers could see inscriptions and parts of dials but could not safely pull the fragments apart. Decades later radiographs revealed overlapping wheels. In 2005 a research team used high resolution X-ray scans to separate the layers virtually and read lettering buried beneath the surface.",
-      "The fragments also carried instructions. Short words beside the scales helped identify what a pointer had once indicated. A proposed arrangement of wheels could now be checked against both the available space inside the case and the text on the outside.",
-      "The gears linked cycles of the Moon and Sun to calendar displays and predictions of eclipses. A person turning the mechanism could explore dates far beyond a single lifetime. Missing parts still leave room for competing reconstructions of the front display."
+      "In the spring of 1900, sponge divers from Symi found a wreck off Antikythera. A recovery operation began that autumn and brought marble and bronze statues to Athens. The fragments of the Mechanism probably came up in the summer of 1901. Among pieces recognisable as parts of statues, a lump of bronze with a thick, uneven surface was easy to pass over.",
+      "The Antikythera Mechanism Research Project’s chronology credits Spyridon Stais with recognising the mechanism in May 1902. Along an edge he could see a row of teeth from a gear. Prying the mass apart would risk losing the position of teeth and pieces of writing that were held together by corrosion. The early record had to begin with the shape of what was visible and the few characters that could be read.",
+      "In 1971 and 1972 Charalambos Karakalos took radiographs of the fragments. Derek de Solla Price used the images to investigate the gearing. On one view the edges of two wheels might overlap. To find out whether the wheels could have meshed, it mattered which planes their teeth occupied and how far apart their centres lay. A line on a single image was a place to start looking.",
+      "In 2005 Mary Zafeiropoulou catalogued seven large lettered fragments and seventy-five small numbered ones. That year, a team recorded the remains under light from different directions to bring out fine surface details. X-ray tomography showed layers inside the pieces. A stroke that could not be read on the surface might continue in another slice. Giving each image a fragment number, a side and an orientation made it possible for another reader to revisit that observation.",
+      "At the back are two dials that answer different questions. The upper Metonic calendar dial arranged 235 lunar months over nineteen years in a five-turn spiral. The lower Saros dial carried 223 lunar months over four turns and marked some months with solar or lunar eclipse possibilities. The numbers look close until you try to put a pointer on the right month. Start by asking whether you want the month of the calendar or a month in which an eclipse might occur.",
+      "Inside the Saros spiral is a smaller dial. When one Saros is over, similar eclipse conditions can recur at a different time of day. One cycle is about eight hours longer than a whole number of days. The subsidiary Exeligmos dial gave time corrections of eight and sixteen hours in successive cycles. An eclipse mark offered a possibility. A person would still have to ask whether it could be seen from where they stood.",
+      "Inscriptions on the back and modern models make it possible to demonstrate the rear dials. What happened at the front is harder to reconstruct, with inscriptions and limited gear evidence to go on for possible displays of the planets. A reconstruction published in 2021 is one proposal. A model can turn even when some of its working parts are modern inferences. Give those parts distinct entries from parts that can actually be seen in the bronze.",
+      "You have a drawing of the dials and a working model. You can show a visitor what repeats after 223 months, or complete an archive sheet marking which readings survive and which parts had to be proposed. Your catalogue role and both endings are fictional. The recovery, the fragments in Athens and the study of the dials are documented."
     ],
     "tasks": [
-      "How would you test a proposed arrangement of gears without disturbing the original bronze?"
+      "Separate the teeth noticed in 1902 from the layers revealed by the later scans.",
+      "Put the 235 months of the Metonic scale and the 223 of the Saros on their respective dials. Write down what each dial shows.",
+      "Choose one first delivery, a demonstration with the moving model or an archive sheet that identifies the surviving evidence."
     ],
-    "dialogue": "How would you test a proposed arrangement of gears without disturbing the original bronze?",
+    "dialogue": "There is time to turn the pointer once more. Do you show a visitor how it goes round or record how you verified a reading?",
     "choices": [
       {
-        "action": "Up close",
-        "ending": "Counting the surviving teeth gives a constraint on how quickly two connected wheels could turn. A beautiful reconstruction can still fail that test."
+        "action": "Demonstrate the eclipse dial on a model",
+        "ending": "The visitor follows the month marks on the Saros spiral and sees the month in which an eclipse possibility repeats. You stop after the large pointer comes round. The explanation of what happens to the time of day remains in the notes on the small inner dial."
       },
       {
-        "action": "In perspective",
-        "ending": "The inscriptions function like fragments of instructions. A label describing an eclipse can connect a mechanical ratio to an event visible in the sky."
+        "action": "Complete the evidence sheet for the fragments",
+        "ending": "The archive lists letters legible on the rear spiral separately from parts supplied in the model. The next researcher can check the preserved surface against the photographs and scans. To see how the time correction works, they will still have to examine the small dial."
       }
     ],
-    "source": "https://en.wikipedia.org/wiki/Antikythera_mechanism",
+    "source": "https://www.antikythera-mechanism.gr/history",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
     "genres": [],
     "sideQuest": {
-      "goal": "Test the proposed gears",
-      "action": "Where can a newly made wheel be turned without risking the surviving fragments?",
+      "goal": "Find the time difference after a Saros",
+      "action": "What correction did the small Exeligmos dial add after one more Saros cycle?",
       "investigation": {
-        "clue": "On a still drawing almost any pair of wheels can look convincing. Turn the handle through a complete cycle and a small error begins to accumulate.",
+        "clue": "The large pointer comes back after 223 lunar months, but a Saros is longer than a whole number of days. The smaller dial keeps track of the extra time, about a third of a day.",
         "options": [
-          "Inside the corroded original",
-          "In a working model"
+          "One additional lunar month on the back dial",
+          "About eight hours"
         ],
         "answer": 1
       },
-      "discovery": "One extra tooth changes the time a pointer takes to return. A model makes that error visible over many turns without putting pressure on ancient metal.",
+      "discovery": "One Saros leaves about eight extra hours. The smaller dial carries eight- and sixteen-hour corrections for successive Saros cycles. Whether an eclipse can be seen depends on the observer’s location as well as the time.",
       "consequences": [
-        "A reconstruction that fits the case must also move its pointers to the right places at the right time.",
-        "Two models may agree about eclipses and still disagree about missing parts. Your demonstration keeps both possibilities visible."
+        "Once the large pointer comes round, you show the smaller dial. The visitor can see why the same eclipse mark calls for a time about eight hours later in the next cycle. They read the month mark and the correction separately.",
+        "You attach separate images of the month mark on the Saros spiral and the time correction on the small dial. The next researcher can check both readings together without treating the original hour estimate as a precise modern forecast."
       ]
     }
   },
