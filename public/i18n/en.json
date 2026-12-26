@@ -750,49 +750,55 @@
     "genre": "Space",
     "year": 2022,
     "minutes": 40,
-    "summary": "A spacecraft struck a small asteroid while telescopes watched from Earth. The important measurement was how soon the next shadow appeared.",
-    "cast": "NASA · DART",
-    "mechanic": "Pause after each scene. Record what you know at that point and discuss the next step before reading the outcome.",
+    "summary": "The image from DART’s camera broke off in the middle of a transmission as it closed in on Dimorphos. The observers on Earth were just getting started. By watching two asteroids pass in front of one another, they would work out how much sooner the smaller one completed its orbit.",
+    "cast": "The DART flight team, the Italian LICIACube team and the astronomers working with optical telescopes and radar. The players keep separate records so they can compare the results.",
+    "mechanic": "Your practice lightcurve has three events. A dip of type A is recorded at 20:10, a dip of type B at 01:51 and a second dip of type A at 07:33. The two morning times belong to the next day. Match two dips of the same type to find a complete orbit.",
     "scenes": [
-      "Dimorphos circles a larger asteroid called Didymos. Before the experiment, astronomers timed the changes in brightness as one body passed in front of the other. Each circuit took about 11 hours and 55 minutes. Neither object posed a danger to Earth.",
-      "From Earth the two bodies usually appeared as one point of light. When one crossed in front of the other, the point dimmed. Astronomers timed those dips over many nights. They needed a reliable clock before anyone could tell how much the impact had changed its rhythm.",
-      "On 26 September 2022 the DART spacecraft approached the pair. Its camera could distinguish the smaller target only late in the approach. The onboard navigation system selected Dimorphos and steered toward it. The final image stopped halfway through transmission.",
-      "The last complete picture resolved individual boulders on the smaller body. In the control room the stream of images had ended precisely where the experiment really began. Now the useful cameras were on another spacecraft nearby and at observatories millions of kilometres away.",
-      "A plume of debris spread into space. Over the following days observers measured the returning dips in brightness. The initial result announced in October was a reduction of about 32 minutes in the orbital period. The smaller asteroid was completing its circuit sooner."
+      "Didymos and the smaller Dimorphos circling it usually looked like a single point of light through an optical telescope on Earth. The brightness changed over the course of a night. At certain times it dipped because one body was obscuring the other. The observers logged those dips. The time from one dip to the very next, however, could be only part of an orbit.",
+      "Before impact, the team combined measurements from many nights. Didymos was also turning on its axis, and its irregular shape meant that the light it reflected changed. The astronomers had to pick the recurring pattern of the mutual events out of those faster variations. They established that Dimorphos took about eleven hours and fifty-five minutes to go around Didymos. The two asteroids posed no collision threat to Earth.",
+      "On 26 September 2022, DART’s camera resolved the bodies separately as it drew closer. In the last complete frame you could pick out individual boulders on Dimorphos. Only part of the next transmission made it back. The flight team could fill in the entry for the last image. The entry for the new period would have to wait for observations from the ground.",
+      "The Italian LICIACube, which had separated from DART earlier, flew past the pair after the collision. Its pictures showed the first shape of the material that had risen from the surface. Hubble watched it spread across a much wider area over hours and days. What had first opened out into a cone took on new shapes as the pull of Didymos and pressure from sunlight acted on the debris.",
+      "The combined light measured from the ground also changed. Shortly after impact, dust added to the brightness of the pair. The observers waited for the mutual events to reappear in the following nights. If one telescope caught only the start of a dip, an observatory at another longitude might record the next passage. The team collected enough data to compare the returning dips with the lightcurve from before the collision.",
+      "About twelve hours after impact, the Goldstone radar detected Dimorphos in the returning signal for the first time. A small echo sat alongside the stronger signal from Didymos. The first estimate from that observation was a decrease of thirty-six minutes, but its uncertainty was fifteen minutes. More echoes from more nights would help narrow that range.",
+      "On 11 October NASA announced the first result. An orbit that had lasted about eleven hours and fifty-five minutes now took eleven hours and twenty-three minutes. The initial estimate put the reduction at thirty-two minutes, with an uncertainty of roughly two minutes. Put the uncertainty beside the number in your log. A later analysis with more observations could narrow the interval.",
+      "In the study published in 2023, the researchers used new lightcurve and radar observations. The optical telescopes had measured the changes in brightness. Observations at Goldstone and Green Bank used radio echoes from the asteroids. One analysis used the lightcurves alone. The other combined the timings of the mutual events with radar and positions measured in DART’s approach images. Both put the reduction at about thirty-three minutes, with a one-minute uncertainty. The extra minute lay within the uncertainty of the first result.",
+      "The researchers could also estimate how much the expelled material contributed to the change. As debris left the surface in one direction, the recoil gave Dimorphos an extra push in the other. LICIACube and Hubble allowed the team to follow the material. The optical lightcurves and radar echoes tracked the orbit. Put the two results on different pages in the report for a future test."
     ],
     "tasks": [
-      "What observation could distinguish a spectacular collision from a measurable change of orbit?"
+      "Write down the time between the A dips and explain why the interval between A and B is different.",
+      "Write out the uncertainty range for the initial thirty-two-minute decrease and compare the later thirty-three-minute value with it.",
+      "Identify what each record measured. Include the nearby images, the wider Hubble record, the ground-based lightcurves and the radar echoes."
     ],
-    "dialogue": "What observation could distinguish a spectacular collision from a measurable change of orbit?",
+    "dialogue": "Your report is ready to go to the observers. Will the first page show the timings that reproduce the new period, or the pictures that help explain the extra push from the debris?",
     "choices": [
       {
-        "action": "Up close",
-        "ending": "In the last photographs, individual rocks filled the frame. Those images established where the spacecraft had struck but could not establish the new orbit."
+        "action": "Establish the new orbital period",
+        "ending": "Draw a line from the evening dip of type A to the next morning’s dip of type A. They are eleven hours and twenty-three minutes apart. Put the later analysis, with its radar data, on the next page. Another observatory can use your times to reproduce the calculation and see how the first range of uncertainty included the value in the later study."
       },
       {
-        "action": "In perspective",
-        "ending": "The telescopes recorded a change in timing. Material thrown out by the impact gave the asteroid an additional push, increasing the effect of the collision."
+        "action": "Show how the ejecta contributed",
+        "ending": "Put LICIACube’s close view before the wider record from Hubble. Mark the direction in which the material left the surface, then the opposite direction of the extra push on Dimorphos. Add a reference to the table where the period is calculated. A reader can see how the material in the pictures contributes to the measured change in orbit."
       }
     ],
-    "source": "https://en.wikipedia.org/wiki/Double_Asteroid_Redirection_Test",
+    "source": "https://science.nasa.gov/mission/dart/",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
     "genres": [],
     "sideQuest": {
-      "goal": "Read the clock in the starlight",
-      "action": "Which measurement tests whether the orbit changed?",
+      "goal": "Find a complete orbit",
+      "action": "What marks the end of a complete orbit beginning with the type A dip at 20:10?",
       "investigation": {
-        "clue": "A single point of light in a telescope can hide two moving bodies. The trick is to keep watching after the dust has spoiled the view.",
+        "clue": "A and B are two different kinds of mutual event. Midnight starts a new day. The next A marks the return of the same arrangement of the two bodies.",
         "options": [
-          "The brightness of a single photograph",
-          "The interval between repeated dips in brightness"
+          "The type B dip at 01:51",
+          "The next day’s type A dip at 07:33"
         ],
         "answer": 1
       },
-      "discovery": "Each time one body passed in front of the other, the combined light changed. Repeated observations made it possible to time an orbit even from a great distance.",
+      "discovery": "From 20:10 to midnight is three hours and fifty minutes. From midnight to 07:33 is seven hours and thirty-three minutes. That gives eleven hours and twenty-three minutes. Using different kinds of dip would give you only part of the orbit.",
       "consequences": [
-        "The last camera frame marks the end of the flight. The next entry in your record comes from a telescope that survived the collision.",
-        "An observer can repeat the timing test on a later night. A spectacular cloud of debris alone could never supply that comparison."
+        "Keep the type B dip in your table with its own label. The next observatory can reproduce the calculation and see which interval covered only part of an orbit.",
+        "Beside the pictures, explain that eleven hours and twenty-three minutes represents the period after impact in the practice table. Give the dust images and the period their own labels so a reader can tell what each shows."
       ]
     }
   },

@@ -750,49 +750,55 @@
     "genre": "Raumfahrt",
     "year": 2022,
     "minutes": 40,
-    "summary": "Ein Raumschiff traf einen kleinen Asteroiden, während Teleskope von der Erde aus zusahen. Das wichtige Maß war, wie schnell der nächste Schatten erschien.",
-    "cast": "NASA · DART",
-    "mechanic": "Haltet nach jeder Szene inne. Notiert, was ihr bis dahin wisst, und besprecht den nächsten Schritt, bevor ihr den Ausgang lest.",
+    "summary": "Als sich DART Dimorphos näherte, brach die Übertragung eines Kamerabildes mitten im Bild ab. Für die Beobachter auf der Erde begann die Arbeit. Sie wollten messen, wie viel früher der kleinere Asteroid seinen Umlauf beendete, indem sie auf die gegenseitigen Bedeckungen der beiden Körper achteten.",
+    "cast": "Die DART-Flugleitung, das italienische LICIACube-Team und die Astronomen an optischen Teleskopen und Radaranlagen. Die Spieler führen getrennte Protokolle, um die Ergebnisse vergleichen zu können.",
+    "mechanic": "Die Lichtkurve im Spiel zeigt drei Ereignisse. Um 20:10 Uhr tritt ein Einbruch vom Typ A auf, um 01:51 einer vom Typ B und um 07:33 ein zweiter vom Typ A. Die beiden Morgenzeiten gehören zum nächsten Tag. Paart zwei gleichartige Einbrüche, um einen ganzen Umlauf zu messen.",
     "scenes": [
-      "Dimorphos umkreist einen größeren Asteroiden namens Didymos. Vor dem Experiment haben Astronomen die Helligkeitsänderungen zeitlich festgelegt, wenn ein Körper vor dem anderen vorbeizog. Jede Runde dauerte etwa 11 Stunden und 55 Minuten. Keines der beiden Objekte stellte eine Gefahr für die Erde dar.",
-      "Von der Erde aus erschienen die beiden Körper normalerweise als ein einziger Lichtpunkt. Als einer vor dem anderen kreuzte, wurde der Punkt dunkler. Astronomen haben diese Einbrüche über viele Nächte hinweg zeitlich gemessen. Sie brauchten eine zuverlässige Uhr, bevor irgendjemand sagen konnte, wie stark der Aufprall seinen Rhythmus verändert hatte.",
-      "Am 26. September 2022 näherte sich die Raumsonde DART dem Paar. Seine Kamera konnte das kleinere Ziel erst spät im Anflug erkennen. Das Bordnavigationssystem wählte Dimorphos aus und steuerte darauf zu. Das endgültige Bild stoppte mitten in der Übertragung.",
-      "Das letzte vollständige Bild löste einzelne Felsbrocken auf dem kleineren Körper auf. Im Kontrollraum endete der Bilderstrom genau dort, wo das Experiment eigentlich begann. Jetzt befanden sich die nützlichen Kameras auf einem anderen Raumschiff in der Nähe und in Millionen Kilometer entfernten Observatorien.",
-      "Eine Trümmerwolke breitete sich im Weltraum aus. In den folgenden Tagen maßen Beobachter die wiederkehrenden Helligkeitseinbrüche. Das erste im Oktober bekannt gegebene Ergebnis war eine Verkürzung der Umlaufdauer um etwa 32 Minuten. Der kleinere Asteroid vollendete seinen Umlauf früher."
+      "Didymos und sein kleiner Begleiter Dimorphos erschienen im Teleskop auf der Erde meist als ein einziger Lichtpunkt. Im Lauf einer Nacht änderte sich dessen Helligkeit. Wenn einer der Körper den anderen verdeckte, fiel sie ab. Die Beobachter hielten diese Einbrüche fest. Der Abstand vom einen Einbruch zum unmittelbar nächsten konnte allerdings nur einen Teil des Umlaufs abdecken.",
+      "Vor dem Einschlag führte das Team Messungen aus vielen Nächten zusammen. Didymos drehte sich auch um seine eigene Achse. Seine unregelmäßige Form veränderte die Menge an reflektiertem Licht. Die Astronomen mussten das wiederkehrende Muster der Bedeckungen aus diesen schnelleren Schwankungen herauslesen. Sie bestimmten die Umlaufdauer von Dimorphos auf ungefähr elf Stunden und fünfundfünfzig Minuten. Keiner der beiden Asteroiden drohte mit der Erde zusammenzustoßen.",
+      "Am 26. September 2022 konnte DARTs Kamera die beiden Körper im Anflug einzeln erkennen. Im letzten vollständigen Bild waren einzelne Felsbrocken auf Dimorphos zu sehen. Von der nächsten Aufnahme kam nur ein Teil auf der Erde an. Im Protokoll der Flugleitung ließ sich das letzte Bild eintragen. Für die neue Umlaufzeit war die Beobachtung von der Erde aus nötig.",
+      "Das italienische LICIACube hatte sich vorher von DART getrennt und flog nach dem Einschlag an den beiden Asteroiden vorbei. Seine Bilder zeigten die erste Form des Materials, das von der Oberfläche aufstieg. Hubble verfolgte die Ausbreitung über ein viel größeres Gebiet hinweg, über Stunden und Tage. Das Material breitete sich zunächst in einem Kegel aus. Unter der Anziehung von Didymos und dem Druck des Sonnenlichts bildeten sich mit der Zeit andere Formen.",
+      "Auch das von der Erde aus gemessene Gesamtlicht änderte sich. Kurz nach dem Einschlag erhöhte der Staub die Helligkeit des Paars. Die Beobachter warteten darauf, dass die Bedeckungen in den folgenden Nächten wieder zu erkennen waren. Sah ein Teleskop nur den Beginn eines Einbruchs, konnte ein Observatorium auf einem anderen Längengrad den nächsten Durchgang erfassen. Das Team sammelte genug Daten, um die wiederkehrenden Einbrüche mit der Lichtkurve vor dem Einschlag zu vergleichen.",
+      "Ungefähr zwölf Stunden nach dem Einschlag erkannte das Goldstone-Radar Dimorphos zum ersten Mal im zurückkehrenden Signal. Neben dem stärkeren Signal von Didymos erschien ein kleines Echo. Die erste Schätzung ergab eine Verkürzung um sechsunddreißig Minuten bei fünfzehn Minuten Unsicherheit. Weitere Echos aus anderen Nächten würden die Spanne verkleinern.",
+      "Am 11. Oktober gab die NASA ein erstes Ergebnis bekannt. Aus einer Umlaufzeit von rund elf Stunden und fünfundfünfzig Minuten waren elf Stunden und dreiundzwanzig Minuten geworden. Die erste Auswertung ergab eine Verkürzung um zweiunddreißig Minuten bei etwa zwei Minuten Unsicherheit. Schreibt die Unsicherheit zur Zahl in euer Protokoll. Mit mehr Beobachtungen lässt sich die Spanne später eingrenzen.",
+      "Für die 2023 veröffentlichte Studie verwendeten die Forscher neue Lichtkurven und Radarbeobachtungen. Optische Teleskope erfassten die Helligkeitsänderungen. Die Anlagen in Goldstone und Green Bank zeichneten von den Asteroiden zurückgeworfene Funkwellen auf. Eine Auswertung verwendete nur die Lichtkurven. Die andere kombinierte die Zeiten der Bedeckungen mit Radardaten und den in DARTs Anflugbildern gemessenen Positionen. Beide ergaben eine Verkürzung um rund dreiunddreißig Minuten bei einer Minute Unsicherheit. Die zusätzliche Minute lag innerhalb der Unsicherheit des ersten Ergebnisses.",
+      "Damit ließ sich auch abschätzen, wie viel das ausgeworfene Material zur Bahnänderung beigetragen hatte. Während Trümmer in die eine Richtung von der Oberfläche wegflogen, gab ihr Rückstoß Dimorphos einen zusätzlichen Schub in die andere. LICIACube und Hubble erfassten die Trümmer. Die optischen Lichtkurven und Radarechos zeichneten den Umlauf nach. Haltet beides auf getrennten Seiten für den Bericht an das nächste Testteam fest."
     ],
     "tasks": [
-      "Welche Beobachtung könnte eine spektakuläre Kollision von einer messbaren Änderung der Umlaufbahn unterscheiden?"
+      "Berechnet die Zeit zwischen den beiden A-Ereignissen und erklärt den Unterschied zum Abstand zwischen A und B.",
+      "Schreibt die Unsicherheitsspanne der anfänglichen Verkürzung um zweiunddreißig Minuten auf und vergleicht sie mit dem späteren Wert von dreiunddreißig Minuten.",
+      "Vermerkt bei jeder Beobachtung, was sie misst. Berücksichtigt die Nahaufnahmen, Hubbles größere Ansicht, die Lichtkurven und die Radarechos."
     ],
-    "dialogue": "Welche Beobachtung könnte eine spektakuläre Kollision von einer messbaren Änderung der Umlaufbahn unterscheiden?",
+    "dialogue": "Euer Bericht geht an die Beobachter. Soll auf der ersten Seite die Rechnung für die neue Umlaufzeit stehen oder die Bildfolge, die den zusätzlichen Schub durch die Trümmer erklärt?",
     "choices": [
       {
-        "action": "Aus der Nähe",
-        "ending": "Auf den letzten Fotos füllten einzelne Steine den Rahmen. Diese Bilder stellten fest, wo das Raumschiff eingeschlagen hatte, konnten jedoch die neue Umlaufbahn nicht bestimmen."
+        "action": "Die neue Umlaufzeit belegen",
+        "ending": "Ihr verbindet den A-Einbruch vom Abend mit dem vom nächsten Morgen. Dazwischen liegen elf Stunden und dreiundzwanzig Minuten. Auf der nächsten Seite fügt ihr die spätere Auswertung mit den Radardaten hinzu. Ein anderes Observatorium kann die Rechnung mit denselben Zeiten wiederholen und sehen, wie der spätere Wert in die erste Unsicherheitsspanne passt."
       },
       {
-        "action": "Im Zusammenhang",
-        "ending": "Die Teleskope registrierten eine zeitliche Änderung. Durch den Einschlag herausgeschleudertes Material gab dem Asteroiden einen zusätzlichen Schub und verstärkte so die Wirkung der Kollision."
+        "action": "Den Beitrag des ausgeworfenen Materials zeigen",
+        "ending": "Vor die weiteren Hubble-Bilder setzt ihr die Nahaufnahme von LICIACube. Am ersten Kegel markiert ihr, in welche Richtung das Material von der Oberfläche flog. In der Gegenrichtung zeichnet ihr den zusätzlichen Schub auf Dimorphos ein. Danach verweist ihr auf die Tabelle mit der Umlaufzeit. Die Leser können die Trümmer auf den Bildern mit der gemessenen Bahnänderung verbinden."
       }
     ],
-    "source": "https://en.wikipedia.org/wiki/Double_Asteroid_Redirection_Test",
+    "source": "https://science.nasa.gov/mission/dart/",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
     "genres": [],
     "sideQuest": {
-      "goal": "Lesen Sie die Uhr im Sternenlicht ab",
-      "action": "Welche Messung prüft, ob sich die Umlaufbahn verändert hat?",
+      "goal": "Einen ganzen Umlauf messen",
+      "action": "Welches Ereignis schließt den ganzen Umlauf ab, der mit dem A-Einbruch um 20:10 Uhr beginnt?",
       "investigation": {
-        "clue": "Ein einzelner Lichtpunkt in einem Teleskop kann zwei sich bewegende Körper verbergen. Der Trick besteht darin, weiter zu beobachten, nachdem der Staub die Sicht beeinträchtigt hat.",
+        "clue": "A und B bezeichnen verschiedene Bedeckungen. Um Mitternacht beginnt ein neuer Tag. Beim nächsten A ist die Anordnung der beiden Körper wieder dieselbe.",
         "options": [
-          "Die Helligkeit eines einzelnen Fotos",
-          "Das Intervall zwischen wiederholten Helligkeitseinbrüchen"
+          "Der B-Einbruch um 01:51 Uhr",
+          "Der A-Einbruch am nächsten Tag um 07:33 Uhr"
         ],
         "answer": 1
       },
-      "discovery": "Jedes Mal, wenn ein Körper vor dem anderen vorbeizog, veränderte sich das kombinierte Licht. Durch wiederholte Beobachtungen war es möglich, eine Umlaufbahn auch aus großer Entfernung zeitlich zu bestimmen.",
+      "discovery": "Von 20:10 Uhr bis Mitternacht sind es drei Stunden und fünfzig Minuten. Bis 07:33 Uhr kommen sieben Stunden und dreiunddreißig Minuten hinzu. Das ergibt elf Stunden und dreiundzwanzig Minuten. Verschiedene Arten von Einbrüchen würden nur einen Teil des Umlaufs erfassen.",
       "consequences": [
-        "Das letzte Kamerabild markiert das Ende des Fluges. Der nächste Eintrag in Ihrer Akte stammt von einem Teleskop, das die Kollision überlebt hat.",
-        "Ein Beobachter kann den Timing-Test an einem späteren Abend wiederholen. Eine spektakuläre Trümmerwolke allein könnte diesen Vergleich niemals liefern."
+        "Lasst den B-Einbruch mit seiner eigenen Bezeichnung in der Tabelle stehen. Das nächste Observatorium kann eure Rechnung wiederholen und erkennen, welches Intervall nur einen Teil des Umlaufs abdeckt.",
+        "Neben die Bildfolge schreibt ihr, dass elf Stunden und dreiundzwanzig Minuten in der Spieltabelle die Umlaufzeit nach dem Einschlag darstellen. Beschriftet Staubbilder und Zeitmessung getrennt, damit erkennbar bleibt, welche Beobachtung welchen Befund liefert."
       ]
     }
   },

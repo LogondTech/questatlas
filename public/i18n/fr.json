@@ -750,49 +750,55 @@
     "genre": "Espace",
     "year": 2022,
     "minutes": 40,
-    "summary": "Un vaisseau spatial a heurté un petit astéroïde alors que des télescopes observaient depuis la Terre. La mesure importante était la rapidité avec laquelle l’ombre suivante apparaissait.",
-    "cast": "NASA · DART",
-    "mechanic": "Après chaque scène, notez ce que vous savez et discutez de la suite avant de lire le dénouement.",
+    "summary": "La dernière image de DART s’est interrompue en cours de transmission à l’approche de Dimorphos. Sur Terre, le travail des observateurs commençait. En suivant les passages des deux astéroïdes l’un devant l’autre, ils allaient mesurer de combien le plus petit avait raccourci son tour.",
+    "cast": "L’équipe de vol de DART, le groupe italien de LICIACube et les astronomes des télescopes optiques et des radars. Les joueurs tiennent des relevés distincts pour comparer les résultats.",
+    "mechanic": "La courbe d’exercice comporte trois événements. Un creux de type A se produit à 20 h 10, un creux de type B à 1 h 51 et un second creux de type A à 7 h 33. Les deux heures du matin appartiennent au lendemain. Associez deux creux du même type pour mesurer un tour complet.",
     "scenes": [
-      "Dimorphos entoure un astéroïde plus gros appelé Didymos. Avant l’expérience, les astronomes chronométraient les changements de luminosité lorsqu’un corps passait devant l’autre. Chaque circuit a duré environ 11 heures et 55 minutes. Aucun des deux objets ne représentait un danger pour la Terre.",
-      "Depuis la Terre, les deux corps apparaissaient généralement comme un seul point de lumière. Quand l’un passait devant l’autre, le point s’estompait. Les astronomes ont chronométré ces baisses sur plusieurs nuits. Ils avaient besoin d’une horloge fiable avant que quiconque puisse déterminer à quel point l’impact avait modifié son rythme.",
-      "Le 26 septembre 2022, le vaisseau spatial DART s’est approché du couple. Sa caméra ne pouvait distinguer la plus petite cible que tard dans l'approche. Le système de navigation embarqué a sélectionné Dimorphos et s'est dirigé vers lui. L'image finale s'est arrêtée à mi-chemin de la transmission.",
-      "La dernière image complète a résolu les rochers individuels sur le plus petit corps. Dans la salle de contrôle, le flux d’images s’était arrêté précisément là où l’expérience avait réellement commencé. Désormais, les caméras utiles se trouvaient sur un autre vaisseau spatial à proximité et dans des observatoires à des millions de kilomètres.",
-      "Un panache de débris s'est propagé dans l'espace. Au cours des jours suivants, les observateurs ont mesuré les baisses de luminosité qui revenaient. Le premier résultat annoncé en octobre était une réduction d'environ 32 minutes de la période orbitale. Le plus petit astéroïde terminait son circuit plus tôt."
+      "Didymos et son petit compagnon Dimorphos apparaissaient le plus souvent comme un seul point lumineux dans un télescope sur Terre. La luminosité variait au cours de la nuit. À certains moments, elle baissait parce que l’un des corps masquait l’autre. Les astronomes notaient l’heure de ces creux. Entre un creux et le suivant, cependant, il pouvait ne s’être écoulé qu’une fraction d’orbite.",
+      "Avant l’impact, l’équipe a réuni des mesures de nombreuses nuits. Didymos tournait aussi sur son axe, et sa forme irrégulière faisait varier la lumière qu’il réfléchissait. Les astronomes ont isolé les occultations qui revenaient à intervalles réguliers au milieu de ces variations plus rapides. Ils ont établi que Dimorphos mettait environ onze heures et cinquante-cinq minutes pour faire le tour de Didymos. Aucun des deux astéroïdes ne menaçait de percuter la Terre.",
+      "Le 26 septembre 2022, la caméra de DART distingue les deux astéroïdes à mesure que la sonde approche. Sur la dernière image complète, on distingue des blocs à la surface de Dimorphos. Seule une partie de l’image suivante parvient à la Terre. L’équipe de vol peut renseigner la ligne de la dernière photo. Pour la nouvelle période, il faut attendre les observations réalisées depuis le sol.",
+      "Le petit engin italien LICIACube s’était séparé de DART auparavant. Après l’impact, il passe près des deux astéroïdes. Ses images montrent la forme initiale de la matière éjectée. Hubble suit sa dispersion sur une zone plus large durant les heures et les jours qui suivent. La matière forme d’abord un cône, puis l’attraction de Didymos et la pression de la lumière solaire en modifient les contours.",
+      "La lumière totale mesurée depuis le sol change elle aussi. Juste après l’impact, la poussière s’ajoute à l’éclat des deux astéroïdes. Les observateurs attendent que les occultations réapparaissent au cours des nuits suivantes. Si un télescope ne capte que le début d’un creux, un observatoire à une autre longitude peut relever le suivant. Ils accumulent assez de données pour comparer les creux à la courbe d’avant l’impact.",
+      "Environ douze heures après l’impact, le radar de Goldstone décèle Dimorphos pour la première fois. Un petit écho se détache du signal plus fort de Didymos. La première estimation tirée de cette observation donne une baisse de trente-six minutes, avec une incertitude de quinze minutes. Il faut d’autres échos, relevés à d’autres dates, pour resserrer cet intervalle.",
+      "Le 11 octobre, la NASA annonce un premier résultat. La période passe d’environ onze heures et cinquante-cinq minutes à onze heures et vingt-trois minutes. La première estimation donne un raccourcissement de trente-deux minutes, avec près de deux minutes d’incertitude. Consignez l’incertitude à côté du nombre. Une analyse fondée sur davantage d’observations pourra resserrer l’intervalle.",
+      "Pour l’étude publiée en 2023, les chercheurs s’appuient sur de nouvelles courbes de lumière et des relevés radar. Les télescopes optiques ont mesuré les variations de luminosité. À Goldstone et à Green Bank, les observations reposent sur des échos radio des astéroïdes. Une analyse utilise les seules courbes de lumière. L’autre combine les heures des occultations, les échos radar et les positions mesurées sur les images d’approche de DART. Les deux donnent environ trente-trois minutes de moins, avec une minute d’incertitude. La minute d’écart est comprise dans la marge de la première estimation.",
+      "Les chercheurs peuvent aussi estimer la contribution des débris au changement d’orbite. Quand la matière quitte la surface dans une direction, le recul imprimé à Dimorphos s’ajoute dans la direction opposée. LICIACube et Hubble suivent la matière. Les courbes de lumière et les échos radar renseignent sur l’orbite. Les deux résultats ont leur place sur des pages distinctes dans le dossier du prochain essai."
     ],
     "tasks": [
-      "Quelle observation pourrait distinguer une collision spectaculaire d’un changement d’orbite mesurable ?"
+      "Calculez le temps entre les deux creux A et expliquez pourquoi l’écart entre A et B est différent.",
+      "Notez l’intervalle d’incertitude autour de la baisse initiale de trente-deux minutes et comparez-le à la valeur ultérieure de trente-trois minutes.",
+      "Indiquez ce que mesure chaque document. Utilisez les vues rapprochées, les vues larges de Hubble, les courbes de lumière depuis le sol et les échos radar."
     ],
-    "dialogue": "Quelle observation pourrait distinguer une collision spectaculaire d’un changement d’orbite mesurable ?",
+    "dialogue": "Votre dossier part aux observatoires. Mettrez-vous en première page le tableau qui permet de retrouver la période ou les images qui expliquent la poussée supplémentaire due aux débris ?",
     "choices": [
       {
-        "action": "Au premier plan",
-        "ending": "Sur les dernières photographies, des roches individuelles remplissaient le cadre. Ces images ont établi l'endroit où le vaisseau spatial avait frappé mais n'ont pas pu établir la nouvelle orbite."
+        "action": "Établir la nouvelle période orbitale",
+        "ending": "Vous reliez le creux A du soir à celui du lendemain matin. Ils sont séparés de onze heures et vingt-trois minutes. À la page suivante, vous ajoutez l’analyse ultérieure avec les données radar. Un autre observatoire peut reprendre votre calcul et voir que la plage d’incertitude initiale englobait le résultat de l’étude suivante."
       },
       {
-        "action": "Avec du recul",
-        "ending": "Les télescopes ont enregistré un changement de timing. Les matériaux projetés par l'impact ont donné une poussée supplémentaire à l'astéroïde, augmentant ainsi l'effet de la collision."
+        "action": "Montrer la contribution des éjectas",
+        "ending": "Vous placez la vue rapprochée de LICIACube avant les vues larges de Hubble. Sur le premier cône vous marquez le sens dans lequel la matière a quitté la surface. Dans le sens opposé, vous indiquez la poussée supplémentaire sur Dimorphos. Vous renvoyez ensuite au tableau où la période est calculée. Le lecteur peut relier la matière visible sur les images à la variation de l’orbite."
       }
     ],
-    "source": "https://en.wikipedia.org/wiki/Double_Asteroid_Redirection_Test",
+    "source": "https://science.nasa.gov/mission/dart/",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
     "genres": [],
     "sideQuest": {
-      "goal": "Lire l'horloge à la lumière des étoiles",
-      "action": "Quelle mesure teste si l’orbite a changé ?",
+      "goal": "Mesurer un tour complet",
+      "action": "Quel événement clôt le tour complet qui commence au creux A de 20 h 10 ?",
       "investigation": {
-        "clue": "Un seul point lumineux dans un télescope peut cacher deux corps en mouvement. L’astuce consiste à continuer à surveiller après que la poussière ait gâché la vue.",
+        "clue": "A et B désignent deux types d’occultation. À minuit, on change de jour. Le retour de A marque le retour de la même disposition des deux corps.",
         "options": [
-          "La luminosité d'une seule photo",
-          "L'intervalle entre les baisses répétées de luminosité"
+          "Le creux B de 1 h 51",
+          "Le creux A du lendemain à 7 h 33"
         ],
         "answer": 1
       },
-      "discovery": "Chaque fois qu’un corps passait devant l’autre, la lumière combinée changeait. Des observations répétées ont permis de chronométrer une orbite même à grande distance.",
+      "discovery": "De 20 h 10 à minuit, il s’écoule trois heures et cinquante minutes. Il faut y ajouter sept heures et trente-trois minutes, soit onze heures et vingt-trois minutes en tout. Entre deux creux de types différents, on ne mesure qu’une partie du tour.",
       "consequences": [
-        "La dernière image de la caméra marque la fin du vol. L'entrée suivante dans votre dossier provient d'un télescope qui a survécu à la collision.",
-        "Un observateur peut répéter le test de chronométrage plus tard dans la nuit. Un nuage spectaculaire de débris ne pourrait jamais fournir à lui seul une telle comparaison."
+        "Vous gardez le creux B dans le tableau avec son propre repère. Le prochain observatoire pourra refaire le calcul et voir quel intervalle ne couvrait qu’une partie de l’orbite.",
+        "Vous indiquez à côté des photos que les onze heures et vingt-trois minutes représentent la période après l’impact dans le tableau d’exercice. Les images de la poussière et les mesures de durée gardent chacune leur légende."
       ]
     }
   },

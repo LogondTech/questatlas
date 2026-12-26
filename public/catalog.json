@@ -750,49 +750,55 @@
     "genre": "Uzay",
     "year": 2022,
     "minutes": 40,
-    "summary": "Bir uzay aracı asteroide çarptı. Dünya’daki astronomlar çarpışmanın ardından bir sonraki gölgeyi beklemeye başladı.",
-    "cast": "NASA · DART",
-    "mechanic": "Her sahneden sonra durun. O anda bildiklerinizi yazın ve sonucu okumadan önce bir sonraki adımı tartışın.",
+    "summary": "DART’ın kamerası Dimorphos’un yüzeyine yaklaşırken görüntü satırları yarıda kesildi. Dünya’daki gözlemcilerin işi yeni başlamıştı. Birbirinin önünden geçen iki asteroidin ışığını ölçerek, küçük olanın turunu ne kadar erken bitirdiğini bulacaklardı.",
+    "cast": "DART uçuş ekibi, İtalyan LICIACube ekibi ve optik teleskoplarla radarları kullanan gökbilimciler. Oyuncular sonuçları karşılaştırmak için ayrı gözlem kayıtları tutar.",
+    "mechanic": "Işık eğrisi üç olay içeriyor. Oyun tablosunda A türü çukur 20.10’da, B türü çukur 01.51’de, ikinci A çukuru 07.33’te görülüyor. Sabah saatleri ertesi güne ait. Amaç aynı türden olayları eşleyip bir tam turu hesaplamak.",
     "scenes": [
-      "Dimorphos, Didymos adı verilen daha büyük bir asteroitin etrafında dönüyor. Deneyden önce gökbilimciler, bir cisim diğerinin önünden geçerken parlaklıktaki değişiklikleri zamanladılar. Her devre yaklaşık 11 saat 55 dakika sürdü. Her iki nesne de Dünya için tehlike oluşturmuyordu.",
-      "Dünya’dan bakınca iki gökcismi çoğu zaman tek bir ışık noktası gibi görünüyordu. Biri ötekinin önüne geçtiğinde ışık azalıyordu. Gökbilimciler çarpmanın ritmi ne kadar değiştirdiğini anlayabilmek için önce bu kararmaların vaktini geceler boyunca kaydetti.",
-      "26 Eylül 2022’de DART uzay aracı ikiliye yaklaştı. Kamerası daha küçük hedefi ancak yaklaşmanın sonlarında ayırt edebildi. Araçtaki navigasyon sistemi Dimorphos’u seçti ve ona doğru yöneldi. Son görüntü iletimin yarısında durdu.",
-      "Son eksiksiz karede küçük gökcisminin yüzeyindeki kayalar tek tek seçilebiliyordu. Kontrol odasında görüntü akışının kesildiği an deneyin asıl başlangıcıydı. Sıra yakındaki başka bir aracın ve milyonlarca kilometre ötedeki gözlemevlerinin kameralarındaydı.",
-      "Bir enkaz bulutu uzaya yayıldı. Sonraki günlerde gözlemciler parlaklıkta geri dönen düşüşleri ölçtüler. Ekim ayında açıklanan ilk sonuç, yörünge periyodunda yaklaşık 32 dakikalık bir azalmaydı. Daha küçük asteroit devresini daha erken tamamlıyordu."
+      "Didymos ve onun çevresinde dönen küçük Dimorphos, Dünya’daki bir optik teleskopta çoğunlukla tek bir ışık noktasıydı. Noktanın parlaklığı gecenin içinde değişiyordu. Bazı anlarda cisimlerden biri ötekini örttüğü için ışık azalıyordu. Gözlemciler bu çukurların zamanlarını not etti. Ama bir örtülme çukurundan hemen sonraki çukura kadar geçen süre, küçük asteroidin bir tam turu olmak zorunda değildi.",
+      "Çarpmadan önce ekip birçok gecenin ölçümünü bir araya getirdi. Didymos da kendi ekseninde dönüyordu ve düzensiz biçimi yüzünden yansıttığı ışık değişiyordu. Birbirini örten iki cismin düzenli olarak tekrarlanan işaretini, daha hızlı değişen bu parlaklığın içinden çıkarmak gerekiyordu. Sonunda astronomlar Dimorphos’un önceki tur süresini yaklaşık 11 saat 55 dakika olarak belirledi. İki asteroit de Dünya için bir çarpma tehlikesi oluşturmuyordu.",
+      "26 Eylül 2022’de DART yaklaştıkça, bir arada görünen iki cisim kamerasında ayrıldı. Son eksiksiz karede Dimorphos’un yüzeyindeki iri taşlar tek tek seçiliyordu. Bir sonraki görüntünün yalnızca bir bölümü Dünya’ya ulaştı. Görev kaydına son fotoğrafın durumunu yazan ekip, yörünge süresi satırını boş bıraktı. O satırın verisi uzay aracının kamerasından gelmeyecekti.",
+      "DART’tan daha önce ayrılan İtalyan LICIACube, çarpışmadan sonra iki asteroidin yanından geçti. Görüntüleri, yüzeyden kopup uzaya yayılan malzemenin ilk biçimini gösterdi. Hubble, daha geniş bir alana yayılan yapıyı saatler ve günler boyunca izledi. İlk malzeme koni biçiminde açılmıştı. Zamanla Didymos’un çekimi ve Güneş ışığının basıncı, görüntüde farklı biçimler ortaya çıkardı.",
+      "Yerdeki teleskopların gördüğü toplam ışık da değişti. Parlak toz, çarpışmadan hemen sonraki ölçümlerde iki asteroidin sinyaline eklendi. Gözlemcilerin beklediği şey, sonraki gecelerde yeniden görünen örtülmelerdi. Bir teleskop bir çukurun yalnızca başlangıcını yakaladığında, başka bir boylamdaki gözlemevi ertesi geçişi ölçebiliyordu. Ekip çukurları çarpışmadan önceki eğriyle karşılaştırmaya yetecek kadar veri topladı.",
+      "Goldstone radarı çarpışmadan yaklaşık on iki saat sonra Dimorphos’un yankısını ilk kez seçebildi. Yankı, Didymos’un daha güçlü sinyalinin yanında küçük bir izdi. Bu ilk gözlemden hesaplanan değişim 36 dakikaydı ve belirsizlik 15 dakikaydı. Ekip bu aralığı daraltmak için sonraki gecelerde yeni yankılar kaydetti.",
+      "11 Ekim’de NASA ilk sonucu açıkladı. Yaklaşık 11 saat 55 dakika süren tur, 11 saat 23 dakikaya inmişti. İlk hesapta fark 32 dakika, belirsizlik yaklaşık iki dakikaydı. Haber metnindeki süreyi deftere geçirirken belirsizliği de not edin. Sonraki gözlemler aynı sonucu daha dar bir aralıkla verebilirdi.",
+      "2023’te yayımlanan incelemede astronomlar iki ayrı veri setine baktı. Optik teleskoplar parlaklık değişimlerini ölçmüştü. Goldstone ve Green Bank gözlemleri ise radyo dalgalarının asteroitlerden gelen yankılarına dayanıyordu. İlk yöntem yalnızca ışık eğrilerini kullandı. İkincisi örtülme saatlerini, radar yankılarını ve DART’ın yaklaşırken çektiği görüntülerden ölçülen asteroid konumlarını birleştirdi. İki hesap da süreyi yaklaşık 33 dakika daha kısa buldu. Belirsizlik bir dakikaydı. Ekim’deki ilk değerle aralarındaki bir dakika, ilk ölçümün belirsizlik aralığı içindeydi.",
+      "Şimdi araştırmacılar, asteroitten ayrılan malzemenin de yörünge değişimine katkısını hesaplayabiliyordu. Kopan parçalar bir yöne saçılırken Dimorphos ters yönde ek bir itki almıştı. Hubble ve LICIACube görüntüleri saçılan malzemeyi takip etmeye yaradı. Optik eğriler ve radar kayıtları ise küçük asteroidin yeni ritmini ölçmeye devam etti. Bu iki sonuç, bir sonraki savunma testinin dosyasına ayrı kayıtlar olarak girdi."
     ],
     "tasks": [
-      "Hangi gözlem muhteşem bir çarpışmayı ölçülebilir bir yörünge değişikliğinden ayırt edebilir?"
+      "Tablodaki iki A arasında geçen süreyi yaz ve neden A ile B arasındaki aralığı kullanmadığını açıkla.",
+      "İlk açıklamadaki 32 dakikalık değişimin belirsizlik aralığını yaz ve sonraki 33 dakikalık sonuçla karşılaştır.",
+      "LICIACube ve Hubble görüntülerinin, optik ışık eğrilerinin ve radar yankılarının neyi ölçtüğünü ayrı ayrı işaretle."
     ],
-    "dialogue": "Hangi gözlem muhteşem bir çarpışmayı ölçülebilir bir yörünge değişikliğinden ayırt edebilir?",
+    "dialogue": "Sonuç dosyasını gözlemcilere göndereceksiniz. Üst sayfada yeni tur süresini yeniden hesaplayacakları tablo mu, yoksa fırlayan malzemenin katkısını açıklayan fotoğraf dizisi mi olacak?",
     "choices": [
       {
-        "action": "Yakından",
-        "ending": "Son fotoğraflarda çerçeveyi tek tek kayalar dolduruyordu. Bu görüntüler uzay aracının çarptığı yeri belirledi ancak yeni yörüngeyi oluşturamadı."
+        "action": "Yeni yörünge süresini kanıtla",
+        "ending": "Akşamki A çukuruyla ertesi sabahki A çukurunu bir çizgiyle bağlıyorsunuz. Aralık 11 saat 23 dakika. Sonraki sayfaya radarı da kullanan sonraki analizi ekliyorsunuz. Dosyayı alan başka bir gözlemevi, sizinle aynı saatleri kullanarak hesabı yeniden yapabiliyor ve ilk belirsizlik aralığının sonraki değeri nasıl kapsadığını görebiliyor."
       },
       {
-        "action": "Geniş açıdan",
-        "ending": "Teleskoplar zamanlamada bir değişiklik kaydetti. Çarpmanın etkisiyle fırlatılan malzeme, asteroite ek bir itiş sağlayarak çarpışmanın etkisini artırdı."
+        "action": "Fırlayan malzemenin etkisini göster",
+        "ending": "LICIACube’un yakın gözlemini Hubble’ın daha geniş kayıtlarından öne koyuyorsunuz. İlk koninin yanına yüzeyden ayrılan malzemenin yönünü, altına Dimorphos’un aldığı ek itkinin ters yönünü işaretliyorsunuz. Ardından tur süresini ölçen tabloya bağlantı veriyorsunuz. Okur, fotoğrafta gördüğü malzemeyi yörüngede hesaplanan değişimle ilişkilendirebiliyor."
       }
     ],
-    "source": "https://en.wikipedia.org/wiki/Double_Asteroid_Redirection_Test",
+    "source": "https://science.nasa.gov/mission/dart/",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
     "genres": [],
     "sideQuest": {
-      "goal": "Işıktaki değişimle yörüngeyi ölç",
-      "action": "Çarpışmanın yörüngeyi değiştirip değiştirmediğini nasıl sınarsın?",
+      "goal": "Bir tam turu bul",
+      "action": "20.10’da başlayan A çukurundan bir tam tur sonra hangi olay geldi?",
       "investigation": {
-        "clue": "Teleskoptaki tek ışık noktasının ardında birbirinin çevresinde dönen iki cisim saklanabilir. Görüşü toz kapladıktan sonra bile gözlem sürmeli.",
+        "clue": "Işık eğrisinde A ve B farklı örtülmelerdir. Gece yarısı geçince gün değişiyor. A olayının tekrarı, aynı örtülme düzeninin yeniden görüldüğü andır.",
         "options": [
-          "Tek bir fotoğrafın parlaklığına bakarak",
-          "Parlaklığın iki düşüşü arasındaki süreyi ölçerek"
+          "01.51’deki B çukuru",
+          "Ertesi gün 07.33’teki A çukuru"
         ],
         "answer": 1
       },
-      "discovery": "Cisimlerden biri ötekinin önünden geçtikçe toplam ışık değişiyordu. Uzakta bile bu değişimi izleyerek dolanma süresini ölçmek mümkündü.",
+      "discovery": "20.10’dan gece yarısına 3 saat 50 dakika, oradan 07.33’e 7 saat 33 dakika geçer. Toplam 11 saat 23 dakika. İki farklı türde çukuru eşlersen bir tam tur yerine yalnızca bir parçasını ölçersin.",
       "consequences": [
-        "Kameranın son karesi uçuşun bittiği anı kaydediyor. Defterindeki bir sonraki ölçümü Dünya’daki bir teleskop yaptı.",
-        "Başka bir gözlemci süreyi ertesi gece yeniden ölçebilir. Çarpışmada yükselen toz bulutu tek başına böyle bir karşılaştırmaya izin vermez."
+        "Sonuç tablosunda B çukurunu silmiyor, ayrı bir tür olarak tutuyorsunuz. Gözlemevi doğru iki olayla hesabı tekrarlayıp hangi aralığın geçersiz olduğunu da görebiliyor.",
+        "Fotoğraf dizisine, oyun tablosundaki 11 saat 23 dakikanın çarpışma sonrası yörüngeyi temsil ettiğini yazıyorsunuz. Tozun biçimi ile tur süresi aynı grafikte birbirinin ölçüsü gibi görünmüyor."
       ]
     }
   },

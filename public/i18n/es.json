@@ -750,49 +750,55 @@
     "genre": "Espacio",
     "year": 2022,
     "minutes": 40,
-    "summary": "Una nave espacial chocó contra un pequeño asteroide mientras los telescopios observaban desde la Tierra. La medida importante era qué tan pronto apareció la siguiente sombra.",
-    "cast": "NASA · DART",
-    "mechanic": "Deteneos después de cada escena. Anotad lo que sabéis y debatid el siguiente paso antes de leer el desenlace.",
+    "summary": "La última imagen de DART se cortó en plena transmisión cuando la sonda se acercaba a Dimorphos. En la Tierra, el trabajo de los observadores acababa de empezar. Al seguir el paso de los dos asteroides uno por delante del otro, medirían cuánto antes completaba su vuelta el más pequeño.",
+    "cast": "El equipo de vuelo de DART, el equipo italiano de LICIACube y los astrónomos de los telescopios ópticos y del radar. Los jugadores llevan registros separados para contrastar los resultados.",
+    "mechanic": "La curva de luz de práctica tiene tres sucesos. Hay una caída de tipo A a las 20:10, una de tipo B a la 01:51 y otra de tipo A a las 07:33. Las dos horas de la mañana son del día siguiente. Emparejad dos caídas del mismo tipo para medir una vuelta completa.",
     "scenes": [
-      "Dimorphos gira alrededor de un asteroide más grande llamado Didymos. Antes del experimento, los astrónomos cronometraron los cambios de brillo cuando un cuerpo pasaba delante del otro. Cada circuito duró unas 11 horas y 55 minutos. Ninguno de los objetos representaba un peligro para la Tierra.",
-      "Desde la Tierra, los dos cuerpos normalmente aparecían como un punto de luz. Cuando uno cruzaba frente al otro, el punto se atenuaba. Los astrónomos cronometraron esas caídas durante muchas noches. Necesitaban un reloj confiable antes de que alguien pudiera decir cuánto había cambiado su ritmo el impacto.",
-      "El 26 de septiembre de 2022, la nave espacial DART se acercó a la pareja. Su cámara sólo pudo distinguir el objetivo más pequeño al final de la aproximación. El sistema de navegación a bordo seleccionó Dimorphos y se dirigió hacia él. La imagen final se detuvo a mitad de la transmisión.",
-      "La última imagen completa resolvió los cantos rodados individuales en el cuerpo más pequeño. En la sala de control, el flujo de imágenes había terminado precisamente donde realmente comenzó el experimento. Ahora las cámaras útiles estaban en otra nave espacial cercana y en observatorios a millones de kilómetros de distancia.",
-      "Una columna de escombros se esparció por el espacio. Durante los días siguientes, los observadores midieron las caídas de brillo que regresaban. El resultado inicial anunciado en octubre fue una reducción de unos 32 minutos en el período orbital. El asteroide más pequeño estaba completando su circuito antes."
+      "Didymos y su pequeño compañero Dimorphos solían verse como un único punto de luz en un telescopio terrestre. El brillo variaba a lo largo de la noche. En algunos momentos, la luz disminuía porque uno de los cuerpos ocultaba al otro. Los astrónomos anotaban la hora de cada caída. Sin embargo, de una caída a la inmediatamente siguiente podía haber transcurrido solo una parte de la órbita.",
+      "Antes del impacto, el equipo reunió mediciones de muchas noches. Didymos también giraba sobre su eje, y su forma irregular hacía variar la luz que reflejaba. Los astrónomos tuvieron que aislar las ocultaciones que se repetían entre esas variaciones más rápidas. Determinaron que Dimorphos tardaba unas once horas y cincuenta y cinco minutos en dar la vuelta a Didymos. Ninguno de los dos asteroides suponía un riesgo de impacto para la Tierra.",
+      "El 26 de septiembre de 2022, al acercarse DART, la cámara distinguió por separado los dos cuerpos. En la última imagen completa se veían los bloques de roca de la superficie de Dimorphos. De la siguiente solo llegó una parte a la Tierra. El equipo de vuelo pudo rellenar la fila de la última foto. Para calcular el nuevo período tendría que esperar a las observaciones terrestres.",
+      "El vehículo italiano LICIACube, que se había separado de DART, pasó cerca de los dos asteroides después del impacto. Sus imágenes mostraron la forma inicial del material expulsado de la superficie. Durante las horas y los días siguientes, Hubble siguió su dispersión en una zona mucho mayor. Al principio el material se abrió en forma de cono. La atracción de Didymos y la presión de la luz solar fueron cambiando su forma.",
+      "También cambió la luz total que se medía desde el suelo. Justo después del impacto, el polvo aumentó el brillo del par. Los observadores esperaron hasta que volvieron a distinguirse las ocultaciones en las noches siguientes. Si un telescopio captaba solo el comienzo de una caída, otro observatorio situado en distinta longitud podía registrar el paso siguiente. El equipo reunió datos suficientes para comparar las nuevas caídas con la curva de luz anterior al impacto.",
+      "Unas doce horas después del impacto, el radar de Goldstone distinguió por primera vez el eco de Dimorphos. Era una señal pequeña junto al eco más fuerte de Didymos. La primera estimación a partir de esa lectura indicaba una reducción de treinta y seis minutos, con quince de incertidumbre. Hacían falta ecos de otras noches para estrechar el intervalo.",
+      "El 11 de octubre, la NASA anunció el primer resultado. El período había pasado de unas once horas y cincuenta y cinco minutos a once horas y veintitrés minutos. La reducción estimada era de treinta y dos minutos, con una incertidumbre de unos dos. Anotad esa incertidumbre junto a la cifra. El análisis posterior, con más observaciones, podría acotar el intervalo.",
+      "Para el estudio publicado en 2023, los investigadores usaron nuevas curvas de luz y datos de radar. Los telescopios ópticos habían medido el brillo. En Goldstone y Green Bank se estudiaban los ecos de radio de los asteroides. Un análisis usó solo las curvas de luz. El otro combinó las horas de las ocultaciones, el radar y las posiciones medidas en las imágenes de aproximación de DART. Los dos dieron unos treinta y tres minutos de reducción, con un minuto de incertidumbre. La diferencia entraba en el margen del primer resultado.",
+      "Los investigadores pudieron estimar cuánto había contribuido el material expulsado al cambio de órbita. Al salir los fragmentos en una dirección, el retroceso dio a Dimorphos un empuje adicional en la contraria. LICIACube y Hubble siguieron el material. Las curvas de luz y los ecos de radar registraron el movimiento orbital. Quedaron en páginas distintas en el informe para la siguiente prueba."
     ],
     "tasks": [
-      "¿Qué observación podría distinguir una colisión espectacular de un cambio de órbita mensurable?"
+      "Anotad el tiempo entre las dos caídas de tipo A y explicad por qué difiere del intervalo entre A y B.",
+      "Calculad el intervalo de incertidumbre de la estimación inicial de treinta y dos minutos y comparadlo con el resultado posterior de treinta y tres.",
+      "Indicad qué mide cada registro. Incluid las fotos de cerca, las imágenes amplias de Hubble, las curvas de luz y los ecos de radar."
     ],
-    "dialogue": "¿Qué observación podría distinguir una colisión espectacular de un cambio de órbita mensurable?",
+    "dialogue": "El informe va a los observatorios. ¿Pondréis primero el registro con el que pueden calcular el nuevo período o las imágenes que explican el empuje adicional de los fragmentos?",
     "choices": [
       {
-        "action": "De cerca",
-        "ending": "En las últimas fotografías, las rocas individuales llenaban el encuadre. Esas imágenes establecieron dónde había chocado la nave espacial, pero no pudieron establecer la nueva órbita."
+        "action": "Comprobar el nuevo período orbital",
+        "ending": "Unís la caída de tipo A de la tarde con la del mismo tipo de la mañana siguiente. Las separan once horas y veintitrés minutos. En la página siguiente añadís el análisis posterior que incorpora el radar. Otro observatorio puede repetir el cálculo con vuestras horas y comprobar que la primera incertidumbre incluía el valor posterior."
       },
       {
-        "action": "En perspectiva",
-        "ending": "Los telescopios registraron un cambio en el tiempo. El material expulsado por el impacto dio al asteroide un empujón adicional, aumentando el efecto de la colisión."
+        "action": "Mostrar la aportación del material expulsado",
+        "ending": "Ponéis la vista cercana de LICIACube antes de las imágenes amplias de Hubble. En el primer cono marcáis la dirección en que salió el material. En sentido contrario indicáis el empuje adicional sobre Dimorphos. Remitís a la tabla donde se calcula el período. Así, quien lea el informe puede relacionar los fragmentos que ve con el cambio de órbita medido."
       }
     ],
-    "source": "https://en.wikipedia.org/wiki/Double_Asteroid_Redirection_Test",
+    "source": "https://science.nasa.gov/mission/dart/",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
     "genres": [],
     "sideQuest": {
-      "goal": "Leer el reloj a la luz de las estrellas.",
-      "action": "¿Qué medida prueba si la órbita cambió?",
+      "goal": "Medir una vuelta completa",
+      "action": "¿Qué suceso cierra la vuelta que comienza con la caída de tipo A de las 20:10?",
       "investigation": {
-        "clue": "Un solo punto de luz en un telescopio puede ocultar dos cuerpos en movimiento. El truco consiste en seguir mirando después de que el polvo haya estropeado la vista.",
+        "clue": "A y B son dos tipos de ocultación. A medianoche empieza un nuevo día. La siguiente A marca el retorno a la misma disposición de los dos cuerpos.",
         "options": [
-          "El brillo de una sola fotografía",
-          "El intervalo entre repetidas caídas de brillo."
+          "La caída B de la 01:51",
+          "La caída A de las 07:33 del día siguiente"
         ],
         "answer": 1
       },
-      "discovery": "Cada vez que un cuerpo pasaba frente al otro, la luz combinada cambiaba. Las observaciones repetidas permitieron cronometrar una órbita incluso desde una gran distancia.",
+      "discovery": "De las 20:10 a medianoche pasan tres horas y cincuenta minutos. Hasta las 07:33 se suman siete horas y treinta y tres minutos. El total es de once horas y veintitrés minutos. Dos caídas de tipo distinto delimitan solo una parte de la vuelta.",
       "consequences": [
-        "El último fotograma de la cámara marca el final del vuelo. La siguiente entrada en su registro proviene de un telescopio que sobrevivió a la colisión.",
-        "Un observador puede repetir la prueba de cronometraje más tarde por la noche. Una espectacular nube de escombros por sí sola nunca podría proporcionar esa comparación."
+        "Conserváis la caída B con su propia etiqueta en la tabla. El próximo observatorio puede repetir vuestro cálculo y ver qué intervalo cubría solo una parte de la órbita.",
+        "Junto a las imágenes anotáis que las once horas y veintitrés minutos representan el período posterior al impacto en la tabla de práctica. Las fotos del polvo y la medida del período llevan su propia leyenda."
       ]
     }
   },
