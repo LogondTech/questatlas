@@ -2664,107 +2664,117 @@
   },
   {
     "id": "rome-marathon",
-    "title": "Bikila · Barefoot in Rome",
+    "title": "Rome · The gap in the torchlight",
     "category": "sports",
     "genre": "Sports",
     "year": 1960,
     "minutes": 30,
-    "summary": "The Olympic marathon in Rome ended after dark in 1960. An Ethiopian runner crossed the line barefoot beneath the Arch of Constantine.",
-    "cast": "Abebe Bikila, Rhadi Ben Abdesselam",
-    "mechanic": "Pause after each scene. Record what you know at that point and discuss the next step before reading the outcome.",
+    "summary": "At the 1960 Olympic marathon in Rome, Abebe Bikila and Rhadi Ben Abdesselam shared the lead for much of the race. The gap opened outside the Olympic Stadium after dark. Choose a point on the course to report from and compare the result in Rome with the race in Tokyo four years later.",
+    "cast": "Abebe Bikila · Rhadi Ben Abdesselam · Barry Magee · Rome marathon officials",
+    "mechanic": "Keep a record from the course. Show where the two leaders passed together in Rome and where the gap opened. Then record how Bikila’s lead changed after the turn in Tokyo. Complete the side quest to compare what he wore in each race in your ending.",
     "scenes": [
-      "Abebe Bikila had trained in the highlands of Ethiopia. In Rome he could not find a pair of running shoes that felt right. He had trained barefoot before and decided to race that way. The course would carry him over stretches of ancient road as the light faded.",
-      "Bare feet had been part of Bikila's training in Ethiopia. In Rome each change of surface could be felt immediately. The broad modern avenues gave way to sections of uneven paving where a runner travelling in the shadow of another athlete had little warning of the next foothold.",
-      "Bikila and Rhadi Ben Abdesselam of Morocco pulled clear of the other runners. Torchlight marked parts of the route. The two stayed together deep into the race. Near the end Bikila accelerated and opened a gap that the Moroccan runner could not close.",
-      "The last stretch brought the runners back towards the centre of Rome. The finish stood beside the Arch of Constantine, away from the Olympic stadium. People lining the road could see the gap between the leaders widen long before the official time was known.",
-      "Bikila finished in 2 hours, 15 minutes and 16.2 seconds. He became the first Ethiopian Olympic champion. Four years later he won the marathon again in Tokyo, this time in shoes, only weeks after surgery for appendicitis."
+      "Abebe Bikila grew up in the Ethiopian village of Jato. He moved to Addis Ababa as a young man and joined Emperor Haile Selassie’s Imperial Guard. When he reached Rome for the 1960 Summer Olympics, he was little known outside Ethiopia. The first thing that set him apart on the road was that he had no shoes. To follow him from one checkpoint to the next, write down the name or number of the runner as well as what he is wearing.",
+      "On 10 September, the marathon started late in the afternoon to avoid the hotter part of the day. It neither started nor ended in the Olympic Stadium. The 42.195-kilometre route used streets through Rome and part of the stone-paved Appian Way. A view of someone’s shoes or kit at one point cannot describe the whole course. Distinguish observations made while it was light from sightings along the torchlit road later, giving each a location and a time.",
+      "The Belgian Aurèle Vandendriessche took an early lead. In the small group that followed were Britain’s Arthur Keily, Bikila and Rhadi Ben Abdesselam of Morocco. By about twenty kilometres, Bikila and Rhadi were in front together. If you are keeping order at a checkpoint, both names can be on the line marked as the lead. With more than half the distance left, there is still no winner to put in the next column.",
+      "Further on, the two runners pulled away from the others without one breaking clear of the other. As night fell, soldiers holding torches lit parts of their route. Seeing two runners level at a point on the road does not tell you that the interval stayed the same through every kilometre. Record where you saw them. That lets you reconcile their passage together with a gap reported from the next point on the course.",
+      "Around five hundred metres from the finish near Piazza di Porta Capena, Bikila accelerated away from Rhadi. The square then held the Axum Obelisk, which had been taken to Rome after Mussolini’s Italy invaded Ethiopia. The location of the monument and the change in the race can be documented. The runner’s thoughts at that instant cannot be read from a checkpoint. For a report, you can give the place and an approximate distance from the finish.",
+      "Bikila finished by the Arch of Constantine in two hours, fifteen minutes and 16.2 seconds. Rhadi took silver about twenty-five seconds behind and Barry Magee of New Zealand took bronze. It was Ethiopia’s first Olympic gold. A finish photograph shows that Bikila ran without shoes. The record from the course shows how long he and Rhadi were in front together and how close to the line the lasting gap opened.",
+      "On 21 October 1964, Bikila ran the Olympic marathon in Tokyo. He wore shoes that time. He had recently had his appendix removed. On the flat out-and-back course he was about fifteen seconds clear by the turnaround. He extended the lead and won in two hours, twelve minutes and 11.2 seconds, becoming the first runner to win two Olympic marathons. In Rome the decisive gap had opened much nearer the finish.",
+      "On one sports page you can lead with a picture of the Rome finish. On another you can use observations from the two different courses. The order at the finish will stay the same either way. You get to choose how the reader follows Bikila’s run. Your course reporting role and the endings are fictional. The routes, times and results are documented."
     ],
     "tasks": [
-      "What conclusion about footwear would the second victory make harder to defend?"
+      "Locate the approximate twenty-kilometre point, Porta Capena and the Arch of Constantine on the Rome route.",
+      "Enter both runners’ names at the joint passage and mark the approximate twenty-five-second interval at the finish.",
+      "Choose whether to lead with the photograph of the finish or with the different ways the two races developed."
     ],
-    "dialogue": "What conclusion about footwear would the second victory make harder to defend?",
+    "dialogue": "Will you open with the torchlit finish in Rome or with a comparison of where the gaps opened in Rome and Tokyo?",
     "choices": [
       {
-        "action": "Up close",
-        "ending": "The sight of bare feet made the Rome finish memorable. It also risked hiding the training and tactical patience that kept Bikila beside his rival until the closing stages."
+        "action": "Lead with the Rome finish",
+        "ending": "You show Bikila finishing barefoot by the Arch of Constantine and record that Rhadi followed about twenty-five seconds later. The order at the line is clear. The long stretch when they ran together and the changes four years later are still inside the paper."
       },
       {
-        "action": "In perspective",
-        "ending": "Comparing Rome with Tokyo reveals a runner able to adapt. The equipment changed and the course changed, yet he won both races."
+        "action": "Compare Rome and Tokyo",
+        "ending": "You record the move at Porta Capena and the lead at the Tokyo turnaround on different lines. A reader can tell that the two races were decided in different places. The photo from Tokyo needs another caption to explain the change in equipment."
       }
     ],
-    "source": "https://en.wikipedia.org/wiki/Abebe_Bikila",
+    "source": "https://www.olympedia.org/results/59715",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
     "genres": [],
     "sideQuest": {
-      "goal": "Test the theory about bare feet",
-      "action": "What changed when Bikila won another Olympic marathon in Tokyo?",
+      "goal": "Look at the shoes in the two images",
+      "action": "What had changed relative to Rome when Bikila won again in Tokyo?",
       "investigation": {
-        "clue": "A photograph of bare feet is easy to remember. A comparison with the next Olympic marathon gives that striking detail a useful test.",
+        "clue": "The Rome photograph shows him running barefoot. For a comparison, look at an image from the same race distance in Tokyo.",
         "options": [
-          "He wore shoes",
-          "He competed over half the distance"
+          "He wore running shoes in Tokyo",
+          "He raced over half the distance in Tokyo"
         ],
         "answer": 0
       },
-      "discovery": "Two victories under different conditions weaken the claim that one choice of footwear explains the first result.",
+      "discovery": "Bikila ran barefoot in Rome and wore shoes in Tokyo. Both events were full marathons, and he won gold in both.",
       "consequences": [
-        "The Rome photograph shows exactly what he wore that night. It cannot isolate the cause of his endurance.",
-        "The Tokyo result shifts attention toward preparation and recovery, especially after the surgery that preceded the second race."
+        "You place a record of the Tokyo finish beneath the Rome photograph. A reader sees what drew attention to the first image and learns the conditions under which Bikila won again.",
+        "You specify barefoot in Rome, shoes in Tokyo and the full marathon distance for each. A reader can compare what the pictures show with the point on the course where Bikila opened the gap in each race."
       ]
     }
   },
   {
     "id": "perfect-ten",
-    "title": "Nadia’s perfect ten",
+    "title": "Montréal · The scoreboard’s first perfect ten",
     "category": "sports",
     "genre": "Sports",
     "year": 1976,
     "minutes": 35,
-    "summary": "In Montreal in 1976 the scoreboard displayed 1.00 after a remarkable performance. The audience had to work out what the judges actually meant.",
-    "cast": "Nadia Comăneci",
-    "mechanic": "Pause after each scene. Record what you know at that point and discuss the next step before reading the outcome.",
+    "summary": "On 18 July 1976 at the Montréal Forum, Nadia Comăneci finished an uneven-bars routine. The judges awarded 10.00 and the electronic board showed 1.00. From the score desk, compare the judges’ sheet with the display and follow what happened in the competition after that first perfect mark.",
+    "cast": "Nadia Comăneci · Teodora Ungureanu · Nelli Kim · Montréal Forum scoring staff",
+    "mechanic": "Work at the score desk. Give the judges’ mark, the board and the medal table separate entries. Complete the side quest to explain in the final notice why the first ten appeared as 1.00.",
     "scenes": [
-      "Nadia Comăneci was fourteen when she competed for Romania at the Olympic Games. In the compulsory team competition she approached the uneven bars. Gymnasts performed a prescribed sequence, so the judges could compare small differences in execution across the field.",
-      "On the uneven bars each release had to end with hands meeting a rail in exactly the right place to begin the next swing. A small adjustment of the grip might save a routine while costing a fraction of a point. The judges also had the landing to consider.",
-      "Her routine earned the maximum score of ten. The electronic display had room for a single digit before the decimal point. Its designers had not expected an Olympic gymnastics score to require two. The panel showed 1.00 instead.",
-      "A spectator reading the board from the far end of the hall had only the digits to go by. The judges had seen the entire exercise. For a few moments the people with the clearest view of the score had the least information about what it meant.",
-      "Once the meaning became clear, the crowd celebrated the first perfect ten in Olympic gymnastics. Comăneci received six more perfect marks in Montreal. She took gold in the individual all-around competition, on the uneven bars and on the balance beam."
+      "The Olympic gymnastics events took place at the Montréal Forum, a building spectators knew from ice hockey. In 1976, the women performed compulsory and optional routines on four apparatuses in the team competition. The marks counted towards the team result and helped determine who would advance to the individual and apparatus finals. At the score desk, each mark needed a place in the programme, with the apparatus and stage written beside it.",
+      "On 18 July, Romania’s fourteen-year-old Nadia Comăneci approached the uneven bars for the compulsory routine in the team competition. In a compulsory event, the competitors performed the same prescribed sequence. The judges watched the grips, transitions, body line and landing as parts of a whole. Give this mark the entry for a compulsory uneven-bars routine in the team competition. When the apparatus final comes around, it will need a separate line.",
+      "The judges awarded 10.00. The electronic board had only one place to the left of the decimal point and showed 1.00. For a moment there was a difference between the number on the judges’ sheet and the number being shown to the arena. A spectator across the building could not tell what had happened by looking at the digits. At the desk you can compare the recorded score with what the display was able to show before explaining it to the audience.",
+      "Comăneci also earned a perfect mark for her optional uneven-bars routine in the team competition. Romania took team silver and the Soviet Union won gold. The team total included other gymnasts’ scores and performances on four apparatuses. An individual’s perfect scores were only some of the entries in that total. In the next announcement, give the team medal its own line underneath the individual mark.",
+      "In the individual all-around, Comăneci went on to take gold after competing on all four apparatuses. Soviet gymnasts Nelli Kim and Lyudmila Turishcheva took silver and bronze. Kim earned two perfect tens in Montréal. Recording who received a ten and where it was awarded became more important as more scores came in. The first perfect ten marks the beginning of the story. Later marks need their own names and stages.",
+      "Comăneci received a further 10 in the uneven-bars final. With the qualifying scores carried forward, she reached a combined total of 20.00 for the apparatus. She also received a 10 for her balance-beam final routine and took gold. She won bronze on floor. Show where the mark for a single routine goes on the results sheet and where the combined result for an apparatus final is given its own entry.",
+      "She left Montréal with three golds, one silver and one bronze. During the Games she scored a total of seven tens. The famous 1.00 display came from the first of those scores. If you put a still image of the board in a display case, give it the date, the apparatus and the stage. A spectator who only saw the number in the arena can then connect it to the right routine.",
+      "Two short notices are waiting at the score desk. One gives the judges’ mark right away. The other puts the displayed number next to the score on a results card. How you order them changes whether someone in the arena first learns the correct mark or how to read the display. Your role and the endings are fictional. The dates, scoring and medal results are documented."
     ],
     "tasks": [
-      "How would you explain the score to a spectator who had missed the routine?"
+      "Verify that the first ten was for the team compulsory uneven-bars routine.",
+      "Compare the 10.00 on the judges’ sheet with the 1.00 on the board and give the team result its own entry.",
+      "Announce the judges’ mark first or prepare a card explaining what the board showed."
     ],
-    "dialogue": "How would you explain the score to a spectator who had missed the routine?",
+    "dialogue": "When a spectator has only seen 1.00, what do you explain first, the mark the judges awarded or the limit of the display?",
     "choices": [
       {
-        "action": "Up close",
-        "ending": "The judges had a scale that included ten. Their decision was possible within the rules even though the equipment could not display it normally."
+        "action": "Announce the judges’ mark",
+        "ending": "You enter the compulsory uneven bars and the score of 10.00 in the announcement. Comăneci’s routine goes on the sheet with a perfect mark. Someone seeing the board for the first time still needs another message to explain why it does not match what they have heard."
       },
       {
-        "action": "In perspective",
-        "ending": "The scoreboard revealed an assumption made before the competition. A limitation in the design of a machine briefly changed how thousands of people understood a performance."
+        "action": "Prepare a card explaining the board",
+        "ending": "On the left is 10.00 from the judges’ sheet. On the right is 1.00 from the display. A spectator knows that both entries concern the same routine. The card still lacks an explanation of the digits so the next perfect score can be read correctly."
       }
     ],
-    "source": "https://en.wikipedia.org/wiki/Nadia_Com%C4%83neci",
+    "source": "https://www.olympedia.org/results/70431",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
     "genres": [],
     "sideQuest": {
-      "goal": "Read the missing digit",
-      "action": "What kept the board from showing the full score?",
+      "goal": "Find the missing place",
+      "action": "Why did the board fail to show the complete 10.00 awarded by the judges?",
       "investigation": {
-        "clue": "Imagine watching only the scoreboard while the crowd rises to applaud. For a moment the sound and the number seem to describe two different performances.",
+        "clue": "Look to the left of the decimal point. The board needs one place to show a score like 9.95. It would need another place for ten.",
         "options": [
-          "The judges had deducted nine points",
-          "The display had too few positions"
+          "Because the judges deducted nine points on their sheet",
+          "Because the board had too few places before the decimal point"
         ],
         "answer": 1
       },
-      "discovery": "The display had been designed for scores below ten. The figure shown to the spectators had to stand for a result the equipment could not print in full.",
+      "discovery": "The judges awarded 10.00. The board, designed to show numbers below ten, could only show 1.00 for that mark. The official score was still recorded on the result sheet.",
       "consequences": [
-        "The number above the arena tells you about the design of the machine as well as the performance on the bars.",
-        "The repeated perfect marks removed the possibility of a single scoring accident. The unusual display became part of the memory of the Games."
+        "You announce the perfect mark and explain why the board’s digits are incomplete. Someone who sees 1.00 knows how to connect it to the same routine without mistaking it for a deduction.",
+        "You add the available places on the display and identify the competition stage on the card. The audience can recognise the display again when a ten is awarded and can keep the first one tied to the team compulsory routine."
       ]
     }
   },
