@@ -1103,49 +1103,54 @@
     "genre": "Survival",
     "year": 2018,
     "minutes": 20,
-    "summary": "Twelve young football players and their coach entered a cave in northern Thailand. Rising water turned the route home into a series of submerged passages.",
-    "cast": "Tham Luang · Saman Kunan",
-    "mechanic": "Pause after each scene. Record what you know at that point and discuss the next step before reading the outcome.",
+    "summary": "At Tham Luang, divers found thirteen people alive on a dry ledge. The passages they had come through were still underwater. During three days of evacuations, the teams outside kept track of the water still entering the cave and the people going in and coming out.",
+    "cast": "Thai rescue teams, Saman Kunan, British divers Rick Stanton and John Volanthen, Australian doctor Richard Harris and the twelve Wild Boars players and their coach. The players reconstruct records from the evacuation.",
+    "mechanic": "Keep one book at the cave entrance and one for the teams inside. Mark submerged sections, points with air, handovers to the medical team and the count at the exit on separate lines. Give each passage report a time.",
     "scenes": [
-      "On 23 June 2018 the group left bicycles near the entrance to Tham Luang. Rain flooded the passages behind them. They moved deeper until they found higher ground. Outside, relatives and rescuers had the bicycles as evidence of where to start looking.",
-      "The cave changed shape with the rain. A passage that a visitor could walk through on the way in could be completely submerged on the way back. Search parties returning to the entrance had to report which chambers still held air and where the water was rising.",
-      "On 2 July two British divers surfaced beside a ledge and found all thirteen alive. Finding the group did not solve the problem of getting them out. The route included narrow bends under muddy water. More rain was expected. A former Thai Navy diver, Saman Kunan, died during preparations.",
-      "Even an experienced diver needed time to negotiate the narrow bends. A return journey with a child would require other people waiting at intervals, ready to take over in the stretches where the roof rose and the route changed from water to mud and rock.",
-      "Teams pumped water, placed supplies along the route and rehearsed the rescue. Specialist divers brought the children through the submerged sections under medical supervision. Four came out on 8 July, four more the next day. On 10 July the remaining boys and their coach reached safety."
+      "On 23 June 2018, twelve Wild Boars football players and their coach went into Tham Luang in Chiang Rai, northern Thailand. They left their bicycles near the entrance. Heavy rain flooded the low passages behind them. As the water rose, they went deeper and found a dry ledge. The bicycles told the people outside where to start looking. The rain was already changing which of the first passages they could get through.",
+      "At first, teams could come back to find a different scene in the same tunnel. A low passage they had walked through could fill to the roof. Elsewhere the current carried mud and the light showed little beyond their hands. Rising water held up the search. Teams tried again when the weather let them. The time beside a report of a passable passage mattered as much as its name.",
+      "When the water dropped a little in early July, the divers reached a place called Monks Junction. The next landmark on the survey was Pattaya Beach, a wider stretch of passage. The team could see it on the old cave maps. Underground, with poor visibility and moving water, the divers still had to confirm each turn as they went. Thai Navy divers and support teams carried equipment ahead to points along the route.",
+      "On 2 July, Rick Stanton and John Volanthen found all thirteen on a dry ledge beyond Pattaya Beach. The first footage showed the boys sitting above the waterline. The families had a confirmed count. They had yet to learn when a route out would be available. Some sections were impossible to walk through. The teams also searched for another entrance and considered a bore from above. The dry space was small and hard to locate precisely from the surface.",
+      "Teams outside pumped water out of the cave. Other crews worked on the streams above the cave that ran into cracks and openings, diverting water away from those inlets. The two jobs needed separate observations. Water dropping at the entrance could start rising again after a downpour higher up. On 6 July the rescue council reported the death of Saman Kunan, a former Thai Navy diver who had volunteered during the preparations.",
+      "On 8 July, rescue chief Narongsak Osottanakorn announced that the weather and the medical assessment made it possible to start the evacuation. Doctor Richard Harris assessed the group. Specialist divers handled the underwater passages, with support teams in place at intervals. Nearer the entrance, other people took over carrying the boys and handing them to the medical team. Four players came out that day. Nine people were still on the ledge.",
+      "Before they went back in, the teams replenished equipment, rested the divers and checked the water conditions again. On 9 July four more boys came out. Five people remained from the football group. The tally at the hospital could move ahead while the cave teams still had to prepare for another trip. They needed a new assessment of conditions for the third day.",
+      "On 10 July the last four boys and their coach came out. Four Thai Navy divers who had been with the group on the ledge also began the return journey. At the entrance there were now two roll calls. One was for the football team and the coach. The other was for the rescue teams returning from inside. That evening the Thai authorities announced that both groups were safely out. Transport to hospital and the final check at the cave entrance were separate jobs."
     ],
     "tasks": [
-      "Why did discovering the group change the rescue plan without ending the danger?"
+      "Trace the route from the entrance through Monks Junction to the ledge beyond Pattaya Beach.",
+      "Distinguish water pumped out of the cave from streams diverted before they enter it.",
+      "Count four, four and five across the three days of evacuations. Keep a separate return list for the divers who stayed on the ledge."
     ],
-    "dialogue": "Why did discovering the group change the rescue plan without ending the danger?",
+    "dialogue": "The first four boys have reached the entrance. Will you prepare the next handovers inside the cave or keep the medical and return counts at the surface?",
     "choices": [
       {
-        "action": "Up close",
-        "ending": "At the ledge, the first conversation established how many people needed help. The divers still had to return through the flooded passages to bring that information outside."
+        "action": "Prepare the underground handovers",
+        "ending": "For a boy coming out of the water, record who will receive him at the first dry handover. Keep the other nine on the waiting list that evening. Ask for a new water-level report before the next team goes in. The handover book stays open after the coach comes out on day three, until you can confirm that the Thai divers are back too."
       },
       {
-        "action": "In perspective",
-        "ending": "At the entrance, the operation depended on people who never reached the ledge. Pumps, medical teams and transport crews had to be ready for each arrival."
+        "action": "Keep the two counts at the entrance",
+        "ending": "For the first four arrivals, put down when the medical team took over. Add four names the next day. When you can count four boys and the coach on the last day, the rescue list for the team has thirteen names. Leave the list for the divers open. The news the families were waiting for and the end of the work inside the cave have separate times."
       }
     ],
-    "source": "https://en.wikipedia.org/wiki/Tham_Luang_cave_rescue",
+    "source": "https://www.caverescue.org.uk/news-and-events/thailand-rescue/",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
     "genres": [],
     "sideQuest": {
-      "goal": "Locate the break in the walking route",
-      "action": "What prevented the boys from simply following their rescuers outside?",
+      "goal": "Separate the two streams of water",
+      "action": "What did diverting streams above the cave achieve while the pumps were working?",
       "investigation": {
-        "clue": "A torch beam picks out a dry ledge. Beyond its edge the roof dips toward the water until the space for breathing disappears entirely.",
+        "clue": "The pumps moved water that had already collected inside. Up on the surface, some streams ran straight into cracks. New rain could send more water down the same openings.",
         "options": [
-          "Flooded passages",
-          "A locked entrance gate"
+          "It reduced the amount of new water entering the cave",
+          "It moved the dry ledge to a different place on the map"
         ],
         "answer": 0
       },
-      "discovery": "The route crossed stretches where a person could not stand with their head above water. Knowing the direction of the exit did not make it a walkable path.",
+      "discovery": "Diverting streams reduced the flow of new water into the cave. Pumps moved water already inside. A report on the water in a passage and a report on a stream above it answered two different questions.",
       "consequences": [
-        "The moment of discovery now marks the start of a long wait underground. The divers could leave with news while the group stayed behind.",
-        "The map of the rescue follows changes in the water level as well as distance. A passage could become harder to cross without moving a single rock."
+        "Along with the dry passage report from the previous shift, you give the next team the latest information from the surface. A change to the stream makes them check the handover point again before anyone waits there.",
+        "You keep the rain and water-flow watch running after the first ambulance leaves. Until the last divers reach the entrance, each report still includes the time of the observations inside and outside."
       ]
     }
   },
