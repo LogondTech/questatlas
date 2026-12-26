@@ -83,10 +83,11 @@ Her senaryoda en az beş sahne, ana görevler, bir yan görev ve iki sonuç vard
 
 ### Uzun senaryoların dil incelemesi
 
-Aşağıdaki öykülerde Türkçe, İngilizce, Almanca, Fransızca, İtalyanca, İspanyolca ve Arapça metinler sahne sahne karşılaştırıldı. Her öykünün üç ana görevi, yan görevin sonucu ve iki finali birlikte ele alındı. Kalan 96 öykünün uzun sürümleri ve dil incelemeleri henüz tamamlanmadı. Bağımsız ana dil editörü onayı alınmadı.
+Aşağıdaki öykülerde Türkçe, İngilizce, Almanca, Fransızca, İtalyanca, İspanyolca ve Arapça metinler sahne sahne karşılaştırıldı. Her öykünün üç ana görevi, yan görevin sonucu ve iki finali birlikte ele alındı. Kalan 95 öykünün uzun sürümleri ve dil incelemeleri henüz tamamlanmadı. Bağımsız ana dil editörü onayı alınmadı.
 
 | Öykü | İncelemede izlenen ayrıntı |
 | --- | --- |
+| [Şili · Yer altında 69 gün](https://questatlas.pages.dev/tr/stories/chile-mine-rescue/) | İki ilk not, Plan B’nin üç sondaj çapı ve tahliyedeki son sayım |
 | [571 sefer sayılı uçuş · And Dağları’nı aşmak](https://questatlas.pages.dev/tr/stories/andes-flight-571/) | Ortak tulum, nehirden aktarılan yardım notu ve enkazı bulmak için kullanılan işaretler |
 | [Endurance · Buzda kalanlar](https://questatlas.pages.dev/tr/stories/endurance-expedition/) | James Caird’in rotası, sığınaktaki erime suyu ve Yelcho’nun yirmi iki kişilik tahliyesi |
 | [Titanic · Carpathia’nın rotası](https://questatlas.pages.dev/tr/stories/titanic-rescue/) | 2 numaralı filikanın yeşil ışığı, bordadaki kurtarma ve New York’a ulaşan isimler |
@@ -163,6 +164,7 @@ Gizlilik ve çerez sayfaları geliştirme aşamasındaki uygulamayı açıklar. 
 - Titanic kurtarması için [1912 İngiliz soruşturma raporunun Carpathia bölümü](https://www.gutenberg.org/ebooks/39415), [Lawrence Beesley’nin V ve VII. bölümlerdeki tanıklığı](https://www.gutenberg.org/ebooks/6675) ve [ABD Ulusal Arşivlerindeki varış kaydı ile Senato ifadeleri özeti](https://www.archives.gov/publications/prologue/2012/spring/titanic.html) kullanıldı. İlk filikanın saati İngiliz raporundan, listelerle ilgili ayrıntılar Beesley’nin tanıklığından gelir.
 - Endurance için [Ernest Shackleton’ın 1919 sefer anlatısı South](https://www.gutenberg.org/ebooks/5199) kullanıldı. IX–XI. bölümler James Caird, Güney Georgia ve Yelcho seferlerini, XII. bölüm ters teknelerin altındaki sığınağı ve erime suyuna açılan kanalı anlatır.
 - Uçuş 571 için [Fernando Parrado’nun tanıklığı](https://www.theguardian.com/world/2023/dec/04/nando-parrado-andes-plane-crash-1972-rugby-team), [kendi sitesindeki sefer özeti](https://www.parrado.com/about/) ve [El País’in uçuş bilgileri](https://elpais.com/cultura/2021-11-29/juan-antonio-bayona-rodara-la-tragedia-del-accidente-aereo-de-los-andes-en-1972-para-netflix.html) karşılaştırıldı. Oyuncunun hazırladığı mesaj ve harita kurgusal görevlerdir.
+- San José için [sondaj ekibinin Plan B kaydı](https://centerrock.com/company/job-stories/chilean-mine-rescue/), [22 Ağustos’ta yüzeye çıkan iki not](https://edition.cnn.com/2010/WORLD/americas/08/22/chile.miners/index.html) ve [13 Ekim tahliyesinin çağdaş kaydı](https://edition.cnn.com/2010/WORLD/americas/10/13/chile.miners.rescue/index.html) kullanıldı. Çaplar sondaj ekibinin inç cinsinden verdiği ölçülerin yaklaşık metrik karşılıklarıdır.
 - [NASA görev kaydı](https://www.nasa.gov/mission/apollo-13/) ve [görev ayrıntıları](https://www.nasa.gov/missions/apollo/apollo-13-mission-details/) Apollo 13 anlatısının tarihleri ve filtre uyarlaması için kullanıldı.
 - Bilim kurgu için [The Time Machine](https://www.gutenberg.org/ebooks/35) içindeki küçük fiziksel belirtiler ve [Outer Wilds](https://www.mobiusdigitalgames.com/outer-wilds.html) tanıtımındaki zaman döngüsü incelendi. Yankı İstasyonu'nda saatin camına vurmak kimliğe dair bir ipucu verir.
 - Korku için [The Tell-Tale Heart](https://www.gutenberg.org/ebooks/2148) içindeki ses tekrarları ve [DREDGE](https://www.dredge.game/) tanıtımındaki denizcilik işleri incelendi. Sis Nöbeti’nde çay kaşığının sesi gerçeküstü bir konuşmayı başlatır.

@@ -986,49 +986,55 @@
     "genre": "Survival",
     "year": 2010,
     "minutes": 35,
-    "summary": "For seventeen days the families at the San José mine had no proof that anyone was alive below. Then a drill came back with a note attached.",
-    "cast": "Luis Urzúa, Florencio Ávalos",
-    "mechanic": "Pause after each scene. Record what you know at that point and discuss the next step before reading the outcome.",
+    "summary": "On the seventeenth day at the San José mine, a drill came back to the surface with a note. Thirty-three miners were alive. A hole about fourteen centimetres across could carry news and supplies. Bringing the men up would mean drilling through the same rock again to make a wider passage.",
+    "cast": "Shift supervisor Luis Urzúa, miners Florencio Ávalos and Mario Gómez, rescuer Manuel González and the drilling team on the surface. The players keep the records of the two rescue shifts.",
+    "mechanic": "Keep one book at the foot of the shaft and one at the top. For supplies, rock clearance and each person’s ascent, record who takes over at the other end.",
     "scenes": [
-      "On 5 August 2010 rock collapsed inside a mine in the Atacama Desert of Chile. Thirty-three men gathered near an underground refuge. The normal exit was blocked. Small portions of food from the emergency supply had to last while teams above drilled narrow holes toward the workings.",
-      "On a plan the underground galleries looked like clean lines. Far below the surface a drill could drift sideways as it passed through different layers of rock. A hole reaching the correct depth could still miss the occupied tunnel by metres and give no sign of life.",
-      "On 22 August a drill reached the men. A handwritten message confirmed that all 33 were alive. Narrow tubes began carrying food, medicine and letters. The opening that had ended their isolation was far too small to let a person through.",
-      "Long, slim containers began to travel through the boreholes. Food, letters and medical supplies went down in separate loads. With a regular link to the surface, the miners could organise shifts underground and take part in the work of clearing rock from the rescue drilling.",
-      "Several drilling teams worked on wider routes. In October one shaft was ready for a slender rescue capsule called Fénix. Shortly after midnight on 13 October Florencio Ávalos emerged first. Luis Urzúa, the shift supervisor, came out last among the miners. All 33 returned after 69 days underground."
+      "On 5 August 2010, rock collapsed inside the San José copper and gold mine in the Atacama region of Chile. The fall cut off the route to the surface for thirty-three miners. They gathered near the underground refuge. At the end of a normal shift they would be able to leave. Now they had to divide the little emergency food on the shelf without knowing when more would come.",
+      "At the surface, the drill teams drew several possible lines to the workings on the mine plan. A drill could deviate when it passed into a different kind of rock. Reaching the right depth still left the question of whether it would find the right place. For seventeen days the families waited for news that a bore had reached an occupied gallery. The miners had no way of knowing which routes the teams above were trying.",
+      "On 22 August, a drill broke into the gallery. Tied to the piece that came up was a handwritten note saying that all thirty-three were alive and at the refuge. There was another piece of paper in the same delivery, a letter from the miner Mario Gómez. The team carried the two notes to different people. One confirmed that the whole shift had survived. The other was for a family waiting for news of one person.",
+      "The first hole was about fourteen centimetres across. Long, narrow containers brought down water, food, medicine and letters. Once sound and pictures could pass along a link, the team could ask the men directly what they needed. After the note came up, the next thing some families waited for was a letter in one of those containers.",
+      "The teams worked on several rescue routes at once. Plan B enlarged the first hole. It was opened out to about thirty centimetres, still too narrow for the capsule. The final pass had to cut a passage about sixty-six centimetres across. As the wider drill went down, the question of where to put the broken rock was as important as the width of the hole.",
+      "Hauling every piece of rock up a long pipe would be difficult. The team allowed the cuttings to drop into the gallery at the foot of the hole. The miners worked in shifts to clear them. As the drill advanced, messages between the surface and the gallery coordinated the work. At the lower end, the job might be to shift a heap of stone out of the way and leave room for the next one.",
+      "Plan B reached the required width on 9 October. Work on the shaft continued after the drill stopped. The team lined about the first forty metres to reduce the risk of loose rock falling. They tested the passage of the Fénix 2 capsule and checked its communications. Rescuers went down to organise the last steps from the gallery into the capsule with the miners.",
+      "In the early minutes of 13 October Florencio Ávalos stepped out of the capsule. For weeks he had helped send pictures from the gallery to the families. Now the cameras were pointed at him. The capsule went down again. On each trip the crew had to check the door, the link and the person going up next. Some families saw their relatives at first light, and others had to wait until it grew dark again.",
+      "Shift supervisor Luis Urzúa was the last miner out. The underground list still had names on it. Six rescuers had gone down and each had to make the trip back. When Manuel González, the last of them, reached the surface, no one remained below. After sixty-nine days the count in the first note could be checked in person, name by name."
     ],
     "tasks": [
-      "What changed when the first drill reached the refuge, and what remained impossible?"
+      "Enter the news on day seventeen, the completed bore on 9 October and the ascent on 13 October as three different milestones.",
+      "Compare the diameters of the first opening, the intermediate bore and the final shaft. Mark the stages at which a note, supplies and a person in a capsule can travel.",
+      "Keep separate lists of the miners and the rescuers who went down. Confirm when the last person is clear."
     ],
-    "dialogue": "What changed when the first drill reached the refuge, and what remained impossible?",
+    "dialogue": "The first miner has come up. Will you get the next trip ready underground, or update the families’ list while watching for the empty capsule to return at the surface?",
     "choices": [
       {
-        "action": "Up close",
-        "ending": "Underground, the men could finally tell their families they were alive. They also helped clear rock falling into the mine as the wider shaft advanced."
+        "action": "Prepare the next person below",
+        "ending": "Get the next person ready and tell the surface team who it is before the door closes. When the last miner goes up, open the separate list of rescuers. Close the underground shift only after González reaches the surface. Both books now show when each person came out."
       },
       {
-        "action": "In perspective",
-        "ending": "Above ground the rescue became a transport problem. The capsule had to travel the same narrow route repeatedly without becoming stuck between the surface and the refuge."
+        "action": "Confirm each arrival at the surface",
+        "ending": "As a name is called at the shaft, match it to the underground queue and the news the family had received. When the capsule goes back down, the next line stays empty. Urzúa’s arrival completes the list of thirty-three miners. The final announcement waits until the list of rescuers is also complete."
       }
     ],
-    "source": "https://en.wikipedia.org/wiki/2010_Copiapo_mining_accident",
+    "source": "https://edition.cnn.com/2010/WORLD/americas/10/13/chile.miners.rescue/index.html",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
     "genres": [],
     "sideQuest": {
-      "goal": "Check the width of the first opening",
-      "action": "What could pass through the first narrow connection to the surface?",
+      "goal": "Account for the cuttings below",
+      "action": "What happened to the broken rock when Plan B widened the shaft?",
       "investigation": {
-        "clue": "On the surface, the depth of the borehole was the number everyone followed. Once the drill reached the men, its diameter became just as important.",
+        "clue": "The first hole could bring up a note. The wider hole produced much more broken rock. While the drill ran, men in the gallery made room at its foot for more to fall.",
         "options": [
-          "A rescue capsule carrying a miner",
-          "A message from the miners"
+          "All the rock was taken back up through a small supply pipe",
+          "The cuttings fell into the gallery and the miners cleared them"
         ],
         "answer": 1
       },
-      "discovery": "A drill had crossed the entire depth while leaving an opening much too narrow for a person. Contact and escape were separate engineering problems.",
+      "discovery": "Rock from the wider shaft fell to the bottom. The miners cleared it regularly. The rate of progress depended on whether the next crew arrived to find room below as well as on the drill above.",
       "consequences": [
-        "A note could tell families that the miners were alive. It could not tell them when the first person would come up.",
-        "The rescue timeline now has two milestones. The narrow connection supported the men while a much larger passage was prepared."
+        "Add the last people on the rock-clearing shift to the handover. This lets you prepare a person for the capsule when their work in the gallery is over.",
+        "Mark the completion of drilling and the end of work in the gallery on separate lines. When you update the families, you have confirmation from below that the area at the foot of the shaft is clear."
       ]
     }
   },
