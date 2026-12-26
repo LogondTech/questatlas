@@ -3839,92 +3839,110 @@
   },
   {
     "id": "borrowed-crown",
-    "title": "Crown for rent",
+    "title": "A crown for rent · Short weight",
     "category": "rpg",
     "genres": [],
     "genre": "Role-playing (RPG)",
     "addedAt": "2026-12-24T01:27:00+03:00",
     "minutes": 15,
-    "summary": "You won the one-day royal bid. The first petition was submitted by the woman who raised you.",
-    "cast": "Ruler for a day",
+    "summary": "You put your savings into a day on the throne. The bakers will give you a shop if you cancel their tax debt. Your mother walks in with the first petition while the crown is still being fitted. Someone has been mixing stones into flour, and she has named you as the witness.",
+    "cast": "Ruler for a day · Emine, baker · Hasan, bakers’ guild representative · Palace clerk · Nuri, mill apprentice",
     "scenes": [
-      "Once a year the highest bidder rules the city for a day. You spent your savings on a promise to cancel the bakers’ tax debt. The guild has promised you a shop in return.",
-      "Behind the throne a carpenter has chalked the height of each temporary ruler on the wood. The footstool has to be moved twice. While the clerk looks for a shorter cushion a familiar flour sack appears between the guards, carried by a woman still in her work apron.",
-      "Your mother emptied a flour sack at the foot of the throne. Little black stones scattered over the floor. The bakers had been padding the weight of the villagers’ flour. On her complaint she had named you as a witness.",
-      "One of the stones has a blue vein running across it. The path down to the guild mill is paved with the same rock. Every apprentice spends the first week there picking stones out of the grain before it goes between the millstones.",
-      "One ruling before sunset. The clerk offered you a tax pardon ready for your signature. Your mother tipped the last stone into the empty pan of the scales."
+      "The auction for a day on the throne ended in the inn yard last night. In the morning the bakers’ guild showed you a shop key made of iron. The last tenant had gone, they said, and clearing the debt would cover your first year’s rent. Ever since you were an apprentice you had pictured an empty counter of your own. Somewhere the foreman who counted the flour before you did would have to knock twice before you let him in. The guild had made sure you entered the final bid under your own name. Then you could collect the key as soon as you signed.",
+      "The palace carpenter chalked the height of each rented ruler on the back of the throne. He moved the footstool twice. While you straightened it, the guard showed in the first petitioner. Emine had not even taken off her apron. You recognized the sack she used to dust the edges of the dough every morning. She tipped it out before the throne. Flour spilled through the fringe of the rug. Then came the little stones, the largest bouncing twice on the marble.",
+      "Your mother’s petition listed the weights of three sacks delivered from the villages. Each was short by the same amount. She said the bakers who collected them made up the missing weight with stones before the sacks went to the scale. The clerk turned to the witness field. Emine had given him your name. You had heard stones rattle in sack mouths as an apprentice and had not known how to ask the master about it. The clerk started writing “saw with their own eyes.” Your mouth felt dusty. Today was the first day you had seen inside a sack.",
+      "Hasan came in to speak for the guild, carrying an account book. Three bakeries would close if the tax fell due. Pinned to one breadboard was the name of a family that had brought wood to Emine’s oven every week since their father died. The sacks were already too heavy when they left the mill, Hasan said. His bakers would not pay for a sack they had never opened. Your mother looked straight at him for the first time. At Hasan’s mill, the apprentices began work each morning by picking stones out of the wheat. A stone could still get into a closed sack. A shortage that stayed the same in every sack called for another explanation.",
+      "Nuri was an apprentice standing in the back. He held up an old weight and said the palace mill used one like it as a stamp at the dispatch door. The stone was streaked with blue. Once a seal wore below its proper weight, it was thrown out and replaced. There were scratches on the flat face of the largest stone Emine brought. A blue vein showed at the fresh break. Flour rubbed into the scratches might bring out the seal. The street was paved with stone from the same quarry, so that blue was not enough to place it.",
+      "The clerk had two orders. A tax pardon would keep the bailiffs away from the bakeries that evening. It would leave the complaint about the sacks open, though you could ask for the actual loaf weight to be posted on the breadboard. If you ordered an audit of the scales, you would lose the promised shop. You could set which batch was weighed at the mill and whose testimony went on the record. If you found part of an official mill seal, you would have grounds to begin the audit in the palace granary instead of at a village oven.",
+      "Hasan left the book open. Emine brushed flour from the edge of the oak stand with her thumb. “I never asked you to write that the mill did it,” she said. “Write what you know about that sack, and stop there.” The clerk picked up his pen again. Your words as ruler would go on the order. You also had something to say as the apprentice who heard stones in the flour. If one player speaks for Emine and another for Hasan, ask each of them one question about how the sack made its way from dispatch to market.",
+      "The sun touched the lower corner of the square. The guard put your shop key on the table. It weighed about as much as the seal. If you pardoned the taxes, people waiting at the ovens could go back to work in the morning. If you ordered a weighing, the shortages would have a formal record for the first time. Your mother dropped the last stone onto the empty scale pan. You read the clerk’s witness statement aloud before signing it in your own name."
     ],
-    "mechanic": "Have one player defend on behalf of the guild.",
+    "mechanic": "Hear the guild’s defense and Emine’s testimony. Put what you know firsthand on the record and seal one order. If you identify the mark on the stone, the palace mill can be called to account in either ending.",
     "tasks": [
-      "Compare your oath as ruler with your debt."
+      "Ask Emine and Hasan when the sacks were weighed.",
+      "Distinguish what you heard as an apprentice from what you saw today in your testimony.",
+      "Seal the tax pardon or the order to audit the scales."
     ],
-    "dialogue": "On what document will you affix your seal?",
+    "dialogue": "Which order do you seal before sunset?",
     "choices": [
       {
         "action": "Cancel the tax debt",
-        "ending": "You opened your shop the next morning. Your first customer was your mother. He weighed his bread on his own scales and paid one stone less. Everyone in the market watched him. You took back all the stones by evening."
+        "ending": "You open the shop the next morning. Emine is the first customer. She weighs the loaf on her own scale and pays for what it weighs. For the first time the people waiting in line read the weight on the breadboard. The guild never asks for the key back. By closing time, every receipt has an extra line stating the shortfall."
       },
       {
-        "action": "Check the scales",
-        "ending": "The guild shop went back on its promise. The villagers opened a common bakery with the flour collected as punishment. A year later, you appeared before the same throne, this time as the spokesperson of the bakery."
+        "action": "Audit the scales",
+        "ending": "The guild takes back its offer of a shop. The audit shows how much flour was taken from the villages. They use the flour that is returned to start a cooperative bakery. A year later you come before the throne as the bakery’s representative. You bring three loaves, each cut and labeled with its weight."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
       "goal": "Trace the stone",
-      "action": "Press the broken face into flour",
-      "discovery": "The royal mill’s seal appears in the flour.",
+      "action": "Which face do you examine before pressing the stone into the flour?",
+      "discovery": "A little flour fills the scratches and brings out the palace mill’s mark. Nuri confirms this is a broken piece of a discarded seal.",
       "consequences": [
-        "You left the last stone at the palace gate. The miller came to your shop at dawn.",
-        "The inspection reached the palace granary. The miller carried the first sack to the village bakery himself."
-      ]
+        "You give the stone to the clerk with your statement. The miller comes to your shop the next morning. After making a purchase, he leaves the accounts for the old sacks in writing. You can use them to recover the difference between the weight Emine paid for and the weight the guild recorded as delivered.",
+        "The audit starts in the palace granary. The apprentices count the pieces they set aside from the marked stones before the clerk. The miller shoulders the first sack for the cooperative bakery himself. It is weighed at the mill door this time, in front of a separate witness."
+      ],
+      "investigation": {
+        "answer": 0,
+        "clue": "The street paving has the blue vein too. The old seals were cut into a flat face. In the slanting light you see shallow scratches on the flat of the large stone.",
+        "options": [
+          "Press the flat face into flour and look for a mark",
+          "Take the blue fracture as proof on its own"
+        ]
+      }
     }
   },
   {
     "id": "paired-lamps",
-    "title": "Two beacons",
+    "title": "Two lights · A signal in the fog",
     "category": "puzzles",
     "genres": [],
     "genre": "Logic puzzles",
     "addedAt": "2026-12-24T01:27:00+03:00",
     "minutes": 15,
-    "summary": "In the fog the channel between the rocks is visible only when both beacons flash together.",
-    "cast": "Harbor apprentice",
+    "summary": "In the fog, two lights are all you have left to steer by. When the lights flash together, they show the channel between the rocks, but the current is carrying your boat past it. Work out when the lights will meet again and let your oarswoman know what to do at that moment.",
+    "cast": "Harbor apprentice · Derya, oarswoman · Ali, lamplighter · Father · Missing boatman",
     "scenes": [
-      "Your father taught you this passage on a clear day. Tonight the shore has vanished. On the floorboards he scratched a cross where the two beams meet. That is where you must turn.",
-      "The little cross has almost disappeared under the heel of the rower's boot. A line scratched beside it marks the length of the boat. In daylight the rocks leave just enough room for the stern to swing round if the turn begins exactly at the crossing.",
-      "The light to port flashes every six seconds, the one to starboard every eight. A moment ago they flashed together. A net fouled the rudder and you missed the turn.",
-      "The rower leans over the stern with a knife between his teeth. A strand of green cord comes up with the blade, then another. For a moment the tiller moves a finger's width before the weight of the wet mesh pulls it back.",
-      "The rudder comes free. Thirty seconds to the rocks. If the lights pick out the channel again in time, you can still make the turn. The rower watches you."
+      "Your father had drawn the rocks outside the harbor in charcoal on the bottom of the boat. An X marked the mouth of the channel and a faint line beside it showed the length of the hull. You could have seen a stone thrown from shore in the air on the day he drew it. Tonight, your father was sitting on his wooden stool on the quay. Derya, the oarswoman, had left the print of her left boot across the charcoal chart.",
+      "This morning Ali had let you watch him check the lamps from beside the flower bed, where the beam from the left tower fell. The left lamp flashed every six seconds and the right lamp every eight. In daylight, streaks of lime on the shore showed you where to turn. In the fog, the two beams needed to reach the reflectors at the channel mouth at the same time. When the reflectors lit up together, you could see both sides of the entrance. One reflector by itself left you guessing where to put the bow.",
+      "Derya thought one of the people who had hauled in their nets during the day had left a wet piece of rope trailing at the stern. When the tiller would not turn, you realized a net had caught it. Derya set her lamp down on the deck and the two of you brought the net in. As soon as the tiller came free, she dropped the loose end of the net onto the boards. At that instant the two reflectors lit up. You had drifted too far out to turn at the X. You counted the flash as zero and handed Derya the stopwatch.",
+      "Your boat was passing the buoy beside the last rock in the marked waiting area your father had drawn. Another boat was due back that night. You had kept the arrival list under Ali’s lamp. The name of the old boatman who had gone to deliver soap across the inlet had not been crossed out. A knock on wood came through the fog every so often. You could not tell whether it came from the buoy or the other boat. Derya leaned down to listen. Two muffled knocks reached the side of the hull, one just after the other.",
+      "The two lights went dark. Your father had said that from here a boat could drift onto the rocks in thirty seconds. If the lights met before then, you would see both edges in time to turn. You had to choose between waiting for a view of the entrance and anchoring now in the harbor’s marked waiting area. The first depended on counting right and on Derya lifting her oar as you turned. With the second, you would stay where the lamplighter could find you in the morning.",
+      "There was no more net around the rudder. Derya gathered the loose line off the floorboards. “Tell me when you turn,” she called. The start of the sentence reached you. The water took the end. She showed you how two taps on the oar handle traveled all the way to the hand holding it. To decide how much time you had to give that signal, you needed to subtract the second joint flash from the thirty-second limit. If the time was short, the taps would get through before another sentence did.",
+      "On Ali’s chart there was a box for each flash. When he taught you to write the multiples of six in one row and the multiples of eight in another, he let you fill the last box yourself. The chart was back on the quay. There were three notches on the handle of the oar that you could use to count groups of ten seconds. If you could mark the place of the second flash, the morning crew could put your observations in the harbor log before relighting the lamps. The two taps would tell you and Derya that you were acting on the same count.",
+      "First the bell on the last buoy sounded. Then Derya went quiet. You took the tiller. Out in the fog the lights came on and went off in turns like two watchkeepers at opposite ends of a wall. As soon as one appeared, you needed a way to tell Derya if you could see the other. You worked out how long remained until they flashed together. Now you had to decide whether to wait for the channel or stay in the marked anchorage."
     ],
-    "mechanic": "Prepare separate timelines for the two lights.",
+    "mechanic": "Start a timeline for each lamp at zero. Find the first shared flash after zero and compare it with the thirty-second limit. Complete the side quest to work out the time remaining and use a two-tap signal in either ending.",
     "tasks": [
-      "Find the next instant both beacons will light the channel before you reach the rocks."
+      "Use the first shared flash as zero and list the flash times separately for both lamps.",
+      "Check that the next shared flash comes within the thirty-second limit.",
+      "Wait to see both sides of the channel or anchor in the marked waiting area."
     ],
-    "dialogue": "Will the channel come into view in time?",
+    "dialogue": "Will you wait for the next joint flash to show the entrance, or anchor here?",
     "choices": [
       {
         "action": "Wait for both lights",
-        "ending": "As the rower finished counting, a narrow path opened on the water. You swung the tiller hard. Six seconds short of the rocks, the boat slipped into the channel. Back in port, your father stepped aboard and for once left the tiller in your hands."
+        "ending": "The reflectors light up at the same time and you see the mouth of the channel. Six seconds remain. Derya brings the oar in and you turn through the gap. At the harbor, your father steps aboard from the quay. This time he sits beside the charcoal X instead of taking the tiller, and asks which light you saw first."
       },
       {
-        "action": "Drop anchor",
-        "ending": "Once the boat was still, you marked the crossing of the beams on the chart. At dawn the fog lifted over a wreck at that very spot. A man had spent the night clinging to the rock. You took him ashore."
+        "action": "Anchor in the marked area",
+        "ending": "Once the boat has stopped, you mark where the two reflectors appeared. When the fog lifts in the morning, there is a broken boat just outside the channel. The man who spent the night on the outer rock is the boatman who went to deliver soap. With help from the harbor you bring him back to shore. In the log you add where the soap went beside the time he came home."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "puzzle": {
-      "question": "How many seconds until both lights flash together again?",
+      "question": "Both lights flashed at second zero. The left flashes every 6 seconds and the right every 8. In how many seconds will they flash together again?",
       "answer": 24,
       "solution": "6 × 4 = 8 × 3"
     },
     "sideQuest": {
-      "goal": "Teach the rower a silent signal",
-      "action": "The rower has thirty seconds before the rocks. How many seconds will be left to turn when both lights flash again?",
-      "discovery": "Six seconds. No time to count. You tap twice on the oar. The rower lifts the blade.",
+      "goal": "Agree on two taps with Derya",
+      "action": "When the reflectors next appear together, how many seconds are left before the thirty-second limit?",
+      "discovery": "There are six seconds left. You tell Derya what two taps on the oar handle mean. The second tap confirms between you that it is time to lift the oar clear of the water.",
       "consequences": [
-        "On the turn the blade clears the rock by a hand’s breadth.",
-        "At dawn the stranded man taps twice. You reach out with the oar."
+        "Derya waits for the second tap before raising the oar. It clears the shallows on the right of the passage. On the quay, Ali puts two dots in his log at the time you turned, using the signal you made up.",
+        "As you look for the man on the outer rock, Derya taps the oar handle twice. He answers in the same rhythm on the thick board above the water. Before visibility has fully returned, you know which rock to approach."
       ],
       "challenge": {
         "answer": 6,

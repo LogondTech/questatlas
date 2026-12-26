@@ -3839,92 +3839,110 @@
   },
   {
     "id": "borrowed-crown",
-    "title": "Taç kiralık",
+    "title": "Taç kiralık · Eksik tartı",
     "category": "rpg",
     "genres": [],
     "genre": "Rol yapma (RPG)",
     "addedAt": "2026-12-24T01:27:00+03:00",
     "minutes": 15,
-    "summary": "Bir günlük krallık ihalesini kazandın. İlk dilekçeyi seni büyüten kadın verdi.",
-    "cast": "Bir günlük hükümdar",
+    "summary": "Bir günlük taht ihalesine bütün birikimini yatırdın. Fırıncılar vergi borçlarını silersen sana dükkân verecek. Tahta çıkar çıkmaz ilk dilekçeyi annen getiriyor. Un torbasına doldurduğu taşlar için şehirde tek bir kişinin tanıklığını istemiş, seninkini.",
+    "cast": "Bir günlük hükümdar · Fırıncı Emine · Lonca temsilcisi Baltacı Hasan · Saray kâtibi · Değirmen çırağı Nuri",
     "scenes": [
-      "Şehirde her yıl bir günlüğüne en yüksek teklifi veren kişi tahta oturur. Sen bütün birikimini fırıncıların vergi borcunu silmek için harcadın. Lonca, borçlar silinirse sana bir dükkân verecek.",
-      "Saray marangozu her geçici hükümdarın boyunu tahtın arkasına tebeşirle işaretlemiş. Ayak taburesini iki kez oynatıyorlar. Kâtip alçak bir minder ararken muhafızların arasında tanıdık bir un çuvalıyla iş önlüğünü bile çıkarmamış bir kadın beliriyor.",
-      "Annen elindeki un torbasını tahtın önüne boşalttı. İçinden küçük siyah taşlar çıktı. Fırıncılar tartıda ağır gelsin diye köylülerin ununa taş katıyordu. Annen şahit olarak senin adını yazdırmıştı.",
-      "Taşlardan birini mavi bir damar kesiyor. Lonca değirmenine inen yol da bu taştan döşeli. Her çırak ilk haftasını orada, buğday daha değirmen taşlarının arasına girmeden içinden çakıl ayıklayarak geçirir.",
-      "Gün batımına kadar tek karar çıkarabilirsin. Saray kâtibi hazır vergi belgesini uzattı. Annen, torbanın dibinde kalan taşı terazinin boş kefesine bıraktı."
+      "Han meydanında taht gününün ihalesi geceden bitti. Fırıncılar loncası sabah sana demir bir dükkân anahtarı gösterdi. Kapıda kiracı kalmadığını, silinen borcun ilk seneki kiranı da karşılayacağını söylediler. Çıraklığından beri kendine ait boş bir tezgâh düşünürdün. Kışın unu senden önce saymaya gelen ustabaşını içeri almadan önce iki kez kapıyı çaldırabileceğin bir yer. Anahtarı vereceklerinden emin olmak için ihalede son teklifi senin adınla yazdırdılar.",
+      "Sarayın marangozu her kiralık hükümdarın boyunu tahtın arkasına tebeşirle işaretlerdi. Ayak taburesini iki kez oynattı. Sen tabureyi düzeltene kadar nöbetçi ilk dilekçenin sahibini içeri aldı. Emine önlüğünü bile çıkarmamıştı. Her sabah mayalı hamurun etrafını sıyırdığı un çuvalını tanıdın. Onu tahtın önüne boşalttı. Un, halının saçaklarından aşağı indi. Sonra küçük taşlar çıktı ve en irisi mermerde iki kez sekti.",
+      "Annenin dilekçesinde köyden gelen üç çuvalın ağırlığı yazıyordu. Her birinde aynı kayıp vardı. Çuvalları teslim alan fırıncıların tartıya sokulmadan önce eksik unu taşla tamamladığını söylüyordu. Kâtip tanık yerini açtı. Emine oraya senin adını yazdırmış. Çırakken çuval ağızlarının içinde taş sesini duymuş, ustaya soramamıştın. Kâtip cümleyi kısaltmak için “gözüyle gördü” yazmaya kalkınca ağzının içinde un tadı kalmış gibi oldu. Çuvalın içine baktığın ilk gün bugündü.",
+      "Loncanın sözcüsü Baltacı Hasan bir hesap defteriyle geldi. Vergi yüzünden üç fırının kapanacağını söyledi. Birinin ekmek tahtasında, babası öldüğünden beri her hafta Emine’nin fırınına odun taşıyan ailenin adı vardı. Un çuvallarının da değirmen çıkışında ağır geldiğini, fırıncıların açılmamış bir torba için ceza ödemeyeceğini söyledi. Annen bu kez ona baktı. Hasan’ın kullandığı değirmenin çırakları sabahları buğdayı taşlardan ayıklamakla işe başlardı. Açılmamış torbanın dibinde taş bulunması yine de mümkündü. Fazla gelen ağırlık hiç değişmiyorsa başka bir şey aramak gerekirdi.",
+      "Arka sıradaki çırak Nuri saray damgasının değirmen çıkışında kullanıldığı eski bir ağırlığı gösterdi. Damganın mavi damarlı taştan yontulduğunu söyledi. Ölçüsünden düşen damgalar yenilenince çöpe giderdi. Emine’nin getirdiği iri taşın düz yüzünde çizikler vardı. Mavi damar yeni kırığın ucunda görünüyordu. Un, düz yüzdeki çiziklerin içine dolarsa saray işareti ortaya çıkabilirdi. Sokaktaki döşeme taşında da aynı damar bulunduğundan kaynağını renginden anlamak mümkün değildi.",
+      "Kâtibin iki karar belgesi vardı. Vergi borcu silinirse akşama kadar fırınlara haciz gitmeyecekti. Çuvallar hakkındaki suçlamayı o belgeyle çözemezdin ama ekmek tahtasına dükkân sahibinin gerçek ağırlığı yazmasını isteyebilirdin. Denetim emrini verirsen dükkânı unutacaktın. İlk denetimde hangi çuvalların değirmenden çıkmadan önce tartılacağına ve neyin şahit sayılacağına karar verebilirdin. Saray ambarında kullanılan bir ölçü taşına ait bir parça bulursan, ilk denetimin köylünün fırınına değil, saray ambarına yapılması için yeterli gerekçe olacaktı.",
+      "Hasan defteri açık bıraktı. Emine, meşeden yapılmış kürsünün kenarına yapışan unu başparmağıyla aldı. “Ben senden değirmenin suçlu olduğunu yazmanı istemedim,” dedi. “Çuvalı nereye kadar gördüysen oraya kadar yaz.” Kâtip yeniden kalemini kaldırdı. Hükümdarın sözü karar belgesine geçecekti. Sen zaten bir de işçi olarak ne işittiğini söylemek için oradaydın. Bir oyuncu Emine’yi, öteki Hasan’ı oynuyorsa ikisine de ilk çuvalın çıktığı andan pazara varana kadar birer soru sorabilirsiniz.",
+      "Güneş meydanın alt köşesine değdi. Muhafız önünüzdeki masaya dükkânın anahtarını koydu. Mühür kadar ağırdı. Fırıncıların borcunu silersen bugün bekleyen işçiler yarın işe gidebilecekti. Tartıyı denetlersen eksik un hesabına yeni ve resmi bir başlangıç yapacaktın. Annen son taşı terazinin boş kefesine bıraktı. Kâtibin yazdığı ilk tanık cümlesini kendi adınla imzalamadan önce yüksek sesle okudun."
     ],
-    "mechanic": "Bir oyuncu lonca adına savunma yapsın.",
+    "mechanic": "Loncanın savunmasını ve Emine’nin ifadesini dinle. Bizzat bildiklerini ortak tutanağa geçir ve tek karar belgesini mühürle. Yan görevde taşın işaretini doğrularsan her iki finalde de saray değirmeninden hesap sorulabilir.",
     "tasks": [
-      "Hükümdar olarak yemininle borcunu karşılaştır."
+      "Çuvalların hangi aşamada tartıldığını Emine ve Hasan’a sor.",
+      "Çıraklığında duyduklarınla bugün gördüklerini tanık cümlesinde ayır.",
+      "Vergi belgesini ya da tartı denetimini mühürle."
     ],
-    "dialogue": "Mührü hangi belgeye basacaksın?",
+    "dialogue": "Güneş batmadan mührü hangi belgeye basarsın?",
     "choices": [
       {
         "action": "Vergi borcunu sil",
-        "ending": "Ertesi sabah dükkânını açtın. İlk müşterin annen oldu. Ekmeğini kendi terazisinde tarttı ve bir taş eksik ödeme yaptı. Pazardaki herkes onu izledi. Akşama kadar bütün taşları geri aldın."
+        "ending": "Ertesi sabah dükkânını açtın. İlk müşteri Emine’ydi. Ekmeğini kendi terazisinde tarttı ve parayı gerçek ağırlığa göre masaya bıraktı. Kuyrukta bekleyenler ilk kez ekmek tahtasındaki ağırlığı da okudu. Lonca verdiği anahtarı geri istemedi. Akşama dek her ekmekle birlikte eksik kalan miktarı fişe ayrı bir satır olarak yazdın."
       },
       {
         "action": "Tartıları denetle",
-        "ending": "Lonca dükkân sözünden döndü. Köylüler ceza olarak toplanan unla ortak bir fırın açtılar. Bir yıl sonra aynı tahtın önüne bu kez fırının sözcüsü olarak çıktın."
+        "ending": "Lonca dükkân sözünden döndü. Denetim, köylerin unundan alınan payı ortaya çıkardı. Geri verilen unla ortak bir fırın kurdular. Bir yıl sonra tahtın önüne fırının sözcüsü olarak geldin. Bu kez taş yerine, künyesinde tek tek yazılan ağırlıklara göre kesilmiş üç somun getirdin."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "sideQuest": {
-      "goal": "Taşın geldiği yeri bul",
-      "action": "Kırık yüzünü una bastır",
-      "discovery": "Unda sarayın değirmen damgası çıkıyor.",
+      "goal": "Taşın kaynağını doğrula",
+      "action": "Taşı una bastırmadan önce hangi yüzüne bakarsın?",
+      "discovery": "İnce un çiziklere doluyor ve saray değirmeninin işareti ortaya çıkıyor. Nuri atılmış mühür taşlarından birinin bölünmüş parçası olduğunu doğruluyor.",
       "consequences": [
-        "Avucunda kalan son taşı sarayın kapısına bıraktın. Sabah değirmenci dükkânına geldi.",
-        "Denetim sarayın ambarına kadar uzandı. Ortak fırının ilk çuvalını değirmenci sırtında getirdi."
-      ]
+        "Taşı kapıya bırakmak yerine ifadenle birlikte kâtibe teslim ediyorsun. Ertesi sabah değirmenci dükkânına geliyor. İlk alışverişinden sonra eski çuvallarla ilgili yazılı hesap bırakıyor. Emine’nin tartıda ödediğiyle loncadan istenen pay arasındaki farkı o hesapla geri alabiliyorsun.",
+        "Denetim sarayın ambarından başlıyor. Çıraklar işaretli taşlardan ayırdıkları parçaları kâtibin önünde sayıyor. Değirmenci, ortak fırının ilk çuvalını kendisi sırtlıyor. Bu kez çuval, değirmen çıkışında ayrı bir tanık önünde tartılıyor."
+      ],
+      "investigation": {
+        "answer": 0,
+        "clue": "Mavi damar döşeme taşında da var. Eski mühürler düz yüzde iz bırakır. Eğik ışıkta iri taşın düz tarafında sığ çizikler görünüyor.",
+        "options": [
+          "Düz yüzü una bastırıp yazı ararım",
+          "Mavi kırık yüzü tek başına kanıt sayarım"
+        ]
+      }
     }
   },
   {
     "id": "paired-lamps",
-    "title": "İki fener",
+    "title": "İki fener · Sisteki işaret",
     "category": "puzzles",
     "genres": [],
     "genre": "Zekâ oyunları",
     "addedAt": "2026-12-24T01:27:00+03:00",
     "minutes": 15,
-    "summary": "Sis içindeki iki fener aynı anda yanınca kayalıkların arasındaki geçit görünüyor.",
-    "cast": "Liman çırağı",
+    "summary": "Sis bastırınca limana dönen sandalda iki fenerden başka yön işareti kalmadı. Fenerler aynı anda yandığında kayaların arasındaki geçidi gösteriyor, ama sandalı akıntı sürüklüyor. Bir daha birlikte yanacakları anı hesaplamak ve kürekçiye o anda ne yapacağını duyurmak sana kalıyor.",
+    "cast": "Liman çırağı · Kürekçi Derya · Fenerci Ali · Baba · Kayıp kayıkçı",
     "scenes": [
-      "Baban dönüş yolunu öğrettiğinde hava açıktı. Bu gece kıyıyı göremiyorsun. Teknenin tabanındaki çizimde iki ışığın kesiştiği yerde küçük bir çarpı var. Dümeni orada çevirmelisin.",
-      "Kürekçinin çizmesinin topuğu küçük çarpıyı neredeyse silmiş. Yanındaki çizik teknenin boyunu gösteriyor. Gündüz gözüyle görmüştün. Tam kesişimde dönersen kayaların arasında teknenin kıçını savuracak kadar yer kalıyor.",
-      "Soldaki fener altı saniyede bir, sağdaki sekiz saniyede bir yanıyor. İkisinin de aynı anda parladığını gördün. O sırada ağlara takılan dümen yüzünden dönüşü kaçırdın.",
-      "Kürekçi bıçağı dişlerinin arasına alıp kıçtan sarkıyor. Bıçağın ucunda yeşil bir ağ ipi beliriyor, sonra bir tane daha. Yeke bir parmak kadar oynuyor. Islak ağın ağırlığı onu geri çekiyor.",
-      "Dümen kurtuldu. Kayalıklara çarpmanıza otuz saniye var. Fenerler geçidi zamanında yeniden aydınlatırsa hâlâ dönebilirsin. Kürekçi gözünü sana dikmiş."
+      "Baban teknenin dibine limandan önceki kayaları kömürle çizmişti. Geçidin ağzına bir çarpı koymuş, yanına teknenin boyunu gösteren belli belirsiz bir çizgi çekmişti. O gün kıyıdan bir çocuğun attığı taşı havada görecek kadar açıktı. Bu gece baban rıhtımda, karşısındaki tahta iskemlede oturuyordu. Çizdiği kömür haritasının üstünde kürekçi Derya’nın sol çizmesinin taban izi vardı.",
+      "Sabah fenerci Ali, sol kuleden ışık geçerken çiçek tarhına düşen çizginin yanında fenerleri denetlemene izin vermişti. Soldaki her altı saniyede bir, sağdaki her sekiz saniyede bir yanıyordu. Gündüz kıyıdaki beyaz kireç çizgileri nereden dönüleceğini anlatıyordu. Siste, fener ışıklarının geçit girişindeki yansıtıcı levhalara aynı anda vurması gerekiyordu. Aynı anda göründüklerinde iki levha geçidin iki yanını gösteriyordu. Birini tek başına görünce burnu nereye çevireceğini ancak tahmin edebilirdin.",
+      "Derya, gün içinde ağlarını toplamış olan birinin kıçta ıslak bir parça ip unuttuğunu sandı. Yeke çekilince sandalı geriye asılan ağın tuttuğunu anladın. Derya el fenerini güverteye koydu ve yekenin altında kalan ağı birlikte topladınız. Yeke açılar açılmaz Derya ağın gemide kalan ucunu güverteye attı. O anda iki levha birlikte yandı. Çarpının olduğu girişe dönmek için oradan fazla dışarıdaydınız. Parlamayı sıfır kabul edip Derya’nın eline kronometreyi verdin.",
+      "Sandal babanın çizdiği güvenli bekleme yerinde, son kayanın yanındaki şamandıradan geçiyordu. Gece için limana dönen teknelerden bir ikincisi daha vardı. Ali’nin lambasının altında dönüş kaydını sen tutmuştun. Karşı kıyıya sabun bırakıp geri döneceğini söyleyen yaşlı kayıkçının adı silinmemişti. Siste arada bir duyulan tahta sesinin şamandıradan mı, öteki tekneden mi geldiğini kestiremiyordun. Derya kulağını suya yaklaştırınca teknenin kenarına iki boğuk vuruş geldi ve ikincisi biraz daha geç duyuldu.",
+      "Birlikte yanan ışıklar söndü. Baban, bir tekne burada rüzgârla bırakılırsa kayalara otuz saniyede sürüklenebileceğini söylemişti. Işıklar o süreden önce kesişirse dönüş için ikisini birden görebilirdin. Bekleyip yönü görmeye çalışmakla şimdi limanın işaretli yerinde demirlemek arasında kalmıştın. İlk seçenek zamanlamaya ve Derya’nın küreği kaldırmasına bağlıydı. İkinci seçenek fenercinin sabah güvertenizi görebileceği işaretli yerde kalmanızı sağlayacaktı.",
+      "Ağ artık dümenin çevresinde değildi. Derya çözülen ipi sandalın tabanından topladı. “Sen dönerken bana söyle,” dedi. Sesi sana geldi ama cümlenin sonunu su aldı. Küreğin sapına iki kez vurursan yalnız yanında oturanın değil, sapı tutanın da hissedeceğini gösterdi. O işaret için ne kadar vaktiniz kaldığını bilmek istiyordun. Bunun için ikinci ortak parlamanın saniyesini otuzdan çıkarman gerekiyordu. O kadar sürede başını kaldırıp ağzınla bir cümle kurmaktan daha hızlı bir yolunuz vardı.",
+      "Ali’nin defterinde ışığın geldiği her an için bir kutu vardı. Altının katlarını bir sıraya, sekizin katlarını öbürüne yazmayı öğrettiğinde son kutuyu sana bırakmıştı. Şimdi defter rıhtımda kalmıştı. Kâğıt yerine kürek sapında onar saniyeyi sayabileceğiniz üç çentik vardı. Haritada ikinci parlamayı işaretlersen sabah bir daha bu bölgede kimin ne gördüğünü işe başlamadan kayda geçirebilecektiniz. Derya’nın iki vuruşu, sisin içinde ikinizin de aynı saniyeyi bildiğini gösterecekti.",
+      "Önce son şamandıranın çanı duyuldu, sonra Derya’nın birden susuşu. Yekenin başına geçtin. Sisin içinden gelen ışıklar birbirlerine yabancı iki nöbetçi gibi sırayla gelip gidiyordu. Yeni bir ışık yandığında öbürünü de görüp görmediğini Derya’ya söylemek için bir işaret gerekiyordu. Birlikte parlayacakları anı buldun. Şimdi geçidi beklemeyi mi, güvenli demir yerinde kalmayı mı seçecektin?"
     ],
-    "mechanic": "İki ışık için ayrı birer zaman çizelgesi hazırla.",
+    "mechanic": "İki fenerin zaman çizelgesini sıfırdan başlat. İlk ortak parlamayı bul ve otuz saniyelik sınırla karşılaştır. Yan görevde kalan süreyi doğru bulursan iki vuruşluk işareti kurup her finalde kullanabilirsin.",
     "tasks": [
-      "Kayalıklara varmadan iki fenerin de geçidi aydınlatacağı anı bul."
+      "İlk ortak parlamayı sıfır say ve soldaki, sağdaki fenerin zamanlarını ayrı ayrı çıkar.",
+      "Bir sonraki ortak parlamanın otuz saniyelik sınırdan önce olup olmadığını doğrula.",
+      "Işıkların gösterdiği geçide dön ya da işaretli bekleme yerinde demirle."
     ],
-    "dialogue": "Geçidi ikinci kez görebilecek misin?",
+    "dialogue": "Geçidi gösterecek ikinci parlamayı mı bekleyeceksin, yoksa burada mı demirleyeceksin?",
     "choices": [
       {
         "action": "Işıkları bekle",
-        "ending": "Kürekçi saymayı bitirdiğinde suyun üzerinde ince bir yol açıldı. Dümeni kırdın. Kayalara altı saniye kala geçide girdiniz. Baban limanda ilk kez dümeni senden almadan tekneye bindi."
+        "ending": "İki levha aynı anda parlayınca geçidin ağzını gördünüz. Altı saniye kalmıştı. Derya küreği topladı, sen sandalı geçide çevirdin. Limanda baban iskeleden tekneye bindi. Bu kez yekenin başına geçmek yerine, kömürle çizdiği çarpının yanına oturdu ve hangi ışığı önce gördüğünü sordu."
       },
       {
-        "action": "Demir at",
-        "ending": "Tekne durunca ışıkların kesiştiği noktayı haritaya işledin. Sabah sis dağıldığında orada parçalanmış bir kayık gördün. Kayığın sahibi geceyi kayanın üstünde geçirmişti. Onu kıyıya götürdün."
+        "action": "İşaretli yerde demirle",
+        "ending": "Sandal durunca ikinci ortak parlamada görünen yeri haritana işledin. Sabah sis dağıldı. Orada bir kayık parçalanmıştı. Dıştaki kayanın üzerinde geceyi geçiren adam, Ali’ye sabun götüreceğini söyleyen kayıkçıydı. Limandan gelen yardımcılarla onu kıyıya çıkardınız. Bu kez deftere döndüğü saatin yanına sabunun gittiği yeri de yazdın."
       }
     ],
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "puzzle": {
-      "question": "Fenerler kaç saniye sonra yeniden birlikte yanacak?",
+      "question": "İki fener sıfırıncı saniyede birlikte yandı. Soldaki 6, sağdaki 8 saniyede bir yanıyor. Kaç saniye sonra yeniden birlikte yanarlar?",
       "answer": 24,
       "solution": "6 × 4 = 8 × 3"
     },
     "sideQuest": {
-      "goal": "Kürekçiye sessiz bir işaret öğret",
-      "action": "Kürekçinin kayalara varmadan önce otuz saniyesi var. Işıklar yeniden kesiştiğinde manevra için kaç saniye kalacak?",
-      "discovery": "Altı saniye. Saymaya vakit yok. Küreğin sapına iki kez dokunuyorsun. Kürekçi palayı sudan kaldırıyor.",
+      "goal": "Derya’yla iki vuruşluk işareti kur",
+      "action": "İki levha yeniden aynı anda göründüğünde otuz saniyelik sürenin dolmasına kaç saniye kalır?",
+      "discovery": "Altı saniye kalıyor. O kadar kısa süre için Derya’ya kürek sapındaki iki vuruşun anlamını gösteriyorsun. İkinci vuruş, küreği sudan kaldırmaya hazır olduğunuzu karşılıklı doğruluyor.",
       "consequences": [
-        "Dönüşte kürek kayaya bir karış kala havalanıyor.",
-        "Sabah kayadaki adam da iki kez vuruyor. Küreği ona uzatıyorsun."
+        "Derya ilk vuruşta bekleyip ikincide küreği kaldırıyor. Geçidin sağ kenarındaki sığlığa kürek takılmıyor. Rıhtımda Ali o dönüş anını defterine sizin kullandığınız iki noktayla işliyor.",
+        "Kayanın dibindeki adamı ararken Derya kürek sapına iki kez vuruyor. Kayıkçı suyun üstündeki kalın tahtaya aynı ritimle cevap veriyor. Görüş açıklığı tam düzelmeden hangi kayanın dibine yaklaşacağınızı anlıyorsunuz."
       ],
       "challenge": {
         "answer": 6,
