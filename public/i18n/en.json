@@ -927,49 +927,55 @@
     "genre": "Survival",
     "year": 1972,
     "minutes": 30,
-    "summary": "In the Andes in 1972, survivors of a plane crash heard on a small radio that the search had ended. The way out would have to begin inside the wreckage.",
-    "cast": "Fernando Parrado, Roberto Canessa, Sergio Catalán",
-    "mechanic": "Pause after each scene. Record what you know at that point and discuss the next step before reading the outcome.",
+    "summary": "Parrado and Canessa spotted a muleteer lower down in the Andes. The river between them drowned out their voices. The message that would bring help crossed the water attached to a stone. Back at the wreck, no one knew whether the two men had made it through the mountains.",
+    "cast": "Fernando Parrado, Roberto Canessa, Antonio Vizintín, Roy Harley and the Chilean muleteer Sergio Catalán. The players’ shelter, walking and rescue records are reconstructions based on testimony.",
+    "mechanic": "Mark three stops on the map. At the wreck, record what keeps the shelter usable. At the ridge, check what you can carry. At the river, write what the rescuers need to know. The players’ decisions are part of the reconstruction.",
     "scenes": [
-      "On 13 October a charter flight carrying a rugby team, relatives and friends struck a mountain on the way to Chile. The broken fuselage slid down a snowy slope. Survivors closed the open end with luggage and used pieces of metal to melt snow. From the air the white wreck was almost invisible.",
-      "Inside the fuselage, luggage filled the open end where the tail had broken away. At night bodies pressed together for warmth. In daylight the search for water began again. Even with snow all around the wreck, collecting a few mouthfuls depended on the hours of direct sun.",
-      "An avalanche buried the shelter and killed eight more people. With no ordinary food left, survivors made the painful decision to eat flesh from those who had died. They stitched insulation from the aircraft into a sleeping bag that could keep a small group alive outside at night.",
-      "Insulation salvaged from the wreck could be sewn into a single large sleeping bag. Sharing it meant the walkers would have to stop together. For the first time they could plan a journey that took them farther from the fuselage than a single day of walking allowed.",
-      "In December Fernando Parrado and Roberto Canessa crossed the mountains on foot. A river separated them from a Chilean mule driver, Sergio Catalán. A message wrapped around a stone crossed the water. Helicopters returned for the others on 22 and 23 December. Sixteen people survived."
+      "On 13 October 1972, the Uruguayan Air Force plane carrying members of the Old Christians rugby club, friends and relatives to Chile struck a ridge in the Andes. The broken body of the plane slid down the snow and came to rest. Twelve of the forty-five passengers and crew died in the crash. Those who could stand gathered the injured. Two medical students, Roberto Canessa and Gustavo Zerbino, treated them with the materials they could find.",
+      "The wind blew straight in through the end where the tail had broken away. The survivors piled up luggage, seats and aircraft panels to make a wall. By daylight they melted snow and collected water. At night they crowded into the fuselage for warmth. From the air it was difficult to see the light-coloured wreck on the snowy slope. They saw a plane pass above, but help did not come down from it.",
+      "Roy Harley got a small transistor radio working. On the eleventh day, the survivors heard that the search was being called off. Until then, waiting for word had meant using their energy and supplies to keep the shelter working. Now those same materials would have to help someone get out. When their food ran out, the survivors discussed the painful decision to eat flesh from those who had died.",
+      "Late in October an avalanche swept snow into the fuselage in the night. Harley and a few others who were dug out tried to reach the people still buried. Eight died. Some of those left were trapped inside until the storm eased. They eventually dug an opening at the cockpit end. The fuselage was still the place where they could shelter at night. Its way out could fill with snow while they slept.",
+      "To leave the mountain, the walkers needed to get farther than they could walk out and back in a day. They would have to sleep away from the fuselage on the first night. The survivors stitched insulation and upholstery salvaged from the wreck into a bag large enough for three people. Sharing the bag meant stopping together. What one person carried during the day would keep all three warm at night.",
+      "In December Fernando Parrado, Roberto Canessa and Antonio Vizintín climbed the ridge to the west. From what they had heard in the cockpit after the crash, they thought they had already passed Curicó. From the ridge they saw more mountains where they had expected a descent into a valley. The distance left to walk no longer matched the food they had brought. Vizintín returned to the wreck. Parrado and Canessa went on.",
+      "As the two men lost altitude, the snow gave way to rocky slopes and running water. They followed the water. Signs of people grew more frequent, but there was still no one close enough to ask for help. Eventually they saw Sergio Catalán and the men with him on the far side. They could not hear one another over the river. A note was wrapped around a stone and thrown across. It told of others waiting at the wreck, beyond the two men by the river.",
+      "Catalán carried the call for help to the authorities. When the rescuers opened a map, Parrado talked them through the path and the valley where the plane had come down. The wreck lay elsewhere than the people on the plane had at first believed. Parrado went up in a helicopter. From the air he recognised the ridges and pointed out the fuselage. Those waiting at the wreck heard the helicopter before they had any word that their friends had made it through.",
+      "On 22 December the helicopters took the first group down. The conditions in the mountains and the load limit meant some had to spend another night with members of the rescue team. On 23 December the last group left the valley. Sixteen people survived, including the two who had reached the river. First aid, the shared shelter, the sleeping bag and the note that crossed the water had each been needed on a different day."
     ],
     "tasks": [
-      "Which object from the aircraft made a long journey on foot possible?"
+      "Identify what takes the place of the fuselage at night and decide when the three walkers have to stop together.",
+      "Separate the new route after the ridge from the first estimate of their position, and keep a record of Vizintín’s return to the wreck.",
+      "Give the number waiting for help, a landmark for the wreck and the need for rescue separate lines in the note to the other bank."
     ],
-    "dialogue": "Which object from the aircraft made a long journey on foot possible?",
+    "dialogue": "Catalán can get your note. Will you lead with the condition of the people waiting at the wreck, or explain the route the ground and air teams need to find it?",
     "choices": [
       {
-        "action": "Up close",
-        "ending": "For the walkers, a high ridge revealed more peaks instead of the valleys they had hoped to see. Their equipment had to last beyond the first climb."
+        "action": "Report who is still waiting",
+        "ending": "Put the two people by the river and the fourteen people waiting by the wreck on separate lines. The call for help must go beyond the river bank. The person carrying your message has seen that the two walkers are injured and exhausted. Record that observation separately from what you know about the fourteen still waiting."
       },
       {
-        "action": "In perspective",
-        "ending": "For the people at the wreck, hearing a helicopter was only the beginning. Weather and altitude prevented everyone from leaving on the first day."
+        "action": "Give the rescuers a route they can check",
+        "ending": "Sketch the direction upstream and the valley behind the ridges. Beside it, write that the original assumption about Curicó did not fit what you saw. Explain that the aircrew will need a guide who can recognise those landmarks. The helicopter can plan for the wreck as well as the two people found by the river."
       }
     ],
-    "source": "https://en.wikipedia.org/wiki/Uruguayan_Air_Force_Flight_571",
+    "source": "https://www.theguardian.com/world/2023/dec/04/nando-parrado-andes-plane-crash-1972-rugby-team",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
     "genres": [],
     "sideQuest": {
-      "goal": "Examine the layers of the sleeping bag",
-      "action": "What did the survivors adapt to keep the walkers warm at night?",
+      "goal": "Carry part of the shelter with you",
+      "action": "What let the group spend its first night away from the wreck?",
       "investigation": {
-        "clue": "The wreck cast a long shadow over the snow. Walking out of it meant giving up the one place where the group could shelter from the wind after sunset.",
+        "clue": "On the way up, the walkers had enough daylight to keep moving. At night they would leave behind the wall of luggage at the end of the fuselage. They needed something to block the wind and hold in heat when all three stopped together.",
         "options": [
-          "Insulation from the aircraft",
-          "A sheet of bare metal"
+          "The shared bag sewn from salvaged insulation and upholstery",
+          "A bare sheet of metal carried up the ridge"
         ],
         "answer": 0
       },
-      "discovery": "They could carry a little of the shelter of the fuselage with them. Without protection at night, the distance a person could walk in daylight meant very little.",
+      "discovery": "The shared bag helped them carry some of the protection of the fuselage with them. The men who reached the river depended on the equipment their companions had made and on the shelter those companions were still using.",
       "consequences": [
-        "The sewn edges explain why preparing the expedition took time. Every night away from the wreck would test those seams.",
-        "The search for help involved people who stayed behind. Their work travelled over the mountains in the equipment they made."
+        "Add the work done by those who stayed behind to your message. The rescue team knows that two people got out on foot and that the others still depend on the shared shelter by the wreck.",
+        "Mark on the map where the group was able to stop outdoors at night. Separate the walking time from the overnight stops. The route extends much farther back than the first ridge you can see from the river."
       ]
     }
   },
