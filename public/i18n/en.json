@@ -1330,54 +1330,59 @@
   },
   {
     "id": "halifax-explosion",
-    "title": "Halifax · The last telegram",
+    "title": "Halifax · After the telegram",
     "category": "survival",
     "genre": "Survival",
     "year": 1917,
     "minutes": 40,
-    "summary": "A burning ship drifted toward a busy pier in Halifax in 1917. People gathered at windows, unaware of what the vessel carried.",
-    "cast": "Vince Coleman",
-    "mechanic": "Pause after each scene. Record what you know at that point and discuss the next step before reading the outcome.",
+    "summary": "On 6 December 1917, an explosion devastated Halifax’s northern waterfront. The railway carried a warning out and later brought help in. Volunteer to work out who needs warmth and who still needs care after leaving hospital, before the winter storm closes the roads.",
+    "cast": "Vince Coleman · Dr C. C. Ligoure · Clara MacIntosh · Alice Duffus",
+    "mechanic": "Play a volunteer at the relief desk. Keep the place, the need and the time it was confirmed together. If you complete the side quest, use the information about the Dwyer House in your ending.",
     "scenes": [
-      "On 6 December the French ship Mont-Blanc entered a narrow part of Halifax harbour carrying explosives. The Norwegian ship Imo was heading out. After a series of manoeuvres the two collided. Fuel spilled on deck and caught fire. The crew of Mont-Blanc abandoned ship.",
-      "The abandoned ship drifted towards the piers on the Halifax side of the Narrows. Smoke drew people to windows overlooking the harbour. From the shore the fire was in plain sight, while the nature of the cargo below decks was known to very few of those watching.",
-      "On shore, railway dispatcher Vince Coleman learned that the ship might explode. A passenger train was approaching. He sent a warning over the telegraph. Shortly after 9 am the cargo detonated. The blast destroyed much of the Richmond district and killed Coleman.",
-      "Glass from those windows travelled deep into rooms. The hospitals that remained in use faced an extraordinary number of eye injuries. Beyond the damaged streets, railway lines that had carried the warning out of the city would bring medical teams and supplies back in.",
-      "Nearly two thousand people died and thousands were injured. A snowstorm complicated relief the next day. Medical teams and supplies arrived by rail, including help from Massachusetts. Halifax later sent a Christmas tree to Boston in thanks, a gesture that became an annual tradition."
+      "On the morning of 6 December 1917, the Mont-Blanc and the Imo collided in the Narrows at Halifax. The burning Mont-Blanc drifted toward the wharves and people went to their windows to see the smoke. Railway dispatcher Vince Coleman heard that the ship might explode and sent a telegraph warning down the line. Just after nine in the morning, the explosion destroyed much of Richmond. Coleman was killed.",
+      "Debris buried part of the railway at the north end. Architect Andrew Cobb was on a train into Halifax when his journey was interrupted at Africville. He later told the archivist who interviewed him how he continued into the city along Campbell Road. In the aftermath, even familiar routes had to be checked. Sending someone to a station by name alone gave them little idea of whether they could get through.",
+      "Across the harbour, Dartmouth and Tufts Cove suffered damage. The Mi’kmaw community at Turtle Grove was devastated. In Halifax, flying glass injured many people’s eyes. Dr C. C. Ligoure, the only doctor practising near the Cotton Factory and Willow Park at the time, later recorded the work of treating people in that part of the North End. The injured and the people looking for them were scattered between many different buildings.",
+      "An emergency hospital opened in the YMCA on Barrington Street. A photograph from the rooms survives in the papers of Lola Henry, who volunteered there. A hospital train got out that afternoon, and some incoming trains were directed to the south-end terminal. Imagine being handed a slip at the relief desk. You need a name at one end and a destination at the other. The address where someone was injured gives the family no way to know where that person was taken.",
+      "A winter storm on 7 December brought the streetcars to another standstill. Getting through the night in a home with shattered windows was a problem by itself. Nurse Clara MacIntosh’s reports recorded the time and date of relief deliveries. The entries for coal, blankets, clothing, food and first aid answered different needs. Delivering blankets through one door gave no assurance that the people behind it had a fire in the grate the following morning.",
+      "On Spring Garden Road, the Dwyer House took in children who were well enough to leave hospital and still needed dressings and a place to stay. In her report, Alice Duffus describes a baby who was returned to her parents. An adult might be absent when a child arrived. Keep that observation apart from any claim about what has happened to the parents. Give the child’s current whereabouts their own line and leave the family enquiry open.",
+      "Crews from elsewhere in Canada and from Massachusetts brought food, clothing and medical supplies in the first days. As the routes opened, more of the help reached the rooms where people were lying injured. A crate unloaded from a train still had to be carried the last streets by hand. Coal meant for an empty house came back with the volunteer who delivered it. For a child discharged from hospital, one change of address on paper could determine whether the family found them.",
+      "At the relief desk you have two lists, one for warmth and one for care. About two thousand people died in Halifax and many thousands were injured. The needs of the survivors changed over the weeks and months that followed. Your decision today is smaller. With the last volunteer available, will you visit a household that needs warmth or help a child make the journey from hospital to a place of care? Your character and both outcomes are fictional. The stops and the registers come from historical records."
     ],
     "tasks": [
-      "Why could a railway message travel farther than a shouted warning from the waterfront?"
+      "On the sketch, distinguish the damaged northern tracks from the south-end terminal where trains could arrive.",
+      "Mark the heating needs in the home visit register and add a separate line for a discharged child’s new address.",
+      "Choose the first delivery or transfer you can complete in the snow."
     ],
-    "dialogue": "Why could a railway message travel farther than a shouted warning from the waterfront?",
+    "dialogue": "The storm is gathering again and there is time for one trip. Will you deliver coal and blankets or accompany a child leaving hospital?",
     "choices": [
       {
-        "action": "Up close",
-        "ending": "The train network connected the harbour to stations beyond the blast area. The warning helped alert railway workers outside the city to the emergency."
+        "action": "Deliver coal and blankets",
+        "ending": "The volunteer gets the supplies to an occupied house with broken windows. The time of delivery goes in the visit register. The night shift knows which household has fuel. A mother looking for her child stops there and is given the hospital address from the earlier list."
       },
       {
-        "action": "In perspective",
-        "ending": "At street level, flying glass injured many people who had watched the fire through windows. Hospitals had to treat an exceptional number of eye injuries."
+        "action": "Accompany a child to the convalescent home",
+        "ending": "The volunteer carries the discharge note all the way to the home. The child has a bed there. On the return trip, the volunteer adds the name and destination to the relief list. A relative who arrives later still has to check a second page for the family entry that goes with it."
       }
     ],
-    "source": "https://en.wikipedia.org/wiki/Halifax_Explosion",
+    "source": "https://archives.novascotia.ca/explosion/personal/",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
     "genres": [],
     "sideQuest": {
-      "goal": "Trace the warning along the railway",
-      "action": "Why could a warning reach a train beyond the harbour?",
+      "goal": "Confirm who was admitted to the Dwyer House",
+      "action": "Which children were admitted to the house on Spring Garden Road after hospital?",
       "investigation": {
-        "clue": "Draw the harbour as it appeared from the tracks. Buildings could hide a burning ship from view while a thin wire still connected the station to the next town.",
+        "clue": "Duffus’s report refers to dressings and to a baby returned to her parents. The need for care and the whereabouts of the parents belong in separate entries.",
         "options": [
-          "A telegraph connected railway stations",
-          "The crew could see every ship from the train"
+          "Children discharged from hospital who still needed dressings and temporary care",
+          "Only children whose parents were known to have died"
         ],
         "answer": 0
       },
-      "discovery": "A message could travel along the railway before the approaching passengers saw any sign of the collision. The wire crossed the boundary of the visible disaster.",
+      "discovery": "The Dwyer House offered dressings and temporary shelter to children who could leave hospital. Duffus also recorded a baby who went home to her parents.",
       "consequences": [
-        "The railway dispatcher faced a choice measured in the time needed to send a few words. His workplace was still in danger.",
-        "Stations outside the damaged district could pass on the news and help organise a response even after local communication failed."
+        "Once the household has coal, you show the mother looking for her child the current Dwyer House entry alongside the old hospital address. The volunteer carrying the notice gets her to the home without an unnecessary search at another hospital door.",
+        "You enter the child as receiving temporary care and keep the enquiry about relatives open. The new address beside the discharge entry takes the relative straight to the home. The night shift records separately that the child is in care and that the family has been located."
       ]
     }
   },
