@@ -1219,49 +1219,54 @@
     "genre": "Survival",
     "year": 1755,
     "minutes": 30,
-    "summary": "On a holiday morning in 1755, people escaping collapsing buildings in Lisbon headed toward the open waterfront. Another danger was approaching from the Atlantic.",
-    "cast": "Lisboa · Sebastião José de Carvalho e Melo",
-    "mechanic": "Pause after each scene. Record what you know at that point and discuss the next step before reading the outcome.",
+    "summary": "On 1 November 1755, an open square seemed a good place to escape the falling walls of Lisbon. Down by the Tagus, people soon had to run again. Follow an eyewitness, examine a register of displaced households and decide which record the city needs first.",
+    "cast": "Charles Davy · Sebastião José de Carvalho e Melo · Residents of Santo Estêvão",
+    "mechanic": "Play a clerk gathering reports. For each observation, note the place, its place in the sequence and who reported it. Use the figures from the household register in the ending if you complete the side quest.",
     "scenes": [
-      "On 1 November churches were crowded for All Saints’ Day. A powerful earthquake shook Lisbon and damaged buildings across a much wider region. Stonework fell into the streets. Survivors sought open spaces, including the quays beside the Tagus.",
-      "A wide square offered room beyond the reach of a collapsing wall. On the waterfront the same search for open ground brought crowds down to the level of the river. Behind them the streets leading back uphill were filling with rubble from fallen buildings.",
-      "The water withdrew and then returned in destructive waves. Ships broke loose and the waterfront flooded. Fires spread through damaged neighbourhoods and continued for days. People who had escaped the first shock needed food, shelter and a safe place to gather.",
-      "The disaster had struck on a feast day. Many residents had been in churches when the shaking began. In the hours that followed, the usual places to look for neighbours and family members were among the buildings most difficult to enter.",
-      "The royal government organised relief and sent questions to parishes about the shaking, changes in water levels and damage. The answers preserved observations from many places. In the lower city a new grid of broad streets replaced much of the ruined district. Builders incorporated timber frames into masonry buildings."
+      "Lisbon, 1 November 1755. Between nine and ten in the morning, Charles Davy was finishing a letter when the papers on his table stirred. He thought of the coaches that usually passed on their way from Belém to the palace. Then came a sound like thunder from under the street. By the time it reminded him of a tremor he had felt years earlier in Madeira, the whole house was shaking.",
+      "It was All Saints’ Day. People who had gathered in churches tried to make their way outside. In the narrow streets, masonry could fall on them from either side. They sought out squares large enough to put them beyond the reach of a collapsing wall. The open ground by the Tagus offered that much room. Once there, they had the broad river in front of them and streets choked with fallen stone behind.",
+      "Davy saw the river rise in still air. Water swept people off their feet. He caught hold of a beam lying on the ground and held on while the flood receded. Soaked through, he made his way back to the square at São Paulo. Boats rolled over and vessels drifted loose from their cables. When the water came back, it reached his knees even on a rise above the river.",
+      "Davy also wrote about the new quay. He was some distance away when it gave way, and the details came from ships’ captains who had been anchored nearby. He went back a few days later and found deep water where he used to walk. Give those observations separate lines in your notebook. Davy could tell you what remained of the quay. For the moment it collapsed, he had to rely on other witnesses.",
+      "The fire was still burning after dark. Anyone trying to reach a relative down by the water or to return to a house that looked intact had to weigh several dangers at once. Use three marks on your sketch. Keep track of where walls fell, where the river swept in and where fire spread. Even neighbouring streets could have suffered quite different fates that day.",
+      "Consider Santo Estêvão in Alfama. The great fire spared the parish, and the evidence for its waterfront suggests little flooding, yet the earthquake itself badly damaged many homes. When the parish drew up a fresh register, it included families living in huts and other temporary shelters. A bread delivery to a house in the old register could miss its occupants even when the building was still standing.",
+      "In 1756, the inquiry organised by Sebastião José de Carvalho e Melo asked communities about the shaking and the behaviour of the water. The Santo Estêvão household register answered a question closer to home. Where had people gone? Researchers who studied the records counted 1,041 people in 297 temporary shelters. The locations of those shelters are unknown. Even without addresses, their numbers give a sense of how many people had to be reached.",
+      "Plans for rebuilding the lower city would replace much of the old street pattern with wider streets laid out in a grid. For now, two requests are waiting on your desk. You can draw up a list for today’s bread distribution or put the damage on a surveyor’s map. The clerk and both endings are fictional. Play out how the record you deliver shapes the work that follows."
     ],
     "tasks": [
-      "Which information would be lost if investigators recorded only the number of ruined houses?"
+      "Separate what Davy witnessed from what he learned from the captains.",
+      "Mark damage from shaking, floodwater and fire separately. Compare Santo Estêvão with the riverfront square.",
+      "Put the household register beside the street plan and choose which document to deliver first."
     ],
-    "dialogue": "Which information would be lost if investigators recorded only the number of ruined houses?",
+    "dialogue": "You have time to make one copy today. Does it go to the person distributing bread or the surveyor measuring the streets?",
     "choices": [
       {
-        "action": "Up close",
-        "ending": "A witness by the river could describe the interval between the earthquake and the waves. A witness inland might have seen no flooding at all."
+        "action": "Prepare the bread distribution list",
+        "ending": "The distributor takes the list into the parish. Finding one family’s old door shut, he asks their neighbours where the shelters are. By evening the entry records a name and a temporary address alongside the original house number. The next distributor can go straight there."
       },
       {
-        "action": "In perspective",
-        "ending": "Putting both accounts on a map helped distinguish the effects of ground movement from the effects of water. The rebuilding plan addressed the risk of fire as well."
+        "action": "Map the damage for reconstruction",
+        "ending": "The surveyor uses your map to distinguish the flooded square from the parish where people left their homes after the shaking. The testimony survives alongside measurements for the new streets, so a future reader can tell how each area was damaged. Finding out where people are living now will take a second register."
       }
     ],
-    "source": "https://en.wikipedia.org/wiki/1755_Lisbon_earthquake",
+    "source": "https://sourcebooks.fordham.edu/mod/1755lisbonquake.asp",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
     "genres": [],
     "sideQuest": {
-      "goal": "Separate the disasters on the waterfront",
-      "action": "What danger followed the shaking for people gathered near the river?",
+      "goal": "Account for the people in temporary shelter",
+      "action": "Where do the 1,041 people counted in Santo Estêvão in 1756 belong in the register?",
       "investigation": {
-        "clue": "A list of ruined buildings leaves out the movements of people. To understand the losses, trace where they went between the first shock and the arrival of the sea.",
+        "clue": "The entry gives both a head count and a figure of 297 small dwellings. Deaths were registered separately. What does this entry describe?",
         "options": [
-          "A series of waves",
-          "A second sunrise"
+          "Residents of 297 temporary shelters",
+          "People entered in the death register"
         ],
         "answer": 0
       },
-      "discovery": "Open ground near the water offered space away from falling walls. The arrival of the waves turned that apparent refuge into another exposed place.",
+      "discovery": "The household register places 1,041 people in 297 temporary shelters. Researchers have been unable to locate the shelters individually. The separate death register records 44 deaths, a figure that leaves some of the parish’s losses uncounted.",
       "consequences": [
-        "A survivor could remember escaping a building and still losing a companion on the waterfront. The order of events matters.",
-        "Comparing reports from inland parishes with those from the coast helps separate the reach of the shaking from the reach of the water."
+        "Once the 1,041 people are included, the distribution reaches families without a street address. The following day, bread is allotted by head count, and parish workers go out to find where the families in unlocated shelters can be reached.",
+        "You add the number of shelters to the surveyor’s plan and flag that their locations are unknown. The surveyors report that even streets still standing have residents in need of shelter. Temporary households get a register of their own, without anyone having to guess where to put them on the map."
       ]
     }
   },
