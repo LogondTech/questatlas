@@ -1388,47 +1388,60 @@
   },
   {
     "id": "rosetta-stone",
-    "title": "The Rosetta Stone · Three scripts",
+    "title": "The Rosetta Stone · The missing line",
     "category": "archaeology",
     "genre": "Archaeology",
     "year": 1799,
     "minutes": 20,
-    "summary": "In 1799 French soldiers working on a fort near the Egyptian town of Rashid found a dark slab in the masonry. The same decree appeared on it in three scripts.",
-    "cast": "Pierre-François Bouchard, Thomas Young, Jean-François Champollion",
-    "mechanic": "Pause after each scene. Record what you know at that point and discuss the next step before reading the outcome.",
+    "summary": "The part scholars most needed was broken off the stone found near Rashid. The Greek decree below the break named one ruler. Finding a second name meant turning to a drawing from much farther up the Nile.",
+    "cast": "Pierre-François Bouchard · Thomas Young · Jean-François Champollion · William John Bankes",
+    "mechanic": "Play the editor preparing the inscription dossier. For each observation, give the source, the script and the proposed reading. If you complete the side quest, include the two positions of the lion sign in your ending.",
     "scenes": [
-      "An officer named Pierre-François Bouchard recognised the importance of the stone. The upper text was badly broken, the middle one used the Egyptian script now called Demotic, and the bottom was in Greek. Readers of Greek could identify a decree issued in 196 BC in honour of Ptolemy V.",
-      "The surviving slab was part of a much larger monument. At the broken upper edge, whole lines of hieroglyphs had disappeared. The text at the bottom preserved enough Greek for a reader to work out what sort of document had once stood above it.",
-      "After the French surrender in Egypt, the stone went to Britain. Copies travelled much farther. Thomas Young studied groups of signs enclosed in oval frames. One royal name known from the Greek text gave him a way to compare sounds and signs.",
-      "A royal name could be recognised by the oval border around it. Comparing two names with sounds in common gave a way to test a proposed reading. If the same sound appeared in another position, the corresponding sign ought to move with it.",
-      "Jean-François Champollion compared several inscriptions and drew on his knowledge of Coptic. In 1822 he presented evidence that hieroglyphs could represent sounds as well as ideas. Work continued for years, but texts on monuments across Egypt had begun to yield names and sentences."
+      "In 196 BC, priests meeting at Memphis issued a decree affirming the rule of Ptolemy V. It was to be carved on stelae and displayed in temples. The upper register used hieroglyphs, the middle Demotic and the lowest Greek. The first two were different ways of writing Egyptian. Making copies for temples meant an inscription from one site could eventually help people read the missing parts of another.",
+      "In 1799, French soldiers working on a fort near Rashid, in the Nile Delta, uncovered a broken slab. Their officer, Pierre-François Bouchard, noticed the three registers. Today fourteen lines of hieroglyphs, thirty-two of Demotic and fifty-four of Greek remain. At the top, some signs have lost half their shape. Enough of the Greek survives to identify whose decree it was and when it was issued.",
+      "When the French forces surrendered in Egypt in 1801, the stone passed into British hands. It reached Britain in 1802. Impressions and drawings allowed it to be studied from elsewhere. On your work sheet, give the object and its copy separate entries. A stroke that comes out faint on a paper impression may be sharp on the stone. Note which details you saw in a photograph and which in an older print.",
+      "In England, Thomas Young compared the Greek name Ptolemy with groups of signs in the Egyptian scripts. The oval border around a royal name in hieroglyphs is called a cartouche. It gave him a place to start. A cartouche could also include a title, so the signs inside it did not all do the same thing. Young showed that part of the cartouche recorded sounds in the ruler’s name.",
+      "In Paris, Jean-François Champollion had access to a drawing of an inscription William John Bankes had recorded at Philae. The Greek text on the obelisk’s base mentioned Ptolemy and two queens named Cleopatra. Champollion put Ptolemy’s cartouche alongside the queen’s cartouche from Philae. The Greek text and the hieroglyphs did not present two lines that could be matched word for word. A handful of signs recurring in different places were enough to test a reading.",
+      "In his letter of 1822, Champollion went through the signs in turn. A reclining lion came second in Cleopatra and fourth in Ptolemy, the position of the L sound in both names. The rectangular sign at the start of Ptolemy appeared farther along in Cleopatra. The names used different signs for T. He had to keep track of where a sign occurred and in which name before he could say what it did.",
+      "On 27 September 1822, Champollion presented his work to the academy in Paris. Young was in the audience. The work went on to Egyptian as well as foreign names. Knowledge of Coptic, a later stage of the Egyptian language, helped scholars to consider Egyptian names and words in their own right. Hieroglyphs could represent sounds, words and clues to meaning. Reading a few names was the beginning of the work of reading the texts.",
+      "You can use these papers in two ways. In one, you show a visitor why there are three scripts, starting with what they can see at the broken edge. In the other, you leave someone studying a new inscription a comparison they can test for themselves. The editor and the outcomes are fictional. The observations come from the object record and publications of the time."
     ],
     "tasks": [
-      "Why was a royal name more useful than an isolated picture of a bird?"
+      "Locate the hieroglyphic, Demotic and Greek registers on the broken slab and identify the language of each.",
+      "Put Ptolemy’s cartouche beside Cleopatra’s from Philae. Label them with their separate sources.",
+      "Choose between a page for museum visitors and a sheet someone can use to study another inscription."
     ],
-    "dialogue": "Why was a royal name more useful than an isolated picture of a bird?",
+    "dialogue": "There is one page to print. Will you lead the reader through the broken stone or send them on to an inscription they can compare with it?",
     "choices": [
       {
-        "action": "Up close",
-        "ending": "A name repeated in two scripts gave researchers a sequence to compare. A single picture might represent an object, an idea or a sound."
+        "action": "Explain the broken stone to visitors",
+        "ending": "The page marks the broken edge and the three registers. The visitor takes the date of the decree from the surviving Greek and sees where the broken upper edge leaves a gap. The explanation ends at the point where a second inscription is needed to test the reading of the signs."
       },
       {
-        "action": "In perspective",
-        "ending": "A reader of the Greek lines could also learn why the decree existed. Priests had recorded privileges and obligations that linked their temples to the king."
+        "action": "Prepare a work sheet for another inscription",
+        "ending": "The reader sees that the Greek text from the base at Philae is a separate source from the cartouche. They make separate entries for both. At a royal name in a new inscription they propose a reading and leave space for its title. Signs they have yet to compare are marked for later study."
       }
     ],
-    "source": "https://en.wikipedia.org/wiki/Rosetta_Stone",
+    "source": "https://www.britishmuseum.org/collection/object/Y_EA24",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
     "genres": [],
     "sideQuest": {
-      "goal": "Trace the copies",
-      "action": "Compare the journeys of stone and text",
-      "discovery": "The stone went to England. Copies could be studied elsewhere.",
+      "goal": "Compare the positions of the reclining lion",
+      "action": "Where does the lion appear in the two cartouches discussed in Champollion’s 1822 letter?",
+      "discovery": "The reclining lion appears second in the name Cleopatra at Philae and fourth in Ptolemy. Champollion compared the positions and proposed that the sign represented the L sound in these names.",
       "consequences": [
-        "Comparing a name no longer required access to the stone.",
-        "Reading other inscriptions alongside it widened the evidence."
-      ]
+        "You add a small comparison from Philae to the display page. The visitor can find the same sign in two different positions. They see in the surviving examples why it mattered to look beyond the broken inscription.",
+        "You enter both positions and their sources on the work sheet. When the next reader encounters the lion in another ruler’s name, they have a reading to check. They can leave neighbouring signs and titles open to separate investigation."
+      ],
+      "investigation": {
+        "answer": 0,
+        "clue": "L is the second letter in the Greek name of Cleopatra and the fourth in Ptolemy. Compare those positions with the order of the signs described in the letter.",
+        "options": [
+          "Second in Cleopatra and fourth in Ptolemy",
+          "At the end of both cartouches"
+        ]
+      }
     }
   },
   {
