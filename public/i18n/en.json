@@ -1968,107 +1968,117 @@
   },
   {
     "id": "berlin-wall",
-    "title": "The night the Berlin Wall opened",
+    "title": "The Berlin Wall · The night at Bornholmer Straße",
     "category": "history",
     "genre": "History",
     "year": 1989,
     "minutes": 20,
-    "summary": "At a press conference on 9 November 1989 a question about timing changed the course of an evening. By midnight Berliners were walking across a frontier that had divided their city for 28 years.",
-    "cast": "Günter Schabowski, Harald Jäger",
-    "mechanic": "Pause after each scene. Record what you know at that point and discuss the next step before reading the outcome.",
+    "summary": "On 9 November 1989, Berliners heard on the evening news that the border was opening. The barrier at Bornholmer Straße stayed down for hours. As a night reporter, record the announcement, the headline and the first mass crossing as separate events.",
+    "cast": "Günter Schabowski · Harald Jäger · Residents of East and West Berlin · Press and radio reporters",
+    "mechanic": "Play a reporter preparing the night bulletin. Give each entry a time, a source and the event it can confirm. If you solve the side quest, use the gap between the news flash and the mass crossing in your ending.",
     "scenes": [
-      "For weeks East Germans had been leaving through neighbouring countries. Demonstrators were filling streets in Leipzig and other cities. Officials prepared new rules that would allow applications for private travel. The border guards needed instructions before any new procedure could work.",
-      "There were two different questions inside the proposed change. Who would be allowed to apply for permission to travel, and when could that person actually cross the border? An official at a desk might have days to process the first question. A guard at a barrier would have seconds to answer the second.",
-      "In East Berlin a spokesman named Günter Schabowski read from his papers on television. Asked when the rules applied, he indicated that they took effect immediately. Broadcasts spread the news. At the Bornholmer Strasse checkpoint, people arrived expecting to cross while the guards waited for clear orders.",
-      "Television brought the announcement into homes on both sides of the city. At Bornholmer Strasse people could walk from a living room to the checkpoint in the time it took officials to make a few telephone calls. Some of the arrivals had brought little more than an identity card.",
-      "The crowd kept growing. Late that evening the guards opened the crossing without the usual controls. Other checkpoints followed. People met relatives, walked through unfamiliar streets and returned home before morning. Formal reunification of Germany came almost eleven months later, on 3 October 1990."
+      "In the autumn of 1989, thousands of East Germans sought ways to leave through neighbouring countries. The Monday demonstrations in Leipzig and the crowd that filled East Berlin’s Alexanderplatz on 4 November voiced demands that a routine press briefing could not settle. People wanted to travel and to come home. Many also wanted political change. On the morning of 9 November, officials worked on a new travel rule.",
+      "The draft opened the way for people to apply for private travel and simplified applications to leave permanently. An application, the permission to travel and the action taken at a border gate were separate things. Normally the announcement of a rule would be followed by instructions to the checkpoints. To someone with relatives on the other side of the city, the practical question came first. Could they go over today and come home that night?",
+      "At six in the evening Günter Schabowski’s press conference in East Berlin went out live. Near the end he read the new travel language from the papers in front of him. Asked when it came into force, he answered that, as far as he knew, it took effect immediately. The room had a recorded answer. At Bornholmer Straße, the staff had yet to receive an instruction that would put the answer into practice.",
+      "At 7:05 p.m., the Associated Press sent a flash reporting that East Germany was opening its border. Evening bulletins picked up the news. To someone watching at home, the bridge was a short walk away. To the staff there, a change in what they could do was an instruction that had to come through their chain of command. Calls came and went. People arriving on foot and the people on the phones had different answers to the same question.",
+      "By 8:15 p.m., police had recorded the arrival of East Berliners at Bornholmer Straße and other checkpoints. The first instruction to guards was to send people away until the following day. At Bornholmer Straße, the group facing Harald Jäger and his colleagues kept growing. Letting a few people through failed to end the wait. People still standing at the barrier saw others crossing and wanted the policy they had heard on the news to apply to them as well.",
+      "At 10:42 p.m., the West German Tagesthemen programme told its viewers the gates were wide open. The mass crossing at Bornholmer Straße followed at about 11:30. The guards stopped checks and crowds walked over the Bösebrücke into West Berlin. Other crossings followed. A broadcast record and a checkpoint record therefore carry different times. They describe the same evening from different places.",
+      "Later in the night, radio reporters talked to people coming over the bridge. Some wanted to walk around and go home. Others were looking for relatives. More crossings were opened on 10 November. East and West Germany remained separate states until 3 October 1990. Keep the opening of the crossings and reunification on different dates in your record.",
+      "There are two bulletins waiting on the news desk. You can report what the spokesperson said and attribute it clearly. Or you can wait for an eyewitness report from the checkpoint. Your reporter and both playable outcomes are fictional. The broadcast times and crossings come from recordings, transcripts and contemporary news records."
     ],
     "tasks": [
-      "How could the same announcement produce two different expectations at the checkpoint?"
+      "Distinguish the opportunity to apply for travel from the right to pass through a checkpoint that evening.",
+      "Put the press conference, the 7:05 news flash and the report from Bornholmer Straße on separate lines.",
+      "Choose your first bulletin, the spokesperson’s announcement or confirmation from the checkpoint."
     ],
-    "dialogue": "How could the same announcement produce two different expectations at the checkpoint?",
+    "dialogue": "There is room for one short dispatch. Will you report the announcement or wait for a confirmed crossing at Bornholmer Straße?",
     "choices": [
       {
-        "action": "Up close",
-        "ending": "For a viewer at home, the timing given on television was a reason to put on a coat and walk to the border that evening."
+        "action": "Report the announcement and name its source",
+        "ending": "You give Schabowski as the source in the first sentence. A listener asks whether their local crossing is open. You have no observation from that checkpoint yet. You make room at the end of the bulletin for a second entry when a report arrives from the ground."
       },
       {
-        "action": "In perspective",
-        "ending": "A guard at the barrier still had the old instructions. The distance between the televised announcement and the orders reaching the checkpoint became visible in the growing queue."
+        "action": "Seek confirmation from the crossing",
+        "ending": "You note where the reporter was standing and when they saw the barrier go up and the crowd begin to cross. The bulletin goes out later but gives listeners the name of the checkpoint that has been confirmed. You leave another entry for other crossings as reports arrive."
       }
     ],
-    "source": "https://en.wikipedia.org/wiki/Fall_of_the_Berlin_Wall",
+    "source": "https://www.chronik-der-mauer.de/chronik/_year1989/_month11/?language=de&year=1989&filter=1&dokument=0&audio=0&video=0&foto=0&month=11&moc=1",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
     "genres": [],
     "sideQuest": {
-      "goal": "Check the time on the announcement",
-      "action": "What brought people to the crossings before guards received clear instructions?",
+      "goal": "Separate the time of the headline from the crossing",
+      "action": "Which entry marks the end of checks and the mass crossing at Bornholmer Straße?",
       "investigation": {
-        "clue": "A television in a kitchen and a telephone in a guard post were carrying different versions of the same evening. Only one of them had given an answer.",
+        "clue": "At 7:05 p.m. the AP reported the announcement. The record that describes the mass crossing comes hours later, near the end of the evening.",
         "options": [
-          "A timetable issued to every border guard",
-          "A public statement about immediate travel"
+          "The AP flash at 7:05 p.m.",
+          "Reports from the checkpoint at about 11:30 p.m."
         ],
         "answer": 1
       },
-      "discovery": "Viewers could act on a televised answer within minutes. The guards were still waiting for orders through a separate chain of communication.",
+      "discovery": "The 7:05 p.m. entry is a news flash. The 11:30 p.m. entry records the mass crossing at Bornholmer Straße. The queue at the checkpoint grew in the hours between the two.",
       "consequences": [
-        "The crowd outside the barrier and the questions inside the guard post now share a clock but have different sources of information.",
-        "Opening a crossing and unifying two countries belong on different dates. The interval between them held months of political decisions."
+        "You mark 7:05 alongside the dispatch about the announcement and 11:30 alongside confirmation from the crossing. A listener can distinguish what was said in the first bulletin from what the reporter actually saw in the later update.",
+        "You attach the name of the crossing and the approximate time of 11:30 to the field report. The AP dispatch and the 10:42 television bulletin go on earlier lines. Readers on both sides of the city can see why people who heard the news and people who stood at the barrier remembered different times."
       ]
     }
   },
   {
     "id": "salt-march",
-    "title": "The Salt March to Dandi",
+    "title": "Dandi · After the handful of salt",
     "category": "history",
     "genre": "History",
     "year": 1930,
     "minutes": 25,
-    "summary": "In March 1930 a group left an ashram in western India to collect a substance the sea left on the shore. British law made that ordinary act a challenge to colonial rule.",
-    "cast": "Mohandas Gandhi",
-    "mechanic": "Pause after each scene. Record what you know at that point and discuss the next step before reading the outcome.",
+    "summary": "In 1930, marchers from Ahmedabad carried an argument about salt through village after village to the coast at Dandi. The campaign spread after they reached the sea. Report the first act at the shore, the accounts from Dharasana and the agreement reached a year later as parts of the same story.",
+    "cast": "Mohandas Gandhi · The Dandi marchers · Sarojini Naidu · Lord Irwin",
+    "mechanic": "Play a reporter preparing the file. Record the demand in the letter, the action you can place on the ground and the terms actually agreed in separate entries. If you complete the side quest, include the scope of the salt concession in your ending.",
     "scenes": [
-      "The colonial government controlled the production and sale of salt. Everyone needed it, including families with almost no money. Mohandas Gandhi chose the salt laws as the focus of a campaign of civil disobedience. On 12 March he set out from Sabarmati with 78 companions.",
-      "The coast lay hundreds of kilometres away. The long route gave newspapers time to report the next day's destination before the walkers arrived. A village expecting the march could arrange drinking water and a place to sleep, and gather an audience for an evening meeting.",
-      "The marchers walked through villages in Gujarat. Meetings along the route gave people time to discuss the tax and decide whether to join the campaign. Reporters followed the procession. After more than three weeks on the road the marchers reached the coastal village of Dandi.",
-      "At the shore the legal issue could be reduced to a handful of material left behind by seawater. Inland, a person wishing to join the protest needed a way to obtain or sell untaxed salt. The end of the walk would therefore be the beginning of many local decisions.",
-      "On 6 April Gandhi picked up salt from the shore in defiance of the law. People elsewhere began making or collecting salt. Mass arrests followed, including Gandhi’s detention in May. The tax survived the march, but a movement that had begun on one road could now be repeated along a coastline."
+      "On 2 March 1930, Mohandas Gandhi wrote to Lord Irwin, the viceroy of British India. Among his grievances was the salt tax. The colonial government controlled how salt could be produced and sold. Even a family living near the coast could not make it independently for sale. Tax was built into the cost of something people had to buy, however little money they had.",
+      "In the letter, Gandhi said he would begin civil disobedience against the salt laws if the government did not meet the demands. At Sabarmati Ashram, the preparations did more than work out how to reach the coast. The stops gave people along the route time to discuss what they heard. By evening someone had to know where the walkers could get water and sleep, and a reporter needed the name of the place on the next line of the itinerary.",
+      "On 12 March, Gandhi and seventy-eight companions left Sabarmati, near Ahmedabad. They walked to Aslali on the first day. At meetings in villages and towns over the next weeks, people discussed what the price of salt had to do with colonial government. A reporter who kept the original list had another job too: identify the people who gathered beside the road. By the coast, there were far more people involved than the seventy-nine who had set out together.",
+      "After walking about 385 kilometres, the marchers reached Dandi on 5 April. The following morning Gandhi picked up salt at the shore in deliberate breach of the law. Reaching Dandi and picking up salt happened on different days. Give them separate lines in your dispatch. The first marks the end of the walk. The second puts an act the government controlled in the hands of the protester, in full view of the people and reporters there.",
+      "Civil disobedience spread to places the original group could never have reached on foot. Local actions took place at other points on the coast. Even if no one from the Dandi party came to town, a person buying salt could recognise the argument about what it cost and who had the right to sell it. A reporter could connect an event on a different part of the coast to the same law while still giving the local participants credit.",
+      "Late in April, Gandhi informed the viceroy of a planned nonviolent protest at the Dharasana saltworks. He was arrested at Karadi overnight on 4–5 May. Another leader, Abbas Tyabji, was then detained. At Dharasana on 21 May, police attacked unarmed demonstrators led by the poet and organiser Sarojini Naidu. Reports from the saltworks reached readers abroad. They described the crackdown at a later stage of the campaign, at a different place from Gandhi’s action on the beach.",
+      "Gandhi was released in January 1931. On 5 March the Gandhi–Irwin Pact formalised a truce. Congress agreed to discontinue civil disobedience and the government agreed to release many prisoners held for nonviolent acts. A limited concession allowed coastal residents to make salt for household use. The tax remained and colonial rule continued. The terms went a different distance from the demands in the first letter.",
+      "There is a departure list, a dispatch from the coast and an agreement from the following year on the newsroom table. In one page, you can trace the places where the campaign spread. In another, you can explain what the agreement about salt meant to a household. The reporter and the two endings are fictional. The route, reporting and terms of the pact are documented."
     ],
     "tasks": [
-      "Why did the choice of salt allow people far from Dandi to take part?"
+      "Put the letter, the departure from Sabarmati and the act at Dandi in date order.",
+      "Distinguish the account from the beach at Dandi from the report of the police crackdown at Dharasana.",
+      "Choose the first page for press, a map of how the campaign spread or a report on the concession about salt."
     ],
-    "dialogue": "Why did the choice of salt allow people far from Dandi to take part?",
+    "dialogue": "Only one page can go to press. Will you show who took part beyond the original walk, or explain the concession agreed the following year?",
     "choices": [
       {
-        "action": "Up close",
-        "ending": "For a household buying salt, the law appeared in the price of an everyday necessity. The march linked a domestic expense to the authority of the colonial government."
+        "action": "Map the spread of the campaign beyond the walk",
+        "ending": "You plot the walking route from Sabarmati to Dandi and use separate points for protests at other places on the coast. Readers see that local people acted in their own towns. The terms reached in March 1931 are still in a separate news file."
       },
       {
-        "action": "In perspective",
-        "ending": "For a reporter, the long walk provided many chances to explain what was about to happen. The handful of salt at the end required very little explanation."
+        "action": "Explain what the pact changes for a household",
+        "ending": "The printed page gives the date, the prisoner provisions and Congress’s decision about civil disobedience. A short line mentions the opening for salt production. A reader living inland still has to look up the details to find out whether the concession applies there."
       }
     ],
-    "source": "https://en.wikipedia.org/wiki/Salt_March",
+    "source": "https://www.gandhiheritageportal.org/virtual-dandi-march",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
     "genres": [],
     "sideQuest": {
-      "goal": "Map a protest beyond the route",
-      "action": "Which act could people repeat without walking the entire distance to Dandi?",
+      "goal": "Find the scope of the salt concession",
+      "action": "What did the salt provision in the pact of 5 March 1931 allow?",
       "investigation": {
-        "clue": "A kitchen can make the cost of a law easier to see than a speech. Every family that cooked with salt already knew what the marchers were talking about.",
+        "clue": "The first letter had challenged a tax that applied across India. The agreement applied its concession to a much smaller area and specified a kind of use.",
         "options": [
-          "Signing the official register of marchers at the start",
-          "Collecting salt in defiance of the law"
+          "The abolition of the tax throughout India",
+          "Limited production for household use near the coast"
         ],
         "answer": 1
       },
-      "discovery": "Salt could be made or collected in many places. A household necessity gave distant communities a way to challenge the same restriction.",
+      "discovery": "The agreement allowed coastal communities to make limited amounts of salt for their needs. The salt tax and colonial administration continued.",
       "consequences": [
-        "The handful gathered at the coast now has a second meaning. It showed observers an act they could perform themselves.",
-        "A map of participation reaches beyond the line of the march. The continuing tax helps explain why repetition mattered."
+        "You give the action at Dandi and the March 1931 coastal concession different dates and symbols. A reader can see where protests took place and distinguish those places from the narrower area covered by the agreement.",
+        "You state the coastal limit and household purpose in the first paragraph. A reader far from the coast can tell what the pact covered and use the wording to check how far it met the broader demand."
       ]
     }
   },
