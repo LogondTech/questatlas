@@ -2432,107 +2432,117 @@
   },
   {
     "id": "transcontinental-railroad",
-    "title": "Utah · Where two railways met",
+    "title": "Utah · Before the last rail",
     "category": "history",
     "genre": "History",
     "year": 1869,
     "minutes": 35,
-    "summary": "In May 1869 two railway construction crews met in Utah. A ceremonial spike became famous, but the next train needed ordinary iron and years of labour behind it.",
-    "cast": "Central Pacific, Union Pacific",
-    "mechanic": "Pause after each scene. Record what you know at that point and discuss the next step before reading the outcome.",
+    "summary": "On 10 May 1869, the Central Pacific and Union Pacific rails met in Utah. The news could travel by telegraph in minutes. Rail, ties and work crews had needed years to reach the same point. Trace the materials and the people whose work closed the last gap.",
+    "cast": "Central Pacific and Union Pacific crews · Chinese railroad workers · Leland Stanford · Promontory telegraph staff",
+    "mechanic": "Prepare a record of materials and labour for the railway exhibition. Keep the first works and the ceremony on the same timeline. Complete the side quest to put the evidence of who worked in the Sierra Nevada into the opening display.",
     "scenes": [
-      "During the American Civil War Congress authorised a railway to connect the Pacific coast with the existing network in the east. The Central Pacific built eastward from Sacramento. The Union Pacific pushed west from the Missouri River. The government offered loans and land along the route.",
-      "The easiest stretch on a map could be the hardest place to supply. Rails, spikes and tools had to arrive at the end of the completed track before another length could be laid. Beyond that point men and animals were already moving earth for a railway they could not yet use.",
-      "Chinese workers cut tunnels through the Sierra Nevada under severe winter conditions. On the plains, crews laid track across Indigenous lands, disrupting communities and hunting grounds. As the two companies drew close they sometimes graded parallel routes while competing for mileage.",
-      "Until a meeting point was fixed, two finished sections might pass within sight of each other without ever joining. At Promontory the distance between the two ends of the line finally came down to the length of a pair of rails and the space for the last few ties.",
-      "On 10 May the lines met at Promontory Summit. Telegraph operators spread news of the ceremony across the country. The precious ceremonial spikes were removed and ordinary hardware secured the track. Journeys that once took months could take days, although passengers still had to make connections."
+      "On 1 July 1862, during the American Civil War, Congress passed the Pacific Railway Act. Land grants and government bonds supported the construction of a railroad and telegraph. The Central Pacific built east from Sacramento and the Union Pacific west from Omaha on the Missouri. On a map, two arrows point towards one another. At the railhead, each end could advance only when the next load reached it.",
+      "On the western line into the Sierra Nevada, crews prepared the roadbed ahead of the rails. Supplies came by train as far as the usable track and had to be taken to the next worksite. Rails, bundles of ties and the iron fittings went in separate entries. A crew did not need to lose an entire freight load to lose a day of work. It was enough for the rail and ties to arrive and the fittings to be left behind.",
+      "The Central Pacific’s Chinese workforce grew rapidly from 1865. Chinese crews dug tunnels, cleared snow, built retaining walls and laid rails through the Sierra. In many cases the company payroll recorded crew leaders or contractors instead of listing each person they paid. In the same place where it is possible to measure the finished tunnel, you may be unable to name each person who dug it. In your record, distinguish people identified in a source from people known only as members of a crew.",
+      "In the summer of 1867, thousands of Chinese workers stopped work to demand higher pay and shorter days. The strike lasted about eight days. By the end of November, track had been laid through Summit Tunnel near Donner Pass. The first passenger train went through it in June 1868. Write down the strike, the completion of the track and the first passenger service as separate entries. People working in the tunnel had reason to care about both the day it opened and the hours they spent underground before then.",
+      "The Union Pacific line coming from the east crossed Indigenous nations’ lands. The federal act directed the removal of Indigenous title to land needed for the route and associated grants. Changes in travel, settlement and trade did not affect everyone in the same way. A route map that lists stations alone gives you little sense of the communities the railroad passed through. Give those places a layer a reader can see.",
+      "As the companies approached each other in Utah, they sometimes prepared roadbeds that ran alongside one another. The place chosen for the junction was Promontory Summit. On 28 April 1869, Central Pacific crews laid ten miles and fifty-six feet of track in one day. Irish rail handlers and a larger crew made up mostly of Chinese workers used material that had been set out in advance. They finished a long stretch that day. To connect the two companies, there was still a gap to close in May.",
+      "On 10 May, news of the ceremony at Promontory Summit travelled by telegraph. The ceremonial spikes were removed and ordinary iron fittings secured the track for trains. The connection shortened travel times, although a passenger could still have to change services on the way. Place a picture of a ceremonial spike beside a track drawing. One records the celebration. The other shows what had to hold together while a train passed.",
+      "You have room for two documents. One follows a passenger’s new route and its connections. The other gives the work and land behind the route a place in the exhibition. Choose which goes by the entrance. Your role and the endings are fictional. The legislation, strike, tunnel work and meeting of the lines are documented."
     ],
     "tasks": [
-      "What would a photograph of the ceremony leave outside the frame?"
+      "Trace the routes from Sacramento and Omaha in different colours.",
+      "Put the Summit Tunnel record and the track laid on 28 April before the 10 May ceremony in the sequence.",
+      "Lead with the passenger’s itinerary or the records of work and land along the railway."
     ],
-    "dialogue": "What would a photograph of the ceremony leave outside the frame?",
+    "dialogue": "What will fill the first display case, a passenger’s new itinerary or the people who built the line and the land it crossed?",
     "choices": [
       {
-        "action": "Up close",
-        "ending": "A traveller buying a ticket saw the new timetable. Behind the shorter journey stood tunnels, bridges and supply lines built by workers rarely named in the celebrations."
+        "action": "Display the passenger itinerary",
+        "ending": "You join the tracks from Omaha and Sacramento at Promontory Summit and indicate the connections people had to make. A reader can see why the journey was shorter. The teams who put the Sierra tunnels into service are named in another file."
       },
       {
-        "action": "In perspective",
-        "ending": "For Indigenous nations, the railway brought settlers and military forces deeper into their territories. The same line that connected distant cities divided existing landscapes."
+        "action": "Lead with the work and land records",
+        "ending": "You put Indigenous place names beside the provision on land and mark the supply depots that moved material to the railheads. Someone looking at the spike photograph still needs the payroll and engineering records to see who carried out the work."
       }
     ],
-    "source": "https://en.wikipedia.org/wiki/First_transcontinental_railroad",
+    "source": "https://www.archives.gov/milestone-documents/pacific-railway-act",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
     "genres": [],
     "sideQuest": {
-      "goal": "Look beyond the ceremonial photograph",
-      "action": "Whose labour helped carry the western line through the Sierra Nevada?",
+      "goal": "Restore the Sierra crew’s place in the record",
+      "action": "Which workers helped the Central Pacific cross the Sierra Nevada?",
       "investigation": {
-        "clue": "A polished spike fits in a display case. The stone removed from a single tunnel would fill the room many times over.",
+        "clue": "Long before 10 May, rock was cleared, walls built and snow shifted at Summit Tunnel. Company records often listed the people who did this under the name of their crew or contractor.",
         "options": [
-          "Chinese railway workers",
-          "The guests who arrived for the final ceremony"
+          "Chinese railroad workers who excavated the tunnels and laid track in the Sierra Nevada",
+          "Only the guests invited to the ceremony on 10 May"
         ],
         "answer": 0
       },
-      "discovery": "A photograph of the last rail cannot show the years spent cutting tunnels and preparing the route through snow and rock.",
+      "discovery": "Chinese crews excavated tunnels, prepared the roadbed and laid rails for the Central Pacific. Many of these workers were not individually named in the company payroll.",
       "consequences": [
-        "The men around the last spike now share the account with workers whose contribution was made hundreds of miles away.",
-        "A map of travel times also needs the communities whose land the railway crossed. The consequences of a shorter journey depended on where a person stood."
+        "You attach a record of the 1867 tunnel work to the route entry at Summit Tunnel. Visitors see that a shorter journey depended on people who spent years working there and were often recorded only as part of a crew.",
+        "Beside the land map, you explain how Chinese crews appear in the payroll. A visitor can see why an official route map and a company ledger need to be read alongside sources that give the people who lived and worked there a name."
       ]
     }
   },
   {
     "id": "wright-flight",
-    "title": "The Wright brothers · 12 seconds aloft",
+    "title": "Wright brothers · One photograph, four flights",
     "category": "history",
     "genre": "History",
     "year": 1903,
     "minutes": 40,
-    "summary": "On a windy morning in December 1903 a camera stood beside a wooden launching rail in North Carolina. The first flight it recorded lasted twelve seconds.",
-    "cast": "Orville Wright, Wilbur Wright, John Daniels",
-    "mechanic": "Pause after each scene. Record what you know at that point and discuss the next step before reading the outcome.",
+    "summary": "On 17 December 1903 at Kill Devil Hills, a camera caught Orville Wright’s aircraft just beyond the launching rail. The first flight lasted twelve seconds. The record of the fourth flight, later that day, tells a different part of the story. Compare what the camera captured with what the timing record measured.",
+    "cast": "Orville Wright · Wilbur Wright · Charles Taylor · John T. Daniels",
+    "mechanic": "Prepare the flight record for display. Mark the wing measurements, takeoff photograph and timing record as different kinds of evidence. Complete the side quest to show the difference between the first and fourth flights in the ending.",
     "scenes": [
-      "Wilbur and Orville Wright had spent years testing gliders. When published figures failed to predict how much lift their wings would produce, they built a wind tunnel in their bicycle workshop in Dayton. They used the measurements to refine the wings and the propellers.",
-      "A propeller blade moving in a circle travels much faster at the tip than near the hub. The brothers treated it as a twisting wing, changing its angle along its length. Two chains would carry power from one engine to a pair of propellers turning in opposite directions.",
-      "Near Kitty Hawk the brothers assembled a powered aircraft. A first attempt on 14 December ended almost immediately and damaged the machine. After repairs, Orville lay on the lower wing on 17 December. John Daniels, a member of the local lifesaving crew, stood ready at the camera.",
-      "A headwind gave the wings airspeed while the machine was still moving slowly over the sand. Orville lay flat on the lower wing. Wilbur ran beside the machine, steadying a wingtip until it rose beyond his reach. The camera was aimed at the end of the launching rail.",
-      "The machine left the rail and travelled 120 feet on the first flight. The brothers took turns. On the fourth flight Wilbur remained in the air for 59 seconds. A gust later overturned the aircraft and damaged it beyond use that season. The photograph survived."
+      "The Wright brothers had been working since 1899 on how to control a winged machine in the air. From their bicycle shop in Dayton they travelled to the area around Kitty Hawk, on the North Carolina coast, to test gliders. The gliders of 1900 and 1901 delivered less lift than the tables they had used led them to expect. Even when a glider left the ground, the pilot still had to keep it balanced. These were separate problems in a test record.",
+      "In the autumn of 1901, they built a small wind tunnel in Dayton. It let them compare the lift and drag of different wing shapes. The measurements led to changes in the 1902 glider. A movable vertical tail helped improve control. In the log, put what was changed beside a bench measurement and then write down what the new glider actually did. To decide whether a change helped, you need the observation as well as the design.",
+      "In 1903, with the help of their shop mechanic Charles Taylor, they prepared the powered Flyer. Chains carried power from the engine to two propellers at the back. They thought of the propellers as rotating wings that pushed air and produced forward thrust. The pilot lay on the lower wing. The Flyer did not roll on wheels during takeoff, but travelled along a wooden launching rail. On your diagram, keep the run on the rail distinct from the path in the air.",
+      "On 14 December, Wilbur took the first turn. After leaving the rail the machine climbed too steeply and came down in the sand almost immediately. The Flyer needed repairs. They came back three days later with the same machine. Keep the damage entry for 14 December when you set out the camera record. The earlier entry explains why the attempt on the 17th was a second try, even though its picture is usually the starting point.",
+      "A strong headwind was blowing on 17 December. At 10.35 a.m., Orville moved down the rail while Wilbur ran at the side of the wing. John T. Daniels from the nearby lifesaving station released the shutter of a camera that had been set up in advance. The photograph shows the rail, Wilbur and the Flyer clear of the ground. Orville remained aloft for twelve seconds and landed about 120 feet, or 37 metres, from the launch. To obtain the duration, you need the flight record alongside the image.",
+      "The brothers took turns on three more flights. The second and third were around two hundred feet. On the last, Wilbur flew 852 feet, about 260 metres, in fifty-nine seconds. The photograph freezes a moment in only the first of those flights. The different entries on the flight record show the time from takeoff to landing and how far each attempt travelled.",
+      "After the final flight, a gust overturned the Flyer on the ground and it never flew again. It was later repaired for exhibition and given to the Smithsonian in 1948. What a visitor sees today has been conserved and had its fabric replaced. Keep the condition of the museum object separate from the source of the measurements taken in 1903.",
+      "If you put the photograph at the entrance, visitors first see the instant the Flyer leaves the ground. If you lead with the four flight cards, they see what changed over the course of the day. Either way, explain what they can see with their own eyes and what they learn from the timing record. Your role and the endings are fictional. The trials, first-flight photograph and later exhibition history are documented."
     ],
     "tasks": [
-      "Why did the brothers make three more flights after the first photograph was taken?"
+      "Put the Dayton tunnel tests, the 1902 glider and the 1903 Flyer in date order.",
+      "Separate the damaged attempt on 14 December from the four completed flights on 17 December.",
+      "Choose either Daniels’s photograph or the four flight cards for the first display."
     ],
-    "dialogue": "Why did the brothers make three more flights after the first photograph was taken?",
+    "dialogue": "Should a visitor first see the instant of takeoff or read the times and distances for all four flights?",
     "choices": [
       {
-        "action": "Up close",
-        "ending": "The photograph shows the aircraft clear of the rail and Wilbur beside it. A single frame cannot reveal how long the pilot held it in the air."
+        "action": "Put Daniels’s photograph by the entrance",
+        "ending": "Visitors first notice the gap above the sand and Wilbur running alongside the wing. Your label identifies the photograph as the first flight on 17 December. They still have to turn to the cards to find the flight’s duration and Wilbur’s own time in the air."
       },
       {
-        "action": "In perspective",
-        "ending": "The written record of successive flights shows the distance increasing. By the fourth attempt the brothers had much stronger evidence of sustained control."
+        "action": "Show the four flight cards in order",
+        "ending": "You enter the pilot, duration and distance for each flight separately. The difference in distance between the first flight and the last, at 852 feet, stands out. The photograph still needs its date and flight number so a viewer can identify which flight it shows."
       }
     ],
-    "source": "https://en.wikipedia.org/wiki/Wright_Flyer",
+    "source": "https://airandspace.si.edu/collection-objects/wright-flyer-1903/nasm_A19610048000",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
     "genres": [],
     "sideQuest": {
-      "goal": "Compare the first and last flights",
-      "action": "What instrument could distinguish a flight of twelve seconds from one of nearly a minute?",
+      "goal": "Distinguish the first and last flight times",
+      "action": "Which instrument measures the difference between the first flight’s twelve seconds and the last flight’s fifty-nine?",
       "investigation": {
-        "clue": "A shutter opens for a fraction of a second. It can capture the gap below a wing, but the next few seconds decide whether the machine will keep flying.",
+        "clue": "The shutter captures one instant. To tell how long a flight lasted, you must record the interval from takeoff to landing.",
         "options": [
-          "A still photograph alone",
-          "A stopwatch"
+          "A single photograph of takeoff",
+          "A stopwatch measuring the interval from start to finish"
         ],
         "answer": 1
       },
-      "discovery": "The picture established that the machine had left the ground. Timing successive flights showed how much longer the aircraft remained under control.",
+      "discovery": "Daniels’s photograph captured one moment of takeoff. The timing record distinguished Orville’s first flight from Wilbur’s longer fourth flight.",
       "consequences": [
-        "The fourth flight earns a separate entry even though the best known photograph records the first.",
-        "The damage later that day ended the trials. The four recorded durations survived as evidence that the first success could be repeated."
+        "You put twelve seconds under the photograph and fifty-nine on the separate card for the final flight. Someone seeing the aircraft clear the ground can also see which of the day’s flights the photograph shows.",
+        "You add the difference of forty-seven seconds and link Daniels’s photograph to the first line. The sequence shows how the experiments were repeated and lengthened and places the damage from the gust after the last recorded time."
       ]
     }
   },
