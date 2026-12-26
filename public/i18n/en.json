@@ -1161,49 +1161,54 @@
     "genre": "Survival",
     "year": 1666,
     "minutes": 25,
-    "summary": "A fire in a bakery spread through London in September 1666. To save what remained, officials had to decide which buildings to pull down.",
-    "cast": "Thomas Farriner, Samuel Pepys",
-    "mechanic": "Pause after each scene. Record what you know at that point and discuss the next step before reading the outcome.",
+    "summary": "On 2 September 1666 Samuel Pepys watched the fire from a boat on the Thames. Embers could travel faster than crews could open a gap between houses. Days later, an empty plot in the same street could be explained only by looking at the records of the fire and of the demolitions.",
+    "cast": "Thomas Farriner, the baker in Pudding Lane, diarist Samuel Pepys, Lord Mayor Thomas Bludworth, the families moving their belongings and the people working ahead of the fire. The players’ records are reconstructions based on documents from the time.",
+    "mechanic": "Keep three entries for each plot. Record when the household left, what happened to the structure and whether the street line changed in the rebuilding. The players’ decisions are part of the reconstruction. The dates and observations come from Pepys and the official gazette.",
     "scenes": [
-      "In the early hours of 2 September flames rose from a bakery in Pudding Lane. A dry summer had left timber buildings vulnerable. A strong wind drove sparks across the narrow streets. Near the river, warehouses held oil and other goods that burned fiercely.",
-      "Along the narrow lanes the upper floors of houses projected over the street. Burning material could fall into the opposite building before a bucket of water reached the roof. A cart loaded with household goods might take up the very space a fire crew needed to pass.",
-      "Demolishing houses could create gaps in the path of the fire. Early decisions were slow, and flames crossed streets faster than workers could clear them. Families carried belongings toward the Thames. Some left books in the stone cathedral of St Paul, believing it would remain safe.",
-      "Booksellers from the streets around the cathedral had carried stocks of paper and bound volumes into the crypt. Outside, timber scaffolding stood against the stone walls during repairs. The building chosen to protect so much combustible material was itself wrapped in wood.",
-      "On 4 September the cathedral burned. As the wind eased and firebreaks took effect, the main fire was contained by 5 September. Thousands of houses had been lost. New building rules required more brick and stone, although many streets followed their old routes."
+      "Early on Sunday 2 September, fire broke out in the building that housed Thomas Farriner’s bakery in Pudding Lane. The summer had been dry. Timber houses and shops stood close in the narrow streets. A strong wind from the east carried embers beyond the lane. Down by the river, warehouses on Thames Street contained oil, pitch and other goods that could burn.",
+      "Pepys had first thought the fire was far away. In the morning he watched it from a boat on the Thames. Near the water, people loaded belongings onto barges. Some families went from one set of landing steps to another. That route had to serve people trying to leave as well as people carrying loads. The streets above were filling with carts. It became hard to make room even for someone carrying a chest or a sick person being taken away on a bed.",
+      "Pepys reported what he had seen to Charles II at Whitehall. The King told him to take an order to the Lord Mayor to pull down houses in the path of the fire. Pepys found Bludworth in Canning Street. According to the diary, the mayor had already had some houses pulled down. The flames were moving faster than the work. The order and the number of workers could matter only if they could open the gap in time.",
+      "Pulling down a house could leave another problem. The official account written on 8 September described fire catching in the timber and debris left in some of the gaps. Pepys had seen embers pass over several houses from his boat. Counting the houses taken down could not tell the team where the fire had slowed. They also had to know what remained at each gap and which way the wind was blowing.",
+      "A house that looked safe on the first day could be lost the next. Pepys saw Stokes the goldsmith receiving a friend’s belongings at his door. The house burned the following day. Pepys set his own account papers aside for transport. After the fire, someone who had left property in another person’s house would need to know if it had been moved again and where it had gone.",
+      "Booksellers took books and paper to St Paul’s in the hope that stone walls would protect them. There was scaffolding for repairs around the cathedral. It burned on 4 September. That night Pepys wrote to his father, but the post office had burned and the letter could not go. When he passed the cathedral on 7 September, the roofs had fallen and part of the choir lay in St Faith’s below. Places that had been used for refuge or storage had to be checked off again as losses.",
+      "On Tuesday night the wind eased. The official report noted that the fire lost strength where it met brick buildings at the Temple. On 5 September, its advance stopped at many points. When fire flared again at the Temple the crews went back. The first quiet hour and the end of the work came at different times. The account had to leave space for the wind, the gaps and the places where flames reappeared.",
+      "Parliament introduced rebuilding rules for brick and stone outer walls, walls between houses and projections into the street. It also named streets to be widened. Land taken for a wider street was the result of a later decision, separate from a building pulled down during the fire. The people measuring the empty plots had to establish who had lived there and how the ground had been cleared."
     ],
     "tasks": [
-      "Which losses could a firebreak prevent, and who would bear its immediate cost?"
+      "Put the bakery, the stores and the way down to the river on the same sketch. Mark the direction in which an easterly wind would carry embers.",
+      "Work out what crews need to know to clear a gap in time. Record where timber and rubble remain after a house comes down.",
+      "Use different lines for the temporary break in the buildings and the frontage set by the rebuilding plan."
     ],
-    "dialogue": "Which losses could a firebreak prevent, and who would bear its immediate cost?",
+    "dialogue": "The fire has eased. Some families are looking for their belongings, and the surveyors want to find the old walls. Who gets the first copy of your book?",
     "choices": [
       {
-        "action": "Up close",
-        "ending": "A family ordered to abandon an intact house faced a certain loss to prevent a danger that might still seem distant."
+        "action": "Trace the belongings for the families",
+        "ending": "Write separate entries for the first loading point, the house where the family stopped and the barge that took the property. Mark Stokes’s house as a place that burned after receiving goods. Anything left there may have moved again. Someone looking for their things now knows which wharf or household to ask first."
       },
       {
-        "action": "In perspective",
-        "ending": "For the people rebuilding London, the lines of old property boundaries survived the flames. Those claims helped determine why much of the street plan returned."
+        "action": "Prepare the rebuilding survey",
+        "ending": "Mark burned houses with one symbol and demolished houses with another. Plot the former front wall and the new line in the street marked for widening. A plot may have one date for the family’s departure and another for the new frontage. The surveyors can see which record belongs to which decision."
       }
     ],
-    "source": "https://en.wikipedia.org/wiki/Great_Fire_of_London",
+    "source": "https://www.thegazette.co.uk/London/issue/85/page/1",
     "license": "QuestAtlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
     "addedAt": "2026-12-24T00:32:13+03:00",
     "genres": [],
     "sideQuest": {
-      "goal": "Read a gap in the street",
-      "action": "Why might a crew demolish an undamaged house in the path of the fire?",
+      "goal": "Read what was left in the gap",
+      "action": "Why did the fire cross some gaps where houses had already been pulled down?",
       "investigation": {
-        "clue": "Consider the view from the door of a house in the next street. The crew approaching with tools might reach it well before the smoke.",
+        "clue": "The official account describes houses being taken down, then records material catching fire in the spaces they left. Look for what still lay in the street after the buildings came down.",
         "options": [
-          "To store more fuel beside the fire",
-          "To interrupt the spread of flames"
+          "New houses were built as soon as the fire paused",
+          "Leftover timber and rubble from the demolished houses caught fire"
         ],
         "answer": 1
       },
-      "discovery": "A row of timber buildings gave the flames a continuous path. A gap had to be wide enough and ready before the fire arrived.",
+      "discovery": "Pulling a house down changed the line of the street. Timber and other material left in the gap could still catch fire and carry it farther. The time of the demolition and the time the gap was clear belong in different entries.",
       "consequences": [
-        "A family forced out of a sound house could lose its home even if the flames stopped short of the site.",
-        "When you shade the burnt district on a map, leave room for the buildings pulled down by hand. Fire damage alone does not explain every empty plot."
+        "You send the cart away from the narrow route with timber still in it and direct it to an open landing. In the book, you add the change of route beside the last loading point.",
+        "Alongside the symbol for a demolished house, you record where timber remained. The surveyors can distinguish the reason a plot was empty from the place where the fire stopped."
       ]
     }
   },

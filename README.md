@@ -83,10 +83,11 @@ Her senaryoda en az beş sahne, ana görevler, bir yan görev ve iki sonuç vard
 
 ### Uzun senaryoların dil incelemesi
 
-Aşağıdaki öykülerde Türkçe, İngilizce, Almanca, Fransızca, İtalyanca, İspanyolca ve Arapça metinler sahne sahne karşılaştırıldı. Her öykünün üç ana görevi, yan görevin sonucu ve iki finali birlikte ele alındı. Kalan 93 öykünün uzun sürümleri ve dil incelemeleri henüz tamamlanmadı. Bağımsız ana dil editörü onayı alınmadı.
+Aşağıdaki öykülerde Türkçe, İngilizce, Almanca, Fransızca, İtalyanca, İspanyolca ve Arapça metinler sahne sahne karşılaştırıldı. Her öykünün üç ana görevi, yan görevin sonucu ve iki finali birlikte ele alındı. Kalan 92 öykünün uzun sürümleri ve dil incelemeleri henüz tamamlanmadı. Bağımsız ana dil editörü onayı alınmadı.
 
 | Öykü | İncelemede izlenen ayrıntı |
 | --- | --- |
+| [Büyük Londra Yangını](https://questatlas.pages.dev/tr/stories/great-fire-of-london/) | Tahliyedeki eşya kayıtları, yangın boşluklarındaki moloz ve yeniden inşa sınırları |
 | [Tham Luang · Mağarada mahsur](https://questatlas.pages.dev/tr/stories/thailand-cave-rescue/) | Yüzeydeki suyun yönü, üç günlük tahliye ve dalgıçların ayrı dönüş kaydı |
 | [Hudson Nehri’ne iniş](https://questatlas.pages.dev/tr/stories/hudson-landing/) | Otuz beş saniyelik simülasyon denemesi, iki ön sal ve feribotların varış kaydı |
 | [Şili · Yer altında 69 gün](https://questatlas.pages.dev/tr/stories/chile-mine-rescue/) | İki ilk not, Plan B’nin üç sondaj çapı ve tahliyedeki son sayım |
@@ -169,6 +170,7 @@ Gizlilik ve çerez sayfaları geliştirme aşamasındaki uygulamayı açıklar. 
 - San José için [sondaj ekibinin Plan B kaydı](https://centerrock.com/company/job-stories/chilean-mine-rescue/), [22 Ağustos’ta yüzeye çıkan iki not](https://edition.cnn.com/2010/WORLD/americas/08/22/chile.miners/index.html) ve [13 Ekim tahliyesinin çağdaş kaydı](https://edition.cnn.com/2010/WORLD/americas/10/13/chile.miners.rescue/index.html) kullanıldı. Çaplar sondaj ekibinin inç cinsinden verdiği ölçülerin yaklaşık metrik karşılıklarıdır.
 - Uçuş 1549 için [NTSB AAR-10/03 raporu](https://web.archive.org/web/20221231090703id_/https://www.ntsb.gov/investigations/AccidentReports/Reports/AAR1003.pdf) kullanıldı. Kabin olayları 1.15.5, feribotlar 1.15.6 ve 2.9, pist denemeleri 1.16.3 bölümlerinden doğrulandı. Otuz beş saniyelik gecikme yalnızca bir LaGuardia denemesine uygulandı.
 - Tham Luang için [BCRC’nin arama ve tahliye kayıtları](https://www.caverescue.org.uk/news-and-events/thailand-rescue/), [Tayland makamlarının 8 Temmuz açıklaması](https://www.caverescue.org.uk/key-phase-of-the-rescue-operation-to-bring-the-boys-out-of-tham-luang-nang-non-cave-begins/) ve [10 Temmuz kapanış kaydı](https://www.caverescue.org.uk/a-tense-but-joyful-outcome-for-the-cave-rescue-at-tham-luang-nang-non-cave/) kullanıldı. İki yoklama oyunun canlandırma görevleridir.
+- Büyük Londra Yangını için [The London Gazette’in 85. sayısı](https://www.thegazette.co.uk/London/issue/85/page/1), [Samuel Pepys’in eylül günlüğü](https://www.gutenberg.org/ebooks/4200), [John Evelyn’in St Paul ve St Faith’s kaydı](https://www.gutenberg.org/ebooks/42081) ve [yeniden inşa yasası](https://www.legislation.gov.uk/aep/Cha2/18-19/8/enacted) kullanıldı. Parsel kayıtları, yangın hasarıyla yıkım ve sokak düzenlemesini ayıran oyun görevleridir.
 - [NASA görev kaydı](https://www.nasa.gov/mission/apollo-13/) ve [görev ayrıntıları](https://www.nasa.gov/missions/apollo/apollo-13-mission-details/) Apollo 13 anlatısının tarihleri ve filtre uyarlaması için kullanıldı.
 - Bilim kurgu için [The Time Machine](https://www.gutenberg.org/ebooks/35) içindeki küçük fiziksel belirtiler ve [Outer Wilds](https://www.mobiusdigitalgames.com/outer-wilds.html) tanıtımındaki zaman döngüsü incelendi. Yankı İstasyonu'nda saatin camına vurmak kimliğe dair bir ipucu verir.
 - Korku için [The Tell-Tale Heart](https://www.gutenberg.org/ebooks/2148) içindeki ses tekrarları ve [DREDGE](https://www.dredge.game/) tanıtımındaki denizcilik işleri incelendi. Sis Nöbeti’nde çay kaşığının sesi gerçeküstü bir konuşmayı başlatır.
